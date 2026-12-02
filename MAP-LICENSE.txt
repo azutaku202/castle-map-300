@@ -1,0 +1,21 @@
+Japan shoreline layer (main/coast.js, window.COAST.jp)
+Adapted from GSHHG 2.3.6, as packaged in basemap-data 2.0.0.
+Paul Wessel and Walter H. F. Smith, Global Self-consistent, Hierarchical,
+High-resolution Geography Database. Source and license:
+https://www.soest.hawaii.edu/wessel/gshhg/
+https://www.ngdc.noaa.gov/mgg/shorelines/shorelines.html
+https://pypi.org/project/basemap-data/2.0.0/
+Wessel, P., and W. H. F. Smith (1996), A global, self-consistent,
+hierarchical, high-resolution shoreline database, J. Geophys. Res.,
+101(B4), 8741-8743, doi:10.1029/96JB00104.
+The Japan shoreline geometry and build_coast.py are provided under the
+GNU Lesser General Public License, version 3 or (at your option) later.
+Changes: cropped to 116E-154E, 19N-52N; repaired polygon topology where
+needed; combined land/lake/island polygons; rounded coordinates to five
+decimal places; converted to JavaScript. The editable geometry is in
+main/coast.js; build_coast.py reproduces the transformation using
+basemap-data==2.0.0 and Shapely. No warranty. Not for navigation.
+License texts: licenses/COPYING and licenses/COPYING.LESSER.
+Europe layer: Natural Earth, public domain (unchanged).
+https://www.naturalearthdata.com/about/terms-of-use/
+The castle dataset and other app code are separate from the shoreline.
