@@ -1,9 +1,9 @@
 "use strict";
-const VERSION='5.1.0';
+const VERSION='5.7.0';
 const SCOPE=new URL(self.registration.scope),PREFIX='shiro-archive:'+SCOPE.href+':',CACHE=PREFIX+'v'+VERSION;
-const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./version.json"];
-const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css"];
-const MANIFEST_SHA='b3161ce5072436d3b4695a7393fb82ad0d6a30ff2c88b8f98283c1af337e43a2';
+const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./version.json"];
+const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js"];
+const MANIFEST_SHA='45ff9b9de9c76848495204c282e5529dc66cb07bb947d3bd06cc3722f059a545';
 const abs=f=>new URL(f,SCOPE).href;
 const allowed=new Set(FILES.map(abs));
 const manifestURL=abs('./version.json');
