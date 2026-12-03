@@ -1,18 +1,45 @@
-'use strict';
-const VERSION='5.0.0';
-const PREFIX='shiro-archive:'+self.registration.scope+':';
-const CACHE=PREFIX+'v'+VERSION;
-const ASSETS=['./','./index.html','./style.css','./app.js','./data.js','./coast.js','./borders.js','./extras.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
-const allowed=new Set(ASSETS.map(s=>new URL(s,self.location.href).href));
+"use strict";
+const VERSION='5.1.0';
+const SCOPE=new URL(self.registration.scope),PREFIX='shiro-archive:'+SCOPE.href+':',CACHE=PREFIX+'v'+VERSION;
+const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./version.json"];
+const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css"];
+const MANIFEST_SHA='b3161ce5072436d3b4695a7393fb82ad0d6a30ff2c88b8f98283c1af337e43a2';
+const abs=f=>new URL(f,SCOPE).href;
+const allowed=new Set(FILES.map(abs));
+const manifestURL=abs('./version.json');
+async function sha(b){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')}
+async function verify(r,expected,size){if(!r||!r.ok||r.status!==200||r.type==='opaque')throw Error('Response missing or invalid');const b=await r.clone().arrayBuffer();if((size!==undefined&&b.byteLength!==size)||await sha(b)!==expected)throw Error('File integrity mismatch');return r}
+async function net(url){return fetch(new Request(url,{cache:'reload',credentials:'same-origin',redirect:'error'}))}
+function validateManifest(j){if(!j||j.version!==VERSION||JSON.stringify(j.files)!==JSON.stringify(FILES)||!j.assets||Object.keys(j.assets).length!==ASSET_NAMES.length)throw Error('Release mismatch');for(const n of ASSET_NAMES){const m=j.assets[n];if(!m||!Number.isSafeInteger(m.bytes)||m.bytes<1||m.bytes>20000000||!(/^[a-f0-9]{64}$/.test(m.sha256)))throw Error('Invalid asset metadata');}return j}
+async function fromCache(c){const m=await verify(await c.match(manifestURL),MANIFEST_SHA),j=validateManifest(await m.clone().json());for(const n of ASSET_NAMES)await verify(await c.match(abs(n)),j.assets[n].sha256,j.assets[n].bytes);await verify(await c.match(abs('./')),j.assets['index.html'].sha256,j.assets['index.html'].bytes);return j}
 self.addEventListener('install',event=>event.waitUntil((async()=>{
- const c=await caches.open(CACHE);
+ const existed=await caches.has(CACHE),c=await caches.open(CACHE);
+ // A retry can reuse a complete, verified cache. Do not erase any existing active cache.
+ if(existed){try{await fromCache(c);await self.skipWaiting();return}catch{}}
  try{
-  await c.addAll(ASSETS.map(a=>new Request(new URL(a,self.location.href),{cache:'reload'})));
-  // Guard against publishing a mixed version of the HTML and program.
-  const a=await c.match(new URL('./index.html',self.location.href).href),b=await c.match(new URL('./app.js',self.location.href).href),home=await c.match(new URL('./',self.location.href).href);
-  if(!a||!b||!home||!(await a.text()).includes('name="castle-version" content="'+VERSION+'"')||!(await home.text()).includes('name="castle-version" content="'+VERSION+'"')||!(await b.text()).includes("const VERSION='"+VERSION+"'"))throw Error('Mixed deployment');
- }catch(e){await caches.delete(CACHE);throw e;}
+  const m=await verify(await net(manifestURL),MANIFEST_SHA),j=validateManifest(await m.clone().json());
+  for(const n of ASSET_NAMES){const a=j.assets[n],r=await verify(await net(abs(n)),a.sha256,a.bytes);if(n==='index.html')await c.put(abs('./'),r.clone());await c.put(abs(n),r);}
+  // Commit marker last. No active worker can switch until all files have passed validation.
+  await c.put(manifestURL,m);await fromCache(c);
+  await self.skipWaiting();
+ }catch(e){if(!existed)await caches.delete(CACHE);throw e;}
 })()));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('message',event=>{if(event.data?.type==='ACTIVATE_UPDATE'&&typeof event.source?.url==='string'&&event.source.url.startsWith(self.registration.scope))event.waitUntil(self.skipWaiting());});
-self.addEventListener('fetch',event=>{const r=event.request;if(r.method!=='GET'||!allowed.has(r.url))return;event.respondWith(caches.open(CACHE).then(async c=>{const stored=await c.match(r);if(stored)return stored;return fetch(r)}));});
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+ await self.clients.claim();
+ // Keep two previous releases for old open screens/recovery, never other apps' caches.
+ const older=(await caches.keys()).filter(k=>k!==CACHE&&k.startsWith(PREFIX+'v')&&/^\d+\.\d+\.\d+$/.test(k.slice((PREFIX+'v').length))).sort((a,b)=>{const x=a.slice((PREFIX+'v').length).split('.').map(Number),y=b.slice((PREFIX+'v').length).split('.').map(Number);return y[0]-x[0]||y[1]-x[1]||y[2]-x[2]});
+ for(const k of older.slice(2))await caches.delete(k);
+})()));
+self.addEventListener('message',e=>{if(e.data?.type==='CASTLE_VERSION'&&typeof e.source?.url==='string'&&e.source.url.startsWith(SCOPE.href))e.ports[0]?.postMessage({version:VERSION,total:FILES.length});});
+self.addEventListener('fetch',e=>{
+ const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);if(u.origin!==SCOPE.origin||!u.href.startsWith(SCOPE.href))return;
+ if(u.pathname===new URL(manifestURL).pathname){e.respondWith(fetch(r,{cache:'no-store'}));return;}
+ const canonical=abs('./'+u.pathname.slice(SCOPE.pathname.length));
+ if(!allowed.has(canonical)||u.hash)return;
+ // Only known query variants may use the saved updater or home document.
+ if(u.search&&!(canonical===abs('update.html')&&['?start=1','?recover=1'].includes(u.search)))return;
+ e.respondWith((async()=>{const c=await caches.open(CACHE),stored=await c.match(canonical);if(stored)return stored;
+  // A deleted asset may be repaired only with exactly the same release bytes.
+  const m=await verify(await c.match(manifestURL),MANIFEST_SHA),j=validateManifest(await m.json()),n=canonical===abs('./')?'index.html':u.pathname.slice(SCOPE.pathname.length),a=j.assets[n];if(!a)throw Error('Unlisted asset');const fetched=await verify(await net(abs(n)),a.sha256,a.bytes);await c.put(canonical,fetched.clone());return fetched;
+ })());
+});
