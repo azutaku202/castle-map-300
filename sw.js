@@ -1,9 +1,9 @@
 "use strict";
-const VERSION='5.7.0';
+const VERSION='5.8.0';
 const SCOPE=new URL(self.registration.scope),PREFIX='shiro-archive:'+SCOPE.href+':',CACHE=PREFIX+'v'+VERSION;
-const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./version.json"];
-const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js"];
-const MANIFEST_SHA='45ff9b9de9c76848495204c282e5529dc66cb07bb947d3bd06cc3722f059a545';
+const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./daily.css","./daily-data.js","./daily.js","./version.json"];
+const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js","daily.css","daily-data.js","daily.js"];
+const MANIFEST_SHA='d08d2bdb4302309d7d0705f80ccce22e5defcb40616e49f5549f4f46f91fd778';
 const abs=f=>new URL(f,SCOPE).href;
 const allowed=new Set(FILES.map(abs));
 const manifestURL=abs('./version.json');
