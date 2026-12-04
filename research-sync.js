@@ -54,6 +54,7 @@ function start({baseline,onApply,onWatch,onStatus}){
   if(busy)return;
   if(!supported){status='自動更新は公開HTTPS版で利用できます。単体HTMLは同梱情報のみ。';report();return;}
   const p=policy(mode,navigator.onLine,conn),now=Date.now();
+  if(manual&&(conn?.saveData===true||conn?.type==='cellular')){status='モバイル通信・節約設定のため取得を保留しました。';report();return;}
   if(p==='offline'||!manual&&(p!=='allow'||document.hidden)){status=p==='offline'?'オフライン：保存済み情報を使用':p==='unknown'?'Wi-Fiを判別できないため待機中':p==='metered'?'モバイル通信・節約設定のため待機中':p==='manual'?'手動更新モード':'画面表示時に確認';report();return;}
   if(!manual&&(now-lastAttempt<(reconnect?MIN_RECONNECT:RETRY)||!reconnect&&now-lastOK<INTERVAL))return;
   busy=true;lastAttempt=now;status='公開されている最新情報を確認中…';report();let changed=false,watchError=false;

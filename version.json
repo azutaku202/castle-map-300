@@ -1,5 +1,5 @@
 {
-  "version": "6.4.0",
+  "version": "7.5.0",
   "files": [
     "./",
     "./index.html",
@@ -34,20 +34,26 @@
     "./museums.css",
     "./europe-map.js",
     "./startup-update.js",
+    "./guide-data.js",
+    "./guide.js",
+    "./guide.css",
+    "./wiki-live.js",
+    "./wiki-live.css",
+    "./source-refresh.js",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 38167,
-      "sha256": "477efb95a5cb82d7e05ad1d6f8cbb4f4f1d53372797e9f3990fc2cd60e00d739"
+      "bytes": 39693,
+      "sha256": "044ff0a72681dc25756eac9b2f908f4dd270097facc03fc6feba2554d7ef6e87"
     },
     "style.css": {
       "bytes": 21765,
       "sha256": "9cb8c9d2f918c831aa2a3746426ae1a1f5346bc7dfb9142f85ab2b005edac891"
     },
     "app.js": {
-      "bytes": 105606,
-      "sha256": "2d387568f76f546a20171f9272209bc7564c0e95913bc47d69786c84ce6550af"
+      "bytes": 105922,
+      "sha256": "3c3fad94f0bc0afb6240fd6529157e4c218769ce7c217ce47db455a2bb5aeedd"
     },
     "data.js": {
       "bytes": 221390,
@@ -98,8 +104,8 @@
       "sha256": "1768ba70ef02c23f0e0bbedfa8304402a5dd059871cbf26257674a796bb0ceab"
     },
     "research-sync.js": {
-      "bytes": 10177,
-      "sha256": "94f9e94f380977160b9e4474d96c37842e80ee5612b4a5476c20f23d9e5cbd95"
+      "bytes": 10340,
+      "sha256": "3a2aa79e40bb564ff5ffd583bd070c2652444d8b8c85e9d44c3dabc646b367da"
     },
     "calendar.js": {
       "bytes": 12658,
@@ -126,8 +132,8 @@
       "sha256": "bf425c0125ef306de0a6c25696bd9cda51702074e11ea8c70441f4bac285de6a"
     },
     "premium.js": {
-      "bytes": 11468,
-      "sha256": "6af9f989d7e0d33a7a1a4bd1b8cff8d5c623bc650cb34082f2b42eed53d6b2f8"
+      "bytes": 11542,
+      "sha256": "caf9192aaf2a49201783e752bf79c265bb023cdd589658c77a5ae742b0853961"
     },
     "online-map.js": {
       "bytes": 10002,
@@ -146,8 +152,8 @@
       "sha256": "8370f04ff053862bffc3d5e310e2719c01ec5a59124a5e995c8eb592bbe890a6"
     },
     "museum-data.js": {
-      "bytes": 60538,
-      "sha256": "d18bede37452643622fbdb3f606fe396820c1a7afc042ea557908406e49ff944"
+      "bytes": 78956,
+      "sha256": "ddfc1939ff1d5f74ee10f7940ce21efc02b1803241bda126c7872e760e9d4a1c"
     },
     "museums.js": {
       "bytes": 7930,
@@ -164,6 +170,30 @@
     "startup-update.js": {
       "bytes": 1891,
       "sha256": "0f32a1d0dd8cc426c9c857e2cb4a58f599d78eb40068d4ed636964d300f3c694"
+    },
+    "guide-data.js": {
+      "bytes": 410193,
+      "sha256": "7b0fa2e012c0372a8f086416954c6c80dd4c4f2acbc9955e61b19d87291ac6c7"
+    },
+    "guide.js": {
+      "bytes": 19510,
+      "sha256": "d2c618de07773dd80c731903482e62795a8c9df216250de46b8063f2eccb7db8"
+    },
+    "guide.css": {
+      "bytes": 4575,
+      "sha256": "1fc093ac2b537d5569ed44a2f4d7eba27ac32bd803300937e718cfa939329cfc"
+    },
+    "wiki-live.js": {
+      "bytes": 24120,
+      "sha256": "bf8fbb3c29a60720e8050080feac407b19da569fc66905581aa5d08160732a5e"
+    },
+    "wiki-live.css": {
+      "bytes": 2994,
+      "sha256": "2981b12657e168c7f216bb36d3c64693b41a09de237d3e33fd6fc369ad196f24"
+    },
+    "source-refresh.js": {
+      "bytes": 12041,
+      "sha256": "beba473c398624fb7b6abd250079341fa83c16cf10237246ab7a06fc59469054"
     }
   }
 }

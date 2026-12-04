@@ -1,0 +1,31 @@
+/* Compact, readable castle information; no change to map or records. */
+#detail,#premium-castle-detail{width:min(96vw,680px);padding:14px;scroll-padding-top:112px}
+#detail .dialog-title,#premium-castle-detail .dialog-title{top:-14px;background:var(--paper);z-index:5}
+.guide-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;position:sticky;top:48px;z-index:4;background:var(--paper);padding:8px 0;border-bottom:1px solid var(--line)}
+.guide-nav button{min-height:44px;font-size:12px;padding:7px 2px;white-space:normal;line-height:1.25;border-radius:8px;overflow-wrap:anywhere}
+.guide-nav button[aria-pressed=true]{background:#255e48;color:white;border-color:#255e48;font-weight:700}
+.guide-panel{padding-top:12px;min-width:0;color:var(--text);overflow-wrap:anywhere}
+.guide-panel h3{font-size:17px;margin:14px 0 9px;line-height:1.4}
+.guide-panel h4{font-size:16px;margin:0 0 9px;line-height:1.45}
+.guide-panel p{font-size:15px;line-height:1.75;color:inherit;margin:6px 0}
+.guide-panel .guide-note{font-size:12px;color:var(--muted);line-height:1.6}
+.guide-facts{margin:0 0 12px;border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.guide-field{padding:10px 12px;border-bottom:1px solid var(--line)}.guide-field:last-child{border-bottom:0}
+.guide-field dt{font-size:12px;font-weight:650;color:var(--muted);margin:0 0 4px}
+.guide-field dd{font-size:15px;font-weight:500;line-height:1.65;margin:0;overflow-wrap:anywhere}
+.guide-summary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}
+.guide-summary-cell{padding:9px 7px;border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;gap:5px;min-width:0}
+.guide-summary-cell small{font-size:11px;color:var(--muted)}.guide-summary-cell strong{font-size:12px;line-height:1.5}
+.guide-highlight,.guide-history,.guide-museum,.guide-rating{border:1px solid var(--line);padding:13px;margin:10px 0;border-radius:12px;background:var(--paper)}
+.guide-highlight h3{margin-top:0}.guide-rating{border-left:5px solid #858d92}.guide-rating strong{font-size:18px}.guide-rating-1{border-left-color:#26865b}.guide-rating-2{border-left-color:#286eb4}.guide-rating-3{border-left-color:#c48116}.guide-rating-4{border-left-color:#bd333d}
+.guide-actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.guide-actions a{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:8px;text-decoration:none;padding:8px 12px;font-size:14px;flex:1 1 120px}
+.guide-source-fold,.guide-legacy{border:1px solid var(--line);border-radius:9px;margin:10px 0;padding:10px}
+.guide-source-fold summary,.guide-legacy>summary,.guide-history summary{font-weight:650;font-size:13px;cursor:pointer;line-height:1.6;min-height:26px}
+.guide-sources{display:flex;flex-direction:column;gap:7px;margin:10px 0}.guide-sources a{font-size:13px;line-height:1.6;overflow-wrap:anywhere}
+.guide-timeline{padding:0 0 0 16px;list-style:none;border-left:2px solid var(--line);margin:10px 5px 18px}.guide-timeline li{position:relative;margin:0 0 12px;padding:0 0 0 4px}.guide-timeline li::before{content:'';position:absolute;left:-22px;top:6px;width:9px;height:9px;background:#39745c;border-radius:100%}.guide-timeline strong{font-size:14px}.guide-timeline p{font-size:14px;margin:2px 0}
+.guide-legacy[open]>summary{margin-bottom:12px}.guide-legacy .detail-section{min-width:0}.guide-legacy .detail-section[hidden]{display:none!important}
+@media(max-width:380px){.guide-nav{gap:3px}.guide-nav button{font-size:11px}.guide-panel p,.guide-field dd{font-size:14px}.guide-summary-grid{grid-template-columns:1fr}.guide-summary-cell{flex-direction:row;align-items:center;justify-content:space-between}}
+
+.source-observations{margin:1rem 0;padding:.8rem;border:1px solid #cdd7d0;border-radius:12px;overflow-wrap:anywhere;background:var(--card,#fff)}.source-observations summary{cursor:pointer;font-weight:650}.source-observations p{font-size:.86rem;margin:.45rem 0;line-height:1.6}.source-observation{display:grid;gap:.35rem;border-top:1px solid #dce3dd;padding:.7rem 0}.source-observation small{font-size:.78rem}.source-observation a{width:fit-content}
+
+.source-candidates{padding:12px;margin:12px 0;border:1px solid #d5dace;border-radius:12px;background:var(--paper,#f7f8f4);color:#26332c}.source-candidates h4{font-size:15px;margin:0 0 7px}.source-candidates p,.source-candidates small{font-size:12px;line-height:1.5}.source-candidates a{overflow-wrap:anywhere}.source-candidates .source-observation{padding:9px 0;border-top:1px solid #d5dace}
