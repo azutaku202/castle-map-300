@@ -1,77 +1,27 @@
 'use strict';
-/* OSM standard raster layer: visible viewport only. No offline tile packs or prefetch. */
+/* GSI standard/pale maps for Japan; OSM for Europe. Only visible tiles are fetched. */
 (()=>{
-const TILE_URL='https://tile.openstreetmap.org/{z}/{x}/{y}.png';
-const MAX_ZOOM=19, MIN_ZOOM=2, MAX_TILES=64;
-const NS='http://www.w3.org/2000/svg';
-const tileURL=t=>TILE_URL.replace('{z}',t.z).replace('{x}',t.x).replace('{y}',t.y);
-// World units are degrees of longitude and the Web Mercator ordinate in degrees.
-// This is exactly the projection used by the offline SVG and by every castle pin.
-function layout(view){
- const {width:w,height:h,scale:s,center:c}=view;
- if(!Number.isFinite(w)||!Number.isFinite(h)||!Number.isFinite(s)||w<=0||h<=0||s<=0||!c?.every(Number.isFinite))return [];
- let z=Math.max(MIN_ZOOM,Math.min(MAX_ZOOM,Math.round(Math.log2(s*360/256))));
- let out=[];
- for(;z>=MIN_ZOOM;z--){
-  const n=2**z,deg=360/n;
-  const left=c[0]-w/(2*s),right=c[0]+w/(2*s),top=c[1]+h/(2*s),bottom=c[1]-h/(2*s);
-  const minX=Math.floor((left+180)/deg),maxX=Math.ceil((right+180)/deg)-1;
-  const minY=Math.max(0,Math.floor((180-top)/deg)),maxY=Math.min(n-1,Math.ceil((180-bottom)/deg)-1);
-  if(maxY<minY||maxX<minX)return [];
-  if((maxX-minX+1)*(maxY-minY+1)>MAX_TILES)continue;
-  for(let iy=minY;iy<=maxY;iy++)for(let ix=minX;ix<=maxX;ix++){
-   const x=((ix%n)+n)%n,y=iy;
-   const px=w/2+(-180+ix*deg-c[0])*s,py=h/2-(180-y*deg-c[1])*s;
-   out.push({key:`${z}/${ix}/${y}`,z,x,y,px,py,size:deg*s});
-  }
-  return out;
- }
- return [];
-}
-let active=false,view=null,layer=null,bridge=null,timer=0,signature='',nodes=new Map(),message='';
-const $=id=>document.getElementById(id);
-function clearNode(entry){clearTimeout(entry.timeout);entry.node.removeEventListener('load',entry.loaded);entry.node.removeEventListener('error',entry.failed);entry.node.removeAttribute('href');entry.node.remove();}
+const GSI='https://cyberjapandata.gsi.go.jp/xyz/',OSM='https://tile.openstreetmap.org/',NS='http://www.w3.org/2000/svg',KEY='castle-map.basemap.v6.2',MAX=64;
+const VMAP='Shoreline data is derived from: United States. National Imagery and Mapping Agency. "Vector Map Level 0 (VMAP0)." Bethesda, MD: Denver, CO: The Agency; USGS Information Services, 1997.';
+const GEBCO='The bathymetric contours are derived from those contained within the GEBCO Digital Atlas, published by the BODC on behalf of IOC and IHO (2003) (https://www.gebco.net) 海上保安庁許可第292502号（水路業務法第25条に基づく類似刊行物）';
+const $=id=>document.getElementById(id),modes=['auto','pale','photo','slope','offline'];
+function provider(v,mode){if(mode==='offline')return null;const target=Math.max(2,Math.round(Math.log2(v.scale*360/256)));if(v.region==='eu')return {id:'osm',label:'OpenStreetMap',max:19};if(v.region!=='jp')return null;if(mode==='slope'&&target>=5)return {id:'slopemap',label:'地理院地図・傾斜量図',max:15};if(mode==='photo'&&target>=14)return {id:'seamlessphoto',label:'地理院地図・空中写真',max:18};return {id:mode==='pale'?'pale':'std',label:mode==='pale'?'地理院地図・淡色':'地理院地図・標準',max:18};}
+function layout(v,mode='auto'){const {width:w,height:h,scale:s,center:c}=v;if(![w,h,s,...(c||[])].every(Number.isFinite)||w<=0||h<=0||s<=0||c?.length!==2)return [];const p=provider(v,mode);if(!p)return [];for(let z=Math.min(p.max,Math.max(2,Math.round(Math.log2(s*360/256))));z>=2;z--){const n=2**z,d=360/n,x0=Math.floor((c[0]-w/(2*s)+180)/d),x1=Math.ceil((c[0]+w/(2*s)+180)/d)-1,y0=Math.max(0,Math.floor((180-c[1]-h/(2*s))/d)),y1=Math.min(n-1,Math.ceil((180-c[1]+h/(2*s))/d)-1);if(x1<x0||y1<y0)return [];if((x1-x0+1)*(y1-y0+1)>MAX)continue;const id=p.id==='seamlessphoto'&&z<14?'std':p.id;let result=[];for(let y=y0;y<=y1;y++)for(let i=x0;i<=x1;i++)result.push({id,z,x:((i%n)+n)%n,y,key:`${id}/${z}/${i}/${y}`,px:w/2+(-180+i*d-c[0])*s,py:h/2-(180-y*d-c[1])*s,size:d*s});return result;}return [];}
+function tileURL(t){return t.id==='osm'?`${OSM}${t.z}/${t.x}/${t.y}.png`:`${GSI}${t.id}/${t.z}/${t.x}/${t.y}.${t.id==='seamlessphoto'?'jpg':'png'}`;}
+let mode='auto';try{const s=localStorage.getItem(KEY);if(modes.includes(s))mode=s;}catch{}
+let view=null,layer=null,bridge=null,timer=0,signature='',nodes=new Map(),active=false,blocked=false,lastError=0;
+function allowed(){return mode!=='offline'&&navigator.onLine&&location.protocol==='https:';}
+function clearNode(e){clearTimeout(e.timeout);e.node.removeEventListener('load',e.load);e.node.removeEventListener('error',e.fail);e.node.removeAttribute('href');e.node.remove();}
 function clear(){clearTimeout(timer);timer=0;signature='';for(const e of nodes.values())clearNode(e);nodes.clear();}
-function reflect(){
- if(!layer)return;
- $('atlas').classList.toggle('online-map-active',active);
- $('online-map-credit').hidden=!active;
- $('map-mode').textContent=active?'簡易地図に戻す':'詳細地図（通信）';$('map-mode').setAttribute('aria-pressed',String(active));
- $('online-map-switch').textContent=active?'オフライン地図に戻す':'オンライン詳細地図を使う';
- $('online-map-status').textContent=message||(active?'オンライン地図：表示中の範囲のみ取得します。':'オフライン地図：外部地図への通信なし。');
-}
-function stop(reason='',notify=false){const was=active;active=false;clear();message=reason;reflect();if(notify&&was&&reason)bridge?.notify(reason);if(was)bridge?.redraw();}
-function toggle(){
- if(active){stop();return;}
- if(!navigator.onLine){message='通信できません。オフライン地図を使用します。';reflect();bridge?.notify(message);return;}
- if(location.protocol!=='https:'){message='詳細地図は公開HTTPS版で利用できます。';reflect();bridge?.notify(message);return;}
- active=true;message='詳細地図を取得しています。';reflect();bridge?.redraw();
-}
-function place(node,t){for(const [k,v] of Object.entries({x:t.px,y:t.py,width:t.size,height:t.size}))node.setAttribute(k,String(v));}
-function fetchVisible(){
- timer=0;if(!active||!view||document.hidden)return;
- if(!navigator.onLine){stop('通信が切れたため、オフライン地図に戻しました。',true);return;}
- const desired=layout(view);
- if(!desired.length){stop('詳細地図を取得できない表示範囲です。',true);return;}
- for(const t of desired){if(nodes.has(t.key))continue;
-  const node=document.createElementNS(NS,'image');node.setAttribute('preserveAspectRatio','none');node.setAttribute('pointer-events','none');place(node,t);
-  const entry={node,timeout:0,ready:false};
-  entry.loaded=()=>{if(!active||nodes.get(t.key)!==entry)return;clearTimeout(entry.timeout);entry.ready=true;if([...nodes.values()].every(e=>e.ready)){message='オンライン地図：表示中の範囲のみ取得します。';reflect();}};
-  entry.failed=()=>{if(active&&nodes.get(t.key)===entry)stop('詳細地図の取得に失敗したため、オフライン地図に戻しました。',true);};
-  nodes.set(t.key,entry);node.addEventListener('load',entry.loaded);node.addEventListener('error',entry.failed);entry.timeout=setTimeout(entry.failed,12000);
-  // Normal browser HTTP caching is intentional. Do not add cache-busting parameters.
-  layer.append(node);node.setAttribute('href',tileURL(t));
- }
-}
-function draw(v){view={...v,center:[...v.center]};if(!active)return;if(!navigator.onLine){stop('通信が切れたため、オフライン地図に戻しました。',true);return;}if(document.hidden)return;
- const desired=layout(view),keep=new Map(desired.map(t=>[t.key,t]));
- for(const [key,e] of nodes){const t=keep.get(key);if(!t){clearNode(e);nodes.delete(key);}else place(e.node,t);}
- const sig=desired.map(t=>t.key).join('|');
- if(sig!==signature||(!timer&&desired.some(t=>!nodes.has(t.key)))){signature=sig;clearTimeout(timer);timer=setTimeout(fetchVisible,200);}
-}
-function init(b){bridge=b;layer=$('online-tiles');$('map-mode').onclick=toggle;$('online-map-switch').onclick=toggle;
- window.addEventListener('offline',()=>stop('通信が切れたため、オフライン地図に戻しました。',true));
- document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(timer);timer=0;}else if(active){signature='';bridge.redraw();}});
- window.addEventListener('pagehide',()=>{active=false;clear();reflect();});reflect();}
-window.CASTLE_ONLINE={init,draw,isActive:()=>active,layout,tileURL};
+function credits(ts){const id=ts[0]?.id;let extra='';if(id&&id!=='osm'){if(ts.some(t=>t.z<=8)){extra=VMAP;if(id==='std'&&ts.some(t=>t.z>=5&&t.z<=8))extra+=' '+GEBCO;}if(id==='seamlessphoto')extra='一部にGRUS画像（© Axelspace）等を使用。撮影時期・収録範囲は出典参照。';}return {text:id==='osm'?'© OpenStreetMap contributors':id?'出典：国土地理院':'',url:id==='osm'?'https://www.openstreetmap.org/copyright':'https://maps.gsi.go.jp/development/ichiran.html',extra};}
+function reflect(){if(!layer)return;const list=[...nodes.values()],ready=list.filter(e=>e.state==='ready').length,failed=list.filter(e=>e.state==='failed').length,full=active&&list.length>0&&ready===list.length;const credit=credits(list.map(e=>e.tile));$('atlas').classList.toggle('online-map-active',full);$('online-map-credit').hidden=!active||!list.length;$('online-map-credit').href=credit.url;$('online-map-credit').textContent=credit.text;$('online-extra-credit').textContent=credit.extra;$('online-extra-credit').hidden=!active||!credit.extra;
+ const photoFallback=mode==='photo'&&view?.region==='jp'&&list[0]?.tile.id==='std';const label=provider(view||{region:'jp',scale:1},mode)?.label||'簡易地図';$('map-mode').textContent=mode==='offline'?'詳細地図にする':active?label+'（通信）':'簡易地図（通信待ち）';$('map-mode').setAttribute('aria-pressed',String(mode!=='offline'));$('online-map-switch').textContent=mode==='offline'?'詳細地図を使う':'通信しない簡易地図にする';$('online-map-style').value=mode;$('online-map-status').textContent=mode==='offline'?'簡易地図：地図・境界の外部通信を停止。':!allowed()?'通信不可：簡易地図。':blocked?'詳細地図を取得できません。簡易地図で表示しています。':full?(photoFallback?'空中写真は拡大時に表示します。現在は標準地図。':label+'：表示中の範囲のみ読み込み。'):failed?'未取得の範囲があります。簡易地図を併用しています。':'詳細地図を取得中。';}
+function setMode(v){if(!modes.includes(v))return;mode=v;try{localStorage.setItem(KEY,v)}catch{}blocked=false;lastError=0;active=allowed();clear();reflect();window.CASTLE_ACCURACY?.networkChanged?.();bridge?.redraw();}
+function stop(){active=false;clear();reflect();bridge?.redraw();}
+function place(n,t){for(const [k,v] of Object.entries({x:t.px,y:t.py,width:t.size,height:t.size}))n.setAttribute(k,String(v));}
+function settle(e,state){if(nodes.get(e.tile.key)!==e)return;clearTimeout(e.timeout);e.state=state;if(state==='failed'){e.node.removeAttribute('href');e.node.remove();}const all=[...nodes.values()];if(all.length&&all.every(n=>n.state==='failed')){blocked=true;lastError=Date.now();stop();return;}reflect();if(state==='ready'&&all.filter(n=>n.state==='ready').length===1)bridge?.redraw();}
+function fetchVisible(){timer=0;if(!active||!view||document.hidden||!allowed())return;for(const t of layout(view,mode)){if(nodes.has(t.key))continue;const n=document.createElementNS(NS,'image');n.setAttribute('preserveAspectRatio','none');n.setAttribute('pointer-events','none');place(n,t);const e={node:n,tile:t,state:'loading',timeout:0};e.load=()=>settle(e,'ready');e.fail=()=>settle(e,'failed');nodes.set(t.key,e);n.addEventListener('load',e.load);n.addEventListener('error',e.fail);e.timeout=setTimeout(e.fail,12000);layer.append(n);n.setAttribute('href',tileURL(t));}reflect();}
+function draw(v){const oldRegion=view?.region;view={...v,center:[...v.center]};if(oldRegion&&oldRegion!==v.region){clear();blocked=false;}if(!allowed()){if(active||nodes.size)stop();return;}if(blocked&&Date.now()-lastError<30000){reflect();return;}blocked=false;active=true;if(document.hidden){reflect();return;}const ts=layout(view,mode),keep=new Map(ts.map(t=>[t.key,t]));for(const [key,e] of nodes){const t=keep.get(key);if(!t){clearNode(e);nodes.delete(key);}else{e.tile=t;place(e.node,t);}}const sig=ts.map(t=>t.key).join('|');if(sig!==signature||(!timer&&ts.some(t=>!nodes.has(t.key)))){signature=sig;clearTimeout(timer);timer=setTimeout(fetchVisible,180);}reflect();}
+function init(b){bridge=b;layer=$('online-tiles');$('map-mode').onclick=()=>setMode(mode==='offline'?'auto':'offline');$('online-map-switch').onclick=()=>setMode(mode==='offline'?'auto':'offline');$('online-map-style').onchange=e=>setMode(e.target.value);$('online-map-retry').onclick=()=>setMode(mode==='offline'?'auto':mode);window.addEventListener('offline',()=>{stop();window.CASTLE_ACCURACY?.networkChanged?.();});window.addEventListener('online',()=>{blocked=false;clear();bridge.redraw();window.CASTLE_ACCURACY?.networkChanged?.()});document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(timer);timer=0;}else{signature='';bridge.redraw();}});window.addEventListener('pagehide',()=>{active=false;clear();reflect();});window.addEventListener('pageshow',()=>bridge.redraw());reflect();}
+window.CASTLE_ONLINE={init,draw,isActive:()=>active&&[...nodes.values()].some(e=>e.state==='ready'),networkAllowed:allowed,layout,tileURL,credits};
 })();

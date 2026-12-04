@@ -1,9 +1,9 @@
 "use strict";
-const VERSION='6.1.0';
+const VERSION='6.3.0';
 const SCOPE=new URL(self.registration.scope),PREFIX='shiro-archive:'+SCOPE.href+':',CACHE=PREFIX+'v'+VERSION;
 const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./daily.css","./daily-data.js","./daily.js","./premium.css","./premium-data.js","./premium.js","./online-map.js","./accuracy-data.js","./accuracy.js","./accuracy.css","./version.json"];
 const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js","daily.css","daily-data.js","daily.js","premium.css","premium-data.js","premium.js","online-map.js","accuracy-data.js","accuracy.js","accuracy.css"];
-const MANIFEST_SHA='a276de2e28170ddca0f678fdf9cb8b77d9aff491a08b40bfee42b994db27ebd4';
+const MANIFEST_SHA='4f490dcc2cbcc57450c2502f4137ead0204e53474d84d8339f83ba5a7d992318';
 const abs=f=>new URL(f,SCOPE).href;
 const allowed=new Set(FILES.map(abs));
 const manifestURL=abs('./version.json');
