@@ -1,9 +1,9 @@
 "use strict";
-const VERSION='5.9.0';
+const VERSION='6.1.0';
 const SCOPE=new URL(self.registration.scope),PREFIX='shiro-archive:'+SCOPE.href+':',CACHE=PREFIX+'v'+VERSION;
-const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./daily.css","./daily-data.js","./daily.js","./premium.css","./premium-data.js","./premium.js","./version.json"];
-const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js","daily.css","daily-data.js","daily.js","premium.css","premium-data.js","premium.js"];
-const MANIFEST_SHA='56cf104f68f9c7c5b79f1e2268400e41d02a4ac12356c95cf8eef9f2a034b403';
+const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./daily.css","./daily-data.js","./daily.js","./premium.css","./premium-data.js","./premium.js","./online-map.js","./accuracy-data.js","./accuracy.js","./accuracy.css","./version.json"];
+const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js","daily.css","daily-data.js","daily.js","premium.css","premium-data.js","premium.js","online-map.js","accuracy-data.js","accuracy.js","accuracy.css"];
+const MANIFEST_SHA='a276de2e28170ddca0f678fdf9cb8b77d9aff491a08b40bfee42b994db27ebd4';
 const abs=f=>new URL(f,SCOPE).href;
 const allowed=new Set(FILES.map(abs));
 const manifestURL=abs('./version.json');

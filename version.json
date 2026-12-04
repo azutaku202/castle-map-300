@@ -1,5 +1,5 @@
 {
-  "version": "5.9.0",
+  "version": "6.1.0",
   "files": [
     "./",
     "./index.html",
@@ -25,24 +25,28 @@
     "./premium.css",
     "./premium-data.js",
     "./premium.js",
+    "./online-map.js",
+    "./accuracy-data.js",
+    "./accuracy.js",
+    "./accuracy.css",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 30715,
-      "sha256": "6ff05ade266940b2877a2bf1434a8364b39b141fbd9c960f1bb19663b603e800"
+      "bytes": 34490,
+      "sha256": "9adcaae3d44d338aba5f4d1883f64a499cf4aa26f1cf4d59713af50814a7ffcf"
     },
     "style.css": {
       "bytes": 21765,
-      "sha256": "edc4d75fa47e5b8e259dc3384512340aee9ba21b7919814ed8555b4ce1e10ef4"
+      "sha256": "9cb8c9d2f918c831aa2a3746426ae1a1f5346bc7dfb9142f85ab2b005edac891"
     },
     "app.js": {
-      "bytes": 99757,
-      "sha256": "7a6d3a9084cc2eb79dda37c8829c1a227625683b5482fc886cb1b8150293a045"
+      "bytes": 102694,
+      "sha256": "2f0177f7f95b253451b02ad83c74951937c5815663c0d24d2c9b92642ef32eaa"
     },
     "data.js": {
-      "bytes": 171102,
-      "sha256": "dcf99f58bc51fc9092b967c248a3ef1872d56ed9191820eb64b04ce24b537516"
+      "bytes": 221390,
+      "sha256": "b5428d604b78d240b56a5ee1f0415a62745bbcd7bf745533cc3638cffb731797"
     },
     "coast.js": {
       "bytes": 1819071,
@@ -109,16 +113,32 @@
       "sha256": "749b2288d1718a8d41ae99d84f3032a2f10b2664e5f3373199e87320b0dd4e67"
     },
     "premium.css": {
-      "bytes": 2309,
-      "sha256": "307157a6c4479d406a762e775aca322a4d573e3fd24b50a86aacf634fcbb8a47"
+      "bytes": 6191,
+      "sha256": "ce0cb672b3bd73e1f88d46a1a94bb59f82d614f9ba54192065e6e5efac115191"
     },
     "premium-data.js": {
       "bytes": 7535,
       "sha256": "bf425c0125ef306de0a6c25696bd9cda51702074e11ea8c70441f4bac285de6a"
     },
     "premium.js": {
-      "bytes": 10445,
-      "sha256": "838207f17086c852c83d3ebf1c42fd7fb982acec0e68b443c88e52b3489cb63a"
+      "bytes": 11410,
+      "sha256": "1edfb7bf1b96a7d9e40726310f1f4ac65f675535abff1a12d66f23c20c683174"
+    },
+    "online-map.js": {
+      "bytes": 5649,
+      "sha256": "cf36a15a999f5a342a0208a22c9b25fc939c347dcc5a1940c8c17a2a8ddc7002"
+    },
+    "accuracy-data.js": {
+      "bytes": 209612,
+      "sha256": "4d4c8eb8a76af5ad2c3bbab1c55bae7c6bc660f5f47add2911f73fc07eb3ceaf"
+    },
+    "accuracy.js": {
+      "bytes": 11619,
+      "sha256": "6bc3870c3bbad275528c2981362471f7d42c89bae4d20eb14f423c66d676b1b3"
+    },
+    "accuracy.css": {
+      "bytes": 1479,
+      "sha256": "283cbb837620a6ca303d3ca42b65826044b17461f453024ea4f4350c4fe2d2f4"
     }
   }
 }

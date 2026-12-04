@@ -24,3 +24,39 @@
 
 :root.premium-custom-background{--text:var(--premium-ink);color:var(--text)}
 :root.premium-custom-background button,:root.premium-custom-background input,:root.premium-custom-background select,:root.premium-custom-background .file{background:var(--paper);color:var(--text)}
+
+/* v6.0: cohesive theme surfaces and map legibility. Explicit user-picked colors remain available. */
+:root{--surface:#fff;--map-outline:#96a59b;--on-accent:#fff;--extra-pin:#a96e31}
+:root.dark-theme{--surface:#263b30;--map-outline:#8fa39b;--on-accent:#fff}
+:root.premium-theme{--surface:var(--premium-surface);--muted:var(--premium-muted);--line:var(--premium-line);--map-outline:var(--premium-border);--on-accent:#fff;color-scheme:light}
+:root.premium-night{--on-accent:#22302a;color-scheme:dark}
+:root.premium-custom-background{--surface:var(--premium-surface);--muted:var(--premium-muted);--line:var(--premium-line)}
+:root.premium-custom-dark{color-scheme:dark;--accent:#bce2ca;--on-accent:#25352b}
+:root.premium-custom-background:not(.premium-custom-dark){color-scheme:light;--accent:#285c49;--on-accent:#fff}
+#maparea{background:var(--sea)}
+:root.premium-theme:not(.custom-map) #maparea{background:var(--premium-sea)!important}
+:root.premium-theme:not(.custom-map) #atlas{background:transparent!important}
+:root.premium-theme.custom-map #atlas{background:transparent!important}
+:root.custom-map #land path{fill:var(--custom-land)!important;stroke:var(--custom-border)!important}
+:root.custom-map #boundaries path{stroke:var(--custom-border)!important}
+#land path{stroke:var(--map-outline)}
+.pin .dot{stroke:#fff;stroke-width:1.7;paint-order:stroke fill}
+.pin.selected .dot,.pin:focus-visible .dot{stroke:#1f3e35;stroke-width:3;paint-order:normal}
+#atlas.online-map-active #boundaries{display:none}
+#online-tiles{pointer-events:none}
+#online-map-credit{font-size:10px;line-height:1.3;color:var(--text);text-decoration:underline;flex:1;white-space:normal;overflow-wrap:anywhere;pointer-events:auto}
+#map-footer{flex-wrap:wrap;gap:3px 8px}
+#map-footer .credit{font-size:9px;white-space:normal}
+#map-mode[aria-pressed=true]{background:var(--accent)!important;color:var(--on-accent)!important;border-color:var(--accent)!important}
+.online-map-settings{padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-bottom:12px}
+.online-map-settings p{margin:6px 0;line-height:1.45}
+.online-map-settings a{color:var(--accent)}
+:root:is(.premium-theme,.premium-custom-background) :is(.searchbar,.searchbar button,.filters button,.filters>span,#search-results,.result,#full-selection,.panel,.extra-entry,.stat-cell,.photo-card,.progress-card,.regions button[aria-pressed=true],dialog select,dialog textarea,dialog input,.detail-route a,.actions a,button,.file){background:var(--surface)!important;color:var(--text)!important;border-color:var(--line)!important}
+:root:is(.premium-theme,.premium-custom-background) .regions{background:var(--line)!important}
+:root:is(.premium-theme,.premium-custom-background) .regions button[aria-pressed=false]{background:transparent!important}
+:root:is(.premium-theme,.premium-custom-background) :is(header,#sheet,#map-footer,dialog,.dialog-title,body,#app){background:var(--paper)!important;color:var(--text)!important;border-color:var(--line)!important}
+:root:is(.premium-theme,.premium-custom-background) :is(.primary,#detail-open.primary,.calendar-hit,.museum-visit-button[aria-pressed=true],#map-mode[aria-pressed=true]){background:var(--accent)!important;color:var(--on-accent)!important;border-color:var(--accent)!important}
+:root:is(.premium-theme,.premium-custom-background) :is(.pref-visit-tile.pref-hit){background:var(--accent)!important;color:var(--on-accent)!important;border-color:var(--accent)!important}
+:root:is(.premium-theme,.premium-custom-background) .pref-visit-tile.pref-hit small{color:var(--on-accent)!important}
+:root:is(.premium-theme,.premium-custom-background) :is(.sources a,.extra-entry a,.detail-route a:not(.primary),.daily-link){color:var(--accent)!important}
+:root:is(.premium-theme,.premium-custom-background) :is(.detail-note,.kicker,.credit,.scale){color:var(--muted)!important}
