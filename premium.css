@@ -1,0 +1,26 @@
+/* Local preview: no external advertising, payment or network calls. */
+:root.premium-theme{--paper:var(--premium-paper);--text:var(--premium-ink);--accent:var(--premium-accent);--sea:var(--premium-sea);--land:var(--premium-land)}
+:root.premium-theme.custom-map #atlas{background:var(--premium-sea)!important}
+:root.premium-theme #atlas{background:var(--premium-sea)!important}
+:root.premium-theme #land path{fill:var(--premium-land)!important;stroke:var(--premium-border)!important}
+:root.premium-theme #boundaries path{stroke:var(--premium-border)!important}
+:root.premium-theme header,:root.premium-theme #sheet,:root.premium-theme #map-footer,:root.premium-theme dialog,:root.premium-theme .dialog-title{background:var(--paper)!important;color:var(--text)!important}
+:root.premium-theme button,:root.premium-theme input,:root.premium-theme select,:root.premium-theme .file{background:var(--paper)!important;color:var(--text)!important}
+:root.premium-custom-background{--paper:var(--premium-paper)}
+:root.premium-custom-background:not(.premium-theme) header,:root.premium-custom-background:not(.premium-theme) #sheet,:root.premium-custom-background:not(.premium-theme) #map-footer{background:var(--paper)}
+:root.premium-night{color-scheme:dark;--muted:#ccc2af;--line:#6c685d}
+.premium-preview-note{font-size:12px;color:var(--muted);line-height:1.6}
+.premium-settings-grid{display:grid;gap:8px;grid-template-columns:1fr 1fr}
+.premium-settings-grid label{min-width:0;margin:0!important}
+.premium-settings-grid select{width:100%;max-width:100%}
+.premium-icon-row{display:flex;align-items:center;gap:12px;margin:12px 0}
+#premium-icon-preview{width:58px;height:58px;flex:none;border-radius:12px}
+#premium-list-items{display:grid;gap:6px;margin-top:10px}
+.premium-list-item{text-align:left;width:100%;min-height:42px}
+.premium-pin{cursor:pointer}
+#pref-fill path{stroke:none!important;pointer-events:none;shape-rendering:geometricPrecision}
+#premium-extra-toggle{white-space:nowrap}
+#premium-castle-detail a{display:block;margin:10px 0}
+
+:root.premium-custom-background{--text:var(--premium-ink);color:var(--text)}
+:root.premium-custom-background button,:root.premium-custom-background input,:root.premium-custom-background select,:root.premium-custom-background .file{background:var(--paper);color:var(--text)}

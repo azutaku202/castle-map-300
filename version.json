@@ -1,5 +1,5 @@
 {
-  "version": "5.8.0",
+  "version": "5.9.0",
   "files": [
     "./",
     "./index.html",
@@ -22,20 +22,23 @@
     "./daily.css",
     "./daily-data.js",
     "./daily.js",
+    "./premium.css",
+    "./premium-data.js",
+    "./premium.js",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 27357,
-      "sha256": "7f8d470f2b05c3c3637313a5863b482aad7a834e909e58712ac121df7bb204f4"
+      "bytes": 30715,
+      "sha256": "6ff05ade266940b2877a2bf1434a8364b39b141fbd9c960f1bb19663b603e800"
     },
     "style.css": {
       "bytes": 21765,
       "sha256": "edc4d75fa47e5b8e259dc3384512340aee9ba21b7919814ed8555b4ce1e10ef4"
     },
     "app.js": {
-      "bytes": 98752,
-      "sha256": "1255b931f107624a1462ecdef128f445015da221dc26e04dbbd48fd5b4382065"
+      "bytes": 99757,
+      "sha256": "7a6d3a9084cc2eb79dda37c8829c1a227625683b5482fc886cb1b8150293a045"
     },
     "data.js": {
       "bytes": 171102,
@@ -78,8 +81,8 @@
       "sha256": "e8efe0be503f2bc60112cb2f9ceeda03313c996da227be90e4e8142b040c09cd"
     },
     "prefectures.js": {
-      "bytes": 44582,
-      "sha256": "d791a846b33bc590359b2778f65289a3d7a8cc48742cbb31bca8e2c5db81081c"
+      "bytes": 337728,
+      "sha256": "84ebe9abe9dca45bded7f00288e69ce77c71b47515e64002a71f4a47af3e136c"
     },
     "research.js": {
       "bytes": 124133,
@@ -104,6 +107,18 @@
     "daily.js": {
       "bytes": 13877,
       "sha256": "749b2288d1718a8d41ae99d84f3032a2f10b2664e5f3373199e87320b0dd4e67"
+    },
+    "premium.css": {
+      "bytes": 2309,
+      "sha256": "307157a6c4479d406a762e775aca322a4d573e3fd24b50a86aacf634fcbb8a47"
+    },
+    "premium-data.js": {
+      "bytes": 7535,
+      "sha256": "bf425c0125ef306de0a6c25696bd9cda51702074e11ea8c70441f4bac285de6a"
+    },
+    "premium.js": {
+      "bytes": 10445,
+      "sha256": "838207f17086c852c83d3ebf1c42fd7fb982acec0e68b443c88e52b3489cb63a"
     }
   }
 }

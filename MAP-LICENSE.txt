@@ -63,3 +63,10 @@ https://creativecommons.org/licenses/by/4.0/
 加工済み駅データ https://github.com/antfu/mlit-json から、既存城の概算座標との球面距離を求めて最寄り候補を抽出した。
 日本城郭協会の選定一覧： https://jokaku.jp/business/great-castles/ および https://jokaku.jp/business/great-castles-sequel/
 参考資料の識別子の照合： https://github.com/Flightmussy/castlemap-dataset （Wikidata由来の名称・位置との照合。公式案内ではない）。
+
+
+v5.9 prefecture fill repair: GSI-derived simplified administrative polygons repaired and reconciled with GSHHG land geometry. Existing polygons are disjointed, clipped to represented land, and coastal gaps within 0.04 degrees allocated only to an unambiguous nearby source polygon. This is a display-only approximation, not a new authoritative administrative survey. Unrepresented islands and ambiguous sections remain unassigned. Shared internal lines derived from the same original polygon topology.
+GSI source: https://github.com/dataofjapan/land
+Commercial-use notification and any other applicable GSI requirements must be confirmed before commercialization.
+
+Additional castles: 83 coordinate records from Flightmussy/castlemap-dataset (CC0), castles.csv blob c07d7da705419733f2cfcf8be1d5e9d7a6e13d3f; https://github.com/Flightmussy/castlemap-dataset. Japanese labels/prefectures manually assigned; positions are reference values, not verified entrances. Existing 300-castle names and proximity compared; no photos or Wikipedia text imported. Per-record Wikidata QID retained.
