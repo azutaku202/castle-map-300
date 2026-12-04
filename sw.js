@@ -1,10 +1,12 @@
 "use strict";
-const VERSION='6.3.0';
+const VERSION='6.4.0';
 const SCOPE=new URL(self.registration.scope),PREFIX='shiro-archive:'+SCOPE.href+':',CACHE=PREFIX+'v'+VERSION;
-const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./daily.css","./daily-data.js","./daily.js","./premium.css","./premium-data.js","./premium.js","./online-map.js","./accuracy-data.js","./accuracy.js","./accuracy.css","./version.json"];
-const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js","daily.css","daily-data.js","daily.js","premium.css","premium-data.js","premium.js","online-map.js","accuracy-data.js","accuracy.js","accuracy.css"];
-const MANIFEST_SHA='4f490dcc2cbcc57450c2502f4137ead0204e53474d84d8339f83ba5a7d992318';
+const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./daily.css","./daily-data.js","./daily.js","./premium.css","./premium-data.js","./premium.js","./online-map.js","./accuracy-data.js","./accuracy.js","./accuracy.css","./museum-data.js","./museums.js","./museums.css","./europe-map.js","./startup-update.js","./version.json"];
+const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js","daily.css","daily-data.js","daily.js","premium.css","premium-data.js","premium.js","online-map.js","accuracy-data.js","accuracy.js","accuracy.css","museum-data.js","museums.js","museums.css","europe-map.js","startup-update.js"];
+const MANIFEST_SHA='2227da0c2a2347e9cc96d18a6ea6b30381b35bd435fdded0644174fa49367891';
 const abs=f=>new URL(f,SCOPE).href;
+const UPDATE_POLICY=PREFIX+'update-policy-v1',POLICY_URL=abs('__castle_update_policy__'),APPROVAL_URL=abs('__castle_update_approval__');
+async function allowedInstall(){if(!self.registration.active||!await caches.has(UPDATE_POLICY))return true;const c=await caches.open(UPDATE_POLICY);if(!await c.match(POLICY_URL))return true;const r=await c.match(APPROVAL_URL);if(!r)return false;try{const a=await r.json();return a.version===VERSION&&Number.isFinite(a.until)&&a.until>Date.now()&&a.until<Date.now()+900000;}catch{return false;}}
 const allowed=new Set(FILES.map(abs));
 const manifestURL=abs('./version.json');
 async function sha(b){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')}
@@ -13,6 +15,7 @@ async function net(url){return fetch(new Request(url,{cache:'reload',credentials
 function validateManifest(j){if(!j||j.version!==VERSION||JSON.stringify(j.files)!==JSON.stringify(FILES)||!j.assets||Object.keys(j.assets).length!==ASSET_NAMES.length)throw Error('Release mismatch');for(const n of ASSET_NAMES){const m=j.assets[n];if(!m||!Number.isSafeInteger(m.bytes)||m.bytes<1||m.bytes>20000000||!(/^[a-f0-9]{64}$/.test(m.sha256)))throw Error('Invalid asset metadata');}return j}
 async function fromCache(c){const m=await verify(await c.match(manifestURL),MANIFEST_SHA),j=validateManifest(await m.clone().json());for(const n of ASSET_NAMES)await verify(await c.match(abs(n)),j.assets[n].sha256,j.assets[n].bytes);await verify(await c.match(abs('./')),j.assets['index.html'].sha256,j.assets['index.html'].bytes);return j}
 self.addEventListener('install',event=>event.waitUntil((async()=>{
+ if(!await allowedInstall())throw Error('Update not approved');
  const existed=await caches.has(CACHE),c=await caches.open(CACHE);
  // A retry can reuse a complete, verified cache. Do not erase any existing active cache.
  if(existed){try{await fromCache(c);await self.skipWaiting();return}catch{}}
@@ -25,6 +28,7 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  }catch(e){if(!existed)await caches.delete(CACHE);throw e;}
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
+ const policy=await caches.open(UPDATE_POLICY);await policy.put(POLICY_URL,new Response('manual-v1'));await policy.delete(APPROVAL_URL);
  await self.clients.claim();
  // Keep two previous releases for old open screens/recovery, never other apps' caches.
  const older=(await caches.keys()).filter(k=>k!==CACHE&&k.startsWith(PREFIX+'v')&&/^\d+\.\d+\.\d+$/.test(k.slice((PREFIX+'v').length))).sort((a,b)=>{const x=a.slice((PREFIX+'v').length).split('.').map(Number),y=b.slice((PREFIX+'v').length).split('.').map(Number);return y[0]-x[0]||y[1]-x[1]||y[2]-x[2]});

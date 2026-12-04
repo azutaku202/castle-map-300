@@ -1,5 +1,5 @@
 {
-  "version": "6.3.0",
+  "version": "6.4.0",
   "files": [
     "./",
     "./index.html",
@@ -29,20 +29,25 @@
     "./accuracy-data.js",
     "./accuracy.js",
     "./accuracy.css",
+    "./museum-data.js",
+    "./museums.js",
+    "./museums.css",
+    "./europe-map.js",
+    "./startup-update.js",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 35252,
-      "sha256": "e62a82f72720cbd748a71d50ac346b252b5861c2ba09a07a50b95a61f87b5a6e"
+      "bytes": 38167,
+      "sha256": "477efb95a5cb82d7e05ad1d6f8cbb4f4f1d53372797e9f3990fc2cd60e00d739"
     },
     "style.css": {
       "bytes": 21765,
       "sha256": "9cb8c9d2f918c831aa2a3746426ae1a1f5346bc7dfb9142f85ab2b005edac891"
     },
     "app.js": {
-      "bytes": 103775,
-      "sha256": "a2082d86ab49b4e84d5c6f1c05433ee4458a13cda8aba383bd0145a3b9cb3179"
+      "bytes": 105606,
+      "sha256": "2d387568f76f546a20171f9272209bc7564c0e95913bc47d69786c84ce6550af"
     },
     "data.js": {
       "bytes": 221390,
@@ -77,8 +82,8 @@
       "sha256": "6927dde6d6797518cc6806eccb42aebff1a0dbb682fa6fad699ac460228ba083"
     },
     "update.js": {
-      "bytes": 3887,
-      "sha256": "f7ac602171d5d7a44cf8afaa519835ce462de01e5e47b51ee4d694295db7c792"
+      "bytes": 4245,
+      "sha256": "6cc0eb42258157e805b5b2aa9436b9527d2e25bca049f1971a5a579037ebd6aa"
     },
     "update.css": {
       "bytes": 1130,
@@ -121,12 +126,12 @@
       "sha256": "bf425c0125ef306de0a6c25696bd9cda51702074e11ea8c70441f4bac285de6a"
     },
     "premium.js": {
-      "bytes": 11410,
-      "sha256": "1edfb7bf1b96a7d9e40726310f1f4ac65f675535abff1a12d66f23c20c683174"
+      "bytes": 11468,
+      "sha256": "6af9f989d7e0d33a7a1a4bd1b8cff8d5c623bc650cb34082f2b42eed53d6b2f8"
     },
     "online-map.js": {
-      "bytes": 8012,
-      "sha256": "d8e7254fbb01ece1ce6939bf895863374d8fe6cdb84a733cb6803d21c6041a3b"
+      "bytes": 10002,
+      "sha256": "e7dfda3808f5e4711203c55ba30c98e436bcf4e9abc1a6e33a1fc5dfb6c4b099"
     },
     "accuracy-data.js": {
       "bytes": 257271,
@@ -139,6 +144,26 @@
     "accuracy.css": {
       "bytes": 2191,
       "sha256": "8370f04ff053862bffc3d5e310e2719c01ec5a59124a5e995c8eb592bbe890a6"
+    },
+    "museum-data.js": {
+      "bytes": 60538,
+      "sha256": "d18bede37452643622fbdb3f606fe396820c1a7afc042ea557908406e49ff944"
+    },
+    "museums.js": {
+      "bytes": 7930,
+      "sha256": "c0dc8c5d831bbad042b50b042628a3db1fa704a2150716f309f75bbaba9bddc1"
+    },
+    "museums.css": {
+      "bytes": 4006,
+      "sha256": "b6baac675943247d5ee98978e36e5b0c702a5d1eb5c44474b2401d70fe1638cd"
+    },
+    "europe-map.js": {
+      "bytes": 4040,
+      "sha256": "20b48e8bbbc1d11848832d7bb5b9324fd59f6b962c762602a1787b8a7402094f"
+    },
+    "startup-update.js": {
+      "bytes": 1891,
+      "sha256": "0f32a1d0dd8cc426c9c857e2cb4a58f599d78eb40068d4ed636964d300f3c694"
     }
   }
 }

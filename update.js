@@ -1,7 +1,7 @@
 "use strict";
 (()=>{
  const $=id=>document.getElementById(id),button=$('update-check'),status=$('update-status'),bar=$('update-progress');
- const base=new URL('./',location.href),prefix='shiro-archive:'+base.href+':v',delay=ms=>new Promise(r=>setTimeout(r,ms));
+ const base=new URL('./',location.href),prefix='shiro-archive:'+base.href+':v',policyName='shiro-archive:'+base.href+':update-policy-v1',delay=ms=>new Promise(r=>setTimeout(r,ms));
  const say=s=>status.textContent=s;
  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
  $('display-mode').textContent=standalone?'ホーム画面版':'ブラウザ版';
@@ -16,6 +16,7 @@
   say('最新の公開バージョンを確認中…');const url=new URL('version.json',base);url.searchParams.set('t',String(Date.now()));
   const r=await fetch(url,{cache:'no-store',credentials:'same-origin',redirect:'error'});if(!r.ok)throw Error('公開版を取得できません（'+r.status+'）。');
   const j=parseRelease(await r.json());$('latest-version').textContent='公開版：v'+j.version;bar.max=j.files.length;
+  const policy=await caches.open(policyName);await policy.put(new URL('__castle_update_approval__',base).href,new Response(JSON.stringify({version:j.version,until:Date.now()+600000})));
   const reg=await navigator.serviceWorker.register(new URL('sw.js',base),{scope:base.href,updateViaCache:'none'});
   const begin=Date.now();reg.update().catch(e=>{failure=e});
   while(Date.now()-begin<120000){const active=await current(),n=await countFiles(j);bar.value=n;say('v'+j.version+' を保存・検証中：'+n+' / '+j.files.length+' ファイル');
@@ -23,6 +24,6 @@
    if(failure&&!reg.installing&&!reg.waiting)throw Error('新版の取得に失敗しました。公開設定・通信状態を確認してください。');
    await delay(700);
   }throw Error('更新完了を確認できませんでした。再試行してください。');
- }catch(e){say('更新確認：'+(e.message||String(e))+' 保存済みの訪問記録は削除していません。');}finally{button.disabled=false;}}
+ }catch(e){say('更新確認：'+(e.message||String(e))+' 保存済みの訪問記録は削除していません。');}finally{try{const c=await caches.open(policyName);await c.delete(new URL('__castle_update_approval__',base).href);}catch{}button.disabled=false;}}
  button.addEventListener('click',check);current();if(new URLSearchParams(location.search).get('start')==='1')check();
 })();
