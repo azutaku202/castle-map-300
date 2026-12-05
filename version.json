@@ -1,5 +1,5 @@
 {
-  "version": "9.6.0",
+  "version": "9.7.0",
   "files": [
     "./",
     "./index.html",
@@ -43,20 +43,21 @@
     "./source-refresh.js",
     "./castle-game.js",
     "./castle-game.css",
+    "./offline-detail.js",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 51838,
-      "sha256": "d69ce1c67d238aedb76052518479c33ec54ec2cc1ec286df6d51b2b347c90bf6"
+      "bytes": 51894,
+      "sha256": "3c8f3c4677ccbb8b477d62154666d2f445f853cfe5e313c73fbd521a5d765938"
     },
     "style.css": {
-      "bytes": 40463,
-      "sha256": "d7533bb9ba7618b03e3ab216aa10dc635b88b0eb622892b8321207e7c4fd2dcc"
+      "bytes": 42257,
+      "sha256": "2844d3fa5f6e6f1a3524ede938565c52a8a4efcc250631b8ccd00a9f948e9679"
     },
     "app.js": {
-      "bytes": 129389,
-      "sha256": "2da72484269db46850b6d9d77131a27930f80b331fad83e0e0d2253708fe51f4"
+      "bytes": 129848,
+      "sha256": "aa35e6392a155f338cea2e875571f6efd45182b7d43a8c1247f5b1d44a985d7b"
     },
     "data.js": {
       "bytes": 221390,
@@ -139,8 +140,8 @@
       "sha256": "13d25a7db0389686d3e243f901e796af30d27ed9824303536ef26807a7a34847"
     },
     "online-map.js": {
-      "bytes": 10002,
-      "sha256": "e7dfda3808f5e4711203c55ba30c98e436bcf4e9abc1a6e33a1fc5dfb6c4b099"
+      "bytes": 10074,
+      "sha256": "238a33441e0edac2374aac6468d5590a86efff5f20b2259bcaba8285006f6f38"
     },
     "accuracy-data.js": {
       "bytes": 669247,
@@ -179,8 +180,8 @@
       "sha256": "62ad1535d281be4575e97589d70ece9785da3f2484cccfdbe467c48674f3ee6c"
     },
     "guide.js": {
-      "bytes": 65618,
-      "sha256": "31fe5c5ea07d44f88e6b87afc92dc12f4e9c8a0a8cbb4dc83a9f6b849968aaa0"
+      "bytes": 66070,
+      "sha256": "5c67c88b37f03aaf36084187141fcc7052debc7d0ae1c4ccdfd2b405f3ae2096"
     },
     "guide.css": {
       "bytes": 31115,
@@ -209,6 +210,10 @@
     "castle-game.css": {
       "bytes": 7834,
       "sha256": "fc215b1e7a5cf7e430d3636d8910953341b58a1fc9716a295b8e3b26fdb9838b"
+    },
+    "offline-detail.js": {
+      "bytes": 17237,
+      "sha256": "7ab541629b11c5e1c29951a3645e2e61d3d023917efa641c1943c3135b820522"
     }
   }
 }
