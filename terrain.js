@@ -6,8 +6,16 @@
  * Source elevations are sampled, not surveyed by this app. Derived color/shading/contours
  * are for interpreting terrain, not navigation, construction or hazard decisions. */
 (()=>{
-const NS='http://www.w3.org/2000/svg',N=256,NA=-2147483648,MAX=96,PER_SAVE=16,ROOT='https://cyberjapandata.gsi.go.jp/xyz/';
-const SRC={dem5a_png:'DEM5A',dem5b_png:'DEM5B',dem5c_png:'DEM5C',dem_png:'DEM10B',demgm_png:'DEMGM'};
+const NS='http://www.w3.org/2000/svg',N=256,NA=-2147483648,MAX=128,PER_SAVE=16,ROOT='https://cyberjapandata.gsi.go.jp/xyz/';
+const SRC={dem1a_png:'DEM1A',dem5a_png:'DEM5A',dem5b_png:'DEM5B',dem5c_png:'DEM5C',dem_png:'DEM10B',demgm_png:'DEMGM'};
+const SOURCE_KEYS=Object.keys(SRC),SOURCE_RES=[1,5,5,5,10,500];
+const SLOPE_COLORS=['#d8edc5','#a9d195','#f6df8d','#e6aa73','#bb726b','#805c88'];
+const SLOPE_LIMITS=[5,15,25,35,45,Infinity];
+const SLOPE_RGB=SLOPE_COLORS.map(c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)));
+const modelCode=(t,i)=>t.codes?t.codes[i]:SOURCE_KEYS.indexOf(t.source)+1;
+const modelName=(t,i)=>SRC[SOURCE_KEYS[modelCode(t,i)-1]]||'不明';
+const modelMesh=(t,i)=>SOURCE_RES[modelCode(t,i)-1]||null;
+function slopeColor(deg){return SLOPE_RGB[SLOPE_LIMITS.findIndex(n=>deg<n)];}
 const PALETTE=[[50, '#cbe4ae'],[200,'#a4cb83'],[500,'#d5d59a'],[1000,'#e2bc83'],[2000,'#b38c68'],[Infinity,'#e9dfd1']];
 const rgb=PALETTE.map(([h,c])=>[h,[1,3,5].map(i=>parseInt(c.slice(i,i+2),16))]);
 const $=id=>document.getElementById(id);
@@ -26,7 +34,7 @@ function viewRect(v){return [v.center[0]-v.width/(2*v.scale),v.center[1]-v.heigh
 function intersects(a,b){return a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];}
 function layout(v){
  if(!v||!['jp','eu'].includes(v.region)||!Number.isFinite(v.scale)||v.scale<=0||!v.center?.every(Number.isFinite)||v.width<=0||v.height<=0)return [];
- const b=viewRect(v),max=v.region==='jp'?14:8;
+ const b=viewRect(v),max=v.region==='jp'?17:8;
  const w=clamp(b[0],-180,180),s=clamp(b[1],-180,180),e=clamp(b[2],-180,180),n=clamp(b[3],-180,180);
  if(w>=e||s>=n)return [];
  for(let z=clamp(Math.round(Math.log2(v.scale*360/N)),1,max);z>=1;z--){
@@ -35,11 +43,18 @@ function layout(v){
   const out=[];for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++)out.push({region:v.region,z,x,y});return out;
  }return [];
 }
-function castleTiles(region,lon,latitude){
+function castleTiles(region,lon,latitude,detail=15){
  if(!['jp','eu'].includes(region)||![lon,latitude].every(Number.isFinite)||Math.abs(lon)>=180||Math.abs(latitude)>=85)return [];
- const z=region==='jp'?15:8,t=pointTile(region,z,lon,merc(latitude)),m=2**z-1,out=[];
+ const z=region==='jp'?(detail===17?17:15):8,t=pointTile(region,z,lon,merc(latitude)),m=2**z-1,out=[];
  for(let y=Math.max(0,t.y-1);y<=Math.min(m,t.y+1);y++)for(let x=Math.max(0,t.x-1);x<=Math.min(m,t.x+1);x++)out.push({region,z,x,y});
  return out;
+}
+function overviewTiles(region){
+ const b=region==='jp'?[122,24,146.4,46]:[-11,35,51,61],v={region,center:[(b[0]+b[2])/2,(merc(b[1])+merc(b[3]))/2],width:640,height:640,scale:640/Math.max(b[2]-b[0],merc(b[3])-merc(b[1]))};
+ return layout(v);
+}
+function parentTile(t){
+ if(t.region!=='jp'||t.z<=14)return null;const z=t.z>15?15:14,d=2**(t.z-z);return {region:t.region,z,x:Math.floor(t.x/d),y:Math.floor(t.y/d)};
 }
 function decodeRGB(r,g,b,a=255){
  if(a!==255)return NA;const x=r*65536+g*256+b;
@@ -105,24 +120,59 @@ async function parsePNG(buf){
   return rgbToElev(ctx.getImageData(0,0,N,N).data,4);
  }finally{URL.revokeObjectURL(url);}
 }
-const sources=t=>t.region==='eu'?['demgm_png']:t.z===15?['dem5a_png','dem5b_png','dem5c_png']:['dem_png'];
+const sources=t=>{
+ if(t.region==='eu')return ['demgm_png'];
+ if(t.z>15)return ['dem1a_png'];
+ if(t.z===15)return ['dem1a_png','dem5a_png','dem5b_png','dem5c_png'];
+ if(t.z>=12)return ['dem1a_png','dem5a_png','dem5b_png','dem5c_png','dem_png'];
+ return t.z<=8?['dem_png','demgm_png']:['dem_png'];
+};
+function fillMissing(cm,codes,incoming,code){
+ let filled=0;
+ for(let i=0;i<cm.length;i++)if(cm[i]===NA&&incoming[i]!==NA){cm[i]=incoming[i];codes[i]=code;filled++;}
+ return filled;
+}
 async function retrieve(t,signal){
- for(const source of sources(t)){
+ const cm=new Int32Array(N*N).fill(NA),codes=new Uint8Array(N*N);let valid=0,source=null;
+ for(const name of sources(t)){
   if(signal.aborted)throw Error('中止');
-  const url=ROOT+source+'/'+t.z+'/'+t.x+'/'+t.y+'.png',r=await fetch(url,{credentials:'omit',signal,cache:'default'});
+  const url=ROOT+name+'/'+t.z+'/'+t.x+'/'+t.y+'.png',r=await fetch(url,{credentials:'omit',signal,cache:'default'});
   if(r.status===404||r.status===410)continue;
   if(!r.ok)throw Error('国土地理院から取得できません（HTTP '+r.status+'）');
   if(Number(r.headers.get('content-length'))>1024*1024)throw Error('標高タイルが大きすぎます');
   const b=await r.arrayBuffer();if(b.byteLength>1024*1024)throw Error('標高タイルが大きすぎます');
-  const h=await parsePNG(b);if(h.valid)return {...t,...h,id:key(t),source,savedAt:Date.now()};
- }return null;
+  const h=await parsePNG(b),n=fillMissing(cm,codes,h.cm,SOURCE_KEYS.indexOf(name)+1);if(n){source=source||name;valid+=n;}
+  if(valid===N*N)break;
+ }
+ if(!valid)return null;
+ let min=Infinity,max=-Infinity;for(const h of cm)if(h!==NA){min=Math.min(min,h);max=Math.max(max,h);}
+ return {...t,id:key(t),cm,codes,valid,min,max,source,savedAt:Date.now()};
 }
 function validTile(t){
- return t&&['jp','eu'].includes(t.region)&&Number.isInteger(t.z)&&t.z>=1&&t.z<=(t.region==='jp'?15:8)&&[t.x,t.y].every(x=>Number.isInteger(x)&&x>=0&&x<2**t.z)&&t.id===key(t)&&sources(t).includes(t.source)&&t.cm instanceof Int32Array&&t.cm.length===N*N&&Number.isInteger(t.valid)&&t.valid>0&&t.valid<=N*N;
+ if(!(t&&['jp','eu'].includes(t.region)&&Number.isInteger(t.z)&&t.z>=1&&t.z<=(t.region==='jp'?17:8)&&[t.x,t.y].every(x=>Number.isInteger(x)&&x>=0&&x<2**t.z)&&t.id===key(t)&&sources(t).includes(t.source)&&t.cm instanceof Int32Array&&t.cm.length===N*N&&Number.isInteger(t.valid)&&t.valid>0&&t.valid<=N*N))return false;
+ if(t.codes!=null){
+  if(!(t.codes instanceof Uint8Array)||t.codes.length!==N*N)return false;
+  const allowed=sources(t).map(s=>SOURCE_KEYS.indexOf(s)+1);let n=0;
+  for(let i=0;i<t.cm.length;i++){if(t.cm[i]===NA){if(t.codes[i])return false;}else{if(!allowed.includes(t.codes[i]))return false;n++;}}
+  if(n!==t.valid)return false;
+ }
+ return true;
+}
+function mergePrevious(next,prev){
+ if(!prev)return next;if(!next)return prev;
+ const cm=next.cm,codes=next.codes;
+ for(let i=0;i<cm.length;i++){
+  const oldCode=modelCode(prev,i);
+  // Never erase a known height or replace higher-priority coverage with a lower source.
+  if(prev.cm[i]!==NA&&(cm[i]===NA||oldCode<codes[i])){cm[i]=prev.cm[i];codes[i]=oldCode;}
+ }
+ let valid=0,min=Infinity,max=-Infinity,sourceCode=Infinity;
+ for(let i=0;i<cm.length;i++)if(cm[i]!==NA){valid++;min=Math.min(min,cm[i]);max=Math.max(max,cm[i]);sourceCode=Math.min(sourceCode,codes[i]);}
+ return {...next,valid,min,max,source:SOURCE_KEYS[sourceCode-1]};
 }
 const dbName=()=> 'castle-terrain-v1:'+new URL('./',location.href).pathname;
-let dbPromise=null,tiles=new Map(),ready=false,enabled=false,contour=true,layer=null,panel=null,view=null,hooks=null,abort=null,revision=0,signature='',nodes=new Map(),images=new Map(),lastRequest=0;
-try{enabled=localStorage.getItem('castle.terrain.enabled')==='1';contour=localStorage.getItem('castle.terrain.contour')!=='0';}catch{}
+let dbPromise=null,tiles=new Map(),ready=false,enabled=true,contour=true,mode='elevation',layer=null,mask=null,panel=null,view=null,hooks=null,abort=null,revision=0,signature='',nodes=new Map(),images=new Map(),lastRequest=0;
+try{enabled=localStorage.getItem('castle.terrain.enabled')!=='0';contour=localStorage.getItem('castle.terrain.contour')!=='0';const m=localStorage.getItem('castle.terrain.mode');if(['elevation','shade','slope'].includes(m))mode=m;}catch{}
 function openDB(){
  if(dbPromise)return dbPromise;
  dbPromise=new Promise((resolve,reject)=>{
@@ -136,71 +186,78 @@ async function tx(mode,fn){
 }
 const say=s=>{const n=$('terrain-status');if(n&&n.textContent!==s)n.textContent=s};
 function controls(){
- if(!panel)return;const selected=hooks?.selected?.(),option=$('terrain-castle-option');
- const has=!!(selected&&view&&Number.isFinite(selected.lon)&&Number.isFinite(selected.lat)&&(selected.group===3?'eu':'jp')===view.region);
- option.disabled=!has;option.textContent=has?'城の周辺：'+selected.name:'選択中の城（未選択）';
+ if(!panel)return;const c=hooks?.selected?.(),has=!!(c&&view&&Number.isFinite(c.lon)&&Number.isFinite(c.lat)&&(c.group===3?'eu':'jp')===view.region);
+ $('terrain-castle-option').disabled=!has;$('terrain-castle-option').textContent=has?'城の周辺（5m級優先）：'+c.name:'城の周辺（未選択）';
+ $('terrain-castle-high').disabled=!has||view?.region!=='jp';
+ if($('terrain-target').selectedOptions[0]?.disabled)$('terrain-target').value='view';
  const req=targetTiles();
  $('terrain-save').disabled=!ready||!!abort||!navigator.onLine||!req.length;
  $('terrain-cancel').hidden=!abort;$('terrain-clear').disabled=!!abort||!tiles.size;
- $('terrain-count').textContent=tiles.size+' / '+MAX+' 枚保存済み（標高配列 約 '+(tiles.size/4).toFixed(1)+' MB）';
+ $('terrain-count').textContent=tiles.size+' / '+MAX+' 枚保存済み（標高配列・出典情報 約 '+(Array.from(tiles.values()).reduce((s,t)=>s+t.cm.byteLength+(t.codes?.byteLength||0),0)/1048576).toFixed(1)+' MB）／今回の基本取得 '+req.length+' 枚';
 }
 function targetTiles(){
  if(!view)return [];
- if($('terrain-target')?.value==='castle'){
-  const c=hooks?.selected?.();return c&&(c.group===3?'eu':'jp')===view.region?castleTiles(view.region,c.lon,c.lat):[];
+ const target=$('terrain-target')?.value;
+ if(target==='overview')return overviewTiles(view.region);
+ if(target==='castle'||target==='castle1'){
+  const c=hooks?.selected?.();return c&&(c.group===3?'eu':'jp')===view.region?castleTiles(view.region,c.lon,c.lat,target==='castle1'?17:15):[];
  }
  return layout(view);
 }
 function setEnabled(v){enabled=!!v;try{localStorage.setItem('castle.terrain.enabled',enabled?'1':'0')}catch{}signature='';hooks?.redraw();}
 async function load(){
- try{const a=await tx('readonly',s=>s.getAll());tiles=new Map(a.filter(validTile).slice(0,MAX).map(t=>[t.id,t]));ready=true;revision++;controls();say(tiles.size?'保存済み地形を利用できます。':'まだ地形データがありません。通信可能な場所で保存してください。');hooks?.redraw();}
+ try{const a=await tx('readonly',s=>s.getAll());tiles=new Map(a.filter(validTile).slice(0,MAX).map(t=>[t.id,t]));ready=true;revision++;controls();say(tiles.size?'保存済みの数値標高地形を利用できます。':'概観画像は同梱済みです。標高・等高線の詳細は通信できる場所で保存してください。');hooks?.redraw();}
  catch{ready=false;controls();say('地形の端末保存領域を開けません。通常の地図は利用できます。');}
 }
 async function save(){
  if(!ready||abort||!navigator.onLine)return;
  if(Date.now()-lastRequest<30000)return say('連続取得を避けるため、前回の要求から30秒以上空けてください。');
  const req=targetTiles();if(!req.length)return say('保存する範囲を選択してください。');
- const missing=req.filter(t=>!tiles.has(key(t)));
- if(!missing.length){setEnabled(true);return say('この縮尺の標高タイルは保存済みです。');}
+ const refresh=$('terrain-refresh').checked,missing=req.filter(t=>!tiles.has(key(t)));
  if(tiles.size+missing.length>MAX)return say('保存上限です。地形保存を整理してください。');
  const conn=navigator.connection||navigator.webkitConnection||navigator.mozConnection;
  if(conn?.type==='cellular')return say('Wi-Fiに接続して保存してください。');
- if(!confirm('国土地理院からこの範囲の標高データ（最大'+req.length+'枚、5mデータ欠測時は10mデータも）を取得し、端末内に保存します。Wi-Fi接続を確認しましたか？'))return;
+ if(!confirm('国土地理院からこの範囲の標高データ（基本'+req.length+'枚、欠測の場合は下位縮尺も）を取得し、端末内に保存します。Wi-Fi接続を確認しましたか？'))return;
  const ac=new AbortController();abort=ac;lastRequest=Date.now();const timer=setTimeout(()=>ac.abort(),120000),attempted=new Set();let saved=0,unavailable=0,limited=false;
  controls();
  async function obtain(t){
-  const id=key(t);if(tiles.has(id))return tiles.get(id);if(attempted.has(id))return null;attempted.add(id);
-  if(tiles.size>=MAX){limited=true;return null;}
-  const a=await retrieve(t,ac.signal);if(!a)return null;
+  const id=key(t),prev=tiles.get(id);if(prev&&!refresh)return prev;if(attempted.has(id))return tiles.get(id)||null;attempted.add(id);
+  if(!prev&&tiles.size>=MAX){limited=true;return null;}
+  const next=await retrieve(t,ac.signal);if(!next)return prev||null;const a=mergePrevious(next,prev);
   if(ac.signal.aborted)throw Error('中止');
-  await tx('readwrite',s=>s.put(a));tiles.set(id,a);saved++;revision++;hooks?.redraw();return a;
+  await tx('readwrite',s=>s.put(a));tiles.set(id,a);saved++;revision++;images.clear();hooks?.redraw();return a;
  }
  try{
   for(let i=0;i<req.length;i++){
    if(ac.signal.aborted)throw Error('中止');
    const t=req[i];say('標高データ取得中 '+(i+1)+' / '+req.length+'（新規 '+saved+' 枚）');
    const a=await obtain(t);
-   // At z15 never call the coarser source with an unsupported z. Retain its native parent tile.
-   if(t.region==='jp'&&t.z===15&&(!a||a.valid<N*N)){
-    const p={region:'jp',z:14,x:Math.floor(t.x/2),y:Math.floor(t.y/2)},b=await obtain(p);if(!a&&!b)unavailable++;
-   }else if(!a)unavailable++;
+   let fallback=a,p=t;
+   while((!fallback||fallback.valid<N*N)&&(p=parentTile(p))){const b=await obtain(p);if(b)fallback=b;}
+   if(!fallback)unavailable++;
    await new Promise(r=>setTimeout(r,80));
   }
   setEnabled(true);
-  say('保存完了：新規 '+saved+' 枚。'+(unavailable?' '+unavailable+' 枚分は標高取得不可。':'')+(limited?' 保存上限に達しました。':'')+' 欠測値は表示しません。');
+  say('保存完了：新規・更新 '+saved+' 枚。'+(unavailable?' '+unavailable+' 枚分は標高取得不可。':'')+(limited?' 保存上限に達しました。':'')+' 欠測値は表示しません。');
  }catch(e){if(saved)setEnabled(true);say((ac.signal.aborted?'取得を中止しました。':(e.message||'取得に失敗しました。'))+' 保存済み '+saved+' 枚は維持しました。');}
  finally{clearTimeout(timer);abort=null;controls();hooks?.redraw();}
 }
 function color(h){return rgb.find(p=>h<p[0])[1];}
 function spacing(t,y){return 40075016.68557849/(N*2**t.z)*Math.cos(lat(180-(t.y+(y+.5)/N)*span(t.z))*Math.PI/180);}
-function gradient(t,x,y){
- if(x<1||x>=N-1||y<1||y>=N-1)return null;
- const i=y*N+x,a=t.cm[i-1],b=t.cm[i+1],c=t.cm[i-N],d=t.cm[i+N];
- if([a,b,c,d,t.cm[i]].includes(NA))return null;
- const m=spacing(t,y);if(!(m>0))return null;
- return [(b-a)/200/m,(c-d)/200/m];
+function cell(t,x,y){
+ const dx=Math.floor(x/N),dy=Math.floor(y/N);
+ const a=dx||dy?tiles.get(key({region:t.region,z:t.z,x:t.x+dx,y:t.y+dy})):t;
+ if(!a)return null;const i=((y%N+N)%N)*N+(x%N+N)%N,h=a.cm[i];return h===NA?null:{h,code:modelCode(a,i)};
 }
-function contourStep(t){return t.region==='eu'||t.z<12?0:t.z>=15?10:t.z===14?20:50;}
+function gradient(t,x,y){
+ const p=[cell(t,x,y),cell(t,x-1,y),cell(t,x+1,y),cell(t,x,y-1),cell(t,x,y+1)];
+ if(p.some(v=>!v)||p.some(v=>v.code!==p[0].code))return null;
+ const m=spacing(t,y);if(!(m>0))return null;
+ return [(p[2].h-p[1].h)/200/m,(p[3].h-p[4].h)/200/m];
+}
+function contourStep(t){return t.region==='eu'||t.z<12?0:t.z>=16?5:t.z===15?10:t.z===14?20:50;}
+function visibleStep(t,v){const native=contourStep(t),px=span(t.z)*v.scale/N;return !contour||mode==='slope'||!native||px<.3?0:native*(px<.8?5:px<1.5?2:1);}
+
 function segments(v,level){
  // Corner order NW, NE, SE, SW. Intersections use linear interpolation; no data => no line.
  if(v.some(x=>!Number.isFinite(x)||x===NA))return [];
@@ -211,96 +268,157 @@ function segments(v,level){
  const center=v.reduce((s,x)=>s+x,0)/4;
  return (center>=level)===(v[0]>=level)?[[cross[0][1],cross[1][1]],[cross[2][1],cross[3][1]]]:[[cross[0][1],cross[3][1]],[cross[1][1],cross[2][1]]];
 }
-function terrainImage(t,lines){
- const k=t.id+'|'+lines;
+function terrainImage(t,step,style){
+ const k=t.id+'|'+step+'|'+style;
  if(images.has(k)){const v=images.get(k);images.delete(k);images.set(k,v);return v;}
- const canvas=document.createElement('canvas');canvas.width=canvas.height=N;const ctx=canvas.getContext('2d');
- if(!ctx)throw Error('地形描画に非対応');
+ const canvas=document.createElement('canvas');canvas.width=canvas.height=N;const ctx=canvas.getContext('2d');if(!ctx)throw Error('地形描画に非対応');
  const data=ctx.createImageData(N,N);
  for(let y=0;y<N;y++)for(let x=0;x<N;x++){
   const i=y*N+x,h=t.cm[i];if(h===NA)continue;
-  const p=gradient(t,x,y),s=p?.length?clamp(.68+.43*Math.max(0,(.5*p[0]-.5*p[1]+.7071)/Math.hypot(p[0],p[1],1)),.65,1.13):.985;
-  const c=color(h/100);for(let j=0;j<3;j++)data.data[i*4+j]=Math.round(clamp(c[j]*s,0,255));data.data[i*4+3]=255;
+  const p=gradient(t,x,y);
+  if(style==='slope'&&(!p||t.z<12||modelMesh(t,i)>=500))continue;
+  if(style==='shade'&&!p)continue;
+  const s=p?clamp(.58+.5*Math.max(0,(-.5*p[0]+.5*p[1]+.7071)/Math.hypot(p[0],p[1],1)),.55,1.12):.985;
+  const c=style==='slope'?slopeColor(Math.atan(Math.hypot(...p))*180/Math.PI):style==='shade'?[205,205,205]:color(h/100),mul=style==='slope'?1:s;
+  for(let j=0;j<3;j++)data.data[i*4+j]=Math.round(clamp(c[j]*mul,0,255));data.data[i*4+3]=255;
  }
  ctx.putImageData(data,0,0);
- const step=lines?contourStep(t)*100:0;
  if(step){
-  ctx.beginPath();ctx.lineWidth=.65;ctx.strokeStyle='rgba(71,54,38,.62)';
+  const cmStep=step*100,minor=[],major=[];let label=null;
   for(let y=0;y<N-1;y++)for(let x=0;x<N-1;x++){
-   const i=y*N+x,v=[t.cm[i],t.cm[i+1],t.cm[i+N+1],t.cm[i+N]];
-   if(v.includes(NA))continue;const min=Math.min(...v),max=Math.max(...v);
-   for(let l=Math.floor(min/step+1)*step;l<=max;l+=step)for(const [a,b] of segments(v,l)){ctx.moveTo(x+.5+a[0],y+.5+a[1]);ctx.lineTo(x+.5+b[0],y+.5+b[1]);}
-  }ctx.stroke();
+   const i=y*N+x,ids=[i,i+1,i+N+1,i+N],v=ids.map(j=>t.cm[j]),codes=ids.map(j=>modelCode(t,j));
+   if(v.includes(NA)||codes.some(k=>k!==codes[0]))continue;
+   const min=Math.min(...v),max=Math.max(...v);
+   for(let l=Math.floor(min/cmStep+1)*cmStep;l<=max;l+=cmStep){
+    for(const [a,b] of segments(v,l)){const p=[x+.5+a[0],y+.5+a[1],x+.5+b[0],y+.5+b[1]],main=l%(cmStep*5)===0;(main?major:minor).push(p);if(main&&!label&&x>40&&x<210&&y>40&&y<210)label=[p[0],p[1],l/100];}
+   }
+  }
+  for(const [lines,w,c] of [[minor,.55,'rgba(78,59,38,.55)'],[major,.95,'rgba(70,49,29,.8)']]){ctx.beginPath();ctx.lineWidth=w;ctx.strokeStyle=c;for(const p of lines){ctx.moveTo(p[0],p[1]);ctx.lineTo(p[2],p[3]);}ctx.stroke();}
+  if(label){ctx.font='9px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineWidth=2.8;ctx.strokeStyle='#fffaf0';ctx.strokeText(label[2]+'m',label[0],label[1]);ctx.fillStyle='#63482c';ctx.fillText(label[2]+'m',label[0],label[1]);}
  }
- const url=canvas.toDataURL('image/png');images.set(k,url);while(images.size>28)images.delete(images.keys().next().value);return url;
+ const url=canvas.toDataURL('image/png');images.set(k,url);while(images.size>30)images.delete(images.keys().next().value);return url;
 }
+
 function sample(available,lon,y){
  const list=[...available].sort((a,b)=>b.z-a.z);
  for(const t of list){
   const r=rect(t);if(lon<r[0]||lon>=r[2]||y>r[3]||y<=r[1])continue;
   const x=clamp(Math.floor((lon-r[0])/span(t.z)*N),0,N-1),row=clamp(Math.floor((r[3]-y)/span(t.z)*N),0,N-1),h=t.cm[row*N+x];if(h===NA)continue;
-  const g=gradient(t,x,row);return {h:h/100,source:SRC[t.source],z:t.z,res:spacing(t,row),slope:g?Math.atan(Math.hypot(...g))*180/Math.PI:null};
+  const g=gradient(t,x,row);return {h:h/100,source:modelName(t,row*N+x),mesh:modelMesh(t,row*N+x),z:t.z,res:spacing(t,row),slope:g&&t.z>=12&&modelMesh(t,row*N+x)<500?Math.atan(Math.hypot(...g))*180/Math.PI:null};
  }return null;
 }
+function onLand(lon,y){
+ const p=$('land')?.querySelector('path');
+ try{if(p?.isPointInFill&&typeof DOMPoint==='function')return p.isPointInFill(new DOMPoint(lon,y));}catch{}
+ return null;
+}
+function landSample(list,lon,y){
+ if(onLand(lon,y)===false)return null;return sample(list,lon,y);
+}
+let profileKey='';
+function profile(v,selected,list){
+ const details=$('terrain-profile'),root=$('terrain-profile-graph');if(!details?.open)return;
+ if(!selected||(selected.group===3?'eu':'jp')!==v.region){root.textContent='城を選択してください。';profileKey='';return;}
+ const id=revision+'|'+selected.id+'|'+selected.lon+'|'+selected.lat;
+ if(profileKey===id)return;profileKey=id;root.replaceChildren();
+ const y=merc(selected.lat),deg=500/111320/Math.cos(selected.lat*Math.PI/180),rows=[];
+ for(const axis of ['東西','南北']){
+  const values=[];for(let j=0;j<=40;j++){const d=(j-20)/20,s=axis==='東西'?landSample(list,selected.lon+d*deg,y):landSample(list,selected.lon,merc(selected.lat+d*500/111320));values.push(s&&s.z>=12&&s.res<=80?s:null);}
+  rows.push({axis,values});
+ }
+ const all=rows.flatMap(r=>r.values).filter(Boolean);
+ if(!all.length){root.textContent='断面図には城周辺の詳細標高データの保存が必要です。';return;}
+ const low=Math.floor(Math.min(...all.map(s=>s.h))/10)*10,high=Math.max(low+10,Math.ceil(Math.max(...all.map(s=>s.h))/10)*10);
+ root.append(el('p','中心 ±500m、直線断面（登城ルートではありません）。縦軸 '+low+'–'+high+'m。欠測区間は線を描きません。'));
+ for(const {axis,values} of rows){
+  const chart=svg('svg',{viewBox:'0 0 300 76',role:'img','aria-label':axis+'断面'});chart.append(svg('path',{d:'M8 8V62H292M150 8V62',fill:'none',stroke:'currentColor','stroke-opacity':'.3'}));
+  for(let i=1;i<values.length;i++){const a=values[i-1],b=values[i];if(!a||!b||a.source!==b.source)continue;const x=j=>8+j/40*284,h=s=>62-(s.h-low)/(high-low)*54;chart.append(svg('path',{d:'M'+x(i-1)+' '+h(a)+'L'+x(i)+' '+h(b),stroke:'currentColor','stroke-width':2,fill:'none'}));}
+  const text=svg('text',{x:150,y:73,'text-anchor':'middle','font-size':9,fill:'currentColor'});text.textContent=axis+'／中心：城の登録座標';chart.append(text);root.append(chart);
+ }
+}
 function draw(v){
- view={...v,center:[...v.center]};if(!layer)return;
+ view={...v,center:[...v.center]};if(!layer||!Number.isFinite(v.scale)||v.scale<=0)return;
  if($('options')?.open)controls();
  const info=$('terrain-info'),toggle=$('terrain-toggle'),quick=$('terrain-quick');
  toggle.setAttribute('aria-pressed',String(enabled));quick.setAttribute('aria-pressed',String(enabled));info.hidden=!enabled;
  $('atlas').classList.toggle('terrain-on',enabled);
- if(!enabled){if(nodes.size){layer.replaceChildren();nodes.clear();signature='';}return;}
+ if(!enabled){if(layer.childNodes.length){layer.replaceChildren();nodes.clear();signature='';}return;}
  const live=$('atlas').classList.contains('online-map-active')||$('atlas').classList.contains('eu-vector-active'),anchor=live?$('pref-fill'):$('offline-vector-layer');
  if(layer.nextElementSibling!==anchor)$('atlas').insertBefore(layer,anchor);
- layer.setAttribute('opacity',live?'.78':'1');
- const box=viewRect(v),all=[...tiles.values()].filter(t=>t.region===v.region&&intersects(rect(t),box)&&span(t.z)*v.scale>=3);
+ layer.setAttribute('opacity',live?'.68':'1');
+ const land=$('land'),shape=land?.querySelector('path');if(shape&&mask){mask.setAttribute('d',shape.getAttribute('d')||'');mask.setAttribute('transform',land.getAttribute('transform')||'');}
+ const box=viewRect(v),base=window.CASTLE_TERRAIN_OVERVIEW?.[v.region];
+ const br=base?[base.bounds[0],merc(base.bounds[1]),base.bounds[2],merc(base.bounds[3])]:null;
+ const showBase=!!(!live&&mode!=='slope'&&base&&intersects(br,box)&&(br[2]-br[0])*v.scale/base.width<=7);
+ const all=[...tiles.values()].filter(t=>t.region===v.region&&intersects(rect(t),box)&&span(t.z)*v.scale>=3&&(mode!=='slope'||t.z>=12));
  const nearby=all.sort((a,b)=>a.z-b.z||Math.hypot((rect(a)[0]+rect(a)[2])/2-v.center[0],(rect(a)[1]+rect(a)[3])/2-v.center[1])-Math.hypot((rect(b)[0]+rect(b)[2])/2-v.center[0],(rect(b)[1]+rect(b)[3])/2-v.center[1]));
- const visible=nearby.slice(0,24),sig=revision+'|'+contour+'|'+visible.map(t=>t.id).join(',');
+ const visible=nearby.length<=24?nearby:[...nearby.slice(0,8),...nearby.slice(-16)];
+ const sig=revision+'|'+v.region+'|'+mode+'|'+showBase+'|'+visible.map(t=>t.id+':'+visibleStep(t,v)).join(',');
  if(sig!==signature){
   signature=sig;layer.replaceChildren();nodes.clear();
+  if(showBase){const im=svg('image',{href:base.src,'preserveAspectRatio':'none','pointer-events':'none',opacity:'.58',class:'terrain-overview-image'});layer.append(im);nodes.set('overview',im);}
   for(const t of visible){
-   try{const image=svg('image',{href:terrainImage(t,contour),'preserveAspectRatio':'none','pointer-events':'none'});layer.append(image);nodes.set(t.id,image);}
-   catch{/* Failed raster creation stays absent, never rendered as zero. */}
+   try{const image=svg('image',{href:terrainImage(t,visibleStep(t,v),mode),'preserveAspectRatio':'none','pointer-events':'none'});layer.append(image);nodes.set(t.id,image);}
+   catch{/* Failed raster creation stays absent. */}
   }
  }
- for(const t of visible){const n=nodes.get(t.id);if(!n)continue;const r=rect(t);for(const [k,val] of Object.entries({x:v.width/2+(r[0]-v.center[0])*v.scale,y:v.height/2-(r[3]-v.center[1])*v.scale,width:span(t.z)*v.scale,height:span(t.z)*v.scale}))n.setAttribute(k,String(val));}
- const displayed=visible.filter(t=>nodes.has(t.id)),s=sample(displayed,v.center[0],v.center[1]),c=hooks?.selected?.(),cs=c&&(c.group===3?'eu':'jp')===v.region?sample([...tiles.values()].filter(t=>t.region===v.region),c.lon,merc(c.lat)):null;
- const note=$('terrain-readout');
- const fmt=s=>Math.round(s.h).toLocaleString('ja-JP')+' m（'+s.source+'・画素間隔 約'+Math.max(1,Math.round(s.res)).toLocaleString('ja-JP')+' m）';
- let line=displayed.length?(s?'中心標高 約 '+fmt(s):'中心標高：未収録・欠測'):'この範囲の地形は未保存';
+ function position(n,r){if(!n)return;for(const [k,val] of Object.entries({x:v.width/2+(r[0]-v.center[0])*v.scale,y:v.height/2-(r[3]-v.center[1])*v.scale,width:(r[2]-r[0])*v.scale,height:(r[3]-r[1])*v.scale}))n.setAttribute(k,String(val));}
+ if(showBase)position(nodes.get('overview'),br);
+ for(const t of visible)position(nodes.get(t.id),rect(t));
+ const displayed=visible.filter(t=>nodes.has(t.id)),available=[...tiles.values()].filter(t=>t.region===v.region),s=landSample(available,v.center[0],v.center[1]),c=hooks?.selected?.(),cs=c&&(c.group===3?'eu':'jp')===v.region?landSample(available,c.lon,merc(c.lat)):null;
+ const fmt=s=>Math.round(s.h).toLocaleString('ja-JP')+' m（'+s.source+'／元モデル '+s.mesh+'m級・画素間隔 約'+Math.max(1,Math.round(s.res)).toLocaleString('ja-JP')+'m）';
+ let line=s?'中心標高 約 '+fmt(s):showBase?'概観画像のみ：中心標高は未収録':'中心標高：未収録・欠測';
  if(cs)line+=' ／ '+c.name+' 約 '+fmt(cs);
- if(s?.slope!=null&&s.z>=12)line+=' ／ 中心付近の推定傾斜 '+Math.round(s.slope)+'°';
- if(s&&span(s.z)*v.scale/N>3)line+=' ／ データ解像度以上に拡大中';
- if(note.textContent!==line)note.textContent=line;
- const coverage=$('terrain-coverage');
- const kinds=[...new Set(displayed.map(t=>SRC[t.source]))],steps=[...new Set(displayed.map(contourStep).filter(Boolean))].sort((a,b)=>a-b);
- const label=displayed.length?('表示：'+kinds.join(' / ')+'。'+(contour&&steps.length?'等高線 '+steps.join(' / ')+' m。':'')+(displayed.some(t=>t.region==='eu')?'全球版の概観用。':'')+(all.length>24?'一部タイルは表示上限で省略。':'')+' 無色部分は地形未収録・欠測の場合があります。'):'地形を表示するには事前保存が必要です。';
- if(coverage.textContent!==label)coverage.textContent=label;
+ if(s?.slope!=null)line+=' ／ 中心の推定傾斜 '+Math.round(s.slope)+'°';
+ if(s&&span(s.z)*v.scale/N>3)line+=' ／ 元解像度以上に拡大中';
+ if($('terrain-readout').textContent!==line)$('terrain-readout').textContent=line;
+ const kinds=[...new Set(displayed.flatMap(t=>t.codes?SOURCE_KEYS.filter((_,i)=>t.codes.includes(i+1)).map(k=>SRC[k]):[SRC[t.source]]))],steps=[...new Set(displayed.map(t=>visibleStep(t,v)).filter(Boolean))].sort((a,b)=>a-b);
+ let label=displayed.length?'数値地形：'+kinds.join(' / ')+'。'+(steps.length?'等高線 '+steps.join(' / ')+'m。':'')+(kinds.includes('DEMGM')?'DEMGMは500m級の概観用。':''):'数値標高地形は未保存。';
+ if(showBase)label+=' NOAA/NCEI ETOPO1の縮小概観画像を併用（数値標高ではない）。';
+ if(mode==='slope')label+=' 傾斜の計算ができない領域は無色。';
+ if(all.length>24)label+=' 表示上限で一部省略。';
+ label+=' 海岸線による表示範囲の制限あり。';
+ if($('terrain-coverage').textContent!==label)$('terrain-coverage').textContent=label;
+ $('terrain-legend').hidden=mode==='shade'||!displayed.length;
+ if($('terrain-legend').dataset.mode!==mode){$('terrain-legend').dataset.mode=mode;renderLegend();}
+ $('terrain-noaa').hidden=!showBase;
+ profile(v,c,available);
 }
+function renderLegend(){
+ const legend=$('terrain-legend');legend.replaceChildren();
+ const colors=mode==='slope'?SLOPE_COLORS:PALETTE.map(x=>x[1]),labels=mode==='slope'?['0–5°','5–15°','15–25°','25–35°','35–45°','45°以上']:['50m未満','50–200m','200–500m','500–1000m','1000–2000m','2000m以上'];
+ for(let i=0;i<colors.length;i++){const item=el('span',null,{class:'terrain-band'}),swatch=el('i',null,{class:'terrain-swatch '+(mode==='slope'?'terrain-slope-':'terrain-band-')+i,'aria-hidden':'true'});item.append(swatch,el('span',labels[i]));legend.append(item);}
+}
+function setMode(m){if(!['elevation','shade','slope'].includes(m))return;mode=m;try{localStorage.setItem('castle.terrain.mode',m)}catch{}signature='';renderLegend();hooks?.redraw();}
+
 function init(b){
  hooks=b;layer=svg('g',{id:'terrain-layer','pointer-events':'none','aria-hidden':'true'});$('atlas').insertBefore(layer,$('offline-vector-layer'));
+ const clip=svg('clipPath',{id:'terrain-land-mask',clipPathUnits:'userSpaceOnUse'});mask=svg('path',{'clip-rule':'evenodd','fill-rule':'evenodd'});clip.append(mask);$('atlas').querySelector('defs').append(clip);layer.setAttribute('clip-path','url(#terrain-land-mask)');
  const toggle=el('button','地形',{type:'button',id:'terrain-toggle','aria-pressed':'false'}),quick=el('button','地形表示',{type:'button',id:'terrain-quick','aria-pressed':'false'});
  const toggleAction=()=>setEnabled(!enabled);toggle.onclick=quick.onclick=toggleAction;$('quick-filters').append(quick);
  $('map-footer').insertBefore(toggle,$('scale'));
  const info=el('section',null,{id:'terrain-info','aria-label':'地形凡例'});info.hidden=true;
- const row=el('div',null,{class:'terrain-top'}),legend=el('div',null,{class:'terrain-legend','aria-label':'標高の色分け'});
- const labels=['50m未満','50–200','200–500','500–1000','1000–2000','2000m以上'];
- for(let i=0;i<PALETTE.length;i++){const item=el('span',null,{class:'terrain-band'});item.append(el('i',null,{class:'terrain-swatch terrain-band-'+i,'aria-hidden':'true'}),el('span',labels[i]));legend.append(item);}
+ const row=el('div',null,{class:'terrain-top'}),legend=el('div',null,{id:'terrain-legend',class:'terrain-legend','aria-label':'地形の色分け'});
  const settings=el('button','地形を保存',{type:'button',id:'terrain-open'});settings.onclick=()=>{$('settings').click();const c=hooks?.selected?.();$('terrain-target').value=c&&(c.group===3?'eu':'jp')===view?.region?'castle':'view';controls();panel.scrollIntoView({block:'start'});};
- row.append(el('strong','標高・陰影起伏'),settings);
- info.append(row,legend,el('p','',{id:'terrain-readout'}),el('p','',{id:'terrain-coverage'}),el('a','出典：国土地理院の標高タイルを加工',{href:'https://maps.gsi.go.jp/development/ichiran.html',target:'_blank',rel:'noopener noreferrer'}));
- $('map-footer').after(info);
+ const modeSelect=el('select',null,{id:'terrain-display-mode','aria-label':'地形表示モード'});for(const [value,label] of [['elevation','標高・起伏'],['shade','陰影のみ'],['slope','傾斜角']])modeSelect.append(el('option',label,{value}));modeSelect.value=mode;modeSelect.onchange=()=>setMode(modeSelect.value);
+ row.append(modeSelect,settings);
+ const details=el('details',null,{id:'terrain-profile'});details.append(el('summary','城周辺の標高断面図'),el('div',null,{id:'terrain-profile-graph'}));details.addEventListener('toggle',()=>hooks?.redraw());
+ info.append(row,legend,el('p','',{id:'terrain-readout'}),el('p','',{id:'terrain-coverage'}),details,el('a','出典：国土地理院・標高タイル（加工）',{href:'https://maps.gsi.go.jp/development/ichiran.html',target:'_blank',rel:'noopener noreferrer'}),el('a',' ／ NOAA/NCEI ETOPO1（縮小・再投影）',{id:'terrain-noaa',href:'https://doi.org/10.7289/V5C8276M',target:'_blank',rel:'noopener noreferrer'}));
+
+ $('map-footer').after(info);renderLegend();
  panel=el('section',null,{id:'terrain-panel',class:'v5-settings'});
- panel.append(el('h3','地形のオフライン保存'),el('p','国土地理院の実際の標高データから段彩・陰影・等高線を計算します。日本は通常DEM10B、城の周辺はDEM5A/B/Cを優先し、未整備時はDEM10Bを使用。欧州は全球版DEMGMの概観用です。海や欠測を0mとみなしません。拡大しても元の精度は上がりません。'));
- const select=el('select',null,{id:'terrain-target','aria-label':'地形を保存する範囲'});select.append(el('option','現在の地図範囲（表示縮尺に合わせる）',{value:'view'}),el('option','選択中の城の周辺（高解像度優先）',{id:'terrain-castle-option',value:'castle'}));select.onchange=controls;
+ panel.append(el('h3','地形のオフライン保存'),el('p','日本は利用可能なDEM1A（1m級）・DEM5A/B/C（5m級）・DEM10B（10m級）を優先順に使用し、欠測だけを補います。元モデルの格子間隔と実際の表示画素間隔は別です。欧州はDEMGM（500m級）の概観用。保存前でもNOAA ETOPO1の概観画像を表示できますが、数値標高は読み取りません。'));
+ const select=el('select',null,{id:'terrain-target','aria-label':'地形を保存する範囲'});select.append(el('option','現在の地図範囲（表示縮尺に合わせる）',{value:'view'}),el('option','日本・欧州の広域地形をまとめて保存',{value:'overview'}),el('option','城の周辺（5m級優先）',{id:'terrain-castle-option',value:'castle'}),el('option','城の中心付近（1m級を優先・日本のみ）',{id:'terrain-castle-high',value:'castle1'}));select.onchange=controls;
  const check=el('input',null,{type:'checkbox',id:'terrain-contours'});check.checked=contour;check.onchange=()=>{contour=check.checked;try{localStorage.setItem('castle.terrain.contour',contour?'1':'0')}catch{}signature='';hooks?.redraw();};
  const label=el('label',' 等高線を表示（詳細データのみ）');label.prepend(check);
+ const refresh=el('input',null,{type:'checkbox',id:'terrain-refresh'}),refreshLabel=el('label',' 保存済みタイルも再取得（既存の有効値は維持）');refreshLabel.prepend(refresh);
  const download=el('button','地形を取得・保存',{type:'button',id:'terrain-save',class:'primary'}),cancel=el('button','中止',{type:'button',id:'terrain-cancel'}),clear=el('button','保存した地形を全削除',{type:'button',id:'terrain-clear'});download.onclick=save;cancel.onclick=()=>abort?.abort();
  clear.onclick=async()=>{if(abort||!confirm('保存した標高データだけを削除しますか？ 城・訪問記録・道路等の保存地図は削除されません。'))return;try{await tx('readwrite',s=>s.clear());tiles.clear();images.clear();revision++;controls();say('標高データを削除しました。');hooks?.redraw();}catch{say('地形を削除できませんでした。');}};
  const actions=el('div',null,{class:'actions'});actions.append(download,cancel,clear);
- panel.append(select,label,actions,el('p','',{id:'terrain-count'}),el('p','保存領域を確認中…',{id:'terrain-status',role:'status','aria-live':'polite'}),el('p','※標高・傾斜・等高線は数値モデルの近似値です。登城路の安全性や歩行経路は判定しません。データ取得は明示操作のみ。'),el('a','国土地理院：PNG標高タイルの仕様',{href:'https://maps.gsi.go.jp/development/demtile.html',target:'_blank',rel:'noopener noreferrer'}));
+ panel.append(select,label,refreshLabel,actions,el('p','',{id:'terrain-count'}),el('p','保存領域を確認中…',{id:'terrain-status',role:'status','aria-live':'polite'}),el('p','※標高・傾斜・等高線は数値モデルの近似値です。登城路の安全性や歩行経路は判定しません。データ取得は明示操作のみ。'),el('a','国土地理院：PNG標高タイルの仕様',{href:'https://maps.gsi.go.jp/development/demtile.html',target:'_blank',rel:'noopener noreferrer'}));
  document.querySelector('.online-map-settings').append(panel);
  window.addEventListener('online',controls);window.addEventListener('offline',()=>{abort?.abort();controls();});window.addEventListener('pagehide',()=>abort?.abort());
  controls();load();
 }
-window.CASTLE_TERRAIN={init,draw,decodeRGB,unfilter,pngParts,rgbToElev,layout,castleTiles,rect,pointTile,merc,lat,spacing,gradient,sample,segments,contourStep,validTile,NA};
+window.CASTLE_TERRAIN={init,draw,decodeRGB,unfilter,pngParts,rgbToElev,layout,castleTiles,overviewTiles,parentTile,fillMissing,mergePrevious,modelName,modelMesh,sources,rect,pointTile,merc,lat,spacing,gradient,sample,segments,contourStep,validTile,NA};
 })();
