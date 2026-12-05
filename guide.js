@@ -84,12 +84,12 @@ function mount(c,extra=false,keepTab=false){
  let state=guideStates.get(dlg);
  if(!state){
   const header=dlg.querySelector('.dialog-title');if(!header)return;
-  const original=Array.from(dlg.children).filter(x=>x!==header),nav=el('nav',null,'guide-nav'),scroll=el('div',null,'guide-scroll'),panel=el('section',null,'guide-panel'),legacy=el('details',null,'guide-legacy'),record=el('section',null,'guide-record-slot'),calendar=el('section',null,'guide-calendar-slot');
+  const datePanel=!extra?$('visit-date-panel'):null,original=Array.from(dlg.children).filter(x=>x!==header),nav=el('nav',null,'guide-nav'),scroll=el('div',null,'guide-scroll'),panel=el('section',null,'guide-panel'),legacy=el('details',null,'guide-legacy'),record=el('section',null,'guide-record-slot'),calendar=el('section',null,'guide-calendar-slot');
   const uid=dlg.id+'-guide';nav.setAttribute('role','tablist');nav.setAttribute('aria-label','城の詳細メニュー');panel.id=uid+'-panel';panel.setAttribute('role','tabpanel');
   legacy.append(el('summary','従来の詳細・地図資料・補足情報'));
   const recordIds=new Set(['daily-mark-panel','record-panel','visit-history-panel','field-panel','photo-panel']);
   for(const n of original){if(!extra&&recordIds.has(n.id))record.append(n);else if(extra&&n.querySelector?.('#premium-castle-visit'))record.append(n);else legacy.append(n);}
-  if(!extra){const datePanel=$('visit-date-panel');if(datePanel)calendar.append(datePanel);}
+  if(datePanel)calendar.append(datePanel);
   scroll.append(panel,calendar,record,legacy);dlg.append(nav,scroll);dlg.classList.add('guide-ready');
   state={dlg,nav,scroll,panel,legacy,record,calendar,uid,active:'overview',castleId:null,wikiRoot:null,select:null};guideStates.set(dlg,state);
   dlg.addEventListener('close',()=>stopGuideWiki(state));
