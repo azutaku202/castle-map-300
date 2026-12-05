@@ -177,10 +177,13 @@ def check(item,old):
         # Keep the previous hash and last good observations on failure.
         return {**previous,**base,'state':'unavailable','error':str(e)[:120]}
 def run():
-    registry=read('source-registry.json',{})['castles'];assert len(registry)==383
+    registry_doc=read('source-registry.json',{});registry=registry_doc['castles'];assert len(registry)==383
+    standalone=registry_doc.get('standaloneMuseums',{})
     old=read('source-fingerprints.json',{}).get('sources',{});urls={}
     for c in registry.values():
         for s in c['sources']: urls.setdefault(s['url'],set()).update(s.get('facilities',[]))
+    for m in standalone.values():
+        for u in m['sources']: urls.setdefault(u,set()).add(m['name'])
     def collect(entries):
         with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
             return list(pool.map(lambda item: check(item,old),entries.items()))
@@ -230,7 +233,8 @@ def run():
     import nearby
     nearby_rows=nearby.collect(registry,read('source-refresh.json',{}))
     for id,row in output.items():row['nearby']=nearby_rows[id]
-    stamp=now();save('source-fingerprints.json',{'schema':1,'checkedAt':stamp,'sources':index});save('source-refresh.json',{'schema':1,'version':version,'checkedAt':stamp,'castles':output,'totals':{k:sum(x['state']==k for x in results) for k in ('baseline','unchanged','changed','unavailable','link_only')}})
+    museum_reviews={id:{'name':m['name'],'links':[{'url':u,'state':index[u]['state'],'checkedAt':index[u]['checkedAt'],'lastSuccess':index[u].get('lastSuccess')} for u in m['sources']]} for id,m in standalone.items()}
+    stamp=now();save('source-fingerprints.json',{'schema':1,'checkedAt':stamp,'sources':index});save('source-refresh.json',{'schema':1,'version':version,'checkedAt':stamp,'castles':output,'standaloneMuseums':museum_reviews,'totals':{k:sum(x['state']==k for x in results) for k in ('baseline','unchanged','changed','unavailable','link_only')}})
     save('source-review-queue.json',{'schema':1,'checkedAt':stamp,'version':version,'castles':{id:{'name':registry[id]['name'],'review':row['review'],'candidates':row['discoveries'],'changedSources':[x['url'] for x in row['links'] if x['state']=='changed'],'unavailableSources':[x['url'] for x in row['links'] if x['state']=='unavailable'],'manualReviewSources':[x['url'] for x in row['links'] if x['state']=='link_only']} for id,row in output.items()}})
     print('Sources:',len(results),'Castles:',len(output),'Newly followed URLs:',len(pending),'Candidate-bearing castles:',sum(bool(c['discoveries']) for c in output.values()))
 if __name__=='__main__': run()

@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs');
 global.window=global;
-for(const f of ['data.js','premium-data.js','research.js','extras.js','accuracy-data.js','museum-data.js','guide-data.js','guide.js'])require('./'+f);
+for(const f of ['data.js','premium-data.js','research.js','extras.js','accuracy-data.js','museum-data.js','guide-data.js','guide.js','museums.js'])require('./'+f);
 const rows={};
 for(const c of [...CASTLES,...CASTLE_PREMIUM_DATA.map(c=>({...c,group:4}))]){
  const review=CASTLE_GUIDE.audit(c);const a=CASTLE_GUIDE_ADDITIONS[c.id]||{},d=CASTLE_RESEARCH[c.id]||{},r=CASTLE_GUIDE.access(c),h=CASTLE_GUIDE.history(c),m=CASTLE_GUIDE.facilities(c);const map=new Map();
@@ -11,4 +11,4 @@ for(const c of [...CASTLES,...CASTLE_PREMIUM_DATA.map(c=>({...c,group:4}))]){
  for(const x of [a.official,d.official,a.museumStatusSource,d.noticeSource])add(x,'official');for(const x of [...(a.extraSources||[]),...(d.extraSources||[])])add(x,'official');for(const x of d.temporary||[])add(x.source,'official');
  rows[String(c.id)]={name:c.name,position:{lat:c.lat,lon:c.lon},aliases:[...new Set([c.name,c.group===3?c.place?.split(',')[0].trim():null].filter(Boolean))],needs:{museum:!review.museum||review.missing.includes('museum-details')||review.missing.includes('museum-current-status'),walk:!review.walk||review.missing.includes('route-scope'),rating:!review.rating},review,sources:[...map.values()]};
 }
-if(Object.keys(rows).length!==383)throw Error('Expected 383 castles');fs.writeFileSync('source-registry.json',JSON.stringify({schema:1,castles:rows},null,2)+'\n');console.log('Castles:',Object.keys(rows).length,'Unique URLs:',new Set(Object.values(rows).flatMap(x=>x.sources.map(s=>s.url))).size);
+if(Object.keys(rows).length!==383)throw Error('Expected 383 castles');const standalone={};for(const m of CASTLE_MUSEUM_LAYER.catalogue().filter(m=>!m.castleIds.length)){const sources=[...new Set([m.official,...(m.sources||[])].filter(u=>{try{const x=new URL(u);return x.protocol==='https:'&&!x.username&&!x.password&&!x.port}catch{return false}}))];standalone[m.id]={name:m.name,sources};}fs.writeFileSync('source-registry.json',JSON.stringify({schema:1,castles:rows,standaloneMuseums:standalone},null,2)+'\n');console.log('Castles:',Object.keys(rows).length,'Standalone museums:',Object.keys(standalone).length,'Unique URLs:',new Set([...Object.values(rows).flatMap(x=>x.sources.map(s=>s.url)),...Object.values(standalone).flatMap(m=>m.sources)]).size);
