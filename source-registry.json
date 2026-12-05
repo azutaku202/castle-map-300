@@ -35596,6 +35596,913 @@
           "facilities": []
         }
       ]
+    },
+    "site-tate": {
+      "name": "館城",
+      "position": {
+        "lat": 41.879579,
+        "lon": 140.344325
+      },
+      "aliases": [
+        "館城"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": false,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum",
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.town.assabu.lg.jp/page/1369.html",
+          "kinds": [
+            "history",
+            "official"
+          ],
+          "facilities": []
+        }
+      ]
+    },
+    "site-hekirichi": {
+      "name": "戸切地陣屋",
+      "position": {
+        "lat": 41.85418444,
+        "lon": 140.61923583
+      },
+      "aliases": [
+        "戸切地陣屋"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": false,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum",
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.city.hokuto.hokkaido.jp/bunkazai/data/bunkazai/1.htm",
+          "kinds": [
+            "history",
+            "official"
+          ],
+          "facilities": []
+        }
+      ]
+    },
+    "site-sannohe": {
+      "name": "三戸城",
+      "position": {
+        "lat": 40.38103,
+        "lon": 141.263997
+      },
+      "aliases": [
+        "三戸城"
+      ],
+      "needs": {
+        "museum": false,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": true,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [
+          {
+            "name": "三戸町立歴史民俗資料館・三戸城温故館",
+            "missing": [],
+            "source": "https://www.town.sannohe.aomori.jp/soshiki/kyouikuiinkaijimukyoku/rekishi_bunka/4339.html",
+            "status": "公開案内の確認済み項目を収録。施設独立座標は未照合。",
+            "relation": "城跡内の展示施設"
+          }
+        ],
+        "route": true,
+        "scope": "museum_only",
+        "walk": true,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "route-scope",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/401/00004154",
+          "kinds": [
+            "history",
+            "museum",
+            "official"
+          ],
+          "facilities": [
+            "三戸町立歴史民俗資料館・三戸城温故館"
+          ]
+        },
+        {
+          "url": "https://www.town.sannohe.aomori.jp/soshiki/kyouikuiinkaijimukyoku/rekishi_bunka/4339.html",
+          "kinds": [
+            "access",
+            "museum"
+          ],
+          "facilities": [
+            "三戸町立歴史民俗資料館・三戸城温故館"
+          ]
+        },
+        {
+          "url": "https://www.town.sannohe.aomori.jp/soshiki/kyouikuiinkaijimukyoku/3674.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
+        },
+        {
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kinen_siseki_22.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
+        }
+      ]
+    },
+    "site-seijuji": {
+      "name": "聖寿寺館",
+      "position": {
+        "lat": 40.4118,
+        "lon": 141.265361
+      },
+      "aliases": [
+        "聖寿寺館"
+      ],
+      "needs": {
+        "museum": false,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": true,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [
+          {
+            "name": "史跡聖寿寺館跡案内所",
+            "missing": [],
+            "source": "https://www.town.aomori-nanbu.lg.jp/page/1378.html",
+            "status": "公開案内の確認済み項目を収録。施設独立座標は未照合。",
+            "relation": "城跡の案内・展示施設"
+          }
+        ],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.town.aomori-nanbu.lg.jp/page/1376.html",
+          "kinds": [
+            "history",
+            "museum",
+            "official"
+          ],
+          "facilities": [
+            "史跡聖寿寺館跡案内所"
+          ]
+        },
+        {
+          "url": "https://www.town.aomori-nanbu.lg.jp/page/1378.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "史跡聖寿寺館跡案内所"
+          ]
+        },
+        {
+          "url": "https://www.town.aomori-nanbu.lg.jp/page/1422.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
+        }
+      ]
+    },
+    "site-hanamaki": {
+      "name": "花巻城",
+      "position": {
+        "lat": 39.391433,
+        "lon": 141.119577
+      },
+      "aliases": [
+        "花巻城"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": true,
+        "museumDisplayUnconfirmed": true,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [
+          {
+            "name": "花巻市博物館",
+            "missing": [],
+            "source": "https://www.city.hanamaki.iwate.jp/shisetsu/bunka/1004127/1004129.html",
+            "status": "公開案内の確認済み項目を収録。施設独立座標は未照合。",
+            "relation": "地域史の関連施設（個別城郭展示は未確認）"
+          }
+        ],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum-current-status",
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019886/bunkazai/1002095.html",
+          "kinds": [
+            "history",
+            "museum",
+            "official"
+          ],
+          "facilities": [
+            "花巻市博物館"
+          ]
+        },
+        {
+          "url": "https://www.city.hanamaki.iwate.jp/shisetsu/bunka/1004127/1004129.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "花巻市博物館"
+          ]
+        }
+      ]
+    },
+    "site-fukushima": {
+      "name": "福島城",
+      "position": {
+        "lat": 37.75074,
+        "lon": 140.468218
+      },
+      "aliases": [
+        "福島城"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": false,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum",
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.city.fukushima.fukushima.jp/soshiki/7/1032/3/2/1/1374.html",
+          "kinds": [
+            "history",
+            "official"
+          ],
+          "facilities": []
+        },
+        {
+          "url": "https://www.city.fukushima.fukushima.jp/kanko-bunka-sports/rekishi-bunkazai/4/2/1/11676.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
+        }
+      ]
+    },
+    "site-koga": {
+      "name": "古河城",
+      "position": {
+        "lat": 36.187043,
+        "lon": 139.69415
+      },
+      "aliases": [
+        "古河城"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": true,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [
+          {
+            "name": "古河歴史博物館",
+            "missing": [
+              "closed"
+            ],
+            "source": "https://www.city.ibaraki-koga.lg.jp/soshiki/rekihaku/top.html",
+            "status": "個別の公開案内を確認。現在の展示や臨時変更は公式案内を確認。",
+            "relation": "城郭・藩政・地域史・歴史人物等の関連施設（関係は展示概要を参照）"
+          }
+        ],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum-details",
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.kogakanko.jp/history/kogajyo",
+          "kinds": [
+            "history",
+            "museum",
+            "official"
+          ],
+          "facilities": [
+            "古河歴史博物館"
+          ]
+        },
+        {
+          "url": "https://www.city.ibaraki-koga.lg.jp/soshiki/rekihaku/top.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "古河歴史博物館"
+          ]
+        },
+        {
+          "url": "https://museum.bunka.go.jp/guide/",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "古河歴史博物館"
+          ]
+        }
+      ]
+    },
+    "site-fukaya": {
+      "name": "深谷城",
+      "position": {
+        "lat": 36.19597,
+        "lon": 139.282242
+      },
+      "aliases": [
+        "深谷城"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": false,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum",
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinorekishi/1391995815393.html",
+          "kinds": [
+            "history",
+            "official"
+          ],
+          "facilities": []
+        },
+        {
+          "url": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/saitamakenshiteiyonobunkazai/1391994096898.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
+        }
+      ]
+    },
+    "site-katakura": {
+      "name": "片倉城",
+      "position": {
+        "lat": 35.639285,
+        "lon": 139.337649
+      },
+      "aliases": [
+        "片倉城"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": false,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": false,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [],
+        "route": true,
+        "scope": "recorded_route",
+        "walk": true,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/003/001/002/p005260.html",
+          "kinds": [
+            "history",
+            "official"
+          ],
+          "facilities": []
+        },
+        {
+          "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/13/130000427900.html",
+          "kinds": [
+            "access"
+          ],
+          "facilities": []
+        },
+        {
+          "url": "https://www.city.hachioji.tokyo.jp/shisetsu/009/p011931.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
+        }
+      ]
+    },
+    "site-komatsu": {
+      "name": "小松城",
+      "position": {
+        "lat": 36.4148,
+        "lon": 136.444
+      },
+      "aliases": [
+        "小松城"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": false,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum",
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://heritagemap.nabunken.go.jp/statistic/42518-%E5%B0%8F%E6%9D%BE%E5%9F%8E%E8%B7%A1.html",
+          "kinds": [
+            "history",
+            "official"
+          ],
+          "facilities": []
+        },
+        {
+          "url": "https://www.city.komatsu.lg.jp/soshiki/1052/kokabetsurekishijiman/chisho_koka/8937.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
+        },
+        {
+          "url": "https://sitereports.nabunken.go.jp/24253",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
+        }
+      ]
+    },
+    "site-katsunuma": {
+      "name": "勝沼氏館",
+      "position": {
+        "lat": 35.659884,
+        "lon": 138.731754
+      },
+      "aliases": [
+        "勝沼氏館"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": false,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": false,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [],
+        "route": true,
+        "scope": "recorded_route",
+        "walk": true,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.pref.yamanashi.jp/bunka/maibun/yamanashinobunkazai_sb0006.html",
+          "kinds": [
+            "history",
+            "official"
+          ],
+          "facilities": []
+        },
+        {
+          "url": "https://www.koshu-kankou.jp/map/m5102.html",
+          "kinds": [
+            "access",
+            "official"
+          ],
+          "facilities": []
+        },
+        {
+          "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1131",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
+        }
+      ]
+    },
+    "site-matsuoka": {
+      "name": "松岡城",
+      "position": {
+        "lat": 35.545383,
+        "lon": 137.864783
+      },
+      "aliases": [
+        "松岡城"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": true,
+        "museumDisplayUnconfirmed": true,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [
+          {
+            "name": "高森町歴史民俗資料館 時の駅",
+            "missing": [
+              "hours",
+              "closed"
+            ],
+            "source": "https://takamori-tokinoeki.com/riyouannai/",
+            "status": "公開案内の確認済み項目を収録。施設独立座標は未照合。",
+            "relation": "地域史の関連施設（個別城郭展示は未確認）"
+          }
+        ],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum-current-status",
+          "museum-details",
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.town.nagano-takamori.lg.jp/branding/docs-branding/13114.html",
+          "kinds": [
+            "history",
+            "museum",
+            "official"
+          ],
+          "facilities": [
+            "高森町歴史民俗資料館 時の駅"
+          ]
+        },
+        {
+          "url": "https://takamori-tokinoeki.com/riyouannai/",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "高森町歴史民俗資料館 時の駅"
+          ]
+        },
+        {
+          "url": "https://www.82bunka.or.jp/bunkazai/detail.php?no=4477&seq=0",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
+        }
+      ]
+    },
+    "site-toishi": {
+      "name": "砥石・米山城",
+      "position": {
+        "lat": 36.424196,
+        "lon": 138.291749
+      },
+      "aliases": [
+        "砥石・米山城"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": false,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum",
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.city.ueda.nagano.jp/contents/sanadakaidou/ueda-city.html",
+          "kinds": [
+            "history",
+            "official"
+          ],
+          "facilities": []
+        },
+        {
+          "url": "https://museum.umic.jp/bunkazai/document/dot59.php",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
+        }
+      ]
+    },
+    "site-oyama-totomi": {
+      "name": "小山城（遠江）",
+      "position": {
+        "lat": 34.778891,
+        "lon": 138.247099
+      },
+      "aliases": [
+        "小山城（遠江）"
+      ],
+      "needs": {
+        "museum": false,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": true,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [
+          {
+            "name": "展望台小山城",
+            "missing": [],
+            "source": "https://www.town.yoshida.shizuoka.jp/2350.htm",
+            "status": "公開案内の確認済み項目を収録。施設独立座標は未照合。",
+            "relation": "城跡内の展示・展望施設"
+          }
+        ],
+        "route": true,
+        "scope": "museum_only",
+        "walk": true,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "route-scope",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.shizuoka-fc.net/location/list.html?CN=3337",
+          "kinds": [
+            "history",
+            "museum",
+            "official"
+          ],
+          "facilities": [
+            "展望台小山城"
+          ]
+        },
+        {
+          "url": "https://www.town.yoshida.shizuoka.jp/2350.htm",
+          "kinds": [
+            "access",
+            "museum",
+            "official"
+          ],
+          "facilities": [
+            "展望台小山城"
+          ]
+        }
+      ]
     }
   },
   "standaloneMuseums": {
@@ -36078,13 +36985,6 @@
         "https://www.bakumatsu-meiji.com/bm_info_access.html",
         "https://www.bakumatsu-meiji.com/",
         "https://www.oarai-info.jp/spot/postid_3129/"
-      ]
-    },
-    "m84-koga": {
-      "name": "古河歴史博物館",
-      "sources": [
-        "https://www.city.ibaraki-koga.lg.jp/soshiki/rekihaku/top.html",
-        "https://museum.bunka.go.jp/guide/"
       ]
     },
     "m84-hamahaku": {
