@@ -229,3 +229,14 @@ details[open]>:nth-child(2){animation:castleDetailIn 180ms ease-out}
 .terrain-slope-0{background:#d8edc5}.terrain-slope-1{background:#a9d195}.terrain-slope-2{background:#f6df8d}.terrain-slope-3{background:#e6aa73}.terrain-slope-4{background:#bb726b}.terrain-slope-5{background:#805c88}
 #terrain-layer .terrain-overview-image{image-rendering:auto}
 #terrain-info #terrain-legend[hidden]{display:none!important}
+
+/* Offline-first settings: important actions visible, advanced controls collapsed. */
+#options .offline-first-home{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--surface);margin-bottom:10px}
+#offline-first-map-state{font-weight:750;color:var(--accent);margin:4px 0}
+#options .offline-first-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:9px 0 2px}
+#options .offline-first-actions button{min-height:44px;text-align:left;padding:9px 10px;font-size:13px;overflow-wrap:anywhere}
+#options #network-map-settings,#options #map-appearance,#options #feature-settings{border-top:1px solid var(--line);padding:9px 0;margin:10px 0}
+#options #network-map-settings summary,#options #map-appearance summary,#options #feature-settings summary{font-weight:700;cursor:pointer;padding:7px 0}
+#options #offline-detail-panel,#options #terrain-panel{border:1px solid var(--line);border-radius:12px;padding:11px;margin-top:12px}
+#options #offline-panel .update-panel{margin-top:12px}
+#options #offline-status{font-weight:650;overflow-wrap:anywhere}
