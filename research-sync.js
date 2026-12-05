@@ -40,7 +40,7 @@ const decode=b=>new TextDecoder('utf-8',{fatal:true}).decode(b);
 async function digest(b){return [...new Uint8Array(await crypto.subtle.digest('SHA-256',b))].map(v=>v.toString(16).padStart(2,'0')).join('');}
 function start({baseline,onApply,onWatch,onStatus}){
  if(!validFeed(baseline))throw Error('同梱データが不正です');
- let feed=baseline,watch=null,busy=false,lastAttempt=0,lastOK=0,mode='wifi',status='同梱情報を使用中';
+ let feed=baseline,watch=null,busy=false,lastAttempt=0,lastOK=0,mode='manual',status='端末内の情報を使用中（手動更新）';
  const conn=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
  const supported=location.protocol!=='file:'&&isSecureContext&&!!globalThis.crypto?.subtle;
  const prefix='shiro.archive.research-sync.v1:'+new URL('./',location.href).href+':';
@@ -75,7 +75,7 @@ function start({baseline,onApply,onWatch,onStatus}){
   }catch(e){status='更新できませんでした。保存済み情報を使用します。'+(e.name==='AbortError'?'（通信タイムアウト）':'（'+String(e.message||'通信エラー').slice(0,150)+'）');}
   finally{busy=false;report();}
  }
- function setMode(m){if(!['wifi','manual'].includes(m))return;mode=m;try{write('mode',m)}catch{}status='自動更新設定を変更しました。';report();check({reconnect:true});}
+ function setMode(m){if(!['wifi','manual'].includes(m))return;mode=m;try{write('mode',m)}catch{}status=m==='manual'?'手動更新：保存済み情報を使用':'Wi-Fi自動更新を有効にしました。';report();if(m==='wifi')check({reconnect:true});}
  window.addEventListener('online',()=>check({reconnect:true}));window.addEventListener('offline',()=>{status='オフライン：保存済み情報を使用';report()});window.addEventListener('focus',()=>check());document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});conn?.addEventListener?.('change',()=>check({reconnect:true}));setInterval(()=>check(),60000);setTimeout(()=>check(),0);
  return {check,setMode};
 }
