@@ -1,0 +1,17 @@
+name: Validate castle release
+on:
+  push:
+    branches: [main]
+    paths: ['version.json', 'guide-data.js', 'guide.js', 'regression.cjs', 'audit.cjs', '.github/workflows/validate-release.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify release and count missing castle information
+        run: |
+          node regression.cjs
+          node audit.cjs
