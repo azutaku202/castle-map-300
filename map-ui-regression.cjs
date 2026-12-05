@@ -15,6 +15,9 @@ async function checkMap(){
   for(let i=0;i<50&&!zoom();i++)await pause(100);
   check(zoom()>0,'actual app initialized');
   $('reset').click();await settle();const initial=zoom();
+  check($('map-display-tools').hidden,'map tools initially collapsed');$('map-tools-toggle').click();check(!$('map-display-tools').hidden,'map tools expand');$('map-tools-toggle').click();check($('map-display-tools').hidden,'map tools collapse');
+  const input=$('query');input.value='五稜郭';input.dispatchEvent(new Event('input',{bubbles:true}));check(!$('search-results').hidden&&$('search-results').querySelector('.result b')?.textContent==='五稜郭','exact castle first');
+  $('search-results').querySelector('.map-search-head button').click();check($('search-results').hidden&&input.value==='五稜郭','close search preserves query');$('map-search-clear').click();check(!input.value&&$('search-results').hidden,'clear search');input.blur();
   const z=$('zoom-out'),r=z.getBoundingClientRect();
   check(document.elementFromPoint(r.left+r.width/2,r.top+r.height/2)===z,'zoom-out hit target is covered');
   z.click();await settle();check(zoom()<initial,'zoom out decreases scale');
@@ -27,6 +30,10 @@ async function checkMap(){
   $('detail-open').click();await settle();check($('detail').open,'detail opens');$('detail').close();await settle();check(near(normal,zoom()),'detail close changed zoom');
   $('premium-extra-toggle').click();await settle();const extraZoom=zoom();CASTLE_PREMIUM.detail(CASTLE_PREMIUM_DATA[0]);await settle();check(near(extraZoom,zoom()),'additional castle selection changed zoom');$('premium-castle-detail').close();
   $('clear').click();await settle();$('reset').click();await settle();
+  if(CASTLE_PREMIUM.isExtraVisible())$('premium-extra-toggle').click();await settle();
+  const wanted=CASTLE_PREMIUM_DATA[0],beforeExtra=zoom();input.value=wanted.name;input.dispatchEvent(new Event('input',{bubbles:true}));const extraResult=[...$('search-results').querySelectorAll('.result')].find(b=>b.querySelector('b')?.textContent===wanted.name&&b.textContent.includes('追加城郭'));check(!!extraResult,'search additional castle while layer off');extraResult.click();await settle();check($('premium-castle-detail').open,'additional castle opens');$('premium-castle-detail').close();await settle();check($('selected-name').textContent===wanted.name,'selection remains while layer off');check(near(beforeExtra,zoom()),'extra search changed zoom');check(!!document.querySelector('.premium-pin.selected'),'selected extra marker visible');$('clear').click();
+  const clusterPref=$('pref-cluster');clusterPref.checked=true;clusterPref.dispatchEvent(new Event('change',{bubbles:true}));$('reset').click();await settle();
+  const cluster=document.querySelector('#pins .cluster-pin');check(!!cluster,'cluster exists');const clusterScale=zoom();cluster.dispatchEvent(new MouseEvent('click',{bubbles:true,detail:0}));check($('map-choice').open,'cluster opens chooser');check($('map-choice-list').children.length>1,'cluster shows multiple castles');check(near(clusterScale,zoom()),'cluster opened without zoom');$('map-choice-list').firstElementChild.click();await settle();check(!$('map-choice').open&&near(clusterScale,zoom()),'choose from cluster without zoom');$('clear').click();clusterPref.checked=false;clusterPref.dispatchEvent(new Event('change',{bubbles:true}));$('reset').click();await settle();
   const atlas=$('atlas'),rect=atlas.getBoundingClientRect(),x=rect.left+rect.width*.45,y=rect.top+rect.height*.6;
   const pointer=(type,id,px,primary)=>atlas.dispatchEvent(new PointerEvent(type,{bubbles:true,pointerId:id,pointerType:'touch',isPrimary:primary,clientX:px,clientY:y,buttons:type==='pointerup'?0:1,button:0}));
   const pre=zoom();pointer('pointerdown',31,x-60,true);pointer('pointerdown',32,x+60,false);pointer('pointermove',31,x-30,true);pointer('pointermove',32,x+30,false);await settle();check(zoom()<pre*.8,'pinch in failed to shrink');
@@ -51,6 +58,21 @@ async function checkMap(){
   return {ok:true,width:innerWidth};
  }catch(e){return {ok:false,width:innerWidth,error:String(e.stack||e)};}
 }
+
+async function checkCompact(){
+ const $=id=>document.getElementById(id),wait=()=>new Promise(r=>setTimeout(r,180)),check=(x,msg)=>{if(!x)throw Error(msg)},zoom=()=>+ $('atlas').dataset.zoom;
+ const visible=id=>{const el=$(id),r=el.getBoundingClientRect();return r.width>0&&r.height>0&&r.left>=-1&&r.right<=innerWidth+1&&r.top>=-1&&r.bottom<=innerHeight+1&&document.elementFromPoint(r.left+r.width/2,r.top+r.height/2)===el;};
+ try{
+  $('clear').click();$('reset').click();await wait();check($('maparea').getBoundingClientRect().height>=100,'usable map height');
+  for(const id of ['zoom-in','zoom-out','reset','full-map'])check(visible(id),id+' clipped');
+  const z=zoom();$('zoom-out').click();await wait();check(zoom()<z,'compact zoom out');$('reset').click();await wait();
+  const pin=document.querySelector('#pins .pin');check(!!pin,'compact castle pins');pin.dispatchEvent(new MouseEvent('click',{bubbles:true,detail:0}));await wait();check(visible('zoom-out'),'selected zoom control uncovered');
+  $('full-map').click();await wait();for(const id of ['zoom-in','zoom-out','reset','full-map','full-settings','full-region'])check(visible(id),'full '+id+' clipped');
+  const hide=$('pref-hideSearchFull');hide.checked=true;hide.dispatchEvent(new Event('change',{bubbles:true}));await wait();check(visible('full-search'),'search reachable when hidden in full map');$('full-search').click();await wait();check($('query').getBoundingClientRect().height>0,'search can be restored');$('full-search').click();hide.checked=false;hide.dispatchEvent(new Event('change',{bubbles:true}));$('full-map').click();$('clear').click();await wait();
+  check(document.documentElement.scrollWidth<=innerWidth+1,'horizontal overflow');return {ok:true,width:innerWidth,height:innerHeight};
+ }catch(e){return {ok:false,width:innerWidth,height:innerHeight,error:String(e.stack||e)};}
+}
+
 async function main(){
  const chrome=process.env.CHROME_BIN||['google-chrome','chromium','chromium-browser'].find(c=>spawnSync(c,['--version'],{stdio:'ignore'}).status===0);if(!chrome)throw Error('Chromium not installed');
  if(typeof WebSocket==='undefined')throw Error('Node 22+ WebSocket required');
@@ -73,7 +95,11 @@ async function main(){
   let ready=false;for(let i=0;i<100;i++){try{ready=await evaluate('document.readyState==="complete" && !!document.querySelector("#atlas")?.dataset.zoom');if(ready)break;}catch{}await delay(100);}
   if(!ready)throw Error('Actual app did not initialize: '+errors.join('\n')+'\n'+stderr);
   const r=await evaluate('('+checkMap.toString()+')()',true,45000);if(!r?.ok||r.width!==390)throw Error(JSON.stringify(r)+'\n'+errors.join('\n'));
-  console.log('PASS: actual app at 390px: zoom buttons, lower bound, normal and extra selection, pinch and reverse, full map controls, six themes and custom background contrast');
+  console.log('PASS: actual app at 390px: zoom, selection, search, overlapping castle chooser, hidden extra layer, themes');
+  for(const [width,height] of [[320,568],[740,390],[768,900]]){
+    await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:true,screenWidth:width,screenHeight:height});
+    await delay(300);const c=await evaluate('('+checkCompact.toString()+')()',true,18000);if(!c?.ok)throw Error(JSON.stringify(c)+'\n'+errors.join('\n'));console.log('PASS: compact map '+width+'x'+height+' controls and search');
+  }
  }finally{ws?.close();browser.kill();await delay(400);fs.rmSync(dir,{recursive:true,force:true});}
 }
 main().catch(e=>{console.error(e);process.exitCode=1;});
