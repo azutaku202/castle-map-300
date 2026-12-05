@@ -354,7 +354,7 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
  // The same immutable station record is used for geographic searches, map and details.
  // Straight-line distance is never a walking route, a timetable or an access rating.
  const railCell=.25,railSource=window.CASTLE_RAIL_DATA;
- let railCache=null,railHooks={},railOn=false,railChosen=null;
+ let railCache=null,railHooks={},railOn=null,railChosen=null;try{const r=localStorage.getItem("castle.rail.mode");if(r==="on")railOn=true;else if(r==="off")railOn=false;}catch{}
  const railName=s=>s.name.endsWith('駅')?s.name:s.name+'駅';
  const railKey=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60)).replace(/[\s・･‐‑−–—-]/g,'');
  const railPoint=p=>p&&Number.isFinite(p.lat)&&Number.isFinite(p.lon)&&p.lat>=20&&p.lat<=46&&p.lon>=122&&p.lon<=154;
@@ -431,13 +431,13 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
   const dlg=$('rail-dialog');if(!dlg)return;const input=$('rail-station-query');input.value=s?railName(s.item):'';renderRailSearch();renderRailStation(s);
   if(!dlg.open)dlg.showModal();$('rail-scroll').scrollTop=0;if(s)$('rail-station-result').scrollIntoView({block:'start'});
  }
- function railSet(on){railOn=!!on;const b=$('rail-layer-toggle');if(b){b.setAttribute('aria-pressed',String(railOn));b.textContent=railOn?'駅表示：オン':'駅表示：オフ';}railHooks.redraw?.();}
+ function railSet(on){railOn=on===null?null:!!on;try{localStorage.setItem('castle.rail.mode',railOn===null?'auto':railOn?'on':'off');}catch{}railHooks.redraw?.();}
  function initRail(h={}){
-  railHooks=h;const d=$('rail-dialog');if(!d||d.dataset.ready)return;d.dataset.ready='1';$('rail-explorer-open').onclick=()=>openRail();$('rail-layer-toggle').onclick=()=>railSet(!railOn);$('rail-station-query').oninput=()=>{renderRailStation(null);renderRailSearch();};$('rail-close').onclick=()=>d.close();railAttribution($('rail-attribution'));
+  railHooks=h;const d=$('rail-dialog');if(!d||d.dataset.ready)return;d.dataset.ready='1';$('rail-explorer-open').onclick=()=>openRail();$('rail-layer-toggle').onclick=()=>railSet(railOn===null?true:railOn?false:null);$('rail-station-query').oninput=()=>{renderRailStation(null);renderRailSearch();};$('rail-close').onclick=()=>d.close();railAttribution($('rail-attribution'));
  }
  function drawRail({region,center,scale,width,height,xy,make,inv}){
   const layer=$('rail-stations-layer'),credit=$('rail-map-credit');if(!layer)return;layer.replaceChildren();
-  if(credit)credit.hidden=!railOn||region!=='jp';if(!railOn||region!=='jp'||!Number.isFinite(scale)||scale<250||!railSource?.rows)return;
+  const show=railOn===null?!window.CASTLE_ONLINE?.isActive():railOn;const toggle=$('rail-layer-toggle');if(toggle){const label=railOn===null?'駅表示：自動':railOn?'駅表示：オン':'駅表示：オフ';if(toggle.textContent!==label)toggle.textContent=label;toggle.setAttribute('aria-pressed',String(show&&region==='jp'&&scale>=250));}if(credit)credit.hidden=!show||region!=='jp'||scale<250;if(!show||region!=='jp'||!Number.isFinite(scale)||scale<250||!railSource?.rows)return;
   const a=inv(center[0]-width/(2*scale),center[1]-height/(2*scale)),b=inv(center[0]+width/(2*scale),center[1]+height/(2*scale));
   const candidates=railWithin(a[0],a[1],b[0],b[1]);const dots=new Set(),labelCells=new Set(),frag=document.createDocumentFragment();let count=0;
   const spacing=scale>=3500?11:scale>=1000?18:30;for(const s of candidates){const [x,y]=xy(s.lon,s.lat);const key=Math.floor(x/spacing)+','+Math.floor(y/spacing);if(dots.has(key))continue;dots.add(key);
