@@ -1,20 +1,20 @@
 'use strict';
 const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),{pathToFileURL}=require('node:url'),{spawnSync}=require('node:child_process');
 const root=__dirname,dir=fs.mkdtempSync(path.join(os.tmpdir(),'castle-ui-')),html=fs.readFileSync(path.join(root,'index.html'),'utf8');
-const scripts=['data.js','premium-data.js','research.js','extras.js','accuracy-data.js','museum-data.js','guide-data.js','guide.js','museums.js'];
+const scripts=['data.js','premium-data.js','research.js','extras.js','accuracy-data.js','museum-data.js','guide-data.js','guide.js','people.js','museums.js'];
 const styles=['style.css','daily.css','premium.css','accuracy.css','museums.css','guide.css','wiki-live.css'];
 const tag=(id)=>{const m=html.match(new RegExp('<dialog[^>]*id="'+id+'"[^>]*>[\\s\\S]*?</dialog>'));if(!m)throw Error(id);return m[0]};
-function fixture(){
+async function fixture(){
  const $=id=>document.getElementById(id),check=(v,msg)=>{if(!v)throw Error(msg)};
  try{
-  const calls=[];window.CASTLE_WIKI_LIVE={mount:(node,c,kind)=>{calls.push(kind);node.append(document.createTextNode('写真・参考資料'))},stop:()=>{}};
+  Object.defineProperty(navigator,'onLine',{configurable:true,value:true}); const requests=[]; window.fetch=async u=>{requests.push(String(u));const q=new URL(u);const title=q.searchParams.get('titles')||'記事候補';return {ok:true,json:async()=>({query:{pages:[{ns:0,pageid:12,title,lastrevid:34,extract:'テスト用記事の冒頭。',pageprops:{}}]}})};};const calls=[];window.CASTLE_WIKI_LIVE={mount:(node,c,kind)=>{calls.push(kind);node.append(document.createTextNode('写真・参考資料'))},stop:()=>{}};
   window.CASTLE_SOURCE_REFRESH={render:()=>{}};
   const c=CASTLES.find(c=>c.id===2),d=$('detail'),note=$('rec-note'),date=$('check-visit-date');$('detail-title').textContent=c.name;
   CASTLE_GUIDE.mount(c);d.showModal();
   const nav=d.querySelector('.guide-nav'),scroll=d.querySelector('.guide-scroll');
   const select=(k)=>nav.querySelector('[data-tab="'+k+'"]').click();
   const fit=(k)=>{check(scroll.clientWidth>0&&scroll.clientHeight>0,k+' zero-sized scroll');check(scroll.scrollWidth<=scroll.clientWidth+3,k+' horizontal overflow '+scroll.scrollWidth+'/'+scroll.clientWidth);check(d.getBoundingClientRect().width<=innerWidth+2,k+' dialog too wide')};
-  check(nav.querySelectorAll('[role=tab]').length===6,'six tabs');check(nav.dataset.active==='overview','default overview');fit('overview');
+  check(nav.querySelectorAll('[role=tab]').length===6,'six tabs');check(nav.dataset.active==='overview','default overview');fit('overview');check(requests.length===0,'no initial article request');const chip=d.querySelector('[data-person]');check(!!chip,'name chip');chip.click();check($('people-dialog').open,'dictionary opens');check($('people-title').textContent===chip.dataset.person,'name links to matching page');await new Promise(r=>setTimeout(r,10));check(requests.length===1&&requests[0].startsWith('https://ja.wikipedia.org/'),'on-demand live API');check($('people-body').textContent.includes('テスト用記事の冒頭。'),'article rendered');check($('people-body').querySelector('a[href*="oldid=34"]'),'revision attribution');check($('people-body').scrollWidth<=$('people-body').clientWidth+3,'people dialog fits');$('people-dialog').close();check(d.open,'original castle remains open');CASTLE_PEOPLE.open('アイヌの人々');await new Promise(r=>setTimeout(r,10));check($('people-body').textContent.includes('先住民族'),'Ainu explanation');check(requests.some(u=>new URL(u).searchParams.get('titles')==='アイヌ'),'Ainu mapped article');$('people-dialog').close();Object.defineProperty(navigator,'onLine',{configurable:true,value:false});const beforeOffline=requests.length;CASTLE_PEOPLE.open('徳川家康');check($('people-body').textContent.includes('オフライン'),'offline fallback');check(requests.length===beforeOffline,'no offline requests');$('people-dialog').close();Object.defineProperty(navigator,'onLine',{configurable:true,value:true});
   check(d.querySelector('.guide-legacy')&&!d.querySelector('.guide-legacy').open,'legacy initially collapsed');
   select('traffic');check(!d.querySelector('.guide-calendar-slot').hidden,'visit calendar visible');check(date===$('check-visit-date'),'date control preserved');fit('traffic');
   select('record');note.value='保存前メモ';check(!d.querySelector('.guide-record-slot').hidden,'record visible');fit('record');
@@ -32,7 +32,7 @@ function fixture(){
 }
 try{
  const u=f=>pathToFileURL(path.join(root,f)).href;
- fs.writeFileSync(path.join(dir,'frame.html'),'<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+styles.map(f=>'<link rel="stylesheet" href="'+u(f)+'">').join('')+['detail','premium-castle-detail','museum-detail'].map(tag).join('')+scripts.map(f=>'<script src="'+u(f)+'"></script>').join('')+'<script>('+fixture.toString()+')()</script>');
+ fs.writeFileSync(path.join(dir,'frame.html'),'<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+styles.map(f=>'<link rel="stylesheet" href="'+u(f)+'">').join('')+['detail','premium-castle-detail','museum-detail','people-dialog'].map(tag).join('')+scripts.map(f=>'<script src="'+u(f)+'"></script>').join('')+'<script>('+fixture.toString()+')()</script>');
  fs.writeFileSync(path.join(dir,'index.html'),'<!doctype html><meta charset="utf-8"><pre id="result">WAIT</pre><script>const rows=[];addEventListener("message",e=>{if(!e.data||typeof e.data.ok!=="boolean")return;rows.push(e.data);if(rows.length===3)document.getElementById("result").textContent=rows.every(r=>r.ok)?"PASS: "+rows.map(r=>r.width).sort((a,b)=>a-b).join(","):JSON.stringify(rows)});</script>'+[320,390,768].map(w=>'<iframe width="'+w+'" height="800" src="frame.html"></iframe>').join(''));
  const chrome=process.env.CHROME_BIN||['google-chrome','chromium','chromium-browser'].find(c=>spawnSync(c,['--version'],{stdio:'ignore'}).status===0);if(!chrome)throw Error('Chromium not installed');
  const r=spawnSync(chrome,['--headless','--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--allow-file-access-from-files','--window-size=1600,1000','--virtual-time-budget=10000','--dump-dom',pathToFileURL(path.join(dir,'index.html')).href],{encoding:'utf8',timeout:30000,maxBuffer:8*1024*1024});
