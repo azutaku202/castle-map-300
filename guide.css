@@ -3,7 +3,7 @@
 #detail .dialog-title,#premium-castle-detail .dialog-title{top:-14px;background:var(--paper);z-index:5}
 .guide-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;position:sticky;top:48px;z-index:4;background:var(--paper);padding:8px 0;border-bottom:1px solid var(--line)}
 .guide-nav button{min-height:44px;font-size:12px;padding:7px 2px;white-space:normal;line-height:1.25;border-radius:8px;overflow-wrap:anywhere}
-.guide-nav button[aria-pressed=true]{background:#255e48;color:white;border-color:#255e48;font-weight:700}
+.guide-nav button[aria-pressed=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:700}
 .guide-panel{padding-top:12px;min-width:0;color:var(--text);overflow-wrap:anywhere}
 .guide-panel h3{font-size:17px;margin:14px 0 9px;line-height:1.4}
 .guide-panel h4{font-size:16px;margin:0 0 9px;line-height:1.45}
@@ -26,9 +26,9 @@
 .guide-legacy[open]>summary{margin-bottom:12px}.guide-legacy .detail-section{min-width:0}.guide-legacy .detail-section[hidden]{display:none!important}
 @media(max-width:380px){.guide-nav{gap:3px}.guide-nav button{font-size:11px}.guide-panel p,.guide-field dd{font-size:14px}.guide-summary-grid{grid-template-columns:1fr}.guide-summary-cell{flex-direction:row;align-items:center;justify-content:space-between}}
 
-.source-observations{margin:1rem 0;padding:.8rem;border:1px solid #cdd7d0;border-radius:12px;overflow-wrap:anywhere;background:var(--card,#fff)}.source-observations summary{cursor:pointer;font-weight:650}.source-observations p{font-size:.86rem;margin:.45rem 0;line-height:1.6}.source-observation{display:grid;gap:.35rem;border-top:1px solid #dce3dd;padding:.7rem 0}.source-observation small{font-size:.78rem}.source-observation a{width:fit-content}
+.source-observations{margin:1rem 0;padding:.8rem;border:1px solid #cdd7d0;border-radius:12px;overflow-wrap:anywhere;background:var(--surface)}.source-observations summary{cursor:pointer;font-weight:650}.source-observations p{font-size:.86rem;margin:.45rem 0;line-height:1.6}.source-observation{display:grid;gap:.35rem;border-top:1px solid #dce3dd;padding:.7rem 0}.source-observation small{font-size:.78rem}.source-observation a{width:fit-content}
 
-.source-candidates{padding:12px;margin:12px 0;border:1px solid #d5dace;border-radius:12px;background:var(--paper,#f7f8f4);color:#26332c}.source-candidates h4{font-size:15px;margin:0 0 7px}.source-candidates p,.source-candidates small{font-size:12px;line-height:1.5}.source-candidates a{overflow-wrap:anywhere}.source-candidates .source-observation{padding:9px 0;border-top:1px solid #d5dace}
+.source-candidates{padding:12px;margin:12px 0;border:1px solid #d5dace;border-radius:12px;background:var(--paper,#f7f8f4);color:var(--text)}.source-candidates h4{font-size:15px;margin:0 0 7px}.source-candidates p,.source-candidates small{font-size:12px;line-height:1.5}.source-candidates a{overflow-wrap:anywhere}.source-candidates .source-observation{padding:9px 0;border-top:1px solid #d5dace}
 
 /* v8.5.0: dedicated reader layout for castle detail, including compact iPhone view. */
 :is(#detail,#premium-castle-detail).guide-ready{--guide-surface:var(--surface,#fff);--guide-radius:15px;box-sizing:border-box;padding:0;width:min(calc(100vw - 32px),760px);max-width:none;height:min(88vh,920px);height:min(88dvh,920px);max-height:calc(100dvh - 24px);overflow:hidden;color:var(--text);background:var(--paper);border:1px solid var(--line);border-radius:22px;margin:auto;scroll-padding:0}
@@ -69,7 +69,7 @@
 .guide-alert{background:var(--guide-surface);border:1px solid var(--line);border-left:4px solid #b67b22;border-radius:12px;padding:13px 15px;margin:0 0 14px;min-width:0}
 .guide-alert strong{font-size:14px}.guide-alert small{color:var(--muted);font-size:12px}.guide-alert p:last-child{margin-bottom:0!important}.guide-alert-compact{padding:9px 12px}
 :is(#detail,#premium-castle-detail).guide-ready .guide-alert-compact p{font-size:13px;line-height:1.65}
-.guide-closure-label{display:inline-block;border-radius:6px;padding:3px 7px;font-size:11px;font-weight:700;color:#8e431c;background:#fff0df;margin-bottom:7px}
+.guide-closure-label{display:inline-block;border-radius:6px;padding:3px 7px;font-size:11px;font-weight:700;color:var(--warning);background:var(--surface);margin-bottom:7px}
 .guide-museum-head{margin-bottom:12px}.guide-museum-head .guide-note{margin-bottom:0!important}
 :is(#detail,#premium-castle-detail).guide-ready .guide-museum-exhibits{font-size:14px;line-height:1.8;margin:0 0 12px}
 :is(#detail,#premium-castle-detail).guide-ready .guide-facility-facts{border:0;border-radius:0;background:transparent;margin:8px 0 10px;border-top:1px solid var(--line)}
@@ -111,7 +111,7 @@
  :is(#detail,#premium-castle-detail).guide-ready .guide-field{grid-template-columns:minmax(0,1fr);gap:3px}
  .guide-overview-card strong{font-size:16px}
 }
-:root.dark-theme :is(#detail,#premium-castle-detail).guide-ready{--guide-surface:#263b30}
+:root.dark-theme :is(#detail,#premium-castle-detail).guide-ready{--guide-surface:var(--surface)}
 :root:is(.premium-theme,.premium-custom-background) :is(#detail,#premium-castle-detail).guide-ready>.guide-nav button[aria-selected=true]{background:var(--accent)!important;color:var(--on-accent,#fff)!important}
 
 /* Historical name index: independent scroll area, compact mobile layout. */
