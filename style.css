@@ -219,3 +219,13 @@ details[open]>:nth-child(2){animation:castleDetailIn 180ms ease-out}
 #terrain-panel select{display:block;width:100%;min-height:42px;margin:8px 0}#terrain-panel .actions{display:flex;flex-wrap:wrap;gap:6px}
 #terrain-panel label{display:flex;align-items:center;gap:6px;margin:8px 0}
 @media(max-width:360px){.terrain-band{font-size:8px}#terrain-info{padding:5px 6px}}
+
+#terrain-info .terrain-top select{min-width:0;font-size:12px;padding:5px 7px;border-radius:7px;border:1px solid var(--line);background:var(--paper);color:var(--text)}
+#terrain-profile{border-top:1px solid var(--line);margin:4px 0;padding:3px 0}
+#terrain-profile summary{cursor:pointer;font-weight:600}
+#terrain-profile-graph svg{width:100%;height:auto;max-height:80px;color:#51734f;display:block}
+.dark-theme #terrain-profile-graph svg{color:#b9e3ae}
+#terrain-profile-graph{max-height:180px;overflow:auto}
+.terrain-slope-0{background:#d8edc5}.terrain-slope-1{background:#a9d195}.terrain-slope-2{background:#f6df8d}.terrain-slope-3{background:#e6aa73}.terrain-slope-4{background:#bb726b}.terrain-slope-5{background:#805c88}
+#terrain-layer .terrain-overview-image{image-rendering:auto}
+#terrain-info #terrain-legend[hidden]{display:none!important}
