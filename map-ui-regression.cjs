@@ -14,6 +14,8 @@ async function checkMap(){
  try{
   for(let i=0;i<50&&!zoom();i++)await pause(100);
   check(zoom()>0,'actual app initialized');
+  const motion=$('pref-motionEffects');check(!!motion,'motion toggle exists');motion.checked=false;motion.dispatchEvent(new Event('change'));check(document.documentElement.dataset.motionEffects==='off','motion setting applied');check(!CASTLE_VISUAL.enabled(),'motion API disabled');CASTLE_VISUAL.stamp('テスト');check(!document.querySelector('.castle-visit-seal'),'no decorative overlay in reduced mode');motion.checked=true;motion.dispatchEvent(new Event('change'));check($('castle-selection-halo').getAttribute('pointer-events')==='none','halo never intercepts gestures');
+
   $('rail-explorer-open').click();check($('rail-dialog').open,'station to castle dialog');$('rail-station-query').value='松本駅';$('rail-station-query').dispatchEvent(new Event('input'));check($('rail-station-list').textContent.includes('松本駅'),'station search');$('rail-station-list').querySelector('button').click();check($('rail-station-result').textContent.includes('松本城'),'station finds castle');$('rail-station-result').querySelector('button').click();await settle();check(!$('rail-dialog').open,'station map focus closes dialog');check($('rail-layer-toggle').getAttribute('aria-pressed')==='true','station layer activated');check($('rail-stations-layer').children.length>0,'station viewport rendered');$('rail-layer-toggle').click();await settle();check($('rail-stations-layer').children.length===0,'station layer off');$('reset').click();await settle();
 
   // No real location or permission prompt in tests; simulate browser geolocation.
@@ -31,7 +33,7 @@ async function checkMap(){
   check(z.disabled,'minimum zoom indicated');const min=zoom();$('zoom-in').click();await settle();check(zoom()>min,'zoom in from minimum');
   $('reset').click();await settle();const normal=zoom();
   const pin=document.querySelector('#pins .pin');check(!!pin,'pin exists');pin.dispatchEvent(new MouseEvent('click',{bubbles:true,detail:0}));await settle();
-  check(near(normal,zoom()),'pin selection changed zoom '+normal+' -> '+zoom());
+  check(near(normal,zoom()),'pin selection changed zoom '+normal+' -> '+zoom());check($('castle-selection-halo').getAttribute('visibility')==='visible','selected castle halo visible');
   $('detail-open').click();await settle();check($('detail').open,'detail opens');$('detail').close();await settle();check(near(normal,zoom()),'detail close changed zoom');
   if(!CASTLE_PREMIUM.isExtraVisible())$('premium-extra-toggle').click();await settle();const extraZoom=zoom();CASTLE_PREMIUM.detail(CASTLE_PREMIUM_DATA[0]);await settle();check(near(extraZoom,zoom()),'additional castle selection changed zoom');$('premium-castle-detail').close();
   $('clear').click();await settle();$('reset').click();await settle();

@@ -144,6 +144,7 @@ function mount(c,extra=false,keepTab=false){
    if(window.CASTLE_SOURCE_REFRESH?.render){fold.append(el('summary','出典の更新・追加調査候補'),target);panel.append(fold);window.CASTLE_SOURCE_REFRESH.render(target,c,key);}
   }
   scroll.scrollTop=restore;
+  if(!options.restore)window.CASTLE_VISUAL?.motion(panel,'panel');
  };
  state.select=select;nav.replaceChildren();
  for(const [key,label] of guideTabs){const b=button(label,()=>select(key));b.dataset.tab=key;b.id=uid+'-tab-'+key;b.setAttribute('role','tab');b.setAttribute('aria-controls',panel.id);b.addEventListener('keydown',e=>{const i=guideTabs.findIndex(t=>t[0]===key);let index;if(e.key==='ArrowRight'||e.key==='ArrowDown')index=(i+1)%guideTabs.length;else if(e.key==='ArrowLeft'||e.key==='ArrowUp')index=(i+guideTabs.length-1)%guideTabs.length;else if(e.key==='Home')index=0;else if(e.key==='End')index=guideTabs.length-1;else return;e.preventDefault();select(guideTabs[index][0]);nav.querySelectorAll('button')[index].focus();});nav.append(b);}
@@ -325,7 +326,7 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
  }
  function setAtlasMode(mode){
   atlasState.mode=mode==='compare'?'compare':'time';$('history-atlas-time-panel').hidden=atlasState.mode!=='time';$('history-atlas-compare-panel').hidden=atlasState.mode!=='compare';$('history-atlas-time-tab').setAttribute('aria-pressed',String(atlasState.mode==='time'));$('history-atlas-compare-tab').setAttribute('aria-pressed',String(atlasState.mode==='compare'));
-  if(atlasState.mode==='time')renderAtlas();else{atlasCompareOptions('left');atlasCompareOptions('right');renderCompare();}
+  if(atlasState.mode==='time')renderAtlas();else{atlasCompareOptions('left');atlasCompareOptions('right');renderCompare();}window.CASTLE_VISUAL?.motion($(atlasState.mode==='time'?'history-atlas-time-panel':'history-atlas-compare-panel'),'panel');
  }
  function openAtlas(c=null,mode='time'){
   const dlg=$('history-atlas-dialog');if(!dlg)return;
@@ -413,7 +414,7 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
   });root.append(section);
  }
  function renderRailStation(s){
-  railChosen=s;const root=$('rail-station-result');root.replaceChildren();if(!s)return;
+  railChosen=s;const root=$('rail-station-result');root.replaceChildren();if(!s)return;window.CASTLE_VISUAL?.motion(root,'panel');
   root.append(el('h3',railName(s.item)),el('p',s.routes.join(' ／ '),'rail-note'));
   const focus=button('地図で駅と城を見る',()=>{if(railHooks.focus?.(s.item)!==false){$('rail-dialog').close();}});root.append(focus);
   const rows=railRelated(s.item);root.append(el('h4','直線30km以内の収録城郭　'+rows.length+'件'));
