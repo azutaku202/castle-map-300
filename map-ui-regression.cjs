@@ -1,6 +1,7 @@
 'use strict';
-const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),{pathToFileURL}=require('node:url'),{spawnSync}=require('node:child_process');
-const dir=fs.mkdtempSync(path.join(os.tmpdir(),'castle-map-ui-'));
+const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),{pathToFileURL}=require('node:url'),{spawn,spawnSync}=require('node:child_process');
+const dir=fs.mkdtempSync(path.join(os.tmpdir(),'castle-map-cdp-'));
+const delay=ms=>new Promise(r=>setTimeout(r,ms));
 async function checkMap(){
  const $=id=>document.getElementById(id),check=(x,msg)=>{if(!x)throw Error(msg)},pause=ms=>new Promise(r=>setTimeout(r,ms));
  const zoom=()=>Number($('atlas').dataset.zoom);
@@ -47,16 +48,32 @@ async function checkMap(){
   }
   change('premium-background','custom');change('premium-background-color','#101010');await settle();contrast($('zoom-in'),'custom dark zoom');contrast(document.querySelector('.regions button[aria-pressed=false]'),'custom dark inactive region');
   change('premium-background-color','#f5efb0');await settle();contrast($('query'),'custom light search');
-  parent.postMessage({ok:true,width:innerWidth},'*');
- }catch(e){parent.postMessage({ok:false,width:innerWidth,error:String(e.stack||e)},'*');}
+  return {ok:true,width:innerWidth};
+ }catch(e){return {ok:false,width:innerWidth,error:String(e.stack||e)};}
 }
-try{
- const base=pathToFileURL(__dirname+path.sep).href,html=fs.readFileSync(path.join(__dirname,'index.html'),'utf8');
- const pre='<base href="'+base+'"><script>try{localStorage.clear()}catch{};Object.defineProperty(navigator,"onLine",{configurable:true,value:false});window.confirm=()=>true;</script>';
- fs.writeFileSync(path.join(dir,'frame.html'),html.replace('<head>','<head>'+pre).replace('</body>','<script>addEventListener("load",()=>('+checkMap.toString()+')())</script></body>'));
- fs.writeFileSync(path.join(dir,'index.html'),'<!doctype html><meta charset="utf-8"><pre id="result">WAIT</pre><script>const rows=[];addEventListener("message",e=>{if(!e.data||typeof e.data.ok!=="boolean")return;rows.push(e.data);if(rows.length===1)document.getElementById("result").textContent=rows.every(r=>r.ok)?"PASS: "+rows[0].width:JSON.stringify(rows)});</script><iframe width="390" height="740" src="frame.html"></iframe>');
+async function main(){
  const chrome=process.env.CHROME_BIN||['google-chrome','chromium','chromium-browser'].find(c=>spawnSync(c,['--version'],{stdio:'ignore'}).status===0);if(!chrome)throw Error('Chromium not installed');
- const r=spawnSync(chrome,['--headless','--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--allow-file-access-from-files','--disable-background-timer-throttling','--run-all-compositor-stages-before-draw','--window-size=800,900','--virtual-time-budget=25000','--dump-dom',pathToFileURL(path.join(dir,'index.html')).href],{encoding:'utf8',timeout:65000,maxBuffer:8*1024*1024});
- const result=r.stdout?.match(/<pre id="result">([\s\S]*?)<\/pre>/)?.[1]||r.stderr||String(r.error);if(r.status!==0||!result.includes('PASS: 390'))throw Error('Map UI: '+result);
- console.log('PASS: actual app at 390px: zoom buttons, lower bound, normal and extra selection, pinch and reverse, full map controls, six themes and custom background contrast');
-}finally{fs.rmSync(dir,{recursive:true,force:true})}
+ if(typeof WebSocket==='undefined')throw Error('Node 22+ WebSocket required');
+ const profile=path.join(dir,'profile'),browser=spawn(chrome,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--allow-file-access-from-files','--disable-background-networking','--disable-background-timer-throttling','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:['ignore','ignore','pipe']});
+ let stderr='',ws=null;const errors=[];browser.stderr.on('data',d=>{stderr=(stderr+d).slice(-6000)});
+ try{
+  let port;for(let i=0;i<100;i++){try{port=Number(fs.readFileSync(path.join(profile,'DevToolsActivePort'),'utf8').split('\n')[0]);if(port)break}catch{}await delay(100);}
+  if(!port)throw Error('Chrome debug port unavailable: '+stderr);
+  const targets=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json(),target=targets.find(x=>x.type==='page');
+  ws=new WebSocket(target.webSocketDebuggerUrl);await new Promise((resolve,reject)=>{ws.addEventListener('open',resolve,{once:true});ws.addEventListener('error',reject,{once:true})});
+  let id=0;const pending=new Map();
+  ws.addEventListener('message',e=>{const msg=JSON.parse(e.data);if(msg.id&&pending.has(msg.id)){const x=pending.get(msg.id);pending.delete(msg.id);clearTimeout(x.timer);if(msg.error)x.reject(Error(JSON.stringify(msg.error)));else x.resolve(msg.result);}else if(msg.method==='Runtime.exceptionThrown'){const d=msg.params.exceptionDetails;errors.push(d.exception?.description||d.text);}});
+  const call=(method,params={},timeout=15000)=>new Promise((resolve,reject)=>{const n=++id,timer=setTimeout(()=>{pending.delete(n);reject(Error(method+' timeout'));},timeout);pending.set(n,{resolve,reject,timer});ws.send(JSON.stringify({id:n,method,params}));});
+  await call('Page.enable');await call('Runtime.enable');
+  await call('Emulation.setDeviceMetricsOverride',{width:390,height:740,deviceScaleFactor:1,mobile:true,screenWidth:390,screenHeight:740});
+  await call('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:2});
+  await call('Page.addScriptToEvaluateOnNewDocument',{source:'try{localStorage.clear()}catch{};Object.defineProperty(navigator,"onLine",{configurable:true,value:false});window.confirm=()=>true;'});
+  await call('Page.navigate',{url:pathToFileURL(path.join(__dirname,'index.html')).href});
+  const evaluate=async(expression,awaitPromise=false,timeout=15000)=>{const r=await call('Runtime.evaluate',{expression,awaitPromise,returnByValue:true},timeout);if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result?.value;};
+  let ready=false;for(let i=0;i<100;i++){try{ready=await evaluate('document.readyState==="complete" && !!document.querySelector("#atlas")?.dataset.zoom');if(ready)break;}catch{}await delay(100);}
+  if(!ready)throw Error('Actual app did not initialize: '+errors.join('\n')+'\n'+stderr);
+  const r=await evaluate('('+checkMap.toString()+')()',true,45000);if(!r?.ok||r.width!==390)throw Error(JSON.stringify(r)+'\n'+errors.join('\n'));
+  console.log('PASS: actual app at 390px: zoom buttons, lower bound, normal and extra selection, pinch and reverse, full map controls, six themes and custom background contrast');
+ }finally{ws?.close();browser.kill();await delay(400);fs.rmSync(dir,{recursive:true,force:true});}
+}
+main().catch(e=>{console.error(e);process.exitCode=1;});
