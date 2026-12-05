@@ -12,7 +12,7 @@ const priority=area=>/徳島|香川|愛媛|高知|福岡|佐賀|長崎|熊本|�
 const add=(id,name,area,kind,missing,sources,weight)=>tasks.push({id,name,area,kind,missing,sources:[...new Set(sources.filter(Boolean))],weight,priority:priority(area),status:'pending_review'});
 for(const [id,c] of Object.entries(registry.castles)){
  const missing=c.review.missing||[],area=areas.get(id)||'地域未確認';
- for(const [kind,keys,kinds,weight] of [['museum',['museum','museum-current-status'],['museum','official','history'],3],['transit',['route','walking','route-scope'],['access','official'],3],['rating',['rating'],['access','timetable','official'],5],['history',['history','history-sourced'],['history','official'],3]]){
+ for(const [kind,keys,kinds,weight] of [['museum',['museum','museum-details','museum-current-status'],['museum','official','history'],3],['transit',['route','walking','route-scope'],['access','official'],3],['rating',['rating'],['access','timetable','official'],5],['history',['history','history-sourced'],['history','official'],3]]){
   const fields=missing.filter(m=>keys.includes(m));if(!fields.length)continue;
   add('castle:'+id+':'+kind,c.name,area,kind,fields,c.sources.filter(s=>s.kinds.some(k=>kinds.includes(k))).map(s=>s.url),weight);
  }
