@@ -1,5 +1,5 @@
 {
-  "version": "9.3.0",
+  "version": "9.4.0",
   "files": [
     "./",
     "./index.html",
@@ -41,12 +41,14 @@
     "./wiki-live.js",
     "./wiki-live.css",
     "./source-refresh.js",
+    "./castle-game.js",
+    "./castle-game.css",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 48414,
-      "sha256": "0805cc2112757c247a05e3964de240fd13d70381895b6f5dcbab97b59276b734"
+      "bytes": 48569,
+      "sha256": "e1f55b5cc1464f830081c1f1c154591272cd3b2c13cdf2e9ed5e355fbe714d02"
     },
     "style.css": {
       "bytes": 37861,
@@ -54,7 +56,7 @@
     },
     "app.js": {
       "bytes": 120844,
-      "sha256": "826239c06bc5580de45be37fe333210d5de8756684af5473e401f2ed9bbb082f"
+      "sha256": "e4ebe025c0a29f96071fcbfeda44fc47e3cb2b59a2d5b5c2b6f7bc1f8eeddfbc"
     },
     "data.js": {
       "bytes": 221390,
@@ -199,6 +201,14 @@
     "people.js": {
       "bytes": 15454,
       "sha256": "c7f1be1d1f33c6fbce68e333241a853d1541dede129680295efcc3a1c705e079"
+    },
+    "castle-game.js": {
+      "bytes": 16202,
+      "sha256": "5a29f5fc4ea1562c48e13494e80603c35b87ee121f8ad13efb9cc8d65f1db120"
+    },
+    "castle-game.css": {
+      "bytes": 3207,
+      "sha256": "36c80e462855ece7ee6fcb75073f430778adb793be2c8aac6fcd35c3a21ad447"
     }
   }
 }
