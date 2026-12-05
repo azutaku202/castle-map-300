@@ -1,0 +1,42 @@
+'use strict';
+const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),{pathToFileURL}=require('node:url'),{spawnSync}=require('node:child_process');
+const root=__dirname,dir=fs.mkdtempSync(path.join(os.tmpdir(),'castle-ui-')),html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const scripts=['data.js','premium-data.js','research.js','extras.js','accuracy-data.js','museum-data.js','guide-data.js','guide.js','museums.js'];
+const styles=['style.css','daily.css','premium.css','accuracy.css','museums.css','guide.css','wiki-live.css'];
+const tag=(id)=>{const m=html.match(new RegExp('<dialog[^>]*id="'+id+'"[^>]*>[\\s\\S]*?</dialog>'));if(!m)throw Error(id);return m[0]};
+function fixture(){
+ const $=id=>document.getElementById(id),check=(v,msg)=>{if(!v)throw Error(msg)};
+ try{
+  const calls=[];window.CASTLE_WIKI_LIVE={mount:(node,c,kind)=>{calls.push(kind);node.append(document.createTextNode('写真・参考資料'))},stop:()=>{}};
+  window.CASTLE_SOURCE_REFRESH={render:()=>{}};
+  const c=CASTLES.find(c=>c.id===2),d=$('detail'),note=$('rec-note'),date=$('check-visit-date');$('detail-title').textContent=c.name;
+  CASTLE_GUIDE.mount(c);d.showModal();
+  const nav=d.querySelector('.guide-nav'),scroll=d.querySelector('.guide-scroll');
+  const select=(k)=>nav.querySelector('[data-tab="'+k+'"]').click();
+  const fit=(k)=>{check(scroll.clientWidth>0&&scroll.clientHeight>0,k+' zero-sized scroll');check(scroll.scrollWidth<=scroll.clientWidth+3,k+' horizontal overflow '+scroll.scrollWidth+'/'+scroll.clientWidth);check(d.getBoundingClientRect().width<=innerWidth+2,k+' dialog too wide')};
+  check(nav.querySelectorAll('[role=tab]').length===6,'six tabs');check(nav.dataset.active==='overview','default overview');fit('overview');
+  check(d.querySelector('.guide-legacy')&&!d.querySelector('.guide-legacy').open,'legacy initially collapsed');
+  select('traffic');check(!d.querySelector('.guide-calendar-slot').hidden,'visit calendar visible');check(date===$('check-visit-date'),'date control preserved');fit('traffic');
+  select('record');note.value='保存前メモ';check(!d.querySelector('.guide-record-slot').hidden,'record visible');fit('record');
+  select('hist');check(d.querySelector('.guide-record-slot').hidden,'record hidden on history');fit('history');
+  check(calls.length===0,'no eager wiki requests');select('museum');fit('museum');
+  const before=nav.getBoundingClientRect().top;scroll.scrollTop=100;check(Math.abs(nav.getBoundingClientRect().top-before)<2,'fixed tab header');
+  select('photos');check(calls.includes('photos'),'photos mount');fit('photos');
+  select('record');check(note===$('rec-note')&&note.value==='保存前メモ','memo survives tabs');
+  CASTLE_GUIDE.mount(c,false,true);check(nav.dataset.active==='record','keepTab retained');check(note===$('rec-note'),'record DOM identity');
+  d.close();
+  const e={...CASTLE_PREMIUM_DATA[0],group:4},p=$('premium-castle-detail');$('premium-castle-name').textContent=e.name;CASTLE_GUIDE.mount(e,true);p.showModal();CASTLE_GUIDE.selectTab('record',true);check(p.querySelector('.guide-record-slot').contains($('premium-castle-visit')),'extra visit button preserved');p.close();
+  const m=CASTLE_MUSEUM_LAYER.catalogue()[0];check(!!m,'museum catalogue');CASTLE_MUSEUM_LAYER.detail(m);check($('museum-detail').open,'museum dialog opens');check($('museum-detail-body').querySelector('.museum-facts'),'museum facts');check($('museum-detail-body').querySelector('.museum-detail-more'),'museum sources fold');$('museum-detail').close();
+  parent.postMessage({width:innerWidth,ok:true},'*');
+ }catch(e){parent.postMessage({width:innerWidth,ok:false,error:String(e.stack||e)},'*')}
+}
+try{
+ const u=f=>pathToFileURL(path.join(root,f)).href;
+ fs.writeFileSync(path.join(dir,'frame.html'),'<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+styles.map(f=>'<link rel="stylesheet" href="'+u(f)+'">').join('')+['detail','premium-castle-detail','museum-detail'].map(tag).join('')+scripts.map(f=>'<script src="'+u(f)+'"></script>').join('')+'<script>('+fixture.toString()+')()</script>');
+ fs.writeFileSync(path.join(dir,'index.html'),'<!doctype html><meta charset="utf-8"><pre id="result">WAIT</pre><script>const rows=[];addEventListener("message",e=>{if(!e.data||typeof e.data.ok!=="boolean")return;rows.push(e.data);if(rows.length===3)document.getElementById("result").textContent=rows.every(r=>r.ok)?"PASS: "+rows.map(r=>r.width).sort((a,b)=>a-b).join(","):JSON.stringify(rows)});</script>'+[320,390,768].map(w=>'<iframe width="'+w+'" height="800" src="frame.html"></iframe>').join(''));
+ const chrome=process.env.CHROME_BIN||['google-chrome','chromium','chromium-browser'].find(c=>spawnSync(c,['--version'],{stdio:'ignore'}).status===0);if(!chrome)throw Error('Chromium not installed');
+ const r=spawnSync(chrome,['--headless','--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--allow-file-access-from-files','--window-size=1600,1000','--virtual-time-budget=10000','--dump-dom',pathToFileURL(path.join(dir,'index.html')).href],{encoding:'utf8',timeout:30000,maxBuffer:8*1024*1024});
+ const result=r.stdout?.match(/<pre id="result">([\s\S]*?)<\/pre>/)?.[1]||r.stderr||String(r.error);
+ if(r.status!==0||!result.includes('PASS: 320,390,768'))throw Error('Responsive UI: '+result);
+ console.log('PASS: responsive castle and museum dialogs at 320, 390, 768px; tab navigation, preserved form controls, fixed header, no horizontal overflow');
+}finally{fs.rmSync(dir,{recursive:true,force:true})}
