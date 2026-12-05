@@ -2,6 +2,7 @@
 Machine observations are not a reviewed opening-hours/timetable update.
 """
 import concurrent.futures, datetime, hashlib, html.parser, ipaddress, json, pathlib, re, socket, threading, time, urllib.error, urllib.parse, urllib.request, urllib.robotparser
+from source_scheduler import collect_sources
 ROOT=pathlib.Path(__file__).resolve().parent
 UA='CastleArchiveSourceCheck/1.1 (+https://github.com/azutaku202/castle-map-300)'
 MAX=3_000_000
@@ -185,8 +186,7 @@ def run():
     for m in standalone.values():
         for u in m['sources']: urls.setdefault(u,set()).add(m['name'])
     def collect(entries):
-        with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
-            return list(pool.map(lambda item: check(item,old),entries.items()))
+        return collect_sources(entries,old,check,workers=12)
     results=collect(urls);index={x['url']:x for x in results};version=read('version.json',{})['version'];output={}
     # One extra level; at most three newly found pages per castle, deduplicated globally.
     # Candidate pages must come from one of its already registered public sources.

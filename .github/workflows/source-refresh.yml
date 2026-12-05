@@ -2,7 +2,7 @@ name: Castle source refresh
 on:
   push:
     branches: [main]
-    paths: ['version.json', 'guide-data.js', 'guide.js', 'audit.cjs', 'research.js', 'museum-data.js', 'source-registry.cjs', 'source-check.py', 'nearby.py', '.github/workflows/source-refresh.yml']
+    paths: ['version.json', 'guide-data.js', 'guide.js', 'audit.cjs', 'research.js', 'museum-data.js', 'source-registry.cjs', 'source-check.py', 'source_scheduler.py', 'research-queue.cjs', 'nearby.py', '.github/workflows/source-refresh.yml']
   workflow_dispatch:
   schedule:
     - cron: '25 19 * * *'
@@ -21,6 +21,12 @@ jobs:
         run: |
           node audit.cjs
           node source-registry.cjs
+          node research-queue.cjs research-work
+      - name: Upload review assignments
+        uses: actions/upload-artifact@v4
+        with:
+          name: castle-research-assignments
+          path: research-work/
       - name: Collect and compare public source information
         run: python3 source-check.py
       - name: Publish independent data snapshot
