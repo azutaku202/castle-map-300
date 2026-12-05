@@ -149,3 +149,32 @@ details[open]>:nth-child(2){animation:castleDetailIn 180ms ease-out}
 .castle-motion-note{font-size:13px;line-height:1.65;color:var(--muted)}
 :root[data-motion-effects=off] *,:root[data-motion-effects=off] *::before,:root[data-motion-effects=off] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Exploration: compact, theme-aware, keyboard and touch friendly. */
+#list{width:min(95vw,640px);padding:14px;overscroll-behavior:contain}
+#list .dialog-title{position:sticky;top:0;z-index:2;background:var(--paper);padding-block:4px 8px}
+.explore-tools{display:grid;gap:8px;padding-bottom:8px}
+.explore-tools label{display:grid;gap:4px;min-width:0;font-size:12px;font-weight:700;color:var(--muted)}
+.explore-tools input,.explore-tools select{width:100%;min-width:0;min-height:44px;padding:8px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--text);font-size:16px}
+.explore-selects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.explore-selects select{font-size:13px}
+.explore-shortcuts{display:flex;flex-wrap:wrap;gap:6px}
+.explore-shortcuts button{flex:1 1 auto;min-height:44px;padding:6px 9px;font-size:13px;line-height:1.4}
+.explore-shortcuts button[aria-pressed=true],.explore-side button[aria-pressed=true]{border:2px solid var(--accent);font-weight:750;background:var(--paper);color:var(--text)}
+#explore-origin,#explore-count{margin:0;line-height:1.5;overflow-wrap:anywhere}
+#explore-count{font-weight:700;font-size:13px}
+#list-items{display:grid;gap:7px}
+.explore-row{display:flex;align-items:stretch;gap:6px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:5px;min-width:0}
+.explore-main{display:flex;align-items:center;flex:1;min-width:0;gap:8px;text-align:left;border:0;padding:9px 5px;background:transparent;min-height:52px;color:var(--text)}
+.explore-main .mark{flex:none;width:10px;height:10px;border-radius:50%}
+.explore-main-copy{min-width:0;flex:1;display:grid;gap:3px;overflow-wrap:anywhere}
+.explore-main-copy b{font-size:16px;line-height:1.4}
+.explore-main-copy small{font-size:12px;line-height:1.4;color:var(--muted)}
+.explore-main-copy .explore-record,.explore-main-copy .explore-distance{font-weight:650;color:var(--text)}
+.explore-arrow{font-size:20px;flex:none;color:var(--muted)}
+.explore-side{display:flex;flex-direction:column;justify-content:center;gap:4px;flex:none}
+.explore-side button{min-height:44px;padding:5px 7px;font-size:12px;white-space:nowrap}
+#explore-more{width:100%;min-height:44px;margin-top:8px}
+.explore-help{margin-top:12px;color:var(--muted);font-size:13px;line-height:1.6}
+.explore-help summary{cursor:pointer;padding:8px 0}
+@media(max-width:390px){#list{padding:10px}.explore-selects{grid-template-columns:repeat(2,minmax(0,1fr))}.explore-selects label:last-child{grid-column:1/-1}.explore-shortcuts button{flex:1 1 45%}.explore-main-copy b{font-size:15px}}

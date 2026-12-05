@@ -3,7 +3,7 @@
 const $=s=>document.querySelector(s), C=window.CASTLES, byId=new Map(C.map(c=>[c.id,c])), NS='http://www.w3.org/2000/svg';
 const EUROPE_LOCALITIES=["イニシュモア島","ウィンザー","ウォリック","エディンバラ","カーフィリー","カナーヴォン","コンウィ","ドーヴァー","ハーレック","ロンドン","ヨーク","フェラーラ","アンドリア","ナポリ","ヴェローナ","ローマ","イーモラ","ミラノ","サン・レーオ","アッシジ","ポルトヴェネレ","エルバ島ポルトフェッラーイオ","タリン","ハイデンライヒシュタイン","フォルヒテンシュタイン","ヴェルフェン","ザルツブルク","ラウンスドルフ","マーストリヒト","ナフプリオ周辺","ナフプリオ","ミキネス","ロドス島リンドス","ミストラ（スパルタ近郊）","ロドス島ロードス","パトモス島","ドゥブロヴニク","サンマリノ市","ヴェトー","ベリンツォーナ","マリエフレッド","グラナダ","コカ","シグエンサ","セゴビア","ベルモンテ（クエンカ県）","アビラ","コルドバ","トレド","スピシュスケー・ポドフラジエ","リュブリャナ","ベオグラード","プラハ","チェスキー・クルムロフ","ヘルシンゲル","ヒレレズ","アイゼナハ","コーブルク","ハイデルベルク","カウプ","ヴィーアシェム","ブラウバッハ","コッヘム","バート・ホンブルク","ニュルンベルク","ローテンブルク","イスタンブール","オスロ","ブダペスト","ヘルシンキ","アンジェ","アンボワーズ","ヴィトレ","レ・ザンドリ","シノン","タラスコン","マルセイユ沖イフ島","フジェール","モン・サン・ミシェル","エグ・モルト","カルカソンヌ","ヴィディン","ニャスヴィシュ","ディナン","ゲント","マルボルク","リスボン","シントラ","オビドス","バレッタ","リガ","ヴィリニュス","ファドゥーツ","フネドアラ","ブラン","ヴィアンデン","ルクセンブルク市","カザン","ヴェリーキー・ノヴゴロド","モスクワ"];
 const placeJP=c=>c.group===3?(EUROPE_LOCALITIES[c.id-201]||c.name):c.place;
-const VERSION='9.5.0';
+const VERSION='9.6.0';
 const FEATURES={prefFill:'訪問済み都道府県を塗りつぶす',prefAuto:'城の訪問記録から都道府県を自動判定',accessInfo:'公式案内・交通評価を表示',accessColors:'アクセス評価でピンを色分け',cluster:'密集ピンをまとめる（文字なし）',favoriteRings:'お気に入りを強調',rememberMap:'前回の地図位置を記憶',visitHistory:'再訪問・日付履歴',fieldInfo:'登城口・スタンプ・御城印情報',photos:'写真の縮小保存',historyMore:'歴史・文化財調査の案内',tripPlans:'旅行コース・予算・持ち物',extraStats:'訪問統計・カレンダー',record:'城巡り記録（御城印・スタンプ・メモ・予定）',nearby:'近くの名城（直線距離）',facilities:'関連資料館・博物館',materials:'歴史資料・発掘報告書',prep:'登城前の公式情報確認',journal:'達成率・記録一覧・訪問計画',largePins:'大きなピン',doubleZoom:'ダブルタップ・ダブルクリック拡大',countryBorders:'国境を表示',prefBorders:'都道府県境を表示',showScale:'縮尺を表示',visitColors:'訪問済みの色分け',directDetail:'城をタップして直接詳細を開く',hideFiltersFull:'全画面時は絞り込みボタンを省略',startFull:'起動時から全画面',hideSearchFull:'全画面時は検索欄も隠す',strongBorders:'境界線を濃くする',visitTicks:'訪問済みのチェックマーク',contrastMap:'海と陸の色をはっきりさせる',motionEffects:'アニメーション・御城印風の演出'};const PREF='shiro.archive.options.v4';let prefs={prefFill:true,prefAuto:true,accessInfo:true,accessColors:false,cluster:false,favoriteRings:true,rememberMap:false,visitHistory:true,fieldInfo:true,photos:false,historyMore:true,tripPlans:true,extraStats:true,record:true,nearby:true,facilities:true,materials:true,prep:true,journal:true,largePins:false,doubleZoom:true,countryBorders:true,prefBorders:true,showScale:false,visitColors:true,directDetail:false,hideFiltersFull:true,startFull:false,hideSearchFull:false,strongBorders:false,visitTicks:true,contrastMap:false,motionEffects:true};let filters={favorite:false,plan:false,noStamp:false,noGojoin:false,area:'',kind:'',access:''};let detailId=null;
 const DEFAULT_PREFS={...prefs};
 const PREF_NAMES=["北海道","青森県","岩手県","宮城県","秋田県","山形県","福島県","茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県","新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県","三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県","鳥取県","島根県","岡山県","広島県","山口県","徳島県","香川県","愛媛県","高知県","福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県","沖縄県"];const RESEARCH=window.CASTLE_RESEARCH||{};
@@ -113,12 +113,12 @@ function borderPath(k){if(!borderPaths.has(k)){const d=((k==='pref'&&window.PREF
  let geoWatch=null,geoGeneration=0,geoFix=null,geoCameraPrivate=false,geoRunning=false;
  function geoRegion(p){for(const [r,b] of Object.entries(bounds))if(p.lon>=b[0]&&p.lon<=b[2]&&p.lat>=b[1]&&p.lat<=b[3])return r;return null;}
  function geoStatus(msg){const el=$('#current-location-status');if(el)el.textContent=msg;const b=$('#current-location');if(b){b.setAttribute('aria-pressed',String(geoRunning));b.setAttribute('aria-label',geoRunning?'現在地表示を停止':'現在地を表示');b.title=geoRunning?'現在地表示を停止':'現在地を表示';}}
- function stopGeo(msg='現在地表示を停止しました。',notify=true){geoGeneration++;if(geoWatch!==null){try{navigator.geolocation.clearWatch(geoWatch);}catch{}}geoWatch=null;geoRunning=false;geoFix=null;$('#current-location-panel').hidden=true;geoStatus(msg);schedule();if(notify)toast(msg);}
+ function stopGeo(msg='現在地表示を停止しました。',notify=true){geoGeneration++;if(geoWatch!==null){try{navigator.geolocation.clearWatch(geoWatch);}catch{}}geoWatch=null;geoRunning=false;geoFix=null;$('#current-location-panel').hidden=true;$('#current-location-explore').disabled=true;geoStatus(msg);schedule();if(notify)toast(msg);}
  function centerGeo(){if(!geoFix)return;const r=geoRegion(geoFix);if(!r){toast('現在地は収録地図の範囲外です。');return;}geoCameraPrivate=true;clearTimeout(viewTimer);if(r!==region)changeRegion(r);clearGesture();center=project(geoFix.lon,geoFix.lat);const metres=Math.max(geoFix.accuracy,100);const desired=111320*Math.max(.15,Math.cos(geoFix.lat*Math.PI/180))*Math.min(100,Math.max(40,Math.min(W,H)/4))/metres;scale=clampScale(Math.max(scale,Math.min(18000,desired)));schedule();}
  function startGeo(){
   if(!window.isSecureContext||!navigator.geolocation){toast('現在地を取得できません。HTTPS対応ブラウザと位置情報設定を確認してください。');return;}
-  const generation=++geoGeneration;geoRunning=true;geoFix=null;$('#current-location-panel').hidden=false;$('#current-location-center').disabled=true;geoStatus('現在地を取得中…');
-  const onPosition=p=>{if(generation!==geoGeneration||!geoRunning)return;const c=p.coords,lat=c.latitude,lon=c.longitude,accuracy=c.accuracy;if(![lat,lon,accuracy].every(Number.isFinite)||Math.abs(lat)>85||Math.abs(lon)>180||accuracy<0){geoStatus('有効な測位結果が得られません。');return;}const first=!geoFix;geoFix={lat,lon,accuracy};const r=geoRegion(geoFix);$('#current-location-center').disabled=!r;geoStatus(r?'測位精度 半径約 '+(accuracy>=1000?(accuracy/1000).toFixed(1)+'km':Math.max(1,Math.round(accuracy))+'m'):'現在地は収録範囲外');if(first&&r)centerGeo();schedule();};
+  const generation=++geoGeneration;geoRunning=true;geoFix=null;$('#current-location-panel').hidden=false;$('#current-location-center').disabled=true;$('#current-location-explore').disabled=true;geoStatus('現在地を取得中…');
+  const onPosition=p=>{if(generation!==geoGeneration||!geoRunning)return;const c=p.coords,lat=c.latitude,lon=c.longitude,accuracy=c.accuracy;if(![lat,lon,accuracy].every(Number.isFinite)||Math.abs(lat)>85||Math.abs(lon)>180||accuracy<0){geoStatus('有効な測位結果が得られません。');return;}const first=!geoFix;geoFix={lat,lon,accuracy};const r=geoRegion(geoFix);$('#current-location-center').disabled=!r;$('#current-location-explore').disabled=!r;geoStatus(r?'測位精度 半径約 '+(accuracy>=1000?(accuracy/1000).toFixed(1)+'km':Math.max(1,Math.round(accuracy))+'m'):'現在地は収録範囲外');if(first&&r)centerGeo();schedule();};
   const onError=e=>{if(generation!==geoGeneration)return;const msg=e.code===1?'位置情報の許可がありません。iPhoneの位置情報・Webサイト設定をご確認ください。':e.code===3?'位置情報の取得がタイムアウトしました。':'現在地を取得できませんでした。';stopGeo(msg);};
   try{const id=navigator.geolocation.watchPosition(onPosition,onError,{enableHighAccuracy:true,maximumAge:10000,timeout:20000});if(generation===geoGeneration&&geoRunning)geoWatch=id;else navigator.geolocation.clearWatch(id);}catch{stopGeo('現在地を取得できませんでした。');}
  }
@@ -211,7 +211,89 @@ $('#full-search').onclick=()=>{const app=$('#app');app.classList.toggle('show-fu
 for(const b of document.querySelectorAll('[data-region]'))b.onclick=()=>changeRegion(b.dataset.region);for(const b of document.querySelectorAll('[data-group]'))b.onclick=()=>{const g=+b.dataset.group;if(enabled.has(g))enabled.delete(g);else enabled.add(g);b.setAttribute('aria-pressed',String(enabled.has(g)));sync()};
 $('#zoom-in').onclick=()=>{clearGesture();zoom(1.65)};$('#zoom-out').onclick=()=>{clearGesture();zoom(1/1.65)};$('#reset').onclick=()=>{clearGesture();fit()};$('#clear').onclick=()=>{selected=null;extraSelected=null;sync()};$('#outline-zoom').onclick=()=>{const c=selected||extraSelected;if(!c)return;center=project(c.lon,c.lat);scale=clampScale(Math.max(scale,25000));schedule()};$('#visit').onclick=()=>{if(extraSelected){window.CASTLE_PREMIUM.toggleVisit(extraSelected);return;}if(!selected)return;const c=selected,n=Object.assign(Object.create(null),records),old=n[c.id]||{},mark=!visited(c);n[c.id]={...old,visited:mark};if(save(n)){sync();if(mark)visualStamp(c.name);}};
 $('#detail-open').onclick=()=>{if(extraSelected)window.CASTLE_PREMIUM.detail(extraSelected);else if(selected)fillDetails(selected,groups[selected.group])};$('#detail-close').onclick=()=>$('#detail').close();
-$('#list-open').onclick=()=>{$('#list-title').textContent=`${names[region]} · ${visible().length}城`;$('#list-items').replaceChildren(...visible().map(result));if(!$('#list-items').childNodes.length)$('#list-items').append(el('p','表示条件に合う城がありません。','empty'));$('#list').showModal()};
+
+ // Offline-first exploration: no network request for search, sorting or records.
+ let exploreOrigin=null,exploreGeneration=0,exploreLimit=40;
+ const exploreExtra=c=>typeof c.id==='string';
+ const exploreVisited=c=>exploreExtra(c)?window.CASTLE_PREMIUM.isVisited(c):visited(c);
+ const exploreNorm=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,ch=>String.fromCharCode(ch.charCodeAt(0)-96));
+ const exploreSortName=(a,b)=>a.name.localeCompare(b.name,'ja')||String(a.id).localeCompare(String(b.id));
+ function explorePool(scope){
+  if(scope==='map')return visible();
+  const main=C.filter(c=>scope==='all'||(scope==='eu')===(c.group===3));
+  return scope==='jp'||scope==='all'?[...main,...(window.CASTLE_PREMIUM_DATA||[])]:main;
+ }
+ function exploreStatusMatch(c,mode){
+  const r=exploreExtra(c)?{}:(records[c.id]||{});
+  switch(mode){case 'new':return !exploreVisited(c);case 'visited':return exploreVisited(c);case 'planned':return r.planned===true;case 'favorite':return r.favorite===true;case 'gojoin':return !exploreExtra(c)&&c.group!==3&&!r['g御'];case 'stamp':return !exploreExtra(c)&&!r.stamp;default:return true;}
+ }
+ function exploreResetOrigin(message){
+  exploreGeneration++;exploreOrigin=null;$('#explore-gps').disabled=false;
+  const sort=$('#explore-sort');sort.querySelector('[value=near]').disabled=true;if(sort.value==='near')sort.value='number';
+  $('#explore-origin').textContent=message||'距離順を使う場合だけ、出発地点を選びます。';
+ }
+ function exploreSetOrigin(origin,label){
+  exploreOrigin={lat:origin.lat,lon:origin.lon};const sort=$('#explore-sort');sort.querySelector('[value=near]').disabled=false;sort.value='near';$('#explore-origin').textContent=label+'からの概算直線距離（移動距離ではありません）';exploreLimit=40;renderExplore();
+ }
+ function exploreOpenCastle(c,detail){
+  $('#list').close();
+  if(exploreExtra(c)){if(detail)window.CASTLE_PREMIUM.detail(c);else selectExtra(c);}
+  else{choose(c,true);if(detail)fillDetails(c,groups[c.group]);}
+ }
+ function exploreToggleCandidate(c){
+  if(exploreExtra(c))return;
+  const next=Object.assign(Object.create(null),records),before=next[c.id]||{};
+  next[c.id]={...before,planned:!before.planned};
+  try{if(save(sanitize(next))){sync();renderExplore();const btn=[...$('#list-items').querySelectorAll('[data-explore-plan]')].find(b=>b.dataset.explorePlan===String(c.id));(btn||$('#explore-status')).focus({preventScroll:true});toast(before.planned?'訪問候補から外しました':'訪問候補に保存しました');}}catch(e){toast(e.message);}
+ }
+ function renderExplore(){
+  const scope=$('#explore-scope').value,mode=$('#explore-status').value,order=$('#explore-sort').value,q=exploreNorm($('#explore-search').value.trim()).split(/\s+/).filter(Boolean);
+  const pool=explorePool(scope),items=pool.filter(c=>exploreStatusMatch(c,mode)&&q.every(t=>exploreNorm([c.name,c.area,c.place,c.query,c.reading,c.yomi,c.kind,c.num,c.owners,...(Array.isArray(c.aliases)?c.aliases:[])].filter(x=>x!==undefined).join(' ')).includes(t))).map(c=>({c,d:exploreOrigin?distance(exploreOrigin,c):null}));
+  items.sort((a,b)=>{if(order==='near'&&exploreOrigin)return a.d-b.d||exploreSortName(a.c,b.c);if(order==='area')return a.c.area.localeCompare(b.c.area,'ja')||exploreSortName(a.c,b.c);return Number(exploreExtra(a.c))-Number(exploreExtra(b.c))||(exploreExtra(a.c)?exploreSortName(a.c,b.c):a.c.id-b.c.id);});
+  $('#explore-unvisited').setAttribute('aria-pressed',String(mode==='new'));
+  $('#explore-picked').disabled=!(selected||extraSelected);
+  $('#explore-count').textContent=items.length+'城 / 対象 '+pool.length+'城 ・ 未訪問 '+items.filter(x=>!exploreVisited(x.c)).length+'城'+(items.length>exploreLimit?'（先頭 '+exploreLimit+'城を表示）':'');
+  const list=$('#list-items');list.replaceChildren();
+  if(!items.length){list.append(el('p','条件に合う城がありません。検索語や対象を変更してください。','empty'));}
+  const frag=document.createDocumentFragment();
+  for(const {c,d} of items.slice(0,exploreLimit)){
+   const extra=exploreExtra(c),record=extra?{}:(records[c.id]||{}),row=el('article',undefined,'explore-row'),main=action('',()=>exploreOpenCastle(c,true),'explore-main');
+   const mark=el('i',undefined,'mark');mark.style.background=extra?'#a96e31':pinColor(c);mark.setAttribute('aria-hidden','true');
+   const content=el('div',undefined,'explore-main-copy');content.append(el('b',c.name),el('small',[c.area,extra?'追加城郭':c.group===3?'欧州100名城':groups[c.group]+' No.'+c.num].join(' ・ ')));
+   const state=[exploreVisited(c)?'訪問済み ✓':'未訪問',record.planned?'訪問候補':'',record.favorite?'お気に入り':'',record['g御']?'御城印 ✓':'',record.stamp?'スタンプ ✓':''].filter(Boolean).join(' ・ ');
+   content.append(el('small',state,'explore-record'));if(Number.isFinite(d))content.append(el('small','直線 約 '+(d<1?Math.round(d*1000)+' m':d.toFixed(d<10?1:0)+' km'),'explore-distance'));
+   main.append(mark,content,el('span','›','explore-arrow'));main.setAttribute('aria-label',c.name+'の詳細を開く');
+   const side=el('div',undefined,'explore-side');side.append(action('地図',()=>exploreOpenCastle(c,false)));
+   if(!extra){const p=action(record.planned?'候補 ✓':'候補 ＋',()=>exploreToggleCandidate(c));p.dataset.explorePlan=String(c.id);p.setAttribute('aria-pressed',String(!!record.planned));p.setAttribute('aria-label',c.name+(record.planned?'を訪問候補から外す':'を訪問候補に追加'));side.append(p);}
+   row.append(main,side);frag.append(row);
+  }
+  list.append(frag);$('#explore-more').hidden=items.length<=exploreLimit;
+ }
+ function exploreGPS(){
+  if(!window.isSecureContext||!navigator.geolocation){$('#explore-origin').textContent='位置情報を利用できません。地図で選んだ城からも距離順にできます。';return;}
+  const token=++exploreGeneration;$('#explore-gps').disabled=true;$('#explore-origin').textContent='現在地を取得中…';
+  const success=p=>{if(token!==exploreGeneration||!$('#list').open)return;$('#explore-gps').disabled=false;const {latitude:lat,longitude:lon,accuracy}=p.coords;if(![lat,lon,accuracy].every(Number.isFinite)||Math.abs(lat)>90||Math.abs(lon)>180||accuracy<0){$('#explore-origin').textContent='有効な測位結果が得られません。';return;}const r=geoRegion({lat,lon});if(r)$('#explore-scope').value=r;exploreSetOrigin({lat,lon},'現在地（測位精度 半径約 '+(accuracy>=1000?(accuracy/1000).toFixed(1)+' km':Math.max(1,Math.round(accuracy))+' m')+'）');};
+  const fail=()=>{if(token!==exploreGeneration||!$('#list').open)return;$('#explore-gps').disabled=false;$('#explore-origin').textContent='現在地を取得できません。位置情報の許可を確認するか、選択中の城を出発地点にしてください。';};
+  try{navigator.geolocation.getCurrentPosition(success,fail,{enableHighAccuracy:false,timeout:12000,maximumAge:15000});}catch{fail();}
+ }
+ function openExplore(useGeo=false){
+  dismissMapSearch(false);setMapTools(false);exploreResetOrigin();exploreLimit=40;$('#explore-search').value='';$('#explore-scope').value='map';$('#explore-status').value='all';$('#explore-sort').value='number';$('#list-title').textContent='城を探す';
+  const dlg=$('#list');if(!dlg.open)dlg.showModal();
+  if(useGeo&&geoFix){const r=geoRegion(geoFix);if(r)$('#explore-scope').value=r;$('#explore-status').value='new';exploreSetOrigin(geoFix,'現在地（参考測位）');}
+  else renderExplore();dlg.scrollTop=0;
+ }
+ $('#list-open').onclick=()=>openExplore();
+ $('#current-location-explore').onclick=()=>openExplore(true);
+ $('#explore-search').oninput=()=>{exploreLimit=40;renderExplore();};
+ for(const id of ['explore-scope','explore-status','explore-sort'])$('#'+id).onchange=()=>{exploreLimit=40;renderExplore();};
+ $('#explore-unvisited').onclick=()=>{const n=$('#explore-status');n.value=n.value==='new'?'all':'new';exploreLimit=40;renderExplore();};
+ $('#explore-gps').onclick=exploreGPS;
+ $('#explore-picked').onclick=()=>{const c=selected||extraSelected;if(c){exploreGeneration++;$('#explore-gps').disabled=false;$('#explore-scope').value=c.group===3?'eu':'jp';exploreSetOrigin(c,c.name);}};
+ $('#explore-reset').onclick=()=>openExplore();
+ $('#explore-more').onclick=()=>{exploreLimit+=40;renderExplore();};
+ $('#list').addEventListener('close',()=>{if(!$('#list').open)exploreResetOrigin();});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden&&$('#list').open){exploreResetOrigin('画面を離れたため距離順の地点を解除しました。');renderExplore();}});
+
 $('#settings').onclick=()=>{$('#viewer-url').value=viewer;$('#options').showModal();checkOffline();refreshV5Settings()};for(const b of document.querySelectorAll('[data-close]'))b.onclick=()=>document.getElementById(b.dataset.close).close();$('#only-unvisited').onchange=e=>{unvisited=e.target.checked;sync()};
 $('#save-viewer').onclick=()=>{try{const v=validateViewer($('#viewer-url').value.trim());if(!confirm('自分が管理するビューアですか？城番号のみを渡します。'))return;localStorage.setItem(VIEW,v);viewer=v;applyPrefs();toast('登録しました')}catch(e){toast(e.message)}};$('#clear-viewer').onclick=()=>{try{localStorage.removeItem(VIEW);viewer='';$('#viewer-url').value='';applyPrefs();toast('解除しました')}catch{toast('解除できませんでした')}};
 $('#apple-open').onclick=()=>{if(!viewer){$('#settings').click();toast('Apple地図ビューアの設定が必要です。');return}const u=new URL(viewer);u.hash=new URLSearchParams({region,groups:region==='jp'?[...enabled].sort().join(','):'3',castle:selected?.id??''}).toString();window.open(u.href,'_blank','noopener,noreferrer')};

@@ -25,6 +25,14 @@ async function checkMap(){
   check($('map-display-tools').hidden,'map tools initially collapsed');$('map-tools-toggle').click();check(!$('map-display-tools').hidden,'map tools expand');$('map-tools-toggle').click();check($('map-display-tools').hidden,'map tools collapse');
   const input=$('query');input.value='五稜郭';input.dispatchEvent(new Event('input',{bubbles:true}));check(!$('search-results').hidden&&$('search-results').querySelector('.result b')?.textContent==='五稜郭','exact castle first');
   $('search-results').querySelector('.map-search-head button').click();check($('search-results').hidden&&input.value==='五稜郭','close search preserves query');$('map-search-clear').click();check(!input.value&&$('search-results').hidden,'clear search');input.blur();
+  $('list-open').click();check($('list').open,'explorer opens');check($('explore-scope').value==='map','explorer preserves map scope');
+  $('explore-scope').value='jp';$('explore-scope').dispatchEvent(new Event('change'));
+  const eq=$('explore-search');eq.value='五稜郭';eq.dispatchEvent(new Event('input'));check($('list-items').querySelector('.explore-main b')?.textContent==='五稜郭','explorer matches castle name');
+  check($('list-items').scrollWidth<=$('list-items').clientWidth+3,'explorer rows fit screen');
+  eq.value='高崎城';eq.dispatchEvent(new Event('input'));check([...$('list-items').querySelectorAll('.explore-main b')].some(b=>b.textContent==='高崎城'),'extra castles searchable');
+  $('explore-unvisited').click();check($('explore-status').value==='new','one tap unvisited filter');
+  $('explore-reset').click();check(!$('explore-search').value&&$('explore-status').value==='all','explorer reset');$('list').close();
+
   const z=$('zoom-out'),r=z.getBoundingClientRect();
   check(document.elementFromPoint(r.left+r.width/2,r.top+r.height/2)===z,'zoom-out hit target is covered');
   z.click();await settle();check(zoom()<initial,'zoom out decreases scale');
