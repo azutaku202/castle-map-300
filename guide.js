@@ -155,5 +155,32 @@ function selectTab(key,extra=false){const dlg=$(extra?'premium-castle-detail':'d
 function mergeResearch(id,old){const a=A[id];if(!a)return old||{};const d={...(old||{})};if(!d.level){for(const k of ['route','walk','accessSource'])if(a[k]!=null)d[k]=a[k];}for(const k of ['address','history','historySource','terrain'])if(a[k]&&(!d[k]||k==='address'||k==='history'&&a.historySource||k==='historySource'&&a.history))d[k]=a[k];if(String(id)==='175'&&d.museums)d.museums=d.museums.map(m=>/勝瑞城館跡.*展示室/.test(m.name)?{...m,address:'徳島県板野郡藍住町勝瑞字東勝地267-1',official:'https://aizumi-shouzui.sakura.ne.jp/iseki/access.html'}:m);return d;}
 function audit(c){const a=A[c.id]||{},d=data(c),h=history(c),m=facilities(c),r=access(c),s=walkSegments[c.id],date=day();const https=u=>{try{return new URL(u).protocol==='https:'}catch{return false}};const present=v=>typeof v==='string'&&v.trim()&&!/^(?:未確認|不明|要確認|未調査|未収録|調査中|なし)$/.test(v.trim())&&!/^(?:施設|城|公式|詳細|最新|個別|現在|通常|開館|営業|時期|季節|料金|日程|展示|予約|公開|見学|利用|所在地|住所|入館|来場|休館|現地|要|事前|各種|常設|城内|博物館|資料館|特別|企画|開催|運営|当日|運行|公開日|営業時間|所蔵|定休日|会場|サイト|案内)[^0-9０-９]{0,25}(?:参照|要確認|未確認|未照合|未公表|問い合わせ|お問い合わせ|確認)$/.test(v.trim());const distanceEvidence=Boolean(a.walkDistance?.text&&a.walkDistance?.segment&&https(a.walkDistance?.source));const qualitativeWalk=Boolean(a.walkQualitative&&https(a.walkQualitativeSource));const officialWalk=!(a.walkValidUntil&&date>a.walkValidUntil)&&[a.walk,d.walk,s?.minutes].some(v=>Number.isFinite(v)&&v>=0)&&https(a.walkSource||a.accessSource||d.accessSource);const route=Boolean(r.route&&https(r.source||a.accessSource||d.accessSource));const scope=a.routeScope|| (route?'recorded_route':'unknown');const displayUnconfirmed=m.length>0&&m.every(x=>/(?:過去の特別展|過去の企画展|展示は未確認|展示先は未確認|展示は保証しない|オンライン資料|所蔵先。|独立した資料館ではない|現在の展示は別|常設展示は未確認)/.test([x.relation,x.status,x.exhibits].filter(Boolean).join(' ')));const fields=m.map(x=>({name:x.name,missing:['exhibits','address','hours','closed','fee'].filter(k=>!present(k==='exhibits'?x.exhibits||x.description:period(x,k))),source: x.official||x.sources?.[0]||'',status:x.status||'',relation:x.relation||''}));return {history:h.items.length>0,historySourced:h.items.some(x=>x.confirmed&&https(x.source)),museum:m.length>0,museumDisplayUnconfirmed:displayUnconfirmed,museumAbsence:a.museumAbsence||null,museumStatus:a.museumStatus||'',museumFields:fields,route,scope,walk:officialWalk,walkDistance:distanceEvidence,walkQualitative:qualitativeWalk,visitStatus:a.visitStatus||'',rating:r.kind==='verified',ratingMonth:a.ratingMonth||'',ratingSources:a.ratingSources||[],missing:[...(h.items.some(x=>x.confirmed&&https(x.source))?[]:['history']),...(m.length?(displayUnconfirmed?['museum-current-status']:[]):a.museumAbsence?['museum-current-status']:['museum']),...(fields.some(x=>x.missing.length||!https(x.source))?['museum-details']:[]),...(route?[]:['route']),...(officialWalk?[]:['walking']),...(['trailhead_only','taxi_only','car_only','entry_only','museum_origin','museum_only','booking_only','car_trailhead'].includes(scope)?['route-scope']:[]),...(r.kind==='verified'?[]:['rating'])]};}
 function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kind==='walk';if(value.startsWith('walk-'))return r.kind==='walk'&&r.grade===Number(value.slice(5));if(value==='distance')return r.kind==='distance';if(value==='missing')return r.kind==='pending';return String(r.kind==='verified'?r.grade:0)===value;}
-window.CASTLE_GUIDE={access,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm};
+
+ // Offline full-text index. Build only on first search, keep name results ahead of body matches.
+ const searchRecords=new Map();
+ function resetSearch(){searchRecords.clear();}
+ function searchNorm(x){return String(x??'').normalize('NFKC').toLowerCase();}
+ function searchRecord(c){
+  const id=String(c.id);if(searchRecords.has(id))return searchRecords.get(id);
+  const h=history(c),a=h.addition||{},d=data(c),m=facilities(c);
+  const sections=[];
+  const add=(label,v)=>{const value=(Array.isArray(v)?v.flat(Infinity):[v]).filter(x=>typeof x==='string'||typeof x==='number').join(' ').trim();if(value)sections.push({label,value,norm:searchNorm(value)});};
+  add('名称',[c.name,...(c.aliases||[]),c.area,c.place,c.query,c.kind,a.kind,c.group===3?'':String(c.num??''),h.heritage?.name,h.heritage?.type,h.extra?.name]);
+  add('城主・関係勢力',[h.owners,c.owners,window.CASTLE_PEOPLE?.names?.(c)||[],h.catalog?.founder]);
+  add('歴史',h.items.map(x=>x.body));add('年表',[a.timeline||[],h.catalog?.years,h.heritage?.date,h.heritage?.special]);
+  add('見学・遺構',[a.highlights,a.terrain,d.terrain,c.address,a.address,d.address]);add('交通',[a.route,d.route]);
+  for(const x of m)add('資料館 '+x.name,[x.name,x.exhibits||x.description,x.address,x.people||[],x.aliases||[]]);
+  const record={name:searchNorm(c.name),sections,all:sections.map(x=>x.norm).join(' ')};searchRecords.set(id,record);return record;
+ }
+ function fullTextSearch(c,q){
+  const query=searchNorm(q).trim(),words=query.split(/\s+/).filter(Boolean);if(!words.length)return null;
+  const r=searchRecord(c);if(!words.every(x=>r.all.includes(x)))return null;
+  const hit=r.sections.find(x=>words.every(w=>x.norm.includes(w)))||r.sections.find(x=>words.some(w=>x.norm.includes(w)));
+  let rank=r.name===query?0:r.name.startsWith(query)?1:r.name.includes(query)?2:hit?.label==='名称'?3:hit?.label==='城主・関係勢力'?4:5;
+  const i=hit?hit.norm.indexOf(words.find(w=>hit.norm.includes(w))||''):0;
+  const start=Math.max(0,i-22),snippet=hit&&rank>=3?hit.label+'：'+(start?'…':'')+hit.value.slice(start,start+75)+(hit.value.length>start+75?'…':''):'';
+  return {rank,snippet};
+ }
+
+window.CASTLE_GUIDE={access,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm,fullTextSearch,resetSearch};
 })();
