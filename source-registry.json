@@ -14937,7 +14937,7 @@
         "津城"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": false,
         "rating": true
       },
@@ -15252,7 +15252,7 @@
         "鎌刃城"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": false,
         "rating": true
       },
@@ -15563,7 +15563,7 @@
         "飯盛城"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": false,
         "rating": true
       },
@@ -19182,7 +19182,7 @@
         "Warwick Castle"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": false,
         "rating": true
       },
@@ -21893,7 +21893,7 @@
         "Guaita and Cesta"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": true,
         "rating": true
       },
@@ -21953,13 +21953,6 @@
           ]
         },
         {
-          "url": "https://www.visitsanmarino.com/pub1/VisitSM/en/contenuto/Vivi/Funivia.html",
-          "kinds": [
-            "official"
-          ],
-          "facilities": []
-        },
-        {
           "url": "https://www.visitsanmarino.com/pub2/VisitSM/luogo/Arte-e-cultura/Seconda-Torre.html",
           "kinds": [
             "museum"
@@ -21967,6 +21960,13 @@
           "facilities": [
             "チェスタ塔 古武器博物館"
           ]
+        },
+        {
+          "url": "https://www.visitsanmarino.com/pub1/VisitSM/en/contenuto/Vivi/Funivia.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -23106,7 +23106,7 @@
         "Belgrade Fortress"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": true,
         "rating": true
       },
@@ -24745,13 +24745,6 @@
           ]
         },
         {
-          "url": "https://suomenlinna.fi/en/faq-frequently-asked-questions/",
-          "kinds": [
-            "official"
-          ],
-          "facilities": []
-        },
-        {
           "url": "https://suomenlinna.johku.com/en_US/kierrokset-ryhmille/suomenlinna-museon-liput",
           "kinds": [
             "museum"
@@ -24768,6 +24761,13 @@
           "facilities": [
             "エーレンスヴァルド博物館"
           ]
+        },
+        {
+          "url": "https://suomenlinna.fi/en/faq-frequently-asked-questions/",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -24937,7 +24937,7 @@
         "Château de Vitré"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": false,
         "rating": true
       },
@@ -24989,13 +24989,6 @@
           "facilities": []
         },
         {
-          "url": "https://www.ter.sncf.com/bretagne/decouvrir/carte-touristique-ter",
-          "kinds": [
-            "official"
-          ],
-          "facilities": []
-        },
-        {
           "url": "https://www.vitre.bzh/infos-pratiques",
           "kinds": [
             "museum"
@@ -25003,6 +24996,13 @@
           "facilities": [
             "ヴィトレ市立美術・歴史博物館"
           ]
+        },
+        {
+          "url": "https://www.ter.sncf.com/bretagne/decouvrir/carte-touristique-ter",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -25217,7 +25217,7 @@
         "Château de Tarascon"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": true,
         "rating": true
       },
@@ -26710,7 +26710,7 @@
         "Castelul Corvinilor"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": true,
         "rating": true
       },
@@ -28734,11 +28734,11 @@
         "ratingMonth": "",
         "ratingSources": [],
         "missing": [
+          "museum-current-status",
+          "museum-details",
           "route",
           "walking",
-          "rating",
-          "museum-current-status",
-          "museum-details"
+          "rating"
         ]
       },
       "sources": [
@@ -28770,8 +28770,18 @@
         {
           "url": "https://www.city.kasugai.lg.jp/bunka/bunkazai/1023948/b_shoseki.html",
           "kinds": [
-            "official",
-            "museum"
+            "museum",
+            "official"
+          ],
+          "facilities": [
+            "春日井市の発掘調査報告書（市立図書館閲覧資料）"
+          ]
+        },
+        {
+          "url": "https://www.city.kasugai.lg.jp/bunka/bunkazai/sinaihakkutsu/index.html",
+          "kinds": [
+            "museum",
+            "official"
           ],
           "facilities": [
             "春日井市の発掘調査報告書（市立図書館閲覧資料）"
@@ -28790,16 +28800,6 @@
             "official"
           ],
           "facilities": []
-        },
-        {
-          "url": "https://www.city.kasugai.lg.jp/bunka/bunkazai/sinaihakkutsu/index.html",
-          "kinds": [
-            "official",
-            "museum"
-          ],
-          "facilities": [
-            "春日井市の発掘調査報告書（市立図書館閲覧資料）"
-          ]
         },
         {
           "url": "https://www.city.kasugai.lg.jp/bunka/bunkazai/1036393.html",
@@ -34575,11 +34575,10 @@
         "lon": 138.467363
       },
       "aliases": [
-        "久能山城",
-        "久能城"
+        "久能山城"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": true,
         "rating": true
       },
@@ -34589,7 +34588,7 @@
         "museum": true,
         "museumDisplayUnconfirmed": false,
         "museumAbsence": null,
-        "museumStatus": "関連資料を収録。展示の詳細・公開条件は個別記録に従う。",
+        "museumStatus": "",
         "museumFields": [
           {
             "name": "久能山東照宮博物館",
@@ -34618,7 +34617,8 @@
         {
           "url": "https://www.toshogu.or.jp/about/history.php",
           "kinds": [
-            "history"
+            "history",
+            "official"
           ],
           "facilities": []
         },
@@ -34657,6 +34657,13 @@
           "facilities": [
             "久能山東照宮博物館"
           ]
+        },
+        {
+          "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/22/",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -34670,7 +34677,7 @@
         "川之江城"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": true,
         "rating": true
       },
@@ -34680,7 +34687,7 @@
         "museum": true,
         "museumDisplayUnconfirmed": false,
         "museumAbsence": null,
-        "museumStatus": "関連資料を収録。展示の詳細・公開条件は個別記録に従う。",
+        "museumStatus": "",
         "museumFields": [
           {
             "name": "歴史考古博物館（高原ミュージアム）",
@@ -34716,7 +34723,8 @@
         {
           "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/30/3616.html",
           "kinds": [
-            "history"
+            "history",
+            "official"
           ],
           "facilities": []
         },
@@ -34746,6 +34754,13 @@
           "facilities": [
             "川之江城天守閣 展示室"
           ]
+        },
+        {
+          "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/39/390000024200.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -34756,8 +34771,7 @@
         "lon": 134.105231
       },
       "aliases": [
-        "屋嶋城",
-        "屋島城"
+        "屋嶋城"
       ],
       "needs": {
         "museum": true,
@@ -34768,9 +34782,9 @@
         "history": true,
         "historySourced": true,
         "museum": true,
-        "museumDisplayUnconfirmed": false,
+        "museumDisplayUnconfirmed": true,
         "museumAbsence": null,
-        "museumStatus": "関連資料を収録。展示の詳細・公開条件は個別記録に従う。",
+        "museumStatus": "",
         "museumFields": [
           {
             "name": "高松市埋蔵文化財センター",
@@ -34790,6 +34804,7 @@
         "ratingMonth": "",
         "ratingSources": [],
         "missing": [
+          "museum-current-status",
           "route",
           "walking",
           "rating"
@@ -34799,7 +34814,8 @@
         {
           "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/chosa/yashimajo/index.html",
           "kinds": [
-            "history"
+            "history",
+            "official"
           ],
           "facilities": []
         },
@@ -34829,6 +34845,13 @@
           "facilities": [
             "高松市埋蔵文化財センター"
           ]
+        },
+        {
+          "url": "https://www.zekkei.info/detail/yashima-castle/",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -34850,9 +34873,9 @@
         "history": true,
         "historySourced": true,
         "museum": true,
-        "museumDisplayUnconfirmed": false,
+        "museumDisplayUnconfirmed": true,
         "museumAbsence": null,
-        "museumStatus": "関連資料を収録。展示の詳細・公開条件は個別記録に従う。",
+        "museumStatus": "",
         "museumFields": [
           {
             "name": "高松市埋蔵文化財センター",
@@ -34872,6 +34895,7 @@
         "ratingMonth": "",
         "ratingSources": [],
         "missing": [
+          "museum-current-status",
           "route",
           "walking",
           "rating"
@@ -34881,7 +34905,8 @@
         {
           "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/shiteibunkazai/shiseki/katsugajo.html",
           "kinds": [
-            "history"
+            "history",
+            "official"
           ],
           "facilities": []
         },
@@ -34911,6 +34936,13 @@
           "facilities": [
             "高松市埋蔵文化財センター"
           ]
+        },
+        {
+          "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/38/380000063200.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -34924,7 +34956,7 @@
         "柳川城"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": true,
         "rating": true
       },
@@ -34934,7 +34966,7 @@
         "museum": true,
         "museumDisplayUnconfirmed": false,
         "museumAbsence": null,
-        "museumStatus": "関連資料を収録。展示の詳細・公開条件は個別記録に従う。",
+        "museumStatus": "",
         "museumFields": [
           {
             "name": "立花家史料館",
@@ -34963,7 +34995,8 @@
         {
           "url": "https://www.city.yanagawa.fukuoka.jp/rekishibunka/bunkazai/yanagawabunkazai/yanagawabunkazai_yanagawajyo.html",
           "kinds": [
-            "history"
+            "history",
+            "official"
           ],
           "facilities": []
         },
@@ -35002,6 +35035,13 @@
           "facilities": [
             "立花家史料館"
           ]
+        },
+        {
+          "url": "https://geoshape.ex.nii.ac.jp/nrct/resource/41/410000352400.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -35012,11 +35052,10 @@
         "lon": 131.0501
       },
       "aliases": [
-        "都城",
-        "都之城"
+        "都城"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": true,
         "rating": true
       },
@@ -35026,7 +35065,7 @@
         "museum": true,
         "museumDisplayUnconfirmed": false,
         "museumAbsence": null,
-        "museumStatus": "関連資料を収録。展示の詳細・公開条件は個別記録に従う。",
+        "museumStatus": "",
         "museumFields": [
           {
             "name": "都城島津伝承館",
@@ -35062,7 +35101,8 @@
         {
           "url": "https://www.city.miyakonojo.miyazaki.jp/site/jidaibunkazai/4044.html",
           "kinds": [
-            "history"
+            "history",
+            "official"
           ],
           "facilities": []
         },
@@ -35119,6 +35159,13 @@
           "facilities": [
             "都城歴史資料館"
           ]
+        },
+        {
+          "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/46/460000157600.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -35129,11 +35176,10 @@
         "lon": 130.3592243
       },
       "aliases": [
-        "出水麓",
-        "出水外城"
+        "出水麓"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": true,
         "rating": true
       },
@@ -35143,7 +35189,7 @@
         "museum": true,
         "museumDisplayUnconfirmed": false,
         "museumAbsence": null,
-        "museumStatus": "関連資料を収録。展示の詳細・公開条件は個別記録に従う。",
+        "museumStatus": "",
         "museumFields": [
           {
             "name": "出水麓歴史館",
@@ -35172,7 +35218,8 @@
         {
           "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/39",
           "kinds": [
-            "history"
+            "history",
+            "official"
           ],
           "facilities": []
         },
@@ -35184,6 +35231,13 @@
           "facilities": [
             "出水麓歴史館"
           ]
+        },
+        {
+          "url": "https://touring.2strokegoat.com/p/kagoshima-izumi-fumoto/",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -35197,7 +35251,7 @@
         "秋月城"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": true,
         "rating": true
       },
@@ -35207,7 +35261,7 @@
         "museum": true,
         "museumDisplayUnconfirmed": false,
         "museumAbsence": null,
-        "museumStatus": "関連資料を収録。展示の詳細・公開条件は個別記録に従う。",
+        "museumStatus": "",
         "museumFields": [
           {
             "name": "朝倉市秋月博物館",
@@ -35236,7 +35290,8 @@
         {
           "url": "https://www.city.asakura.lg.jp/soshiki/33/3507.html",
           "kinds": [
-            "history"
+            "history",
+            "official"
           ],
           "facilities": []
         },
@@ -35266,6 +35321,13 @@
           "facilities": [
             "朝倉市秋月博物館"
           ]
+        },
+        {
+          "url": "https://heritagemap.nabunken.go.jp/statistic/167715-%E7%A7%8B%E6%9C%88%E5%9F%8E%E8%B7%A1.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -35276,12 +35338,10 @@
         "lon": 134.655949
       },
       "aliases": [
-        "平島館",
-        "阿波公方館",
-        "平島公方館"
+        "平島館"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": true,
         "rating": true
       },
@@ -35291,7 +35351,7 @@
         "museum": true,
         "museumDisplayUnconfirmed": false,
         "museumAbsence": null,
-        "museumStatus": "関連資料を収録。展示の詳細・公開条件は個別記録に従う。",
+        "museumStatus": "",
         "museumFields": [
           {
             "name": "阿波公方・民俗資料館",
@@ -35321,7 +35381,8 @@
           "url": "https://www.city.anan.tokushima.jp/docs/2024072300019/",
           "kinds": [
             "history",
-            "museum"
+            "museum",
+            "official"
           ],
           "facilities": [
             "阿波公方・民俗資料館"
@@ -35335,6 +35396,13 @@
           "facilities": [
             "阿波公方・民俗資料館"
           ]
+        },
+        {
+          "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/37/370000135200.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -35348,7 +35416,7 @@
         "安芸城"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": true,
         "rating": true
       },
@@ -35358,7 +35426,7 @@
         "museum": true,
         "museumDisplayUnconfirmed": false,
         "museumAbsence": null,
-        "museumStatus": "関連資料を収録。展示の詳細・公開条件は個別記録に従う。",
+        "museumStatus": "",
         "museumFields": [
           {
             "name": "安芸市立歴史民俗資料館",
@@ -35387,7 +35455,8 @@
         {
           "url": "https://www.city.aki.kochi.jp/rekimin/info/dtl.php?hdnKey=7960",
           "kinds": [
-            "history"
+            "history",
+            "official"
           ],
           "facilities": []
         },
@@ -35417,6 +35486,13 @@
           "facilities": [
             "安芸市立歴史民俗資料館"
           ]
+        },
+        {
+          "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/40/400000033600.html",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     },
@@ -35430,7 +35506,7 @@
         "因島水軍城"
       ],
       "needs": {
-        "museum": true,
+        "museum": false,
         "walk": false,
         "rating": true
       },
@@ -35440,7 +35516,7 @@
         "museum": true,
         "museumDisplayUnconfirmed": false,
         "museumAbsence": null,
-        "museumStatus": "関連資料を収録。展示の詳細・公開条件は個別記録に従う。",
+        "museumStatus": "",
         "museumFields": [
           {
             "name": "因島水軍城 本丸資料館",
@@ -35469,7 +35545,8 @@
           "kinds": [
             "history",
             "access",
-            "museum"
+            "museum",
+            "official"
           ],
           "facilities": [
             "因島水軍城 本丸資料館"
@@ -35510,6 +35587,13 @@
           "facilities": [
             "因島水軍城 本丸資料館"
           ]
+        },
+        {
+          "url": "https://famimap.jp/place/124993/%E5%9B%A0%E5%B3%B6%E6%B0%B4%E8%BB%8D%E5%9F%8E",
+          "kinds": [
+            "official"
+          ],
+          "facilities": []
         }
       ]
     }
