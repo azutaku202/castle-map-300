@@ -5,6 +5,7 @@ combine land and lakes, simplify at 0.003 degrees, then round coordinates.
 from pathlib import Path
 from importlib.metadata import distribution
 import json, struct
+from coast_codec import load_coast, save_coast
 from shapely.geometry import Polygon, box, Point
 from shapely import make_valid, unary_union
 root=Path(__file__).resolve().parent
@@ -25,6 +26,7 @@ def polys(g):
  elif hasattr(g,'geoms'):
   for h in g.geoms:yield from polys(h)
 eu=[[[[round(x,5),round(y,5)] for x,y in r.coords] for r in [p.exterior,*p.interiors]] for p in polys(land) if p.area>0]
-f=root/'main/coast.js';s=f.read_text();data=json.loads(s[s.index('{'):s.rindex('}')+1]);data['eu']=eu
-f.write_text('"use strict";\n// GSHHG 2.3.6 / basemap-data 2.0.0, adapted, LGPL-3.0-or-later. See MAP-LICENSE.txt.\nwindow.COAST='+json.dumps(data,separators=(',',':'))+';\n')
+f=root/'main/coast.js' if (root/'main/coast.js').exists() else root/'coast.js'
+data=load_coast(f); data['eu']=eu
+save_coast(f,data)
 print('Europe polygons',len(eu),'vertices',sum(len(r) for p in eu for r in p),'Valletta on land',land.covers(Point(14.513,35.899)))

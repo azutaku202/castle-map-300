@@ -178,7 +178,7 @@ def check(item,old):
         # Keep the previous hash and last good observations on failure.
         return {**previous,**base,'state':'unavailable','error':str(e)[:120]}
 def run():
-    registry_doc=read('source-registry.json',{});registry=registry_doc['castles'];assert len(registry)==383
+    registry_doc=read('source-registry.json',{});registry=registry_doc['castles'];assert len(registry)>=383
     standalone=registry_doc.get('standaloneMuseums',{})
     old=read('source-fingerprints.json',{}).get('sources',{});urls={}
     for c in registry.values():

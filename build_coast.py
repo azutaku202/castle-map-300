@@ -6,6 +6,7 @@ Europe geometry remains the prior Natural Earth public-domain dataset.
 """
 from pathlib import Path
 import json, struct
+from coast_codec import load_coast, save_coast
 from importlib.metadata import distribution
 from shapely.geometry import Polygon, box
 from shapely import make_valid, unary_union
@@ -37,6 +38,7 @@ def rings(p):return [[[round(x,5),round(y,5)] for x,y in ring.coords] for ring i
 # Keep all intermediate-resolution polygons.
 jp=[rings(p) for p in polys(land) if p.area>0]
 # Preserve existing Europe data; script can be re-run after replacing jp.
-s=(root/'main/coast.js').read_text(); old=json.loads(s[s.index('{'):s.rindex('}')+1]);old['jp']=jp
-(root/'main/coast.js').write_text('"use strict";\n// Japan: GSHHG 2.3.6 / basemap-data 2.0.0, adapted, LGPL-3.0-or-later. Europe: Natural Earth public domain. See MAP-LICENSE.txt.\nwindow.COAST='+json.dumps(old,separators=(',',':'))+';\n')
-print('Japan polygons:',len(jp),'vertices:',sum(len(r) for p in jp for r in p),'file bytes:',(root/'main/coast.js').stat().st_size)
+f=root/'main/coast.js' if (root/'main/coast.js').exists() else root/'coast.js'
+old=load_coast(f); old['jp']=jp
+save_coast(f,old)
+print('Japan polygons:',len(jp),'vertices:',sum(len(r) for p in jp for r in p),'file bytes:',f.stat().st_size)
