@@ -1,0 +1,33 @@
+name: Castle source refresh
+on:
+  push:
+    branches: [main]
+    paths: ['version.json', 'guide-data.js', 'guide.js', 'audit.cjs', 'research.js', 'museum-data.js', 'source-registry.cjs', 'source-check.py', 'nearby.py', '.github/workflows/source-refresh.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '25 19 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: castle-source-refresh
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild all 383 source lists
+        run: |
+          node audit.cjs
+          node source-registry.cjs
+      - name: Collect and compare public source information
+        run: python3 source-check.py
+      - name: Publish independent data snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add source-refresh.json source-fingerprints.json source-review-queue.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh castle source observations'
+          git push origin HEAD:main

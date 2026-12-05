@@ -1,9 +1,9 @@
 "use strict";
-const VERSION='7.5.0';
+const VERSION='8.0.0';
 const SCOPE=new URL(self.registration.scope),PREFIX='shiro-archive:'+SCOPE.href+':',CACHE=PREFIX+'v'+VERSION;
 const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./daily.css","./daily-data.js","./daily.js","./premium.css","./premium-data.js","./premium.js","./online-map.js","./accuracy-data.js","./accuracy.js","./accuracy.css","./museum-data.js","./museums.js","./museums.css","./europe-map.js","./startup-update.js","./guide-data.js","./guide.js","./guide.css","./wiki-live.js","./wiki-live.css","./source-refresh.js","./version.json"];
 const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js","daily.css","daily-data.js","daily.js","premium.css","premium-data.js","premium.js","online-map.js","accuracy-data.js","accuracy.js","accuracy.css","museum-data.js","museums.js","museums.css","europe-map.js","startup-update.js","guide-data.js","guide.js","guide.css","wiki-live.js","wiki-live.css","source-refresh.js"];
-const MANIFEST_SHA='70aedad59f6f4274e04abb12a89a79322aabe31a9a3b3ec0c3d17ddc67f129d7';
+const MANIFEST_SHA='9dcc01c30a8889dbd7ba8e26e8b1fd472be92b9e330a0067f623fcc7bce2de5b';
 const abs=f=>new URL(f,SCOPE).href;
 const UPDATE_POLICY=PREFIX+'update-policy-v1',POLICY_URL=abs('__castle_update_policy__'),APPROVAL_URL=abs('__castle_update_approval__');
 async function allowedInstall(){if(!self.registration.active||!await caches.has(UPDATE_POLICY))return true;const c=await caches.open(UPDATE_POLICY);if(!await c.match(POLICY_URL))return true;const r=await c.match(APPROVAL_URL);if(!r)return false;try{const a=await r.json();return a.version===VERSION&&Number.isFinite(a.until)&&a.until>Date.now()&&a.until<Date.now()+900000;}catch{return false;}}
@@ -20,10 +20,10 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  // A retry can reuse a complete, verified cache. Do not erase any existing active cache.
  if(existed){try{await fromCache(c);await self.skipWaiting();return}catch{}}
  try{
-  const m=await verify(await net(manifestURL),MANIFEST_SHA),j=validateManifest(await m.clone().json());
+  const m=await net(manifestURL);if(!m||!m.ok||m.status!==200||m.type==='opaque')throw Error('Response missing or invalid');const manifestBytes=await m.arrayBuffer();if(await sha(manifestBytes)!==MANIFEST_SHA)throw Error('File integrity mismatch');const j=validateManifest(JSON.parse(new TextDecoder().decode(manifestBytes)));
   for(const n of ASSET_NAMES){const a=j.assets[n],r=await verify(await net(abs(n)),a.sha256,a.bytes);if(n==='index.html')await c.put(abs('./'),r.clone());await c.put(abs(n),r);}
   // Commit marker last. No active worker can switch until all files have passed validation.
-  await c.put(manifestURL,m);await fromCache(c);
+  await c.put(manifestURL,new Response(manifestBytes,{status:200,headers:m.headers}));await fromCache(c);
   await self.skipWaiting();
  }catch(e){if(!existed)await caches.delete(CACHE);throw e;}
 })()));

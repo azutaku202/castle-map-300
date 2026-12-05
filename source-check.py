@@ -38,6 +38,7 @@ def robots_allowed(u,url):
 def retrieve(url,headers):
     for _ in range(5):
         u=public_url(url)
+        if u.hostname=='timetables.jreast.co.jp': raise ValueError('Manual review only; automated timetable retrieval disabled')
         with host_lock(u.hostname):
             if not robots_allowed(u,url): raise ValueError('robots or robots unavailable')
             delay=robots['https://'+u.netloc].crawl_delay(UA) or 1
@@ -154,6 +155,9 @@ def observe(p,final):
 
 def check(item,old):
     url,names=item;previous=old.get(url,{});stamp=now();base={'url':url,'checkedAt':stamp}
+    # Timetable site restricts automated copying/processing; retain a human review link.
+    if urllib.parse.urlsplit(url).hostname=='timetables.jreast.co.jp':
+        return {**base,'state':'link_only','error':'Manual review only; automated timetable retrieval disabled'}
     headers={'User-Agent':UA,'Accept':'text/html,application/pdf,application/json'}
     # Fetch the entire current page each run; avoids stale conditional responses.
     try:
@@ -222,9 +226,11 @@ def run():
                 for w in x.get('observed',{}).get('walking',[]):
                     discoveries.append({**w,'url':item['url'],'from':item['from'],'state':x['state'],'lastSuccess':x.get('lastSuccess')})
         output[id]={'links':links,'discoveries':discoveries[:12]}
+        output[id]['review']={'missing':c.get('review',{}).get('missing',[]),'scope':c.get('review',{}).get('scope','unknown'),'changed':sum(x['state']=='changed' for x in links),'unavailable':sum(x['state']=='unavailable' for x in links)}
     import nearby
     nearby_rows=nearby.collect(registry,read('source-refresh.json',{}))
     for id,row in output.items():row['nearby']=nearby_rows[id]
-    stamp=now();save('source-fingerprints.json',{'schema':1,'checkedAt':stamp,'sources':index});save('source-refresh.json',{'schema':1,'version':version,'checkedAt':stamp,'castles':output,'totals':{k:sum(x['state']==k for x in results) for k in ('baseline','unchanged','changed','unavailable')}})
+    stamp=now();save('source-fingerprints.json',{'schema':1,'checkedAt':stamp,'sources':index});save('source-refresh.json',{'schema':1,'version':version,'checkedAt':stamp,'castles':output,'totals':{k:sum(x['state']==k for x in results) for k in ('baseline','unchanged','changed','unavailable','link_only')}})
+    save('source-review-queue.json',{'schema':1,'checkedAt':stamp,'version':version,'castles':{id:{'name':registry[id]['name'],'review':row['review'],'candidates':row['discoveries'],'changedSources':[x['url'] for x in row['links'] if x['state']=='changed'],'unavailableSources':[x['url'] for x in row['links'] if x['state']=='unavailable'],'manualReviewSources':[x['url'] for x in row['links'] if x['state']=='link_only']} for id,row in output.items()}})
     print('Sources:',len(results),'Castles:',len(output),'Newly followed URLs:',len(pending),'Candidate-bearing castles:',sum(bool(c['discoveries']) for c in output.values()))
 if __name__=='__main__': run()
