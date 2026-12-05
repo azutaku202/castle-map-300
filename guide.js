@@ -74,7 +74,7 @@ function overview(root,c,select){
  const atlasActions=el('div',null,'ha-actions');atlasActions.append(button('歴史タイムマシンで見る',()=>openAtlas(c)),button('別の城と比較',()=>openAtlas(c,'compare')));root.append(atlasActions);
  discoveryPanel(root,c);
 }
-function traffic(root,c){const d=data(c),a=A[c.id]||{},r=access(c);const main=el('div',null,'guide-rating guide-rating-'+r.grade);main.append(el('strong',r.label),el('p',r.detail));root.append(main);routeLinks(root,c);if(a.visitStatus){note(root,'見学・交通上の注意（確認日 '+(a.checked||'未確認')+'）：'+a.visitStatus);sourceList(root,[['注意情報の出典',a.visitStatusSource]]);}if(r.kind==='walk')note(root,'総合難易度は未判定です。暫定評価は最短ルート・運行本数・実際の安全性を保証しません。');const facts=el('dl',null,'guide-facts');field(facts,'主な行き方',r.route||'公式の公共交通案内は未収録');if(a.routeScope)field(facts,'確認できた経路の範囲',({recorded_route:'記録済みの公共交通・徒歩経路',trailhead_only:'登山口付近まで。登城区間は別',taxi_only:'タクシー案内のみ',car_only:'自動車案内のみ',entry_only:'進入口のみ',museum_origin:'資料館からの経路のみ',museum_only:'資料館まで。城跡への経路は未照合',booking_only:'予約制・催行条件あり',car_trailhead:'駐車場起点の登山経路のみ'})[a.routeScope]||a.routeScope);if(a.walkDistance)field(facts,'出典に掲載された距離',a.walkDistance.segment+'：'+a.walkDistance.text);if(a.walkQualitative)field(facts,'徒歩案内の原表記',a.walkQualitative);field(facts,'登城・地形',a.terrain||d.terrain||((c.kind==='山城'||c.kind==='平山城')?'城の種別上、坂・階段の可能性があります。実際の経路は要確認。':'個別の歩行条件は未確認'));if(d.stationCandidate){const s=d.stationCandidate;field(facts,'駅との地理的な距離',s.name+'（直線約'+Number(s.km).toFixed(1)+'km）'+(s.notSuggested||s.km>10?'／推奨経路ではない':'／旧座標に基づく参考値'));}else if(!r.source){link(root,'公式の交通案内を探す ↗',officialSearch(c,c.group===3?'official public transport directions':'公共交通 アクセス 公式'));}field(facts,'開城・見学時間',period(d,'hours')||a.hours);field(facts,'休城・定休日',period(d,'closed')||a.closed);field(facts,'料金',period(d,'fee')||a.fee);root.append(facts);const fold=el('details',null,'guide-source-fold');fold.append(el('summary','評価の基準'),el('p','徒歩のみの暫定指標：10分以内＝良好、20分以内＝普通、40分以内＝悪い、40分超＝かなり悪い。総合評価は往復時刻表・運行間隔・乗換・季節制限まで確認できた場合に限る。直線距離だけでは評価しない。'));root.append(fold);if(r.kind==='verified')note(root,'総合評価の根拠となる時刻表の確認月：'+a.ratingMonth+'。ダイヤ改正・運休・臨時便は出発前に再確認してください。');else if(a.ratingMonth)note(root,'過去に照合した時刻表：'+a.ratingMonth+'。現在月の確認がないため評価を保留しています。');if(r.kind!=='verified'){const f=el('details',null,'guide-source-fold');f.append(el('summary','最新の往復時刻表を確認する'),el('p','以下は確認先です。平日・土休日の往路と帰路、運行間隔・季節制限の照合前は総合評価を確定しません。'));for(const u of a.timetableCandidates||[])link(f,'交通事業者の確認先（照合未完了） ↗',u);link(f,'公式時刻表を検索 ↗',officialSearch(c,c.group===3?'official public transport timetable':'公共交通 時刻表 平日 土休日 公式'));root.append(f);}sourceList(root,[['公式交通案内',r.source],['追加交通案内',a.accessSource],['距離の出典',a.walkDistance?.source],['徒歩案内の出典',a.walkQualitativeSource],...(a.extraSources||[]).filter(u=>u!==a.historySource).map((u,i)=>['関連案内 '+(i+1),u]),['地形・見学上の注意',a.terrainSource||a.historySource||d.official],['国土数値情報・駅参考データ（2024年）',d.stationCandidate?stationSource:null],...([...(d.ratingSources||[]),...(a.ratingSources||[])].map((u,i)=>['交通事業者の時刻表 '+(i+1),u]))]);}
+function traffic(root,c){const d=data(c),a=A[c.id]||{},r=access(c);const main=el('div',null,'guide-rating guide-rating-'+r.grade);main.append(el('strong',r.label),el('p',r.detail));root.append(main);routeLinks(root,c);if(a.visitStatus){note(root,'見学・交通上の注意（確認日 '+(a.checked||'未確認')+'）：'+a.visitStatus);sourceList(root,[['注意情報の出典',a.visitStatusSource]]);}if(r.kind==='walk')note(root,'総合難易度は未判定です。暫定評価は最短ルート・運行本数・実際の安全性を保証しません。');const facts=el('dl',null,'guide-facts');field(facts,'主な行き方',r.route||'公式の公共交通案内は未収録');if(a.routeScope)field(facts,'確認できた経路の範囲',({recorded_route:'記録済みの公共交通・徒歩経路',trailhead_only:'登山口付近まで。登城区間は別',taxi_only:'タクシー案内のみ',car_only:'自動車案内のみ',entry_only:'進入口のみ',museum_origin:'資料館からの経路のみ',museum_only:'資料館まで。城跡への経路は未照合',booking_only:'予約制・催行条件あり',car_trailhead:'駐車場起点の登山経路のみ'})[a.routeScope]||a.routeScope);if(a.walkDistance)field(facts,'出典に掲載された距離',a.walkDistance.segment+'：'+a.walkDistance.text);if(a.walkQualitative)field(facts,'徒歩案内の原表記',a.walkQualitative);field(facts,'登城・地形',a.terrain||d.terrain||((c.kind==='山城'||c.kind==='平山城')?'城の種別上、坂・階段の可能性があります。実際の経路は要確認。':'個別の歩行条件は未確認'));if(d.stationCandidate){const s=d.stationCandidate;field(facts,'駅との地理的な距離',s.name+'（直線約'+Number(s.km).toFixed(1)+'km）'+(s.notSuggested||s.km>10?'／推奨経路ではない':'／旧座標に基づく参考値'));}else if(!r.source){link(root,'公式の交通案内を探す ↗',officialSearch(c,c.group===3?'official public transport directions':'公共交通 アクセス 公式'));}field(facts,'開城・見学時間',period(d,'hours')||a.hours);field(facts,'休城・定休日',period(d,'closed')||a.closed);field(facts,'料金',period(d,'fee')||a.fee);root.append(facts);railCastlePanel(root,c);const fold=el('details',null,'guide-source-fold');fold.append(el('summary','評価の基準'),el('p','徒歩のみの暫定指標：10分以内＝良好、20分以内＝普通、40分以内＝悪い、40分超＝かなり悪い。総合評価は往復時刻表・運行間隔・乗換・季節制限まで確認できた場合に限る。直線距離だけでは評価しない。'));root.append(fold);if(r.kind==='verified')note(root,'総合評価の根拠となる時刻表の確認月：'+a.ratingMonth+'。ダイヤ改正・運休・臨時便は出発前に再確認してください。');else if(a.ratingMonth)note(root,'過去に照合した時刻表：'+a.ratingMonth+'。現在月の確認がないため評価を保留しています。');if(r.kind!=='verified'){const f=el('details',null,'guide-source-fold');f.append(el('summary','最新の往復時刻表を確認する'),el('p','以下は確認先です。平日・土休日の往路と帰路、運行間隔・季節制限の照合前は総合評価を確定しません。'));for(const u of a.timetableCandidates||[])link(f,'交通事業者の確認先（照合未完了） ↗',u);link(f,'公式時刻表を検索 ↗',officialSearch(c,c.group===3?'official public transport timetable':'公共交通 時刻表 平日 土休日 公式'));root.append(f);}sourceList(root,[['公式交通案内',r.source],['追加交通案内',a.accessSource],['距離の出典',a.walkDistance?.source],['徒歩案内の出典',a.walkQualitativeSource],...(a.extraSources||[]).filter(u=>u!==a.historySource).map((u,i)=>['関連案内 '+(i+1),u]),['地形・見学上の注意',a.terrainSource||a.historySource||d.official],['国土数値情報・駅参考データ（2024年）',d.stationCandidate?stationSource:null],...([...(d.ratingSources||[]),...(a.ratingSources||[])].map((u,i)=>['交通事業者の時刻表 '+(i+1),u]))]);}
 function museum(root,c){
  const list=facilities(c),a=A[c.id]||{},now=day();
  root.append(el('h3','関連資料館・展示施設','guide-section-heading'),el('p',list.length+'件の収録施設。城内展示・地域史館・所蔵先は区別して掲載。','guide-intro'));
@@ -160,7 +160,7 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
  // Offline full-text index. Build only on first search, keep name results ahead of body matches.
  const searchRecords=new Map();
  function resetSearch(){searchRecords.clear();}
- function searchNorm(x){return String(x??'').normalize('NFKC').toLowerCase();}
+ function searchNorm(x){return String(x??'').normalize('NFKC').toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));}
  function searchRecord(c){
   const id=String(c.id);if(searchRecords.has(id))return searchRecords.get(id);
   const h=history(c),a=h.addition||{},d=data(c),m=facilities(c);
@@ -347,6 +347,105 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
   for(const side of ['left','right']){$('history-compare-'+side+'-query').oninput=()=>atlasCompareOptions(side);$('history-compare-'+side).onchange=e=>{atlasState[side]=e.target.value;renderCompare();};}
   $('history-compare-swap').onclick=()=>{[atlasState.left,atlasState.right]=[atlasState.right,atlasState.left];for(const side of ['left','right']){$('history-compare-'+side+'-query').value='';atlasCompareOptions(side);}renderCompare();};
  }
+
+
+ // Castle-specific transport context, adapted from Offline Tools map-national396 / map-quality394.
+ // The same immutable station record is used for geographic searches, map and details.
+ // Straight-line distance is never a walking route, a timetable or an access rating.
+ const railCell=.25,railSource=window.CASTLE_RAIL_DATA;
+ let railCache=null,railHooks={},railOn=false,railChosen=null;
+ const railName=s=>s.name.endsWith('駅')?s.name:s.name+'駅';
+ const railKey=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60)).replace(/[\s・･‐‑−–—-]/g,'');
+ const railPoint=p=>p&&Number.isFinite(p.lat)&&Number.isFinite(p.lon)&&p.lat>=20&&p.lat<=46&&p.lon>=122&&p.lon<=154;
+ function railIndex(){
+  if(railCache)return railCache;
+  const grid=new Map(),rows=[],names=new Map();const records=railSource?.rows||[],routes=railSource?.routes||[];
+  for(let i=0;i<records.length;i++){const [name,lon,lat,r]=records[i],rt=routes[r];if(!rt||typeof name!=='string'||!railPoint({lat,lon}))continue;
+   const p={id:i,name,lon,lat,operator:rt[0],line:rt[1],type:rt[2],key:railKey(name)};
+   const k=Math.floor(lon/railCell)+','+Math.floor(lat/railCell);
+   if(!grid.has(k))grid.set(k,[]);grid.get(k).push(p);rows.push(p);
+   if(!names.has(p.key))names.set(p.key,[]);names.get(p.key).push(p);
+  }return railCache={grid,rows,names};
+ }
+ function railWithin(west,south,east,north){
+  if(![west,south,east,north].every(Number.isFinite)||east<west||north<south)return [];
+  west=Math.max(122,west);east=Math.min(154,east);south=Math.max(20,south);north=Math.min(46,north);
+  if(east<west||north<south)return [];
+  const {grid,rows}=railIndex(),x0=Math.floor(west/railCell),x1=Math.floor(east/railCell),y0=Math.floor(south/railCell),y1=Math.floor(north/railCell);
+  const out=[];const inside=p=>p.lon>=west&&p.lon<=east&&p.lat>=south&&p.lat<=north;
+  if((x1-x0+1)*(y1-y0+1)>1500)return rows.filter(inside);
+  for(let x=x0;x<=x1;x++)for(let y=y0;y<=y1;y++)for(const p of grid.get(x+','+y)||[])if(inside(p))out.push(p);
+  return out;
+ }
+ // Merge only close, identically named records; keep separate names and distant same-name stations.
+ function railGroup(items,limit=8){
+  const groups=[];
+  for(const entry of items){const p=entry.item,hit=groups.find(g=>g.item.key===p.key&&distanceKm(g.item,p)<=.3);
+   if(hit){const k=p.operator+'｜'+p.line;if(!hit.routes.includes(k))hit.routes.push(k);continue;}
+   if(groups.length>=limit)continue;groups.push({...entry,routes:[p.operator+'｜'+p.line]});
+  }return groups;
+ }
+ function railNearest(c,limit=5,radius=50){
+  if(c.group===3||c.region==='eu'||!railPoint(c)||!Number.isFinite(radius)||radius<=0)return [];
+  radius=Math.min(100,radius);const dy=radius/110,dx=dy/Math.max(.5,Math.cos(c.lat*Math.PI/180));
+  const rows=railWithin(c.lon-dx,c.lat-dy,c.lon+dx,c.lat+dy).map(item=>({item,km:distanceKm(c,item)})).filter(x=>x.km<=radius).sort((a,b)=>a.km-b.km||a.item.id-b.item.id);
+  return railGroup(rows,Math.max(1,Math.min(20,limit)));
+ }
+ function railSearch(q,limit=30){
+  const query=String(q||'').normalize('NFKC').trim();if(!query)return [];
+  const words=query.split(/\s+/).filter(Boolean).map(railKey).filter(Boolean);if(!words.length)return [];
+  const items=[];for(const p of railIndex().rows){const n=p.key,full=railKey(railName(p)),body=railKey(p.operator+' '+p.line),rank=words.reduce((sum,w)=>{if(sum===Infinity)return sum;return sum+(w===n||w===full?0:n.startsWith(w)||full.startsWith(w)?1:n.includes(w)||full.includes(w)?2:body.includes(w)?4:Infinity);},0);if(Number.isFinite(rank))items.push({item:p,rank});}
+  items.sort((a,b)=>a.rank-b.rank||a.item.name.localeCompare(b.item.name,'ja')||a.item.lat-b.item.lat||a.item.lon-b.item.lon);return railGroup(items,Math.max(1,Math.min(100,limit)));
+ }
+ function railRelated(station,radius=30){if(!railPoint(station))return [];return [...(window.CASTLES||[]).filter(c=>c.group!==3),...(window.CASTLE_PREMIUM_DATA||[])].filter(railPoint).map(item=>({item,km:distanceKm(station,item)})).filter(x=>x.km<=radius).sort((a,b)=>a.km-b.km||a.item.name.localeCompare(b.item.name,'ja'));}
+ function railAttribution(parent){
+  const p=el('p','出典：国土交通省 国土数値情報「鉄道データ」（2024年度・2024年12月31日時点）を加工。路線別の位置記録で、現在の営業・駅入口・停車種別・ダイヤを保証しません。','rail-note');
+  parent.append(p);const links=el('div',null,'rail-links');link(links,'国土数値情報',railSource?.source);link(links,'加工元',railSource?.processed);link(links,'CC BY 4.0',railSource?.license);parent.append(links);
+ }
+ function railCastlePanel(root,c){
+  if(c.group===3||!railPoint(c)||!railSource?.rows?.length)return;
+  const section=el('details',null,'guide-source-fold rail-castle-panel');section.append(el('summary','全国鉄道データから周辺駅を調べる'));let loaded=false;
+  section.addEventListener('toggle',()=>{if(!section.open||loaded)return;loaded=true;
+   const candidates=railNearest(c,5,50);section.append(el('p','城の収録座標から直線距離が近い駅候補。実際に利用しやすい駅・登城口・徒歩時間とは異なります。公式交通案内を優先してください。','rail-note'));
+   if(!candidates.length)section.append(el('p','収録した駅データでは半径50km以内に候補なし。'));
+   for(const s of candidates){const row=el('div',null,'rail-candidate');row.append(el('strong',railName(s.item)+'　直線約 '+s.km.toFixed(2)+'km'),el('small',s.routes.join(' ／ ')),button('この駅から周辺の城を探す',()=>openRail(s)));section.append(row);}
+   railAttribution(section);
+  });root.append(section);
+ }
+ function renderRailStation(s){
+  railChosen=s;const root=$('rail-station-result');root.replaceChildren();if(!s)return;
+  root.append(el('h3',railName(s.item)),el('p',s.routes.join(' ／ '),'rail-note'));
+  const focus=button('地図で駅と城を見る',()=>{if(railHooks.focus?.(s.item)!==false){$('rail-dialog').close();}});root.append(focus);
+  const rows=railRelated(s.item);root.append(el('h4','直線30km以内の収録城郭　'+rows.length+'件'));
+  if(!rows.length)root.append(el('p','範囲内に収録城郭はありません。','rail-note'));
+  for(const x of rows){const b=button('',()=>{if(openRelatedCastle)openRelatedCastle(String(x.item.id),$('rail-dialog'));});b.className='rail-castle-result';b.append(el('strong',x.item.name),el('span',x.item.area+' ／ 直線約 '+x.km.toFixed(2)+'km'));root.append(b);}
+ }
+ function renderRailSearch(){
+  const root=$('rail-station-list');root.replaceChildren();const q=$('rail-station-query').value.trim();if(!q){root.append(el('p','駅名・路線名・鉄道事業者から検索。例：太田、両毛線、信州中野','rail-note'));return;}
+  const list=railSearch(q,35);if(!list.length)root.append(el('p','該当する収録駅はありません。','rail-note'));
+  for(const s of list){const b=button('',()=>{renderRailStation(s);$('rail-station-result').scrollIntoView({block:'start'});});b.className='rail-castle-result';b.append(el('strong',railName(s.item)),el('span',s.routes.join(' ／ ')));root.append(b);}
+  if(list.length===35)root.append(el('p','候補が多いため、駅名を絞ってください。','rail-note'));
+ }
+ function openRail(s=null){
+  const dlg=$('rail-dialog');if(!dlg)return;const input=$('rail-station-query');input.value=s?railName(s.item):'';renderRailSearch();renderRailStation(s);
+  if(!dlg.open)dlg.showModal();$('rail-scroll').scrollTop=0;if(s)$('rail-station-result').scrollIntoView({block:'start'});
+ }
+ function railSet(on){railOn=!!on;const b=$('rail-layer-toggle');if(b){b.setAttribute('aria-pressed',String(railOn));b.textContent=railOn?'駅表示：オン':'駅表示：オフ';}railHooks.redraw?.();}
+ function initRail(h={}){
+  railHooks=h;const d=$('rail-dialog');if(!d||d.dataset.ready)return;d.dataset.ready='1';$('rail-explorer-open').onclick=()=>openRail();$('rail-layer-toggle').onclick=()=>railSet(!railOn);$('rail-station-query').oninput=()=>{renderRailStation(null);renderRailSearch();};$('rail-close').onclick=()=>d.close();railAttribution($('rail-attribution'));
+ }
+ function drawRail({region,center,scale,width,height,xy,make,inv}){
+  const layer=$('rail-stations-layer'),credit=$('rail-map-credit');if(!layer)return;layer.replaceChildren();
+  if(credit)credit.hidden=!railOn||region!=='jp';if(!railOn||region!=='jp'||!Number.isFinite(scale)||scale<250||!railSource?.rows)return;
+  const a=inv(center[0]-width/(2*scale),center[1]-height/(2*scale)),b=inv(center[0]+width/(2*scale),center[1]+height/(2*scale));
+  const candidates=railWithin(a[0],a[1],b[0],b[1]);const dots=new Set(),labelCells=new Set(),frag=document.createDocumentFragment();let count=0;
+  const spacing=scale>=3500?11:scale>=1000?18:30;for(const s of candidates){const [x,y]=xy(s.lon,s.lat);const key=Math.floor(x/spacing)+','+Math.floor(y/spacing);if(dots.has(key))continue;dots.add(key);
+   frag.append(make('rect',{x:(x-2.5).toFixed(2),y:(y-2.5).toFixed(2),width:5,height:5,rx:1,class:'rail-map-station'}));if(++count>900)break;
+   if(scale>=1500){const k=Math.floor(x/100)+','+Math.floor(y/26);if(labelCells.has(k))continue;labelCells.add(k);const t=make('text',{x:(x+6).toFixed(2),y:(y-5).toFixed(2),class:'rail-map-label'});t.textContent=railName(s);frag.append(t);}
+  }layer.append(frag);
+ }
+ const railApi={index:railIndex,within:railWithin,nearest:railNearest,search:railSearch,related:railRelated,init:initRail,draw:drawRail,setLayer:railSet,open:openRail,castlePanel:railCastlePanel};
+ window.CASTLE_RAIL=railApi;
 
 window.CASTLE_GUIDE={access,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm,fullTextSearch,resetSearch,dateRange,collectAtlasEvents,atlasFilter,compareCastle,initAtlas,openAtlas};
 })();
