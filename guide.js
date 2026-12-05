@@ -71,6 +71,7 @@ function overview(root,c,select){
  const body=a.highlights||h.items.find(x=>x.confirmed)?.body||h.items[0]?.body;
  if(body){const card=el('section',null,'guide-highlight');card.append(el('h3',a.highlights?'見学のポイント':'歴史概要'),el('p',body));const b=button('歴史・年表を見る',()=>select('hist'));b.className='guide-text-button';card.append(b);root.append(card);}
  sourceList(root,[['公式交通案内',a.accessSource||d.accessSource],['城の公式案内',d.official],['史跡資料',h.heritage?.url],['既存の城別資料',c.source],['参考位置・資料索引',c.positionSource||(/^Q\d+$/.test(String(c.id))?'https://www.wikidata.org/wiki/'+c.id+'?uselang=ja':null)]]);
+ const atlasActions=el('div',null,'ha-actions');atlasActions.append(button('歴史タイムマシンで見る',()=>openAtlas(c)),button('別の城と比較',()=>openAtlas(c,'compare')));root.append(atlasActions);
  discoveryPanel(root,c);
 }
 function traffic(root,c){const d=data(c),a=A[c.id]||{},r=access(c);const main=el('div',null,'guide-rating guide-rating-'+r.grade);main.append(el('strong',r.label),el('p',r.detail));root.append(main);routeLinks(root,c);if(a.visitStatus){note(root,'見学・交通上の注意（確認日 '+(a.checked||'未確認')+'）：'+a.visitStatus);sourceList(root,[['注意情報の出典',a.visitStatusSource]]);}if(r.kind==='walk')note(root,'総合難易度は未判定です。暫定評価は最短ルート・運行本数・実際の安全性を保証しません。');const facts=el('dl',null,'guide-facts');field(facts,'主な行き方',r.route||'公式の公共交通案内は未収録');if(a.routeScope)field(facts,'確認できた経路の範囲',({recorded_route:'記録済みの公共交通・徒歩経路',trailhead_only:'登山口付近まで。登城区間は別',taxi_only:'タクシー案内のみ',car_only:'自動車案内のみ',entry_only:'進入口のみ',museum_origin:'資料館からの経路のみ',museum_only:'資料館まで。城跡への経路は未照合',booking_only:'予約制・催行条件あり',car_trailhead:'駐車場起点の登山経路のみ'})[a.routeScope]||a.routeScope);if(a.walkDistance)field(facts,'出典に掲載された距離',a.walkDistance.segment+'：'+a.walkDistance.text);if(a.walkQualitative)field(facts,'徒歩案内の原表記',a.walkQualitative);field(facts,'登城・地形',a.terrain||d.terrain||((c.kind==='山城'||c.kind==='平山城')?'城の種別上、坂・階段の可能性があります。実際の経路は要確認。':'個別の歩行条件は未確認'));if(d.stationCandidate){const s=d.stationCandidate;field(facts,'駅との地理的な距離',s.name+'（直線約'+Number(s.km).toFixed(1)+'km）'+(s.notSuggested||s.km>10?'／推奨経路ではない':'／旧座標に基づく参考値'));}else if(!r.source){link(root,'公式の交通案内を探す ↗',officialSearch(c,c.group===3?'official public transport directions':'公共交通 アクセス 公式'));}field(facts,'開城・見学時間',period(d,'hours')||a.hours);field(facts,'休城・定休日',period(d,'closed')||a.closed);field(facts,'料金',period(d,'fee')||a.fee);root.append(facts);const fold=el('details',null,'guide-source-fold');fold.append(el('summary','評価の基準'),el('p','徒歩のみの暫定指標：10分以内＝良好、20分以内＝普通、40分以内＝悪い、40分超＝かなり悪い。総合評価は往復時刻表・運行間隔・乗換・季節制限まで確認できた場合に限る。直線距離だけでは評価しない。'));root.append(fold);if(r.kind==='verified')note(root,'総合評価の根拠となる時刻表の確認月：'+a.ratingMonth+'。ダイヤ改正・運休・臨時便は出発前に再確認してください。');else if(a.ratingMonth)note(root,'過去に照合した時刻表：'+a.ratingMonth+'。現在月の確認がないため評価を保留しています。');if(r.kind!=='verified'){const f=el('details',null,'guide-source-fold');f.append(el('summary','最新の往復時刻表を確認する'),el('p','以下は確認先です。平日・土休日の往路と帰路、運行間隔・季節制限の照合前は総合評価を確定しません。'));for(const u of a.timetableCandidates||[])link(f,'交通事業者の確認先（照合未完了） ↗',u);link(f,'公式時刻表を検索 ↗',officialSearch(c,c.group===3?'official public transport timetable':'公共交通 時刻表 平日 土休日 公式'));root.append(f);}sourceList(root,[['公式交通案内',r.source],['追加交通案内',a.accessSource],['距離の出典',a.walkDistance?.source],['徒歩案内の出典',a.walkQualitativeSource],...(a.extraSources||[]).filter(u=>u!==a.historySource).map((u,i)=>['関連案内 '+(i+1),u]),['地形・見学上の注意',a.terrainSource||a.historySource||d.official],['国土数値情報・駅参考データ（2024年）',d.stationCandidate?stationSource:null],...([...(d.ratingSources||[]),...(a.ratingSources||[])].map((u,i)=>['交通事業者の時刻表 '+(i+1),u]))]);}
@@ -182,5 +183,166 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
   return {rank,snippet};
  }
 
-window.CASTLE_GUIDE={access,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm,fullTextSearch,resetSearch};
+
+ // History atlas: the source's date label remains authoritative. The map depicts
+ // present-day reference coordinates of places associated with documented events,
+ // never reconstructed territorial control or a castle's existence on a chosen day.
+ const atlasCategories=['築城・建築','戦乱・軍事','城主・政治','廃城・破却','保存・文化財','その他'];
+ const atlasState={mode:'time',region:'jp',area:'',year:1600,span:'25',category:'all',query:'',focus:null,limit:60,left:'',right:''};
+ const atlasCoast=new Map();let atlasCache=null;
+ const atlasCastles=()=>[...(window.CASTLES||[]),...(window.CASTLE_PREMIUM_DATA||[]).map(c=>({...c,group:4}))];
+ const atlasRegion=c=>c.group===3?'eu':'jp';
+ const atlasClean=s=>String(s??'').normalize('NFKC').toLowerCase();
+ const validYear=n=>Number.isInteger(n)&&n>=1&&n<=9999;
+ function dateRange(label){
+  const s=String(label||'').normalize('NFKC').trim().replace(/[～〜–—]/g,'~').replace(/\s+/g,'');
+  let m=s.match(/^(\d{1,4})-(\d{2})-(\d{2})$/);
+  if(m&&validYear(+m[1]))return {start:+m[1],end:+m[1],precision:'年月日'};
+  m=s.match(/^(\d{1,4})年?(?:~)(\d{1,4})年(?:度)?(?:頃)?$/);
+  if(m){let a=+m[1],b=+m[2];if(m[2].length<m[1].length){const n=10**m[2].length;b=Math.floor(a/n)*n+b;if(b<a)b+=n;}if(validYear(a)&&validYear(b)&&b>=a)return {start:a,end:b,precision:s.includes('頃')?'概算の範囲':s.includes('年度')?'年度の範囲':'年の範囲'};}
+  m=s.match(/^(\d{1,2})世紀(?:前半|後半|初頭|末|中頃|半ば|頃)?~(\d{1,2})世紀(?:前半|後半|初頭|末|中頃|半ば|頃)?$/)||s.match(/^(\d{1,2})~(\d{1,2})世紀(?:頃)?$/);
+  if(m&&+m[1]>=1&&+m[2]>=+m[1])return {start:(+m[1]-1)*100+1,end:+m[2]*100,precision:'世紀の広い範囲'};
+  m=s.match(/^(\d{1,2})世紀(?:前半|後半|初頭|末|中頃|半ば|頃)?$/);
+  if(m&&+m[1]>=1)return {start:(+m[1]-1)*100+1,end:+m[1]*100,precision:'世紀の広い範囲'};
+  m=s.match(/^(\d{1,4})年代$/);
+  if(m&&validYear(+m[1]))return {start:+m[1],end:+m[1]+9,precision:'年代の範囲'};
+  m=s.match(/^(\d{1,4})年(?:\d{1,2}月(?:\d{1,2}日)?)?(?:頃|以降|以後|以前|年度|度)?$/);
+  if(m&&validYear(+m[1]))return {start:+m[1],end:+m[1],precision:/以降|以後|以前/.test(s)?'起点・終点（範囲未確定）':s.includes('頃')?'概算の年':s.includes('年度')?'年度':s.includes('月')?'月日を含む原表記':'年'};
+  return {start:null,end:null,precision:'西暦未換算'};
+ }
+ function eventCategory(body,forced){
+  if(forced)return forced;
+  if(/(?:国史跡|史跡|文化財|世界遺産|国宝|重要文化財).{0,12}(?:指定|登録)|(?:指定|登録).{0,10}(?:史跡|文化財)|発掘|保存|復元|修復|再建|移築|公園|博物館|整備事業|公開/.test(body))return '保存・文化財';
+  if(/廃城|破却|取り壊|解体|焼失|撤去/.test(body))return '廃城・破却';
+  if(/合戦|戦い|攻撃|攻め|攻略|落城|包囲|降伏|開城|戦争|敗北|戦闘|出兵/.test(body))return '戦乱・軍事';
+  if(/築城|築造|造営|建設|工事|建築|完成|改修|修築|建て/.test(body))return '築城・建築';
+  if(/入城|入封|領有|支配|移転|城主|改易|本拠|藩主|政庁|補任|統治/.test(body))return '城主・政治';
+  return 'その他';
+ }
+ function collectAtlasEvents(castles=atlasCastles()){
+  const out=[],seen=new Set();
+  for(const c of castles){
+   const h=history(c),a=h.addition||{},heritage=h.heritage;
+   function add(date,body,source,forced){
+    if(typeof date!=='string'||!date.trim()||typeof body!=='string'||!body.trim())return;
+    const key=[String(c.id),date,body].join('|');if(seen.has(key))return;seen.add(key);
+    const range=dateRange(date),safe=typeof source==='string'&&/^https:\/\/[^ ]+/i.test(source)?source:'';
+    out.push({id:key,c,date,body,source:safe,category:eventCategory(body,forced),...range});
+   }
+   for(const row of a.timeline||[])if(Array.isArray(row))add(row[0],row[1],a.timelineSource||a.historySource);
+   if(heritage?.date&&heritage?.type)add(heritage.date,heritage.name+'：'+heritage.type+'の指定年月日（指定資料）',heritage.url,'保存・文化財');
+   if(heritage?.special&&heritage.special!==heritage.date)add(heritage.special,heritage.name+'：特別指定年月日（指定資料）',heritage.url,'保存・文化財');
+  }
+  return out.sort((a,b)=>(a.start??10000)-(b.start??10000)||(a.end??10000)-(b.end??10000)||a.c.name.localeCompare(b.c.name,'ja')||a.body.localeCompare(b.body,'ja'));
+ }
+ function atlasEvents(){return atlasCache||(atlasCache=collectAtlasEvents());}
+ function atlasFilter(events,filters={}){
+  const words=atlasClean(filters.query).trim().split(/\s+/).filter(Boolean),span=filters.span??'all',center=Number(filters.year??1600),width=Number(span),category=filters.category||'all';
+  return events.filter(e=>{
+   if(filters.region&&atlasRegion(e.c)!==filters.region||filters.area&&e.c.area!==filters.area||category!=='all'&&e.category!==category)return false;
+   if(span==='undated'){if(e.start!==null)return false;}
+   else if(span!=='all'){if(e.start===null||!Number.isFinite(width)||e.start>center+width||e.end<center-width)return false;}
+   const text=atlasClean([e.c.name,e.c.area,...(e.c.aliases||[]),e.date,e.body,e.category,history(e.c).owners].join(' '));return words.every(w=>text.includes(w));
+  });
+ }
+ function compareCastle(c){
+  if(!c)return null;const h=history(c),a=h.addition||{},r=access(c),m=facilities(c),ev=atlasEvents().filter(e=>String(e.c.id)===String(c.id));
+  const known=h.items.filter(x=>x.confirmed&&x.source),first=known[0]||h.items[0];
+  return {c,kind:a.kind||c.kind||'未収録',owners:h.owners||h.catalog?.founder||'未収録',summary:first?.body||'歴史解説は未収録',source:first?.source||'',sourced:known.length>0,highlights:a.highlights||'個別の見学ポイントは未収録',heritage:h.heritage?.type||'指定種別は未収録',heritageSource:h.heritage?.url||'',access:r.label||'未判定',accessSource:r.source||'',museums:m,events:ev,position:c.positionSource||c.source||'',positionNote:c.positionNote||'地図上の参考地点。現地の入口・城域を示すとは限らない。'};
+ }
+ function atlasSvg(tag,attrs={}){
+  const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));return n;
+ }
+ function atlasProject(region){
+  const [west,south,east,north]=region==='eu'?[-11,35,51,61]:[122,24,146.4,46],width=560,height=300,pad=12;
+  const cos=Math.cos((south+north)/2*Math.PI/180),scale=Math.min((width-2*pad)/((east-west)*cos),(height-2*pad)/(north-south));
+  const x0=(width-(east-west)*cos*scale)/2,y0=(height-(north-south)*scale)/2;
+  return (lon,lat)=>[x0+(lon-west)*cos*scale,y0+(north-lat)*scale];
+ }
+ function atlasLand(region,project){
+  if(atlasCoast.has(region))return atlasCoast.get(region);
+  let path='';
+  try{for(const poly of window.COAST?.[region]||[])for(const ring of poly){if(ring.length<3)continue;const stride=Math.max(1,Math.floor(ring.length/350));let part='';for(let i=0;i<ring.length;i+=stride){const p=project(...ring[i]);if(!p.every(Number.isFinite))continue;part+=(part?'L':'M')+p.map(x=>x.toFixed(1)).join(',');}if(part)path+=part+'Z';}}catch{}
+  atlasCoast.set(region,path);return path;
+ }
+ function renderAtlasMap(events){
+  const svg=$('history-atlas-map');svg.replaceChildren();const project=atlasProject(atlasState.region),land=atlasLand(atlasState.region,project);
+  svg.append(atlasSvg('rect',{width:560,height:300,class:'ha-water'}));
+  if(land)svg.append(atlasSvg('path',{d:land,class:'ha-land','fill-rule':'evenodd','pointer-events':'none'}));
+  const points=new Map();
+  for(const e of events){const c=e.c;if(!Number.isFinite(c.lat)||!Number.isFinite(c.lon))continue;const [x,y]=project(c.lon,c.lat);if(x<0||x>560||y<0||y>300)continue;const k=Math.round(x/11)+':'+Math.round(y/11),p=points.get(k)||{x,y,ids:new Set(),names:new Set(),count:0};p.ids.add(String(c.id));p.names.add(c.name);p.count++;points.set(k,p);}
+  for(const p of points.values()){
+   const focused=atlasState.focus&&[...p.ids].some(x=>atlasState.focus.has(x)),g=atlasSvg('g',{transform:'translate('+p.x.toFixed(1)+' '+p.y.toFixed(1)+')',role:'button',tabindex:0,'aria-label':[...p.names].join('、')+' '+p.count+'件',class:'ha-pin'+(focused?' focused':'')});
+   const multi=p.ids.size>1,r=multi?Math.min(13,6+Math.log2(p.ids.size)*2):5;
+   g.append(atlasSvg('circle',{r}));if(multi){const t=atlasSvg('text',{y:3.5,'text-anchor':'middle'});t.textContent=p.ids.size;g.append(t);}const title=atlasSvg('title');title.textContent=[...p.names].join('、')+'（'+p.count+'件）';g.append(title);
+   const activate=()=>{atlasState.focus=atlasState.focus&&atlasState.focus.size===p.ids.size&&[...p.ids].every(id=>atlasState.focus.has(id))?null:p.ids;atlasState.limit=60;renderAtlas();$('history-atlas-results').focus({preventScroll:true});};
+   g.addEventListener('click',activate);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate();}});svg.append(g);
+  }
+ }
+ function atlasOpenCastle(c){const d=$('history-atlas-dialog');if(openRelatedCastle&&d)openRelatedCastle(String(c.id),d);}
+ function atlasSource(parent,label,source){if(source)link(parent,label,source);else parent.append(el('span','出典リンク未収録','ha-muted'));}
+ function atlasEventCard(e){
+  const card=el('article',null,'ha-event'),meta=el('div',null,'ha-event-meta');
+  meta.append(el('span',e.date,'ha-date'),el('span',e.precision,'ha-muted'),el('span',e.category,'ha-tag'));card.append(meta,el('strong',e.c.name+' · '+e.c.area),el('p',e.body));
+  const actions=el('div',null,'ha-actions');actions.append(button('城の詳細',()=>atlasOpenCastle(e.c)),button('比較する',()=>{if(!atlasState.left||atlasState.left===String(e.c.id))atlasState.left=String(e.c.id);else atlasState.right=String(e.c.id);setAtlasMode('compare');}));atlasSource(actions,'出典 ↗',e.source);card.append(actions);return card;
+ }
+ function renderAtlas(){
+  if(atlasState.mode!=='time')return;
+  const events=atlasFilter(atlasEvents(),atlasState),shown=atlasState.focus?events.filter(e=>atlasState.focus.has(String(e.c.id))):events,range=atlasState.span==='all'?'全収録年代':atlasState.span==='undated'?'西暦未換算の出来事':atlasState.year+'年'+(Number(atlasState.span)?' ± '+atlasState.span+'年':'');
+  $('history-atlas-year-label').textContent=range;$('history-atlas-year').disabled=['all','undated'].includes(atlasState.span);
+  $('history-atlas-count').textContent=events.length+'件・'+new Set(events.map(e=>String(e.c.id))).size+'城郭'+(atlasState.focus?'／地図で選択中 '+shown.length+'件':'');
+  $('history-atlas-clear-focus').hidden=!atlasState.focus;
+  renderAtlasMap(events);
+  const list=$('history-atlas-results');list.replaceChildren();
+  if(!shown.length)list.append(el('p','条件に一致する収録年表はありません。出来事が存在しなかったことを意味しません。','ha-muted'));
+  for(const e of shown.slice(0,atlasState.limit))list.append(atlasEventCard(e));
+  if(shown.length>atlasState.limit)list.append(button('さらに表示（残り'+(shown.length-atlasState.limit)+'件）',()=>{const old=atlasState.limit;atlasState.limit+=60;renderAtlas();const first=list.children[old];if(first)first.scrollIntoView({block:'nearest'});}));
+ }
+ function atlasAreas(){const s=$('history-atlas-area');s.replaceChildren();const opt=el('option','全地域');opt.value='';s.append(opt);for(const area of [...new Set(atlasCastles().filter(c=>atlasRegion(c)===atlasState.region).map(c=>c.area))]){const o=el('option',area);o.value=area;s.append(o);}if(![...s.options].some(o=>o.value===atlasState.area))atlasState.area='';s.value=atlasState.area;}
+ function atlasCompareOptions(side){
+  const sel=$('history-compare-'+side),q=atlasClean($('history-compare-'+side+'-query').value).trim(),keep=atlasState[side],cs=atlasCastles(),words=q.split(/\s+/).filter(Boolean);
+  const items=cs.filter(c=>String(c.id)===keep||words.every(w=>atlasClean([c.name,c.area,...(c.aliases||[]),history(c).owners].join(' ')).includes(w))).sort((a,b)=>a.name.localeCompare(b.name,'ja'));
+  sel.replaceChildren();const empty=el('option','城を選択（'+items.length+'件）');empty.value='';sel.append(empty);for(const c of items){const o=el('option',c.name+' · '+c.area);o.value=String(c.id);sel.append(o);}sel.value=keep;
+ }
+ function renderCompare(){
+  const root=$('history-compare-results'),cs=atlasCastles(),a=compareCastle(cs.find(c=>String(c.id)===atlasState.left)),b=compareCastle(cs.find(c=>String(c.id)===atlasState.right));root.replaceChildren();
+  if(!a&&!b){root.append(el('p','左右の城を選ぶと、同じ項目を並べて比較できます。','ha-muted'));return;}
+  if(a&&b&&String(a.c.id)===String(b.c.id))root.append(el('p','同じ城が選択されています。別の城を選択してください。','ha-muted'));
+  const grid=el('div',null,'ha-compare-grid');
+  for(const x of [a,b]){const col=el('section',null,'ha-compare-card');if(!x){col.append(el('p','城を選択してください。','ha-muted'));grid.append(col);continue;}
+   col.append(el('h3',x.c.name),el('p',x.c.area+' · '+x.kind,'ha-muted'),button('城の詳細を開く',()=>atlasOpenCastle(x.c)));
+   const info=el('dl',null,'ha-compare-facts');for(const [k,v] of [['城主・勢力',x.owners],['文化財指定',x.heritage],['交通評価',x.access],['収録関連施設',x.museums.length+'件'],['収録年表',x.events.length+'件']]){info.append(el('dt',k),el('dd',v));}col.append(info);
+   col.append(el('h4','歴史解説'),el('p',x.summary),el('p',x.sourced?'個別出典付き':'参考解説（個別出典未収録）','ha-muted'));atlasSource(col,'歴史解説の出典 ↗',x.source);
+   col.append(el('h4','見学・遺構'),el('p',x.highlights),el('h4','年表'),el('p',x.events.length?'':'個別年表は未収録。','ha-muted'));
+   for(const e of x.events){const p=el('p',null,'ha-compare-event');p.append(el('strong',e.date+' '),document.createTextNode(e.body));if(e.source)link(p,' 出典 ↗',e.source);col.append(p);}
+   col.append(el('h4','関連資料館'));if(!x.museums.length)col.append(el('p','未収録。施設が存在しないという意味ではありません。','ha-muted'));for(const m of x.museums){const p=el('p',m.name);if(m.official)link(p,' 公式・参照先 ↗',m.official);col.append(p);}
+   const sources=el('div',null,'ha-source-links');if(x.heritageSource)link(sources,'文化財資料 ↗',x.heritageSource);if(x.accessSource)link(sources,'交通案内 ↗',x.accessSource);if(x.position)link(sources,'位置・参照資料 ↗',x.position);col.append(sources,el('p',x.positionNote,'ha-muted'));grid.append(col);
+  }root.append(grid);
+ }
+ function setAtlasMode(mode){
+  atlasState.mode=mode==='compare'?'compare':'time';$('history-atlas-time-panel').hidden=atlasState.mode!=='time';$('history-atlas-compare-panel').hidden=atlasState.mode!=='compare';$('history-atlas-time-tab').setAttribute('aria-pressed',String(atlasState.mode==='time'));$('history-atlas-compare-tab').setAttribute('aria-pressed',String(atlasState.mode==='compare'));
+  if(atlasState.mode==='time')renderAtlas();else{atlasCompareOptions('left');atlasCompareOptions('right');renderCompare();}
+ }
+ function openAtlas(c=null,mode='time'){
+  const dlg=$('history-atlas-dialog');if(!dlg)return;
+  if(c&&mode==='time'){atlasState.region=atlasRegion(c);atlasState.area='';atlasState.span='all';atlasState.category='all';atlasState.query=c.name;atlasState.focus=null;atlasState.limit=60;}
+  if(c&&mode==='compare'){atlasState.left=String(c.id);if(atlasState.right===atlasState.left)atlasState.right='';}
+  $('history-atlas-region').value=atlasState.region;atlasAreas();$('history-atlas-year').value=atlasState.year;$('history-atlas-span').value=atlasState.span;$('history-atlas-category').value=atlasState.category;$('history-atlas-query').value=atlasState.query;
+  if(!dlg.open)dlg.showModal();setAtlasMode(mode);$('history-atlas-scroll').scrollTop=0;
+ }
+ function initAtlas(){
+  const dlg=$('history-atlas-dialog');if(!dlg||dlg.dataset.ready)return;dlg.dataset.ready='true';
+  const launch=$('history-atlas-open');if(launch)launch.onclick=()=>openAtlas();
+  $('history-atlas-close').onclick=()=>dlg.close();$('history-atlas-time-tab').onclick=()=>setAtlasMode('time');$('history-atlas-compare-tab').onclick=()=>setAtlasMode('compare');
+  const reset=()=>{atlasState.focus=null;atlasState.limit=60;renderAtlas();};
+  for(const [id,key] of [['history-atlas-region','region'],['history-atlas-area','area'],['history-atlas-span','span'],['history-atlas-category','category'],['history-atlas-query','query'],['history-atlas-year','year']]){
+   $(id).addEventListener(key==='year'||key==='query'?'input':'change',e=>{atlasState[key]=key==='year'?Number(e.target.value):e.target.value;if(key==='region'){atlasState.area='';atlasAreas();}reset();});
+  }
+  $('history-atlas-clear-focus').onclick=reset;
+  $('history-atlas-reset').onclick=()=>{Object.assign(atlasState,{area:'',year:1600,span:'25',category:'all',query:'',focus:null,limit:60});openAtlas();};
+  for(const side of ['left','right']){$('history-compare-'+side+'-query').oninput=()=>atlasCompareOptions(side);$('history-compare-'+side).onchange=e=>{atlasState[side]=e.target.value;renderCompare();};}
+  $('history-compare-swap').onclick=()=>{[atlasState.left,atlasState.right]=[atlasState.right,atlasState.left];for(const side of ['left','right']){$('history-compare-'+side+'-query').value='';atlasCompareOptions(side);}renderCompare();};
+ }
+
+window.CASTLE_GUIDE={access,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm,fullTextSearch,resetSearch,dateRange,collectAtlasEvents,atlasFilter,compareCastle,initAtlas,openAtlas};
 })();
