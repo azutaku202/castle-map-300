@@ -1,5 +1,5 @@
 {
-  "version": "9.8.0",
+  "version": "9.9.0",
   "files": [
     "./",
     "./index.html",
@@ -44,21 +44,22 @@
     "./castle-game.js",
     "./castle-game.css",
     "./offline-detail.js",
+    "./terrain-overview.js",
     "./terrain.js",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 51967,
-      "sha256": "14aa8e4574b04f671349a08f858e7513e3e59b6e7958dc77046169555e085948"
+      "bytes": 52016,
+      "sha256": "6941dc0485e2962d2adfea86863ac587acbfacd00f3a938d86f9a1c8050bc5f8"
     },
     "style.css": {
-      "bytes": 44066,
-      "sha256": "1f0b7c715c76ebb9efcd8c4e5186bd417cc5d128f3aea1de3c64909b9ef053d2"
+      "bytes": 44913,
+      "sha256": "2dee483e2228adddcc7e9df48651e2b138ee9ad294a41fcfafc7f47b3c217866"
     },
     "app.js": {
-      "bytes": 130013,
-      "sha256": "8fef86cfc3dd4ce76d1aeb2dbaeddbeb589b1af71d601bdb80356529b4db9df2"
+      "bytes": 130037,
+      "sha256": "d0d796257921208d2498768a97fc05a2223dc0b44745d263f77ff08391a91080"
     },
     "data.js": {
       "bytes": 221390,
@@ -217,8 +218,12 @@
       "sha256": "7ab541629b11c5e1c29951a3645e2e61d3d023917efa641c1943c3135b820522"
     },
     "terrain.js": {
-      "bytes": 24503,
-      "sha256": "e65ad4a2b41f351a1df1bcd80cbd01637018a66cde37b03e2b3adbaa61160237"
+      "bytes": 34563,
+      "sha256": "e03d7091e13d41ee91e25b6d67d730ff23f7643dc2469016274d26104778e209"
+    },
+    "terrain-overview.js": {
+      "bytes": 4608,
+      "sha256": "9e74d35fafbda093c0b9d1faf26789cbe9404cb057bc0a4b7d830fb91ee4c1d6"
     }
   }
 }
