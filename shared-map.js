@@ -576,15 +576,22 @@ function mount(h){
 // These are conservative display windows, not a sovereignty polygon. Detailed
 // tiles inside them may show their original coast; elsewhere use the outline
 // clip to prevent foreign mainland/nearby island geometry appearing.
-const DOMESTIC_COAST_WINDOWS=[
- [131.35,33.0,142.55,41.72],[130.5,32.9,132.5,35.25],
- [128.5,30.5,132.9,34.1],[129.02,34.0,129.74,34.83],
- [139.0,41.2,145.95,45.67],[145.1,43.05,146.75,44.67],[146.7,44.25,149.12,45.68],
- [122.85,24.0,128.55,27.7],[127.85,26.7,131.4,30.95],
- [138.8,23.9,143.4,35.5],[136.0,20.35,136.16,20.5],[153.92,24.23,154.08,24.35],
+
+ // Conservative detailed-display windows; these are not international borders
+ // or territorial-water claims. Outside them use the Japan-only coastline.
+ const DOMESTIC_COAST_WINDOWS=[
+ [131.35,33,142.55,41.72],[130.5,32.9,132.5,35.25],
+ [129.45,30.5,132.9,34.05],[129.02,34,129.74,34.83],
+ [139,41.2,145.95,45.67],[145.1,43.05,146.75,44.67],[146.7,44.25,149.12,45.68],
+ [122.85,24,128.55,27.7],[127.85,26.7,131.4,30.95],
+ [138.8,23.9,143.4,35.5],[136,20.35,136.16,20.5],[153.92,24.23,154.08,24.35],
  [131.82,37.18,131.93,37.29]
-];
-function domesticCoastWindow(lo,hi){return DOMESTIC_COAST_WINDOWS.some(b=>lo[0]>=b[0]&&lo[1]>=b[1]&&hi[0]<=b[2]&&hi[1]<=b[3])}
+ ];
+ function domesticCoastWindow(lo,hi){return DOMESTIC_COAST_WINDOWS.some(b=>lo[0]>=b[0]&&lo[1]>=b[1]&&hi[0]<=b[2]&&hi[1]<=b[3])}
+ // Only delete individually stored records wholly within these conservative
+ // exclusion windows. Mixed national PMTiles must be kept intact.
+ const FOREIGN_ONLY_WINDOWS=[[116,20,122.4,55],[122.4,33.9,128.9,55],[128.9,35,130.45,45.8],[130.45,45.85,156,60]];
+ function foreignOnly(b){return Array.isArray(b)&&b.length===4&&b.every(Number.isFinite)&&b[0]<=b[2]&&b[1]<=b[3]&&FOREIGN_ONLY_WINDOWS.some(a=>b[0]>=a[0]&&b[1]>=a[1]&&b[2]<=a[2]&&b[3]<=a[3])}
 let outlineCache={d:'',path:null},lastView=null,tileRevision=0,lastPaintKey='',tileFrame=0;
 function scheduleTilePaint(){
  if(tileFrame||!lastView||document.hidden)return;
@@ -631,7 +638,7 @@ function renderShared(v){
    ctx.setTransform(rx,0,0,ry,0,0);
    draw(ctx,{a,b,res,w:v.width,h:v.height,region:v.region,nativeCoast,landColor,seaColor,screen:p=>[(p[0]-a[0])/res,(b[1]-p[1])/res],layers:{roads:true,rail:true,buildings:true,water:true,land:true,boundaries:v.region!=='jp',places:true}});
   }finally{ctx.restore()}
-  lastPaintKey=paintKey;if(problem)status.textContent=problem;
+  paintFerries(ctx);lastPaintKey=paintKey;if(problem)status.textContent=problem;
  }catch(e){hide();status.textContent='詳細地図を描画できません：'+e.message+'。概略地図を表示しています。'}
 }
 function requestTile(rec,z,x,y,k){if(cache.has(k)){const value=cache.get(k);cache.delete(k);cache.set(k,value);return}if(pending.has(k))return;pending.add(k);queue.push({rec,z,x,y,k})}
@@ -673,15 +680,39 @@ function featureGeometry(q){
 }
 function cachedTextWidth(ctx,name){if(textWidths.has(name))return textWidths.get(name);const w=Math.min(180,ctx.measureText(name).width);textWidths.set(name,w);if(textWidths.size>1024)textWidths.delete(textWidths.keys().next().value);return w}
 
-function draw(ctx,view){visiblePoints=[];hitPoints394=[];if(!active){if($('coverage393'))$('coverage393').textContent='概略地図 · 詳細地図を保存すると施設名・道路が表示されます';return}const rec=active,h=rec.archive.h,a=view.a,b=view.b,lo=merc(h.bounds.slice(0,2)),hi=merc(h.bounds.slice(2));if(a[0]>hi[0]||b[0]<lo[0]||a[1]>hi[1]||b[1]<lo[1]){$('coverage393').textContent='この範囲の詳細地図は未保存';wanted=new Set();return}let z=clamp(Math.round(Math.log2(WORLD/(256*view.res))),h.min,h.max),n,step,x0,x1,y0,y1;
+
+ // Keep source line components separate. Do not close lines, join endpoints,
+ // interpolate across missing tiles, or use the terrestrial coastline clip.
+ let ferryFrame=null;
+ function isFerry(q){return q.type===2&&(q.layer==='ferries'||q.props?.kind==='ferry'||q.props?.class==='ferry'||q.props?.route==='ferry')}
+ function traceFerry(ctx,paths,px){
+  for(const path of paths||[]){if(path.length<2)continue;for(let j=0;j<path.length;j++){const p=px(path[j]);if(j)ctx.lineTo(p[0],p[1]);else ctx.moveTo(p[0],p[1])}}
+ }
+ function paintFerries(ctx,frame=ferryFrame){
+  if(!frame||!frame.view.layers.rail)return;
+  const {tiles,step,view,lo,hi}=frame,width=step/view.res;
+  ctx.save();ctx.strokeStyle='#537e9a';ctx.lineWidth=1.35;ctx.lineCap='butt';ctx.lineJoin='round';ctx.setLineDash([]);
+  const lower=view.screen(lo),upper=view.screen(hi);ctx.beginPath();ctx.rect(lower[0],upper[1],upper[0]-lower[0],lower[1]-upper[1]);ctx.clip();
+  for(const t of tiles){
+   const f=cache.get(t.k);if(!f)continue;
+   const grouped=groupLayers394(f),lines=[...(grouped.get('ferries')||[]),...(grouped.get('streets')||[]).filter(isFerry),...(grouped.get('bridges')||[]).filter(isFerry)];
+   if(!lines.length)continue;
+   const xy=view.screen([t.x*step-WORLD/2,WORLD/2-t.y*step]);
+   ctx.save();ctx.beginPath();ctx.rect(xy[0],xy[1],width,width);ctx.clip();ctx.beginPath();
+   for(const q of lines)if(isFerry(q)&&q.extent>0)traceFerry(ctx,q.paths,p=>[xy[0]+p[0]/q.extent*width,xy[1]+p[1]/q.extent*width]);
+   ctx.stroke();ctx.restore()
+  }ctx.restore()
+ }
+
+function draw(ctx,view){ferryFrame=null;visiblePoints=[];hitPoints394=[];if(!active){if($('coverage393'))$('coverage393').textContent='概略地図 · 詳細地図を保存すると施設名・道路が表示されます';return}const rec=active,h=rec.archive.h,a=view.a,b=view.b,lo=merc(h.bounds.slice(0,2)),hi=merc(h.bounds.slice(2));if(a[0]>hi[0]||b[0]<lo[0]||a[1]>hi[1]||b[1]<lo[1]){$('coverage393').textContent='この範囲の詳細地図は未保存';wanted=new Set();return}let z=clamp(Math.round(Math.log2(WORLD/(256*view.res))),h.min,h.max),n,step,x0,x1,y0,y1;
  for(;;){n=2**z;step=WORLD/n;const xf=v=>clamp(Math.floor((v+WORLD/2)/step),0,n-1),yf=v=>clamp(Math.floor((WORLD/2-v)/step),0,n-1);x0=xf(Math.max(a[0],lo[0]));x1=xf(Math.min(b[0],hi[0]));y0=yf(Math.min(b[1],hi[1]));y1=yf(Math.max(a[1],lo[1]));if((x1-x0+1)*(y1-y0+1)<=48||z<=h.min)break;z--}
  if((x1-x0+1)*(y1-y0+1)>48){wanted.clear();$('coverage393').textContent='広域表示：同梱地図を使用中';return}
  wanted=new Set();let tiles=[];for(let x=x0;x<=x1;x++)for(let y=y0;y<=y1;y++){const k=rec.id+'/'+z+'/'+x+'/'+y;wanted.add(k);tiles.push({k,x,y})}const cx=((a[0]+b[0])/2+WORLD/2)/step-.5,cy=(WORLD/2-(a[1]+b[1])/2)/step-.5,priority=t=>(t.x-cx)**2+(t.y-cy)**2;
  tiles.sort((u,v)=>priority(u)-priority(v));queue=queue.filter(t=>{if(wanted.has(t.k))return true;pending.delete(t.k);return false});for(const t of tiles)requestTile(rec,z,t.x,t.y,t.k);queue.sort((u,v)=>priority(u)-priority(v));trimTileCache();pump();
-let loaded=0,loading=0,labels=[],width=step/view.res;const layers=view.layers;ctx.save();for(const t of tiles){if(!cache.has(t.k)){loading++;continue}const f=cache.get(t.k);if(!f)continue;loaded++;const xy=view.screen([t.x*step-WORLD/2,WORLD/2-t.y*step]);ctx.save();ctx.beginPath();ctx.rect(xy[0],xy[1],width+.4,width+.4);ctx.clip();const lower=view.screen(lo),upper=view.screen(hi);ctx.beginPath();ctx.rect(lower[0],upper[1],upper[0]-lower[0],lower[1]-upper[1]);ctx.clip();const grouped=groupLayers394(f);const nx0=(-xy[0]-32)/width,ny0=(-xy[1]-32)/width,nx1=(view.w-xy[0]+32)/width,ny1=(view.h-xy[1]+32)/width;ctx.translate(xy[0],xy[1]);ctx.scale(width,width);if(view.nativeCoast&&rec.archive.schema==='protomaps'&&(grouped.has('land')||grouped.has('ocean'))){ctx.fillStyle=view.seaColor;ctx.fillRect(0,0,1,1)}for(const layer of LAYERS){for(const q of grouped.get(layer)||[]){const p=q.props,kind=String(p.kind||''),rail=p.rail===true||/^(rail|subway|tram|light_rail|monorail|narrow_gauge|funicular)$/.test(kind);const geom=featureGeometry(q);if(geom.maxX<nx0||geom.minX>nx1||geom.maxY<ny0||geom.minY>ny1)continue;const px=v=>[xy[0]+v[0]/q.extent*width,xy[1]+v[1]/q.extent*width];if(q.type===3){let color=null;if((layer==='ocean'||layer==='water_polygons')&&layers.water)color=view.seaColor||'#b8d9eb';if(['land','landuse','landcover','sites'].includes(layer)&&layers.land)color=/wood|forest|park|grass|garden|recreation/.test(kind)?'#c4deb5':layer==='land'?(view.landColor||'#e1e3d0'):'#e1e3d0';if(layer==='buildings'&&layers.buildings&&view.res<=5)color='#d8cdc2';if((layer==='dam_polygons'||layer==='pier_polygons')&&layers.water)color='#c5c0af';if(layer==='street_polygons'&&layers.roads)color='#fefbf4';if(!color)continue;ctx.fillStyle=color;ctx.fill(geom.path,'evenodd');if(layer==='buildings'&&view.res<=2.5){ctx.strokeStyle='#b4a79b';ctx.lineWidth=.65/width;ctx.stroke(geom.path)}}else if(q.type===2&&!/labels/.test(layer)){let color=null,w=1;if(['streets','bridges'].includes(layer)){if(rail&&layers.rail){color='#697b7b';w=1.6}else if(!rail&&layers.roads){const big=/motorway|trunk|primary|secondary/.test(kind);color=big?(kind==='motorway'?'#edbd71':'#f4d49a'):'#fffdf8';w=big?clamp(18/view.res,2,10):clamp(7/view.res,1,6)}}if(layer==='water_lines'&&layers.water){color='#90c2de';w=2}if(['dam_lines','pier_lines'].includes(layer)&&layers.water){color='#989486';w=2}if(layer==='boundaries'&&layers.boundaries){color='#ae91b7';w=1}if(['ferries','aerialways'].includes(layer)&&layers.rail){color='#778f9f';w=1.3}if(!color)continue;if(['streets','bridges'].includes(layer)&&!rail&&view.res<10){ctx.strokeStyle='#bbb9ae';ctx.lineWidth=(w+1.4)/width;ctx.stroke(geom.path)}ctx.strokeStyle=color;ctx.lineWidth=w/width;if(rail||p.tunnel)ctx.setLineDash(rail?[6/width,3/width]:[4/width,4/width]);ctx.stroke(geom.path);ctx.setLineDash([])}if(!layers.places)continue;const poi=layer==='pois'||layer==='public_transport',address=layer==='addresses';const info=(poi||address)?Q.place(p,address?'住所番号':null,poi):null;if(poi&&!poiFilter395(info,p,$('poiMode395')?.value||'all'))continue;const name=info?.name||String(p['name:ja']||p.name_ja||p.name||p.ref||'').slice(0,100);if(!name)continue;if(!poi&&!address&&!/labels|places/.test(layer))continue;if(address&&view.res>1.5)continue;if(poi&&view.res>12&&layer==='pois')continue;if(!q.paths.length||!q.paths[0].length)continue;const g=q.paths[0][Math.floor(q.paths[0].length/2)],s=px(g);if(s[0]<xy[0]||s[0]>=xy[0]+width||s[1]<xy[1]||s[1]>=xy[1]+width||s[0]<0||s[1]<0||s[0]>view.w||s[1]>view.h)continue;const ll=inv([t.x*step-WORLD/2+g[0]/q.extent*step,WORLD/2-t.y*step-g[1]/q.extent*step]);if(!showTileStation(p,info,ll[0],ll[1],view))continue;labels.push({...info,name,p:ll,s,poi,kind:info?.kind||'地名',priority:layer==='public_transport'?0:poi&&p.shop?1:poi?2:3,shop:!!p.shop,group:poi?poiGroup395(info,p):'',source:rec.name,sourceDate:dataDate(rec)})}}ctx.restore()}
+ferryFrame={tiles,step,view,lo,hi};let loaded=0,loading=0,labels=[],width=step/view.res;const layers=view.layers;ctx.save();for(const t of tiles){if(!cache.has(t.k)){loading++;continue}const f=cache.get(t.k);if(!f)continue;loaded++;const xy=view.screen([t.x*step-WORLD/2,WORLD/2-t.y*step]);ctx.save();ctx.beginPath();ctx.rect(xy[0],xy[1],width+.4,width+.4);ctx.clip();const lower=view.screen(lo),upper=view.screen(hi);ctx.beginPath();ctx.rect(lower[0],upper[1],upper[0]-lower[0],lower[1]-upper[1]);ctx.clip();const grouped=groupLayers394(f);const nx0=(-xy[0]-32)/width,ny0=(-xy[1]-32)/width,nx1=(view.w-xy[0]+32)/width,ny1=(view.h-xy[1]+32)/width;ctx.translate(xy[0],xy[1]);ctx.scale(width,width);if(view.nativeCoast&&rec.archive.schema==='protomaps'&&(grouped.has('land')||grouped.has('ocean'))){ctx.fillStyle=view.seaColor;ctx.fillRect(0,0,1,1)}for(const layer of LAYERS){for(const q of grouped.get(layer)||[]){if(isFerry(q))continue;const p=q.props,kind=String(p.kind||''),rail=p.rail===true||/^(rail|subway|tram|light_rail|monorail|narrow_gauge|funicular)$/.test(kind);const geom=featureGeometry(q);if(geom.maxX<nx0||geom.minX>nx1||geom.maxY<ny0||geom.minY>ny1)continue;const px=v=>[xy[0]+v[0]/q.extent*width,xy[1]+v[1]/q.extent*width];if(q.type===3){let color=null;if((layer==='ocean'||layer==='water_polygons')&&layers.water)color=view.seaColor||'#b8d9eb';if(['land','landuse','landcover','sites'].includes(layer)&&layers.land)color=/wood|forest|park|grass|garden|recreation/.test(kind)?'#c4deb5':layer==='land'?(view.landColor||'#e1e3d0'):'#e1e3d0';if(layer==='buildings'&&layers.buildings&&view.res<=5)color='#d8cdc2';if((layer==='dam_polygons'||layer==='pier_polygons')&&layers.water)color='#c5c0af';if(layer==='street_polygons'&&layers.roads)color='#fefbf4';if(!color)continue;ctx.fillStyle=color;ctx.fill(geom.path,'evenodd');if(layer==='buildings'&&view.res<=2.5){ctx.strokeStyle='#b4a79b';ctx.lineWidth=.65/width;ctx.stroke(geom.path)}}else if(q.type===2&&!/labels/.test(layer)){let color=null,w=1;if(['streets','bridges'].includes(layer)){if(rail&&layers.rail){color='#697b7b';w=1.6}else if(!rail&&layers.roads){const big=/motorway|trunk|primary|secondary/.test(kind);color=big?(kind==='motorway'?'#edbd71':'#f4d49a'):'#fffdf8';w=big?clamp(18/view.res,2,10):clamp(7/view.res,1,6)}}if(layer==='water_lines'&&layers.water){color='#90c2de';w=2}if(['dam_lines','pier_lines'].includes(layer)&&layers.water){color='#989486';w=2}if(layer==='boundaries'&&layers.boundaries){color='#ae91b7';w=1}if(layer==='aerialways'&&layers.rail){color='#778f9f';w=1.3}if(!color)continue;if(['streets','bridges'].includes(layer)&&!rail&&view.res<10){ctx.strokeStyle='#bbb9ae';ctx.lineWidth=(w+1.4)/width;ctx.stroke(geom.path)}ctx.strokeStyle=color;ctx.lineWidth=w/width;if(rail||p.tunnel)ctx.setLineDash(rail?[6/width,3/width]:[4/width,4/width]);ctx.stroke(geom.path);ctx.setLineDash([])}if(!layers.places)continue;const poi=layer==='pois'||layer==='public_transport',address=layer==='addresses';const info=(poi||address)?Q.place(p,address?'住所番号':null,poi):null;if(poi&&!poiFilter395(info,p,$('poiMode395')?.value||'all'))continue;const name=info?.name||String(p['name:ja']||p.name_ja||p.name||p.ref||'').slice(0,100);if(!name)continue;if(!poi&&!address&&!/labels|places/.test(layer))continue;if(address&&view.res>1.5)continue;if(poi&&view.res>12&&layer==='pois')continue;if(!q.paths.length||!q.paths[0].length)continue;const g=q.paths[0][Math.floor(q.paths[0].length/2)],s=px(g);if(s[0]<xy[0]||s[0]>=xy[0]+width||s[1]<xy[1]||s[1]>=xy[1]+width||s[0]<0||s[1]<0||s[0]>view.w||s[1]>view.h)continue;const ll=inv([t.x*step-WORLD/2+g[0]/q.extent*step,WORLD/2-t.y*step-g[1]/q.extent*step]);if(!showTileStation(p,info,ll[0],ll[1],view))continue;labels.push({...info,name,p:ll,s,poi,kind:info?.kind||'地名',priority:layer==='public_transport'?0:poi&&p.shop?1:poi?2:3,shop:!!p.shop,group:poi?poiGroup395(info,p):'',source:rec.name,sourceDate:dataDate(rec)})}}ctx.restore()}
 ctx.font='12px sans-serif';ctx.textAlign='left';labels.sort((a,b)=>a.priority-b.priority);const used=new Map(),markerCells=new Map();for(const l of labels){const [x,y]=l.s;if(l.poi){visiblePoints.push(l);const mk=Math.floor(x/14)+':'+Math.floor(y/14);if(!markerCells.has(mk)){markerCells.set(mk,l);hitPoints394.push(l);drawPoi395(ctx,x,y,l.group,view.res)}}const tw=cachedTextWidth(ctx,l.name),box=[x-3,y-15,x+tw+10,y+4];const cells=[];for(let i=Math.floor(box[0]/96);i<=Math.floor(box[2]/96);i++)for(let j=Math.floor(box[1]/32);j<=Math.floor(box[3]/32);j++)cells.push(i+':'+j);if(cells.some(k=>(used.get(k)||[]).some(b=>box[0]<b[2]&&box[2]>b[0]&&box[1]<b[3]&&box[3]>b[1])))continue;for(const k of cells){if(!used.has(k))used.set(k,[]);used.get(k).push(box)}if(l.poi&&l.unnamed&&view.res>2.5)continue;ctx.lineWidth=3;ctx.strokeStyle='#fff';ctx.strokeText(l.name,x+9,y-6,180);ctx.fillStyle='#273d34';ctx.fillText(l.name,x+9,y-6,180)}ctx.restore();$('coverage393').textContent=loaded?rec.name+(rec.bundled?' · 限定収録・通信なし':rec.datasetVersion==='japan-compact-20261206-z13'?' · 全国軽量版・通信なし（最大z13）':' · 保存済み詳細地図（通信なし）')+' · データ時点 '+dataDate(rec)+(loading?' · 表示準備中':'')+(rec.bundled||rec.datasetVersion==='japan-compact-20261206-z13'?' · 一部の施設・地物は未収録':view.res>12?' · 店舗を見るには拡大':' · 地図上の施設 '+visiblePoints.length+'件'):loading?'保存済み詳細地図を展開中…':'この範囲の詳細タイルはありません';}
 
-window.CASTLE_MAP_PERF_TEST={domesticCoastWindow,featureGeometry,cachedTextWidth,stationKind,showTileStation};
+window.CASTLE_MAP_PERF_TEST={domesticCoastWindow,featureGeometry,cachedTextWidth,stationKind,showTileStation,foreignOnly,traceFerry,isFerry};
 const original=window.CASTLE_OFFLINE_DETAIL;
 window.CASTLE_OFFLINE_DETAIL={...original,init(h){original.init(h);mount(h)},draw(v){renderShared(v);original.draw(v)}};
 })();
