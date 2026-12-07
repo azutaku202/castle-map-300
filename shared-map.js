@@ -598,7 +598,8 @@ function renderShared(v){
  const atlas=$('atlas'),land=$('land'),shape=land?.querySelector('path'),d=shape?.getAttribute('d')||'';
  const local=$('offline-vector-layer'),mask=$('castle-japan-detail-clip')?.firstElementChild;
  if(mask&&shape){if(mask.getAttribute('d')!==d)mask.setAttribute('d',d);const tr=land.getAttribute('transform')||'';if(mask.getAttribute('transform')!==tr)mask.setAttribute('transform',tr)}
- const hide=()=>{canvas.hidden=true;atlas.classList.remove('shared-map-active','shared-map-native-coast');wanted.clear();queue=[];pending.clear();lastPaintKey=''};
+ if(local){if(v.region==='jp')local.setAttribute('clip-path','url(#castle-japan-detail-clip)');else local.removeAttribute('clip-path')}
+ const hide=()=>{canvas.hidden=true;atlas.classList.remove('shared-map-active','shared-map-native-coast');wanted.clear();for(const t of queue)pending.delete(t.k);queue=[];lastPaintKey=''};
  const show=enabled&&records.length&&Number.isFinite(v.scale)&&v.scale>0&&v.width>0&&v.height>0&&d;
  if(!show){hide();return}
  const K=WORLD/360,res=K/v.scale,c=[v.center[0]*K,v.center[1]*K],a=[c[0]-v.width*res/2,c[1]-v.height*res/2],b=[c[0]+v.width*res/2,c[1]+v.height*res/2],cp=inv(c),target=Math.round(Math.log2(WORLD/(256*res)));
