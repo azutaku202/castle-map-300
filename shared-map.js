@@ -389,6 +389,33 @@ async function refresh(){
  }catch(e){for(const c of opened)c.close();say('地図を確認できません：'+e.message)}
  finally{loading=false}
 }
+
+/* Verified, bounded-size file transfer between isolated iOS web apps. */
+async function importTransfer(files,adapter,signal,onProgress){
+ const metaFile=files.find(f=>f.name.endsWith('.json'));
+ if(!metaFile){
+  if(files.length!==1||!files[0].name.toLowerCase().endsWith('.pmtiles'))throw Error('PMTilesファイル1個、または転送用JSONと全分割ファイルを選択してください');
+  return lib.installFile(files[0],{...options(adapter),estimate:()=>navigator.storage?.estimate?.(),signal,onProgress});
+ }
+ const check=(x,msg)=>{if(!x)throw Error(msg)};
+ check(metaFile.size<4*1024*1024,'転送情報が大きすぎます');
+ const meta=JSON.parse(await metaFile.text()),m=lib.sourceInfo(meta.manifest,packApi);
+ check(meta.format==='offline-map-transfer-v1'&&meta.group===8&&typeof meta.id==='string'&&/^[a-f0-9]{24}$/.test(meta.id),'転送情報が不正です');
+ const identity=await packApi.digest(new Blob([m.packs.map(p=>p.sha256).join('')]));
+ check(identity.slice(0,24)===meta.id,'地図の転送IDが一致しません');
+ const count=Math.ceil(m.packs.length/meta.group);
+ check(files.length===count+1,'分割ファイルが不足しているか、余分なファイルがあります');
+ const parts=[];
+ for(let i=0;i<count;i++){
+  const name='offline-map-'+meta.id+'-'+String(i+1).padStart(3,'0')+'.bin';
+  const f=files.find(f=>f.name===name);
+  const bytes=m.packs.slice(i*meta.group,(i+1)*meta.group).reduce((a,p)=>a+p.bytes,0);
+  check(f&&f.size===bytes,'分割ファイル '+(i+1)+' の容量が一致しません');parts.push(f);
+ }
+ await packApi.store(adapter,{estimate:()=>navigator.storage?.estimate?.()}).install(m,{signal,load:p=>{const i=Number(p.id.slice(5)),o=(i%meta.group)*lib.CHUNK;return parts[Math.floor(i/meta.group)].slice(o,o+p.bytes)},onInspect:v=>onProgress({phase:'hash',loaded:v.inspected,total:v.total}),onProgress:v=>onProgress({phase:'save',loaded:v.downloaded,total:v.total||1}),onVerify:v=>onProgress({phase:'verify',loaded:v.bytes,total:m.archive.bytes})});
+ const rec=await lib.open(options(adapter));check(rec&&rec.datasetVersion===m.datasetVersion,'保存済み地図を開けません');rec.blob.release?.();return m;
+}
+
 function mount(h){
  hooks={schedule:h.redraw};const ns='http://www.w3.org/2000/svg';layer=document.createElementNS(ns,'foreignObject');layer.setAttribute('pointer-events','none');layer.setAttribute('aria-hidden','true');canvas=document.createElement('canvas');canvas.style.cssText='width:100%;height:100%;display:block;pointer-events:none';layer.append(canvas);layer.setAttribute('visibility','hidden');$('atlas').insertBefore(layer,$('offline-vector-layer')||$('online-tiles'));
  status=document.createElement('span');status.id='coverage393';status.setAttribute('role','status');status.textContent='保存済み地図を確認中…';$('map-footer').insertBefore(status,$('scale'));
@@ -397,9 +424,9 @@ function mount(h){
  const explanation=document.createElement('p');explanation.textContent='同じブラウザの保存済みPMTilesは直接参照します。別々のiPhoneアプリでは保存領域が分かれるため、OFFLINEで書き出した地図をファイルから取り込んでください。通信は発生しません。取り込みには城アプリ側の保存容量が必要です。';
  const toggle=document.createElement('button');toggle.type='button';toggle.textContent='再利用地図：ON';toggle.setAttribute('aria-pressed','true');toggle.onclick=()=>{enabled=!enabled;toggle.textContent='再利用地図：'+(enabled?'ON':'OFF');toggle.setAttribute('aria-pressed',String(enabled));h.redraw()};
  const retry=document.createElement('button');retry.type='button';retry.textContent='保存済み地図を再確認';retry.onclick=refresh;
- const label=document.createElement('label');label.textContent='地図ファイルを取り込む（PMTiles）';const file=document.createElement('input');file.type='file';file.accept='.pmtiles';label.append(file);
+ const label=document.createElement('label');label.textContent='地図ファイルを取り込む（PMTiles、または転送用JSON＋全分割）';const file=document.createElement('input');file.type='file';file.accept='.pmtiles,.bin,.json';file.multiple=true;label.append(file);
  const msg=document.createElement('p');msg.setAttribute('role','status');const cancel=document.createElement('button');cancel.type='button';cancel.textContent='取り込み中止';cancel.hidden=true;let ac=null;cancel.onclick=()=>ac?.abort();
- file.onchange=async()=>{const f=file.files?.[0];file.value='';if(!f||ac)return;if(!confirm('端末内の地図を城アプリへ保存します。通信はしません。容量が必要です。続けますか？'))return;ac=new AbortController();file.disabled=true;cancel.hidden=false;let adapter;try{adapter=window.OFFLINE_MAP_COMPRESSION.wrap(await packApi.idbAdapter('castle-transferred-map-v1'),packApi);await lib.installFile(f,{...options(adapter),estimate:()=>navigator.storage?.estimate?.(),signal:ac.signal,onProgress:p=>{msg.textContent=(p.phase==='hash'?'整合性確認':'保存中')+' '+Math.floor(p.loaded/p.total*100)+'%'}});msg.textContent='保存完了。通信なしで使用できます。';await refresh()}catch(e){msg.textContent='取り込めません：'+e.message+'。既存の地図は維持します。'}finally{adapter?.close();ac=null;file.disabled=false;cancel.hidden=true}};
+ file.onchange=async()=>{const files=Array.from(file.files||[]);file.value='';if(!files.length||ac)return;if(!confirm('端末内の地図を城アプリへ保存します。通信はしません。容量が必要です。続けますか？'))return;ac=new AbortController();file.disabled=true;cancel.hidden=false;let adapter;try{adapter=window.OFFLINE_MAP_COMPRESSION.wrap(await packApi.idbAdapter('castle-transferred-map-v1'),packApi);await importTransfer(files,adapter,ac.signal,p=>{msg.textContent=(p.phase==='hash'?'整合性確認':p.phase==='verify'?'保存データ検証':'保存中')+' '+Math.min(100,Math.floor(p.loaded/Math.max(1,p.total)*100))+'%'});msg.textContent='保存完了。通信なしで使用できます。';await refresh()}catch(e){msg.textContent='取り込めません：'+e.message+'。既存の地図は維持します。'}finally{adapter?.close();ac=null;file.disabled=false;cancel.hidden=true}};
  const credit=document.createElement('a');credit.href='https://www.openstreetmap.org/copyright';credit.textContent='© OpenStreetMap contributors / ODbL';credit.target='_blank';credit.rel='noopener noreferrer';panel.append(title,explanation,toggle,retry,label,cancel,msg,credit);document.querySelector('.online-map-settings')?.append(panel);
  $('map-footer').insertBefore(credit.cloneNode(true),$('scale'));document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!ac)refresh()});refresh();
 }

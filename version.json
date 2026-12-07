@@ -1,5 +1,5 @@
 {
-  "version": "10.0.0",
+  "version": "10.0.1",
   "files": [
     "./",
     "./index.html",
@@ -44,22 +44,23 @@
     "./castle-game.js",
     "./castle-game.css",
     "./offline-detail.js",
+    "./shared-map.js",
     "./terrain-overview.js",
     "./terrain.js",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 52726,
-      "sha256": "94ebe02301a686021ae79db65d2405d33176949e6b8af96c1cdf8188591cc309"
+      "bytes": 52769,
+      "sha256": "65084a3f04d9e4f246b77c6c9caf8059d7303b3658df44d1bed307b2be770c9a"
     },
     "style.css": {
       "bytes": 46006,
       "sha256": "ef8707c36e34f92ef5a8a7991e6ecd0e5756abafcfeb653ff9a5d22e85fd8289"
     },
     "app.js": {
-      "bytes": 130316,
-      "sha256": "39756f63eaa3b258b6ff33d8a8cb7d9f289fd7f53deca272a6b75dcf1bd8da7d"
+      "bytes": 130334,
+      "sha256": "7eadafe5d5ba582693ddc4fca67442b456c6fd57c6e369b6d7923bdbfd53bd2c"
     },
     "data.js": {
       "bytes": 221390,
@@ -224,6 +225,10 @@
     "terrain-overview.js": {
       "bytes": 4608,
       "sha256": "9e74d35fafbda093c0b9d1faf26789cbe9404cb057bc0a4b7d830fb91ee4c1d6"
+    },
+    "shared-map.js": {
+      "bytes": 78994,
+      "sha256": "a8459c8462b0001916822332863cea01f20012a99a0f84e84001397b59d5507b"
     }
   }
 }
