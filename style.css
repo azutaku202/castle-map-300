@@ -247,3 +247,7 @@ details[open]>:nth-child(2){animation:castleDetailIn 180ms ease-out}
 #atlas{position:relative;z-index:1;background:transparent}
 #atlas.shared-map-active #land path{fill-opacity:0}
 #atlas.shared-map-active #terrain-layer{opacity:.30!important}
+
+/* When the detailed domestic tile supplies the coastline, the overview stroke must not cover its reclaimed land or harbours. */
+#atlas.shared-map-native-coast #land path{stroke-opacity:0}
+#atlas.shared-map-native-coast .terrain-overview-image{visibility:hidden}
