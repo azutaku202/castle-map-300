@@ -251,3 +251,8 @@ details[open]>:nth-child(2){animation:castleDetailIn 180ms ease-out}
 /* When the detailed domestic tile supplies the coastline, the overview stroke must not cover its reclaimed land or harbours. */
 #atlas.shared-map-native-coast #land path{stroke-opacity:0}
 #atlas.shared-map-native-coast .terrain-overview-image{visibility:hidden}
+
+/* Railway labels: major interchanges visually lead; local stations appear only at detailed scales. */
+.rail-map-label[data-tier="major"]{font-size:12px;font-weight:750}
+.rail-map-label[data-tier="regional"]{font-size:11px;font-weight:650}
+.rail-map-label[data-tier="local"],.rail-map-label[data-tier="minor"]{font-size:10px;font-weight:500}
