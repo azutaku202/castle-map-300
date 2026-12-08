@@ -622,11 +622,12 @@ function renderShared(v){
  const local=$('offline-vector-layer'),mask=$('castle-japan-detail-clip')?.firstElementChild;
  if(mask&&shape){const k=WORLD/360;const scope=DOMESTIC_COAST_WINDOWS.map(r=>{const a=merc(r.slice(0,2)).map(x=>x/k),b=merc(r.slice(2)).map(x=>x/k);return 'M'+a[0]+','+a[1]+'L'+b[0]+','+a[1]+'L'+b[0]+','+b[1]+'L'+a[0]+','+b[1]+'Z'}).join('');mask.setAttribute('clip-rule','nonzero');if(mask.getAttribute('d')!==scope)mask.setAttribute('d',scope);const tr=land.getAttribute('transform')||'';if(mask.getAttribute('transform')!==tr)mask.setAttribute('transform',tr)}
  if(local){if(v.region==='jp')local.setAttribute('clip-path','url(#castle-japan-detail-clip)');else local.removeAttribute('clip-path')}
- const hide=()=>{window.MAP_CARTOGRAPHY.clearMask();canvas.hidden=true;atlas.classList.remove('shared-map-active','shared-map-native-coast');wanted.clear();for(const t of queue)pending.delete(t.k);queue=[];lastPaintKey=''};
+ const hide=()=>{window.MAP_CARTOGRAPHY.clearMask();canvas.hidden=true;atlas.classList.remove('shared-map-active','shared-map-native-coast','map-street-detail');wanted.clear();for(const t of queue)pending.delete(t.k);queue=[];lastPaintKey=''};
  const show=(v.region==='jp'||enabled&&records.length)&&Number.isFinite(v.scale)&&v.scale>0&&v.width>0&&v.height>0&&d;
  if(!show){hide();return}
  const K=WORLD/360,res=K/v.scale,c=[v.center[0]*K,v.center[1]*K],a=[c[0]-v.width*res/2,c[1]-v.height*res/2],b=[c[0]+v.width*res/2,c[1]+v.height*res/2],cp=inv(c),target=Math.round(Math.log2(WORLD/(256*res)));
- const nativeCoast=v.region==='jp';
+ // Keep a single national outline for overview, unsaved maps and visit fills.
+ let nativeCoast=false;
  if(local){if(v.region==='jp')local.setAttribute('clip-path','url(#castle-japan-detail-clip)');else local.removeAttribute('clip-path')}
  const contains=r=>{const h=r.archive.h.bounds;return cp[0]>=h[0]&&cp[0]<=h[2]&&cp[1]>=h[1]&&cp[1]<=h[3]};
  const box=r=>{const h=r.archive.h.bounds,lo=merc(h.slice(0,2)),hi=merc(h.slice(2));return {lo,hi}};
@@ -634,6 +635,7 @@ function renderShared(v){
  const covers=r=>{const {lo,hi}=box(r);return a[0]>=lo[0]&&a[1]>=lo[1]&&b[0]<=hi[0]&&b[1]<=hi[1]};
  const ordered=(enabled?records:[]).filter(overlaps).sort((x,y)=>Number(contains(y))-Number(contains(x))||Number(covers(y))-Number(covers(x))||Math.abs(Math.min(target,x.archive.h.max)-target)-Math.abs(Math.min(target,y.archive.h.max)-target)||Number(y.managed)-Number(x.managed));
  if(ordered.length)activate(ordered[0]);else if(v.region!=='jp'){hide();return}else if(active){active=null;generation++;cache.clear();wanted.clear();queue=[];pending.clear();lastPaintKey=''}
+ nativeCoast=v.region==='jp'&&!!active&&res<45;
  const dpr=Math.min(2,window.devicePixelRatio||1,4096/Math.max(v.width,v.height)),w=Math.max(1,Math.round(v.width*dpr)),h=Math.max(1,Math.round(v.height*dpr));
  const landColor=getComputedStyle(shape).fill||'#e9eadf',seaColor=getComputedStyle($('maparea')).backgroundColor||'#b8d9eb';
  const paintKey=[v.region,v.center[0],v.center[1],v.scale,w,h,tileRevision,landColor,seaColor,nativeCoast,window.CASTLE_RAIL?.mapEnabled?.()].join('|');
@@ -651,8 +653,8 @@ function renderShared(v){
    ctx.fillStyle=landColor;ctx.fill(outlineCache.path,'evenodd');
    ctx.setTransform(rx,0,0,ry,0,0);
    const view={a,b,res,w:v.width,h:v.height,region:v.region,nativeCoast,landColor,seaColor,screen:p=>[(p[0]-a[0])/res,(b[1]-p[1])/res],layers:{roads:true,rail:true,buildings:true,water:true,land:true,boundaries:v.region!=='jp',places:true}};
-   if(v.region==='jp'){clipDomestic(ctx,view.screen);const items=window.MAP_CARTOGRAPHY.draw(ctx,view);window.MAP_CARTOGRAPHY.svgMask(view,items)}else window.MAP_CARTOGRAPHY.clearMask();
-   if(active)draw(ctx,view);else status.textContent='全国海岸線・湖・航路を同梱表示中。道路の詳細地図は未保存です。';
+   if(v.region==='jp'){clipDomestic(ctx,view.screen);if(nativeCoast){const items=window.MAP_CARTOGRAPHY.draw(ctx,view);window.MAP_CARTOGRAPHY.svgMask(view,items)}else window.MAP_CARTOGRAPHY.clearMask();}else window.MAP_CARTOGRAPHY.clearMask();
+   if(active)draw(ctx,view);else status.textContent='全国共通の日本地図・湖・航路を同梱表示中。道路の詳細地図は未保存です。';
   }finally{ctx.restore()}
   if(v.region==='jp'){const view={a,b,res,w:v.width,h:v.height,screen:p=>[(p[0]-a[0])/res,(b[1]-p[1])/res]};window.MAP_CARTOGRAPHY.drawFerries(ctx,view);const pins=Array.from(document.querySelectorAll('#pins .pin')).map(n=>{const m=(n.getAttribute('transform')||'').match(/translate\(([-\d.]+)[ ,]+([-\d.]+)\)/);return m?[+m[1],+m[2]]:null}).filter(Boolean);window.MAP_CARTOGRAPHY.majorLabels(ctx,view,pins)}else paintFerries(ctx);lastPaintKey=paintKey;if(problem)status.textContent=problem;
  }catch(e){hide();status.textContent='詳細地図を描画できません：'+e.message+'。概略地図を表示しています。'}
