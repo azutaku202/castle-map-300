@@ -33,3 +33,7 @@
 #pref-fill path{stroke:none!important;pointer-events:none;shape-rendering:geometricPrecision}
 #premium-extra-toggle{white-space:nowrap}
 #premium-castle-detail a{display:block;margin:10px 0}
+
+/* Keep foreground/background changes simultaneous; custom region buttons share the verified surface. */
+:root.premium-custom-background .regions{background:var(--surface)}
+:root.premium-custom-background .regions button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--accent)}
