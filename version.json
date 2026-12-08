@@ -1,5 +1,5 @@
 {
-  "version": "10.1.12",
+  "version": "10.1.13",
   "files": [
     "./",
     "./index.html",
@@ -51,20 +51,24 @@
     "./map-shoreline-z9.js",
     "./map-ferry-overview.js",
     "./map-cartography.js",
+    "./local-scorebook.js",
+    "./castle-medals.js",
+    "./trophy-collection.js",
+    "./trophy-collection.css",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 52513,
-      "sha256": "5ea896f0586b33bcf3385514742300fbc77f2fedd06dd8e167f24f0808ceb38a"
+      "bytes": 52931,
+      "sha256": "ef20867916b3e7dcd7e214501ca8439f6eff32916058c3cef351cbbe7cddcf58"
     },
     "style.css": {
       "bytes": 52745,
       "sha256": "d705ca2370000babdc09bb463a89ab8cfa4e9b5e650d6428f3398c69ff894d5e"
     },
     "app.js": {
-      "bytes": 132937,
-      "sha256": "704c0b062fa2560ac038ea44d8f832440f3e9d73ed54a14bfe26829054ceb36e"
+      "bytes": 134261,
+      "sha256": "d4f0129ec5a903507c80f9bf7ffc04ce18ed9e25eb6c1b950b571d581597d42c"
     },
     "data.js": {
       "bytes": 221390,
@@ -207,12 +211,12 @@
       "sha256": "10ee34a4914a65f0cef148f4124e853db3d46aa43fbacc3facd9feb880b81755"
     },
     "castle-game.js": {
-      "bytes": 19797,
-      "sha256": "b1ba5db01b4ea410b343cfd238657f9e8799daa196f5ab96aaf225d45133be96"
+      "bytes": 20886,
+      "sha256": "43e3b6613a161f34a45a184a14560456c3bf0a6187104edd088cca4d46f25ee3"
     },
     "castle-game.css": {
-      "bytes": 7834,
-      "sha256": "fc215b1e7a5cf7e430d3636d8910953341b58a1fc9716a295b8e3b26fdb9838b"
+      "bytes": 8791,
+      "sha256": "ae84ccc51655313ae1345efab7614d7fd4b3d222cc8927f961c2f3e744e86633"
     },
     "offline-detail.js": {
       "bytes": 17237,
@@ -249,6 +253,22 @@
     "map-cartography.js": {
       "bytes": 25802,
       "sha256": "f5d7f43df6fa68949f2a4dd84daddc94fecee7a218e576e9f68f1a7bb14b6860"
+    },
+    "local-scorebook.js": {
+      "bytes": 3621,
+      "sha256": "90a1083b813cc802fac7ed669c8f658f52e09572c3f624a76a3c2777627cd470"
+    },
+    "castle-medals.js": {
+      "bytes": 4613,
+      "sha256": "fc4ed68bfac5a608f43d8fdf190c74920328ab81000c2f23518fa78aa2175223"
+    },
+    "trophy-collection.js": {
+      "bytes": 9459,
+      "sha256": "d057394cacb1f94b9b3e4c095db106f688c59955a4cde6f7aa8f6b1b79e49295"
+    },
+    "trophy-collection.css": {
+      "bytes": 3442,
+      "sha256": "a7c14d171d7afe417794e7daf946804907ee65a63468b0dab6dd50a9ff3039df"
     }
   }
 }
