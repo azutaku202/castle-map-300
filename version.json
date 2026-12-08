@@ -1,5 +1,5 @@
 {
-  "version": "10.1.5",
+  "version": "10.1.6",
   "files": [
     "./",
     "./index.html",
@@ -46,20 +46,25 @@
     "./shared-map.js",
     "./terrain-overview.js",
     "./terrain.js",
+    "./map-shoreline-z6.js",
+    "./map-shoreline-z8.js",
+    "./map-shoreline-z9.js",
+    "./map-ferry-overview.js",
+    "./map-cartography.js",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 52139,
-      "sha256": "5fffb8981b5aef6c1412e92bea995704c3024dcf686120c2a479ee8812169cb9"
+      "bytes": 52385,
+      "sha256": "5bcfbad1838daaa2934830dd126b461598941ffd9f55044767d6ec3d70d48407"
     },
     "style.css": {
-      "bytes": 47039,
-      "sha256": "9e89dd7b5c5ffffa6a675b623ee5f96ef68dae3eb35b3edee0968774c1593646"
+      "bytes": 47155,
+      "sha256": "3732619728d404378688b8928a137eaef6557ace02e8aa8d8a2ffd8f455d1556"
     },
     "app.js": {
       "bytes": 131399,
-      "sha256": "4c16da52fe7c64070fe8afd8175a084eacab91af0e9dfaa226abd573f921a13f"
+      "sha256": "c82a26e36123a1860f3f542652265e9226d8b3482c04a0d3c03af0dd3ad0cbd1"
     },
     "data.js": {
       "bytes": 221390,
@@ -222,8 +227,28 @@
       "sha256": "9e74d35fafbda093c0b9d1faf26789cbe9404cb057bc0a4b7d830fb91ee4c1d6"
     },
     "shared-map.js": {
-      "bytes": 117767,
-      "sha256": "338a317d1ed3380f53c49460f88bcc7fa71ef54702ae65d8ec6258ed6345dc7e"
+      "bytes": 119467,
+      "sha256": "327e876c42925adbeef935f5899c8d7600b273dc789016a3ab9baddd388b6714"
+    },
+    "map-shoreline-z6.js": {
+      "bytes": 160047,
+      "sha256": "0ac0e1649c18faa1fd7cb9c335e0fe5254218514680b780b056ee5ab40bb7a08"
+    },
+    "map-shoreline-z8.js": {
+      "bytes": 555106,
+      "sha256": "59ca7ec26ed13156406b393b4b8fc6909bcde0c4699e6b5b39371e50ecebbbb4"
+    },
+    "map-shoreline-z9.js": {
+      "bytes": 1164780,
+      "sha256": "6bbb46239215a341f5d41c591ed077eff423ef175f6db93efe2a0b702d49286b"
+    },
+    "map-ferry-overview.js": {
+      "bytes": 52172,
+      "sha256": "e51b740c76b880868191330da9f5f46b91e4a4085b9b148b5722f72fc22853bf"
+    },
+    "map-cartography.js": {
+      "bytes": 9259,
+      "sha256": "2fa22e9326254c19d6eee5321d0e0cb699a136c8d93afda03bf3fd352fe3c53a"
     }
   }
 }
