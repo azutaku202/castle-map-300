@@ -492,7 +492,7 @@ function mountAtlasControls(panel,h,importBusy){
  const transfer=make('details'),summary=make('summary','OFFLINEに保存済み地図を渡す'),select=make('select'),prepare=make('button','書き出しを準備'),partBox=make('div'),ready=make('div'),note=make('p','同じブラウザ内の共通保存領域なら受け渡し不要です。iPhoneで別アプリとしてインストールした場合は、転送用JSONと全分割を「ファイル」に保存してOFFLINEで取り込みます。');
  select.setAttribute('aria-label','書き出す全国地図');prepare.type='button';partBox.className='actions';transfer.append(summary,note,select,prepare,partBox,ready);
  block.append(make('h3','日本全国のオフライン地図'),caption,save,repair,stop,progress,msg,transfer);panel.prepend(block);
- let ac=null,busy=false,snapshot=null,url=null,urlTimer=null;
+ let ac=null,busy=false,snapshot=null,url=null,urlTimer=null,needsRepair=false,statusEpoch=0;
  const compact=window.OFFLINE_COMPACT_MAP,meta=window.OFFLINE_COMPACT_META;
  const clearURL=()=>{if(urlTimer)clearTimeout(urlTimer);urlTimer=null;if(url)URL.revokeObjectURL(url);url=null;ready.replaceChildren()};
  const say=s=>{msg.textContent=s};
@@ -500,21 +500,25 @@ function mountAtlasControls(panel,h,importBusy){
  function setBusy(v){busy=v;save.disabled=repair.disabled=prepare.disabled=select.disabled=v;for(const b of partBox.querySelectorAll('button'))b.disabled=v;stop.hidden=!(v&&ac)}
  async function syncStatus(){
   if(busy)return;
+  const epoch=++statusEpoch;
   const current=records.find(r=>r.managed&&r.id.startsWith(COMMON_DB+'/'));
-  save.textContent=current?'保存済み全国地図を開く':'日本全国を保存（約574 MB）';
-  repair.hidden=!!current&&!compact.isKnown(current.datasetVersion)||!current;
+  let stored=null;try{const db=await openExisting(COMMON_DB,['control','blobs']);if(db){try{stored=await read(db,'control',x=>x.get('active'))}finally{db.close()}}}catch(e){if(epoch===statusEpoch&&!busy)say('保存領域を確認できません：'+e.message);return}
+  if(busy||epoch!==statusEpoch)return;
+  needsRepair=!!stored&&!current;
+  save.textContent=needsRepair?'全国地図を修復・再開':current?'保存済み全国地図を開く':'日本全国を保存（約574 MB）';
+  repair.hidden=!(stored?.datasetVersion===compact.VERSION);
   select.replaceChildren();
   for(const r of records.filter(r=>r.managed)){
    const n=make('option',r.name);n.value=r.id.startsWith(COMMON_DB+'/')?COMMON_DB:LEGACY_DB;select.append(n)
   }
   prepare.disabled=!select.options.length;select.disabled=!select.options.length;
-  say(current?'保存済み：'+current.name+'。OFFLINEでも共用できます（保存領域が同じ場合）。':'全国地図は未保存。地域地図・同梱地図は引き続き使えます。');
+  say(needsRepair?'保存済み地図を読み込めません。軽量版は不足分を修復できます。':current?'保存済み：'+current.name+'。OFFLINEでも共用できます（保存領域が同じ場合）。':'全国地図は未保存。地域地図・同梱地図は引き続き使えます。');
  }
  window.CASTLE_MAP_STORAGE_STATUS=syncStatus;
  async function acquire(force){
   if(busy||importBusy())return;
   const existing=records.find(r=>r.managed&&r.id.startsWith(COMMON_DB+'/'));
-  if(existing&&!force){await refresh(false);h.redraw();say('保存済み全国地図を使用中。通信なし。');return}
+  if(existing&&!force&&!needsRepair){await refresh(false);h.redraw();if(records.some(r=>r.managed&&r.id.startsWith(COMMON_DB+'/'))){say('保存済み全国地図を使用中。通信なし。');return}needsRepair=true;}
   if(!navigator.onLine){say('初回保存・修復はWi-Fi接続が必要です。');return}
   const conn=navigator.connection||navigator.webkitConnection||navigator.mozConnection,allowed=()=>navigator.onLine!==false&&(!conn?.type||['wifi','ethernet','unknown','other'].includes(conn.type));
   if(!allowed()){say('Wi-Fiに接続してください。');return}
@@ -526,9 +530,9 @@ function mountAtlasControls(panel,h,importBusy){
    if(prev&&prev.datasetVersion!==target.datasetVersion)throw Error('別の全国地図が保存済みです。上書きせず既存地図を使用してください。');
    try{await navigator.storage?.persist?.()}catch{}
    await compact.install(meta,{...options(adapter),lib,base:ATLAS_BASE,estimate:()=>navigator.storage?.estimate?.(),signal:ctl.signal,allowed,onProgress:p=>{progress.value=Math.min(1,p.loaded/Math.max(1,p.total));say((p.phase==='check'?'保存済み分割を確認':p.phase==='verify'?'全分割を検証':'地図を保存')+' '+(p.loaded/1e6).toFixed(0)+' / '+(p.total/1e6).toFixed(0)+' MB')}});
-   await refresh();h.redraw();say('全国地図の保存・検証完了。通信なしで利用できます。');
+   await refresh();if(!records.some(r=>r.managed&&r.id.startsWith(COMMON_DB+'/')))throw Error('保存した全国地図を再度開けません');needsRepair=false;h.redraw();say('全国地図の保存・検証完了。通信なしで利用できます。');
   }catch(e){say((ctl.signal.aborted?'保存を中止しました。':'保存できません：'+e.message)+'。既存地図は保持し、次回再開できます。')}
-  finally{adapter?.close();window.removeEventListener('offline',abort);conn?.removeEventListener?.('change',abort);ac=null;setBusy(false);progress.hidden=true;const current=records.find(r=>r.managed&&r.id.startsWith(COMMON_DB+'/'));save.textContent=current?'保存済み全国地図を開く':'日本全国を保存（約574 MB）';repair.hidden=!current||current.datasetVersion!==compact.VERSION;await syncStatus()}
+  finally{const resultMessage=msg.textContent;adapter?.close();window.removeEventListener('offline',abort);conn?.removeEventListener?.('change',abort);ac=null;setBusy(false);progress.hidden=true;await syncStatus();say(resultMessage)}
  }
  save.onclick=()=>acquire(false);repair.onclick=()=>acquire(true);stop.onclick=()=>ac?.abort();
  const saveBlob=(blob,name)=>{clearURL();url=URL.createObjectURL(blob);const a=make('a',name+' を保存');a.download=name;a.href=url;ready.append(a);urlTimer=setTimeout(clearURL,180000);say('ファイルを準備しました。下のファイル名を押して保存してください。')};
