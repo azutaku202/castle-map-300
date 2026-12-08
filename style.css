@@ -265,3 +265,42 @@ details[open]>:nth-child(2){animation:castleDetailIn 180ms ease-out}
 #map-selection-card .sheet-head{gap:5px;align-items:center}#map-selection-card .sheet-head>div{min-width:0;flex:1}#map-selection-card h2{font-size:15px;line-height:1.25;margin:2px 0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#map-selection-card .kicker{font-size:10px}#map-selection-card #location{display:none}#map-selection-card #clear{width:30px;min-width:30px;height:32px;padding:0;font-size:19px}#map-selection-card .actions{gap:4px;flex-wrap:wrap}#map-selection-card .actions>*{font-size:11px;min-height:32px;padding:4px 7px;border-radius:8px}#map-selection-card #map-outline-info{font-size:11px;margin-top:3px}#map-selection-card #map-outline-info summary{cursor:pointer}#app.full-map #map-selection-card{display:none!important}#sheet{flex:none}#sheet #bottom{border:0;margin:0;padding:2px 0;min-height:30px}#full-name{min-width:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-height:650px){#map-selection-card{right:110px}}@media(max-height:480px){#map-selection-card{right:8px;bottom:49px;max-width:320px;max-height:min(55%,140px);padding:4px 7px}#map-selection-card .kicker{display:none}#map-selection-card h2{font-size:13px}#map-selection-card .actions>*{min-height:30px}}
 .territory-reference-label{fill:var(--text);stroke:var(--sea);stroke-width:3px;paint-order:stroke;pointer-events:none;font-weight:600}
+
+/* Lightweight paper-style entrance; map camera and data are untouched. */
+:root:not([data-motion-effects=off]) :is(#detail,#journal,#list,#options)[open]{animation:castlePaperOpen 220ms cubic-bezier(.2,.75,.25,1) both;transform-origin:100% 100%}
+@keyframes castlePaperOpen{from{opacity:.72;translate:0 5px;scale:.985 .995}to{opacity:1;translate:0 0;scale:1}}
+@media(prefers-reduced-motion:reduce){:root :is(#detail,#journal,#list,#options)[open]{animation:none!important}}
+
+/* 10.1.12: archive notebook visual system, independently designed.
+   No map canvas, projection, marker or map container changes. */
+:root{--archive-page:var(--paper);--archive-rule:var(--line);--archive-accent:var(--accent);--archive-shadow:0 2px 0 var(--line),0 5px 12px #0000000d}
+#app>header:not(.map-full){background:var(--paper);background-image:linear-gradient(90deg,var(--line),transparent 65%);background-size:100% 2px;background-repeat:no-repeat;background-position:bottom}
+.castle-brand{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif",serif;font-weight:800;letter-spacing:.035em}
+.castle-brand-kicker{font-family:inherit;letter-spacing:.085em}
+.topbuttons .smallbutton{border-radius:8px;box-shadow:0 2px 0 var(--line);font-weight:750}
+.regions{border-radius:10px}
+.regions button{border-radius:7px}
+#app:not(.full-map) .searchbar{border-radius:11px}
+#app:not(.full-map) #search-results .result b{font-weight:750;letter-spacing:.015em}
+:is(#detail,#journal,#list,#options,#rail-dialog,#history-atlas-dialog){border-radius:12px;border-color:var(--archive-rule);box-shadow:0 12px 42px #0003}
+:is(#detail,#journal,#list,#options,#rail-dialog,#history-atlas-dialog) .dialog-title{border-bottom:2px solid var(--archive-accent)}
+:is(#detail,#journal,#list,#rail-dialog,#history-atlas-dialog) .dialog-title h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:800;letter-spacing:.025em;overflow-wrap:anywhere}
+:is(#detail,#journal,#options,#rail-dialog,#history-atlas-dialog) .dialog-title small{color:var(--muted);font-weight:650;letter-spacing:.09em}
+#detail .detail-section h3{display:inline-block;font-size:15px;font-weight:800;padding:2px 3px 4px 9px;border-left:3px solid var(--archive-accent);border-bottom:1px solid var(--archive-rule);margin-bottom:8px}
+#detail .detail-section .detail-value{line-height:1.8}
+#detail .detail-note{font-size:12px;line-height:1.65}
+:is(#detail,#journal,#options) :is(.panel,.extra-entry,.progress-card){border-radius:9px;border-color:var(--archive-rule);box-shadow:var(--archive-shadow)}
+#journal .progress-card strong{font-family:inherit;font-variant-numeric:tabular-nums;font-size:clamp(23px,6vw,30px);letter-spacing:-.035em}
+#journal .progress-card progress{height:8px}
+#journal .progress-card{border-top:3px solid var(--archive-accent)}
+#journal .progress-card b{font-weight:800}
+#journal .progress-card small{line-height:1.5}
+#options .offline-first-home{border-radius:9px;border-top:3px solid var(--archive-accent)}
+#detail .detail-route a,#detail .detail-route button{border-radius:8px}
+@supports(color:color-mix(in srgb,red,blue)){
+ :is(#detail,#journal,#options) .dialog-title{background-color:var(--paper);background-image:linear-gradient(90deg,color-mix(in srgb,var(--archive-accent) 7%,transparent),transparent 85%)}
+ #journal .progress-card{background-image:repeating-linear-gradient(0deg,transparent 0 23px,color-mix(in srgb,var(--archive-rule) 25%,transparent) 23px 24px)}
+ #detail .detail-section h3{background-image:linear-gradient(transparent 60%,color-mix(in srgb,var(--archive-accent) 10%,transparent) 60% 90%,transparent 90%)}
+}
+@media(max-width:360px){.castle-brand{letter-spacing:0}.castle-brand-kicker{letter-spacing:0}}
+@media(prefers-contrast:more){:is(#detail,#journal,#options) :is(.panel,.extra-entry,.progress-card){box-shadow:none;border-width:2px}}
