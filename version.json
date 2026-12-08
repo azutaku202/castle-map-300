@@ -1,5 +1,5 @@
 {
-  "version": "10.1.12",
+  "version": "10.1.13",
   "files": [
     "./",
     "./index.html",
@@ -40,6 +40,7 @@
     "./wiki-live.js",
     "./wiki-live.css",
     "./source-refresh.js",
+    "./local-scorebook.js",
     "./castle-game.js",
     "./castle-game.css",
     "./offline-detail.js",
@@ -55,8 +56,8 @@
   ],
   "assets": {
     "index.html": {
-      "bytes": 52513,
-      "sha256": "5ea896f0586b33bcf3385514742300fbc77f2fedd06dd8e167f24f0808ceb38a"
+      "bytes": 52561,
+      "sha256": "769ec05c7e8a2d0f46895779f3a3b3263c5f12507d2ddff5cb300222b7a9b302"
     },
     "style.css": {
       "bytes": 52745,
@@ -64,7 +65,7 @@
     },
     "app.js": {
       "bytes": 132937,
-      "sha256": "704c0b062fa2560ac038ea44d8f832440f3e9d73ed54a14bfe26829054ceb36e"
+      "sha256": "67c153ac5ba1d297b28674356df560431c30ce0b8bfb308994f89f5865aa3816"
     },
     "data.js": {
       "bytes": 221390,
@@ -207,12 +208,12 @@
       "sha256": "10ee34a4914a65f0cef148f4124e853db3d46aa43fbacc3facd9feb880b81755"
     },
     "castle-game.js": {
-      "bytes": 19797,
-      "sha256": "b1ba5db01b4ea410b343cfd238657f9e8799daa196f5ab96aaf225d45133be96"
+      "bytes": 20488,
+      "sha256": "bdad3f606bb91b8a9f2e0bc45f9c4844e1222370eafcb13ea3615841b6609f33"
     },
     "castle-game.css": {
-      "bytes": 7834,
-      "sha256": "fc215b1e7a5cf7e430d3636d8910953341b58a1fc9716a295b8e3b26fdb9838b"
+      "bytes": 8791,
+      "sha256": "ae84ccc51655313ae1345efab7614d7fd4b3d222cc8927f961c2f3e744e86633"
     },
     "offline-detail.js": {
       "bytes": 17237,
@@ -249,6 +250,10 @@
     "map-cartography.js": {
       "bytes": 25802,
       "sha256": "f5d7f43df6fa68949f2a4dd84daddc94fecee7a218e576e9f68f1a7bb14b6860"
+    },
+    "local-scorebook.js": {
+      "bytes": 3621,
+      "sha256": "90a1083b813cc802fac7ed669c8f658f52e09572c3f624a76a3c2777627cd470"
     }
   }
 }
