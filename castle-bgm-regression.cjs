@@ -1,0 +1,3 @@
+'use strict';
+const a=require('node:assert/strict'),b=require('./castle-bgm.js');
+a.equal(b.route('jp',[]),'morning');a.equal(b.route('eu',[]),'irish');a.equal(b.route('eu',['detail']),'nighttrain');a.equal(b.route('jp',['journal']),'afternoon');a.equal(b.route('jp',['castle-game-dialog']),'japan');a.equal(b.route('jp',['castle-bgm-consent']),null);a.equal(b.choose('morning',new Map([['japan',1]])),null);a.equal(b.choose('morning',new Map([['nighttrain',1]])),'nighttrain');a.equal(b.settings(null).enabled,true);a.equal(b.settings({enabled:false}).enabled,false);a.equal(b.TRACKS.length,5);console.log('PASS: castle BGM routes and safe defaults');

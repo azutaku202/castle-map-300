@@ -1,5 +1,5 @@
 {
-  "version": "10.1.13",
+  "version": "10.1.14",
   "files": [
     "./",
     "./index.html",
@@ -55,20 +55,21 @@
     "./castle-medals.js",
     "./trophy-collection.js",
     "./trophy-collection.css",
+    "./castle-bgm.js",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 52931,
-      "sha256": "ef20867916b3e7dcd7e214501ca8439f6eff32916058c3cef351cbbe7cddcf58"
+      "bytes": 55066,
+      "sha256": "b3434fb335fb593c15cca8a51057ae17056f0aae064f33060d6baa2223558c5a"
     },
     "style.css": {
       "bytes": 52745,
       "sha256": "d705ca2370000babdc09bb463a89ab8cfa4e9b5e650d6428f3398c69ff894d5e"
     },
     "app.js": {
-      "bytes": 134261,
-      "sha256": "d4f0129ec5a903507c80f9bf7ffc04ce18ed9e25eb6c1b950b571d581597d42c"
+      "bytes": 134495,
+      "sha256": "ccffcd97d2121bbe72444711776f0bd9dd36c076c31a7cfd8b0b06c57048aa6b"
     },
     "data.js": {
       "bytes": 221390,
@@ -269,6 +270,10 @@
     "trophy-collection.css": {
       "bytes": 3442,
       "sha256": "a7c14d171d7afe417794e7daf946804907ee65a63468b0dab6dd50a9ff3039df"
+    },
+    "castle-bgm.js": {
+      "bytes": 12577,
+      "sha256": "93f8c9016f0d1966e351398022f7ced0c449e26cbc10bd3be560657a0eb2b84d"
     }
   }
 }
