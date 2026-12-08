@@ -5,3 +5,5 @@ a.equal(b.route('jp',[]),'morning');a.equal(b.route('eu',[]),'irish');a.equal(b.
 (async()=>{let calls=0,ready=0;const c={state:'suspended',resume(){calls++;if(calls===1)return new Promise(()=>{});this.state='running';return Promise.resolve()}};a.ok(b.resumeAudio(c,()=>ready++));a.ok(b.resumeAudio(c,()=>ready++));await Promise.resolve();a.equal(calls,2);a.equal(ready,1);console.log('PASS: blocked startup does not prevent next real gesture')})().catch(e=>{console.error(e);process.exitCode=1});
 
 {const nav={audioSession:{type:'auto'}};b.setAudioSession(nav,true);a.equal(nav.audioSession.type,'playback');b.setAudioSession(nav,false);a.equal(nav.audioSession.type,'auto');a.doesNotThrow(()=>b.setAudioSession({},true));console.log('PASS: audio session selection and unsupported browsers')}
+
+{a.equal(b.settings(null).seVolume,45);a.equal(b.settings({seVolume:100}).seVolume,100);a.equal(b.settings({seVolume:150}).seVolume,100);a.equal(b.settings({seVolume:0}).seVolume,0);a.equal(b.settings({se:false}).se,false);console.log('PASS: louder SE defaults and independent mute/volume bounds')}
