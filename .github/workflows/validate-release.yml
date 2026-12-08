@@ -15,7 +15,9 @@ jobs:
         with:
           node-version: '22'
       - name: Verify actual shoreline and ferry geometry
-        run: node map-cartography-regression.cjs
+        run: |
+          node map-cartography-regression.cjs
+          node prefecture-regression.cjs
       - name: Verify release and count missing castle information
         run: |
           node regression.cjs
