@@ -304,3 +304,6 @@ details[open]>:nth-child(2){animation:castleDetailIn 180ms ease-out}
 }
 @media(max-width:360px){.castle-brand{letter-spacing:0}.castle-brand-kicker{letter-spacing:0}}
 @media(prefers-contrast:more){:is(#detail,#journal,#options) :is(.panel,.extra-entry,.progress-card){box-shadow:none;border-width:2px}}
+
+/* Compact local browsing history and music controls */
+.castle-recent{margin:9px 0 12px;padding:10px}.castle-recent-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.castle-recent-heading button{min-height:36px;font-size:12px}.castle-recent #castle-recent-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:7px}.castle-recent-item{min-width:0;text-align:left;padding:8px;min-height:48px}.castle-recent-item strong,.castle-recent-item small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.castle-recent-item small{color:var(--muted);margin-top:2px}#castle-bgm-panel label{display:block;margin:8px 0}#castle-bgm-panel input[type=range],#castle-bgm-mode{width:100%}#castle-bgm-panel .offline-first-actions{flex-wrap:wrap}

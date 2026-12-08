@@ -11,4 +11,4 @@ https://opentracks.com/help/articles/license-usage/
 - 爽やかなアイリッシュ的なBGM / 鷹尾まさき — https://opentracks.com/bgm/detail/1836
 - 夜行列車を待つ / かずち — https://opentracks.com/bgm/detail/3545
 - 昼下がりのお遊戯的なBGM / 鷹尾まさき — https://opentracks.com/bgm/detail/3442
-- 和テイスト / G-MIYA — https://opentracks.com/bgm/detail/1840
+- garden / 稿屋 隆 — https://opentracks.com/bgm/detail/146
