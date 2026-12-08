@@ -7,3 +7,5 @@ a.equal(b.route('jp',[]),'morning');a.equal(b.route('eu',[]),'irish');a.equal(b.
 {const nav={audioSession:{type:'auto'}};b.setAudioSession(nav,true);a.equal(nav.audioSession.type,'playback');b.setAudioSession(nav,false);a.equal(nav.audioSession.type,'auto');a.doesNotThrow(()=>b.setAudioSession({},true));console.log('PASS: audio session selection and unsupported browsers')}
 
 {a.equal(b.settings(null).seVolume,45);a.equal(b.settings({seVolume:100}).seVolume,100);a.equal(b.settings({seVolume:150}).seVolume,100);a.equal(b.settings({seVolume:0}).seVolume,0);a.equal(b.settings({se:false}).se,false);console.log('PASS: louder SE defaults and independent mute/volume bounds')}
+
+{a.equal(b.settings(null).volume,6);a.equal(b.migrateBgmLevel({volume:14},false).volume,6);a.equal(b.migrateBgmLevel({volume:6},true).volume,6);a.equal(b.migrateBgmLevel({volume:0},false).volume,0);a.equal(b.migrateBgmLevel({volume:14,seVolume:45},false).seVolume,45);a.equal(b.migrateBgmLevel(null,false).volume,6);console.log('PASS: quieter BGM, one-time migration and independent SE')}
