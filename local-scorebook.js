@@ -27,7 +27,7 @@ function create(storage,prefix){
    // Each completed game is its own key. Concurrent tabs never overwrite another result.
    // Entries outside the top ten cannot outrank the retained ten.
    for(const old of rows.slice(LIMIT)){try{storage.removeItem(base(group)+old.id)}catch{}}
-   return {ok:true,rank:rank>0&&rank<=LIMIT?rank:null,best:rank===1};
+   return {ok:true,rank:rank>0&&rank<=LIMIT?rank:null,best:rank===1&&(!before.length||Number(clear)>Number(before[0].clear)||clear===before[0].clear&&score>before[0].score)};
   }catch{return {ok:false}}
  }
  return {read,record};
