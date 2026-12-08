@@ -1,9 +1,9 @@
 "use strict";
-const VERSION='10.1.11';
+const VERSION='10.1.12';
 const SCOPE=new URL(self.registration.scope),PREFIX='shiro-archive:'+SCOPE.href+':',CACHE=PREFIX+'v'+VERSION;
 const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./daily.css","./daily-data.js","./daily.js","./premium.css","./premium-data.js","./premium.js","./online-map.js","./accuracy-data.js","./accuracy.js","./accuracy.css","./museum-data.js","./museums.js","./museums.css","./startup-update.js","./guide-data.js","./guide.js","./people.js","./guide.css","./wiki-live.js","./wiki-live.css","./source-refresh.js","./castle-game.js","./castle-game.css","./offline-detail.js","./shared-map.js","./terrain-overview.js","./terrain.js","./map-shoreline-z6.js","./map-shoreline-z8.js","./map-shoreline-z9.js","./map-ferry-overview.js","./map-cartography.js","./version.json"];
 const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js","daily.css","daily-data.js","daily.js","premium.css","premium-data.js","premium.js","online-map.js","accuracy-data.js","accuracy.js","accuracy.css","museum-data.js","museums.js","museums.css","startup-update.js","guide-data.js","guide.js","guide.css","wiki-live.js","wiki-live.css","source-refresh.js","people.js","castle-game.js","castle-game.css","offline-detail.js","terrain.js","terrain-overview.js","shared-map.js","map-shoreline-z6.js","map-shoreline-z8.js","map-shoreline-z9.js","map-ferry-overview.js","map-cartography.js"];
-const MANIFEST_SHA='f762ae5294dc0293b596bdad01516bb8c8e780ed55fbf4219ce14fa33649da28';
+const MANIFEST_SHA='ac32fa95a4dbc6097beefb73aac651e7301023ff1e21a076d8d9e6ccbb4dd985';
 const abs=f=>new URL(f,SCOPE).href;
 const UPDATE_POLICY=PREFIX+'update-policy-v1',POLICY_URL=abs('__castle_update_policy__'),APPROVAL_URL=abs('__castle_update_approval__');
 async function allowedInstall(){if(!self.registration.active||!await caches.has(UPDATE_POLICY))return true;const c=await caches.open(UPDATE_POLICY);if(!await c.match(POLICY_URL))return true;const r=await c.match(APPROVAL_URL);if(!r)return false;try{const a=await r.json();return a.version===VERSION&&Number.isFinite(a.until)&&a.until>Date.now()&&a.until<Date.now()+900000;}catch{return false;}}
@@ -12,6 +12,15 @@ const manifestURL=abs('./version.json');
 async function sha(b){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')}
 async function verify(r,expected,size){if(!r||!r.ok||r.status!==200||r.type==='opaque')throw Error('Response missing or invalid');const b=await r.clone().arrayBuffer();if((size!==undefined&&b.byteLength!==size)||await sha(b)!==expected)throw Error('File integrity mismatch');return r}
 async function net(url){return fetch(new Request(url,{cache:'reload',credentials:'same-origin',redirect:'error'}))}
+async function reusableCaches(){
+ const prefix=PREFIX+'v';
+ const names=(await caches.keys()).filter(k=>k!==CACHE&&k.startsWith(prefix)&&/^\d+\.\d+\.\d+$/.test(k.slice(prefix.length))).sort((a,b)=>{const x=a.slice(prefix.length).split('.').map(Number),y=b.slice(prefix.length).split('.').map(Number);return y[0]-x[0]||y[1]-x[1]||y[2]-x[2]});
+ return Promise.all(names.slice(0,2).map(k=>caches.open(k)));
+}
+async function getReleaseAsset(oldCaches,n,a){
+ for(const old of oldCaches){try{const r=await old.match(abs(n));if(r)return await verify(r,a.sha256,a.bytes)}catch{/* Only verified identical release bytes are reused. */}}
+ return verify(await net(abs(n)),a.sha256,a.bytes);
+}
 function validateManifest(j){if(!j||j.version!==VERSION||JSON.stringify(j.files)!==JSON.stringify(FILES)||!j.assets||Object.keys(j.assets).length!==ASSET_NAMES.length)throw Error('Release mismatch');for(const n of ASSET_NAMES){const m=j.assets[n];if(!m||!Number.isSafeInteger(m.bytes)||m.bytes<1||m.bytes>20000000||!(/^[a-f0-9]{64}$/.test(m.sha256)))throw Error('Invalid asset metadata');}return j}
 async function fromCache(c){const m=await verify(await c.match(manifestURL),MANIFEST_SHA),j=validateManifest(await m.clone().json());for(const n of ASSET_NAMES)await verify(await c.match(abs(n)),j.assets[n].sha256,j.assets[n].bytes);await verify(await c.match(abs('./')),j.assets['index.html'].sha256,j.assets['index.html'].bytes);return j}
 self.addEventListener('install',event=>event.waitUntil((async()=>{
@@ -21,7 +30,8 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  if(existed){try{await fromCache(c);await self.skipWaiting();return}catch{}}
  try{
   const m=await net(manifestURL);if(!m||!m.ok||m.status!==200||m.type==='opaque')throw Error('Response missing or invalid');const manifestBytes=await m.arrayBuffer();if(await sha(manifestBytes)!==MANIFEST_SHA)throw Error('File integrity mismatch');const j=validateManifest(JSON.parse(new TextDecoder().decode(manifestBytes)));
-  for(const n of ASSET_NAMES){const a=j.assets[n],r=await verify(await net(abs(n)),a.sha256,a.bytes);if(n==='index.html')await c.put(abs('./'),r.clone());await c.put(abs(n),r);}
+  const oldCaches=await reusableCaches();
+  for(const n of ASSET_NAMES){const a=j.assets[n],r=await getReleaseAsset(oldCaches,n,a);if(n==='index.html')await c.put(abs('./'),r.clone());await c.put(abs(n),r);}
   // Commit marker last. No active worker can switch until all files have passed validation.
   await c.put(manifestURL,new Response(manifestBytes,{status:200,headers:m.headers}));await fromCache(c);
   await self.skipWaiting();
