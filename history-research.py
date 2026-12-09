@@ -261,8 +261,8 @@ def process(row,old,municipal=None):
     for u in remaining[:2]:
         o=fetch(row,u); o["requestedUrl"]=u
         observations=[x for x in observations if x.get("requestedUrl",x["url"])!=u]+[o]
-    if len(remaining)<=2 and not any(x["status"]=="licensed_candidate" and x.get("kind")!="wiki_ccby_sa" for x in observations) and not any(x.get("kind")=="discovery" and x["status"]!="discovery_unavailable" for x in observations):
-        observations=[x for x in observations if x.get("kind")!="discovery"]+[discover(row)]
+    # Do not repeatedly call blocked search APIs. The bulk dump supplies article discovery.
+    # Only actual fetched or matched evidence is stored.
     best=next((x for x in observations if x["status"]=="licensed_candidate" and x.get("kind")!="wiki_ccby_sa"),None) or next((x for x in observations if x["status"]=="licensed_candidate"),None)
     refs=[x for x in observations if x["status"]=="reference_found"]
     if best: status="licensed_candidate"
@@ -295,7 +295,7 @@ def selftest():
     bulk.selftest()
     print("Fixture tests passed")
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--municipal-data",type=pathlib.Path);p.add_argument("--limit",type=int,default=720);p.add_argument("--wiki-requests",type=int,default=50);p.add_argument("--offline",action="store_true");p.add_argument("--selftest",action="store_true");a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--municipal-data",type=pathlib.Path);p.add_argument("--limit",type=int,default=720);p.add_argument("--wiki-requests",type=int,default=0);p.add_argument("--enable-wikidata-api",action="store_true");p.add_argument("--offline",action="store_true");p.add_argument("--selftest",action="store_true");a=p.parse_args()
     selftest()
     if a.selftest: return
     if not a.repo: p.error("--repo required")
@@ -323,12 +323,23 @@ def main():
         if row["gaps"] and not any(x.get("kind")=="municipal_open" for x in old.get("observations",[])):
             store(row,apply_observation(old,row,obs))
     flush()
-    wiki_tried,wiki_matches,bulkstats=({}, {}, {}) if a.offline else bulk.lookup(rows,previous,fetch_json,analyze,max_requests=max(0,min(a.wiki_requests,50)))
+    dump=read(root/"wiki-dump-matches.json",{})
+    dump_added=0
+    for rid,item in dump.get("matches",{}).items():
+        row=row_map.get(rid)
+        if not row or not row["gaps"] or norm(row["name"])!=norm(item.get("name")) or norm(row.get("area"))!=norm(item.get("area")):continue
+        old=previous.get(rid,{})
+        obs=item.get("observation")
+        if not obs or obs.get("kind")!="wiki_ccby_sa":continue
+        if any(x.get("digest")==obs.get("digest") and x.get("kind")=="wiki_ccby_sa" for x in old.get("observations",[])):continue
+        store(row,apply_observation(old,row,obs,wikiDumpMatched=True));dump_added+=1
+    flush()
+    wiki_tried,wiki_matches,bulkstats=({}, {}, {}) if a.offline or not a.wiki_requests else bulk.lookup(rows,previous,fetch_json,analyze,max_requests=max(0,min(a.wiki_requests,50)))
     for rid,titles in wiki_tried.items():
         row=row_map[rid];old=previous.get(rid,{})
         merged=list(dict.fromkeys(old.get("bulkWikiTitles",[])+titles))
         store(row,apply_observation(old,row,wiki_matches.get(rid),bulkWikiTitles=merged))
-    wd_checked,wd_matches,wdstats=(set(),{}, {}) if a.offline else bulk.wikidata_lookup(rows,previous,fetch_json)
+    wd_checked,wd_matches,wdstats=(set(),{}, {}) if a.offline or not a.enable_wikidata_api else bulk.wikidata_lookup(rows,previous,fetch_json)
     for rid in wd_checked:
         row=row_map[rid];store(row,apply_observation(previous.get(rid,{}),row,wd_matches.get(rid),wikidataChecked=True))
     flush()
@@ -368,7 +379,7 @@ def main():
     # Preview contains licensed evidence only, never marks an entry as reviewed.
     preview={id:{"name":r["name"],"area":r["area"],"candidate":next((o for o in r["observations"] if o["status"]=="licensed_candidate" and o.get("kind")!="wiki_ccby_sa"),next(o for o in r["observations"] if o["status"]=="licensed_candidate"))} for id,r in records.items() if r["status"]=="licensed_candidate"}
     (root/"story-auto-data.js").write_text("'use strict';\n// Machine-extracted official evidence. NOT editorially reviewed.\nwindow.CASTLE_STORY_AUTO_EVIDENCE="+json.dumps(preview,ensure_ascii=False,separators=(",",":")).replace("\u2028","\\u2028").replace("\u2029","\\u2029")+";\n",encoding="utf-8")
-    report={"updated":stamp(),"scope":len(rows),"structuralPass":audit["summary"]["passesStructuralGate"],"structuralGaps":audit["summary"]["requiresFurtherWork"],"attempted":len(records),"unattemptedGaps":sum(bool(r["gaps"]) and r["id"] not in records for r in rows),"statusCounts":dict(counts),"batch":completed,"directAttempted":sum(x.get("attempts",0)>0 for x in records.values()),"bulkWikiCheckedCount":sum(bool(x.get("bulkWikiTitles")) for x in records.values()),"machineEvidenceCount":len(preview),**bulkstats,**wdstats,**dict(_STATS),"matchedMunicipalNarratives":len(municipal),"publicationEligible":False,"notice":"Machine evidence is not a completed or editorially verified story. Never publish automatically."}
+    report={"updated":stamp(),"scope":len(rows),"structuralPass":audit["summary"]["passesStructuralGate"],"structuralGaps":audit["summary"]["requiresFurtherWork"],"attempted":len(records),"unattemptedGaps":sum(bool(r["gaps"]) and r["id"] not in records for r in rows),"statusCounts":dict(counts),"batch":completed,"directAttempted":sum(x.get("attempts",0)>0 for x in records.values()),"bulkWikiCheckedCount":sum(bool(x.get("bulkWikiTitles")) for x in records.values()),"machineEvidenceCount":len(preview),"dumpMatched":dump.get("matched",0),"dumpImportedThisRun":dump_added,"dumpScanComplete":bool(dump.get("complete")),**bulkstats,**wdstats,**dict(_STATS),"matchedMunicipalNarratives":len(municipal),"publicationEligible":False,"notice":"Machine evidence is not a completed or editorially verified story. Never publish automatically."}
     save(root/"history-research-progress.json",report)
     print(json.dumps(report,ensure_ascii=False))
 if __name__=="__main__": main()
