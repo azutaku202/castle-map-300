@@ -25,9 +25,20 @@ function fixture({active=false,corrupt='',offline=false}={}){const handlers={},s
  assert(!layer.activeClosure(layer.filtered('都城島津伝承館')[0],'2026-12-28'));
  assert(layer.activeClosure(layer.filtered('安芸市立歴史民俗資料館')[0],'2026-12-09'));
  // Exercise actual museum-detail renderer against the complete catalogue.
- class Node{constructor(tag){this.tag=tag;this.children=[];this.open=false;} append(...nodes){this.children.push(...nodes);}replaceChildren(...nodes){this.children=nodes;}showModal(){this.open=true;}close(){this.open=false;}setAttribute(){}addEventListener(){}}
+ class Node{
+  constructor(tag){this.tag=tag;this.children=[];this.open=false;this.className='';this.parentElement=null;this.attributes={};this.dataset={};}
+  append(...nodes){for(const n of nodes){if(n instanceof Node){n.remove();n.parentElement=this;}this.children.push(n);}}
+  prepend(...nodes){for(const n of [...nodes].reverse()){if(n instanceof Node){n.remove();n.parentElement=this;}this.children.unshift(n);}}
+  replaceChildren(...nodes){for(const n of this.children)if(n instanceof Node)n.parentElement=null;this.children=[];this.append(...nodes);}
+  remove(){if(this.parentElement){const p=this.parentElement;p.children=p.children.filter(n=>n!==this);this.parentElement=null;}}
+  querySelectorAll(selector){const matches=n=>selector.startsWith('.')?String(n.className).split(/\s+/).includes(selector.slice(1)):n.tag===selector;const out=[];for(const n of this.children)if(n instanceof Node){if(matches(n))out.push(n);out.push(...n.querySelectorAll(selector));}return out;}
+  querySelector(selector){return this.querySelectorAll(selector)[0]||null;}
+  showModal(){this.open=true;}close(){this.open=false;}setAttribute(k,v){this.attributes[k]=String(v);}addEventListener(){}
+ }
  const nodes=new Map();global.document={createElement:t=>new Node(t),getElementById:id=>{if(!nodes.has(id))nodes.set(id,new Node('div'));return nodes.get(id);}};
- for(const m of all){layer.detail(m);assert(nodes.get('museum-detail-body').children.length>0);assert.equal(nodes.get('museum-detail-name').textContent,m.name);}
+ const dialog=document.getElementById('museum-detail'),body=document.getElementById('museum-detail-body');dialog.append(body);
+ for(const m of all){layer.detail(m);assert(body.children.length>0);assert.equal(nodes.get('museum-detail-name').textContent,m.name);assert(!body.querySelector('.detail-recovery-status'),'detail recovery should not be shown: '+m.name);}
+ const failures=[];assert.equal(CASTLE_GUIDE.detailTask(failures,'fixture',()=>{throw Error('fixture failure')}),false);assert.deepEqual(failures,['fixture']);CASTLE_GUIDE.detailFeedback(dialog,failures,()=>{},body);assert(body.querySelector('.detail-recovery-status'));CASTLE_GUIDE.detailFeedback(dialog,[],()=>{},body);assert(!body.querySelector('.detail-recovery-status'));
  console.log('PASS: all '+castles.length+' castle links; '+all.length+' museum details; regional filters, alias search, dated closures, sources, and map fallback');
 }
 

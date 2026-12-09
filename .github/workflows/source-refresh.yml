@@ -2,7 +2,7 @@ name: Castle source refresh
 on:
   push:
     branches: [main]
-    paths: ['version.json', 'guide-data.js', 'guide.js', 'audit.cjs', 'research.js', 'museum-data.js', 'source-registry.cjs', 'source-check.py', 'source_scheduler.py', 'research-queue.cjs', 'nearby.py', '.github/workflows/source-refresh.yml']
+    paths: ['version.json', 'guide-data.js', 'guide.js', 'regression.cjs', 'audit.cjs', 'research.js', 'museum-data.js', 'source-registry.cjs', 'source-check.py', 'source_scheduler.py', 'research-queue.cjs', 'nearby.py', '.github/workflows/source-refresh.yml']
   workflow_dispatch:
   schedule:
     - cron: '25 19 * * *'
@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
-      - name: Rebuild all 383 source lists
+      - name: Rebuild source lists for the current catalogue
         run: |
           node regression.cjs
           node audit.cjs
