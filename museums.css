@@ -27,3 +27,5 @@
 .museum-detail-more summary{font-size:13px;font-weight:650;padding:13px 0;min-height:44px;cursor:pointer}
 .museum-detail-more[open]{padding-bottom:12px}
 @media(max-width:600px){#museum-detail{position:fixed;inset:0;width:100%;max-width:100%;height:100dvh;max-height:100dvh;border:0;border-radius:0;margin:0}#museum-detail .museum-content{padding:calc(12px + env(safe-area-inset-top)) 15px calc(20px + env(safe-area-inset-bottom))}#museum-detail .museum-header{top:0}#museum-detail .museum-header h2{font-size:21px}}
+
+.museum-mark.historic-mark{background:#7250a0;color:#fff;border-radius:50%;font-weight:700;margin-inline:2px;}
