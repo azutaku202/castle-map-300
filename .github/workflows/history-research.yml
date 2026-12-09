@@ -1,0 +1,69 @@
+name: Full catalogue history research
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'history-research.py'
+      - '.github/workflows/history-research.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '13,43 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: full-catalogue-history-research
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.repository == 'azutaku202/castle-map-300'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout trusted automation
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: automation
+          persist-credentials: false
+      - name: Checkout research branch (never publish to main)
+        uses: actions/checkout@v4
+        with:
+          ref: research/school-history-stories-20261209
+          path: research
+      - name: Install HTML parser and run fixture tests
+        run: |
+          python3 -m pip install --disable-pip-version-check beautifulsoup4==4.13.4
+          python3 automation/history-research.py --selftest
+          node --check research/guide.js
+          node --check research/story-auto-data.js
+          node --check research/sw.js
+      - name: Collect next batch and regenerate individual evidence
+        id: collect
+        run: |
+          python3 automation/history-research.py --repo research --limit 120
+          node --check research/story-auto-data.js
+          cp research/research-work/story-coverage.json research/story-coverage.json
+          cat research/history-research-progress.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Save research checkpoints (non-force push)
+        if: always() && steps.collect.outcome != 'skipped' && steps.collect.outcome != ''
+        working-directory: research
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for path in history-research-data story-auto-data.js story-coverage.json history-research-progress.json; do
+            if test -e "$path"; then git add -f -- "$path"; fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Collect individual history evidence and checkpoint research'
+          git push origin HEAD:refs/heads/research/school-history-stories-20261209
+      - name: Upload audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: history-research-audit
+          path: |
+            research/research-work/story-coverage.json
+            research/research-work/story-coverage.csv
+            research/history-research-progress.json
+          if-no-files-found: ignore
+          retention-days: 7
