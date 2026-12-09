@@ -1,0 +1,70 @@
+'use strict';
+// Pure visitor-guide model. Derived guidance is never represented as a verified fact.
+function makeVisitGuide(input){
+ const c=input.site||{},a=input.addition||{},d=input.research||{},b=input.audit||{},legacy=input.legacy||{},story=input.story||{},facility=!!input.facility,now=input.today||'';
+ const fields=[],valid=v=>typeof v==='string'&&v.trim()&&!/^(未確認|未調査|未収録|不明|要確認|調査中)(?:$|[（(。・])/.test(v.trim()),src=v=>typeof v==='string'&&/^https:\/\/[^ \s]+$/.test(v),tidy=v=>String(v||'').trim(),unique=x=>[...new Set(x.filter(src))];
+ const labels={remains:'現存状況',station:'最寄駅からの時間',access:'アクセス',duration:'現地見学の所要時間',restricted:'立入禁止・公開範囲',equipment:'装備・服装',place:'どんな場所？',stamp:'スタンプ設置場所',school:'教科書との関連'};
+ const queries={remains:'現存 遺構 復元 公式',station:'最寄駅 徒歩 バス 所要時間 公式',access:'交通アクセス 登城口 公式',duration:'見学 所要時間 モデルコース 公式',restricted:'立入禁止 非公開 通行止め 公式',equipment:'服装 登山道 装備 注意 公式',place:'見学路 地形 園内案内 公式',stamp:'スタンプ 設置場所 公式',school:'歴史 関連 史料 公式'};
+ function add(key,value,status,sources=[],note='',checked=''){
+  const u=unique(sources);
+  if(status==='sourced'&&!u.length)status='reference';
+  fields.push({key,label:labels[key],value:tidy(value),status,sources:u,note:tidy(note),checked:tidy(checked),query:queries[key]});
+ }
+ const bf=k=>b.fields?.[k]||{},r=input.route||{},rawRoute=valid(bf('access').value)?bf('access').value:valid(r.route)?r.route:facility&&valid(c.access)?c.access:'',routeSource=bf('access').source||r.source||(facility?c.accessSource:a.accessSource||d.accessSource),terrain=valid(bf('walk').value)?bf('walk').value:valid(a.terrain)?a.terrain:valid(d.terrain)?d.terrain:facility&&valid(c.terrain)?c.terrain:'',terrainSource=bf('walk').source||a.terrainSource||d.terrainSource||(facility?c.terrainSource:'');
+ const history=(input.history||[]).filter(x=>x.confirmed&&src(x.source)&&valid(x.body));
+ const visibleText=history.flatMap(x=>String(x.body).split(/(?<=。)|\n/).map(t=>({text:t.trim(),source:x.source}))).filter(x=>/現存|復元|復興|模擬天守|遺構[^。]{0,22}残|石垣[^。]{0,15}残|土塁[^。]{0,15}残|天守[^。]{0,15}(?:焼失|現存しない)/.test(x.text)).slice(0,2);
+ const statusText=[a.visitStatus,bf('public').value,facility?c.status:'',facility?c.relation:''].filter(valid);
+ const terrainKnown=!!terrain&&src(terrainSource),terrainGeneral=terrain||'';
+ const direct=/(?:駅(?:[東西南北]口)?(?:から|より)|station[^。]{0,10}(?:from|walk))[^。、;\n]{0,14}(?:徒歩|walk)[^。、;\n]{0,12}\d+\s*(?:分|min)/i.test(rawRoute)&&!/バス|タクシー|乗車|車で|ロープウェ|bus|taxi/i.test(rawRoute);
+ const scope=({trailhead_only:'登山口付近まで',entry_only:'入口まで',museum_origin:'資料館起点',museum_only:'資料館まで',taxi_only:'タクシーのみ',car_only:'自動車のみ',booking_only:'予約・催行条件あり',car_trailhead:'駐車場起点'})[a.routeScope]||'';
+ const rem=legacy.history;
+ if(valid(rem?.remains)&&src(rem.source))add('remains',rem.remains,'sourced',[rem.source],'現存建造物と復元・整備された部分を区別。');
+ else if(visibleText.length)add('remains',visibleText.map(x=>x.text).join('\n'),'reference',visibleText.map(x=>x.source),'歴史資料に明記された内容。最新の保存・公開状況は別途確認。');
+ else if(!facility&&valid(a.highlights))add('remains',a.highlights,'reference',[a.highlightsSource||a.historySource],'見どころの収録資料。現存・復元の内訳は未確認。');
+ else add('remains','現存建造物・遺構・復元の区分は未確認。','missing');
+ const candidate=b.station&&valid(b.station.name)&&Number.isFinite(b.station.km)?b.station:null;
+ const nearNote=candidate?'地理上の駅候補：'+candidate.name+'（直線約'+candidate.km+' km）。入口・道路経路・利用可能な駅とは限りません。':'最寄り駅そのものは未確認。';
+ if(rawRoute&&/駅|station/i.test(rawRoute)&&/\d+\s*(?:分|時間|min|hour)/i.test(rawRoute)&&src(routeSource))add('station',rawRoute,'reference',[routeSource,candidate?.source],(direct?'掲載駅からの徒歩案内。':'駅起点の経路または区間時間。全区間の所要時間は別途確認。')+(scope?' 確認範囲：'+scope+'。':'')+' '+nearNote,b.checked);
+ else if(candidate)add('station',candidate.name+'（直線約'+candidate.km+' km）','reference',[candidate.source],'徒歩時間・バス経路は未確認。直線距離から時間を推定しません。');
+ else add('station','最寄り駅・駅からの所要時間は未確認。','missing');
+ if(rawRoute)add('access',rawRoute,src(routeSource)?'sourced':'reference',[routeSource],scope?'確認範囲：'+scope+'。その先の経路は未確認。':'掲載された経路。往復の運行時刻・入口は別に確認。',b.checked);
+ else add('access','個別の交通案内は未収録。','missing',[],'地図のピンは入口を保証しません。');
+ const durCandidates=[{value:a.visitDuration,source:a.visitDurationSource},{value:d.visitDuration,source:d.visitDurationSource},{value:c.visitDuration,source:c.visitDurationSource}].filter(x=>valid(x.value)&&src(x.source));
+ if(durCandidates.length)add('duration',durCandidates[0].value,'sourced',[durCandidates[0].source],'移動・待ち時間とは別。');
+ else {const v=input.review?.reason||'',u=input.review?.source;if(src(u)&&/(?:見学|散策|周遊)(?:時間|コース)[^。]{0,35}(?:\d+分|\d+時間)|\d+(?:[〜～-]\d+)?時間の(?:見学|散策|周遊)コース/.test(v))add('duration',v,'reference',[u],'収録案内のモデルコース。移動時間とは区別。',input.review?.checked);else add('duration','見学時間は未確認。','missing',[],'交通時間を見学時間として転用しません。');}
+ const restrictRx=/立入禁止|立ち入り禁止|立入り禁止|立ち入らない|立入制限|通行止め|通行禁止|非公開|見学不可|閉鎖|私有地|休館|休園|公開停止|上陸不可|規制区域|公開制限|立ち入りでき/;
+ const restrictions=[{value:a.visitStatus,source:a.visitStatusSource,checked:a.checked},{value:bf('public').value,source:bf('public').source,checked:b.checked},...(facility?[{value:c.status,source:c.official,checked:c.checked},{value:c.relation,source:c.official,checked:c.checked}]:[])].filter(x=>valid(x.value)&&src(x.source)&&restrictRx.test(x.value));
+ for(const t of facility?(c.temporary||[]):[])if(t.kind==='closure'&&(!now||t.start<=now&&now<=t.end)&&valid(t.text)&&src(t.source))restrictions.push({value:t.text,source:t.source,checked:c.checked});
+ if(restrictions.length)add('restricted',[...new Set(restrictions.map(x=>x.value))].join('\n'),'sourced',restrictions.map(x=>x.source),'収録されている規制のみ。これ以外が立入可能という意味ではありません。',restrictions[0].checked);
+ else if(statusText.some(v=>/公開|開館|見学|開園/.test(v))&&src(bf('public').source))add('restricted',bf('public').value||'公開の案内あり','reference',[bf('public').source],'公開区域以外の制限・私有地の範囲は未確認。',b.checked);
+ else add('restricted','立入可否・禁止区域は未確認。','missing',[],'柵の先・私有地・工事区域には入らず、現地掲示と管理者の案内を優先。');
+ const rough=/獣道|藪漕ぎ|登山道|山道|滑落|崩落|急斜面|登山靴|登山装備|未整備/.test(terrainGeneral)&&!/登山装備(?:は|が)?(?:不要|必要ない)|山道(?:は|が)?(?:ない|ありません)|登山道(?:は|が)?(?:ない|ありません)/.test(terrainGeneral),slope=/坂|階段|石段|起伏|斜面/.test(terrainGeneral),walk=/平地|市街地|舗装|公園|整備された園路|平坦/.test(terrainGeneral);
+ if(terrainKnown&&rough)add('equipment','滑りにくい靴・長ズボン・飲料。登山道の状態によって登山靴等を準備。','guidance',[terrainSource],'収録地形からの一般的な準備案。個別に必須の装備は公式案内を優先。');
+ else if(terrainKnown&&(slope||walk))add('equipment','歩きやすい靴・動きやすい服装。天候に合わせた対策。','guidance',[terrainSource],'収録地形に基づく一般的な準備案。');
+ else add('equipment','歩きやすい靴を基本に、現地の地形・天候・装備条件を事前確認。','guidance',[],'個別の装備条件は未確認。登山装備が不要とは判断していません。');
+ if(terrainKnown)add('place',(rough?'山道・登山を含む可能性':slope?'坂・階段・起伏のある見学':walk?'街歩き・整備された場所の見学':'個別の地形・見学環境')+'：'+terrain,'sourced',[terrainSource],'収録案内の範囲に限る。',b.checked);
+ else if(terrain)add('place',terrain,'reference',[],'地形の出典未確認。実際に登山が必要かは判断できません。');
+ else if(valid(a.kind||c.kind))add('place',a.kind||c.kind,'reference',[],'史跡の分類。実際の歩行路・登山の必要性・公開条件は未確認。');
+ else if(facility&&/博物館|資料館|史料館|記念館|歴史館|展示館/.test(c.name||'')&&c.verification!=='directory'&&src(c.official))add('place','展示・資料を扱う施設','reference',[c.official],'館内見学の可否・地形は別途確認。');
+ else add('place','現地の種類・歩行環境を確認できていません。','missing');
+ const stamps=(legacy.fields||[]).filter(x=>Array.isArray(x)&&x[0]==='stamp'&&valid(x[1])&&src(x[3]));
+ if(stamps.length)add('stamp',stamps.map(x=>x[1]+(valid(x[2])?'（'+x[2]+'）':'')).join('\n'),'sourced',stamps.map(x=>x[3]),'設置場所・利用条件は変更される場合があります。','2026-12-03');
+ else if(!facility&&(c.group===1||c.group===2))add('stamp','公式スタンプの設置場所は未収録。','missing',[],'日本城郭協会または管理施設の公式案内で確認。');
+ else add('stamp','独自・公式スタンプの設置有無は未確認。','missing');
+ const words=['縄文時代','弥生時代','古墳時代','大化の改新','律令','平城京','平安京','遣唐使','摂関政治','院政','鎌倉幕府','承久の乱','元寇','建武の新政','室町幕府','南北朝','応仁の乱','戦国時代','織田信長','豊臣秀吉','徳川家康','安土城','小田原攻め','関ヶ原の戦い','大坂の陣','江戸幕府','参勤交代','鎖国','開国','黒船','幕末','明治維新','戊辰戦争','箱館戦争','廃藩置県','日清戦争','日露戦争','第一次世界大戦','第二次世界大戦','大日本帝国憲法','世界遺産','ローマ帝国','十字軍','百年戦争','宗教改革','フランス革命'];
+ const material=history.map(x=>({text:x.body,source:x.source}));if(!story.metadata&&!story.unconfirmed&&valid(story.text)&&src(story.sources?.[0]?.[1]))material.unshift({text:story.text,source:story.sources[0][1]});
+ const hits=words.map(w=>({w,items:material.filter(x=>x.text.includes(w))})).filter(x=>x.items.length).slice(0,6);
+ if(hits.length)add('school',hits.map(x=>x.w).join('・'),'reference',hits.flatMap(x=>x.items.map(t=>t.source)),'個別史料に明記された学習関連語。教科書の掲載有無・ページ・学年を確認したものではありません。');
+ else add('school','教科書に関連づけられる個別史料の確認が必要。','missing',[],'一般的な時代名だけで特定の事件との関係を断定しません。');
+ // Explicitly researched facts override automatic summaries, never silently inferred.
+ const authored={...(d.visitGuide||{}),...(a.visitGuide||{}),...(c.visitGuide||{})};
+ for(let i=0;i<fields.length;i++){
+  const f=fields[i],v=authored[f.key];
+  if(!v||!valid(v.value)||!src(v.source)||!['sourced','reference','guidance','not_applicable'].includes(v.status)||!/^20\d\d-\d\d-\d\d$/.test(v.checked||'')||(v.validUntil&&now&&v.validUntil<now))continue;
+  if(f.key==='restricted'&&v.status==='not_applicable')continue;
+  fields[i]={...f,value:tidy(v.value),status:v.status,sources:unique([v.source,...(Array.isArray(v.sources)?v.sources:[])]),note:tidy(v.note),checked:v.checked};
+ }
+ return {id:String(c.id??''),name:tidy(c.name),area:tidy(c.area),fields,coverage:{sourced:fields.filter(f=>f.status==='sourced').length,reference:fields.filter(f=>f.status==='reference').length,guidance:fields.filter(f=>f.status==='guidance').length,missing:fields.filter(f=>f.status==='missing').length,notApplicable:fields.filter(f=>f.status==='not_applicable').length}};
+}
+if(typeof window!=='undefined')window.CASTLE_VISIT_GUIDE={build:makeVisitGuide};
+if(typeof module!=='undefined'&&module.exports)module.exports={build:makeVisitGuide};

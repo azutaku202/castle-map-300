@@ -1,0 +1,14 @@
+'use strict';
+const assert=require('node:assert/strict'),{build}=require('./visit-guide.js');
+const src='https://example.org/official',base={site:{id:1,name:'試験城',area:'試験県',group:1},today:'2026-12-09'};
+const get=(m,k)=>m.fields.find(x=>x.key===k);
+let m=build(base);assert.equal(m.fields.length,9);assert.equal(get(m,'restricted').status,'missing');assert.equal(get(m,'duration').status,'missing');assert.equal(get(m,'stamp').status,'missing');
+m=build({...base,audit:{station:{name:'A駅',km:2,source:src},fields:{access:{value:'A駅からバス、B停留所から徒歩8分。',source:src}}},addition:{routeScope:'trailhead_only'}});
+assert.equal(get(m,'station').status,'reference');assert.match(get(m,'station').note,/全区間の所要時間は別途確認/);assert.match(get(m,'access').note,/登山口/);assert.equal(get(m,'duration').status,'missing');
+m=build({...base,audit:{station:{name:'A駅',km:2,source:src}}});assert.match(get(m,'station').value,/直線/);assert.doesNotMatch(get(m,'station').value,/分/);
+m=build({...base,addition:{visitStatus:'工事中の北側は立入禁止',visitStatusSource:src},audit:{fields:{walk:{value:'急な山道',source:src}}},legacy:{fields:[['stamp','受付','開館中',src]],history:{remains:'石垣が現存',source:src}},history:[{body:'戊辰戦争の拠点となった。',source:src,confirmed:true}]});
+assert.equal(get(m,'restricted').status,'sourced');assert.equal(get(m,'equipment').status,'guidance');assert.equal(get(m,'stamp').status,'sourced');assert.equal(get(m,'remains').status,'sourced');assert.match(get(m,'school').value,/戊辰戦争/);
+m=build({...base,site:{...base.site,visitGuide:{duration:{value:'30分',source:src,status:'sourced',checked:'2026-12-01',validUntil:'2026-12-02'}}}});assert.equal(get(m,'duration').status,'missing');
+m=build({...base,site:{...base.site,visitGuide:{duration:{value:'約30分',source:src,status:'sourced',checked:'2026-12-09'}}}});assert.equal(get(m,'duration').status,'sourced');
+m=build({...base,facility:true,site:{id:'x',name:'試験遺跡',verification:'directory',status:'文化財',exhibits:'戊辰戦争',official:src},story:{metadata:true,text:'戊辰戦争',sources:[['source',src]]}});assert.equal(get(m,'school').status,'missing');
+assert.equal(Object.values(m.coverage).reduce((a,b)=>a+b,0),9);console.log('PASS: 9 fields, explicit sources, station scope, safety, stamp, curriculum, expired facts, directory records');

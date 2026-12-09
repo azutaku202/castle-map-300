@@ -303,6 +303,35 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
   root.append(card);speechControl(card,s);observeStorySpeech();return card;
  }
 
+
+function visitGuideModel(c,facility=false){
+ if(!window.CASTLE_VISIT_GUIDE)return null;
+ const audit=beginnerAudit(c,facility,true),review=facility?facilityBeginner(c):beginner(c),h=facility?null:history(c),legacy=window.CASTLE_VISIT_LEGACY||{};
+ return window.CASTLE_VISIT_GUIDE.build({site:c,facility,addition:facility?{}:A[c.id]||{},research:facility?{}:data(c),audit,review:review.review||{reason:review.reason,source:review.source,checked:review.checked},route:facility?null:access(c),history:h?.items||[],story:storyModel(c,facility),legacy:facility?{}:{fields:legacy.fields?.[c.id],history:legacy.history?.[c.id]},today:day()});
+}
+function visitGuideCard(root,c,facility=false){
+ const model=visitGuideModel(c,facility);if(!model)return;
+ const card=el('section',null,'visit-guide-card'),statusLabels={sourced:'出典付き',reference:'参考・一部確認',guidance:'準備の目安',missing:'未確認',not_applicable:'対象外'};
+ card.append(el('h3','現地訪問ガイド'),el('p','行く前に必要な9項目をまとめました。資料の出典と確認範囲を明示しています。','guide-note'));
+ const count=model.coverage;card.append(el('p','出典付き '+count.sourced+' / 9　参考 '+count.reference+'　目安 '+count.guidance+'　未確認 '+count.missing+(count.notApplicable?'　対象外 '+count.notApplicable:''),'visit-guide-count'));
+ const dl=el('dl',null,'visit-guide-list');
+ for(const f of model.fields){
+  const row=el('div',null,'visit-guide-row'),label=el('dt',f.label),dd=el('dd');
+  const tag=el('small',statusLabels[f.status],'visit-guide-status');tag.dataset.status=f.status;label.append(tag);
+  dd.append(el('p',f.value,'visit-guide-value'));
+  if(f.note)dd.append(el('p',f.note,'guide-note'));
+  if(f.checked)dd.append(el('small','資料の確認日：'+f.checked,'guide-note'));
+  if(f.sources.length){const details=el('details',null,'visit-guide-source'),list=el('div');details.append(el('summary','出典（'+f.sources.length+'件）'),list);f.sources.forEach((u,i)=>link(list,'資料 '+(i+1)+' ↗',u));dd.append(details);}
+  if(f.status!=='sourced'&&f.status!=='not_applicable')link(dd,'この項目を公式資料で調べる ↗',officialSearch(c,f.query));
+  row.append(label,dd);dl.append(row);
+ }
+ card.append(dl);
+ const controls=el('div',null,'visit-guide-controls'),message=el('small','','guide-note');
+ const lines=[model.name+'（'+model.area+'）｜現地訪問ガイド',...model.fields.map(f=>f.label+' ['+statusLabels[f.status]+']\n'+f.value+(f.note?'\n'+f.note:'')+(f.sources.length?'\n'+f.sources.join('\n'):''))];
+ controls.append(button('まとめをコピー',async()=>{try{await navigator.clipboard.writeText(lines.join('\n\n'));message.textContent='コピーしました。';}catch{const t=el('textarea');t.value=lines.join('\n\n');t.readOnly=true;card.append(t);t.focus();t.select();message.textContent='コピーできない場合は選択した文章を手動でコピーしてください。';}}),message);
+ card.append(controls);root.append(card);
+}
+
 function overview(root,c,select){
  const d=data(c),a=A[c.id]||{},h=history(c),r=access(c),m=facilities(c);
  const hero=el('section',null,'guide-overview');
@@ -311,7 +340,7 @@ function overview(root,c,select){
  for(const [key,label,value,sub] of [['traffic','アクセス',r.kind==='verified'?labels[r.grade]:r.kind==='walk'?'徒歩：'+labels[r.grade]:'未判定',r.kind==='walk'?'暫定・総合評価は未確定':r.kind==='verified'?'往復交通を照合':'経路・時刻表を確認'],['museum','関連施設',m.length?m.length+'件':a.museumAbsence?'展示なしの記録':'未確認','展示・開館・料金'],['hist','歴史',h.items.some(x=>x.confirmed)?'出典あり':'参考情報','歴史解説・年表'],['record','訪問記録','記録する','御城印・スタンプ・メモ']]){
   const card=button('',()=>select(key));card.className='guide-overview-card';card.append(el('small',label),el('strong',value),el('span',sub));cards.append(card);
  }
- hero.append(cards);root.append(hero);storyCard(root,c);beginnerCard(root,c);
+ hero.append(cards);root.append(hero);visitGuideCard(root,c);storyCard(root,c);beginnerCard(root,c);
  if(a.visitStatus){const warning=el('section',null,'guide-alert');warning.append(el('strong','見学・交通上の注意'),el('p',a.visitStatus));if(a.checked)warning.append(el('small','確認：'+a.checked));sourceList(warning,[['公式の注意案内',a.visitStatusSource]]);root.append(warning);}
  routeLinks(root,c);
  const info=el('dl',null,'guide-facts');field(info,'所在地',a.address||d.address||c.address||h.heritage?.address||c.area);field(info,'城の種類',a.kind||c.kind);field(info,'主な城主・勢力',h.owners||h.catalog?.founder,c);field(info,'築城・改修年代',h.catalog?.years);if(a.timeline?.length)field(info,'年表の最初の収録年代',a.timeline[0][0]);root.append(info);if(a.ownersEvidence){note(root,a.ownersEvidence);sourceList(root,[['城主・関係勢力の出典',a.ownersSource]]);}
@@ -359,7 +388,7 @@ function sightPanel(root,c){
  link(section,'公式の見学案内を探す ↗',officialSearch(c,'公式 見どころ 史跡'));root.append(section);
 }
 function sights(root,c,select){sightPanel(root,c);beginnerCard(root,c);const actions=el('div',null,'guide-actions');actions.append(button('昔と今の画像',()=>select('photos')),button('交通・公開情報',()=>select('traffic')));root.append(actions);discoveryPanel(root,c);}
-function directorySights(root,c){storyCard(root,c);sightPanel(root,c);const box=el('details',null,'guide-source-fold'),target=el('div');box.append(el('summary','昔と今の画像・関連資料（オンライン）'),target);box.addEventListener('toggle',()=>{if(box.open){target.replaceChildren();window.CASTLE_WIKI_LIVE?.mount(target,c,'photos')}else{window.CASTLE_WIKI_LIVE?.stop(target);target.replaceChildren()}});root.append(box);}
+function directorySights(root,c){visitGuideCard(root,c);storyCard(root,c);sightPanel(root,c);const box=el('details',null,'guide-source-fold'),target=el('div');box.append(el('summary','昔と今の画像・関連資料（オンライン）'),target);box.addEventListener('toggle',()=>{if(box.open){target.replaceChildren();window.CASTLE_WIKI_LIVE?.mount(target,c,'photos')}else{window.CASTLE_WIKI_LIVE?.stop(target);target.replaceChildren()}});root.append(box);}
 const renderers={overview,traffic,museum,hist,sights};
 const guideStates=new WeakMap();
 const guideTabs=[['overview','概要'],['hist','歴史'],['traffic','アクセス'],['museum','資料館'],['sights','見どころ'],['photos','昔と今・写真'],['record','記録']];
@@ -781,5 +810,5 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
  const railApi={index:railIndex,within:railWithin,nearest:railNearest,search:railSearch,related:railRelated,init:initRail,draw:drawRail,setLayer:railSet,open:openRail,castlePanel:railCastlePanel,stationTier:railTier,mapEnabled:railMapEnabled,matchingStation:matchingRailStation,labelScales:RAIL_LABEL_SCALE};
  window.CASTLE_RAIL=railApi;
 
-window.CASTLE_GUIDE={storyCard,storyModel,stopStorySpeech,sightPanel,directorySights,powerRows,access,beginner,facilityBeginner,beginnerCard,beginnerAudit,beginnerMatches,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm,fullTextSearch,resetSearch,dateRange,collectAtlasEvents,atlasFilter,compareCastle,initAtlas,openAtlas};
+window.CASTLE_GUIDE={visitGuideModel,visitGuideCard,storyCard,storyModel,stopStorySpeech,sightPanel,directorySights,powerRows,access,beginner,facilityBeginner,beginnerCard,beginnerAudit,beginnerMatches,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm,fullTextSearch,resetSearch,dateRange,collectAtlasEvents,atlasFilter,compareCastle,initAtlas,openAtlas};
 })();

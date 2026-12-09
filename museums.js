@@ -48,6 +48,7 @@ function today(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth
 function detail(m){
  window.CASTLE_GUIDE.stopStorySpeech();const d=$('museum-detail'),root=$('museum-detail-body');$('museum-detail-name').textContent=m.name;root.replaceChildren();
  root.append(el('p',m.area+' ／ '+(isHistoric(m)?siteLabel(m):m.castles.length?'城郭関連資料館':'歴史資料・関連施設'),'museum-sub'));
+ window.CASTLE_GUIDE.visitGuideCard(root,m,true);
  if(isHistoric(m)||m.people.length||m.castles.length)window.CASTLE_GUIDE.storyCard(root,m,true);window.CASTLE_GUIDE.beginnerCard(root,m);const current=notices(m,today()),closed=activeClosure(m,today());
  if(closed||current.length){const box=el('section',undefined,'museum-notices');box.append(el('strong',closed?'休館・公開制限の案内':'期間限定のお知らせ'));if(m.closureOngoing)box.append(el('p','長期休館の案内あり。再開日は公式案内を確認。'));for(const t of current){box.append(el('p',t.text));const src=link('公式情報',t.source);if(src)box.append(src);}root.append(box);}
  else if((m.temporary||[]).some(t=>t.kind==='closure'&&t.precision!=='day'&&t.end<today()))root.append(el('p','以前の休館予定期間は過ぎています。再開状況は公式情報をご確認ください。','detail-note'));

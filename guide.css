@@ -220,3 +220,22 @@
 .story-card[data-level=missing] .story-status,.story-card[data-level=reference] .story-status{color:var(--muted);border-bottom:1px dashed currentColor}
 .story-words{margin:10px 0}.story-words summary{cursor:pointer;font-weight:650}.story-words dt{font-weight:700;margin-top:7px}.story-words dd{margin:0 0 5px}
 .story-metadata,.story-voice-note{display:block;color:var(--muted);font-size:12px}.story-card button{min-height:42px;margin:8px 0 0;padding:7px 12px}.story-card .guide-source-fold{margin:10px 0}
+
+/* Visitor guide: responsive, evidence-labelled and readable in all detail dialogs. */
+.visit-guide-card{border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--text);padding:14px;margin:12px 0;min-width:0}
+.visit-guide-card h3{font-size:19px;margin:0 0 6px;line-height:1.4}
+.visit-guide-card .guide-note{font-size:12px;color:var(--muted);line-height:1.65;margin:5px 0;overflow-wrap:anywhere}
+.visit-guide-count{font-size:12px;color:var(--muted);margin:8px 0 12px;line-height:1.5}
+.visit-guide-list{margin:0;display:grid;gap:0}
+.visit-guide-row{display:grid;grid-template-columns:minmax(115px,31%) minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding:12px 0}
+.visit-guide-row dt{font-size:14px;font-weight:700;line-height:1.45;min-width:0}
+.visit-guide-row dd{margin:0;min-width:0;line-height:1.6;overflow-wrap:anywhere}
+.visit-guide-value{font-size:14px;white-space:pre-line;margin:0 0 5px;line-height:1.65}
+.visit-guide-status{display:block;width:fit-content;max-width:100%;font-size:11px;font-weight:500;color:var(--muted);margin-top:4px;line-height:1.5}
+.visit-guide-status[data-status="sourced"]{color:var(--accent)}
+.visit-guide-source{font-size:12px;margin:5px 0;color:var(--muted)}
+.visit-guide-source a{display:block}
+.visit-guide-row dd>a{display:inline-block;font-size:12px;margin-top:4px}
+.visit-guide-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--line)}
+.visit-guide-card textarea{width:100%;min-height:120px;margin-top:8px;box-sizing:border-box}
+@media(max-width:480px){.visit-guide-row{grid-template-columns:1fr;gap:5px}.visit-guide-row dt{display:flex;align-items:baseline;justify-content:space-between;gap:6px}.visit-guide-status{margin:0;text-align:right}.visit-guide-card{padding:12px}}
