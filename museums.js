@@ -1,6 +1,7 @@
 'use strict';
 (()=>{
-const $=id=>document.getElementById(id), base=[...window.CASTLE_MUSEUMS,...(window.CASTLE_HISTORIC_SPOTS||[])], KEY='shiro.archive.museums.v1';
+const moved=new Set((window.CASTLE_DIRECTORY_DATA||[]).map(c=>c.legacyHistoricId).filter(Boolean));
+const $=id=>document.getElementById(id), base=[...window.CASTLE_MUSEUMS,...(window.CASTLE_HISTORIC_SPOTS||[]).filter(m=>!moved.has(m.id)),...(window.CASTLE_BATTLE_DIRECTORY||[])], KEY='shiro.archive.museums.v1';
 let mode='all',bridge=null,shown=[],related=null,catalog=null;try{const v=localStorage.getItem(KEY);if(['all','museum','historic','battle','archaeology','person','town','building','castle','people','off'].includes(v))mode=v;}catch{}
 const valid=m=>Number.isFinite(m.lat)&&Number.isFinite(m.lon)&&Math.abs(m.lat)<85&&Math.abs(m.lon)<=180&&!!m.positionSource;
 const norm=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[\s\u3000]/g,'');
@@ -21,8 +22,8 @@ const inRegion=(m,r)=>r==='all'||r===m.area||r===m.region||r===district(m);
 function catalogue(){if(catalog)return catalog;if(!window.CASTLE_GUIDE||!Array.isArray(window.CASTLES))return base;
  const rows=[],byKey=new Map(),byName=new Map();
  const keyName=m=>window.CASTLE_GUIDE.facilityKey(m);
- const add=(raw,c)=>{if(!raw?.name)return;const region=raw.region||(c?.group===3?'eu':'jp'),area=raw.area||c?.area||'',nameKey=region+'|'+keyName(raw),key=nameKey+'|'+norm(area);
- let old=byKey.get(key);if(!old&&raw.official)old=(byName.get(nameKey)||[]).find(x=>x.official===raw.official);
+ const add=(raw,c)=>{if(!raw?.name)return;const region=raw.region||(c?.group===3?'eu':'jp'),area=raw.area||c?.area||'',nameKey=region+'|'+keyName(raw),key=nameKey+'|'+norm(area)+(raw.directoryBattle?'|'+raw.id:'');
+ let old=byKey.get(key);if(!old&&!raw.directoryBattle&&raw.official)old=(byName.get(nameKey)||[]).find(x=>x.official===raw.official);
  const castleIds=uniq([...arr(raw.castleIds).map(String),...(c?[String(c.id)]:[])]),castles=uniq([...arr(raw.castles),...(c?[c.name]:[])]);
  if(!old){old={...raw,id:raw.id||'guide-'+String(c?.id)+'-'+rows.length,area,region,castleIds,castles,people:arr(raw.people),aliases:arr(raw.aliases),sources:uniq([...arr(raw.sources),raw.official]),temporary:arr(raw.temporary),relation:raw.relation||'城別関連資料・展示施設・所蔵先',status:raw.status||'既存資料を収録。実際の公開・展示は公式確認',exhibits:raw.exhibits||raw.description||''};rows.push(old);byKey.set(key,old);byName.set(nameKey,[...(byName.get(nameKey)||[]),old]);}
  else {if(raw.facilityType==='historic')old.facilityType='historic';if(!old.positionNote&&raw.positionNote)old.positionNote=raw.positionNote;for(const k of ['address','exhibits','hours','closed','fee','official','checked','positionSource','lat','lon','status','relation'])if((old[k]==null||old[k]==='')&&raw[k]!=null)old[k]=raw[k];if(raw.checked&&(!old.checked||raw.checked>=old.checked)&&raw.status){for(const k of ['exhibits','hours','closed','fee','status','checked','relation'])if(raw[k])old[k]=raw[k];}old.castleIds=uniq([...old.castleIds,...castleIds]);old.castles=uniq([...old.castles,...castles]);old.people=uniq([...old.people,...arr(raw.people)]);old.aliases=uniq([...old.aliases,...arr(raw.aliases),raw.name]);old.sources=uniq([...old.sources,...arr(raw.sources),raw.official]);old.temporary=[...new Map([...old.temporary,...arr(raw.temporary)].map(t=>[JSON.stringify([t.start,t.end,t.text]),t])).values()];if(raw.closureOngoing)old.closureOngoing=true;byKey.set(key,old);}

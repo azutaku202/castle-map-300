@@ -15,3 +15,9 @@
 jp-municipal-heritage (kazuki-netizen), CC BY 4.0: https://github.com/kazuki-netizen/jp-municipal-heritage ／ https://creativecommons.org/licenses/by/4.0/ 。各自治体の原出典も保持。8府県（岐阜、愛知、長野、滋賀、京都、熊本、宮城、埼玉）を参照。住所ジオコードの代表点のみ採用し、市町村中心点を除外。指定日は出来事の日ではない。新規 268 件、既存史跡の自治体情報補完 5 件。既存施設の位置補完 54 件、残り 427 件。古戦場と宿場の本陣を分類上区別。
 
 追加分類 {"historic":36,"person":85,"archaeology":119,"battle":6,"building":15,"town":7}。
+
+## 10.1.31 全国城郭・古戦場ディレクトリ
+
+47都道府県の自治体指定文化財データ（jp-municipal-heritage, kazuki-netizen, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ 、取得コミット https://github.com/kazuki-netizen/jp-municipal-heritage/commit/2303e533b4bf96d6e26d0fed7d68849e12c4be7d）から城館・陣屋・砦等および古戦場を名称・分類で抽出。文化庁の既存史跡記録を城郭側に移行し、一部は既存のWikipedia/Wikidata由来の公開座標データ（上記 travel-log-data、CC BY-SA 4.0 / CC0）から追加。原資料・加工データのリンクを保持。名称分類は個別の沿革を保証しない。町中心点・複数異なる文化財に共通するジオコードは除外し、位置未確認のまま検索・訪問記録に登録。住所ジオコードは参考位置であり、遺構の中心・入口ではない。
+
+城郭追加 1459件（参考座標 440、位置未確認 1019）、古戦場追加 40件（参考座標 8、位置未確認 32）。既存の詳細調査済み城郭のデータ・訪問IDは保持。全ての現存・消滅城館を網羅したものではない。
