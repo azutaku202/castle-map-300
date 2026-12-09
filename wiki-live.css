@@ -30,3 +30,4 @@
 :root .regions{background:var(--paper);border:1px solid var(--line)}
 :root .regions button[aria-pressed=true],:root .filters button[aria-pressed=true]{background:var(--accent)!important;color:var(--on-accent)!important;border-color:var(--accent)!important}
 :root .regions button[aria-pressed=true] small{color:var(--on-accent)!important}
+.wiki-then-now{border:1px solid var(--line);padding:12px;margin:12px 0;border-radius:12px;background:var(--surface)}.wiki-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.wiki-compare-grid>div{min-width:0}.wiki-compare-grid .wiki-photo{margin:6px 0;min-width:0}.wiki-compare-grid .wiki-photo img{width:100%;aspect-ratio:4/3;object-fit:contain}.wiki-then-now select{width:100%;min-width:0}

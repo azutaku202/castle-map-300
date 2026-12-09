@@ -391,3 +391,13 @@ header .topbuttons .castle-bgm-start{font-size:11px;padding:5px;min-height:36px;
 
 /* Shared visit evidence and filter */
 .beginner-map-filter{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;color:var(--text)}.beginner-map-filter select{min-height:44px;max-width:100%;font-size:14px}.beginner-evidence{margin-top:8px;padding:6px 0;border-top:1px solid var(--line);font-size:13px;overflow-wrap:anywhere}.beginner-evidence>summary{min-height:36px;cursor:pointer;font-weight:650}.beginner-evidence>a{display:block;margin:5px 0}.beginner-evidence .guide-facts{margin-top:8px}.guide-museum .beginner-rating{margin-top:8px}#full-name{overflow-wrap:anywhere;min-width:0}.beginner-list-label{white-space:normal!important;overflow-wrap:anywhere}
+
+#map-slide-pad{position:absolute;left:10px;bottom:12px;z-index:6;display:grid;width:104px;height:104px;place-items:center;pointer-events:none}
+#map-pad-stick{position:relative;pointer-events:auto;width:96px;height:96px;padding:0;touch-action:none;user-select:none;border:2px solid var(--line);border-radius:50%;background:var(--surface);box-shadow:0 4px 16px #0002;scale:1!important}
+#map-pad-stick::before{content:'';position:absolute;inset:12px;border:1px dashed var(--muted);border-radius:50%;pointer-events:none}
+#map-pad-thumb{position:absolute;left:calc(50% - 17px);top:calc(50% - 17px);width:34px;height:34px;border:2px solid var(--surface);border-radius:50%;background:var(--accent);pointer-events:none}
+#map-pad-hide{position:absolute;right:-3px;top:-6px;width:32px;height:32px;padding:0;pointer-events:auto;font-size:18px;border-radius:50%}
+#app.full-map #map-slide-pad{bottom:calc(var(--full-map-footer-height) + 12px)}
+#maparea:has(#map-selection-card:not([hidden])) #map-slide-pad{bottom:min(47%,230px)}
+#app.full-map #maparea:has(#full-selection:not([hidden])) #map-slide-pad{bottom:calc(var(--full-map-footer-height) + 90px)}
+@media(max-height:480px){#map-slide-pad{bottom:55px;width:82px;height:82px}#map-pad-stick{width:76px;height:76px}#map-pad-thumb{width:28px;height:28px;left:calc(50% - 14px);top:calc(50% - 14px)}#app.full-map #map-slide-pad{bottom:calc(var(--full-map-footer-height) + 58px)}}

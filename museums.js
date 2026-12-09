@@ -53,7 +53,7 @@ function detail(m){
  else if((m.temporary||[]).some(t=>t.kind==='closure'&&t.precision!=='day'&&t.end<today()))root.append(el('p','以前の休館予定期間は過ぎています。再開状況は公式情報をご確認ください。','detail-note'));
  if(m.verification==='directory')root.append(el('p','公的台帳・公開資料に掲載された地点。一般公開・個別展示・利用条件は未確認。','museum-notices'));
  if(m.relation)root.append(el('p',m.relation,'museum-detail-relation'));
- if(m.exhibits){const card=el('section',undefined,'museum-detail-card');card.append(el('h3',isHistoric(m)?'歴史・見学内容':'展示・所蔵'),el('p',m.exhibits));root.append(card);}
+ if(m.exhibits){const card=el('section',undefined,'museum-detail-card');card.append(el('h3',isHistoric(m)?'歴史・見どころ':'展示・見どころ'),el('p',m.exhibits));root.append(card);}else root.append(el('p','個別の見どころ・展示内容は未収録です。','detail-note'));
  const facts=el('dl',undefined,'museum-facts');for(const [k,v] of [[isHistoric(m)?'公開時間':'開館時間',m.hours],[isHistoric(m)?'公開休止日':'休館日',m.closed],['料金',m.fee],['住所',m.address]])facts.append(el('dt',k),el('dd',v||'未確認（公式案内を確認）'));root.append(facts);
  const actions=el('div',undefined,'actions museum-detail-actions');const official=link(m.verification==='directory'?'掲載元・公式案内':'公式案内',m.official);if(official)actions.append(official);const a=link(valid(m)?'Appleマップで施設を確認':'Appleマップで施設を検索',apple(m));if(a)actions.append(a);if(valid(m))actions.append(button('地図で表示',()=>focus(m)));root.append(actions);
  const more=el('details',undefined,'museum-detail-more');more.append(el('summary','関連人物・城郭・確認状況・出典'));
