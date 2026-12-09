@@ -286,9 +286,9 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
   });
   root.append(b,msg);const d=root.closest('dialog');if(d)d.addEventListener('close',()=>{if(currentSpeechButton===b)stopStorySpeech()},{once:true});
  }
- document.addEventListener('visibilitychange',()=>{if(document.hidden)stopStorySpeech()});
- const storySpeechObserver=new MutationObserver(()=>{if(currentSpeechButton&&(!currentSpeechButton.isConnected||!currentSpeechButton.closest('dialog')?.open))stopStorySpeech()});
- function observeStorySpeech(){if(document.body)storySpeechObserver.observe(document.body,{childList:true,subtree:true})}
+ if(typeof document!=='undefined')document.addEventListener('visibilitychange',()=>{if(document.hidden)stopStorySpeech()});
+ const storySpeechObserver=typeof MutationObserver==='function'?new MutationObserver(()=>{if(currentSpeechButton&&(!currentSpeechButton.isConnected||!currentSpeechButton.closest('dialog')?.open))stopStorySpeech()}):null;
+ function observeStorySpeech(){if(storySpeechObserver&&typeof document!=='undefined'&&document.body)storySpeechObserver.observe(document.body,{childList:true,subtree:true})}
  function storyCard(root,c,isFacility=false){
   const s=storyModel(c,isFacility),card=el('section',null,'story-card');card.dataset.level=s.metadata?'missing':s.unconfirmed?'reference':'sourced';
   card.append(el('div','歴史を知らなくても楽しめる','story-kicker'),el('h3','この場所のあらすじ','story-title'),el('small',s.level,'story-status'),el('h4',s.hook,'story-hook'));
