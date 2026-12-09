@@ -69,5 +69,44 @@ function reset(){body.replaceChildren();note(body,'通常は収録済み資料�
 async function display(p,manual){if(signal.aborted||!section.isConnected)return;body.replaceChildren();const change=btn('別の記事を選ぶ／検索する',()=>{selection.delete(keyOf(c));reset();if(!signal.aborted)start(true);});body.append(change);try{if(mode==='photos')await galleryView(body,c,p,signal,manual);else await historyView(body,c,p,signal,manual,mode);}catch(e){if(!signal.aborted)note(body,'通信に失敗しました。別の記事を選ぶか、再度開いてください。');}}
 async function start(forceChoice=false){if(signal.aborted||!section.isConnected)return;if(navigator.onLine===false){reset();return;}body.replaceChildren();note(body,'Wikipediaの記事を照合中…');try{const r=await resolve(c,signal);if(signal.aborted||!section.isConnected)return;if(r.chosen&&!forceChoice){await display(r.chosen,r.manual);return;}body.replaceChildren();note(body,r.candidates.length?'同名の城・位置のずれを避けるため、該当する記事を選択してください。':'記事を自動特定できませんでした。別の表記で検索できます。');for(const p of r.candidates){const item=el('article',null,'wiki-candidate');item.append(el('strong',p.title+'（'+p.lang+'）'));if(p.km!==null)note(item,'代表地点との差：約'+p.km.toFixed(1)+'km');if(p.lead)item.append(el('p',p.lead.slice(0,250)));addLink(item,'記事を確認 ↗',articleUrl(p));item.append(btn('この城の記事を使用',()=>{selection.set(keyOf(c),{lang:p.lang,pageid:p.pageid});display(p,true);}));body.append(item);}const label=el('label','Wikipediaの記事名を入力');const input=el('input');input.type='search';input.maxLength=180;input.placeholder=c.name;label.append(input);const lang=el('select');for(const [v,t] of [['ja','日本語'],['en','英語']]){const o=el('option',t);o.value=v;lang.append(o);}body.append(label,lang,btn('記事名で再検索',async()=>{const name=input.value.trim();if(!name)return;try{const a=await queryPages(lang.value,[name],c,signal);if(signal.aborted||!section.isConnected)return;const result=el('div',null,'wiki-candidate');if(!a.length){note(result,'該当記事がありません。');}else{const p=a[0];result.append(el('strong',p.title));if(p.lead)result.append(el('p',p.lead.slice(0,250)));if(p.km!==null)note(result,'代表地点との差：約'+p.km.toFixed(1)+'km');addLink(result,'記事を確認 ↗',articleUrl(p));result.append(btn('この記事を使用',()=>{selection.set(keyOf(c),{lang:p.lang,pageid:p.pageid});display(p,true);}));}body.append(result);}catch(e){if(!signal.aborted)note(body,'検索に失敗しました。再度お試しください。');}}));}catch(e){if(signal.aborted)return;reset();note(body,'通信またはAPIの制限により取得できませんでした。再試行できます。');}}
 reset();}
-window.CASTLE_WIKI_LIVE={mount,stop};
+
+/* CASTLE_EDITORIAL_PHOTOS_BEGIN: a bounded, opt-in, rights-checked primary image. */
+const previewActive=new WeakMap(),previewCache=new Map();
+const previewPref='castle-guide-photo-auto-v1';
+function previewAutomatic(){try{return localStorage.getItem(previewPref)==='on'}catch{return false}}
+function setPreviewAutomatic(on){try{localStorage.setItem(previewPref,on?'on':'off')}catch{}}
+function stopPreview(panel){const active=previewActive.get(panel);if(active)active.abort();previewActive.delete(panel);}
+async function representativePhoto(c,signal){
+ const key=keyOf(c)+':'+(qid(c)||c.name);
+ if(previewCache.has(key))return previewCache.get(key);
+ const r=await resolve(c,signal),p=r.chosen;if(!p||!strongMatch(p,c)||!p.primary)return null;
+ const title='File:'+String(p.primary).replace(/^(?:File|Image|ファイル|画像):/i,'');
+ if(!/\.(?:jpe?g|png|webp)$/i.test(title)||rejectName.test(title.replace(/_/g,' ')))return null;
+ const j=await api(COMMONS,{action:'query',prop:'imageinfo',titles:title,redirects:1,iiprop:'url|size|mime|extmetadata',iiurlwidth:640,iiextmetadatafilter:'Artist|Credit|Attribution|AttributionRequired|LicenseShortName|LicenseUrl|ImageDescription|DateTimeOriginal|NonFree|Restrictions',iiextmetadatalanguage:'en'},signal);
+ const f=extractPhoto(j.query?.pages?.[0]);if(!f)return null;
+ const value={f,p};previewCache.set(key,value);if(previewCache.size>40)previewCache.delete(previewCache.keys().next().value);return value;
+}
+function preview(panel,c){
+ stopPreview(panel);const ctrl=new AbortController(),signal=ctrl.signal;previewActive.set(panel,ctrl);
+ const block=el('section',null,'ed-photo-preview'),area=el('div',null,'ed-photo-area'),status=el('small','','ed-note'),tools=el('div',null,'ed-photo-controls');
+ const load=btn('写真を表示',()=>loadPhoto());const auto=el('input');auto.type='checkbox';auto.checked=previewAutomatic();const label=el('label','次回から写真を自動表示');label.prepend(auto);tools.append(load,label);block.append(area,status,tools);panel.append(block);
+ const dlg=panel.closest('dialog');if(dlg)dlg.addEventListener('close',()=>{if(previewActive.get(panel)===ctrl)stopPreview(panel)},{once:true,signal});
+ function placeholder(message){area.replaceChildren();const blank=el('div',null,'ed-photo-placeholder');blank.append(el('strong','城郭の写真・資料画像'),el('small',message));area.append(blank);}
+ placeholder(navigator.onLine===false?'オフライン：通信時に取得できます。':'城名と位置を照合した資料画像を表示します。');
+ function render(value){area.replaceChildren();showPhoto(area,value.f);status.textContent='照合済み記事の代表画像。写真・絵図などの種類と年代は原典をご確認ください。';load.textContent='写真を再表示';}
+ let loading=false;
+ async function loadPhoto(){
+  if(signal.aborted||loading)return;const key=keyOf(c)+':'+(qid(c)||c.name);if(navigator.onLine===false){placeholder('オフライン：オンライン時に画像を取得できます。');status.textContent='本文・地形の模式図はオフラインでも読めます。';return;}
+  loading=true;load.disabled=true;status.textContent='城名・位置と画像の利用条件を確認中…';
+  try{const value=await representativePhoto(c,signal);if(signal.aborted||!panel.isConnected)return;if(value)render(value);else{placeholder('該当する代表画像を確実に特定できませんでした。');status.textContent='写真・昔と今のタブで候補を確認できます。';}}
+  catch(e){if(!signal.aborted&&panel.isConnected){placeholder('画像の取得に失敗しました。');status.textContent='通信状態を確認して再試行できます。';}}
+  finally{loading=false;if(!signal.aborted)load.disabled=false;}
+ }
+ auto.addEventListener('change',()=>{setPreviewAutomatic(auto.checked);if(auto.checked)loadPhoto()});
+ const connection=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
+ if(auto.checked&&navigator.onLine!==false&&!connection?.saveData)loadPhoto();
+}
+ /* CASTLE_EDITORIAL_PHOTOS_END */
+
+window.CASTLE_WIKI_LIVE={mount,stop,preview,stopPreview};
 })();
