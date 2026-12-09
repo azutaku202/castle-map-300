@@ -49,31 +49,33 @@ function start({baseline,onApply,onWatch,onStatus,onAllowed}){
  try{const m=read('mode');if(['wifi','manual'].includes(m))mode=m;const raw=read('feed');if(raw&&raw.length<=MAX){const f=parse(raw,validFeed);if(f.revision>feed.revision)feed=f;}const w=read('watch');if(w&&w.length<=MAX)watch=parse(w,validWatch);const t=Number(read('lastOK'));if(Number.isFinite(t)&&t<=Date.now()&&t>=0)lastOK=t;}catch{}
  const report=()=>onStatus({revision:feed.revision,publishedAt:feed.publishedAt,mode,status,lastOK,busy,supported,network:policy(mode,navigator.onLine,conn),watchAt:watch?.checkedAt||null});
  if(feed!==baseline)onApply(feed.castles);if(watch)onWatch(watch);report();
- async function fetchFile(name,max){const controller=new AbortController(),t=setTimeout(()=>controller.abort(),25000);try{return await readBytes(await fetch(new URL(name,location.href),{cache:'no-store',credentials:'omit',redirect:'error',signal:controller.signal}),max)}finally{clearTimeout(t)}}
- async function check({manual=false,reconnect=false}={}){
-  if(busy)return;
-  if(!supported){status='自動更新は公開HTTPS版で利用できます。単体HTMLは同梱情報のみ。';report();return;}
+ async function fetchFile(name,max,signal){const controller=new AbortController(),abort=()=>controller.abort(),t=setTimeout(abort,25000);if(signal?.aborted)abort();else signal?.addEventListener('abort',abort,{once:true});try{return await readBytes(await fetch(new URL(name,location.href),{cache:'no-store',credentials:'omit',redirect:'error',signal:controller.signal}),max)}finally{clearTimeout(t);signal?.removeEventListener('abort',abort);}}
+ async function check({manual=false,reconnect=false,skipPhotos=false,signal}={}){
+  if(signal?.aborted)return {ok:false,status:'中止'};
+  if(busy)return {ok:false,status:'別の情報更新が実行中です。'};
+  if(!supported){status='自動更新は公開HTTPS版で利用できます。単体HTMLは同梱情報のみ。';report();return {ok:false,status};}
   const p=policy(mode,navigator.onLine,conn),now=Date.now();
-  if(manual&&(conn?.saveData===true||conn?.type==='cellular')){status='モバイル通信・節約設定のため取得を保留しました。';report();return;}
-  if(p==='offline'||!manual&&(p!=='allow'||document.hidden)){status=p==='offline'?'オフライン：保存済み情報を使用':p==='unknown'?'Wi-Fiを判別できないため待機中':p==='metered'?'モバイル通信・節約設定のため待機中':p==='manual'?'手動更新モード':'画面表示時に確認';report();return;}
+  if(manual&&(conn?.saveData===true||conn?.type==='cellular')){status='モバイル通信・節約設定のため取得を保留しました。';report();return {ok:false,status};}
+  if(p==='offline'||!manual&&(p!=='allow'||document.hidden)){status=p==='offline'?'オフライン：保存済み情報を使用':p==='unknown'?'Wi-Fiを判別できないため待機中':p==='metered'?'モバイル通信・節約設定のため待機中':p==='manual'?'手動更新モード':'画面表示時に確認';report();return {ok:false,status};}
   if(!manual&&(now-lastAttempt<(reconnect?MIN_RECONNECT:RETRY)||!reconnect&&now-lastOK<INTERVAL))return;
   busy=true;lastAttempt=now;status='公開されている最新情報を確認中…';report();let changed=false,watchError=false;
-  try{Promise.resolve(onAllowed?.({manual,mode})).catch(()=>{})}catch{}
+  if(!skipPhotos)try{Promise.resolve(onAllowed?.({manual,mode})).catch(()=>{})}catch{}
   try{
-   const meta=parse(decode(await fetchFile('research-feed-meta.json',4096)),validMeta);
+   const meta=parse(decode(await fetchFile('research-feed-meta.json',4096,signal)),validMeta);
    if(meta.revision<feed.revision)throw Error('配信版が古いため保存済み情報を維持します');
    if(meta.revision>feed.revision){
-    const bytes=await fetchFile('research-feed.json',MAX);
+    const bytes=await fetchFile('research-feed.json',MAX,signal);
     if(bytes.byteLength!==meta.bytes||await digest(bytes)!==meta.sha256)throw Error('整合性検査に失敗しました');
     const raw=decode(bytes),candidate=parse(raw,validFeed);
     if(candidate.revision!==meta.revision||candidate.publishedAt!==meta.publishedAt)throw Error('配信版が一致しません');
     // Commit to a dedicated storage key before making the data visible. Never touch visit records.
-    write('feed',raw);feed=candidate;onApply(candidate.castles);changed=true;
+    if(signal?.aborted)throw Error('中止');write('feed',raw);feed=candidate;onApply(candidate.castles);changed=true;
    }
-   try{const raw=decode(await fetchFile('research-watch.json',MAX)),w=parse(raw,validWatch);if(!watch?.checkedAt||w.checkedAt&&w.checkedAt>=watch.checkedAt){write('watch',raw);watch=w;onWatch(w);}}catch{watchError=true;}
+   try{const raw=decode(await fetchFile('research-watch.json',MAX,signal)),w=parse(raw,validWatch);if(signal?.aborted)throw Error('中止');if(!watch?.checkedAt||w.checkedAt&&w.checkedAt>=watch.checkedAt){write('watch',raw);watch=w;onWatch(w);}else watchError=true;}catch{watchError=true;}
    lastOK=Date.now();try{write('lastOK',String(lastOK))}catch{}
    status=(changed?'確認済みの新しい情報を保存しました。':'公開済み情報は最新です。')+(watchError?' 公式ページの監視結果は取得できませんでした。':'');
-  }catch(e){status='更新できませんでした。保存済み情報を使用します。'+(e.name==='AbortError'?'（通信タイムアウト）':'（'+String(e.message||'通信エラー').slice(0,150)+'）');}
+   return {ok:!watchError&&!signal?.aborted,status:signal?.aborted?'中止：取得済み情報は保持。':status,date:feed.publishedAt,watchAt:watch?.checkedAt||null};
+  }catch(e){status='更新できませんでした。保存済み情報を使用します。'+(e.name==='AbortError'?'（通信タイムアウト）':'（'+String(e.message||'通信エラー').slice(0,150)+'）');return {ok:false,status:signal?.aborted?'中止：取得済み情報は保持。':status};}
   finally{busy=false;report();}
  }
  function setMode(m){if(!['wifi','manual'].includes(m))return;mode=m;try{write('mode',m)}catch{}status=m==='manual'?'手動更新：保存済み情報を使用':'Wi-Fi自動更新を有効にしました。';report();if(m==='wifi')check({reconnect:true});}
