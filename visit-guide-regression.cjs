@@ -34,3 +34,12 @@ const {routeTextParts}=require('./visit-guide.js');
 const sample='高崎駅からバスで約30分、停留所から徒歩約15分。別の入口まで20分。';
 const parts=routeTextParts(sample);assert.equal(parts.map(x=>x.text).join(''),sample);assert.equal(parts.filter(x=>x.mode).map(x=>x.text).join('/'),'バスで約30分/徒歩約15分');assert.equal(routeTextParts('駅から約20分。').filter(x=>x.mode).length,0);
 console.log('PASS: legacy route highlighting preserves wording and never infers unnamed modes');
+
+const {compactVisit}=require('./visit-guide.js');
+let vm=compactVisit(build({site:{id:17,name:'金山城',area:'群馬県',group:1},today:'2026-12-09'}));
+assert.equal(vm.preferred.total,80);assert.equal(vm.alternate.length,1);assert.equal(vm.terrainLabel,'山道・登山');assert.match(vm.compactTime,/60〜90分/);
+vm=compactVisit(build({...base,addition:{visitStatus:'北側の工事区間は立入禁止',visitStatusSource:src}}));assert.match(vm.urgent.value,/立入禁止/);
+vm=compactVisit(build(base));assert.equal(vm.uncertainPublic,true);assert.equal(vm.preferred,null);assert.equal(vm.compactTime,'');
+vm=compactVisit(build({...base,site:{...base.site,kind:'山城'}}));assert.notEqual(vm.terrainLabel,'山道・登山');
+vm=compactVisit(build({...base,site:{...base.site,visitGuide:{place:{value:'御殿の見学が中心。山を登る必要はない。',source:src,status:'sourced',checked:'2026-12-09'}}}}));assert.equal(vm.terrainLabel,'建物・展示の見学');
+console.log('PASS: compact summary, primary public route, alternatives, restrictions, missing information and terrain distinction');
