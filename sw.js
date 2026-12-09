@@ -1,9 +1,9 @@
 "use strict";
-const VERSION='10.1.20';
+const VERSION='10.1.21';
 const SCOPE=new URL(self.registration.scope),PREFIX='shiro-archive:'+SCOPE.href+':',CACHE=PREFIX+'v'+VERSION;
 const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./daily.css","./daily-data.js","./daily.js","./premium.css","./premium-data.js","./premium.js","./online-map.js","./accuracy-data.js","./accuracy.js","./accuracy.css","./museum-data.js","./museums.js","./museums.css","./startup-update.js","./guide-data.js","./guide.js","./people.js","./guide.css","./wiki-live.js","./wiki-live.css","./source-refresh.js","./castle-game.js","./castle-game.css","./offline-detail.js","./shared-map.js","./terrain-overview.js","./terrain.js","./map-shoreline-z6.js","./map-shoreline-z8.js","./map-shoreline-z9.js","./map-ferry-overview.js","./map-cartography.js","./local-scorebook.js","./castle-medals.js","./trophy-collection.js","./trophy-collection.css","./castle-bgm.js","./version.json"];
 const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js","daily.css","daily-data.js","daily.js","premium.css","premium-data.js","premium.js","online-map.js","accuracy-data.js","accuracy.js","accuracy.css","museum-data.js","museums.js","museums.css","startup-update.js","guide-data.js","guide.js","guide.css","wiki-live.js","wiki-live.css","source-refresh.js","people.js","castle-game.js","castle-game.css","offline-detail.js","terrain.js","terrain-overview.js","shared-map.js","map-shoreline-z6.js","map-shoreline-z8.js","map-shoreline-z9.js","map-ferry-overview.js","map-cartography.js","local-scorebook.js","castle-medals.js","trophy-collection.js","trophy-collection.css","castle-bgm.js"];
-const MANIFEST_SHA='abd34d773b05439586ef7a93c18b74265e7b8b5a101c0cb93103dc769a205ab8';
+const MANIFEST_SHA='f97b4ab3c4aa978abd5acb43fcf9aa2d960c5d0615394f522a062273af4d2e71';
 const abs=f=>new URL(f,SCOPE).href;
 const UPDATE_POLICY=PREFIX+'update-policy-v1',POLICY_URL=abs('__castle_update_policy__'),APPROVAL_URL=abs('__castle_update_approval__');
 async function allowedInstall(){if(!self.registration.active||!await caches.has(UPDATE_POLICY))return true;const c=await caches.open(UPDATE_POLICY);if(!await c.match(POLICY_URL))return true;const r=await c.match(APPROVAL_URL);if(!r)return false;try{const a=await r.json();return a.version===VERSION&&Number.isFinite(a.until)&&a.until>Date.now()&&a.until<Date.now()+900000;}catch{return false;}}
@@ -31,7 +31,9 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  try{
   const m=await net(manifestURL);if(!m||!m.ok||m.status!==200||m.type==='opaque')throw Error('Response missing or invalid');const manifestBytes=await m.arrayBuffer();if(await sha(manifestBytes)!==MANIFEST_SHA)throw Error('File integrity mismatch');const j=validateManifest(JSON.parse(new TextDecoder().decode(manifestBytes)));
   const oldCaches=await reusableCaches();
-  for(const n of ASSET_NAMES){const a=j.assets[n],r=await getReleaseAsset(oldCaches,n,a);if(n==='index.html')await c.put(abs('./'),r.clone());await c.put(abs(n),r);}
+  let cursor=0,failed=false;
+  const worker=async()=>{while(!failed&&cursor<ASSET_NAMES.length){const n=ASSET_NAMES[cursor++],a=j.assets[n];try{const r=await getReleaseAsset(oldCaches,n,a);if(n==='index.html')await c.put(abs('./'),r.clone());await c.put(abs(n),r)}catch(e){failed=true;throw e}}};
+  const results=await Promise.allSettled(Array.from({length:4},worker));const error=results.find(x=>x.status==='rejected');if(error)throw error.reason;
   // Commit marker last. No active worker can switch until all files have passed validation.
   await c.put(manifestURL,new Response(manifestBytes,{status:200,headers:m.headers}));await fromCache(c);
   await self.skipWaiting();
