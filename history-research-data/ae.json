@@ -126,6 +126,26 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hk-20261209-seikatei": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-20261209-seikatei",
+    "lastChecked": "2026-12-09T14:44:47+00:00",
+    "name": "清華亭",
+    "nextCheck": "2026-12-11T14:44:47+00:00",
+    "observations": [
+      {
+        "digest": "2cd9f0232391226beb2b9bb595efd609ef8f3c86d5ab06021cfaa1fda027a6a7",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E6%B8%85%E8%8F%AF%E4%BA%AD",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "清華亭 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E8%8F%AF%E4%BA%AD"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:nihonisan-1055": {
     "area": "新潟県",
     "attempts": 1,
@@ -207,6 +227,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5163/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5163/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-674": {
+    "area": "山形県",
+    "attempts": 1,
+    "id": "facility:nihonisan-674",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "清川関所跡",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1537/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1537/"
       }
     ],
     "status": "retry"

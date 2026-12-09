@@ -50,6 +50,42 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:m82-fukuzawa": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:m82-fukuzawa",
+    "lastChecked": "2026-12-09T14:45:12+00:00",
+    "name": "福澤諭吉旧居・福澤記念館",
+    "nextCheck": "2026-12-11T14:45:12+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m84-yanagawa": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-yanagawa",
+    "lastChecked": "2026-12-09T14:45:01+00:00",
+    "name": "柳川古文書館",
+    "nextCheck": "2026-12-09T15:45:01+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/",
+          "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/komonjyokan/"
+        ],
+        "requestedUrl": "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/komonjyokan/komonjo_annai.html",
+        "status": "directory_only",
+        "url": "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/komonjyokan/komonjo_annai.html"
+      },
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/komonjo_gaiyo.html",
+        "status": "unavailable",
+        "url": "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/komonjo_gaiyo.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:nihonisan-233": {
     "area": "滋賀県",
     "attempts": 1,

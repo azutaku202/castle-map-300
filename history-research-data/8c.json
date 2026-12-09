@@ -101,6 +101,22 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:bunka-102-00003945": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00003945",
+    "lastChecked": "2026-12-09T14:44:48+00:00",
+    "name": "旧渋沢家飛鳥山邸 青淵文庫",
+    "nextCheck": "2026-12-11T14:44:48+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003945",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003945"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:g65-02": {
     "area": "滋賀県",
     "attempts": 1,
@@ -141,6 +157,36 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m81-kumamoto": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:m81-kumamoto",
+    "lastChecked": "2026-12-09T14:45:07+00:00",
+    "name": "熊本博物館",
+    "nextCheck": "2026-12-11T14:45:07+00:00",
+    "observations": [
+      {
+        "digest": "bee0fb29bc89cf2625e766df2eab4f67788de6ee88bc576955cf87be9395e237",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "熊本博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m84-fuk-nakama": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fuk-nakama",
+    "lastChecked": "2026-12-09T14:45:19+00:00",
+    "name": "中間市歴史民俗資料館",
+    "nextCheck": "2026-12-11T14:45:19+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:m84-kumamoto-kofun": {
     "area": "熊本県",
     "attempts": 1,
@@ -163,6 +209,35 @@
         "structuredEvents": [],
         "title": "熊本県立装飾古墳館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E7%9C%8C%E7%AB%8B%E8%A3%85%E9%A3%BE%E5%8F%A4%E5%A2%B3%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:municipal-JMH-042072-0016": {
+    "area": "宮城県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-042072-0016",
+    "lastChecked": "2026-12-09T14:45:22+00:00",
+    "name": "大門山遺跡",
+    "nextCheck": "2026-12-11T14:45:22+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:municipal-JMH-432067-0030": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-432067-0030",
+    "lastChecked": "2026-12-09T14:44:57+00:00",
+    "name": "尾田貝塚",
+    "nextCheck": "2026-12-09T15:44:57+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.tamana.lg.jp/q/aview/344/16164.html"
+        ],
+        "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/564/22145.html",
+        "status": "directory_only",
+        "url": "https://www.city.tamana.lg.jp/q/aview/564/22145.html"
       }
     ],
     "status": "source_found"
@@ -248,6 +323,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4787/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4787/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:reg-20261209-kiragawa-festival": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-kiragawa-festival",
+    "lastChecked": "2026-12-09T14:45:42+00:00",
+    "name": "おまつり館",
+    "nextCheck": "2026-12-09T15:45:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.muroto.kochi.jp/pages/page0333.php",
+        "status": "unavailable",
+        "url": "https://www.city.muroto.kochi.jp/pages/page0333.php"
       }
     ],
     "status": "retry"

@@ -87,6 +87,45 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m16": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:m16",
+    "lastChecked": "2026-12-09T14:46:08+00:00",
+    "name": "箱館奉行所",
+    "nextCheck": "2026-12-09T15:46:08+00:00",
+    "observations": [
+      {
+        "digest": "253e14a2abbffc645373b7d922500c8e41dfce6e4786eeba3c296d97320b62e4",
+        "kind": "official",
+        "requestedUrl": "https://www.city.hakodate.hokkaido.jp/docs/2014021000039/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "箱館奉行所 | 函館市",
+        "url": "https://www.city.hakodate.hokkaido.jp/docs/2014021000039/"
+      },
+      {
+        "digest": "d4564a1b68599503b2cc6caa837376dbe84b6aff2850435cc917581b1536eeed",
+        "kind": "official",
+        "requestedUrl": "https://www.city.hakodate.hokkaido.jp/hakosuku-map/info/2025022700156/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "箱館奉行所 | 函館市",
+        "url": "https://www.city.hakodate.hokkaido.jp/hakosuku-map/info/2025022700156/"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m40": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:m40",
+    "lastChecked": "2026-12-09T14:44:57+00:00",
+    "name": "五稜郭タワー",
+    "nextCheck": "2026-12-11T14:44:57+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:municipal-JMH-112119-0034": {
     "area": "埼玉県",
     "attempts": 1,
@@ -205,6 +244,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5478/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5478/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-591": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-591",
+    "lastChecked": "2026-12-09T14:44:37+00:00",
+    "name": "太田家住宅",
+    "nextCheck": "2026-12-09T15:44:37+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1454/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1454/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-67": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-67",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "佐野家住宅",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/326/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/326/"
       }
     ],
     "status": "retry"

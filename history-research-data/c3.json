@@ -187,6 +187,16 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m82-odawara-ninja": {
+    "area": "神奈川県",
+    "attempts": 1,
+    "id": "facility:m82-odawara-ninja",
+    "lastChecked": "2026-12-09T14:45:14+00:00",
+    "name": "小田原城NINJA館（歴史見聞館）",
+    "nextCheck": "2026-12-11T14:45:14+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:nihonisan-115": {
     "area": "福井県",
     "attempts": 1,
@@ -271,5 +281,31 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-kochi-sekikawa": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-kochi-sekikawa",
+    "lastChecked": "2026-12-09T14:45:40+00:00",
+    "name": "高知市旧関川家住宅民家資料館",
+    "nextCheck": "2026-12-11T14:45:40+00:00",
+    "observations": [
+      {
+        "digest": "1ae74753cd7227a433b8b67a56d349a0a11132c61529a0c5fcd74b75fcd3158c",
+        "kind": "official",
+        "requestedUrl": "https://www.city.kochi.kochi.jp/soshiki/90/kochicitybunkazaisisetukenngaku.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "文化財施設の見学について - 高知市ホームページ（民権・文化財課）",
+        "url": "https://www.city.kochi.kochi.jp/soshiki/90/kochicitybunkazaisisetukenngaku.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.kochi.kochi.jp/site/kanko/kyusekigawakejyutakuminka.html",
+        "status": "directory_only",
+        "url": "https://www.city.kochi.kochi.jp/site/kanko/kyusekigawakejyutakuminka.html"
+      }
+    ],
+    "status": "source_found"
   }
 }

@@ -48,6 +48,22 @@
     ],
     "status": "licensed_candidate"
   },
+  "castle:dir-JMH-212148-0030": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-212148-0030",
+    "lastChecked": "2026-12-09T14:44:54+00:00",
+    "name": "大森城跡",
+    "nextCheck": "2026-12-11T14:44:54+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://gifu-opendata.pref.gifu.lg.jp/dataset/ad9e1b9f-8819-4c8d-b5e9-b9831dae1d49/resource/ff7331f1-4773-4936-946a-00f3768616f2/download/212148_cultural_property_municipality-specify_202504.csv",
+        "status": "non_html_manual",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/ad9e1b9f-8819-4c8d-b5e9-b9831dae1d49/resource/ff7331f1-4773-4936-946a-00f3768616f2/download/212148_cultural_property_municipality-specify_202504.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-342149-0124": {
     "area": "広島県",
     "attempts": 1,
@@ -107,6 +123,16 @@
     ],
     "status": "source_found"
   },
+  "facility:m70": {
+    "area": "ポーランド",
+    "attempts": 1,
+    "id": "facility:m70",
+    "lastChecked": "2026-12-09T14:45:00+00:00",
+    "name": "マルボルク城博物館",
+    "nextCheck": "2026-12-11T14:45:00+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:m83-oka": {
     "area": "高知県",
     "attempts": 1,
@@ -130,6 +156,16 @@
     ],
     "status": "retry"
   },
+  "facility:m84-fuk-hikosan": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fuk-hikosan",
+    "lastChecked": "2026-12-09T14:45:18+00:00",
+    "name": "英彦山修験道館",
+    "nextCheck": "2026-12-11T14:45:18+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:m84-fukuoka-noko": {
     "area": "福岡県",
     "attempts": 1,
@@ -146,6 +182,51 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:m84-tokyo-mitsui": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:m84-tokyo-mitsui",
+    "lastChecked": "2026-12-09T14:45:02+00:00",
+    "name": "三井記念美術館",
+    "nextCheck": "2026-12-11T14:45:02+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "digest": "7ae04d6b93c2f07372c1f2b1be9b954435efdc70901fff46ac5b0f991482d652",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E8%A8%98%E5%BF%B5%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "三井記念美術館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E8%A8%98%E5%BF%B5%E7%BE%8E%E8%A1%93%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:municipal-JMH-112321-0037": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-112321-0037",
+    "lastChecked": "2026-12-09T14:45:40+00:00",
+    "name": "旗本内藤家歴代の墓所",
+    "nextCheck": "2026-12-09T15:45:40+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/bunkazai/1002311/1006140.html"
+        ],
+        "requestedUrl": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/bunkazai/1006058.html",
+        "status": "directory_only",
+        "url": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/bunkazai/1006058.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:nihonisan-1006": {
     "area": "神奈川県",

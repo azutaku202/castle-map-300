@@ -1,4 +1,21 @@
 {
+  "castle:Q846676": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "castle:Q846676",
+    "lastChecked": "2026-12-09T14:45:31+00:00",
+    "name": "伊勢亀山城",
+    "nextCheck": "2026-12-09T15:45:31+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=cult_col01&pkey=0000000380",
+        "status": "unavailable",
+        "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=cult_col01&pkey=0000000380"
+      }
+    ],
+    "status": "retry"
+  },
   "castle:dir-JMH-073326-0069": {
     "area": "福島県",
     "attempts": 1,
@@ -82,6 +99,16 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B9%B3%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E7%86%8A%E6%9C%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
+    "status": "no_registered_individual_source"
+  },
+  "facility:hk-20261209-kuroiwa": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-20261209-kuroiwa",
+    "lastChecked": "2026-12-09T14:44:44+00:00",
+    "name": "旧黒岩家住宅（旧簾舞通行屋）",
+    "nextCheck": "2026-12-11T14:44:44+00:00",
+    "observations": [],
     "status": "no_registered_individual_source"
   },
   "facility:nihonisan-1072": {

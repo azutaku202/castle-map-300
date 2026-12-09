@@ -1,4 +1,24 @@
 {
+  "castle:112": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "castle:112",
+    "lastChecked": "2026-12-09T14:45:37+00:00",
+    "name": "笠間城",
+    "nextCheck": "2026-12-11T14:45:37+00:00",
+    "observations": [
+      {
+        "digest": "66995a8018cf535009c874f33caff3c4fe34ad883d001580230a5640e8709eb8",
+        "kind": "official",
+        "requestedUrl": "https://www.city.kasama.lg.jp/page/page000776.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "笠間市公式ホームページ",
+        "url": "https://www.city.kasama.lg.jp/page/page000776.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-JMH-232211-0040": {
     "area": "愛知県",
     "attempts": 1,
@@ -56,6 +76,36 @@
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "ハーレック城 ビジターセンター",
     "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:hk-20261209-moyoro": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-20261209-moyoro",
+    "lastChecked": "2026-12-09T14:44:44+00:00",
+    "name": "網走市立郷土博物館分館 モヨロ貝塚館",
+    "nextCheck": "2026-12-11T14:44:44+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m82-nabeshima": {
+    "area": "佐賀県",
+    "attempts": 1,
+    "id": "facility:m82-nabeshima",
+    "lastChecked": "2026-12-09T14:45:13+00:00",
+    "name": "徴古館（佐賀）",
+    "nextCheck": "2026-12-11T14:45:13+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m84-fuk-ogori": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fuk-ogori",
+    "lastChecked": "2026-12-09T14:45:19+00:00",
+    "name": "小郡市埋蔵文化財調査センター",
+    "nextCheck": "2026-12-11T14:45:19+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
   },
@@ -157,6 +207,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5317/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5317/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-894": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:nihonisan-894",
+    "lastChecked": "2026-12-09T14:44:43+00:00",
+    "name": "佐倉の武家屋敷群（旧河原家住宅）",
+    "nextCheck": "2026-12-09T15:44:43+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1757/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1757/"
       }
     ],
     "status": "retry"

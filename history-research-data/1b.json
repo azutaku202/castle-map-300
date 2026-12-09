@@ -83,6 +83,39 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-213616-0014": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-213616-0014",
+    "lastChecked": "2026-12-09T14:46:11+00:00",
+    "name": "菩提山城跡",
+    "nextCheck": "2026-12-11T14:46:11+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://gifu-opendata.pref.gifu.lg.jp/dataset/9e77f09b-bd9a-4c04-9ae2-bfc5d85e48ef/resource/e69ecdad-e64d-447d-ab91-211e6cf87930/download/213616_property_municipality-specify_20250401.csv",
+        "status": "non_html_manual",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/9e77f09b-bd9a-4c04-9ae2-bfc5d85e48ef/resource/e69ecdad-e64d-447d-ab91-211e6cf87930/download/213616_property_municipality-specify_20250401.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "castle:dir-JMH-252093-0021": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-252093-0021",
+    "lastChecked": "2026-12-09T14:45:18+00:00",
+    "name": "滝川城跡",
+    "nextCheck": "2026-12-09T15:45:18+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.koka.lg.jp/secure/14494/20251231_shiteibunkazai_ichiran.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.koka.lg.jp/secure/14494/20251231_shiteibunkazai_ichiran.pdf"
+      }
+    ],
+    "status": "retry"
+  },
   "castle:dir-JMH-332143-0022": {
     "area": "岡山県",
     "attempts": 1,
@@ -168,6 +201,26 @@
     "lastChecked": "2026-12-09T14:43:01+00:00",
     "name": "旧小津清左衛門家",
     "nextCheck": "2026-12-11T14:43:01+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m-20261209-chiba-city": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:m-20261209-chiba-city",
+    "lastChecked": "2026-12-09T14:44:48+00:00",
+    "name": "千葉市立郷土博物館",
+    "nextCheck": "2026-12-11T14:44:48+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:municipal-JMH-041009-0074": {
+    "area": "宮城県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-041009-0074",
+    "lastChecked": "2026-12-09T14:45:22+00:00",
+    "name": "旧石垣家住宅",
+    "nextCheck": "2026-12-11T14:45:22+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
   },
@@ -275,6 +328,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5347/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5347/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-853": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-853",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "旧正宗寺三匝堂",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1716/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1716/"
       }
     ],
     "status": "retry"

@@ -204,6 +204,45 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00003954": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00003954",
+    "lastChecked": "2026-12-09T14:45:06+00:00",
+    "name": "八ツ沢発電所施設 第二号水路橋",
+    "nextCheck": "2026-12-11T14:45:06+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003954",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003954"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:hk-directory-20261209-105": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-105",
+    "lastChecked": "2026-12-09T14:44:56+00:00",
+    "name": "浦幌町立博物館",
+    "nextCheck": "2026-12-09T15:44:56+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:nihonisan-1089": {
     "area": "新潟県",
     "attempts": 1,

@@ -74,6 +74,26 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:hk-20261209-abashiri-prison": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-20261209-abashiri-prison",
+    "lastChecked": "2026-12-09T14:44:39+00:00",
+    "name": "博物館網走監獄",
+    "nextCheck": "2026-12-11T14:44:39+00:00",
+    "observations": [
+      {
+        "digest": "93a1913bca2e4d5afa940c9115bf2520818fa2bad584ea136b2aad1d1d3259ec",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%8D%9A%E7%89%A9%E9%A4%A8%E7%B6%B2%E8%B5%B0%E7%9B%A3%E7%8D%84",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "博物館網走監獄 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8D%9A%E7%89%A9%E9%A4%A8%E7%B6%B2%E8%B5%B0%E7%9B%A3%E7%8D%84"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:hk-directory-20261209-014": {
     "area": "北海道",
     "attempts": 1,
@@ -102,6 +122,26 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:m81-nikko-toshogu": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:m81-nikko-toshogu",
+    "lastChecked": "2026-12-09T14:45:09+00:00",
+    "name": "日光東照宮宝物館",
+    "nextCheck": "2026-12-11T14:45:09+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m84-fuk-shingu": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fuk-shingu",
+    "lastChecked": "2026-12-09T14:45:19+00:00",
+    "name": "新宮町立歴史資料館",
+    "nextCheck": "2026-12-11T14:45:19+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
   },
   "facility:m84-kumamoto-kikuchi": {
     "area": "熊本県",
@@ -218,6 +258,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5207/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5207/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-61": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-61",
+    "lastChecked": "2026-12-09T14:44:39+00:00",
+    "name": "棚田家住宅",
+    "nextCheck": "2026-12-09T15:44:39+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/314/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/314/"
       }
     ],
     "status": "retry"

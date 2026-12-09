@@ -138,6 +138,36 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m32": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:m32",
+    "lastChecked": "2026-12-09T14:44:57+00:00",
+    "name": "滋賀県立安土城考古博物館",
+    "nextCheck": "2026-12-11T14:44:57+00:00",
+    "observations": [
+      {
+        "digest": "e9f7fd955c66a2f49d408ae538ee4d031d8878a7679550358fe75409fbf79f94",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E6%BB%8B%E8%B3%80%E7%9C%8C%E7%AB%8B%E5%AE%89%E5%9C%9F%E5%9F%8E%E8%80%83%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "滋賀県立安土城考古博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%BB%8B%E8%B3%80%E7%9C%8C%E7%AB%8B%E5%AE%89%E5%9C%9F%E5%9F%8E%E8%80%83%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m83-atsuta": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:m83-atsuta",
+    "lastChecked": "2026-12-09T14:45:14+00:00",
+    "name": "熱田神宮宝物館",
+    "nextCheck": "2026-12-11T14:45:14+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:nihonisan-1048": {
     "area": "新潟県",
     "attempts": 1,
@@ -185,6 +215,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1390/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1390/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-65": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-65",
+    "lastChecked": "2026-12-09T14:44:40+00:00",
+    "name": "伏木気象資料館（旧伏木側候所庁舎・測風塔）",
+    "nextCheck": "2026-12-09T15:44:40+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/322/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/322/"
       }
     ],
     "status": "retry"

@@ -121,5 +121,22 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:nihonisan-583": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-583",
+    "lastChecked": "2026-12-09T14:44:36+00:00",
+    "name": "十島菅原神社",
+    "nextCheck": "2026-12-09T15:44:36+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1446/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1446/"
+      }
+    ],
+    "status": "retry"
   }
 }

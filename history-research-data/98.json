@@ -219,6 +219,36 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m68": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:m68",
+    "lastChecked": "2026-12-09T14:45:00+00:00",
+    "name": "れきしるこまき（小牧山城史跡情報館）",
+    "nextCheck": "2026-12-11T14:45:00+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m83-ryozen": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:m83-ryozen",
+    "lastChecked": "2026-12-09T14:45:15+00:00",
+    "name": "霊山歴史館",
+    "nextCheck": "2026-12-11T14:45:15+00:00",
+    "observations": [
+      {
+        "digest": "fe24a04865f9e52f82640990e4a4f443d1a4fe96e2fadfb7f937508ec73ed9f3",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E9%9C%8A%E5%B1%B1%E6%AD%B4%E5%8F%B2%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "霊山歴史館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%9C%8A%E5%B1%B1%E6%AD%B4%E5%8F%B2%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:nihonisan-1197": {
     "area": "岐阜県",
     "attempts": 1,
@@ -249,6 +279,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4860/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4860/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-58": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-58",
+    "lastChecked": "2026-12-09T14:44:35+00:00",
+    "name": "勝興寺",
+    "nextCheck": "2026-12-09T15:44:35+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/308/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/308/"
       }
     ],
     "status": "retry"

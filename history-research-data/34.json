@@ -180,5 +180,62 @@
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:m59": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:m59",
+    "lastChecked": "2026-12-09T14:44:49+00:00",
+    "name": "八王子城跡ガイダンス施設",
+    "nextCheck": "2026-12-11T14:44:49+00:00",
+    "observations": [
+      {
+        "digest": "83464e1065568d76350dad289047964c9a6064546c01cb4df819d4645791df9e",
+        "kind": "official",
+        "requestedUrl": "https://www.city.hachioji.tokyo.jp/kankobunka/003/005/p005205.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "八王子城跡ガイダンス施設｜八王子市公式ホームページ",
+        "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/005/p005205.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:municipal-JMH-202070-0008": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-202070-0008",
+    "lastChecked": "2026-12-09T14:45:25+00:00",
+    "name": "福島宿道標（街道遺跡）",
+    "nextCheck": "2026-12-11T14:45:25+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.suzaka.nagano.jp/soshiki/4010/2/1/462.html",
+        "status": "directory_only",
+        "url": "https://www.city.suzaka.nagano.jp/soshiki/4010/2/1/462.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:reg-20261209-wakkanai-karafuto": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:reg-20261209-wakkanai-karafuto",
+    "lastChecked": "2026-12-09T14:45:53+00:00",
+    "name": "稚内市樺太記念館",
+    "nextCheck": "2026-12-11T14:45:53+00:00",
+    "observations": [
+      {
+        "digest": "5bd7f1f80dce008420b7bbecc75891228543cef9f639208cc2043068e539aa8d",
+        "kind": "official",
+        "requestedUrl": "https://www.city.wakkanai.hokkaido.jp/kyoiku/kakusyushisetsu/karafuto_museum.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "稚内市樺太記念館 | 北海道稚内市",
+        "url": "https://www.city.wakkanai.hokkaido.jp/kyoiku/kakusyushisetsu/karafuto_museum.html"
+      }
+    ],
+    "status": "source_found"
   }
 }

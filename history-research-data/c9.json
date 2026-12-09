@@ -212,6 +212,26 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:m67": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:m67",
+    "lastChecked": "2026-12-09T14:45:00+00:00",
+    "name": "熊本城ミュージアムわくわく座",
+    "nextCheck": "2026-12-11T14:45:00+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m84-fuk-kama": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fuk-kama",
+    "lastChecked": "2026-12-09T14:45:18+00:00",
+    "name": "嘉麻市碓井郷土館",
+    "nextCheck": "2026-12-11T14:45:18+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:municipal-JMH-212032-0102": {
     "area": "岐阜県",
     "attempts": 1,
@@ -327,6 +347,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5271/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5271/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-907": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:nihonisan-907",
+    "lastChecked": "2026-12-09T14:44:43+00:00",
+    "name": "旧堀田家住宅",
+    "nextCheck": "2026-12-09T15:44:43+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1770/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1770/"
       }
     ],
     "status": "retry"

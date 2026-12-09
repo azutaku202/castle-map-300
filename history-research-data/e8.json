@@ -138,6 +138,55 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:m84-shizuoka-heda": {
+    "area": "静岡県",
+    "attempts": 1,
+    "id": "facility:m84-shizuoka-heda",
+    "lastChecked": "2026-12-09T14:45:29+00:00",
+    "name": "沼津市戸田造船郷土資料博物館",
+    "nextCheck": "2026-12-11T14:45:29+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.numazu.shizuoka.jp/",
+        "status": "directory_only",
+        "url": "https://www.city.numazu.shizuoka.jp/"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:m84-tokyo-orient": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:m84-tokyo-orient",
+    "lastChecked": "2026-12-09T14:45:04+00:00",
+    "name": "古代オリエント博物館",
+    "nextCheck": "2026-12-11T14:45:04+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "digest": "df28821e18dc8502a4697a698f175a5257c92dc77ace0bc9822d4668322a883f",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E4%BB%A3%E3%82%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%83%88%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "古代オリエント博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E4%BB%A3%E3%82%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%83%88%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:nihonisan-1183": {
     "area": "岐阜県",
     "attempts": 1,
@@ -222,5 +271,25 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-ashimori-garden": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-ashimori-garden",
+    "lastChecked": "2026-12-09T14:45:23+00:00",
+    "name": "近水園",
+    "nextCheck": "2026-12-11T14:45:23+00:00",
+    "observations": [
+      {
+        "digest": "58ca41ca9990891a297934dc00dd86f0370ab514857e068ed803d22e37d77b5f",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B0%B4%E5%9C%92",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "近水園 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B0%B4%E5%9C%92"
+      }
+    ],
+    "status": "source_found"
   }
 }

@@ -15,6 +15,39 @@
     ],
     "status": "no_usable_description"
   },
+  "castle:dir-JMH-072044-0132": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-072044-0132",
+    "lastChecked": "2026-12-09T14:46:04+00:00",
+    "name": "上遠野城跡",
+    "nextCheck": "2026-12-11T14:46:04+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.iwaki.lg.jp/www/contents/1001000004837/simple/bunkazai.csv",
+        "status": "non_html_manual",
+        "url": "https://www.city.iwaki.lg.jp/www/contents/1001000004837/simple/bunkazai.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "castle:dir-JMH-332038-0102": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-332038-0102",
+    "lastChecked": "2026-12-09T14:45:59+00:00",
+    "name": "荒神山城跡",
+    "nextCheck": "2026-12-09T15:45:59+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.city.tsuyama.lg.jp/common/photo/free/files/13462/202007311642500301418.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.tsuyama.lg.jp/common/photo/free/files/13462/202007311642500301418.pdf"
+      }
+    ],
+    "status": "retry"
+  },
   "castle:dir-JMH-343684-0031": {
     "area": "広島県",
     "attempts": 1,
@@ -65,6 +98,58 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:merged65-7": {
+    "area": "香川県",
+    "attempts": 1,
+    "id": "facility:merged65-7",
+    "lastChecked": "2026-12-09T14:44:59+00:00",
+    "name": "高松城 月見櫓・水手御門",
+    "nextCheck": "2026-12-11T14:44:59+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/index.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/bunzai2018060.html",
+        "status": "directory_only",
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/bunzai2018060.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:municipal-JMH-042064-0001": {
+    "area": "宮城県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-042064-0001",
+    "lastChecked": "2026-12-09T14:45:22+00:00",
+    "name": "世良修蔵の墓",
+    "nextCheck": "2026-12-11T14:45:22+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:municipal-JMH-202053-0028": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-202053-0028",
+    "lastChecked": "2026-12-09T14:45:02+00:00",
+    "name": "日樹上人墓",
+    "nextCheck": "2026-12-09T15:45:02+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.iida.lg.jp/site/bunkazai/nitijushonin.html"
+        ],
+        "requestedUrl": "https://www.city.iida.lg.jp/site/bunkazai/shitei-list.html",
+        "status": "directory_only",
+        "url": "https://www.city.iida.lg.jp/site/bunkazai/shitei-list.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:nihonisan-1114": {
     "area": "石川県",

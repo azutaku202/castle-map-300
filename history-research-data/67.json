@@ -33,6 +33,44 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-205621-0010": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-205621-0010",
+    "lastChecked": "2026-12-09T14:45:57+00:00",
+    "name": "平沢城跡",
+    "nextCheck": "2026-12-09T15:45:57+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.vill.kijimadaira.lg.jp/docs/2013030100167/"
+        ],
+        "requestedUrl": "https://www.vill.kijimadaira.lg.jp/categories/kubun/shogai/bunkazai/shiseki/",
+        "status": "directory_only",
+        "url": "https://www.vill.kijimadaira.lg.jp/categories/kubun/shogai/bunkazai/shiseki/"
+      }
+    ],
+    "status": "source_found"
+  },
+  "castle:dir-JMH-332097-0032": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-332097-0032",
+    "lastChecked": "2026-12-09T14:45:10+00:00",
+    "name": "国吉城跡",
+    "nextCheck": "2026-12-09T15:45:10+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.takahashi.lg.jp/bunkazai/map/0176.html"
+        ],
+        "requestedUrl": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/bunkazai-itiran.html",
+        "status": "directory_only",
+        "url": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/bunkazai-itiran.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-JMH-342149-0038": {
     "area": "広島県",
     "attempts": 1,
@@ -49,6 +87,22 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-462233-0001": {
+    "area": "鹿児島県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-462233-0001",
+    "lastChecked": "2026-12-09T14:45:08+00:00",
+    "name": "勝目城跡",
+    "nextCheck": "2026-12-11T14:45:08+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.minamikyushu.lg.jp/material/files/group/20/shiteibunkaitiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.minamikyushu.lg.jp/material/files/group/20/shiteibunkaitiran.pdf"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:hk-directory-20261209-054": {
     "area": "北海道",
@@ -72,6 +126,22 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:municipal-JMH-111007-0036": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-111007-0036",
+    "lastChecked": "2026-12-09T14:44:47+00:00",
+    "name": "坊主南柿の墓",
+    "nextCheck": "2026-12-11T14:44:47+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.saitama.lg.jp/004/005/006/003/p001267_d/fil/bunkazaiitiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.saitama.lg.jp/004/005/006/003/p001267_d/fil/bunkazaiitiran.pdf"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:nihonisan-2440": {
     "area": "高知県",
@@ -103,6 +173,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4700/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4700/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-859": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-859",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "金透記念館",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1722/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1722/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-896": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:nihonisan-896",
+    "lastChecked": "2026-12-09T14:44:43+00:00",
+    "name": "佐倉の武家屋敷群（旧武居家住宅）",
+    "nextCheck": "2026-12-09T15:44:43+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1759/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1759/"
       }
     ],
     "status": "retry"

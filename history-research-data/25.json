@@ -153,6 +153,35 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m83-yoshii": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "facility:m83-yoshii",
+    "lastChecked": "2026-12-09T14:44:39+00:00",
+    "name": "吉井郷土資料館",
+    "nextCheck": "2026-12-11T14:44:39+00:00",
+    "observations": [
+      {
+        "digest": "1df223a546116a0ab95f9e5c62cb8f120120eae44d4999de00054b6169e82bb8",
+        "kind": "official",
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/2453.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "吉井郷土資料館 - 高崎市文化財情報 - 高崎市公式ホームページ",
+        "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/2453.html"
+      },
+      {
+        "digest": "24e4f8a17dc0cef97635a3feb880daee0ceffccf236f764dbd57a9a7aa9e15e3",
+        "kind": "official",
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/soshiki/93/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "吉井郷土資料館 - 高崎市公式ホームページ",
+        "url": "https://www.city.takasaki.gunma.jp/soshiki/93/"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:municipal-JMH-212032-0140": {
     "area": "岐阜県",
     "attempts": 1,
@@ -254,5 +283,32 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:nihonisan-585": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-585",
+    "lastChecked": "2026-12-09T14:44:36+00:00",
+    "name": "木本神宮",
+    "nextCheck": "2026-12-09T15:44:36+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1448/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1448/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:reg-20261209-kyoto-teradaya": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:reg-20261209-kyoto-teradaya",
+    "lastChecked": "2026-12-09T14:45:26+00:00",
+    "name": "寺田屋",
+    "nextCheck": "2026-12-11T14:45:26+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
   }
 }

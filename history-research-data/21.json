@@ -230,6 +230,49 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m84-okinawa-himeyuri": {
+    "area": "沖縄県",
+    "attempts": 1,
+    "id": "facility:m84-okinawa-himeyuri",
+    "lastChecked": "2026-12-09T14:44:40+00:00",
+    "name": "ひめゆり平和祈念資料館",
+    "nextCheck": "2026-12-11T14:44:40+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "digest": "1050d6fc780aae4f9a41e919d5f226644f7eaa56f7f9addcc8db763f741eb9a1",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%81%E3%82%86%E3%82%8A%E5%B9%B3%E5%92%8C%E7%A5%88%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "ひめゆり平和祈念資料館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%81%E3%82%86%E3%82%8A%E5%B9%B3%E5%92%8C%E7%A5%88%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:municipal-JMH-232157-0002": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-232157-0002",
+    "lastChecked": "2026-12-09T14:46:02+00:00",
+    "name": "絵工道平の墓",
+    "nextCheck": "2026-12-09T15:46:02+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/001/068/shi.r8.2.27.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/001/068/shi.r8.2.27.pdf"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:nihonisan-2650": {
     "area": "北海道",
     "attempts": 1,

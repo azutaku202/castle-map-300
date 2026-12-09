@@ -70,6 +70,22 @@
     ],
     "status": "licensed_candidate"
   },
+  "castle:dir-JMH-252034-0167": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-252034-0167",
+    "lastChecked": "2026-12-09T14:45:43+00:00",
+    "name": "別所山砦跡",
+    "nextCheck": "2026-12-11T14:45:43+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.nagahama.lg.jp/cmsfiles/contents/0000014/14176/ichiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.nagahama.lg.jp/cmsfiles/contents/0000014/14176/ichiran.pdf"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-285862-0073": {
     "area": "兵庫県",
     "attempts": 1,
@@ -96,6 +112,67 @@
     "nextCheck": "2026-12-11T14:42:22+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:guide-Q10855542-6333": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:guide-Q10855542-6333",
+    "lastChecked": "2026-12-09T14:45:57+00:00",
+    "name": "桑名市博物館",
+    "nextCheck": "2026-12-09T15:45:57+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=mica_col07&pkey=0000000001",
+        "status": "unavailable",
+        "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=mica_col07&pkey=0000000001"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:hk-20261209-kawamura": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-20261209-kawamura",
+    "lastChecked": "2026-12-09T14:44:44+00:00",
+    "name": "川村カ子トアイヌ記念館",
+    "nextCheck": "2026-12-11T14:44:44+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m84-tokyo-meiji-jingu": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:m84-tokyo-meiji-jingu",
+    "lastChecked": "2026-12-09T14:44:59+00:00",
+    "name": "明治神宮ミュージアム",
+    "nextCheck": "2026-12-11T14:44:59+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:municipal-JMH-112071-0042": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-112071-0042",
+    "lastChecked": "2026-12-09T14:45:32+00:00",
+    "name": "太田部塚山古墳群",
+    "nextCheck": "2026-12-09T15:45:32+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.chichibu.lg.jp/secure/6008/R5%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.chichibu.lg.jp/secure/6008/R5%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf"
+      }
+    ],
+    "status": "retry"
   },
   "facility:nihonisan-1058": {
     "area": "新潟県",
@@ -246,6 +323,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1387/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1387/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-632": {
+    "area": "宮城県",
+    "attempts": 1,
+    "id": "facility:nihonisan-632",
+    "lastChecked": "2026-12-09T14:44:40+00:00",
+    "name": "観瀾亭及び障壁画",
+    "nextCheck": "2026-12-09T15:44:40+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1495/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1495/"
       }
     ],
     "status": "retry"

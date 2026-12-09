@@ -54,6 +54,38 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-162019-0119": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-162019-0119",
+    "lastChecked": "2026-12-09T14:45:51+00:00",
+    "name": "城生城跡",
+    "nextCheck": "2026-12-11T14:45:51+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/007/457/bunkazaiichiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/007/457/bunkazaiichiran.pdf"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "castle:dir-JMH-212121-0004": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-212121-0004",
+    "lastChecked": "2026-12-09T14:44:44+00:00",
+    "name": "土岐頼貞・頼遠の館跡（大富館跡）",
+    "nextCheck": "2026-12-11T14:44:44+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://gifu-opendata.pref.gifu.lg.jp/dataset/a2df64b9-f337-4fa5-90e9-60a0b9568b9d/resource/bf2e6869-c81b-4a89-80cb-d2c993bddd58/download/212121_cultural_property_municipality-specify_202204.csv",
+        "status": "non_html_manual",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/a2df64b9-f337-4fa5-90e9-60a0b9568b9d/resource/bf2e6869-c81b-4a89-80cb-d2c993bddd58/download/212121_cultural_property_municipality-specify_202204.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-232114-0252": {
     "area": "愛知県",
     "attempts": 1,
@@ -69,6 +101,51 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9D%BE%E5%B9%B3%E6%B0%8F%E9%81%BA%E8%B7%A1+%E6%9D%BE%E5%B9%B3%E6%B0%8F%E9%A4%A8%E8%B7%A1%22+%E6%84%9B%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
+    "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-322041-0039": {
+    "area": "島根県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-322041-0039",
+    "lastChecked": "2026-12-09T14:45:42+00:00",
+    "name": "四ツ山城跡",
+    "nextCheck": "2026-12-09T15:45:42+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.masuda.lg.jp/soshikikarasagasu/kyoikuiinkai/bunkazaika/3/3149.html"
+        ],
+        "requestedUrl": "https://www.city.masuda.lg.jp/kanko_bunka_sports/rekishi_bunkazai/bunkazai/2/5212.html",
+        "status": "directory_only",
+        "url": "https://www.city.masuda.lg.jp/kanko_bunka_sports/rekishi_bunkazai/bunkazai/2/5212.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:bunka-102-00003965": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00003965",
+    "lastChecked": "2026-12-09T14:45:28+00:00",
+    "name": "八ツ沢発電所施設 水槽余水路",
+    "nextCheck": "2026-12-11T14:45:28+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003965",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003965"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:m84-fuk-kasuya": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fuk-kasuya",
+    "lastChecked": "2026-12-09T14:45:18+00:00",
+    "name": "粕屋町立歴史資料館",
+    "nextCheck": "2026-12-11T14:45:18+00:00",
+    "observations": [],
     "status": "no_registered_individual_source"
   },
   "facility:nihonisan-2940": {
@@ -104,5 +181,15 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-mishima-treasure": {
+    "area": "静岡県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-mishima-treasure",
+    "lastChecked": "2026-12-09T14:45:26+00:00",
+    "name": "三嶋大社宝物館",
+    "nextCheck": "2026-12-11T14:45:26+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
   }
 }

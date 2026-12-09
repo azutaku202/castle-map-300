@@ -49,6 +49,22 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-212199-0425": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-212199-0425",
+    "lastChecked": "2026-12-09T14:45:38+00:00",
+    "name": "松尾城跡",
+    "nextCheck": "2026-12-11T14:45:38+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv",
+        "status": "non_html_manual",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-313866-0015": {
     "area": "鳥取県",
     "attempts": 1,
@@ -65,6 +81,22 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-332151-0001": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-332151-0001",
+    "lastChecked": "2026-12-09T14:45:23+00:00",
+    "name": "三星城跡",
+    "nextCheck": "2026-12-11T14:45:23+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.mimasaka.lg.jp/material/files/group/48/SHISITEI.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.mimasaka.lg.jp/material/files/group/48/SHISITEI.pdf"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-382078-0089": {
     "area": "愛媛県",
@@ -116,6 +148,25 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-432105-0064": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-432105-0064",
+    "lastChecked": "2026-12-09T14:45:06+00:00",
+    "name": "台城跡",
+    "nextCheck": "2026-12-09T15:45:06+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.kikuchi.lg.jp/d?q=9e82e496b2e4f7f568da22661f6f091a.pdf"
+        ],
+        "requestedUrl": "https://www.city.kikuchi.lg.jp/article/view/1244/466.html",
+        "status": "directory_only",
+        "url": "https://www.city.kikuchi.lg.jp/article/view/1244/466.html"
+      }
+    ],
+    "status": "source_found"
   },
   "castle:dir-nihonisan-555": {
     "area": "長崎県",
@@ -243,6 +294,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5529/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5529/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-753": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-753",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "法用寺観音堂",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1616/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1616/"
       }
     ],
     "status": "retry"

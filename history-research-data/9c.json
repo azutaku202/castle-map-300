@@ -29,6 +29,42 @@
     ],
     "status": "licensed_candidate"
   },
+  "castle:Q2970111": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "castle:Q2970111",
+    "lastChecked": "2026-12-09T14:45:58+00:00",
+    "name": "名島城",
+    "nextCheck": "2026-12-11T14:45:58+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://bunkazai.city.fukuoka.lg.jp/sp/cultural_properties/detail/490",
+        "status": "directory_only",
+        "url": "https://bunkazai.city.fukuoka.lg.jp/sp/cultural_properties/detail/490"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "castle:dir-JMH-152251-0031": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-152251-0031",
+    "lastChecked": "2026-12-09T14:45:29+00:00",
+    "name": "平地山城跡",
+    "nextCheck": "2026-12-09T15:45:29+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.uonuma.lg.jp/site/bunkazai/1038131.html"
+        ],
+        "requestedUrl": "https://www.city.uonuma.lg.jp/site/bunkazai/2579.html",
+        "status": "directory_only",
+        "url": "https://www.city.uonuma.lg.jp/site/bunkazai/2579.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-JMH-332101-0064": {
     "area": "岡山県",
     "attempts": 1,
@@ -101,6 +137,35 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m84-fuk-hirokawa": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fuk-hirokawa",
+    "lastChecked": "2026-12-09T14:45:18+00:00",
+    "name": "広川町古墳公園資料館",
+    "nextCheck": "2026-12-11T14:45:18+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:municipal-JMH-112011-0036": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-112011-0036",
+    "lastChecked": "2026-12-09T14:44:41+00:00",
+    "name": "市指定史跡 舟塚古墳",
+    "nextCheck": "2026-12-09T15:44:41+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1003884/1003885/1003901.html"
+        ],
+        "requestedUrl": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html",
+        "status": "directory_only",
+        "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:nihonisan-3824": {
     "area": "岩手県",
     "attempts": 1,
@@ -148,6 +213,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1431/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1431/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-679": {
+    "area": "山形県",
+    "attempts": 1,
+    "id": "facility:nihonisan-679",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "本道寺代参塔群",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1542/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1542/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-755": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-755",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "弘安寺・弘安寺旧観音堂厨子",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1618/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1618/"
       }
     ],
     "status": "retry"

@@ -66,6 +66,22 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-212199-0131": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-212199-0131",
+    "lastChecked": "2026-12-09T14:45:38+00:00",
+    "name": "境城跡",
+    "nextCheck": "2026-12-11T14:45:38+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv",
+        "status": "non_html_manual",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-382035-0098": {
     "area": "愛媛県",
     "attempts": 1,
@@ -132,5 +148,61 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:hk-directory-20261209-081": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-081",
+    "lastChecked": "2026-12-09T14:44:40+00:00",
+    "name": "紋別市立博物館",
+    "nextCheck": "2026-12-09T15:44:40+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:m84-fuk-chikuzen": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fuk-chikuzen",
+    "lastChecked": "2026-12-09T14:45:18+00:00",
+    "name": "筑前町歴史民俗資料室",
+    "nextCheck": "2026-12-11T14:45:18+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:reg-20261209-shodo-sajiki": {
+    "area": "香川県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-shodo-sajiki",
+    "lastChecked": "2026-12-09T14:44:50+00:00",
+    "name": "池田の桟敷",
+    "nextCheck": "2026-12-09T15:44:50+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4580/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4580/"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.town.shodoshima.lg.jp/kanko/other_info/tradition/bunkazai/3488.html",
+        "status": "directory_only",
+        "url": "https://www.town.shodoshima.lg.jp/kanko/other_info/tradition/bunkazai/3488.html"
+      }
+    ],
+    "status": "retry"
   }
 }

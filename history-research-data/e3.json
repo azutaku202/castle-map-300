@@ -67,6 +67,25 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-432105-0065": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-432105-0065",
+    "lastChecked": "2026-12-09T14:45:20+00:00",
+    "name": "増永城跡",
+    "nextCheck": "2026-12-09T15:45:20+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.kikuchi.lg.jp/d?q=9940f17230463f6052fb126cf10c9e93.pdf"
+        ],
+        "requestedUrl": "https://www.city.kikuchi.lg.jp/article/view/1244/466.html",
+        "status": "directory_only",
+        "url": "https://www.city.kikuchi.lg.jp/article/view/1244/466.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:site-aki": {
     "area": "高知県",
     "attempts": 1,
@@ -99,6 +118,69 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B7%B1%E8%B0%B7%E5%9F%8E%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m84-tabaruzaka": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:m84-tabaruzaka",
+    "lastChecked": "2026-12-09T14:45:20+00:00",
+    "name": "熊本市田原坂西南戦争資料館",
+    "nextCheck": "2026-12-11T14:45:20+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m91-fukushima": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:m91-fukushima",
+    "lastChecked": "2026-12-09T14:46:04+00:00",
+    "name": "福島市郷土史料室",
+    "nextCheck": "2026-12-09T15:46:04+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.fukushima.fukushima.jp/soshiki/7/1032/3/1372.html",
+        "status": "directory_only",
+        "url": "https://www.city.fukushima.fukushima.jp/soshiki/7/1032/3/1372.html"
+      },
+      {
+        "digest": "e17f1312f6ee38b71775f68bf2740788a1dc2518b7826e965869b9f8ae4ed381",
+        "kind": "official",
+        "requestedUrl": "https://www.city.fukushima.fukushima.jp/shisetsu/shogaigakushu-bunka/1610.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "福島市郷土史料室／福島市公式ホームページ",
+        "url": "https://www.city.fukushima.fukushima.jp/shisetsu/shogaigakushu-bunka/1610.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:municipal-JMH-112011-0135": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-112011-0135",
+    "lastChecked": "2026-12-09T14:45:02+00:00",
+    "name": "志誠の墓",
+    "nextCheck": "2026-12-11T14:45:02+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html",
+        "status": "directory_only",
+        "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:reg-20261209-hyogotsu-pref": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-hyogotsu-pref",
+    "lastChecked": "2026-12-09T14:45:23+00:00",
+    "name": "初代県庁館",
+    "nextCheck": "2026-12-11T14:45:23+00:00",
+    "observations": [],
     "status": "no_registered_individual_source"
   }
 }

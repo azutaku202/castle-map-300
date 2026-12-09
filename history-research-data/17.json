@@ -131,6 +131,41 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-332097-0030": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-332097-0030",
+    "lastChecked": "2026-12-09T14:44:56+00:00",
+    "name": "台が鼻城跡",
+    "nextCheck": "2026-12-09T15:44:56+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.takahashi.lg.jp/bunkazai/map/0105.html"
+        ],
+        "requestedUrl": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/bunkazai-itiran.html",
+        "status": "directory_only",
+        "url": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/bunkazai-itiran.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:bunka-102-00003940": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00003940",
+    "lastChecked": "2026-12-09T14:44:36+00:00",
+    "name": "和井田家住宅（埼玉県八潮市大字八條） 主屋",
+    "nextCheck": "2026-12-11T14:44:36+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003940",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003940"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:guide-134-6162": {
     "area": "富山県",
     "attempts": 1,
@@ -180,6 +215,22 @@
       }
     ],
     "status": "source_found"
+  },
+  "facility:municipal-JMH-202193-0001": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-202193-0001",
+    "lastChecked": "2026-12-09T14:44:56+00:00",
+    "name": "力士雷電生家",
+    "nextCheck": "2026-12-11T14:44:56+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.tomi.nagano.jp/file/121886.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.tomi.nagano.jp/file/121886.pdf"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:nihonisan-148": {
     "area": "福井県",
@@ -265,5 +316,42 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:nihonisan-748": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-748",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "勝福寺・勝福寺観音堂",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1611/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1611/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:reg-20261209-kyoto-sumiya": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:reg-20261209-kyoto-sumiya",
+    "lastChecked": "2026-12-09T14:45:26+00:00",
+    "name": "角屋もてなしの文化美術館",
+    "nextCheck": "2026-12-11T14:45:26+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:reg-20261209-sakai-yamaguchi": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:reg-20261209-sakai-yamaguchi",
+    "lastChecked": "2026-12-09T14:45:28+00:00",
+    "name": "堺市立町家歴史館 山口家住宅",
+    "nextCheck": "2026-12-11T14:45:28+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
   }
 }

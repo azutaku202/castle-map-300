@@ -60,6 +60,26 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hk-20261209-tsukigata": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-20261209-tsukigata",
+    "lastChecked": "2026-12-09T14:44:48+00:00",
+    "name": "月形樺戸博物館",
+    "nextCheck": "2026-12-11T14:44:48+00:00",
+    "observations": [
+      {
+        "digest": "8fa63eb4ee6378dc404dc84b780fa01f2dd956d12a671c6d85b398ce84935bf9",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%BD%A2%E6%A8%BA%E6%88%B8%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "月形樺戸博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%BD%A2%E6%A8%BA%E6%88%B8%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:hk-directory-20261209-026": {
     "area": "北海道",
     "attempts": 1,
@@ -76,6 +96,32 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:m84-nagasaki-iki": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:m84-nagasaki-iki",
+    "lastChecked": "2026-12-09T14:44:38+00:00",
+    "name": "壱岐市立一支国博物館",
+    "nextCheck": "2026-12-11T14:44:38+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "digest": "047e286a588ebdf0b27cb3fd69af458ebf9852ec599c44f4a2c99affb8f0bfa7",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%A3%B1%E5%B2%90%E5%B8%82%E7%AB%8B%E4%B8%80%E6%94%AF%E5%9B%BD%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "壱岐市立一支国博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A3%B1%E5%B2%90%E5%B8%82%E7%AB%8B%E4%B8%80%E6%94%AF%E5%9B%BD%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:municipal-JMH-212032-0187": {
     "area": "岐阜県",
@@ -192,6 +238,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5335/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5335/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-572": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-572",
+    "lastChecked": "2026-12-09T14:44:33+00:00",
+    "name": "井口八幡神社",
+    "nextCheck": "2026-12-09T15:44:33+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1435/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1435/"
       }
     ],
     "status": "retry"

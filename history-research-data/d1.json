@@ -1,4 +1,23 @@
 {
+  "castle:dir-JMH-103632-0019": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-103632-0019",
+    "lastChecked": "2026-12-09T14:45:54+00:00",
+    "name": "国峯城址",
+    "nextCheck": "2026-12-09T15:45:54+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.town.kanra.lg.jp/kyouiku/bunkazai/bunkazai/kanra/63.html"
+        ],
+        "requestedUrl": "https://www.town.kanra.lg.jp/machi/rekishi/kanra/",
+        "status": "directory_only",
+        "url": "https://www.town.kanra.lg.jp/machi/rekishi/kanra/"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-JMH-124214-0026": {
     "area": "千葉県",
     "attempts": 1,
@@ -163,6 +182,23 @@
     ],
     "status": "licensed_candidate"
   },
+  "castle:dir-municipal-JMH-112127-0086": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "castle:dir-municipal-JMH-112127-0086",
+    "lastChecked": "2026-12-09T14:46:02+00:00",
+    "name": "野本館跡",
+    "nextCheck": "2026-12-09T15:46:02+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/6579.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/6579.pdf"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:bunka-102-00003930": {
     "area": "高知県",
     "attempts": 1,
@@ -186,6 +222,16 @@
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "尼崎市立歴史博物館 常設展示室3",
     "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m84-fuk-kogashi": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fuk-kogashi",
+    "lastChecked": "2026-12-09T14:45:18+00:00",
+    "name": "古賀市立歴史資料館",
+    "nextCheck": "2026-12-11T14:45:18+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
   },

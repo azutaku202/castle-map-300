@@ -15,6 +15,23 @@
     ],
     "status": "no_usable_description"
   },
+  "castle:dir-JMH-072117-0033": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-072117-0033",
+    "lastChecked": "2026-12-09T14:45:32+00:00",
+    "name": "岡陣屋跡",
+    "nextCheck": "2026-12-09T15:45:32+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.fukushima-date.lg.jp/soshiki/87/17882.html",
+        "status": "unavailable",
+        "url": "https://www.city.fukushima-date.lg.jp/soshiki/87/17882.html"
+      }
+    ],
+    "status": "retry"
+  },
   "castle:dir-JMH-172049-0006": {
     "area": "石川県",
     "attempts": 1,
@@ -48,6 +65,25 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-282014-0027": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-282014-0027",
+    "lastChecked": "2026-12-09T14:45:35+00:00",
+    "name": "恒屋城址",
+    "nextCheck": "2026-12-09T15:45:35+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.himeji.lg.jp/kanko/0000002006.html"
+        ],
+        "requestedUrl": "https://www.city.himeji.lg.jp/kanko/0000001951.html",
+        "status": "directory_only",
+        "url": "https://www.city.himeji.lg.jp/kanko/0000001951.html"
+      }
+    ],
+    "status": "source_found"
   },
   "castle:dir-JMH-385069-0064": {
     "area": "愛媛県",
@@ -110,6 +146,46 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:hist-20261209-hi-iwata": {
+    "area": "青森県",
+    "attempts": 1,
+    "id": "facility:hist-20261209-hi-iwata",
+    "lastChecked": "2026-12-09T14:45:57+00:00",
+    "name": "旧岩田家住宅",
+    "nextCheck": "2026-12-09T15:45:57+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://souma.city.hirosaki.aomori.jp/gaiyou/shisetsu/bukejuutaku.html",
+        "status": "unavailable",
+        "url": "https://souma.city.hirosaki.aomori.jp/gaiyou/shisetsu/bukejuutaku.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.hirosaki.aomori.jp/oshirase/jouhou/bunkazai300405.html",
+        "status": "directory_only",
+        "url": "https://www.city.hirosaki.aomori.jp/oshirase/jouhou/bunkazai300405.html"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:municipal-JMH-112071-0001": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-112071-0001",
+    "lastChecked": "2026-12-09T14:44:59+00:00",
+    "name": "丹中中村氏の墓",
+    "nextCheck": "2026-12-09T15:44:59+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.chichibu.lg.jp/secure/6008/R5%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.chichibu.lg.jp/secure/6008/R5%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:municipal-JMH-212032-0118": {
     "area": "岐阜県",
     "attempts": 1,
@@ -143,5 +219,32 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:nihonisan-858": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-858",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "開成館",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1721/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1721/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:reg-20261209-fukuoka-mori": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-fukuoka-mori",
+    "lastChecked": "2026-12-09T14:45:23+00:00",
+    "name": "旧母里太兵衛邸長屋門",
+    "nextCheck": "2026-12-11T14:45:23+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
   }
 }

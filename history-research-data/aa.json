@@ -94,6 +94,29 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hk-directory-20261209-112": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-112",
+    "lastChecked": "2026-12-09T14:45:53+00:00",
+    "name": "別海町郷土資料館",
+    "nextCheck": "2026-12-09T15:45:53+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:nihonisan-3426": {
     "area": "大阪府",
     "attempts": 1,
@@ -127,5 +150,42 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:nihonisan-820": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-820",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "第17番札所蜂屋敷観音堂",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1683/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1683/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:reg-20261209-kobe-city-museum": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-kobe-city-museum",
+    "lastChecked": "2026-12-09T14:45:25+00:00",
+    "name": "神戸市立博物館",
+    "nextCheck": "2026-12-11T14:45:25+00:00",
+    "observations": [
+      {
+        "digest": "7bb2bb54ccc48f73541033c5d80e381e62efc92aeacd85ad7d05e97296ec5d45",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "神戸市立博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
   }
 }

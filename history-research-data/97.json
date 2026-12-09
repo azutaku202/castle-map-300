@@ -155,6 +155,43 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m81-tokushima-pref": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:m81-tokushima-pref",
+    "lastChecked": "2026-12-09T14:45:12+00:00",
+    "name": "徳島県立博物館",
+    "nextCheck": "2026-12-11T14:45:12+00:00",
+    "observations": [
+      {
+        "digest": "a161c8ea8067ef7a6abb25d30f3d2b5e318a131f5f51e45de486aa197050400f",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "徳島県立博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:municipal-JMH-232114-0266": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-232114-0266",
+    "lastChecked": "2026-12-09T14:44:35+00:00",
+    "name": "鈴木正三遺跡",
+    "nextCheck": "2026-12-11T14:44:35+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1005361.html",
+        "status": "directory_only",
+        "url": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1005361.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:nihonisan-3030": {
     "area": "大分県",
     "attempts": 1,
@@ -185,6 +222,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4160/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4160/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-614": {
+    "area": "宮城県",
+    "attempts": 1,
+    "id": "facility:nihonisan-614",
+    "lastChecked": "2026-12-09T14:44:39+00:00",
+    "name": "仙台城及び江戸上屋敷主要建物絵姿図",
+    "nextCheck": "2026-12-09T15:44:39+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1477/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1477/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-71": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-71",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "吉久重要伝統的建造物群保存地区",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6500/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6500/"
       }
     ],
     "status": "retry"

@@ -128,6 +128,26 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m21": {
+    "area": "宮城県",
+    "attempts": 1,
+    "id": "facility:m21",
+    "lastChecked": "2026-12-09T14:44:48+00:00",
+    "name": "仙台市博物館",
+    "nextCheck": "2026-12-11T14:44:48+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m39": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:m39",
+    "lastChecked": "2026-12-09T14:44:57+00:00",
+    "name": "大阪城天守閣（歴史博物館）",
+    "nextCheck": "2026-12-11T14:44:57+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:nihonisan-3038": {
     "area": "大分県",
     "attempts": 1,
@@ -141,6 +161,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4031/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4031/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-64": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-64",
+    "lastChecked": "2026-12-09T14:44:40+00:00",
+    "name": "高岡商工会議所伏木支所",
+    "nextCheck": "2026-12-09T15:44:40+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/320/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/320/"
       }
     ],
     "status": "retry"

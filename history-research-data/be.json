@@ -73,6 +73,23 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:municipal-JMH-113620-0003": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-113620-0003",
+    "lastChecked": "2026-12-09T14:45:32+00:00",
+    "name": "平将平の墓",
+    "nextCheck": "2026-12-11T14:45:32+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.town.minano.saitama.jp/bunkazai/machishitei/",
+        "status": "directory_only",
+        "url": "https://www.town.minano.saitama.jp/bunkazai/machishitei/"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:nihonisan-1016": {
     "area": "神奈川県",
     "attempts": 1,
@@ -123,5 +140,32 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:nihonisan-60": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-60",
+    "lastChecked": "2026-12-09T14:44:39+00:00",
+    "name": "伏木北前船資料館（旧秋元家住宅）",
+    "nextCheck": "2026-12-09T15:44:39+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/312/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/312/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:reg-20261209-kyoto-yagi": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:reg-20261209-kyoto-yagi",
+    "lastChecked": "2026-12-09T14:45:26+00:00",
+    "name": "八木邸（新選組壬生屯所遺跡）",
+    "nextCheck": "2026-12-11T14:45:26+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
   }
 }

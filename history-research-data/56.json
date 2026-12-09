@@ -33,6 +33,22 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-212172-0136": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-212172-0136",
+    "lastChecked": "2026-12-09T14:45:16+00:00",
+    "name": "忍城址",
+    "nextCheck": "2026-12-11T14:45:16+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://gifu-opendata.pref.gifu.lg.jp/dataset/d84bfe8c-a2f0-447b-87ad-f3d174c50a24/resource/8e83df57-65bb-4aed-8eef-ad2637d8b3f3/download/212172_cultural_property_municipality-specify_202204.csv",
+        "status": "non_html_manual",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/d84bfe8c-a2f0-447b-87ad-f3d174c50a24/resource/8e83df57-65bb-4aed-8eef-ad2637d8b3f3/download/212172_cultural_property_municipality-specify_202204.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-232211-0032": {
     "area": "愛知県",
     "attempts": 1,
@@ -56,6 +72,22 @@
     ],
     "status": "no_usable_description"
   },
+  "castle:dir-JMH-332143-0071": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-332143-0071",
+    "lastChecked": "2026-12-09T14:45:22+00:00",
+    "name": "明親館跡",
+    "nextCheck": "2026-12-11T14:45:22+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.maniwa.lg.jp/uploaded/attachment/37669.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.maniwa.lg.jp/uploaded/attachment/37669.pdf"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-442038-0081": {
     "area": "大分県",
     "attempts": 1,
@@ -72,6 +104,35 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:m82-saka": {
+    "area": "愛媛県",
+    "attempts": 1,
+    "id": "facility:m82-saka",
+    "lastChecked": "2026-12-09T14:44:54+00:00",
+    "name": "坂の上の雲ミュージアム",
+    "nextCheck": "2026-12-11T14:44:54+00:00",
+    "observations": [
+      {
+        "digest": "a44a5289a163388c5e65276448f137991d5f351c0e07d6a439384efbb8480c03",
+        "kind": "official",
+        "requestedUrl": "https://www.city.matsuyama.ehime.jp/shisetsu/kanko/sakamuseum/shishetsu.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "施設概要　松山市公式ホームページ PCサイト",
+        "url": "https://www.city.matsuyama.ehime.jp/shisetsu/kanko/sakamuseum/shishetsu.html"
+      },
+      {
+        "digest": "e3724da541a08c82f7a036e0bdeccec3f74fdb816963bf6ff56b6f39fc4999e0",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%9D%82%E3%81%AE%E4%B8%8A%E3%81%AE%E9%9B%B2%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "坂の上の雲ミュージアム - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E3%81%AE%E4%B8%8A%E3%81%AE%E9%9B%B2%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:nihonisan-1012": {
     "area": "神奈川県",
@@ -126,6 +187,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5354/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5354/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-589": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-589",
+    "lastChecked": "2026-12-09T14:44:37+00:00",
+    "name": "王宮神社",
+    "nextCheck": "2026-12-09T15:44:37+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1452/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1452/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-667": {
+    "area": "山形県",
+    "attempts": 1,
+    "id": "facility:nihonisan-667",
+    "lastChecked": "2026-12-09T14:44:41+00:00",
+    "name": "羽黒山　斎館",
+    "nextCheck": "2026-12-09T15:44:41+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1530/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1530/"
       }
     ],
     "status": "retry"

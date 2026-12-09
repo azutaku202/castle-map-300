@@ -1,4 +1,21 @@
 {
+  "castle:dir-JMH-182010-0054": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-182010-0054",
+    "lastChecked": "2026-12-09T14:46:01+00:00",
+    "name": "槇山城跡",
+    "nextCheck": "2026-12-11T14:46:01+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.fukui.lg.jp/kankou/bunka/bunkazai/sisitei.html",
+        "status": "directory_only",
+        "url": "https://www.city.fukui.lg.jp/kankou/bunka/bunkazai/sisitei.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-242144-0012": {
     "area": "三重県",
     "attempts": 1,
@@ -32,6 +49,25 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-332097-0060": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-332097-0060",
+    "lastChecked": "2026-12-09T14:45:27+00:00",
+    "name": "寺山城跡",
+    "nextCheck": "2026-12-09T15:45:27+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.takahashi.lg.jp/bunkazai/map/0062.html"
+        ],
+        "requestedUrl": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/bunkazai-itiran.html",
+        "status": "directory_only",
+        "url": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/bunkazai-itiran.html"
+      }
+    ],
+    "status": "source_found"
   },
   "castle:dir-JMH-342050-0069": {
     "area": "広島県",
@@ -174,6 +210,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2134/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2134/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-623": {
+    "area": "宮城県",
+    "attempts": 1,
+    "id": "facility:nihonisan-623",
+    "lastChecked": "2026-12-09T14:44:40+00:00",
+    "name": "伊達政宗和歌詠草「入そめて」",
+    "nextCheck": "2026-12-09T15:44:40+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1486/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1486/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-677": {
+    "area": "山形県",
+    "attempts": 1,
+    "id": "facility:nihonisan-677",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "月山神社出羽神社湯殿山神社摂社月山出羽湯殿山三神社社殿（旧日月寺本堂）",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1540/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1540/"
       }
     ],
     "status": "retry"

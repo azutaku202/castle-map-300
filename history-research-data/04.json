@@ -16,6 +16,46 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:59": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "castle:59",
+    "lastChecked": "2026-12-09T14:45:16+00:00",
+    "name": "姫路城",
+    "nextCheck": "2026-12-11T14:45:16+00:00",
+    "observations": [
+      {
+        "digest": "a909e95f88b643b93546d22d3fb371f0ce81d64d06dd59ac58ea13db5cc24022",
+        "kind": "official",
+        "requestedUrl": "https://www.city.himeji.lg.jp/castle/0000007734.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "世界文化遺産・姫路城 | 姫路城公式サイト",
+        "url": "https://www.city.himeji.lg.jp/castle/0000007734.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "castle:dir-JMH-024554-0018": {
+    "area": "青森県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-024554-0018",
+    "lastChecked": "2026-12-09T14:45:53+00:00",
+    "name": "大向館跡（鎧神館・衣甲館・中山構館）",
+    "nextCheck": "2026-12-11T14:45:53+00:00",
+    "observations": [
+      {
+        "digest": "85d0be97fed8ccac8ce4173978e560db86a2317f3af3e2ad4bf8c78aaa3ffccc",
+        "kind": "official",
+        "requestedUrl": "https://www.town.aomori-nanbu.lg.jp/page/1655.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "町指定文化財（3）史跡・天然記念物 - 青森県南部町ホームページ",
+        "url": "https://www.town.aomori-nanbu.lg.jp/page/1655.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-JMH-035220-0025": {
     "area": "岩手県",
     "attempts": 1,
@@ -50,6 +90,23 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-151009-0024": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-151009-0024",
+    "lastChecked": "2026-12-09T14:45:44+00:00",
+    "name": "巻館跡",
+    "nextCheck": "2026-12-11T14:45:44+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.niigata.lg.jp/kanko/bunka/rekishi/bunkazai/ichiran/bunka/kinenbutsu.html",
+        "status": "directory_only",
+        "url": "https://www.city.niigata.lg.jp/kanko/bunka/rekishi/bunkazai/ichiran/bunka/kinenbutsu.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-232211-0060": {
     "area": "愛知県",
     "attempts": 1,
@@ -69,6 +126,22 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%9F%B3%E7%94%B0%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004000": {
+    "area": "秋田県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004000",
+    "lastChecked": "2026-12-09T14:45:41+00:00",
+    "name": "藤倉水源地水道施設 放水路",
+    "nextCheck": "2026-12-11T14:45:41+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004000",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004000"
       }
     ],
     "status": "no_usable_description"

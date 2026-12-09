@@ -289,6 +289,89 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hist-20261209-tokyo-kyu-shiba-rikyu": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:hist-20261209-tokyo-kyu-shiba-rikyu",
+    "lastChecked": "2026-12-09T14:44:33+00:00",
+    "name": "旧芝離宮恩賜庭園",
+    "nextCheck": "2026-12-11T14:44:33+00:00",
+    "observations": [
+      {
+        "digest": "3e2487195fe7897b7d50e50e57ade1ca64ae154cb9c666a952d15a586a4e0cb9",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E6%97%A7%E8%8A%9D%E9%9B%A2%E5%AE%AE%E6%81%A9%E8%B3%9C%E5%BA%AD%E5%9C%92",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧芝離宮恩賜庭園 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E8%8A%9D%E9%9B%A2%E5%AE%AE%E6%81%A9%E8%B3%9C%E5%BA%AD%E5%9C%92"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m55": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:m55",
+    "lastChecked": "2026-12-09T14:45:48+00:00",
+    "name": "小峰城歴史館",
+    "nextCheck": "2026-12-11T14:45:48+00:00",
+    "observations": [
+      {
+        "digest": "21816004b319dcdf2c71176e5fe856922152bff829967734462c287f30b489dd",
+        "kind": "official",
+        "requestedUrl": "https://www.city.shirakawa.fukushima.jp/page/page000397.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "小峰城歴史館のご利用案内 | 白河市公式ホームページ",
+        "url": "https://www.city.shirakawa.fukushima.jp/page/page000397.html"
+      },
+      {
+        "digest": "1ebf3e4f86de2ec39c449168e32f53ca42852b7ef7c8060c2b18038b7926e3c2",
+        "kind": "official",
+        "requestedUrl": "https://www.city.shirakawa.fukushima.jp/page/page004240.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "小峰城歴史館の開館日・休館日 | 白河市公式ホームページ",
+        "url": "https://www.city.shirakawa.fukushima.jp/page/page004240.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:municipal-JMH-112119-0052": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-112119-0052",
+    "lastChecked": "2026-12-09T14:46:04+00:00",
+    "name": "平重衡の首塚",
+    "nextCheck": "2026-12-11T14:46:04+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.honjo.lg.jp/soshiki/kyoikuiinkai/bunkazai/tantoujouhou/bunkazai/1380503567132.html",
+        "status": "directory_only",
+        "url": "https://www.city.honjo.lg.jp/soshiki/kyoikuiinkai/bunkazai/tantoujouhou/bunkazai/1380503567132.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:municipal-JMH-252018-0037": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-252018-0037",
+    "lastChecked": "2026-12-09T14:45:43+00:00",
+    "name": "西羅一号古墳",
+    "nextCheck": "2026-12-09T15:45:43+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx",
+        "status": "unavailable",
+        "url": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:nihonisan-1094": {
     "area": "新潟県",
     "attempts": 1,
@@ -353,6 +436,57 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5366/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5366/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-588": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-588",
+    "lastChecked": "2026-12-09T14:44:36+00:00",
+    "name": "山上八幡神社",
+    "nextCheck": "2026-12-09T15:44:36+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1451/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1451/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-695": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-695",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "不動院龍宝寺不動堂",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1558/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1558/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-904": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:nihonisan-904",
+    "lastChecked": "2026-12-09T14:44:43+00:00",
+    "name": "旧佐倉順天堂",
+    "nextCheck": "2026-12-09T15:44:43+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1767/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1767/"
       }
     ],
     "status": "retry"

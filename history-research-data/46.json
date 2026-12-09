@@ -1,4 +1,24 @@
 {
+  "castle:158": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "castle:158",
+    "lastChecked": "2026-12-09T14:45:34+00:00",
+    "name": "福知山城",
+    "nextCheck": "2026-12-11T14:45:34+00:00",
+    "observations": [
+      {
+        "digest": "c02ef1901fb730f7586f8e70fa0be5bc113a5f216861d8a6ee840409c129599d",
+        "kind": "official",
+        "requestedUrl": "https://www.city.fukuchiyama.lg.jp/soshiki/25/1080.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "明智光秀が築いた城下町について - 福知山市オフィシャルホームページ",
+        "url": "https://www.city.fukuchiyama.lg.jp/soshiki/25/1080.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:296": {
     "area": "ルクセンブルク",
     "attempts": 1,
@@ -59,6 +79,40 @@
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:m84-tokyo-kunitachi": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:m84-tokyo-kunitachi",
+    "lastChecked": "2026-12-09T14:44:59+00:00",
+    "name": "くにたち郷土文化館",
+    "nextCheck": "2026-12-11T14:44:59+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:municipal-JMH-252018-0011": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-252018-0011",
+    "lastChecked": "2026-12-09T14:45:25+00:00",
+    "name": "竜ケ岡俳人墓地",
+    "nextCheck": "2026-12-09T15:45:25+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx",
+        "status": "unavailable",
+        "url": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx"
+      }
+    ],
+    "status": "retry"
   },
   "facility:nihonisan-1233": {
     "area": "兵庫県",

@@ -79,6 +79,22 @@
     ],
     "status": "licensed_candidate"
   },
+  "castle:dir-JMH-212199-0162": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-212199-0162",
+    "lastChecked": "2026-12-09T14:45:38+00:00",
+    "name": "太鼓部屋砦跡",
+    "nextCheck": "2026-12-11T14:45:38+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv",
+        "status": "non_html_manual",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-464929-0009": {
     "area": "鹿児島県",
     "attempts": 1,
@@ -125,6 +141,75 @@
     "nextCheck": "2026-12-11T14:43:03+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:hk-20261209-abashiri-northern": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-20261209-abashiri-northern",
+    "lastChecked": "2026-12-09T14:44:37+00:00",
+    "name": "北海道立北方民族博物館",
+    "nextCheck": "2026-12-11T14:44:37+00:00",
+    "observations": [
+      {
+        "digest": "a64348ca12bb0b5c692469f063754380d1c57224667d25c560059079674be980",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E7%AB%8B%E5%8C%97%E6%96%B9%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "北海道立北方民族博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E7%AB%8B%E5%8C%97%E6%96%B9%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m58": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:m58",
+    "lastChecked": "2026-12-09T14:44:36+00:00",
+    "name": "川越市立博物館",
+    "nextCheck": "2026-12-09T15:44:36+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.kawagoe.saitama.jp/shisei/info/1007964/1008066/1008073.html",
+          "https://www.city.kawagoe.saitama.jp/cgi-crm/CRM030/CRM030_001/G290270010/1013703"
+        ],
+        "requestedUrl": "https://www.city.kawagoe.saitama.jp/museum/1013701/1013703.html",
+        "status": "directory_only",
+        "url": "https://www.city.kawagoe.saitama.jp/museum/1013701/1013703.html"
+      },
+      {
+        "digest": "e08b2b454a2426ff77c964640d81af6d4afc662d15387d03aa9059abdcb43655",
+        "kind": "official",
+        "requestedUrl": "https://www.city.kawagoe.saitama.jp/shisei/shisetsu/kanko/1013319/1013320.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "川越市立博物館｜川越市",
+        "url": "https://www.city.kawagoe.saitama.jp/shisei/shisetsu/kanko/1013319/1013320.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m81-miyazaki": {
+    "area": "宮崎県",
+    "attempts": 1,
+    "id": "facility:m81-miyazaki",
+    "lastChecked": "2026-12-09T14:45:08+00:00",
+    "name": "宮崎県総合博物館",
+    "nextCheck": "2026-12-11T14:45:08+00:00",
+    "observations": [
+      {
+        "digest": "2091a6823c203ed0bc48df5c67a5e7053ffbd0fa8a04a6752b9b0fe081beecb3",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%9C%8C%E7%B7%8F%E5%90%88%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "宮崎県総合博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%9C%8C%E7%B7%8F%E5%90%88%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:nihonisan-1063": {
     "area": "新潟県",

@@ -130,6 +130,49 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m83-teshima": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:m83-teshima",
+    "lastChecked": "2026-12-09T14:45:21+00:00",
+    "name": "大川筋武家屋敷資料館（旧手嶋家住宅）",
+    "nextCheck": "2026-12-11T14:45:21+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.kochi.kochi.jp/site/kanko/bukeyashiki.html",
+        "status": "directory_only",
+        "url": "https://www.city.kochi.kochi.jp/site/kanko/bukeyashiki.html"
+      },
+      {
+        "digest": "ebffee4be95c58a7fb890f7615e574d82170e11016d3248dbc48088e4d438979",
+        "kind": "official",
+        "requestedUrl": "https://www.city.kochi.kochi.jp/map/63349.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "大川筋武家屋敷資料館（旧手嶋家住宅） - 高知市ホームページ",
+        "url": "https://www.city.kochi.kochi.jp/map/63349.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m84-nagasaki-ikitsuki": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:m84-nagasaki-ikitsuki",
+    "lastChecked": "2026-12-09T14:44:38+00:00",
+    "name": "平戸市生月町博物館・島の館",
+    "nextCheck": "2026-12-11T14:44:38+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:nihonisan-1025": {
     "area": "神奈川県",
     "attempts": 1,
@@ -228,6 +271,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5453/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5453/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-998": {
+    "area": "神奈川県",
+    "attempts": 1,
+    "id": "facility:nihonisan-998",
+    "lastChecked": "2026-12-09T14:44:43+00:00",
+    "name": "寿福寺",
+    "nextCheck": "2026-12-09T15:44:43+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1861/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1861/"
       }
     ],
     "status": "retry"

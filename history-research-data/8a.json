@@ -128,6 +128,55 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m81-maebashi-library": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "facility:m81-maebashi-library",
+    "lastChecked": "2026-12-09T14:44:45+00:00",
+    "name": "前橋市立図書館 本館",
+    "nextCheck": "2026-12-11T14:44:45+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.maebashi.gunma.jp/library/0/sisetsu/17980.html",
+        "status": "directory_only",
+        "url": "https://www.city.maebashi.gunma.jp/library/0/sisetsu/17980.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/bunkazaihogo/gyomu/3/1/5096.html",
+        "status": "directory_only",
+        "url": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/bunkazaihogo/gyomu/3/1/5096.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:m91-toishi": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:m91-toishi",
+    "lastChecked": "2026-12-09T14:44:38+00:00",
+    "name": "真田氏歴史館",
+    "nextCheck": "2026-12-11T14:44:38+00:00",
+    "observations": [
+      {
+        "digest": "e688c34b53ba924089ea43d7db1799af37401518043537cb82674e6cd291d3e9",
+        "kind": "official",
+        "requestedUrl": "https://www.city.ueda.nagano.jp/soshiki/ssangyo/2758.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "真田氏歴史館 - 上田市ホームページ（真田産業観光課）",
+        "url": "https://www.city.ueda.nagano.jp/soshiki/ssangyo/2758.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.ueda.nagano.jp/contents/sanadakaidou/ueda-city.html",
+        "status": "directory_only",
+        "url": "https://www.city.ueda.nagano.jp/contents/sanadakaidou/ueda-city.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:nihonisan-2737": {
     "area": "栃木県",
     "attempts": 1,
@@ -212,5 +261,32 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:nihonisan-685": {
+    "area": "山形県",
+    "attempts": 1,
+    "id": "facility:nihonisan-685",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "手向の宿坊街",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1548/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1548/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:reg-20261209-hyogotsu": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-hyogotsu",
+    "lastChecked": "2026-12-09T14:45:23+00:00",
+    "name": "兵庫県立兵庫津ミュージアム",
+    "nextCheck": "2026-12-11T14:45:23+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
   }
 }

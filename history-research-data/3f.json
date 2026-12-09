@@ -67,6 +67,16 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:m84-fuk-kasuga": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fuk-kasuga",
+    "lastChecked": "2026-12-09T14:45:18+00:00",
+    "name": "春日市奴国の丘歴史資料館",
+    "nextCheck": "2026-12-11T14:45:18+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:nihonisan-111": {
     "area": "福井県",
     "attempts": 1,
@@ -131,6 +141,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5219/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5219/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-801": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-801",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "南泉寺鐘楼門",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1664/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1664/"
       }
     ],
     "status": "retry"

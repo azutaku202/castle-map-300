@@ -184,5 +184,22 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:nihonisan-576": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-576",
+    "lastChecked": "2026-12-09T14:44:34+00:00",
+    "name": "老神神社",
+    "nextCheck": "2026-12-09T15:44:34+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1439/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1439/"
+      }
+    ],
+    "status": "retry"
   }
 }

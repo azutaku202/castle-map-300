@@ -50,6 +50,22 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-282090-0231": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-282090-0231",
+    "lastChecked": "2026-12-09T14:45:50+00:00",
+    "name": "三開山城址",
+    "nextCheck": "2026-12-11T14:45:50+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/001/409/20231026shitei.xlsx",
+        "status": "non_html_manual",
+        "url": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/001/409/20231026shitei.xlsx"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-bunka-401-1380": {
     "area": "静岡県",
     "attempts": 1,
@@ -98,6 +114,35 @@
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:m83-nagaya": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:m83-nagaya",
+    "lastChecked": "2026-12-09T14:45:05+00:00",
+    "name": "旧山内家下屋敷長屋展示館",
+    "nextCheck": "2026-12-11T14:45:05+00:00",
+    "observations": [
+      {
+        "digest": "19c290c75d8dd5519e1cc729574a62f25317885947989b51061e5cef40e036e8",
+        "kind": "official",
+        "requestedUrl": "https://www.city.kochi.kochi.jp/site/kanko/nagaya.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧山内家下屋敷長屋展示館 - 観光情報サイト - 高知市ホームページ（観光魅力創造課）",
+        "url": "https://www.city.kochi.kochi.jp/site/kanko/nagaya.html"
+      },
+      {
+        "digest": "0f0c701903eb3eca4deb5ca902b844829e8d49afdaf54494738b1cccd48d0194",
+        "kind": "official",
+        "requestedUrl": "https://www.city.kochi.kochi.jp/soshiki/90/kochicitybunkazaisisetukenngaku.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "文化財施設の見学について - 高知市ホームページ（民権・文化財課）",
+        "url": "https://www.city.kochi.kochi.jp/soshiki/90/kochicitybunkazaisisetukenngaku.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:nihonisan-1070": {
     "area": "新潟県",
@@ -248,6 +293,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5241/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5241/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-705": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-705",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "円満寺観音堂",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1568/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1568/"
       }
     ],
     "status": "retry"

@@ -186,6 +186,49 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hk-directory-20261209-071": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-071",
+    "lastChecked": "2026-12-09T14:44:36+00:00",
+    "name": "天塩川歴史資料館",
+    "nextCheck": "2026-12-09T15:44:36+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:m25": {
+    "area": "神奈川県",
+    "attempts": 1,
+    "id": "facility:m25",
+    "lastChecked": "2026-12-09T14:44:48+00:00",
+    "name": "常盤木門SAMURAI館",
+    "nextCheck": "2026-12-11T14:44:48+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:municipal-JMH-043230-0009": {
+    "area": "宮城県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-043230-0009",
+    "lastChecked": "2026-12-09T14:45:22+00:00",
+    "name": "松崎貝塚",
+    "nextCheck": "2026-12-11T14:45:22+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:nihonisan-1326": {
     "area": "和歌山県",
     "attempts": 1,

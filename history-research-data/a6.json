@@ -209,6 +209,22 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00003959": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00003959",
+    "lastChecked": "2026-12-09T14:45:16+00:00",
+    "name": "八ツ沢発電所施設 第六・七・八・九・一〇号及び一一号隧道",
+    "nextCheck": "2026-12-11T14:45:16+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003959",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003959"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:guide-168-6194": {
     "area": "鳥取県",
     "attempts": 1,
@@ -238,6 +254,26 @@
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:hk-20261209-obihiro": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-20261209-obihiro",
+    "lastChecked": "2026-12-09T14:44:45+00:00",
+    "name": "帯広百年記念館",
+    "nextCheck": "2026-12-11T14:44:45+00:00",
+    "observations": [
+      {
+        "digest": "a4294f929af8caa5f9648dafdc0051cbf42bcf97257bba87789f4b90579bd7e5",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%B8%AF%E5%BA%83%E7%99%BE%E5%B9%B4%E8%A8%98%E5%BF%B5%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "帯広百年記念館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B8%AF%E5%BA%83%E7%99%BE%E5%B9%B4%E8%A8%98%E5%BF%B5%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:municipal-JMH-212032-0232": {
     "area": "岐阜県",
@@ -371,6 +407,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5218/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5218/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-592": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-592",
+    "lastChecked": "2026-12-09T14:44:38+00:00",
+    "name": "多良木相良氏関係史跡",
+    "nextCheck": "2026-12-09T15:44:38+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1455/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1455/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-760": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-760",
+    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "name": "圓藏寺・奥之院弁天堂",
+    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1623/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1623/"
       }
     ],
     "status": "retry"

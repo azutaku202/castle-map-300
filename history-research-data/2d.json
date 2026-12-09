@@ -67,6 +67,25 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-152251-0023": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-152251-0023",
+    "lastChecked": "2026-12-09T14:44:56+00:00",
+    "name": "中子沢要害山城跡",
+    "nextCheck": "2026-12-09T15:44:56+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.uonuma.lg.jp/site/bunkazai/1038128.html"
+        ],
+        "requestedUrl": "https://www.city.uonuma.lg.jp/site/bunkazai/2579.html",
+        "status": "directory_only",
+        "url": "https://www.city.uonuma.lg.jp/site/bunkazai/2579.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-JMH-221309-0194": {
     "area": "静岡県",
     "attempts": 1,
@@ -103,29 +122,20 @@
   },
   "castle:dir-JMH-462080-0044": {
     "area": "鹿児島県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "castle:dir-JMH-462080-0044",
+    "lastChecked": "2026-12-09T14:46:07+00:00",
     "name": "木牟礼城跡（きのむれじょうあと）",
+    "nextCheck": "2026-12-11T14:46:07+00:00",
     "observations": [
       {
-        "credit": "jp-municipal-heritage (kazuki-netizen), CC BY 4.0; original municipal source linked",
-        "dataset": "https://github.com/kazuki-netizen/jp-municipal-heritage/tree/2303e533b4bf96d6e26d0fed7d68849e12c4be7d",
-        "dateEvidence": [
-          "指定番号22号；文治2年（1186年）島津忠久が薩摩・大隅・日向三国の地頭職に任ぜられた際、家臣の本田貞親に命じて、山門院の木牟礼に築城させ島津三州支配の基礎を作った。"
-        ],
-        "digest": "649c6caaa5355be2a7a3200132146300b844b166d3c4732dee277ee2eb7fe110",
-        "historyEvidence": [
-          "指定番号22号；文治2年（1186年）島津忠久が薩摩・大隅・日向三国の地頭職に任ぜられた際、家臣の本田貞親に命じて、山門院の木牟礼に築城させ島津三州支配の基礎を作った。"
-        ],
-        "kind": "municipal_open",
-        "observationEvidence": [],
-        "policy": "https://creativecommons.org/licenses/by/4.0/",
-        "schoolConnections": [],
-        "status": "licensed_candidate",
+        "discovered": [],
+        "requestedUrl": "https://www.city.kagoshima-izumi.lg.jp/page/page_40030.html",
+        "status": "directory_only",
         "url": "https://www.city.kagoshima-izumi.lg.jp/page/page_40030.html"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "no_usable_description"
   },
   "facility:bunka-102-00003907": {
     "area": "青森県",
@@ -158,6 +168,40 @@
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:hk-20261209-nibutani": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-20261209-nibutani",
+    "lastChecked": "2026-12-09T14:45:51+00:00",
+    "name": "平取町立二風谷アイヌ文化博物館",
+    "nextCheck": "2026-12-09T15:45:51+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:municipal-JMH-252018-0008": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-252018-0008",
+    "lastChecked": "2026-12-09T14:45:08+00:00",
+    "name": "石山貝塚",
+    "nextCheck": "2026-12-09T15:45:08+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx",
+        "status": "unavailable",
+        "url": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx"
+      }
+    ],
+    "status": "retry"
   },
   "facility:nihonisan-2041": {
     "area": "山形県",
