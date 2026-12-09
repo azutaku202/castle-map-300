@@ -242,6 +242,537 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
 
  // Story text is independent from directory metadata. Never invent missing events.
  const storyEntries=new Map([["2","星形の城で、江戸時代が終わる。","外国船が来るようになった幕末、幕府は箱館（今の函館）を守るため、西洋式の要塞を造りました。政権が明治政府へ移ると、榎本武揚ら旧幕府側の人々が五稜郭を拠点にしました。1869年の降伏で、戊辰戦争は終わります。","星形の外周を見て、従来の日本の城との違いを探してみよう。","https://www.city.hakodate.hokkaido.jp/docs/2014011700789/"],["15","お寺の周りに、なぜお城のような堀がある？","ここは鎌倉時代の有力武士、足利氏の館の跡です。足利義兼が屋敷に仏堂を設けたと伝わり、やがて一族の寺になりました。武士の生活の場が寺へと変わり、館を囲む堀と土塁がその歴史を伝えています。","堀の形と土塁を見て、昔の武士の屋敷を想像してみよう。","https://www.city.ashikaga.tochigi.jp/industory/000061/000334/p002763.html"],["17","山頂まで登ると、石で造った戦国の城が現れる。","金山城は1469年に岩松氏によって築かれたと考えられます。横瀬・由良氏、北条氏へと支配が移り、1590年に役目を終えました。山の尾根を利用した防御施設と、発掘で確認された石垣や石敷きは、関東の山城がどれほど工夫されていたかを教えてくれます。","日の池・月の池や石敷き、復元整備と出土遺構の違いに注目。","https://www.city.ota.gunma.jp/page/4378.html"],["51","信長は、なぜ山の上に新しい城を造ったのか。","1576年、織田信長は近江に安土城を築き始めました。戦国の城が、戦うための拠点だけでなく、政権の中心を示す場所へ変わっていく時期の重要な城です。建物は失われていますが、発掘調査がその構造を明らかにしてきました。","大手道の石段や天主跡を見て、石垣の規模を感じてみよう。","https://azuchi-museum.or.jp/information/around/"],["65","山の城から、水辺の城下町へ。","この城は尼子氏の本拠地でした。1566年に尼子氏が滅びると毛利・吉川氏が支配し、関ヶ原の戦い後には堀尾氏が入ります。1611年に松江城へ政治の中心が移ったことで、長く使われてきた山城はその役目を終えました。","曲輪（城内の区画）の連なりと山の高さを、松江城の立地と比べてみよう。","https://www.kankou-shimane.com/destination/20377"],["79","海の水が流れる、お城の堀。","関ヶ原の戦いの後、藤堂高虎は1602年から今治城を築き始めました。海に面した城には海水を引き込む堀や船の出入りに関わる施設があり、海を利用した城づくりが見られます。その後は久松松平氏が治め、明治に建物が取り除かれても石垣と堀が残りました。","堀と海の位置関係に注目。現在の天守は1980年の模擬天守です。","https://www.city.imabari.ehime.jp/museum/imabarijo/about/"],["96","一つの家が、約280年にわたって治めた城下町。","1588年、伊東祐兵が飫肥を領有しました。伊東氏の支配は江戸時代を経て明治初期まで続きます。城だけでなく、城下の武家屋敷にも長い藩政の歴史が残されています。","石垣や城下町を歩き、資料館の武具と当時の暮らしを結び付けてみよう。","https://www.kankou-nichinan.jp/tourisms/300/"],["113","天守がなくても、町の中に城は残っている。","室町時代後期に築かれたと伝わる土浦城は、江戸時代には藩の政治を行う拠点になりました。現在の亀城公園には門や堀が残り、二の丸跡の博物館では土浦藩を治めた土屋氏の歴史を知ることができます。","櫓門（上に見張りの部屋を設けた門）と堀から、城の範囲を読み取ってみよう。","https://www.tsuchiura-kankou.jp/rekishi/rekishi_page/"],["118","水攻めを受けた城は、なぜ開城した？","忍城は成田氏の城でした。1590年、豊臣秀吉が北条氏を攻めた際、石田三成らが周囲の水を利用して城を攻略しようとしました。忍城は抵抗を続けますが、本拠の小田原城が降伏したことを受けて開城します。","低地に築かれた城と周辺の水の関係を見てみよう。","https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/1/2261.html"],["195","高い石垣の先に、城の中心があった。","1603年、高橋元種は延岡に城を築きました。丘陵の上に本丸などの区画が造られ、下から上へ進むほど城の中心に近づく構造でした。現在も大きな石垣が残り、藩主の住まいがあった場所には博物館があります。","石垣と段差を見て、昔の城の区画をたどってみよう。","https://www.city.nobeoka.miyazaki.jp/site/miryoku/1288.html"],["bunka-401-1260","一つの合戦が、次の時代の政治を変えた。","豊臣秀吉の死後、豊臣政権の有力者たちは対立を深めました。1600年に徳川家康側と石田三成らの側が関ヶ原で戦い、家康側が勝利します。その後、家康は1603年に将軍となり江戸幕府を開きました。","田園と周囲の山を見ながら、古戦場が広い地域に点在することを知ろう。","https://www.pref.gifu.lg.jp/page/366371.html"],["bunka-401-1432","有力大名・今川義元が敗れた戦い。","1560年、駿河・遠江・三河に勢力を持つ今川氏と尾張の織田氏が衝突しました。織田信長が率いる側が勝ち、義元は戦死します。今川氏の勢力が弱まり、東海地方の政治が大きく変わるきっかけとなりました。","ここは国指定の伝説地。合戦の位置や経緯には諸説があることも覚えておこう。","https://welcome-toyoake.jp/spot/okehazama/post_25.html"],["bunka-401-1439","戦いには勝った。でも政治の勝者は別だった。","信長の死後、後継をめぐって羽柴秀吉と織田信雄・徳川家康の関係が悪化しました。1584年、長久手では家康側が勝利します。しかし戦い全体では秀吉と信雄が和解し、秀吉が政治の主導権を固めていきました。","戦場での勝敗と、戦争全体の結果が違うところが重要。","https://www.city.nagakute.lg.jp/soshiki/kurashibunkabu/bunkazaisupo-tuka/4/nagakutenorekisibunnka/3915.html"],["municipal-JMH-232386-0001","信長の後の時代をめぐる、秀吉と家康の対決。","1584年、羽柴秀吉と織田信雄・徳川家康の勢力が衝突しました。長久手の戦闘では家康側が勝ちましたが、後に秀吉と信雄は和解します。史跡が複数残るのは、一つの戦いが広い地域に及んだからです。","どの遺跡がどの出来事を伝えているか、案内板で確認してみよう。","https://www.city.nagakute.lg.jp/kanko_bunka_sports/5/6/9039.html"],["battle-wiki-%E5%B7%9D%E4%B8%AD%E5%B3%B6%E5%8F%A4%E6%88%A6%E5%A0%B4","なぜ信玄と謙信は同じ地域で何度も戦った？","1553年から1564年まで、武田信玄と上杉謙信は北信濃の支配をめぐって何度も対立しました。特に1561年の戦いが知られています。両者の一騎打ちは有名ですが、後世の伝承と当時の記録は分けて考える必要があります。","二つの川と平野の地形を見て、この地域が両勢力にとって重要だった理由を考えよう。","https://www.city.nagano.nagano.jp/museum/josetsu/jyousetsu2f.html"],["battle-wiki-%E5%B7%9D%E4%B8%AD%E5%B3%B6%E5%8F%A4%E6%88%A6%E5%A0%B4%E5%8F%B2%E8%B7%A1%E5%85%AC%E5%9C%92","武田信玄と上杉謙信の対立を、地形から見る。","16世紀、武田氏と上杉氏は長野盆地周辺をめぐって繰り返し争いました。1561年の戦いに関係する場所として八幡原は知られています。一騎打ちなどの有名な話は、史料と伝承を区別して学びましょう。","隣接する博物館で当時の文書と後世の軍記の違いを確認しよう。","https://www.city.nagano.nagano.jp/n150800/contents/p002956.html"],["dir-JMH-132012-0061","高尾駅の近くにも、戦国の戦いの跡がある。","1569年、武田信玄は北条氏を攻めるため武蔵方面へ進出しました。八王子の廿里付近では武田方の小山田信茂と北条方が戦ったと伝わっています。その後、滝山城は武田勢の攻撃を受けても守り抜きました。","今の町並みの中に残る文化財の解説から、城とのつながりを探ろう。","https://www.city.hachioji.tokyo.jp/kankobunka/003/003/001/003/p005294.html"],["dir-JMH-144011-0003","小田原を落とせなかった信玄と、帰路の戦い。","1569年、武田信玄は北条氏の本拠・小田原城を攻めましたが、攻略には至りませんでした。帰国する武田勢と北条勢が三増付近で衝突し、武田勢は帰国しました。戦闘の詳しい人数や経過には後世の軍記による記述も含まれます。","戦いを記念する碑と、周囲の山地の広がりを見比べてみよう。","https://www.town.aikawa.kanagawa.jp/sports_bunka/bunka/bunkazaihogo/bunkazai/6763.html"],["dir-JMH-192121-0039","山道をめぐって起きた、甲斐と相模の争い。","1530年、相模の北条氏綱の勢力が甲斐へ進出し、甲斐の小山田氏がこれを迎え撃ちました。上野原の矢坪坂は、甲斐と関東を結ぶ地形が戦国の政治に関わっていたことを伝えています。","山と谷が道を狭めている様子に注目しよう。","https://www.city.uenohara.yamanashi.jp/site/kyoiku/1586.html"],["dir-JMH-234427-0010","桶狭間の前にも、信長は今川勢と戦っていた。","1554年、尾張の水野氏を支援する織田信長は、今川方の村木砦を攻めました。織田・水野側が勝ち、この地域での協力関係が強まります。戦いの経過は『信長公記』にも記されています。","砦跡と地域の解説を見て、有名な桶狭間以前の勢力関係を知ろう。","https://higashiura-kanko.com/history/murakitoride/"],["municipal-JMH-232025-0215","一つの地名に、いくつもの戦いの記憶。","小豆坂は、16世紀に今川氏と織田氏が争った場所として知られています。1564年には徳川家康側と三河一向一揆の勢力との戦いにも関係しました。江戸時代以降、これらの合戦が地域の地名や伝承として受け継がれてきました。","地名と史跡の由来を見比べてみよう。","https://www.city.okazaki.lg.jp/bunka/torikumi_bunka/1004568/1004592/1004726/1004757.html"],["municipal-JMH-112011-0008","有名な夜戦の話、どこまで史料で分かる？","戦国時代の河越では、北条氏と上杉氏が城をめぐって争いました。河越夜戦の詳しい話は後世の記録にもとづく部分があり、人数などは確かではありません。東明寺付近は古くから戦いと結び付けられてきました。","碑や案内板を見て、確かな記録と語り継がれた話の違いを考えよう。","https://www.city.kawagoe.saitama.jp/1014520/c0000/1014698/c2002.html"],["m83-kodokan","武士も学校で学んでいた。","1841年、水戸藩は弘道館という藩校を開きました。藩校とは、藩が武士などの教育を行う学校です。学問と武芸を重んじた幕末の教育を知る場所で、後に徳川慶喜の謹慎にも関係しました。","正門や正庁、至善堂の役割を見て、昔の学校と今の学校を比べよう。","https://kodokan-ibaraki.jp/"],["m81-manjiro-house","海辺の小さな家から、世界へ。","土佐清水で少年時代を過ごしたジョン万次郎は、海を渡って外国で暮らし、やがて日本に戻りました。この場所の建物は2010年に写真をもとに復元され、当時の漁村の暮らしを紹介しています。","復元された住まいから、旅立つ前の生活を想像してみよう。","https://www.shimizu-kankou.com/spot/manjiroseika/"],["m82-sakura-juntendo","外国の医学を学び、日本の医療を変えていく。","江戸時代の佐倉では、オランダ語の医学書を通じて西洋医学を学ぶ塾が開かれました。佐倉順天堂は藩の医学と教育の歴史を伝える場所です。今のように翻訳された教材が多くなかった時代の学びが見えてきます。","医学書と医療器具の展示から、当時の医療と現代の違いを探ろう。","https://www.city.sakura.lg.jp/soshiki/bunkaka/bunkazai/sisetsu/juntendou/5797.html"],["m83-garyu","昔の殿様の場所でも、建物の年代は別かもしれない。","この場所は大洲藩主の遊賞地だったと伝えられます。しかし現存する建物は明治時代に河内寅次郎が造ったものです。土地にまつわる歴史と、今目にする建築の年代が異なる好例です。","建築の細部や庭園を見て、明治時代の美意識を感じてみよう。","https://www.city.ozu.ehime.jp/site/kanko/24677.html"],["g65-03","戦いの時代にも、学問を学ぶ場所があった。","足利学校は歴史的な教育施設です。足利の学問史を知る上で重要な場所で、今の建物には復元された部分があります。寺や城と並んで、学問の歴史も地域を形作ってきました。","復元建築や解説を見て、どんな場所で昔の人が学んでいたかを知ろう。","https://www.city.ashikaga.tochigi.jp/education/000031/"],["m83-bunbu","勉強と武芸、両方を学ぶ学校。","松代藩文武学校は、藩の人材を育てる教育の場でした。武士には戦いの技術だけでなく、知識や教養も求められていました。今も学問や武芸のための空間を見学できます。","教室と稽古場の違いを見比べてみよう。","https://www.sanadahoumotsukan.com/facility_detail.php?n=3"],["m84-dejima","日本と外国を結んだ、小さな窓口。","江戸時代の日本には外国との交流を制限する仕組みがありましたが、海外との関係がなくなったわけではありません。長崎の出島はオランダとの貿易や知識の交流に関わる重要な場所でした。現在は復元建物や資料でその歴史を学べます。","展示を見ながら、外国から入った物や知識を探そう。","https://www.at-nagasaki.jp/spot/63"],["m-hist-egawa","外国船が来た時代、海をどう守るか。","幕末、外国との関係が変わるなか、江川英龍らは行政と海の防備に関わりました。江川邸は代官の仕事と暮らしを伝える住宅で、韮山の歴史を知る手がかりになります。","役所としての機能と住まいとしての構造を比べよう。","https://www.egawatei.com/information/"],["16","山の尾根が、そのまま城の仕掛けになる。","榛名山のふもとに築かれた箕輪城は長野氏の城を経て、井伊直政の時代に大きく整備されました。山の尾根を分ける深い堀などが残り、建物がなくても地形から城の守り方を知ることができます。","大堀切と土橋。堀切は尾根を横切って掘った溝です。","https://www.city.takasaki.gunma.jp/page/6448.html"],["21","江戸の城が、日本の政治の中心になるまで。","1457年に太田道灌が江戸城を築いたとされます。1590年、徳川家康が江戸に入りました。幕府を開いた後も、次の将軍たちの時代まで城の拡張は続き、江戸は全国政治の中心となりました。","堀・石垣・門を見ながら、城の広さを想像してみよう。","https://www.env.go.jp/garden/kokyogaien/1_intro/his_01.html"],["41","将軍を退いた家康は、どこから政治を動かした？","徳川家康は将軍職を譲った後、駿府城を拠点として政治に関わりました。火災や地震で失われた建物もありますが、1989年には巽櫓、1996年には東御門が復元されました。","L字形の巽櫓と門の防御構造。復元建物と当時の遺構を見分けよう。","https://www.sumpu-castlepark.com/gomon/about/"],["77","海の水をお堀に引き込んだ城。","1588年、生駒親正が高松城の築城を始めました。讃岐の海辺に置かれたこの城は、その後も高松藩の拠点となりました。海水を利用した堀には、山城とは異なる地形を生かした工夫があります。","海水の堀、月見櫓、天守台を見比べてみよう。","https://www.city.takamatsu.kagawa.jp/smph/kurashi/kosodate/bunka/bunkazai/shiteibunkazai/kenzo/siro.html"],["dir-JMH-142140-0008","上杉氏同士が争った、戦国の入り口。","1486年に太田道灌が殺害された後、扇谷上杉氏と山内上杉氏の間で争いが起きました。実蒔原はその争いに関わる場所です。伊勢原市の解説によれば、扇谷側の上杉定正が勝利したことは自身の書状にも伝わります。兵力などは後世の軍記と区別する必要があります。","同じ上杉という名でも、別の一族が対立したことを市の解説で確かめよう。","https://www.city.isehara.kanagawa.jp/bunkazai/docs/2013060300254/"],["dir-JMH-162108-0027","戦国時代、寺も地域の政治に関わっていた。","南砺市の資料によると、八乙女山には瑞泉寺の出城があったと伝わります。増山城の神保氏と瑞泉寺は対立し、上杉謙信もこの地域に関わったとされています。ここは寺院が地域の勢力としても存在した時代の記憶を伝える史跡です。","現地の解説や資料で、寺と城の関係を確認しよう。山道の状況にも注意。","https://culture-archives.city.nanto.toyama.jp/culture/bunkazai/bunkazai0181/"],["bunka-401-108","縄文時代の大きな村が、野球場の建設予定地から見つかった。","1992年に本格的な発掘が始まった三内丸山遺跡では、約5900〜4200年前を中心とする住居や墓、巨大な柱穴、生活道具などが多数見つかりました。重要性から1994年に保存が決まります。出土品は人々が長い期間暮らしていたことを教えてくれます。","竪穴建物と巨大な柱の跡。復元建物は当時の姿を考える手がかりで、建物の用途には諸説があります。","https://sannaimaruyama.pref.aomori.jp/about/iseki/"],["bunka-401-1353","約2000年前にも、水田と家が並ぶ村があった。","1943年、工場建設中に登呂遺跡が発見されました。戦後の調査で水田、住居、倉庫、木製の道具などが一緒に見つかります。弥生時代の稲作や暮らしを知る重要な発見となりました。洪水の被害も確認されており、自然との関係も考えられます。","復元された水田・住居と博物館の出土資料を見比べてみよう。","https://www.shizuoka-toromuseum.jp/toro-site/about-torosite/"]].map(([id,hook,text,look,source])=>[id,{hook,text,look,source}]));
+ // Individually researched coordinate-only directory records. This is not the full inventory.
+ for(const [id,record] of [
+ [
+  "dir-tourist-14",
+  {
+   "hook": "仙台藩の家臣と寛文事件",
+   "text": "船岡城址には仙台藩の柴田氏が明治維新まで居住した館の跡が残ります。17世紀の伊達家の内紛である寛文事件の後には、幕府の指示で原田家の建物が撤去されました。現在の公園の山頂・中腹・大手門付近は、それぞれ本丸・二の丸・三の丸の跡とされています。",
+   "look": "山頂から城下を見渡し、各区画の高低差を比べる。",
+   "source": "https://www.skbk.or.jp/cms/spot/view/funaokajyoshi.html",
+   "school": "江戸幕府の大名統制と仙台藩の政治",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-18",
+  {
+   "hook": "岩城は現代の道路休憩施設",
+   "text": "この地点は国道7号沿いの道の駅岩城です。市の施設案内では物産販売・温泉・交流施設を備える現代の施設として紹介されており、歴史上の城跡を指す登録ではありません。",
+   "look": "日本海沿岸の交流施設として利用する。",
+   "source": "https://www.city.yurihonjo.lg.jp/shisetsu/1002012/1002040/1006483.html",
+   "school": "現代の地域交通・観光",
+   "kind": "modern",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-23",
+  {
+   "hook": "江戸幕府の城から戊辰戦争へ",
+   "text": "1622年に棚倉へ移った丹羽長重は幕府の命で城を整備し、1625年に築城を開始しました。常陸から陸奥へ入る街道を押さえる城で、江戸時代には藩主がたびたび交代しました。1868年の戊辰戦争で落城し、藩の中心としての役割を終えます。",
+   "look": "本丸の大きな土塁と水堀、二の丸西側の石垣を確認する。",
+   "source": "https://www.town.tanagura.fukushima.jp/machimarugotohakubutsukan/fushigisekaihenoiriguchiheyokoso/page001140.html",
+   "school": "江戸幕府の大名配置・戊辰戦争",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-26",
+  {
+   "hook": "伊達氏の内紛と石母田氏",
+   "text": "国見町にある石母田城は伊達氏の家臣であった石母田氏の平城です。伊達稙宗と晴宗が争った天文の乱では稙宗方の拠点となり、1544年に晴宗方の攻撃で落城したとされています。1590年の豊臣秀吉の奥州仕置で伊達氏の領地が変わると、石母田氏も移り、城は廃されたとされます。",
+   "look": "残存する土塁・水堀跡と当時の屋敷の配置に注目。私有地には入らない。",
+   "source": "https://kotobank.jp/word/%E7%9F%B3%E6%AF%8D%E7%94%B0%E5%9F%8E-179692",
+   "school": "戦国大名の家督争い・豊臣秀吉の奥州仕置",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-30",
+  {
+   "hook": "小田原北条氏の北関東進出拠点",
+   "text": "坂東市の逆井城は1577年に後北条氏が北関東進出の拠点として築いたとされます。豊臣秀吉が1590年に小田原城を降伏させ、後北条氏を滅ぼすと逆井城も廃城になりました。発掘調査などをもとに戦国期の建築が再現され、土塁と堀の一部は当時の遺構です。",
+   "look": "当時から残る外堀・土塁と、復元された櫓門・主殿の違いを見る。",
+   "source": "https://www.city.bando.lg.jp/page/page000373.html",
+   "school": "豊臣秀吉の全国統一・小田原攻め",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-34",
+  {
+   "hook": "スコットランドから日本に移築された城館",
+   "text": "1829年にウィリアム・ロックハートがスコットランドに建てた城館を、1980年代から解体・輸送し、1993年に群馬県高山村で移築復元しました。日本の戦国時代の城跡ではなく、19世紀の英国の建築を日本で見学できる施設です。",
+   "look": "移築された石造建築と日本の城郭建築を比較する。",
+   "source": "https://lockheart.info/lockheart/",
+   "school": "19世紀のイギリス・近代の建築文化",
+   "kind": "relocated",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-35",
+  {
+   "hook": "戦国期の富岡氏の居城",
+   "text": "小泉城は1489年に富岡直光が築いたと伝わります。富岡氏が約100年にわたり本拠とし、豊臣秀吉による小田原攻めの時期に落城したとされます。城の区画を堀で取り囲む平城の特徴が残る町指定史跡です。",
+   "look": "城之内公園の堀や土塁を見て城の区画を想像する。",
+   "source": "https://www.town.oizumi.gunma.jp/s032/kanko/030/040/20200819133228.html",
+   "school": "戦国時代の地方武士・豊臣秀吉の全国統一",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-51",
+  {
+   "hook": "房総半島の海辺を治めた正木氏",
+   "text": "勝浦城は八幡岬の断崖上にあり、16世紀の正木時忠の時代に本格的な城になったと考えられています。正木氏が治めましたが、1590年に後北条氏が滅びて徳川家康が関東を支配すると、植村泰忠に接収されました。築城時期には複数の伝承があります。",
+   "look": "海に突き出す地形と郭内・二のくらなどの地名に注目する。",
+   "source": "https://www.city.katsuura.lg.jp/page/1013.html",
+   "school": "小田原攻め・徳川家康の関東移封",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-55",
+  {
+   "hook": "新選組と戊辰戦争の流山",
+   "text": "1868年、旧幕府側の近藤勇は流山に陣営を設けました。会津方面へ向かうため同志を集めたと考えられますが、流山を選んだ理由は確定していません。新政府軍に包囲され、近藤はここで自首しました。当時の陣営は酒造家の建物に置かれました。",
+   "look": "現存する土蔵や陣営跡と、流山市立博物館の関連資料を区別する。",
+   "source": "https://www.city.nagareyama.chiba.jp/tourism/1013070/1013072.html",
+   "school": "大政奉還後の戊辰戦争・新選組",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-58",
+  {
+   "hook": "城の伝承と発掘で判明した古墳群",
+   "text": "鷺沼城址公園は鎌倉時代の鷺沼源太光義の居城と伝わりますが、習志野市は城跡と断定できる遺構が確認されていないと説明しています。一方、7世紀頃に当地の豪族が築いた古墳群は発掘で確認されました。城の伝承と、考古学的に確認された歴史を分けて見学できる場所です。",
+   "look": "古墳の石室と説明板を確認する。城郭遺構が現存すると断定しない。",
+   "source": "https://www.city.narashino.lg.jp/citypromotion/shizen/walk/sansaku/h10/sansaku031.html",
+   "school": "古墳時代の豪族・鎌倉時代の武士（伝承）",
+   "kind": "uncertain-castle",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-59",
+  {
+   "hook": "幕末の海防施設から臨海副都心へ",
+   "text": "1853年のペリー来航をきっかけとして、江戸幕府は江戸湾に砲台を設けて防衛を強めました。これが台場という地名の由来です。現代のお台場は臨海副都心として整備された広い地区を指し、地区全体が当時の砲台跡というわけではありません。",
+   "look": "国指定史跡の第三台場と第六台場、現在の埋立地を区別して見る。",
+   "source": "https://www.kouwan.metro.tokyo.lg.jp/rinkai/rinkai_box/odaiba",
+   "school": "ペリー来航・開国・幕末の海防",
+   "kind": "district",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-60",
+  {
+   "hook": "臨海副都心の商業施設",
+   "text": "アクアシティお台場は2000年4月に開業した商業施設です。お台場という地名は幕末の海防施設に由来しますが、この建物自体は当時の台場ではありません。",
+   "look": "幕末の史跡は台場公園などで見学し、商業施設と区別する。",
+   "source": "https://www.mjpm.co.jp/business/result/aquacity.html",
+   "school": "臨海副都心の整備",
+   "kind": "modern",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-80",
+  {
+   "hook": "武田信玄が改修した伊那谷の拠点",
+   "text": "大島氏の城だった伊那大島城は1554年に武田信玄の支配下に入り、1571年に大改修されました。三河方面への進出に関わる拠点であり、天竜川沿いの地形も重要でした。1582年の織田氏の甲斐方面への侵攻に際して城は放棄されたことが『信長公記』などに記されています。",
+   "look": "丸馬出と二重三日月堀を確認し、武田氏が整備した城郭の特徴を見る。",
+   "source": "https://www.town.matsukawa.lg.jp/soshikikarasagasu/kyouikuiinnkaijimukyoku/shogaigakushuchiikikyouseikakari/bunkyoshisetsu/2/1_1/8821.html",
+   "school": "武田信玄の信濃進出・織田信長による武田氏滅亡",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-86",
+  {
+   "hook": "上田城より前の真田氏の本拠",
+   "text": "真田氏本城跡は真田氏が上田城へ政治・軍事の中心を移す前の本拠とされる山城です。真田山城など複数の呼称があり、規模や立地から真田氏の中心的な城にふさわしいと考えられています。",
+   "look": "上田城と比べ、山上に本拠を置く時代と城下町を伴う時代の違いを考える。",
+   "source": "https://ueda-kanko.or.jp/spot/sanadashihonjo/",
+   "school": "戦国時代の信濃・真田氏",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-87",
+  {
+   "hook": "村上氏一族の城と中世の山城",
+   "text": "荒砥城は村上氏の一族である山田氏が1524年に築いたと伝えられます。千曲川へ伸びる尾根を利用し、複数の曲輪を縦に連ねて防御する山城でした。周囲にも荒砥小城などがあり、一つの城だけでなく尾根全体を利用していたことが分かります。",
+   "look": "復元された建物と尾根に沿う曲輪の配置を確認する。",
+   "source": "https://www.city.chikuma.lg.jp/soshiki/rekishibunkazaicenter/kanko/1/1971.html",
+   "school": "戦国大名の成長と信濃の武士",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-88",
+  {
+   "hook": "川中島の戦いにつながった村上義清の居城",
+   "text": "信濃の村上義清は甲斐から進出した武田氏を二度退けましたが、1553年に葛尾城を放棄し、越後の上杉氏を頼りました。武田氏と上杉氏の対立が川中島の戦いへつながる背景の一つです。城には現在も堀切が残ります。",
+   "look": "堀切と千曲川流域を望む地形に注目する。",
+   "source": "https://www.town.sakaki.nagano.jp/page/2901.html",
+   "school": "武田信玄・上杉謙信・川中島の戦い",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-98",
+  {
+   "hook": "城風建築の科学・文化施設",
+   "text": "藤橋城は揖斐川町の西美濃プラネタリウムを備える観光施設です。町の公式案内では天文観察や歴史民俗資料館と一体の見学施設として案内されており、ここを戦国時代の城跡として扱う根拠にはなりません。",
+   "look": "天文施設と藤橋歴史民俗資料館を見学する。",
+   "source": "https://www.town.ibigawa.lg.jp/site/kankou/2432.html",
+   "school": "現代の文化・科学教育",
+   "kind": "modern",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-101",
+  {
+   "hook": "徳川氏と武田氏が争った天竜川の城",
+   "text": "戦国時代に二俣城と鳥羽山城をめぐって徳川氏と武田氏が争いました。二俣城は軍事面を重視した城、鳥羽山城は庭園や居館の性格を持つ城とされ、二つを合わせて一つの拠点を形づくったと考えられています。江戸時代初頭には両城とも廃城になりました。",
+   "look": "二俣城の石垣・天守台と鳥羽山城の大手門跡を比較する。",
+   "source": "https://www.city.hamamatsu.shizuoka.jp/bunkazai/shitei/tenryu/tenryu/hutamatajyou.html",
+   "school": "武田信玄の遠江侵攻・徳川家康の勢力拡大",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-107",
+  {
+   "hook": "1959年に建てられた観光天守",
+   "text": "現在の熱海城は1959年に築かれた桃山時代風の観光建築です。小田原北条氏が当地で築城を望んだという話は伝承であり、現存する天守が戦国時代の城を復元したものというわけではありません。",
+   "look": "展望施設としての建物と、実在した歴史的城郭の天守を区別する。",
+   "source": "https://atamijyo.com/about",
+   "school": "昭和時代の観光開発・桃山時代の城郭様式",
+   "kind": "modern",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-110",
+  {
+   "hook": "東西交通の峠を押さえた後北条氏の城",
+   "text": "足柄峠は古くから東国と西国を結ぶ交通路でした。戦国時代には後北条氏が足柄城を築いたとされ、豊臣秀吉の1590年の小田原攻めで落城しました。築城の正確な年代は不明です。",
+   "look": "峠の道と本丸・曲輪・堀切の位置関係を見る。",
+   "source": "https://www.fuji-oyama.jp/site/kanko/4279.html",
+   "school": "戦国時代の交通路・小田原攻め",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-114",
+  {
+   "hook": "菓子づくりのテーマパーク",
+   "text": "お菓子の城は犬山市にある菓子作りや衣装体験などを楽しむテーマパークです。犬山城などの歴史的な城跡とは別の現代の観光施設であり、城主や合戦の歴史を持つ城郭としては扱いません。",
+   "look": "菓子作り体験を楽しむ施設。歴史的な犬山城とは別地点。",
+   "source": "https://inuyama.gr.jp/experience/detail/13/",
+   "school": "現代の産業・観光",
+   "kind": "modern",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-121",
+  {
+   "hook": "長篠の戦いを意識した現代の道の駅",
+   "text": "もっくる新城は2015年3月21日に開駅した道の駅です。地元の木材を使用し、建築には長篠・設楽原の戦いを連想させる馬防柵の考え方が取り入れられています。ただし、道の駅自体は戦国時代の城や古戦場ではありません。",
+   "look": "木組みの建築を見て、長篠・設楽原の史跡と区別する。",
+   "source": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/michinoeki/mokkuru.html",
+   "school": "長篠の戦いの現代的な記憶・地域振興",
+   "kind": "modern",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-122",
+  {
+   "hook": "安城市の農業・観光を伝える道の駅",
+   "text": "デンパーク安城は安城産業文化公園に隣接する道の駅で、2000年に道の駅として登録されました。地域の農産物や加工品を扱う施設であり、歴史的な安祥城とは別の場所です。",
+   "look": "産業文化公園と地域産品を見学する。歴史的城郭の遺構ではない。",
+   "source": "https://www.michi-no-eki.jp/stations/views/19368",
+   "school": "現代の地域産業・農業",
+   "kind": "modern",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-130",
+  {
+   "hook": "海食崖と山上の城跡は別の見どころ",
+   "text": "熊野市の鬼ヶ城は波による侵食と地盤の隆起によって生まれた海岸の岩壁で、国の天然記念物・名勝です。山頂には鬼ヶ城本城と呼ばれた別の城跡があります。海岸の観光地点と山上の歴史的城郭を同一の遺構として扱わないことが重要です。",
+   "look": "海岸の岩壁と山頂の城跡を区別する。",
+   "source": "https://www.city.kumano.lg.jp/tourism/?content=269",
+   "school": "自然地理と歴史的城郭の区別",
+   "kind": "natural-site",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-132",
+  {
+   "hook": "石田三成の居城と近江の戦国史",
+   "text": "佐和山城は六角氏や浅井氏などが関わった城で、1570年の姉川の戦い後には浅井方の磯野員昌が籠城しました。その後、織田方の丹羽長秀らを経て石田三成の居城となり、城の外側を取り囲む惣構の整備も行われました。現在は建物が残らず、発掘・測量調査で城の実態が調べられています。",
+   "look": "山上の遺構と城域を示す資料を確認する。",
+   "source": "https://www.city.hikone.lg.jp/kanko/rekishi/9/6/7608.html",
+   "school": "織田信長の近江進出・石田三成と豊臣政権",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-147",
+  {
+   "hook": "戦国の城から幕府の譜代大名の城へ",
+   "text": "高槻城は入江氏の館に起源を持ち、1569年に和田惟政、1573年に高山右近が城郭を整備しました。大坂の陣後の1617年には幕府が改修し、1649年から永井氏が藩主となりました。明治時代には石垣の石が鉄道建設に利用され、城の姿は失われました。",
+   "look": "しろあと歴史館の模型・絵図と現在の街路を見比べる。",
+   "source": "https://www.city.takatsuki.osaka.jp/site/history/4558.html",
+   "school": "大坂の陣・江戸幕府の大名配置・明治の鉄道建設",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-148",
+  {
+   "hook": "ペーロン文化を題材にした現代施設",
+   "text": "あいおい白龍城は相生湾に面する道の駅で、中国宮廷風の建物に温泉や物産販売施設があります。歴史的な日本の城郭とは異なり、地域のペーロン文化や交流を紹介する現代施設です。",
+   "look": "ペーロン文化を知るには近隣の市立ペーロン海館も参考になる。",
+   "source": "https://peironjo.jp/",
+   "school": "地域文化・現代観光",
+   "kind": "modern",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-149",
+  {
+   "hook": "織田方と毛利方の争いに巻き込まれた尼子氏",
+   "text": "1577年に羽柴秀吉が上月城を攻略し、尼子勝久に城を任せました。翌年、毛利氏が城を攻め、織田信長は秀吉に三木城攻めを優先するよう指示しました。孤立した尼子方は1578年に開城し、尼子氏の再興は果たせませんでした。",
+   "look": "供養碑と周囲に残る城跡を手がかりに、織田氏と毛利氏の勢力争いを知る。",
+   "source": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=11722",
+   "school": "織田信長の中国地方進出・毛利氏",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-153",
+  {
+   "hook": "関ヶ原後に整えられた姫路城の支城",
+   "text": "中世にさかのぼる利神城は、関ヶ原の戦い後に姫路へ入った池田輝政の一族、池田由之により大きく改修されました。山頂に石垣を持つ城と、麓の居館・平福の町が結び付いています。1631年に廃され、現在は国史跡です。",
+   "look": "山頂の石垣を麓から見る。登山は町の指定するガイドツアーなど公開条件に従う。",
+   "source": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=11712",
+   "school": "関ヶ原の戦い後の大名配置・近世城郭",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-157",
+  {
+   "hook": "織田信長の一族が明治まで治めた柏原",
+   "text": "1598年に信長の弟・織田信包が柏原藩を立てました。前期の織田家が断絶した後、1695年に別系統の織田信休が入り、子孫が明治維新まで治めました。1714年に陣屋が建てられ、火災後に再建された建物の一部は明治の学校にも使われました。",
+   "look": "陣屋の書院部分や藩校・学校の歴史に注目する。",
+   "source": "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/2441.html",
+   "school": "江戸時代の藩政・廃藩置県・学制",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-167",
+  {
+   "hook": "鎌倉時代の武士団の実態を伝える城館",
+   "text": "湯浅党は平安末期から南北朝期に紀伊で勢力を持った武士団です。湯浅城跡と藤並館跡の発掘によって、鎌倉時代にさかのぼる遺構が確認されました。文書史料と考古学を合わせて中世の武士の生活・地域支配を知る重要な史跡です。",
+   "look": "公開条件を町の案内で確認し、湯浅党の文書・関連寺社・遺構を結び付けて見る。",
+   "source": "https://www.town.yuasa.wakayama.jp/soshiki/11/8114.html",
+   "school": "鎌倉時代の武士団と地方社会",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-168",
+  {
+   "hook": "丸山城跡と平成の展望施設",
+   "text": "この山にはかつて丸山城があり、羽柴秀吉の鳥取城攻めに関係した場所として知られています。現在の河原城は平成時代に地域のシンボル・郷土館として建てられた建物で、戦国時代の天守をそのまま復元したものではありません。",
+   "look": "展望台から地形を眺め、郷土館で地域文化を学ぶ。",
+   "source": "https://www.torican.jp/spot/detail_1025.html",
+   "school": "羽柴秀吉の中国地方進出・鳥取城攻め",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-178",
+  {
+   "hook": "地域産品を紹介する現代の道の駅",
+   "text": "かもがわ円城は国道429号沿いの道の駅で、農産物直売や郷土料理、地域情報の提供を行っています。施設名に城の字が含まれていますが、この登録地点は歴史的城郭の遺構ではありません。",
+   "look": "地域の食文化を知る立ち寄り施設として扱う。",
+   "source": "https://www.town.kibichuo.lg.jp/site/kanko/47.html",
+   "school": "現代の地域振興",
+   "kind": "modern",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-188",
+  {
+   "hook": "日和佐の山城と現代の活動施設",
+   "text": "日和佐城は日和佐川と入江に守られた城山にあった山城で、日和佐肥前守にゆかりがあります。現在山上に見える建物は歴史的天守ではなく、野外活動施設として整備されたものです。美波町は耐震不足により現施設を閉館していると案内しています。",
+   "look": "山と川・入江の地形、現在の城風建築の年代を区別する。",
+   "source": "https://www.awanavi.jp/archives/spot/2830",
+   "school": "戦国時代の地方豪族と地形を生かした防御",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-190",
+  {
+   "hook": "児童向けの現代の公園施設",
+   "text": "えひめこどもの城は松山市の児童向け遊び・体験施設です。城郭の名前を連想させますが、ここで登録されている地点は戦国大名などの居城跡ではありません。",
+   "look": "遊びや体験活動の施設として利用する。",
+   "source": "https://www.i-kodomo.jp/index.html",
+   "school": "現代の児童文化・公共施設",
+   "kind": "modern",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-203",
+  {
+   "hook": "南朝方の黒木氏と九州の戦国大名",
+   "text": "猫尾城は1167年に黒木氏の祖・源助能が築いたとされます。黒木氏は南北朝時代には南朝方として活動し、戦国時代に大友氏の勢力が筑後へ広がると城は落城しました。現在は県指定史跡となり、城山公園として整備されています。",
+   "look": "本丸付近に残る石積と城山の地形を確認する。",
+   "source": "https://www.city.yame.fukuoka.jp/kanko/8/5/1457320335114.html",
+   "school": "南北朝の動乱・九州の戦国大名",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-213",
+  {
+   "hook": "幕末の海防と福江城",
+   "text": "五島氏が海防の必要から築いた福江城（石田城）は1863年に完成し、明治初期に建物が取り除かれました。築城当時は三方を海に面していましたが、周囲は後に埋め立てられています。現在、本丸跡は県立五島高校の敷地です。",
+   "look": "石垣・石橋・蹴出門と五島氏庭園を見学し、学校の敷地には無断で入らない。",
+   "source": "https://goto.nagasaki-tabinet.com/spot/348",
+   "school": "幕末の外国船来航・明治維新",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-221",
+  {
+   "hook": "南北朝時代の九州で活動した菊池氏の本拠",
+   "text": "菊池城は守山城・隈府山城とも呼ばれる菊池氏の城です。菊池氏は南朝方の有力武士として活動し、1373年頃にこの城へ本拠を移したと考えられます。築城年代には諸説があり、北朝方の九州探題・今川了俊による攻撃を受けた地域です。",
+   "look": "菊池神社付近の丘陵と残存する土塁など、中世の城域を調査資料と照合する。",
+   "source": "https://kumamoto-museum.net/blog/archives/chiiki/1217",
+   "school": "南北朝の動乱・九州探題",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-228",
+  {
+   "hook": "城を持たない森藩の政治拠点",
+   "text": "関ヶ原の戦い後の1601年、来島康親が領地を与えられて森藩を立てました。後に姓を久留島と改めた一族は森陣屋を政治拠点とし、8代藩主通嘉の時代には御殿に関わる庭園が整えられました。",
+   "look": "旧久留島氏庭園と角牟礼城跡を区別し、江戸時代の陣屋の役割を見る。",
+   "source": "https://www.town.kusu.oita.jp/soshiki/syokokankoseisakuka/1/1/2/706.html",
+   "school": "関ヶ原の戦い後の大名配置・藩政",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-233",
+  {
+   "hook": "戦国島津氏の本拠とザビエル来日",
+   "text": "1536年に島津忠良・貴久らが一宇治城を攻略しました。貴久は1545年頃からここを居城として薩摩・大隅の統一を進め、1550年に鹿児島の内城へ移りました。1549年のザビエルとの面会地が一宇治城だったという説がありますが、確定した場所ではありません。",
+   "look": "城跡の地形と島津氏の拠点の移動を現地資料で確認する。",
+   "source": "https://www.city.hioki.kagoshima.jp/bunkazai/kurashi/kosodate-kyoiku/shakaikyoiku/bunkazai/ijuin/ichiuzizxyou.html",
+   "school": "戦国大名島津氏・キリスト教の伝来",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-234",
+  {
+   "hook": "琉球列島の中世城郭を伝える奄美の史跡",
+   "text": "赤木名城跡は奄美市笠利町にあり、文化庁は琉球列島の奄美地域を代表する中世並行期の城郭として位置付けています。2009年に国史跡となりました。奄美の歴史を本州の戦国史だけで解釈せず、琉球列島の地域史の中に位置付ける必要があります。",
+   "look": "奄美市の保存管理計画と現地の公開案内を確認し、城郭の遺構を見学する。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003627",
+   "school": "琉球列島の中世・地域史",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-238",
+  {
+   "hook": "按司の拠点から地域の祭祀の場へ",
+   "text": "伊波城は14世紀頃に伊波按司が築いたと伝わるグスクです。自然石を積んだ城壁が一つの区画を囲み、発掘ではグスク時代の土器や外国産陶磁器も見つかっています。16世紀頃に按司が首里へ移ったため廃城になったと伝わり、現在も御嶽として大切にされています。",
+   "look": "石積みと祭祀の場所を尊重して見学する。",
+   "source": "https://www.city.uruma.lg.jp/bunka/2400.html",
+   "school": "琉球王国成立前後の按司と海外交流",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "dir-tourist-240",
+  {
+   "hook": "三山時代の土のグスク",
+   "text": "名護グスクは琉球王国成立以前の三山時代に名護按司の居城となりました。1471年の『海東諸国紀』にも名が見えるとされます。石垣を中心とするグスクとは異なり、堀切と土の曲輪で区画する構造が大きな特徴です。",
+   "look": "堀切・曲輪と、石垣を持つ沖縄の他のグスクとの違いに注目する。",
+   "source": "https://www.city.nago.okinawa.jp/kurashi/2019032800135/",
+   "school": "三山時代・琉球王国成立前の地域勢力",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ],
+ [
+  "battle-wiki-%E6%B2%96%E7%B8%84%E6%88%A6%E8%B7%A1%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92",
+  {
+   "hook": "沖縄戦の記憶を保存する公園",
+   "text": "1945年の沖縄戦では沖縄本島南部が激戦地となり、多くの住民が戦争に巻き込まれました。沖縄戦跡国定公園はこの地域の戦跡を保存し、戦没者を慰霊し、平和について学ぶために設けられました。1965年に政府立公園となり、1972年の沖縄の日本復帰に伴い国定公園となりました。",
+   "look": "摩文仁周辺の慰霊施設や平和祈念資料館で、住民の経験と戦後の歩みを知る。",
+   "source": "https://www.pref.okinawa.lg.jp/kurashikankyo/shizenseibutsu/1004705/1004711.html",
+   "school": "太平洋戦争・沖縄戦・沖縄の日本復帰",
+   "kind": "history",
+   "reviewed": "2026-12-09"
+  }
+ ]
+])storyEntries.set(id,record);
  const storyTerms=[['曲輪','くるわ。城を堀や土塁などで区切った場所。'],['土塁','どるい。土を盛り上げて作った防御用の壁。'],['堀切','ほりきり。尾根を掘り切って敵の移動を防ぐ溝。'],['天守','てんしゅ。城を象徴する高い建物。'],['廃城','はいじょう。城が政治・軍事の拠点として使われなくなること。'],['転封','てんぽう。大名が別の領地へ移されること。'],['藩','はん。江戸時代、大名が治めた領地やその政治組織。'],['藩校','はんこう。藩が設けた教育施設。'],['代官','だいかん。領地の行政や年貢徴収を担当した役人。'],['国人','こくじん。中世の地域に根付いた武士の勢力。'],['合戦','かっせん。武士の勢力などが戦った出来事。'],['古墳','こふん。古代に造られた大きな墓。'],['貝塚','かいづか。昔の食生活や暮らしを知る手がかりとなる貝殻などの堆積。'],['発掘','はっくつ。地面に残る遺構や物を調査すること。'],['遺構','いこう。昔の建物や施設の痕跡。'],['復元','ふくげん。史料や発掘成果などをもとに以前の姿を再現すること。'],['模擬天守','もぎてんしゅ。かつての天守の姿を確定して復元したものではない天守風建物。']];
  const readable=s=>String(s??'').replace(/<[^>]+>/g,'').trim();
  const sentences=s=>readable(s).match(/[^。！？!?]+[。！？!?]?/g)?.map(x=>x.trim()).filter(Boolean)||[];
@@ -255,9 +786,13 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
   if(type==='building'||isFacility)return ['この建物や展示から、昔の暮らしを知る。','歴史的な建物や資料は、造られた時代の技術、生活、社会の役割を知る手がかりになります。','建築年代、元の用途、現存と復元の違いを調べよう。'];
   return ['この場所は、昔どんな役割を果たしたのだろう。','城郭は領地を守り、政治や暮らしを支える拠点にもなりました。個々の城の役割は時代や立地により異なります。','堀や土塁、城の範囲、現地の公開条件を確認しよう。'];
  }
+ function schoolLink(raw){
+  const chapters=[['小田原攻め|小田原征伐|小田原落城|奥州仕置|全国統一','豊臣秀吉の全国統一'],['関ヶ原','関ヶ原の戦いと江戸幕府の成立'],['大坂の陣|大坂夏の陣|大坂冬の陣','豊臣氏滅亡と幕藩体制の形成'],['ペリー|黒船|開国|外国船|海防','幕末の対外関係と開国'],['戊辰戦争|箱館戦争|会津戦争','明治維新と戊辰戦争'],['廃藩置県|廃藩|明治維新','明治維新と近代国家の成立'],['南北朝|後醍醐|足利尊氏','建武の新政と南北朝の動乱'],['応仁の乱','室町幕府と応仁の乱'],['川中島','戦国時代の武田氏と上杉氏'],['本能寺','織田信長と豊臣秀吉'],['縄文時代','縄文時代の生活'],['弥生時代','弥生時代の稲作と社会'],['古墳時代','古墳時代の地域社会'],['律令|国分寺|国府','律令国家と地方支配'],['源頼朝|鎌倉幕府','鎌倉幕府の成立と武士の支配'],['琉球王国|三山時代','琉球王国の成立と交流'],['藩校','江戸時代の学問・教育'],['参勤交代|譜代大名|外様大名','江戸幕府の大名統制'],['太平洋戦争|沖縄戦','第二次世界大戦と日本'],['産業革命|鉄道建設','明治時代の産業と交通']];
+  return chapters.filter(([p])=>new RegExp(p).test(raw)).map(x=>x[1]).slice(0,3).join(' ／ ');
+ }
  function storyModel(c,isFacility=false){
   const authored=storyEntries.get(String(c.id))||storyEntries.get(String(c.legacyHistoricId||''));
-  if(authored)return {...authored,level:'個別あらすじ',paragraphs:sentences(authored.text),sources:[[ 'あらすじの出典',authored.source]]};
+  if(authored)return {...authored,level:authored.kind==='modern'?'現代施設・城郭ではない':'個別資料に基づく解説',school:authored.school||schoolLink(authored.text),paragraphs:sentences(authored.text),sources:[['個別資料の出典',authored.source],...(authored.extraSources||[])]};
   const context=storyContext(c,isFacility),h=isFacility?null:history(c),a=h?.addition||{},item=h?.items?.find(x=>x.confirmed&&sourced(x.source))||h?.items?.[0];
   const exhibition=readable(c.exhibits),metadata=!!(c.directory||c.imported||c.verification==='directory');
   const informative=exhibition.length>=28&&!metadata&&!/^(?:文化財・歴史スポット|公開資料|未確認)/.test(exhibition);
@@ -266,9 +801,9 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
    const source=item?.source||(isFacility?c.official:c.historySource),parts=sentences(raw);const chronology=(a.timeline||[]).filter(x=>Array.isArray(x)&&typeof x[0]==='string'&&typeof x[1]==='string'&&x[0].trim()&&x[1].trim()).slice(0,8);
    const glossary=storyTerms.filter(([word])=>raw.includes(word)).slice(0,4);
    const good=sourced(source)&&Boolean(isFacility||item?.confirmed);
-   return {level:good?'収録済み資料のやさしい概要':'参考概要・出典要確認',hook:context[0],text:raw,paragraphs:parts.length?parts:[raw],look:a.highlights||context[2],glossary,chronology,sources:[['概要の出典',source],['年表の出典',a.timelineSource||a.historySource],['見学情報の出典',a.highlightsSource||a.historySource]].filter(x=>sourced(x[1])),unconfirmed:!good};
+   return {level:good?'収録資料に基づく概要':'参考概要・出典要確認',hook:c.name+'の沿革',school:schoolLink(raw),text:raw,paragraphs:parts.length?parts:[raw],look:a.highlights||'',glossary,chronology,sources:[['概要の出典',source],['年表の出典',a.timelineSource||a.historySource],['見学情報の出典',a.highlightsSource||a.historySource]].filter(x=>sourced(x[1])),unconfirmed:!good};
   }
-  return {level:'個別あらすじ未調査',hook:context[0],text:context[1],paragraphs:[context[1]],look:context[2],metadata:true,sources:[['掲載元・調査先',c.official||c.source||c.sources?.[0]]]};
+  return {level:'個別資料の調査が必要',hook:c.name,text:'',paragraphs:[],look:'',metadata:true,sources:[['掲載元・調査先',c.official||c.source||c.sources?.[0]]]};
  }
  let currentSpeech=null,currentSpeechButton=null;
  function stopStorySpeech(){
@@ -291,16 +826,16 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
  function observeStorySpeech(){if(document.body)storySpeechObserver.observe(document.body,{childList:true,subtree:true})}
  function storyCard(root,c,isFacility=false){
   const s=storyModel(c,isFacility),card=el('section',null,'story-card');card.dataset.level=s.metadata?'missing':s.unconfirmed?'reference':'sourced';
-  card.append(el('div','歴史を知らなくても楽しめる','story-kicker'),el('h3','この場所のあらすじ','story-title'),el('small',s.level,'story-status'),el('h4',s.hook,'story-hook'));
+  card.append(el('div','教科書から地域の歴史へ','story-kicker'),el('h3',s.metadata?'個別解説の調査状況':s.kind&&s.kind!=='history'&&s.kind!=='uncertain-castle'?'施設・史跡の位置付け':'この場所のあらすじ','story-title'),el('small',s.level,'story-status'),el('h4',s.hook,'story-hook'));
   const text=el('div',null,'story-text');
-  if(s.metadata)note(text,'この地点の個別の出来事・人物・年代はまだ確認できていません。以下は史跡の種類に応じた見方です。');
+  if(s.metadata)note(text,'個別資料に基づく解説がありません。共通説明をあらすじに置き換えることはしません。');
   else if(s.unconfirmed)note(text,'出典との個別照合が不十分な参考概要です。伝承・諸説は確定した事実として扱いません。');
-  for(const p of s.paragraphs)text.append(el('p',p));card.append(text);if(s.chronology?.length){const fold=el('details',null,'story-words');fold.append(el('summary','出来事の順番を知る'));const list=el('ol',null,'story-chronology');for(const [date,body] of s.chronology){const li=el('li');li.append(el('strong',date+'：'),document.createTextNode(body));list.append(li)}fold.append(list);card.append(fold)}
+  for(const p of s.paragraphs)text.append(el('p',p));card.append(text);if(s.school){const connection=el('div',null,'story-tip');connection.append(el('strong','教科書で学ぶ歴史とのつながり'),el('p',s.school));card.append(connection)}if(s.chronology?.length){const fold=el('details',null,'story-words');fold.append(el('summary','出来事の順番を知る'));const list=el('ol',null,'story-chronology');for(const [date,body] of s.chronology){const li=el('li');li.append(el('strong',date+'：'),document.createTextNode(body));list.append(li)}fold.append(list);card.append(fold)}
   if(s.metadata){const facts=[c.era&&('収録年代：'+c.era),c.designation||c.exhibits].filter(Boolean);if(facts.length)card.append(el('p',facts.join(' ／ '),'story-metadata'))}
-  const tip=el('div',null,'story-tip');tip.append(el('strong','現地ではここに注目'),el('p',s.look));card.append(tip);
+  if(s.look){const tip=el('div',null,'story-tip');tip.append(el('strong','現地ではここに注目'),el('p',s.look));card.append(tip);}
   const terms=s.glossary||storyTerms.filter(([word])=>s.text.includes(word)).slice(0,4);if(terms.length){const fold=el('details',null,'story-words');fold.append(el('summary','歴史用語をやさしく説明'));const dl=el('dl');for(const [word,meaning] of terms)dl.append(el('dt',word),el('dd',meaning));fold.append(dl);card.append(fold)}
   sourceList(card,s.sources);if(s.metadata||s.unconfirmed)link(card,'公式資料を調べる ↗',officialSearch(c,'歴史 由来 文化財 公式'));
-  root.append(card);speechControl(card,s);observeStorySpeech();return card;
+  root.append(card);if(!s.metadata){speechControl(card,s);observeStorySpeech()}return card;
  }
 
 function overview(root,c,select){
