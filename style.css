@@ -464,3 +464,9 @@ header .topbuttons .castle-bgm-start{font-size:11px;padding:5px;min-height:36px;
 #mode-hub .mode-hub-actions{display:flex;align-items:center;gap:5px;flex:0 0 auto}
 #mode-hub #full-settings{display:block;min-height:40px;font-size:13px;padding:8px 10px;color:var(--text);background:var(--surface,var(--paper))}
 @media(max-width:360px){#app>header .map-header-nav{gap:4px}#app>header #mode-hub-open{font-size:11px;padding-inline:6px}#app>header .map-header-nav .regions button{font-size:12px;padding-inline:4px}#app>header .map-header-nav .regions small{font-size:10px}}
+
+/* A rendering failure must not turn the detail button into a silent no-op. */
+.detail-recovery-status,.guide-tab-recovery{margin:8px 0 12px;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:var(--surface,var(--paper));color:var(--text);font-size:13px;line-height:1.5}
+.detail-recovery-status p,.guide-tab-recovery p{margin:0 0 6px}
+.detail-recovery-status button,.guide-tab-recovery button{min-height:40px}
+#detail-open,#full-detail{touch-action:manipulation;cursor:pointer;pointer-events:auto}

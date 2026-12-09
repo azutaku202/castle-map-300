@@ -58,6 +58,17 @@ async function checkMap(){
   const layers=[...$('atlas').children].map(n=>n.id);check(layers.indexOf('museum-pins')<layers.indexOf('premium-pins')&&layers.indexOf('premium-pins')<layers.indexOf('pins'),'designated castle layer above all facilities and extra castles');pin.dispatchEvent(new MouseEvent('click',{bubbles:true,detail:0}));await settle();
   check(near(normal,zoom()),'pin selection changed zoom '+normal+' -> '+zoom());check($('castle-selection-halo').getAttribute('visibility')==='visible','selected castle halo visible');
   $('detail-open').click();await settle();check($('detail').open,'detail opens');$('detail').close();await settle();check(near(normal,zoom()),'detail close changed zoom');
+  const savedDaily=CASTLE_DAILY.detail;
+  try{
+   CASTLE_DAILY.detail=()=>{throw Error('intentional optional detail failure');};
+   $('detail-open').click();await settle();check($('detail').open,'detail opens when optional daily module fails');
+   check($('detail').querySelector('.detail-recovery-status'),'visible recovery action');
+   CASTLE_DAILY.detail=savedDaily;
+   $('detail').querySelector('.detail-recovery-status button').click();await settle();
+   check($('detail').open&&!$('detail').querySelector('.detail-recovery-status'),'detail retry recovers without closing');
+   $('detail').close();await settle();
+  }finally{CASTLE_DAILY.detail=savedDaily;if($('detail').open)$('detail').close();}
+
   if(!CASTLE_PREMIUM.isExtraVisible())$('premium-extra-toggle').click();await settle();const extraZoom=zoom();CASTLE_PREMIUM.detail(CASTLE_PREMIUM_DATA[0]);await settle();check(near(extraZoom,zoom()),'additional castle selection changed zoom');$('premium-castle-detail').close();
   $('clear').click();await settle();$('reset').click();await settle();
   if(CASTLE_PREMIUM.isExtraVisible())$('premium-extra-toggle').click();await settle();

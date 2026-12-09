@@ -309,10 +309,25 @@ function visitGuideModel(c,facility=false){
  const audit=beginnerAudit(c,facility,true),review=facility?facilityBeginner(c):beginner(c),h=facility?null:history(c),legacy=window.CASTLE_VISIT_LEGACY||{};
  return window.CASTLE_VISIT_GUIDE.build({site:c,facility,addition:facility?{}:A[c.id]||{},research:facility?{}:data(c),audit,review:review.review||{reason:review.reason,source:review.source,checked:review.checked},route:facility?null:access(c),history:h?.items||[],story:storyModel(c,facility),legacy:facility?{}:{fields:legacy.fields?.[c.id],history:legacy.history?.[c.id]},today:day()});
 }
+
+ // Opening a detail dialog is independent of optional data and presentation.
+ function detailTask(errors,label,fn){
+  try{fn();return true;}catch(e){errors.push(label);console.error('[城アプリ] 詳細表示: '+label,e);return false;}
+ }
+ function detailFeedback(d,errors,retry,root){
+  d.querySelector('.detail-recovery-status')?.remove();
+  if(!errors.length)return;
+  const box=el('section',null,'detail-recovery-status');box.setAttribute('role','status');
+  box.append(el('p','一部の情報を表示できませんでした。'),button('もう一度表示',retry));
+  const host=root||d.querySelector('.guide-panel');
+  if(host)host.prepend(box);else{const head=d.querySelector('.dialog-title');if(head)head.insertAdjacentElement('afterend',box);else d.prepend(box);}
+ }
+
 function visitFold(parent,label,fill){
  const fold=el('details',null,'visit-fold'),body=el('div',null,'visit-fold-body');
  fold.append(el('summary',label),body);parent.append(fold);let done=false;
- fold.addEventListener('toggle',()=>{if(fold.open&&!done){done=true;fill(body);}});return fold;
+ const render=()=>{if(!fold.open||done)return;body.replaceChildren();try{fill(body);done=true;}catch(e){console.error('[城アプリ] 詳細の展開: '+label,e);body.replaceChildren(el('p','表示できませんでした。','guide-note'),button('再表示',render));}};
+ fold.addEventListener('toggle',render);return fold;
 }
 function visitRouteCard(parent,route,compact=true){
  const item=el('article',null,'visit-route'),top=el('div',null,'visit-route-head');
@@ -602,10 +617,12 @@ function mount(c,extra=false,keepTab=false){
   if(key==='record'){panel.append(el('h3',extra?'訪問記録':'城巡りの記録','guide-section-heading'),el('p',extra?'この城の訪問済み設定を変更できます。':'御城印、スタンプ、訪問日、メモと写真を一か所で管理。','guide-intro'));if(extra&&!record.children.length)note(panel,'訪問記録の操作は概要の補足情報から利用できます。');}
   else if(key==='photos'){panel.append(el('p','城の写真・関連画像。オンライン取得時は画像ごとの出典と利用条件を表示します。','guide-intro'));optionalWiki(state,c,key);}
   else {
-   renderers[key](panel,c,select);
-   if(key!=='overview'&&key!=='sights')optionalWiki(state,c,key);
-   const fold=el('details',null,'guide-source-fold guide-observation-fold'),target=el('div');
-   if(window.CASTLE_SOURCE_REFRESH?.render){fold.append(el('summary','出典の更新・追加調査候補'),target);panel.append(fold);window.CASTLE_SOURCE_REFRESH.render(target,c,key);}
+   const errors=[];
+   const rendered=detailTask(errors,'概要・詳細タブ',()=>renderers[key](panel,c,select));
+   if(!rendered){panel.replaceChildren();panel.append(el('h3',c.name,'guide-section-heading'));detailTask(errors,'地図へのリンク',()=>routeLinks(panel,c));}
+   if(key!=='overview'&&key!=='sights')detailTask(errors,'追加資料',()=>optionalWiki(state,c,key));
+   if(window.CASTLE_SOURCE_REFRESH?.render)visitFold(panel,'出典の更新・追加調査候補',target=>window.CASTLE_SOURCE_REFRESH.render(target,c,key));
+   if(errors.length){const notice=el('section',null,'guide-tab-recovery');notice.setAttribute('role','status');notice.append(el('p','一部の情報を表示できませんでした。'),button('もう一度表示',()=>select(key)));panel.prepend(notice);}
   }
   scroll.scrollTop=restore;
   if(!options.restore)window.CASTLE_VISUAL?.motion(panel,'panel');
@@ -983,5 +1000,5 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
  const railApi={index:railIndex,within:railWithin,nearest:railNearest,search:railSearch,related:railRelated,init:initRail,draw:drawRail,setLayer:railSet,open:openRail,castlePanel:railCastlePanel,stationTier:railTier,mapEnabled:railMapEnabled,matchingStation:matchingRailStation,labelScales:RAIL_LABEL_SCALE};
  window.CASTLE_RAIL=railApi;
 
-window.CASTLE_GUIDE={editorialModel,editorialStats:()=>({castles:editorialById.size,notes:editorialEdition.notes.length,chapters:editorialEdition.chapters.length,regions:editorialEdition.regions.length,routes:editorialEdition.routes.length}),visitGuideModel,visitGuideCard,visitFold,storyCard,storyModel,stopStorySpeech,sightPanel,directorySights,powerRows,access,beginner,facilityBeginner,beginnerCard,beginnerAudit,beginnerMatches,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm,fullTextSearch,resetSearch,dateRange,collectAtlasEvents,atlasFilter,compareCastle,initAtlas,openAtlas};
+window.CASTLE_GUIDE={editorialModel,editorialStats:()=>({castles:editorialById.size,notes:editorialEdition.notes.length,chapters:editorialEdition.chapters.length,regions:editorialEdition.regions.length,routes:editorialEdition.routes.length}),visitGuideModel,visitGuideCard,visitFold,detailTask,detailFeedback,storyCard,storyModel,stopStorySpeech,sightPanel,directorySights,powerRows,access,beginner,facilityBeginner,beginnerCard,beginnerAudit,beginnerMatches,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm,fullTextSearch,resetSearch,dateRange,collectAtlasEvents,atlasFilter,compareCastle,initAtlas,openAtlas};
 })();

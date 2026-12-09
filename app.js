@@ -5,7 +5,7 @@ const EXTRA_CATALOG=[...(window.CASTLE_PREMIUM_DATA||[]),...(window.CASTLE_DIREC
 const validExtra=c=>Number.isFinite(c.lat)&&Number.isFinite(c.lon);
 const EUROPE_LOCALITIES=["イニシュモア島","ウィンザー","ウォリック","エディンバラ","カーフィリー","カナーヴォン","コンウィ","ドーヴァー","ハーレック","ロンドン","ヨーク","フェラーラ","アンドリア","ナポリ","ヴェローナ","ローマ","イーモラ","ミラノ","サン・レーオ","アッシジ","ポルトヴェネレ","エルバ島ポルトフェッラーイオ","タリン","ハイデンライヒシュタイン","フォルヒテンシュタイン","ヴェルフェン","ザルツブルク","ラウンスドルフ","マーストリヒト","ナフプリオ周辺","ナフプリオ","ミキネス","ロドス島リンドス","ミストラ（スパルタ近郊）","ロドス島ロードス","パトモス島","ドゥブロヴニク","サンマリノ市","ヴェトー","ベリンツォーナ","マリエフレッド","グラナダ","コカ","シグエンサ","セゴビア","ベルモンテ（クエンカ県）","アビラ","コルドバ","トレド","スピシュスケー・ポドフラジエ","リュブリャナ","ベオグラード","プラハ","チェスキー・クルムロフ","ヘルシンゲル","ヒレレズ","アイゼナハ","コーブルク","ハイデルベルク","カウプ","ヴィーアシェム","ブラウバッハ","コッヘム","バート・ホンブルク","ニュルンベルク","ローテンブルク","イスタンブール","オスロ","ブダペスト","ヘルシンキ","アンジェ","アンボワーズ","ヴィトレ","レ・ザンドリ","シノン","タラスコン","マルセイユ沖イフ島","フジェール","モン・サン・ミシェル","エグ・モルト","カルカソンヌ","ヴィディン","ニャスヴィシュ","ディナン","ゲント","マルボルク","リスボン","シントラ","オビドス","バレッタ","リガ","ヴィリニュス","ファドゥーツ","フネドアラ","ブラン","ヴィアンデン","ルクセンブルク市","カザン","ヴェリーキー・ノヴゴロド","モスクワ"];
 const placeJP=c=>c.group===3?(EUROPE_LOCALITIES[c.id-201]||c.name):c.place;
-const VERSION='10.1.48';
+const VERSION='10.1.49';
 const FEATURES={prefFill:'訪問済み都道府県を塗りつぶす',prefAuto:'城の訪問記録から都道府県を自動判定',accessInfo:'公式案内・交通評価を表示',accessColors:'アクセス評価でピンを色分け',cluster:'密集ピンをまとめる（文字なし）',favoriteRings:'お気に入りを強調',rememberMap:'前回の地図位置を記憶',visitHistory:'再訪問・日付履歴',fieldInfo:'登城口・スタンプ・御城印情報',photos:'写真の縮小保存',historyMore:'歴史・文化財調査の案内',tripPlans:'旅行コース・予算・持ち物',extraStats:'訪問統計・カレンダー',record:'城巡り記録（御城印・スタンプ・メモ・予定）',nearby:'近くの名城（直線距離）',facilities:'関連資料館・博物館',materials:'歴史資料・発掘報告書',prep:'登城前の公式情報確認',journal:'達成率・記録一覧・訪問計画',largePins:'大きなピン',doubleZoom:'ダブルタップ・ダブルクリック拡大',countryBorders:'国境を表示',prefBorders:'都道府県境を表示',showScale:'縮尺を表示',visitColors:'訪問済みの色分け',directDetail:'城をタップして直接詳細を開く',hideFiltersFull:'全画面時は絞り込みボタンを省略',startFull:'起動時から全画面',hideSearchFull:'全画面時は検索欄も隠す',strongBorders:'境界線を濃くする',visitTicks:'訪問済みのチェックマーク',contrastMap:'海と陸の色をはっきりさせる',motionEffects:'アニメーション・御城印風の演出'};const PREF='shiro.archive.options.v4';let prefs={prefFill:true,prefAuto:true,accessInfo:true,accessColors:false,cluster:false,favoriteRings:true,rememberMap:true,visitHistory:true,fieldInfo:true,photos:false,historyMore:true,tripPlans:true,extraStats:true,record:true,nearby:true,facilities:true,materials:true,prep:true,journal:true,largePins:false,doubleZoom:true,countryBorders:true,prefBorders:true,showScale:true,visitColors:true,directDetail:false,hideFiltersFull:true,startFull:false,hideSearchFull:false,strongBorders:false,visitTicks:true,contrastMap:false,motionEffects:true};let filters={favorite:false,plan:false,noStamp:false,noGojoin:false,area:'',kind:'',access:''};let detailId=null;
 const DEFAULT_PREFS={...prefs};
 const PREF_NAMES=["北海道","青森県","岩手県","宮城県","秋田県","山形県","福島県","茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県","新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県","三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県","鳥取県","島根県","岡山県","広島県","山口県","徳島県","香川県","愛媛県","高知県","福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県","沖縄県"];const RESEARCH=window.CASTLE_RESEARCH||{};
@@ -85,21 +85,38 @@ function updateDetailResearchFields(c){const get=id=>document.getElementById(id)
  get('detail-history-note').textContent=(researched.history||c.historyStatus==='official_reference')?'個別の公式資料を参照した概要。':'参考概要（個別の一次資料との照合は未了）。';
 }
 function fillDetails(c,groupName){
- const d=document.getElementById('detail'), get=id=>document.getElementById(id);
+ const d=document.getElementById('detail'),get=id=>document.getElementById(id),errors=[],guide=window.CASTLE_GUIDE;
  get('detail-title').textContent=c.name;
  get('detail-group').textContent=groupName+(c.group!==3?' · No.'+c.num:'')+(c.kind?' · '+c.kind:'');
- updateDetailResearchFields(c);
- const route=(path,params)=>{const u=new URL('https://maps.apple.com/'+path);for(const [k,v] of Object.entries(params))u.searchParams.set(k,v);return u.href};
- get('route').href=route('directions',{destination:c.query,mode:'transit'});
- get('walk').href=route('directions',{destination:c.query,mode:'walking'});
- get('place').href=window.CASTLE_ACCURACY.apple(c);window.CASTLE_ACCURACY.detail(c);window.CASTLE_MUSEUM_LAYER.attach(c,'castle-museums-open');
- const links=get('detail-sources');links.replaceChildren();const seen=new Set();
- for(const [label,url] of [['地図上の参考座標の出典',c.positionSource],['個別の公式歴史資料',c.historySource],['公式所在地案内',c.addressSource],['日本城郭協会・選定一覧',c.source]]){
-  if(!url||seen.has(url))continue;let u;try{u=new URL(url)}catch{continue}if(u.protocol!=='https:')continue;seen.add(url);
-  const a=document.createElement('a');a.textContent=label;a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';links.append(a);
- }
- checkedCastle=null;detailId=c.id;window.CASTLE_DAILY.detail(c);renderExtras(c);renderV5Detail(c);renderResearch(c);window.CASTLE_GUIDE.mount(c);if(!d.open)d.showModal();d.scrollTop=0;
+ // Always open on the original user action, before any optional rendering.
+ checkedCastle=null;detailId=c.id;
+ if(!d.open)d.showModal();
+ d.scrollTop=0;
+ const run=(label,fn)=>guide.detailTask(errors,label,fn);
+ run('基本情報',()=>updateDetailResearchFields(c));
+ run('経路案内',()=>{
+  const route=(path,params)=>{const u=new URL('https://maps.apple.com/'+path);for(const [k,v] of Object.entries(params))u.searchParams.set(k,v);return u.href};
+  get('route').href=route('directions',{destination:c.query||c.name+' '+c.area,mode:'transit'});
+  get('walk').href=route('directions',{destination:c.query||c.name+' '+c.area,mode:'walking'});
+  get('place').href=window.CASTLE_ACCURACY.apple(c);
+ });
+ run('史跡資料',()=>window.CASTLE_ACCURACY.detail(c));
+ run('資料館',()=>window.CASTLE_MUSEUM_LAYER.attach(c,'castle-museums-open'));
+ run('出典',()=>{
+  const links=get('detail-sources');links.replaceChildren();const seen=new Set();
+  for(const [label,url] of [['地図上の参考座標の出典',c.positionSource],['個別の公式歴史資料',c.historySource],['公式所在地案内',c.addressSource],['日本城郭協会・選定一覧',c.source]]){
+   if(!url||seen.has(url))continue;let u;try{u=new URL(url)}catch{continue}if(u.protocol!=='https:')continue;seen.add(url);
+   const a=document.createElement('a');a.textContent=label;a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';links.append(a);
+  }
+ });
+ if(!run('今日の城・しおり',()=>window.CASTLE_DAILY.detail(c)))get('daily-mark-panel').hidden=true;else get('daily-mark-panel').hidden=false;
+ if(!run('訪問記録',()=>renderExtras(c)))for(const id of ['record-panel','nearby-panel','facility-panel','materials-panel','prep-panel'])get(id).hidden=true;
+ if(!run('訪問履歴・写真',()=>renderV5Detail(c)))for(const id of ['visit-history-panel','field-panel','photo-panel','history-more-panel'])get(id).hidden=true;
+ if(!run('交通・営業情報',()=>renderResearch(c)))get('research-panel').hidden=true;
+ run('詳細画面',()=>guide.mount(c));
+ guide.detailFeedback(d,errors,()=>fillDetails(c,groupName));
 }
+
 
 const inRegion=c=>region==='jp'?c.group!==3:c.group===3;
 let mapBeginner='all';const beginnerVisible=c=>window.CASTLE_GUIDE.beginnerMatches(c,mapBeginner);
@@ -241,7 +258,7 @@ function syncFullMapInsets(){
  app.style.setProperty('--full-map-update-height',Math.ceil(notice.getBoundingClientRect().height)+'px');
 }
 function setFullMap(on){clearGesture();dismissMapSearch(false);setMapTools(false);$('#app').classList.remove('show-full-search');fullMap=on;$('#app').classList.toggle('full-map',on);syncFullMapInsets();visualMotion($('#map-tools-toggle'));$('#full-map').setAttribute('aria-pressed',String(on));$('#full-map').setAttribute('aria-label',on?'\u5168\u753b\u9762\u3092\u89e3\u9664':'\u5730\u56f3\u3092\u5168\u753b\u9762\u306b\u3059\u308b');$('#full-map').textContent=on?'\u2715':'\u26f6';resize();sync();}
-$('#full-map').onclick=()=>setFullMap(!fullMap);$('#full-settings').onclick=()=>$('#settings').click();$('#full-region').onclick=()=>changeRegion(region==='jp'?'eu':'jp');$('#full-detail').onclick=()=>{if(selectedMuseum)window.CASTLE_MUSEUM_LAYER.detail(selectedMuseum);else if(extraSelected)window.CASTLE_PREMIUM.detail(extraSelected);else if(selected)fillDetails(selected,groups[selected.group]);};$('#full-clear').onclick=()=>{selected=null;extraSelected=null;selectedMuseum=null;sync()};
+$('#full-map').onclick=()=>setFullMap(!fullMap);$('#full-settings').onclick=()=>$('#settings').click();$('#full-region').onclick=()=>changeRegion(region==='jp'?'eu':'jp');$('#full-detail').onclick=openSelectedDetail;$('#full-clear').onclick=()=>{selected=null;extraSelected=null;selectedMuseum=null;sync()};
 function result(c){const b=el('button',undefined,'result');b.type='button';const mark=el('i',undefined,'mark g'+c.group);mark.style.background=pinColor(c);const d=el('div');d.append(el('b',c.name),el('small',`${c.area} · ${placeJP(c)}`),el('small',window.CASTLE_GUIDE.beginner(c).label,'beginner-list-label'));b.append(mark,d,el('span',c.group===3?'欧州':'No.'+c.num,'num'));b.onclick=()=>{if($('#list').open)$('#list').close();choose(c,true)};return b}
 function matches(c,q){const s=[c.name,c.area,placeJP(c),c.place,c.query,c.owners,c.kind,verifiedHistory[c.id]?.era,verifiedHistory[c.id]?.designation,c.group===3?'':String(c.num)].join(' ').normalize('NFKC').toLowerCase();return q.split(/\s+/).every(x=>s.includes(x));}
 function setMapTools(open){const panel=$('#map-display-tools'),changed=panel.hidden===open;panel.hidden=!open;if(open&&changed)visualMotion(panel,'panel');$('#map-tools-toggle').setAttribute('aria-expanded',String(open));if(open){dismissMapSearch(false);}}
@@ -268,7 +285,23 @@ $('#full-search').onclick=()=>{const app=$('#app');app.classList.toggle('show-fu
 for(const b of document.querySelectorAll('[data-region]'))b.onclick=()=>changeRegion(b.dataset.region);for(const b of document.querySelectorAll('[data-group]'))b.onclick=()=>{const g=+b.dataset.group;if(enabled.has(g))enabled.delete(g);else enabled.add(g);b.setAttribute('aria-pressed',String(enabled.has(g)));sync()};
 $('#map-beginner-filter').onchange=e=>{mapBeginner=e.target.value;if(selected&&!beginnerVisible(selected))selected=null;if(extraSelected&&!beginnerVisible(extraSelected))extraSelected=null;if(selectedMuseum&&!beginnerVisible(selectedMuseum))selectedMuseum=null;sync();};
 $('#zoom-in').onclick=()=>{clearGesture();zoom(1.65)};$('#zoom-out').onclick=()=>{clearGesture();zoom(1/1.65)};$('#reset').onclick=()=>{clearGesture();fit()};$('#clear').onclick=()=>{selected=null;extraSelected=null;selectedMuseum=null;sync()};$('#outline-zoom').onclick=()=>{const c=selected||extraSelected;if(!c)return;center=project(c.lon,c.lat);scale=clampScale(Math.max(scale,25000));schedule()};$('#visit').onclick=()=>{if(extraSelected){window.CASTLE_PREMIUM.toggleVisit(extraSelected);return;}if(!selected)return;const c=selected,n=Object.assign(Object.create(null),records),old=n[c.id]||{},mark=!visited(c);n[c.id]={...old,visited:mark};if(save(n)){window.CASTLE_BGM?.effect(mark?'visit':'undo');sync();if(mark)visualStamp(c.name);}};
-$('#detail-open').onclick=()=>{if(selectedMuseum)window.CASTLE_MUSEUM_LAYER.detail(selectedMuseum);else if(extraSelected)window.CASTLE_PREMIUM.detail(extraSelected);else if(selected)fillDetails(selected,groups[selected.group])};$('#detail-close').onclick=()=>$('#detail').close();
+function openSelectedDetail(){
+ const c=selectedMuseum||extraSelected||selected;if(!c){toast('地図から場所を選択してください。');return;}
+ const id=selectedMuseum?'museum-detail':extraSelected?(c.directory?'directory-castle-detail':'premium-castle-detail'):'detail';
+ const title=selectedMuseum?'museum-detail-name':extraSelected?(c.directory?'directory-name':'premium-castle-name'):'detail-title';
+ try{
+  if(selectedMuseum)window.CASTLE_MUSEUM_LAYER.detail(c);
+  else if(extraSelected)window.CASTLE_PREMIUM.detail(c);
+  else fillDetails(c,groups[c.group]);
+ }catch(e){
+  console.error('[城アプリ] 詳細を開く',e);
+  const d=document.getElementById(id),heading=document.getElementById(title);
+  if(heading)heading.textContent=c.name;
+  if(d){if(!d.open)d.showModal();window.CASTLE_GUIDE.detailFeedback(d,['詳細画面'],openSelectedDetail);}
+  else toast('詳細を開けませんでした。もう一度お試しください。');
+ }
+}
+$('#detail-open').onclick=openSelectedDetail;$('#detail-close').onclick=()=>$('#detail').close();
 
  // Offline-first exploration: no network request for search, sorting or records.
  let exploreOrigin=null,exploreGeneration=0,exploreLimit=40;
