@@ -261,7 +261,7 @@ def process(row,old,municipal=None):
     for u in remaining[:2]:
         o=fetch(row,u); o["requestedUrl"]=u
         observations=[x for x in observations if x.get("requestedUrl",x["url"])!=u]+[o]
-    if len(remaining)<=2 and not any(x["status"]=="licensed_candidate" for x in observations) and not any(x.get("kind")=="discovery" and x["status"]!="discovery_unavailable" for x in observations):
+    if len(remaining)<=2 and not any(x["status"]=="licensed_candidate" and x.get("kind")!="wiki_ccby_sa" for x in observations) and not any(x.get("kind")=="discovery" and x["status"]!="discovery_unavailable" for x in observations):
         observations=[x for x in observations if x.get("kind")!="discovery"]+[discover(row)]
     best=next((x for x in observations if x["status"]=="licensed_candidate" and x.get("kind")!="wiki_ccby_sa"),None) or next((x for x in observations if x["status"]=="licensed_candidate"),None)
     refs=[x for x in observations if x["status"]=="reference_found"]
@@ -295,7 +295,7 @@ def selftest():
     bulk.selftest()
     print("Fixture tests passed")
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--municipal-data",type=pathlib.Path);p.add_argument("--limit",type=int,default=720);p.add_argument("--wiki-requests",type=int,default=50);p.add_argument("--selftest",action="store_true");a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--municipal-data",type=pathlib.Path);p.add_argument("--limit",type=int,default=720);p.add_argument("--wiki-requests",type=int,default=50);p.add_argument("--offline",action="store_true");p.add_argument("--selftest",action="store_true");a=p.parse_args()
     selftest()
     if a.selftest: return
     if not a.repo: p.error("--repo required")
@@ -323,12 +323,12 @@ def main():
         if row["gaps"] and not any(x.get("kind")=="municipal_open" for x in old.get("observations",[])):
             store(row,apply_observation(old,row,obs))
     flush()
-    wiki_tried,wiki_matches,bulkstats=bulk.lookup(rows,previous,fetch_json,analyze,max_requests=max(0,min(a.wiki_requests,50)))
+    wiki_tried,wiki_matches,bulkstats=({}, {}, {}) if a.offline else bulk.lookup(rows,previous,fetch_json,analyze,max_requests=max(0,min(a.wiki_requests,50)))
     for rid,titles in wiki_tried.items():
         row=row_map[rid];old=previous.get(rid,{})
         merged=list(dict.fromkeys(old.get("bulkWikiTitles",[])+titles))
         store(row,apply_observation(old,row,wiki_matches.get(rid),bulkWikiTitles=merged))
-    wd_checked,wd_matches,wdstats=bulk.wikidata_lookup(rows,previous,fetch_json)
+    wd_checked,wd_matches,wdstats=(set(),{}, {}) if a.offline else bulk.wikidata_lookup(rows,previous,fetch_json)
     for rid in wd_checked:
         row=row_map[rid];store(row,apply_observation(previous.get(rid,{}),row,wd_matches.get(rid),wikidataChecked=True))
     flush()
@@ -339,7 +339,7 @@ def main():
     groups=defaultdict(deque)
     for row in pending:groups[primary_host(row,previous.get(row["id"],{}))].append(row)
     deadline=time.monotonic()+22*60
-    maximum=max(1,min(a.limit,1200)); completed=0; started=0
+    maximum=0 if a.offline else max(1,min(a.limit,1200)); completed=0; started=0
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         futures={}; busy=set()
         def refill():
