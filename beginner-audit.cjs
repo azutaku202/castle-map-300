@@ -12,6 +12,13 @@ for(const [type,items] of [['castle',[...CASTLES,...CASTLE_PREMIUM_DATA,...CASTL
  rows.push({id,name:c.name,area:c.area,type,...a});
 }
 assert.equal(rows.length,CASTLES.length+CASTLE_PREMIUM_DATA.length+CASTLE_DIRECTORY_DATA.length+CASTLE_MUSEUM_LAYER.catalogue().length);
+for(const [id,key] of [[21,'recommended'],[8,'recommended'],[89,'recommended'],[40,'conditional'],[19,'recommended'],[14,'recommended'],[23,'recommended'],[44,'recommended'],[45,'recommended'],[59,'recommended'],[43,'recommended'],[77,'recommended'],[81,'recommended'],[78,'conditional'],[17,'not_recommended'],[61,'not_recommended'],[52,'not_recommended'],[68,'not_recommended']]){
+ const c=CASTLES.find(x=>x.id===id);assert.equal(CASTLE_GUIDE.beginner(c).key,key,c.name);
+}
+assert.equal(CASTLE_GUIDE.beginner({id:'test-unknown',name:'資料が不足する試験史跡',area:'試験',kind:'城跡'}).key,'unknown');
+assert(rows.some(r=>r.key==='unknown'));
+assert(rows.every(r=>['recommended','conditional','caution','not_recommended','unknown'].includes(r.key)));
+
 const summary={version:require('./version.json').version,total:rows.length,ratings:counts,missingFields:coverage,completeEvidence:rows.filter(r=>!r.missing.length).length,stationCandidates:rows.filter(r=>r.station).length};
 const folder=process.argv[2]||'research-work';fs.mkdirSync(folder,{recursive:true});fs.writeFileSync(path.join(folder,'beginner-audit.json'),JSON.stringify({summary,rows},null,2)+'\n');
 const csv=x=>'"'+String(x??'').replace(/"/g,'""')+'"';fs.writeFileSync(path.join(folder,'beginner-audit.csv'),'\ufeff'+[['id','name','area','type','rating','evidence','missing','station','straight_km','source_urls'],...rows.map(r=>[r.id,r.name,r.area,r.type,r.label,r.evidence,r.missing.join(' / '),r.station?.name,r.station?.km,r.sources.join(' / ')])].map(r=>r.map(csv).join(',')).join('\r\n')+'\r\n');
