@@ -5,3 +5,6 @@
 既存の guide-data.js の地点IDごとの `visitGuide`、research.js の同項目、または施設レコードの `visitGuide` に、各項目ID（remains, station, access, duration, restricted, equipment, place, stamp, school）をキーとして {value, status, source, checked, note?, validUntil?, sources?} を収録できる。日付は YYYY-MM-DD、source は HTTPS、status は sourced/reference/guidance/not_applicable。期限切れの値は自動採用しない。restricted は対象外にできない。
 
 表示の追加は全件個別調査の完了を意味しない。明示的な個別資料がない項目は未確認とし、公式調査リンクから補完する。保存済みアプリでは外部検索以外はオフライン動作する。確認用: node visit-guide-regression.cjs。
+
+## 全件監査・追加調査用のツール
+`node visit-guide-audit.cjs research-work` で、全登録地点・9項目の監査JSON、表計算ソフトで開けるCSV、調査候補キューを生成する。調査キューは立入条件・交通・見学時間等を優先し、既存資料のURLと検索語を保持する。ネットワーク接続・既存データの更新は行わない。表示の実装と個別調査の完了を区別する。

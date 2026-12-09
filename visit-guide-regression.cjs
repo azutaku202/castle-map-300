@@ -12,3 +12,8 @@ m=build({...base,site:{...base.site,visitGuide:{duration:{value:'30分',source:s
 m=build({...base,site:{...base.site,visitGuide:{duration:{value:'約30分',source:src,status:'sourced',checked:'2026-12-09'}}}});assert.equal(get(m,'duration').status,'sourced');
 m=build({...base,facility:true,site:{id:'x',name:'試験遺跡',verification:'directory',status:'文化財',exhibits:'戊辰戦争',official:src},story:{metadata:true,text:'戊辰戦争',sources:[['source',src]]}});assert.equal(get(m,'school').status,'missing');
 assert.equal(Object.values(m.coverage).reduce((a,b)=>a+b,0),9);console.log('PASS: 9 fields, explicit sources, station scope, safety, stamp, curriculum, expired facts, directory records');
+
+m=build({...base,research:{route:'JR函館駅から市電、タワーまで徒歩約10分。',accessSource:src,terrain:'石段あり。公式目安は拝観45〜90分。',temporary:[{kind:'restriction',start:'2026-10-01',end:'2027-02-28',text:'工事のため北側が規制。',source:src}]},audit:{fields:{access:{value:'公園入口から徒歩約5分。',source:src},public:{value:'9時〜17時、通常の休館日は別途確認。',source:src}}}});
+assert.match(get(m,'station').value,/函館駅/);assert.match(get(m,'duration').value,/45〜90分/);assert.equal(get(m,'restricted').status,'sourced');
+m=build({...base,audit:{fields:{public:{value:'9時〜17時、通常の休館日は別途確認。',source:src}}}});assert.notEqual(get(m,'restricted').status,'sourced');
+console.log('PASS: station route fallback, recorded visit duration, date-bounded restrictions and no fake restrictions');

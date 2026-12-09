@@ -15,26 +15,31 @@ function makeVisitGuide(input){
  const visibleText=history.flatMap(x=>String(x.body).split(/(?<=。)|\n/).map(t=>({text:t.trim(),source:x.source}))).filter(x=>/現存|復元|復興|模擬天守|遺構[^。]{0,22}残|石垣[^。]{0,15}残|土塁[^。]{0,15}残|天守[^。]{0,15}(?:焼失|現存しない)/.test(x.text)).slice(0,2);
  const statusText=[a.visitStatus,bf('public').value,facility?c.status:'',facility?c.relation:''].filter(valid);
  const terrainKnown=!!terrain&&src(terrainSource),terrainGeneral=terrain||'';
- const direct=/(?:駅(?:[東西南北]口)?(?:から|より)|station[^。]{0,10}(?:from|walk))[^。、;\n]{0,14}(?:徒歩|walk)[^。、;\n]{0,12}\d+\s*(?:分|min)/i.test(rawRoute)&&!/バス|タクシー|乗車|車で|ロープウェ|bus|taxi/i.test(rawRoute);
  const scope=({trailhead_only:'登山口付近まで',entry_only:'入口まで',museum_origin:'資料館起点',museum_only:'資料館まで',taxi_only:'タクシーのみ',car_only:'自動車のみ',booking_only:'予約・催行条件あり',car_trailhead:'駐車場起点'})[a.routeScope]||'';
  const rem=legacy.history;
  if(valid(rem?.remains)&&src(rem.source))add('remains',rem.remains,'sourced',[rem.source],'現存建造物と復元・整備された部分を区別。');
  else if(visibleText.length)add('remains',visibleText.map(x=>x.text).join('\n'),'reference',visibleText.map(x=>x.source),'歴史資料に明記された内容。最新の保存・公開状況は別途確認。');
  else if(!facility&&valid(a.highlights))add('remains',a.highlights,'reference',[a.highlightsSource||a.historySource],'見どころの収録資料。現存・復元の内訳は未確認。');
+ else if(valid(bf('learning').value)&&src(bf('learning').source)&&/現存|復元|遺構|石垣|土塁|空堀|水堀|曲輪|天守|御殿|古墳|門|建造物/.test(bf('learning').value))add('remains',bf('learning').value,'reference',[bf('learning').source],'収録済みの見どころ。現存・復元の区分は個別資料で確認。',b.checked);
  else add('remains','現存建造物・遺構・復元の区分は未確認。','missing');
+ const routes=[{value:rawRoute,source:routeSource},{value:a.route,source:a.accessSource},{value:d.route,source:d.accessSource},{value:c.access,source:c.accessSource}].filter(x=>valid(x.value)&&src(x.source));
+ const stationRoute=routes.find(x=>/駅|station/i.test(x.value)&&/\d+\s*(?:分|時間|min|hour)/i.test(x.value));
+ const stationDirect=stationRoute&&/(?:駅(?:[東西南北]口)?(?:から|より)|station[^。]{0,10}(?:from|walk))[^。、;\n]{0,14}(?:徒歩|walk)[^。、;\n]{0,12}\d+\s*(?:分|min)/i.test(stationRoute.value)&&!/バス|タクシー|乗車|車で|ロープウェ|市電|bus|taxi/i.test(stationRoute.value);
  const candidate=b.station&&valid(b.station.name)&&Number.isFinite(b.station.km)?b.station:null;
  const nearNote=candidate?'地理上の駅候補：'+candidate.name+'（直線約'+candidate.km+' km）。入口・道路経路・利用可能な駅とは限りません。':'最寄り駅そのものは未確認。';
- if(rawRoute&&/駅|station/i.test(rawRoute)&&/\d+\s*(?:分|時間|min|hour)/i.test(rawRoute)&&src(routeSource))add('station',rawRoute,'reference',[routeSource,candidate?.source],(direct?'掲載駅からの徒歩案内。':'駅起点の経路または区間時間。全区間の所要時間は別途確認。')+(scope?' 確認範囲：'+scope+'。':'')+' '+nearNote,b.checked);
+ if(stationRoute)add('station',stationRoute.value,'reference',[stationRoute.source,candidate?.source],(stationDirect?'掲載駅からの徒歩案内。':'駅起点の経路または区間時間。全区間の所要時間は別途確認。')+(scope?' 確認範囲：'+scope+'。':'')+' '+nearNote,b.checked);
  else if(candidate)add('station',candidate.name+'（直線約'+candidate.km+' km）','reference',[candidate.source],'徒歩時間・バス経路は未確認。直線距離から時間を推定しません。');
  else add('station','最寄り駅・駅からの所要時間は未確認。','missing');
- if(rawRoute)add('access',rawRoute,src(routeSource)?'sourced':'reference',[routeSource],scope?'確認範囲：'+scope+'。その先の経路は未確認。':'掲載された経路。往復の運行時刻・入口は別に確認。',b.checked);
+ if(rawRoute)add('access',[...new Set([rawRoute,...routes.map(x=>x.value)])].slice(0,3).join('\n'),src(routeSource)?'sourced':'reference',[routeSource,...routes.map(x=>x.source)],scope?'確認範囲：'+scope+'。その先の経路は未確認。':'掲載された経路。往復の運行時刻・入口は別に確認。',b.checked);
  else add('access','個別の交通案内は未収録。','missing',[],'地図のピンは入口を保証しません。');
  const durCandidates=[{value:a.visitDuration,source:a.visitDurationSource},{value:d.visitDuration,source:d.visitDurationSource},{value:c.visitDuration,source:c.visitDurationSource}].filter(x=>valid(x.value)&&src(x.source));
  if(durCandidates.length)add('duration',durCandidates[0].value,'sourced',[durCandidates[0].source],'移動・待ち時間とは別。');
- else {const v=input.review?.reason||'',u=input.review?.source;if(src(u)&&/(?:見学|散策|周遊)(?:時間|コース)[^。]{0,35}(?:\d+分|\d+時間)|\d+(?:[〜～-]\d+)?時間の(?:見学|散策|周遊)コース/.test(v))add('duration',v,'reference',[u],'収録案内のモデルコース。移動時間とは区別。',input.review?.checked);else add('duration','見学時間は未確認。','missing',[],'交通時間を見学時間として転用しません。');}
- const restrictRx=/立入禁止|立ち入り禁止|立入り禁止|立ち入らない|立入制限|通行止め|通行禁止|非公開|見学不可|閉鎖|私有地|休館|休園|公開停止|上陸不可|規制区域|公開制限|立ち入りでき/;
+ else {const memo=[{value:a.terrain,source:a.terrainSource||a.accessSource},{value:d.terrain,source:d.terrainSource||d.accessSource},{value:bf('walk').value,source:bf('walk').source}].filter(x=>valid(x.value)&&src(x.source)).flatMap(x=>x.value.split(/(?<=。)|\n/).map(t=>({text:t.trim(),source:x.source}))).find(x=>/(?:見学|拝観|散策|周遊)(?:時間|の目安|目安|コース)?(?:は|約|およそ|：|:|に)?\s*\d+(?:[〜～\-–]\d+)?\s*(?:分|時間)|(?:見学|拝観|散策|周遊)(?:時間|の目安|目安|コース).{0,12}\d+(?:[〜～\-–]\d+)?\s*(?:分|時間)/.test(x.text)&&!/駅|登山口|駐車場|バス停|停留所/.test(x.text));
+ if(memo)add('duration',memo.text,'reference',[memo.source],'収録済みの案内メモ。所要時間の原文・対象範囲は再確認。');
+ else {const v=input.review?.reason||'',u=input.review?.source;if(src(u)&&/(?:見学|散策|周遊)(?:時間|コース)[^。]{0,35}(?:\d+分|\d+時間)|\d+(?:[〜～-]\d+)?時間の(?:見学|散策|周遊)コース/.test(v))add('duration',v,'reference',[u],'収録案内のモデルコース。移動時間とは区別。',input.review?.checked);else add('duration','見学時間は未確認。','missing',[],'交通時間を見学時間として転用しません。');}}
+ const restrictRx=/立入禁止|立ち入り禁止|立入り禁止|立ち入らない|立入制限|通行止め|通行禁止|非公開|見学不可|閉鎖|私有地|臨時休館|長期休館|改修休館|全面休館|臨時休園|公開停止|上陸不可|規制区域|区間が規制|方面が規制|公開制限|立ち入りでき/;
  const restrictions=[{value:a.visitStatus,source:a.visitStatusSource,checked:a.checked},{value:bf('public').value,source:bf('public').source,checked:b.checked},...(facility?[{value:c.status,source:c.official,checked:c.checked},{value:c.relation,source:c.official,checked:c.checked}]:[])].filter(x=>valid(x.value)&&src(x.source)&&restrictRx.test(x.value));
- for(const t of facility?(c.temporary||[]):[])if(t.kind==='closure'&&(!now||t.start<=now&&now<=t.end)&&valid(t.text)&&src(t.source))restrictions.push({value:t.text,source:t.source,checked:c.checked});
+ for(const t of [...(facility?c.temporary||[]:d.temporary||[]),...(facility?[]:a.temporary||[])])if(['closure','restriction'].includes(t.kind)&&now&&typeof t.start==='string'&&typeof t.end==='string'&&t.start<=now&&now<=t.end&&valid(t.text)&&src(t.source))restrictions.push({value:t.text,source:t.source,checked:facility?c.checked:d.checked||a.checked});
  if(restrictions.length)add('restricted',[...new Set(restrictions.map(x=>x.value))].join('\n'),'sourced',restrictions.map(x=>x.source),'収録されている規制のみ。これ以外が立入可能という意味ではありません。',restrictions[0].checked);
  else if(statusText.some(v=>/公開|開館|見学|開園/.test(v))&&src(bf('public').source))add('restricted',bf('public').value||'公開の案内あり','reference',[bf('public').source],'公開区域以外の制限・私有地の範囲は未確認。',b.checked);
  else add('restricted','立入可否・禁止区域は未確認。','missing',[],'柵の先・私有地・工事区域には入らず、現地掲示と管理者の案内を優先。');
@@ -51,7 +56,7 @@ function makeVisitGuide(input){
  if(stamps.length)add('stamp',stamps.map(x=>x[1]+(valid(x[2])?'（'+x[2]+'）':'')).join('\n'),'sourced',stamps.map(x=>x[3]),'設置場所・利用条件は変更される場合があります。','2026-12-03');
  else if(!facility&&(c.group===1||c.group===2))add('stamp','公式スタンプの設置場所は未収録。','missing',[],'日本城郭協会または管理施設の公式案内で確認。');
  else add('stamp','独自・公式スタンプの設置有無は未確認。','missing');
- const words=['縄文時代','弥生時代','古墳時代','大化の改新','律令','平城京','平安京','遣唐使','摂関政治','院政','鎌倉幕府','承久の乱','元寇','建武の新政','室町幕府','南北朝','応仁の乱','戦国時代','織田信長','豊臣秀吉','徳川家康','安土城','小田原攻め','関ヶ原の戦い','大坂の陣','江戸幕府','参勤交代','鎖国','開国','黒船','幕末','明治維新','戊辰戦争','箱館戦争','廃藩置県','日清戦争','日露戦争','第一次世界大戦','第二次世界大戦','大日本帝国憲法','世界遺産','ローマ帝国','十字軍','百年戦争','宗教改革','フランス革命'];
+ const words=['縄文時代','弥生時代','古墳時代','大化の改新','律令','平城京','平安京','遣唐使','摂関政治','院政','鎌倉時代','鎌倉幕府','足利氏','北条氏','承久の乱','元寇','建武の新政','室町時代','室町幕府','南北朝','応仁の乱','戦国時代','戦国大名','戦国期','織田信長','豊臣秀吉','徳川家康','安土城','小田原攻め','関ヶ原の戦い','大坂の陣','江戸時代','江戸幕府','参勤交代','鎖国','開国','黒船','幕末','明治維新','明治時代','戊辰戦争','箱館戦争','廃藩置県','日清戦争','日露戦争','第一次世界大戦','第二次世界大戦','大日本帝国憲法','世界遺産','ローマ帝国','十字軍','百年戦争','宗教改革','フランス革命'];
  const material=history.map(x=>({text:x.body,source:x.source}));if(!story.metadata&&!story.unconfirmed&&valid(story.text)&&src(story.sources?.[0]?.[1]))material.unshift({text:story.text,source:story.sources[0][1]});
  const hits=words.map(w=>({w,items:material.filter(x=>x.text.includes(w))})).filter(x=>x.items.length).slice(0,6);
  if(hits.length)add('school',hits.map(x=>x.w).join('・'),'reference',hits.flatMap(x=>x.items.map(t=>t.source)),'個別史料に明記された学習関連語。教科書の掲載有無・ページ・学年を確認したものではありません。');
