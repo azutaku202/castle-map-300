@@ -1033,13 +1033,23 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
   const s=storyModel(c,isFacility),regional=heritageContext(c),card=el('section',null,'story-card');card.dataset.level=s.metadata?'missing':s.unconfirmed?'reference':'sourced';
   card.append(el('div','教科書から地域の歴史へ','story-kicker'),el('h3',s.metadata?'個別解説の調査状況':s.kind&&s.kind!=='history'&&s.kind!=='uncertain-castle'?'施設・史跡の位置付け':'この場所のあらすじ','story-title'),el('small',s.level,'story-status'),el('h4',s.hook,'story-hook'));
   const text=el('div',null,'story-text');
-  if(s.metadata)note(text,'個別資料に基づく解説がありません。共通説明をあらすじに置き換えることはしません。');
+  if(s.metadata&&!window.CASTLE_STORY_DRAFTS?.[(isFacility?'facility:':'castle:')+c.id])note(text,'個別資料に基づく解説がありません。共通説明をあらすじに置き換えることはしません。');
   else if(s.unconfirmed)note(text,'出典との個別照合が不十分な参考概要です。伝承・諸説は確定した事実として扱いません。');
   for(const p of s.paragraphs)text.append(el('p',p));card.append(text);if(s.school){const connection=el('div',null,'story-tip');connection.append(el('strong','教科書で学ぶ歴史とのつながり'),el('p',s.school));card.append(connection)}if(s.chronology?.length){const fold=el('details',null,'story-words');fold.append(el('summary','出来事の順番を知る'));const list=el('ol',null,'story-chronology');for(const [date,body] of s.chronology){const li=el('li');li.append(el('strong',date+'：'),document.createTextNode(body));list.append(li)}fold.append(list);card.append(fold)}
   if(s.metadata){const facts=[c.era&&('収録年代：'+c.era),c.designation||c.exhibits].filter(Boolean);if(facts.length)card.append(el('p',facts.join(' ／ '),'story-metadata'))}
   if(s.look){const tip=el('div',null,'story-tip');tip.append(el('strong','現地ではここに注目'),el('p',s.look));card.append(tip);}
   const terms=s.glossary||storyTerms.filter(([word])=>s.text.includes(word)).slice(0,4);if(terms.length){const fold=el('details',null,'story-words');fold.append(el('summary','歴史用語をやさしく説明'));const dl=el('dl');for(const [word,meaning] of terms)dl.append(el('dt',word),el('dd',meaning));fold.append(dl);card.append(fold)}
   if(regional){const region=el('div',null,'story-tip');region.append(el('strong','日本遺産の地域史とのつながり'),el('p',regional.name));link(region,'文化庁・地域のストーリー ↗',regional.url);link(region,'文化庁・この構成文化財 ↗',regional.property);card.append(region)}sourceList(card,s.sources);if(s.metadata||s.unconfirmed)link(card,'公式資料を調べる ↗',officialSearch(c,'歴史 由来 文化財 公式'));
+  const d=window.CASTLE_STORY_DRAFTS?.[(isFacility?'facility:':'castle:')+c.id];
+  if(d&&storyName(d.name)===storyName(c.name)&&storyName(d.area)===storyName(c.area)){
+   const box=el('section',null,'story-tip');box.append(el('strong',d.status==='draft_ready'?'資料から読むこの場所の歴史':'個別資料から分かったこと'),el('small','自動編集・史実の最終確認前','story-status'));
+   for(const p of d.paragraphs||[])box.append(el('p',p));
+   if(d.chronology?.length){const dt=el('details',null,'story-words');dt.append(el('summary','年代・出来事'));for(const p of d.chronology)dt.append(el('p',p));box.append(dt);}
+   if(d.school?.length)box.append(el('h4','教科書とのつながり（候補）'),el('p',d.school.join(' ／ ')));
+   if(d.observations?.length){box.append(el('h4','遺構・建物について資料に書かれていること'));for(const p of d.observations)box.append(el('p',p));}
+   if(d.glossary?.length){const dt=el('details',null,'story-words'),dl=el('dl');dt.append(el('summary','歴史用語をやさしく説明'));for(const [word,meaning] of d.glossary)dl.append(el('dt',word),el('dd',meaning));dt.append(dl);box.append(dt);}
+   note(box,d.note);sourceList(box,(d.sources||[]).flatMap(x=>[[x.credit,x.url],['利用条件',x.policy],['加工データ',x.dataset]]));card.append(box);
+  }
   // Separate official source excerpts from authored history; do not promote to storyModel.
   const machine=window.CASTLE_STORY_AUTO_EVIDENCE?.[(isFacility?'facility:':'castle:')+c.id];
   if(machine&&storyName(machine.name)===storyName(c.name)&&storyName(machine.area)===storyName(c.area)){
