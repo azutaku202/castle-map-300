@@ -260,7 +260,7 @@ def remaining_urls(row,old):
     urls=list(dict.fromkeys(direct_urls(row)+[u for o in observations for u in o.get("discovered",[])]))
     tried=set(old.get("bulkWikiTitles",[]))
     # Recheck older incomplete official extractions once with the building-aware parser.
-    recheck={x.get("requestedUrl",x["url"]) for x in observations if x.get("extractVersion",1)<EXTRACT_VERSION and kind(x.get("requestedUrl",x["url"]))=="national" and (x.get("status") in ("identity_mismatch","no_individual_description","metadata_only") or (x.get("status")=="licensed_candidate" and not x.get("dateEvidence")))}
+    recheck={x.get("requestedUrl",x["url"]) for x in observations if x.get("extractVersion",1)<EXTRACT_VERSION and x.get("recheckAttemptedVersion",0)<EXTRACT_VERSION and kind(x.get("requestedUrl",x["url"]))=="national" and x.get("status") in ("identity_mismatch","no_individual_description","metadata_only","licensed_candidate")}
     todo=[u for u in urls if (u not in checked or u in recheck) and not (bulk.wiki_title(u) in tried and any(x.get("kind")=="wiki_ccby_sa" for x in observations))]
     return urls,todo
 def primary_host(row,old):
@@ -287,6 +287,7 @@ def process(row,old,municipal=None):
         o=fetch(row,u); o["requestedUrl"]=u; o["extractVersion"]=EXTRACT_VERSION
         prior=[x for x in observations if x.get("requestedUrl",x["url"])==u]
         if o["status"]!="licensed_candidate" and any(x.get("status")=="licensed_candidate" for x in prior):
+            observations=[dict(x,recheckAttemptedVersion=EXTRACT_VERSION,recheckStatus=o["status"]) if x in prior else x for x in observations]
             continue
         observations=[x for x in observations if x.get("requestedUrl",x["url"])!=u]+[o]
     # Do not repeatedly call blocked search APIs. The bulk dump supplies article discovery.
@@ -383,7 +384,7 @@ def main():
         old=previous.get(rid,{})
         store(row,apply_observation(old,row,archive_found.get(rid),japanSearchChecked=rid in archive_checked))
     flush()
-    now=stamp(); pending=[r for r in rows if r["gaps"] and (r["id"] not in previous or previous[r["id"]].get("nextCheck","")<=now or any(u not in {x.get("requestedUrl",x["url"]) for x in previous[r["id"]].get("observations",[])} for u in remaining_urls(r,previous[r["id"]])[1]))]
+    now=stamp(); pending=[r for r in rows if r["gaps"] and (r["id"] not in previous or previous[r["id"]].get("nextCheck","")<=now or any(u not in {x.get("requestedUrl",x["url"]) for x in previous[r["id"]].get("observations",[]) if x.get("extractVersion",1)>=EXTRACT_VERSION or x.get("recheckAttemptedVersion",0)>=EXTRACT_VERSION or kind(x.get("requestedUrl",x["url"]))!="national"} for u in remaining_urls(r,previous[r["id"]])[1]))]
     pending.sort(key=lambda r:(previous.get(r["id"],{}).get("attempts",0),not any(kind(u) in ("national","japan_heritage") for u in direct_urls(r)),r["id"]))
     # Keep a separate queue per host: one active job per primary origin,
     # while distinct origins proceed concurrently. Existing robots/crawl delays remain authoritative.
