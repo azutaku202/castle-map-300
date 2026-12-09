@@ -81,6 +81,28 @@ def draft(row,record,existing=None):
         candidates.append(d)
     if candidates:
         d=min(candidates,key=lambda x:(x["status"]=="reference_draft",len(x["gaps"]),-sum(map(len,x["paragraphs"]))))
+        # Fill missing, explicitly sourced fields only. Never let a second
+        # source silently rewrite a date or turn a reference into an approval.
+        # Each addition preserves its own source and original text.
+        supplements=[]
+        if d["status"]!="reference_draft":
+            for gap,field in [("school_connection","school"),("site_observation","observations"),("historical_time","chronology")]:
+                if gap not in d["gaps"] or d[field]:continue
+                donors=[x for x in candidates if x is not d and x["status"]!="reference_draft" and x.get(field) and x.get("sources") and x["sources"][0].get("evidenceDigest") and "source_identity_recheck" not in x["gaps"]]
+                if not donors:continue
+                donor=min(donors,key=lambda x:(len(x["gaps"]),-len(x[field])))
+                # A supplemental date is shown as a separate source record,
+                # not attached to an event in the primary narrative.
+                d[field]=list(donor[field])
+                d["gaps"].remove(gap)
+                supplements.append({"field":field,"values":list(donor[field]),"source":donor["sources"][0]})
+                for src in donor["sources"]:
+                    if src not in d["sources"]:d["sources"].append(src)
+            if supplements:
+                d["supplementalEvidence"]=supplements
+                d["gaps"]=unique(d["gaps"]+["supplementary_source_review"])
+                d["status"]="partial_draft"
+                d["note"]+=" 不足項目は同じ地点に対応する別資料から補ったため、出典間の整合性確認が必要です。"
     else:
         events=[]
         sources=[]
@@ -118,6 +140,13 @@ def tests():
     assert "historical_time" in draft(row,{"observations":[missing_date]})["gaps"]
     assert draft(row,{"observations":[dict(ob,kind="wiki_ccby_sa")]})["status"]=="reference_draft"
     assert "independent_official_source" in draft(row,{"observations":[dict(ob,kind="wiki_ccby_sa")]})["gaps"]
+    donor=dict(ob,url="https://example.org/2",digest="other",historyEvidence=["戦国時代の城の発掘調査で石垣と深い堀切が確認された。"],dateEvidence=[],schoolConnections=[],observationEvidence=["発掘調査で石垣と深い堀切が確認された。"])
+    primary=dict(ob,observationEvidence=[])
+    combined=draft(row,{"observations":[primary,donor]})
+    assert combined and combined["observations"] and combined["supplementalEvidence"][0]["field"]=="observations"
+    assert "site_observation" not in combined["gaps"] and "supplementary_source_review" in combined["gaps"]
+    assert combined["status"]=="partial_draft" and any(src["url"]=="https://example.org/2" for src in combined["sources"])
+    assert not draft(row,{"observations":[primary,dict(donor,kind="wiki_ccby_sa")]})["observations"]
     print("Story composition tests passed")
 def main():
     p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--selftest",action="store_true");a=p.parse_args()
