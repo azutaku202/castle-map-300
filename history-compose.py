@@ -47,19 +47,36 @@ def draft(row,record,existing=None):
         dates=unique([atom(x) for x in o.get("dateEvidence",[])+o.get("historyEvidence",[]) if isinstance(x,str) and WHEN.search(x)])
         views=unique([atom(x) for x in o.get("observationEvidence",[]) if isinstance(x,str) and len(clean(x))>=15])
         school=unique([str(x["topic"]) for x in o.get("schoolConnections",[]) if isinstance(x,dict) and x.get("topic") and x.get("evidence")])
-        if not historical or not dates: continue
+        # Building-only fields are useful individual evidence, but not a full narrative.
+        # Never confuse the designation/registration date with the architectural date.
+        fields=o.get("officialFields",{}) if o.get("kind")=="national" else {}
+        field_date=" / ".join(str(fields[k]) for k in ("era","date","year") if fields.get(k))
+        field_structure=str(fields.get("structure",""))
+        if field_date:
+            statement=row["name"]+"の建築年代について、文化庁の台帳は「"+field_date+"」と記録しています。"
+            text=unique([statement]+text)
+            dates=unique(["建築年代（台帳記載）："+field_date]+dates)
+        if field_structure:
+            observation="建物の構造・形式（台帳記載）："+field_structure
+            views=unique([observation]+views)
+            if not historical:text=unique(text+[row["name"]+"の構造・形式は「"+field_structure+"」と記録されています。"])
+        # A prose source with no date is still a useful partial draft, rather than disappearing.
+        if not historical and not (field_date and field_structure):continue
+        if not text:continue
         if not school:
             whole=" ".join(text+dates)
             for pattern,topic in [(r"琉球|三山統一|尚真王","琉球王国の成立と交流"),(r"安土桃山|豊臣秀吉|豊臣秀長|織田信長","織田・豊臣政権と全国統一"),(r"江戸時代|幕藩|藩主","江戸時代の社会"),(r"戦国|戦国大名","戦国時代の地域社会"),(r"明治|大正","近代日本の社会"),(r"中世","中世の社会")]:
                 if re.search(pattern,whole): school.append(topic)
             school=unique(school)[:3]
         gaps=[]
-        if len(text)<2 or len("".join(text))<85: gaps.append("narrative_detail")
+        if not historical or o.get("profileOnly") or len(text)<2 or len("".join(text))<85: gaps.append("narrative_detail")
+        if not dates:gaps.append("historical_time")
         if not views: gaps.append("site_observation")
         if not school: gaps.append("school_connection")
         body="\n".join(text)
         ref_only=o.get("kind")=="wiki_ccby_sa"
         if ref_only:gaps.append("independent_official_source")
+        if o.get("kind")=="national" and o.get("extractVersion",1)<2:gaps.append("source_identity_recheck")
         d={"name":row["name"],"area":row.get("area",""),"status":"reference_draft" if ref_only else ("draft_ready" if not gaps else "partial_draft"),"method":o.get("kind","licensed_extractive"),"gaps":gaps,"paragraphs":text,"school":school,"chronology":dates,"observations":views,"glossary":[[k,v] for k,v in GLOSSARY.items() if k in body][:6],"sources":[{"url":o["url"],"credit":o["credit"],"policy":o.get("policy"),"dataset":o.get("dataset"),"evidenceDigest":o["digest"],"articleUrl":o.get("articleUrl")}]+o.get("additionalSources",[]),"note":("Wikipediaの該当版からの参考抜粋（CC BY-SA 4.0）。公的資料との照合前。個別資料の確認が必要。" if ref_only else "公開資料・既存解説の文章を抜粋し、文字表記・段落を整理した自動編集版。伝承・推定は原資料の表記に従う。現地の公開状況は別途確認。")}
         candidates.append(d)
     if candidates:
@@ -88,12 +105,17 @@ def write(p,x):
     t.write_text(json.dumps(x,ensure_ascii=False,sort_keys=True,indent=2)+"\n",encoding="utf-8");t.replace(p)
 def tests():
     row={"name":"試験城跡","area":"試験県"}
-    ob={"status":"licensed_candidate","kind":"national","url":"https://example.org","credit":"試験資料","policy":"https://example.org/policy","digest":"fixture","historyEvidence":["戦国時代のこの城は1550年に築城されたと伝えられる。","発掘調査では当時の曲輪を囲む大規模な土塁と堀切の跡が確認された。","江戸時代に入り領主の居館としての役割を終えたとされる。"],"dateEvidence":["戦国時代のこの城は1550年に築城されたと伝えられる。"],"observationEvidence":["発掘調査では当時の曲輪を囲む大規模な土塁と堀切の跡が確認された。"],"schoolConnections":[{"topic":"戦国大名と地域社会","evidence":"戦国時代のこの城は1550年に築城されたと伝えられる。"}]}
+    ob={"status":"licensed_candidate","kind":"national","url":"https://example.org","credit":"試験資料","policy":"https://example.org/policy","digest":"fixture","extractVersion":2,"historyEvidence":["戦国時代のこの城は1550年に築城されたと伝えられる。","発掘調査では当時の曲輪を囲む大規模な土塁と堀切の跡が確認された。","江戸時代に入り領主の居館としての役割を終えたとされる。"],"dateEvidence":["戦国時代のこの城は1550年に築城されたと伝えられる。"],"observationEvidence":["発掘調査では当時の曲輪を囲む大規模な土塁と堀切の跡が確認された。"],"schoolConnections":[{"topic":"戦国大名と地域社会","evidence":"戦国時代のこの城は1550年に築城されたと伝えられる。"}]}
     d=draft(row,{"observations":[ob]})
     assert d and d["status"]=="draft_ready" and "と伝えられる" in d["paragraphs"][0] and d["sources"]
     assert draft(row,{"observations":[{"status":"reference_found","url":"https://example.org"}]}) is None
     assert draft(row,{"observations":[dict(ob,policy="")]}) is None
     assert draft(row,{"observations":[dict(ob,observationEvidence=[])]})["status"]=="partial_draft"
+    profile=dict(ob,historyEvidence=[],dateEvidence=[],observationEvidence=[],schoolConnections=[],officialFields={"era":"明治","year":"1902","structure":"木造二階建"},profileOnly=True,extractVersion=2)
+    p=draft(row,{"observations":[profile]})
+    assert p["status"]=="partial_draft" and "narrative_detail" in p["gaps"] and "1902" in p["paragraphs"][0]
+    missing_date=dict(ob,historyEvidence=["石垣の発掘調査で遺構が確認された。"],dateEvidence=[],extractVersion=2)
+    assert "historical_time" in draft(row,{"observations":[missing_date]})["gaps"]
     assert draft(row,{"observations":[dict(ob,kind="wiki_ccby_sa")]})["status"]=="reference_draft"
     assert "independent_official_source" in draft(row,{"observations":[dict(ob,kind="wiki_ccby_sa")]})["gaps"]
     print("Story composition tests passed")
