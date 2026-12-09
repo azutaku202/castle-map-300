@@ -33,9 +33,11 @@
   },
   "castle:dir-JMH-222119-0080": {
     "area": "静岡県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "castle:dir-JMH-222119-0080",
+    "lastChecked": "2026-12-09T14:39:48+00:00",
     "name": "社山城跡",
+    "nextCheck": "2026-12-11T14:39:48+00:00",
     "observations": [
       {
         "credit": "jp-municipal-heritage (kazuki-netizen), CC BY 4.0; original municipal source linked",
@@ -67,5 +69,22 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "castle:dir-JMH-285862-0073": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-285862-0073",
+    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "name": "温泉城",
+    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "observations": [
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B8%A9%E6%B3%89%E5%9F%8E%22+%E5%85%B5%E5%BA%AB%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_registered_individual_source"
   }
 }

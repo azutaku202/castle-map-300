@@ -73,5 +73,34 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:hk-directory-20261209-014": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-014",
+    "lastChecked": "2026-12-09T14:39:59+00:00",
+    "name": "江別市郷土資料館",
+    "nextCheck": "2026-12-09T15:39:59+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      },
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B1%9F%E5%88%A5%E5%B8%82%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "retry"
   }
 }

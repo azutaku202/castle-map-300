@@ -99,5 +99,28 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:m84-ehime-sada": {
+    "area": "愛媛県",
+    "attempts": 1,
+    "id": "facility:m84-ehime-sada",
+    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "name": "佐田岬半島ミュージアム",
+    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BD%90%E7%94%B0%E5%B2%AC%E5%8D%8A%E5%B3%B6%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_usable_description"
   }
 }

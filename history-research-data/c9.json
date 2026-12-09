@@ -81,6 +81,57 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-162027-0082": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-162027-0082",
+    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "name": "守山城跡",
+    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "observations": [
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AE%88%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E5%AF%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-332071-0027": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-332071-0027",
+    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "name": "小笹丸城跡",
+    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "observations": [
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B0%8F%E7%AC%B9%E4%B8%B8%E5%9F%8E%E8%B7%A1%22+%E5%B2%A1%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-345458-0035": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-345458-0035",
+    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "name": "宮の城跡",
+    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "observations": [
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AE%AE%E3%81%AE%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_registered_individual_source"
+  },
   "castle:dir-bunka-401-00003859": {
     "area": "岐阜県",
     "attempts": 1,
@@ -127,5 +178,28 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:hk-directory-20261209-008": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-008",
+    "lastChecked": "2026-12-09T14:39:54+00:00",
+    "name": "奈井江町郷土館",
+    "nextCheck": "2026-12-11T14:39:54+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A5%88%E4%BA%95%E6%B1%9F%E7%94%BA%E9%83%B7%E5%9C%9F%E9%A4%A8%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_usable_description"
   }
 }
