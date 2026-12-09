@@ -38,7 +38,7 @@
   const d=$('daily-dialog'),map=$('app');if(!d||!map)return;
   const active=location.hash===PAGE_HASH;if(active===!d.hidden)return;
   if(active){d.hidden=false;map.inert=true;render();d.scrollTop=0;$('daily-title').focus({preventScroll:true});}
-  else{d.hidden=true;for(const dialog of document.querySelectorAll('dialog[open]'))dialog.close();map.inert=false;$('daily-status').textContent='';if($('daily-open').getClientRects().length)$('daily-open').focus({preventScroll:true});}
+  else{d.hidden=true;for(const dialog of document.querySelectorAll('dialog[open]'))dialog.close();map.inert=false;$('daily-status').textContent='';const launcher=[$('mode-hub-open'),$('full-mode-hub-open'),$('daily-open')].find(n=>n?.getClientRects().length);launcher?.focus({preventScroll:true});}
  }
  function enterPage(){if(location.hash!==PAGE_HASH)history.pushState({castleNotebook:true},'',PAGE_HASH);syncPage()}
  function leavePage(){if(location.hash!==PAGE_HASH)return;if(history.state?.castleNotebook){history.back();}else{history.replaceState(null,'',location.pathname+location.search);syncPage();}}
