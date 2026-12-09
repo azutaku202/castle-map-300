@@ -1,0 +1,25 @@
+{
+  "facility:hk-directory-20261209-001": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-001",
+    "lastChecked": "2026-12-09T14:37:07+00:00",
+    "name": "岩見沢郷土科学館",
+    "nextCheck": "2026-12-11T14:37:07+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B2%A9%E8%A6%8B%E6%B2%A2%E9%83%B7%E5%9C%9F%E7%A7%91%E5%AD%A6%E9%A4%A8%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_usable_description"
+  }
+}

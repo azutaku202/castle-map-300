@@ -47,5 +47,28 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:m83-oka": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:m83-oka",
+    "lastChecked": "2026-12-09T14:37:06+00:00",
+    "name": "岡御殿",
+    "nextCheck": "2026-12-09T15:37:06+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3441/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3441/"
+      },
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B2%A1%E5%BE%A1%E6%AE%BF%22+%E9%AB%98%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "retry"
   }
 }

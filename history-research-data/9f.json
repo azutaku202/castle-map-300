@@ -42,5 +42,22 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "castle:134": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "castle:134",
+    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "name": "富山城",
+    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "observations": [
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AF%8C%E5%B1%B1%E5%9F%8E%22+%E5%AF%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_registered_individual_source"
   }
 }

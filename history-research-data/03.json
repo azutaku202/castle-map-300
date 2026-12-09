@@ -1,4 +1,31 @@
 {
+  "castle:Q1037684": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:Q1037684",
+    "lastChecked": "2026-12-09T14:37:08+00:00",
+    "name": "高山城",
+    "nextCheck": "2026-12-09T15:37:08+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/022/318/bichikeizu1500.pdf",
+          "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/022/318/bichikeizu4500.pdf",
+          "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/022/318/takayamajo1500.pdf"
+        ],
+        "requestedUrl": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1022317/1022318.html",
+        "status": "directory_only",
+        "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1022317/1022318.html"
+      },
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%AB%98%E5%B1%B1%E5%9F%8E%22+%E5%B2%90%E9%98%9C%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-bunka-401-436": {
     "area": "茨城県",
     "attempts": 1,
@@ -23,6 +50,32 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/436"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:municipal-JMH-042064-0019": {
+    "area": "宮城県",
+    "attempts": 0,
+    "id": "facility:municipal-JMH-042064-0019",
+    "name": "白石城（三階櫓・大手一ノ門・大手二ノ門・土塀・石垣）",
+    "observations": [
+      {
+        "credit": "jp-municipal-heritage (kazuki-netizen), CC BY 4.0; original municipal source linked",
+        "dataset": "https://github.com/kazuki-netizen/jp-municipal-heritage/tree/2303e533b4bf96d6e26d0fed7d68849e12c4be7d",
+        "dateEvidence": [
+          "蒲生氏の後、上杉氏、伊達氏の所領となり、慶長7年（1602）から伊達氏の家臣である片倉氏が白石城を居城としました。"
+        ],
+        "digest": "fadf4632692e2b66902b9c6fc27afbb162c3c0e4f84a01e1b54127537ca15010",
+        "historyEvidence": [
+          "蒲生氏の後、上杉氏、伊達氏の所領となり、慶長7年（1602）から伊達氏の家臣である片倉氏が白石城を居城としました。"
+        ],
+        "kind": "municipal_open",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by/4.0/",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://miyagi.dataeye.jp/resources/1189"
       }
     ],
     "status": "licensed_candidate"

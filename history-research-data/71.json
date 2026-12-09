@@ -1,4 +1,30 @@
 {
+  "castle:Q11475219": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "castle:Q11475219",
+    "lastChecked": "2026-12-09T14:37:08+00:00",
+    "name": "岩槻城",
+    "nextCheck": "2026-12-11T14:37:08+00:00",
+    "observations": [
+      {
+        "digest": "6b62338785855a504131c72586969f4b749f24001057aa4ac755e2d8d9ce5e65",
+        "kind": "official",
+        "requestedUrl": "https://www.city.saitama.lg.jp/004/005/006/001/005/001/002/p002206.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "さいたま市／文化財紹介 岩槻城跡",
+        "url": "https://www.city.saitama.lg.jp/004/005/006/001/005/001/002/p002206.html"
+      },
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B2%A9%E6%A7%BB%E5%9F%8E%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-bunka-401-876": {
     "area": "新潟県",
     "attempts": 1,

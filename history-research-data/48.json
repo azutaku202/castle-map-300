@@ -1,4 +1,21 @@
 {
+  "castle:110": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "castle:110",
+    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "name": "三春城",
+    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "observations": [
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%89%E6%98%A5%E5%9F%8E%22+%E7%A6%8F%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_registered_individual_source"
+  },
   "castle:91": {
     "area": "長崎県",
     "attempts": 1,
@@ -35,6 +52,33 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004220"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "castle:dir-JMH-434477-0027": {
+    "area": "熊本県",
+    "attempts": 0,
+    "id": "castle:dir-JMH-434477-0027",
+    "name": "岩尾城跡",
+    "observations": [
+      {
+        "credit": "jp-municipal-heritage (kazuki-netizen), CC BY 4.0; original municipal source linked",
+        "dataset": "https://github.com/kazuki-netizen/jp-municipal-heritage/tree/2303e533b4bf96d6e26d0fed7d68849e12c4be7d",
+        "dateEvidence": [
+          "指定番号29、指定年:S46(1971年)。"
+        ],
+        "digest": "472579f529be050af67ff23f8e6508375ef24099f9d858eabb7a0126a6cc34df",
+        "historyEvidence": [
+          "指定番号29、指定年:S46(1971年)。",
+          "貞応元年（1222）、阿蘇大宮司惟次による築城とされている。"
+        ],
+        "kind": "municipal_open",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by/4.0/",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/wiki/山都町指定文化財一覧"
       }
     ],
     "status": "licensed_candidate"

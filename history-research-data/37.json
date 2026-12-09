@@ -1,0 +1,25 @@
+{
+  "facility:m84-ehime-bunka": {
+    "area": "愛媛県",
+    "attempts": 1,
+    "id": "facility:m84-ehime-bunka",
+    "lastChecked": "2026-12-09T14:37:10+00:00",
+    "name": "愛媛文華館",
+    "nextCheck": "2026-12-11T14:37:10+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%84%9B%E5%AA%9B%E6%96%87%E8%8F%AF%E9%A4%A8%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_usable_description"
+  }
+}

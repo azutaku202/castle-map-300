@@ -1,0 +1,48 @@
+{
+  "castle:231": {
+    "area": "ギリシャ",
+    "attempts": 1,
+    "id": "castle:231",
+    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "name": "パラミディ城",
+    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "observations": [
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%91%E3%83%A9%E3%83%9F%E3%83%87%E3%82%A3%E5%9F%8E%22+%E3%82%AE%E3%83%AA%E3%82%B7%E3%83%A3&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-152111-0023": {
+    "area": "新潟県",
+    "attempts": 0,
+    "id": "castle:dir-JMH-152111-0023",
+    "name": "見附城跡",
+    "observations": [
+      {
+        "credit": "jp-municipal-heritage (kazuki-netizen), CC BY 4.0; original municipal source linked",
+        "dataset": "https://github.com/kazuki-netizen/jp-municipal-heritage/tree/2303e533b4bf96d6e26d0fed7d68849e12c4be7d",
+        "dateEvidence": [
+          "概要: 元町城山にある16世紀後半の山城跡。"
+        ],
+        "digest": "f2c8fd78fb3104ac849e1cc8408de6210690075f076e2371518c3436228e910c",
+        "historyEvidence": [
+          "概要: 元町城山にある16世紀後半の山城跡。",
+          "当時の土塁が一部残されている; 管理者: 寺社"
+        ],
+        "kind": "municipal_open",
+        "observationEvidence": [
+          "当時の土塁が一部残されている; 管理者: 寺社"
+        ],
+        "policy": "https://creativecommons.org/licenses/by/4.0/",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://www.city.mitsuke.niigata.jp/soshiki/4/1433.html"
+      }
+    ],
+    "status": "licensed_candidate"
+  }
+}

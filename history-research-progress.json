@@ -1,13 +1,16 @@
 {
-  "attempted": 240,
+  "attempted": 375,
   "batch": 120,
+  "bulkWikiCheckedCount": 0,
+  "directAttempted": 360,
   "draftCounts": {
-    "draft_ready": 105,
-    "partial_draft": 35
+    "draft_ready": 106,
+    "partial_draft": 42
   },
-  "draftsTotal": 140,
-  "machineEvidenceCount": 167,
+  "draftsTotal": 148,
+  "machineEvidenceCount": 182,
   "matchedMunicipalNarratives": 20,
+  "networkRequests": 135,
   "notice": "Machine evidence is not a completed or editorially verified story. Never publish automatically.",
   "publicationBlockers": [
     "source_review_not_complete",
@@ -16,12 +19,28 @@
   "publicationEligible": false,
   "scope": 8285,
   "statusCounts": {
-    "licensed_candidate": 167,
-    "no_usable_description": 57,
-    "retry": 16
+    "licensed_candidate": 182,
+    "no_registered_individual_source": 109,
+    "no_usable_description": 63,
+    "retry": 17,
+    "source_found": 4
   },
   "structuralGaps": 8197,
   "structuralPass": 88,
-  "unattemptedGaps": 7957,
-  "updated": "2026-12-09T14:35:55+00:00"
+  "unattemptedGaps": 7822,
+  "updated": "2026-12-09T14:37:17+00:00",
+  "wikiApiRequests": 2,
+  "wikiApiSuccesses": 0,
+  "wikiCandidateCount": 0,
+  "wikiErrors": [
+    "ValueError: robots or robots unavailable",
+    "ValueError: robots or robots unavailable"
+  ],
+  "wikiTitlesChecked": 0,
+  "wikidataCandidates": 0,
+  "wikidataChecked": 0,
+  "wikidataErrors": [
+    "ValueError: robots or robots unavailable",
+    "ValueError: robots or robots unavailable"
+  ]
 }
