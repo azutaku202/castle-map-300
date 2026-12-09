@@ -18,28 +18,35 @@
   },
   "castle:dir-JMH-063010-0003": {
     "area": "山形県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-063010-0003",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:58:46+00:00",
     "name": "畑谷城址",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-13T14:58:46+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%95%91%E8%B0%B7%E5%9F%8E%E5%9D%80%22+%E5%B1%B1%E5%BD%A2%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.yamanobe.yamagata.jp/soshiki/33/yamanobe-bunnkazai.html",
+        "status": "directory_only",
+        "url": "https://www.town.yamanobe.yamagata.jp/soshiki/33/yamanobe-bunnkazai.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-082261-0034": {
     "area": "茨城県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-082261-0034",
-    "lastChecked": "2026-12-09T14:48:56+00:00",
+    "lastChecked": "2026-12-09T14:59:31+00:00",
     "name": "額田城跡",
-    "nextCheck": "2026-12-09T15:48:56+00:00",
+    "nextCheck": "2026-12-09T15:59:31+00:00",
     "observations": [
       {
         "discovered": [
@@ -50,26 +57,56 @@
         "requestedUrl": "https://www.city.naka.lg.jp/edu-board/bunkazai/page000216.html",
         "status": "directory_only",
         "url": "https://www.city.naka.lg.jp/edu-board/bunkazai/page000216.html"
+      },
+      {
+        "digest": "fe26baf178c8825e490211bc3c15894afab46e0033696db4b5ac34d8f462df24",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.naka.lg.jp/edu-board/bunkazai/shi-bunkazai/page000640.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "68.市指定文化財【額田城跡】 | 那珂市教育委員会 | 那珂市公式ホームページ",
+        "url": "https://www.city.naka.lg.jp/edu-board/bunkazai/shi-bunkazai/page000640.html"
+      },
+      {
+        "digest": "ef48c6a1d7f9687c1aa3a07171ba8d7ff7df56433536402f784dabe1af00d0d2",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.naka.lg.jp/edu-board/bunkazai/page011584.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "額田城跡現地説明会のお知らせ | 那珂市教育委員会 | 那珂市公式ホームページ",
+        "url": "https://www.city.naka.lg.jp/edu-board/bunkazai/page011584.html"
       }
     ],
     "status": "source_found"
   },
   "castle:dir-JMH-192121-0019": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-192121-0019",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:58:32+00:00",
     "name": "旧長峰の砦跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:58:32+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%97%A7%E9%95%B7%E5%B3%B0%E3%81%AE%E7%A0%A6%E8%B7%A1%22+%E5%B1%B1%E6%A2%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "6d3b045454aceb47980bed35b6e5f9f0cc29c7570a805144290157316d68fe66",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.uenohara.yamanashi.jp/site/kyoiku/1557.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧長峰の砦跡 （史跡） - 上野原市教育委員会 - 上野原市公式ホームページ（社会教育課）",
+        "url": "https://www.city.uenohara.yamanashi.jp/site/kyoiku/1557.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-212091-0077": {
     "area": "岐阜県",
@@ -164,26 +201,33 @@
   },
   "castle:dir-nihonisan-1560": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-nihonisan-1560",
-    "lastChecked": "2026-12-09T14:35:04+00:00",
+    "lastChecked": "2026-12-09T14:58:00+00:00",
     "name": "鳴滝山城跡",
-    "nextCheck": "2026-12-10T14:35:04+00:00",
+    "nextCheck": "2026-12-13T14:58:00+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2535/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2535/"
-      },
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%B3%B4%E6%BB%9D%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2535/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2535/"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/58347.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/58347.pdf"
       }
     ],
-    "status": "retry"
+    "status": "access_restricted"
   },
   "castle:site-akizuki": {
     "area": "福岡県",
@@ -297,6 +341,53 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004555": {
+    "area": "山口県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004555",
+    "lastChecked": "2026-12-09T14:59:49+00:00",
+    "name": "旧毛利家本邸 台所付倉庫",
+    "nextCheck": "2026-12-11T14:59:49+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。"
+        ],
+        "digest": "f2b20e0c38cfb7e55040ec3c94cea150ba28f3660494cbac282c9f3d02fb7b87",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+          "旧毛利家本邸は、旧長州藩主によって近代に建設された、全体に伝統的な和風意匠を用いた住宅建築である。",
+          "大規模で複雑な構成の建築を、上質な材料や高度な木造技術による贅沢な意匠でまとめるとともに、コンクリート造や鉄骨造、機能的な配置計画など近代的な建築手法を取り入れており、近代における和風住宅の精華を示すものとして重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+          "本館の北側には家政空間をになう各建物が機能的に配置される。"
+        ],
+        "officialFields": {
+          "building": "台所付倉庫",
+          "date": "大正5年",
+          "era": "大正",
+          "structure": "鉄筋コンクリート造、建築面積56.95m2、2階建、地下1階、切妻造、北面地下冷蔵庫附属、桟瓦葺",
+          "year": "1916"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004555",
+        "schoolConnections": [
+          {
+            "evidence": "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004555"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:dir-JMH-213837-0030": {
     "area": "岐阜県",
     "attempts": 1,
@@ -389,11 +480,11 @@
   },
   "facility:municipal-JMH-202053-0093": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-202053-0093",
-    "lastChecked": "2026-12-09T14:46:45+00:00",
+    "lastChecked": "2026-12-09T14:59:11+00:00",
     "name": "飯田藩主堀家の墓所",
-    "nextCheck": "2026-12-09T15:46:45+00:00",
+    "nextCheck": "2026-12-13T14:59:11+00:00",
     "observations": [
       {
         "discovered": [
@@ -402,6 +493,16 @@
         "requestedUrl": "https://www.city.iida.lg.jp/site/bunkazai/shitei-list.html",
         "status": "directory_only",
         "url": "https://www.city.iida.lg.jp/site/bunkazai/shitei-list.html"
+      },
+      {
+        "digest": "f7b5404bd2e276aba0f9abd45fa8dcf43659a9bbf25346fcd222ff6afbe11b8a",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.iida.lg.jp/site/bunkazai/horikenobosho.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "飯田藩主堀家の墓所 - 飯田市ホームページ",
+        "url": "https://www.city.iida.lg.jp/site/bunkazai/horikenobosho.html"
       }
     ],
     "status": "source_found"

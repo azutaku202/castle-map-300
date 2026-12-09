@@ -1,45 +1,59 @@
 {
   "castle:dir-JMH-152137-0010": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152137-0010",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:59:50+00:00",
     "name": "渡部城址",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:59:50+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B8%A1%E9%83%A8%E5%9F%8E%E5%9D%80%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.tsubame.niigata.jp/soshiki/kyoiku/3/10564/15/966.html",
+        "status": "directory_only",
+        "url": "https://www.city.tsubame.niigata.jp/soshiki/kyoiku/3/10564/15/966.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-182052-0049": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-182052-0049",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:57:42+00:00",
     "name": "戌山城址",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:57:42+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%88%8C%E5%B1%B1%E5%9F%8E%E5%9D%80%22+%E7%A6%8F%E4%BA%95%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/shokai/bunkazai.html",
+        "status": "directory_only",
+        "url": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/shokai/bunkazai.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-282235-0007": {
     "area": "兵庫県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-282235-0007",
-    "lastChecked": "2026-12-09T14:45:14+00:00",
+    "lastChecked": "2026-12-09T14:57:44+00:00",
     "name": "高見城跡",
-    "nextCheck": "2026-12-09T15:45:14+00:00",
+    "nextCheck": "2026-12-13T14:57:44+00:00",
     "observations": [
       {
         "discovered": [
@@ -48,26 +62,43 @@
         "requestedUrl": "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/1891.html",
         "status": "directory_only",
         "url": "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/1891.html"
+      },
+      {
+        "digest": "0372d378af88eb2966b33fe61375eaaa569fd5c3807a0c6552eea261938f2a2b",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/2556.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "高見城跡／丹波市ホームページ",
+        "url": "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/2556.html"
       }
     ],
     "status": "source_found"
   },
   "castle:dir-JMH-384844-0045": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-384844-0045",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:57:53+00:00",
     "name": "親行ヶ森城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-09T15:57:53+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%A6%AA%E8%A1%8C%E3%83%B6%E6%A3%AE%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "castle:dir-JMH-393649-0024": {
     "area": "高知県",
@@ -194,6 +225,91 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004304"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004412": {
+    "area": "島根県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004412",
+    "lastChecked": "2026-12-09T14:57:37+00:00",
+    "name": "木幡家住宅（島根県松江市宍道町） 新奥座敷棟",
+    "nextCheck": "2026-12-11T14:57:37+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋背後の座敷群は,主に明治時代に整えられた上質なつくりの接客施設で,主屋と一体となって屋敷構えを構成しており,価値が高い。"
+        ],
+        "digest": "adc08ae4b048d3380f040ed85dd1cfd20e564ff8d23c0601e80affc8e6f817a2",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋背後の座敷群は,主に明治時代に整えられた上質なつくりの接客施設で,主屋と一体となって屋敷構えを構成しており,価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋背後の座敷群は,主に明治時代に整えられた上質なつくりの接客施設で,主屋と一体となって屋敷構えを構成しており,価値が高い。",
+          "また,江戸末期にさかのぼる土蔵などの附属建物や宅地も旧態をよくとどめ,山陰地方における商家の特徴を理解する上で重要である。"
+        ],
+        "officialFields": {
+          "building": "新奥座敷棟",
+          "date": "文久4",
+          "era": "江戸末期",
+          "structure": "桁行七・六メートル、梁間六・七メートル、二階建、入母屋造及び切妻造、北面廊下附属、西面新座敷棟に接続、桟瓦葺",
+          "year": "1864"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004412",
+        "schoolConnections": [
+          {
+            "evidence": "主屋背後の座敷群は,主に明治時代に整えられた上質なつくりの接客施設で,主屋と一体となって屋敷構えを構成しており,価値が高い。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004412"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004527": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004527",
+    "lastChecked": "2026-12-09T14:59:21+00:00",
+    "name": "旧村山家住宅 玄関棟",
+    "nextCheck": "2026-12-11T14:59:21+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "書院棟は大正7年上棟の大型和風建築で、三階を望楼とするなど複雑な立面構成をもち、内部には広大かつ優美な意匠の大広間を備える。",
+          "また茶室棟は明治44年上棟の茶室玄庵を中心とした瀟洒な建築である。"
+        ],
+        "digest": "2053ecabed9d9a2c2c3560eff43b39c5b4550f8702db94ea59b98cb6ccc792f6",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "書院棟は大正7年上棟の大型和風建築で、三階を望楼とするなど複雑な立面構成をもち、内部には広大かつ優美な意匠の大広間を備える。",
+          "また茶室棟は明治44年上棟の茶室玄庵を中心とした瀟洒な建築である。",
+          "旧村山家住宅は、阪神間に展開した邸宅群の先駆をなした大規模住宅で、優れた意匠をもつ洋館と、書院棟、茶室棟などの和風建築が一体的かつ極めて良好に保存されており、高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "玄関棟",
+          "date": "大正7年",
+          "era": "大正",
+          "structure": "木造、建築面積178.66平方メートル、一部地下1階、入母屋造、桟瓦葺、東面車寄唐破風造、檜皮葺、南面及び西面渡廊下附属、桟瓦葺",
+          "year": "1918"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004527",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004527"
       }
     ],
     "status": "licensed_candidate"

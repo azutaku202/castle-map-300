@@ -80,20 +80,27 @@
   },
   "castle:dir-JMH-032140-0054": {
     "area": "岩手県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-032140-0054",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:58:24+00:00",
     "name": "上姉体館跡",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:58:24+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%8A%E5%A7%89%E4%BD%93%E9%A4%A8%E8%B7%A1%22+%E5%B2%A9%E6%89%8B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.oshu.iwate.jp/opendata/5/3100.html",
+        "status": "directory_only",
+        "url": "https://www.city.oshu.iwate.jp/opendata/5/3100.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-033049-0038": {
     "area": "岩手県",
@@ -154,20 +161,27 @@
   },
   "castle:dir-JMH-222267-0068": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-222267-0068",
-    "lastChecked": "2026-12-09T14:39:48+00:00",
+    "lastChecked": "2026-12-09T14:59:24+00:00",
     "name": "穴ヶ谷城跡",
-    "nextCheck": "2026-12-11T14:39:48+00:00",
+    "nextCheck": "2026-12-13T14:59:24+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%A9%B4%E3%83%B6%E8%B0%B7%E5%9F%8E%E8%B7%A1%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.makinohara.shizuoka.jp/site/makinohara-life/1587.html",
+        "status": "directory_only",
+        "url": "https://www.city.makinohara.shizuoka.jp/site/makinohara-life/1587.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-232211-0052": {
     "area": "愛知県",
@@ -194,20 +208,26 @@
   },
   "castle:dir-JMH-382060-0065": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382060-0065",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:58:25+00:00",
     "name": "象ケ森城址",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:58:25+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%B1%A1%E3%82%B1%E6%A3%AE%E5%9F%8E%E5%9D%80%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.saijo.ehime.jp/uploaded/attachment/62415.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/62415.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-442127-0204": {
     "area": "大分県",
@@ -251,6 +271,99 @@
       }
     ],
     "status": "source_found"
+  },
+  "facility:bunka-102-00004545": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004545",
+    "lastChecked": "2026-12-09T14:59:36+00:00",
+    "name": "旧朴舘家住宅（岩手県二戸郡一戸町） 主屋",
+    "nextCheck": "2026-12-11T14:59:36+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、文久二年(一八六二)頃の建築と伝え、桁行二九・九メートル、梁間一六・四メートルと大規模で、屋根は寄棟造、茅葺で、棟を芝棟として煙出しを上げる。",
+          "土蔵は、墨書から明治十六年頃の建築とわかる。"
+        ],
+        "digest": "758c65b08ab17fcbc54662754dc4800d757c89d791de6dec04aff0d97dcec9bd",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧朴舘家住宅(岩手県二戸郡一戸町) 二棟 主屋、土蔵、土地 旧朴舘家住宅は、岩手県北部に位置する一戸町のほぼ中央、旧奥州街道沿いの山あいに所在する。",
+          "朴舘家は十八世紀頃に当地に居を構えたのち、周辺の山林などを取得し、江戸後期から昭和初期にいたるまで広大な山林と田畑を所有していたとみられる。",
+          "主屋は、文久二年(一八六二)頃の建築と伝え、桁行二九・九メートル、梁間一六・四メートルと大規模で、屋根は寄棟造、茅葺で、棟を芝棟として煙出しを上げる。",
+          "土蔵は、墨書から明治十六年頃の建築とわかる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧朴舘家住宅(岩手県二戸郡一戸町) 二棟 主屋、土蔵、土地 旧朴舘家住宅は、岩手県北部に位置する一戸町のほぼ中央、旧奥州街道沿いの山あいに所在する。",
+          "緩やかな北斜面の敷地中央に主屋を東面して構え、西側に土蔵を南面して建てる。",
+          "旧朴舘家住宅の主屋は、平成二年五月一日付で岩手県指定有形文化財となり、同四年に朴舘家から一戸町に寄付されている。",
+          "主屋は、文久二年(一八六二)頃の建築と伝え、桁行二九・九メートル、梁間一六・四メートルと大規模で、屋根は寄棟造、茅葺で、棟を芝棟として煙出しを上げる。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "文久2年",
+          "era": "江戸末期",
+          "structure": "桁行29.9m、梁間16.4m、寄棟造、茅葺",
+          "year": "1862"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004545",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004545"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004559": {
+    "area": "山口県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004559",
+    "lastChecked": "2026-12-09T14:59:57+00:00",
+    "name": "旧毛利家本邸 石橋",
+    "nextCheck": "2026-12-11T14:59:57+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。"
+        ],
+        "digest": "908ba3f9ced4728fb14fe4a83e9062dce207833bb0fe3262aafdd6db37dd5bf6",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+          "旧毛利家本邸は、旧長州藩主によって近代に建設された、全体に伝統的な和風意匠を用いた住宅建築である。",
+          "大規模で複雑な構成の建築を、上質な材料や高度な木造技術による贅沢な意匠でまとめるとともに、コンクリート造や鉄骨造、機能的な配置計画など近代的な建築手法を取り入れており、近代における和風住宅の精華を示すものとして重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+          "本館の北側には家政空間をになう各建物が機能的に配置される。"
+        ],
+        "officialFields": {
+          "building": "石橋",
+          "date": "大正5年",
+          "era": "大正",
+          "structure": "鉄筋コンクリート造単アーチ橋、橋長6.4m、石造高欄付",
+          "year": "1916"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004559",
+        "schoolConnections": [
+          {
+            "evidence": "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004559"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-139-6167": {
     "area": "福井県",
@@ -315,13 +428,24 @@
   },
   "facility:guide-56-6108": {
     "area": "兵庫県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-56-6108",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:01+00:00",
     "name": "山城の郷 交流の館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:01+00:00",
+    "observations": [
+      {
+        "digest": "594b5268ff1fa149ca3e90fdf90d9d597b83b12a5f3c8e8ef032da12fcbff69a",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.asago.hyogo.jp/soshiki/24/27730.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "山城の郷交流の館 - 朝来市公式ホームページ",
+        "url": "https://www.city.asago.hyogo.jp/soshiki/24/27730.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:hist-20261209-tokyo-kyu-shiba-rikyu": {
     "area": "東京都",

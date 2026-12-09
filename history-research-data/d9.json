@@ -1,11 +1,11 @@
 {
   "castle:Q2970702": {
     "area": "京都府",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:Q2970702",
-    "lastChecked": "2026-12-09T14:47:00+00:00",
+    "lastChecked": "2026-12-09T14:58:22+00:00",
     "name": "勝龍寺城",
-    "nextCheck": "2026-12-09T15:47:00+00:00",
+    "nextCheck": "2026-12-09T15:58:22+00:00",
     "observations": [
       {
         "discovered": [
@@ -16,6 +16,19 @@
         "requestedUrl": "https://www.city.nagaokakyo.lg.jp/0000011496.html",
         "status": "directory_only",
         "url": "https://www.city.nagaokakyo.lg.jp/0000011496.html"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nagaokakyo.lg.jp/cmsfiles/contents/0000001/1138/450flyer.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.nagaokakyo.lg.jp/cmsfiles/contents/0000001/1138/450flyer.pdf"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nagaokakyo.lg.jp/0000009774.html",
+        "status": "directory_only",
+        "url": "https://www.city.nagaokakyo.lg.jp/0000009774.html"
       }
     ],
     "status": "source_found"
@@ -344,11 +357,11 @@
   },
   "facility:reg-20261209-sanuki-kokufu": {
     "area": "香川県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:reg-20261209-sanuki-kokufu",
-    "lastChecked": "2026-12-09T14:54:50+00:00",
+    "lastChecked": "2026-12-09T15:00:00+00:00",
     "name": "讃岐国府跡",
-    "nextCheck": "2026-12-09T15:54:50+00:00",
+    "nextCheck": "2026-12-13T15:00:00+00:00",
     "observations": [
       {
         "discovered": [
@@ -358,6 +371,12 @@
         "requestedUrl": "https://www.pref.kagawa.lg.jp/maibun/maibun/",
         "status": "directory_only",
         "url": "https://www.pref.kagawa.lg.jp/maibun/maibun/"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.pref.kagawa.lg.jp/documents/15178/kokufukaisi.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.pref.kagawa.lg.jp/documents/15178/kokufukaisi.pdf"
       }
     ],
     "status": "source_found"

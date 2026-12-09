@@ -1,20 +1,30 @@
 {
   "castle:110": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:110",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:58:41+00:00",
     "name": "三春城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:58:41+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%89%E6%98%A5%E5%9F%8E%22+%E7%A6%8F%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "6899e8d039be420d8f2a8a70b5dfa652ddbbdb97d58d1d3a0ff8cf8423633e0b",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.miharu.fukushima.jp/soshiki/19/rekimincolumn16.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "三春の文化財6 三春城｜歴民コラム｜三春町歴史民俗資料館 | 歴史民俗資料館 | 三春町ホームページ",
+        "url": "https://www.town.miharu.fukushima.jp/soshiki/19/rekimincolumn16.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:91": {
     "area": "長崎県",
@@ -58,11 +68,11 @@
   },
   "castle:dir-JMH-131121-0026": {
     "area": "東京都",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-131121-0026",
-    "lastChecked": "2026-12-09T14:47:45+00:00",
+    "lastChecked": "2026-12-09T14:59:43+00:00",
     "name": "奥沢城跡",
-    "nextCheck": "2026-12-09T15:47:45+00:00",
+    "nextCheck": "2026-12-13T14:59:43+00:00",
     "observations": [
       {
         "discovered": [
@@ -71,6 +81,16 @@
         "requestedUrl": "https://www.city.setagaya.lg.jp/mokuji/bunka/001/004/d00004051.html",
         "status": "directory_only",
         "url": "https://www.city.setagaya.lg.jp/02059/3397.html"
+      },
+      {
+        "digest": "f8521d7381f4f5ccc7a689a38bdea416c6ce36fc1a40253f59f7cc5bf820d26b",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.setagaya.lg.jp/02059/3475.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "奥沢城跡 | 世田谷区公式ホームページ",
+        "url": "https://www.city.setagaya.lg.jp/02059/3475.html"
       }
     ],
     "status": "source_found"
@@ -243,13 +263,24 @@
   },
   "facility:guide-103-6141": {
     "area": "青森県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-103-6141",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:01+00:00",
     "name": "青森市中世の館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:01+00:00",
+    "observations": [
+      {
+        "digest": "05cbb9d447f51c053ab60fdcf2892c885653b5cc50462a7c80100842c791472e",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005230/1005231/1005240.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "青森市中世の館（旧坪田家住宅含む） │ 青森市",
+        "url": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005230/1005231/1005240.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:guide-Q11535106-6387": {
     "area": "新潟県",
@@ -307,11 +338,11 @@
   },
   "facility:m-20261209-tochigi": {
     "area": "栃木県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m-20261209-tochigi",
-    "lastChecked": "2026-12-09T14:55:09+00:00",
+    "lastChecked": "2026-12-09T14:59:59+00:00",
     "name": "栃木県立博物館",
-    "nextCheck": "2026-12-09T15:55:09+00:00",
+    "nextCheck": "2026-12-13T14:59:59+00:00",
     "observations": [
       {
         "digest": "058d114754495a8827b038b4f07db6401e0dede03c6d5c4476c84cc70832fd07",
@@ -332,6 +363,16 @@
         "structuredEvents": [],
         "title": "栃木県立博物館 -Tochigi Prefectural Museum-",
         "url": "https://www.muse.pref.tochigi.lg.jp/info/list.html"
+      },
+      {
+        "digest": "0e52f420cd7b6b18cb88bcc7ea6baa254a977f1c1b50359da923afb5bc47f67e",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.muse.pref.tochigi.lg.jp/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "栃木県立博物館 -Tochigi Prefectural Museum-",
+        "url": "https://www.muse.pref.tochigi.lg.jp/"
       }
     ],
     "status": "source_found"

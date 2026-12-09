@@ -34,20 +34,27 @@
   },
   "castle:dir-JMH-322032-0029": {
     "area": "島根県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-322032-0029",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:59:17+00:00",
     "name": "鳶ヶ巣城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:59:17+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%B3%B6%E3%83%B6%E5%B7%A3%E5%9F%8E%E8%B7%A1%22+%E5%B3%B6%E6%A0%B9%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.izumo.shimane.jp/www/contents/1142485283146/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.izumo.shimane.jp/www/contents/1142485283146/index.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-334618-0035": {
     "area": "岡山県",
@@ -96,11 +103,11 @@
   },
   "facility:m83-fukuyama": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m83-fukuyama",
-    "lastChecked": "2026-12-09T14:55:11+00:00",
+    "lastChecked": "2026-12-09T14:57:34+00:00",
     "name": "広島県立歴史博物館（ふくやま草戸千軒ミュージアム）",
-    "nextCheck": "2026-12-09T15:55:11+00:00",
+    "nextCheck": "2026-12-13T14:57:34+00:00",
     "observations": [
       {
         "digest": "f8c236dc047271d5c5a501d2d135e3d135abcaab0aae81a8ca7c3ad7592ecc59",
@@ -118,17 +125,24 @@
         "requestedUrl": "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/289371.html",
         "status": "directory_only",
         "url": "https://www.city.fukuyama.hiroshima.jp/site/miryoku2023/289371.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "directory_only",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
       }
     ],
     "status": "source_found"
   },
   "facility:m84-okinawa-yaeyama": {
     "area": "沖縄県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m84-okinawa-yaeyama",
-    "lastChecked": "2026-12-09T14:47:32+00:00",
+    "lastChecked": "2026-12-09T14:57:35+00:00",
     "name": "石垣市立八重山博物館",
-    "nextCheck": "2026-12-09T15:47:32+00:00",
+    "nextCheck": "2026-12-13T14:57:35+00:00",
     "observations": [
       {
         "discovered": [],
@@ -141,17 +155,27 @@
         "requestedUrl": "https://museum.bunka.go.jp/guide/",
         "status": "directory_only",
         "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "digest": "0d990ecdd8b225356cb48802942302cd8fa8d5dea8142eeb65a50135a1772305",
+        "extractVersion": 2,
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%9E%A3%E5%B8%82%E7%AB%8B%E5%85%AB%E9%87%8D%E5%B1%B1%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "石垣市立八重山博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%9E%A3%E5%B8%82%E7%AB%8B%E5%85%AB%E9%87%8D%E5%B1%B1%E5%8D%9A%E7%89%A9%E9%A4%A8"
       }
     ],
-    "status": "no_usable_description"
+    "status": "source_found"
   },
   "facility:m84-yanagawa": {
     "area": "福岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m84-yanagawa",
-    "lastChecked": "2026-12-09T14:45:01+00:00",
+    "lastChecked": "2026-12-09T14:59:56+00:00",
     "name": "柳川古文書館",
-    "nextCheck": "2026-12-09T15:45:01+00:00",
+    "nextCheck": "2026-12-09T15:59:56+00:00",
     "observations": [
       {
         "discovered": [
@@ -163,10 +187,21 @@
         "url": "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/komonjyokan/komonjo_annai.html"
       },
       {
+        "extractVersion": 2,
         "reason": "HTTPError: HTTP Error 404: Not Found",
         "requestedUrl": "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/komonjo_gaiyo.html",
         "status": "unavailable",
         "url": "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/komonjo_gaiyo.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/",
+          "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/komonjyokan/"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/komonjyokan/13967.html",
+        "status": "directory_only",
+        "url": "https://www.city.yanagawa.fukuoka.jp/rekishibunka/shisetsu/komonjyo/komonjyokan/13967.html"
       }
     ],
     "status": "source_found"

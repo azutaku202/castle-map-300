@@ -27,20 +27,27 @@
   },
   "castle:dir-JMH-152234-0002": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152234-0002",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:58:00+00:00",
     "name": "堀越館跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:58:00+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A0%80%E8%B6%8A%E9%A4%A8%E8%B7%A1%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.agano.niigata.jp/soshiki/shogaigakushuka/rekishi_bunkazai/1/3021.html",
+        "status": "directory_only",
+        "url": "https://www.city.agano.niigata.jp/soshiki/shogaigakushuka/rekishi_bunkazai/1/3021.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-192091-0093": {
     "area": "山梨県",
@@ -180,21 +187,43 @@
   },
   "facility:guide-193-6216": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-193-6216",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:56+00:00",
     "name": "臼杵市歴史資料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:59:56+00:00",
+    "observations": [
+      {
+        "digest": "e98f937db325554e07c430022d5d2b2a95b4de2812a6ab3295716521e6bd7c1b",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.usuki.oita.jp/categories/shimin/kyoiku/rekishi/rekishi_shiryokan",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "臼杵市歴史資料館 | 臼杵市役所",
+        "url": "https://www.city.usuki.oita.jp/categories/shimin/kyoiku/rekishi/rekishi_shiryokan"
+      },
+      {
+        "discovered": [
+          "https://www.city.usuki.oita.jp/categories/shimin/kyoiku/rekishi/rekishi_shiryokan/",
+          "https://www.city.usuki.oita.jp/docs/2022060300010/file_contents/R8springkikakuten.pdf",
+          "https://www.city.usuki.oita.jp/docs/2022060300010/file_contents/R8summertkikakuten.pdf"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.usuki.oita.jp/docs/2022060300010/",
+        "status": "directory_only",
+        "url": "https://www.city.usuki.oita.jp/docs/2022060300010/"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:hk-directory-20261209-005": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hk-directory-20261209-005",
-    "lastChecked": "2026-12-09T14:54:49+00:00",
+    "lastChecked": "2026-12-09T14:57:31+00:00",
     "name": "滝川市郷土館",
-    "nextCheck": "2026-12-09T15:54:49+00:00",
+    "nextCheck": "2026-12-13T14:57:31+00:00",
     "observations": [
       {
         "discovered": [],
@@ -209,9 +238,19 @@
         "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
         "status": "directory_only",
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "digest": "218154b6c0fe05304cdf911e5b4646a93d79b9284b139ee4d29c4ae8cf10cc1f",
+        "extractVersion": 2,
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E5%B7%9D%E5%B8%82%E9%83%B7%E5%9C%9F%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "滝川市郷土館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E5%B7%9D%E5%B8%82%E9%83%B7%E5%9C%9F%E9%A4%A8"
       }
     ],
-    "status": "no_usable_description"
+    "status": "source_found"
   },
   "facility:m87-koori-guide": {
     "area": "福島県",

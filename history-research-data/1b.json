@@ -75,37 +75,53 @@
   },
   "castle:dir-JMH-122131-0022": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-122131-0022",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:57:43+00:00",
     "name": "大関城址",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:57:43+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%A7%E9%96%A2%E5%9F%8E%E5%9D%80%22+%E5%8D%83%E8%91%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.togane.chiba.jp/0000000422.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.togane.chiba.jp/soshiki/7-4-0-0-0_4.html",
+        "status": "directory_only",
+        "url": "https://www.city.togane.chiba.jp/soshiki/7-4-0-0-0_4.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-152234-0035": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152234-0035",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:58:56+00:00",
     "name": "笹岡城址",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:58:56+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%AC%B9%E5%B2%A1%E5%9F%8E%E5%9D%80%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.agano.niigata.jp/soshiki/shogaigakushuka/rekishi_bunkazai/1/3021.html",
+        "status": "directory_only",
+        "url": "https://www.city.agano.niigata.jp/soshiki/shogaigakushuka/rekishi_bunkazai/1/3021.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-173614-0012": {
     "area": "石川県",
@@ -306,13 +322,28 @@
   },
   "facility:hist-20261209-mie-ozu": {
     "area": "三重県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-mie-ozu",
-    "lastChecked": "2026-12-09T14:43:01+00:00",
+    "lastChecked": "2026-12-09T14:57:37+00:00",
     "name": "旧小津清左衛門家",
-    "nextCheck": "2026-12-11T14:43:01+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:57:37+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.matsusaka.mie.jp/site/culture-info/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.matsusaka.mie.jp/site/culture-info/index.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.matsusaka.mie.jp/site/kanko/spotinfo.html",
+        "status": "directory_only",
+        "url": "https://www.city.matsusaka.mie.jp/site/kanko/spotinfo.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:m-20261209-chiba-city": {
     "area": "千葉県",

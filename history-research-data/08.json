@@ -25,20 +25,26 @@
   },
   "castle:dir-JMH-072133-0052": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-072133-0052",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:58:15+00:00",
     "name": "湯館山城",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-13T14:58:15+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B9%AF%E9%A4%A8%E5%B1%B1%E5%9F%8E%22+%E7%A6%8F%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.kitakata.fukushima.jp/uploaded/attachment/51807.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.kitakata.fukushima.jp/uploaded/attachment/51807.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-332097-0005": {
     "area": "岡山県",
@@ -68,11 +74,11 @@
   },
   "castle:dir-JMH-443417-0006": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-443417-0006",
-    "lastChecked": "2026-12-09T14:48:02+00:00",
+    "lastChecked": "2026-12-09T15:00:07+00:00",
     "name": "暘谷城趾",
-    "nextCheck": "2026-12-09T15:48:02+00:00",
+    "nextCheck": "2026-12-13T15:00:07+00:00",
     "observations": [
       {
         "discovered": [
@@ -81,6 +87,13 @@
         "requestedUrl": "https://www.town.hiji.lg.jp/gyoseijoho/shisetsuannai/shiryokan_kinenkan/bunkazai-lists.html",
         "status": "directory_only",
         "url": "https://www.town.hiji.lg.jp/gyoseijoho/shisetsuannai/shiryokan_kinenkan/bunkazai-lists.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.hiji.lg.jp/gyoseijoho/shisetsuannai/shiryokan_kinenkan/914.html",
+        "status": "directory_only",
+        "url": "https://www.town.hiji.lg.jp/gyoseijoho/shisetsuannai/shiryokan_kinenkan/914.html"
       }
     ],
     "status": "source_found"
@@ -169,6 +182,85 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004434": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004434",
+    "lastChecked": "2026-12-09T14:57:47+00:00",
+    "name": "杉本家住宅 中蔵",
+    "nextCheck": "2026-12-11T14:57:47+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "26b8e4782b4bd1e3a8c5a2e5e70779334f96d6fb449f08d6cf8976e6b1ef9443",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は、表側の店舗部と裏手の居室部を玄関で結ぶ表屋造(おもてやづくり)の形式で、主屋の後方に大蔵、隅蔵、中蔵が並び建ち、屋敷の周囲には高塀を廻らせる。",
+          "杉本家住宅の主屋は、伝統的な京都の町家形式をよく示し、保存状況も良好で、市内に現存する大規模な町家建築として、高い歴史的価値を有している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、表側の店舗部と裏手の居室部を玄関で結ぶ表屋造(おもてやづくり)の形式で、主屋の後方に大蔵、隅蔵、中蔵が並び建ち、屋敷の周囲には高塀を廻らせる。",
+          "杉本家住宅の主屋は、伝統的な京都の町家形式をよく示し、保存状況も良好で、市内に現存する大規模な町家建築として、高い歴史的価値を有している。"
+        ],
+        "officialFields": {
+          "building": "中蔵",
+          "date": "文政5以前",
+          "era": "江戸後期",
+          "structure": "土蔵造、建築面積23.50平方メートル、二階建、切妻造、本瓦葺、南面庇付、桟瓦葺",
+          "year": "1822以前"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004434",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004434"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004517": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004517",
+    "lastChecked": "2026-12-09T14:59:02+00:00",
+    "name": "旧外川家住宅（山梨県富士吉田市上吉田） 離座敷",
+    "nextCheck": "2026-12-11T14:59:02+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "ddd0123232e67efef15b4b1ab431ad91906e8e860e0f624cf0642374d90fe312",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "街路から奥まった敷地に、主屋と離座敷が前後に並び建つ、富士山御師住宅の典型的な屋敷構えをもつ。",
+          "主屋は明和5年(1768)の建築で、年代の明らかなものとしては最も古い富士山御師住宅の遺構である。",
+          "また江戸末期の建築とみられる離座敷は、中央部に神殿を備え、背面に上段の間をつくるなど、富士信仰の流行とともに発展した姿をよくとどめており、この点でも高い歴史的価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "街路から奥まった敷地に、主屋と離座敷が前後に並び建つ、富士山御師住宅の典型的な屋敷構えをもつ。",
+          "主屋は明和5年(1768)の建築で、年代の明らかなものとしては最も古い富士山御師住宅の遺構である。",
+          "このほか中門や水路なども、特徴的な敷地割とともに良好に保存されており貴重である。"
+        ],
+        "officialFields": {
+          "building": "離座敷",
+          "date": "江戸末期",
+          "era": "江戸末期",
+          "structure": "桁行15.5メートル、梁間8.2メートル、切妻造、東西各面下屋附属、鉄板葺、渡廊下 桁行4.5メートル、梁間3.0メートル、南面下屋附属、切妻造、鉄板葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004517",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004517"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-247-6268": {
     "area": "スペイン",
     "attempts": 1,
@@ -191,13 +283,21 @@
   },
   "facility:guide-Q2968200-6358": {
     "area": "宮崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q2968200-6358",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T15:00:02+00:00",
     "name": "綾城（城内歴史資料館）",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T15:00:02+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.aya.miyazaki.jp/site/tour-guide/1187.html",
+        "status": "directory_only",
+        "url": "https://www.town.aya.miyazaki.jp/site/tour-guide/1187.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:hk-directory-20261209-023": {
     "area": "北海道",

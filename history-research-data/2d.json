@@ -25,28 +25,35 @@
   },
   "castle:dir-JMH-035220-0005": {
     "area": "岩手県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-035220-0005",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:58:37+00:00",
     "name": "典膳館跡",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-09T15:58:37+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%85%B8%E8%86%B3%E9%A4%A8%E8%B7%A1%22+%E5%B2%A9%E6%89%8B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/036/100/05.pdf",
+        "status": "unavailable",
+        "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/036/100/05.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "castle:dir-JMH-083101-0021": {
     "area": "茨城県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-083101-0021",
-    "lastChecked": "2026-12-09T14:46:48+00:00",
+    "lastChecked": "2026-12-09T14:57:54+00:00",
     "name": "孫根城跡",
-    "nextCheck": "2026-12-09T15:46:48+00:00",
+    "nextCheck": "2026-12-13T14:57:54+00:00",
     "observations": [
       {
         "discovered": [
@@ -55,6 +62,16 @@
         "requestedUrl": "https://www.town.shirosato.lg.jp/kyouikuiinkai/bunkazai-shiryoukan/machishitei-bukazai/shiseki/",
         "status": "directory_only",
         "url": "https://www.town.shirosato.lg.jp/kyouikuiinkai/bunkazai-shiryoukan/machishitei-bukazai/shiseki/"
+      },
+      {
+        "digest": "c3282e714dbfad3c30bcaf3ecaa9a6fdadd2790ed3fda00ab39a3abe3f56eb63",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.shirosato.lg.jp/kyouikuiinkai/bunkazai-shiryoukan/machishitei-bukazai/shiseki/page000049.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "孫根城跡 | 城里町教育委員会 | 城里町公式ホームページ",
+        "url": "https://www.town.shirosato.lg.jp/kyouikuiinkai/bunkazai-shiryoukan/machishitei-bukazai/shiseki/page000049.html"
       }
     ],
     "status": "source_found"
@@ -131,11 +148,11 @@
   },
   "castle:dir-JMH-205621-0013": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-205621-0013",
-    "lastChecked": "2026-12-09T14:46:50+00:00",
+    "lastChecked": "2026-12-09T14:57:55+00:00",
     "name": "日向城跡",
-    "nextCheck": "2026-12-09T15:46:50+00:00",
+    "nextCheck": "2026-12-13T14:57:55+00:00",
     "observations": [
       {
         "discovered": [
@@ -144,6 +161,13 @@
         "requestedUrl": "https://www.vill.kijimadaira.lg.jp/categories/kubun/shogai/bunkazai/shiseki/",
         "status": "directory_only",
         "url": "https://www.vill.kijimadaira.lg.jp/categories/kubun/shogai/bunkazai/shiseki/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.vill.kijimadaira.lg.jp/docs/2013030100150/",
+        "status": "directory_only",
+        "url": "https://www.vill.kijimadaira.lg.jp/docs/2013030100150/"
       }
     ],
     "status": "source_found"
@@ -235,11 +259,11 @@
   },
   "castle:dir-JMH-462217-0024": {
     "area": "鹿児島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-462217-0024",
-    "lastChecked": "2026-12-09T14:46:48+00:00",
+    "lastChecked": "2026-12-09T14:58:27+00:00",
     "name": "松山城跡",
-    "nextCheck": "2026-12-09T15:46:48+00:00",
+    "nextCheck": "2026-12-13T14:58:27+00:00",
     "observations": [
       {
         "discovered": [
@@ -249,6 +273,26 @@
         "requestedUrl": "https://www.city.shibushi.lg.jp/soshiki/22/1560.html",
         "status": "directory_only",
         "url": "https://www.city.shibushi.lg.jp/soshiki/22/1560.html"
+      },
+      {
+        "digest": "494f3aa39d7a24c94ea3dcc4eb4c3be3874e8e09dbda5aef7a7ca62296e25260",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.shibushi.lg.jp/soshiki/22/1451.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "【市指定文化財】　松山城跡 - 志布志市公式ホームページ",
+        "url": "https://www.city.shibushi.lg.jp/soshiki/22/1451.html"
+      },
+      {
+        "digest": "b15663f4fa8e98fc2e03a80ae15a6e0ba3ad276069d7304c9b990616dda29ca9",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.shibushi.lg.jp/soshiki/22/1455.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "【市指定文化財】　松山城跡内六地蔵 - 志布志市公式ホームページ",
+        "url": "https://www.city.shibushi.lg.jp/soshiki/22/1455.html"
       }
     ],
     "status": "source_found"
@@ -333,11 +377,11 @@
   },
   "facility:m82-sakura-hotta": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m82-sakura-hotta",
-    "lastChecked": "2026-12-09T14:49:14+00:00",
+    "lastChecked": "2026-12-09T14:59:39+00:00",
     "name": "旧堀田邸（さくら庭園）",
-    "nextCheck": "2026-12-09T15:49:14+00:00",
+    "nextCheck": "2026-12-13T14:59:39+00:00",
     "observations": [
       {
         "discovered": [
@@ -352,6 +396,16 @@
         "requestedUrl": "https://online.bunka.go.jp/museums/detail/175",
         "status": "directory_only",
         "url": "https://online.bunka.go.jp/museums/detail/175"
+      },
+      {
+        "digest": "ce01cdf0f62edb002427522d2710f502ae8b4abc68b872cd2467252c4dbe5d32",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.sakura.lg.jp/soshiki/bunkaka/bunkazai/sisetsu/hotta/3615.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧堀田邸・さくら庭園の花暦／佐倉市｜佐倉で才能が開花する",
+        "url": "https://www.city.sakura.lg.jp/soshiki/bunkaka/bunkazai/sisetsu/hotta/3615.html"
       }
     ],
     "status": "source_found"

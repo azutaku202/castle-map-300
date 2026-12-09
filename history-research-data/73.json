@@ -131,13 +131,31 @@
   },
   "facility:guide-145-6173": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-145-6173",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:26+00:00",
     "name": "沼津市文化財センター",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:58:26+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/siro/doc/kouk_k4.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/siro/doc/kouk_k4.pdf"
+      },
+      {
+        "digest": "e431dcd931bf5fdfad2287252c2b576010fe1c33261c94429df26dabbad97b71",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/bunkazai.htm",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "沼津市文化財センター／沼津市",
+        "url": "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/bunkazai.htm"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:m31": {
     "area": "愛知県",

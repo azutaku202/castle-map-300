@@ -70,45 +70,59 @@
   },
   "castle:dir-JMH-152021-0205": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152021-0205",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:58:34+00:00",
     "name": "蔵王堂城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:58:34+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%94%B5%E7%8E%8B%E5%A0%82%E5%9F%8E%E8%B7%A1%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.museum.city.nagaoka.niigata.jp/know_more/bunkazai_sitei/",
+        "status": "access_restricted",
+        "url": "https://www.museum.city.nagaoka.niigata.jp/know_more/bunkazai_sitei/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:dir-JMH-222224-0060": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-222224-0060",
-    "lastChecked": "2026-12-09T14:39:48+00:00",
+    "lastChecked": "2026-12-09T14:59:16+00:00",
     "name": "田代信綱の墓および砦跡",
-    "nextCheck": "2026-12-11T14:39:48+00:00",
+    "nextCheck": "2026-12-13T14:59:16+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%94%B0%E4%BB%A3%E4%BF%A1%E7%B6%B1%E3%81%AE%E5%A2%93%E3%81%8A%E3%82%88%E3%81%B3%E7%A0%A6%E8%B7%A1%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.izu.shizuoka.jp/soshiki/1013/8/3/1020.html",
+        "status": "directory_only",
+        "url": "https://www.city.izu.shizuoka.jp/soshiki/1013/8/3/1020.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-282014-0072": {
     "area": "兵庫県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-282014-0072",
-    "lastChecked": "2026-12-09T14:46:04+00:00",
+    "lastChecked": "2026-12-09T14:59:09+00:00",
     "name": "三森城址",
-    "nextCheck": "2026-12-09T15:46:04+00:00",
+    "nextCheck": "2026-12-13T14:59:09+00:00",
     "observations": [
       {
         "discovered": [
@@ -117,6 +131,13 @@
         "requestedUrl": "https://www.city.himeji.lg.jp/kanko/0000001951.html",
         "status": "directory_only",
         "url": "https://www.city.himeji.lg.jp/kanko/0000001951.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.himeji.lg.jp/kanko/0000002050.html",
+        "status": "directory_only",
+        "url": "https://www.city.himeji.lg.jp/kanko/0000002050.html"
       }
     ],
     "status": "source_found"
@@ -163,11 +184,11 @@
   },
   "facility:battle-wiki-%E5%B7%9D%E4%B8%AD%E5%B3%B6%E5%8F%A4%E6%88%A6%E5%A0%B4%E5%8F%B2%E8%B7%A1%E5%85%AC%E5%9C%92": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:battle-wiki-%E5%B7%9D%E4%B8%AD%E5%B3%B6%E5%8F%A4%E6%88%A6%E5%A0%B4%E5%8F%B2%E8%B7%A1%E5%85%AC%E5%9C%92",
-    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "lastChecked": "2026-12-09T14:59:28+00:00",
     "name": "川中島古戦場史跡公園",
-    "nextCheck": "2026-12-11T14:42:24+00:00",
+    "nextCheck": "2026-12-13T14:59:28+00:00",
     "observations": [
       {
         "digest": "ec5fdf7348aee4ee361f74cd9ab0226d0246d8d679f109f17a0078cad649d179",
@@ -177,19 +198,49 @@
         "structuredEvents": [],
         "title": "川中島古戦場史跡公園 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E4%B8%AD%E5%B3%B6%E5%8F%A4%E6%88%A6%E5%A0%B4%E5%8F%B2%E8%B7%A1%E5%85%AC%E5%9C%92"
+      },
+      {
+        "digest": "ddafbc8072dca8d6a50d154b7cc5144a676412e22c35f33e46d645a0956113d6",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.nagano.nagano.jp/n150800/contents/p002956.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "川中島古戦場史跡公園のご案内 - 長野市公式ホームページ",
+        "url": "https://www.city.nagano.nagano.jp/n150800/contents/p002956.html"
       }
     ],
     "status": "source_found"
   },
   "facility:guide-106-6144": {
     "area": "秋田県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-106-6144",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:36+00:00",
     "name": "脇本城跡案内所",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:59:36+00:00",
+    "observations": [
+      {
+        "digest": "3d7c6335888c8ced06d505a17b38cbc783f6735ad775bed71d7729baca4552f7",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.oga.akita.jp/living_information/kanko_bunka_sports/bunkazai/2635.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "脇本城跡案内所のご利用について （「続日本100名城」スタンプ設置場所）／男鹿市ホームページ",
+        "url": "https://www.city.oga.akita.jp/living_information/kanko_bunka_sports/bunkazai/2635.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.oga.akita.jp/soshik/bunkasportska/bunkazai/1513.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.oga.akita.jp/soshik/bunkasportska/bunkazai/2/1514.html",
+        "status": "directory_only",
+        "url": "https://www.city.oga.akita.jp/soshik/bunkasportska/bunkazai/2/1514.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:guide-273-6298": {
     "area": "フランス",

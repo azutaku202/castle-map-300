@@ -63,20 +63,26 @@
   },
   "castle:dir-JMH-272035-0054": {
     "area": "大阪府",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-272035-0054",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:59:51+00:00",
     "name": "麻田藩陣屋跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:59:51+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%BA%BB%E7%94%B0%E8%97%A9%E9%99%A3%E5%B1%8B%E8%B7%A1%22+%E5%A4%A7%E9%98%AA%E5%BA%9C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunkazai/bunkazai/index.files/bunkazaiitiranR4.7.29.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunkazai/bunkazai/index.files/bunkazaiitiranR4.7.29.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-384887-0001": {
     "area": "愛媛県",

@@ -102,20 +102,31 @@
   },
   "castle:dir-JMH-342114-0002": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-342114-0002",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:59:37+00:00",
     "name": "亀居城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-09T15:59:37+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BA%80%E5%B1%85%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.otake.hiroshima.jp/material/files/group/17/02_kameijyouato.pdf",
+          "https://www.city.otake.hiroshima.jp/miryoku/history/1456044738663.html",
+          "https://www.city.otake.hiroshima.jp/miryoku/history/1461654315698.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.otake.hiroshima.jp/soshiki/kyoikuiinkai/shogai/rekishibunkazai/1456387451487.html",
+        "status": "directory_only",
+        "url": "https://www.city.otake.hiroshima.jp/soshiki/kyoikuiinkai/shogai/rekishibunkazai/1456387451487.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-342149-0018": {
     "area": "広島県",
@@ -219,13 +230,24 @@
   },
   "facility:guide-Q2970161-6375": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q2970161-6375",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:33+00:00",
     "name": "沼津市明治史料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:33+00:00",
+    "observations": [
+      {
+        "digest": "8c910d6872643308c7f6f7bf6e566ec6e7dac7cbe13989d278fbf57f45257b9a",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.numazu.shizuoka.jp/s_yoyaku/htm/01_g02.htm",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "沼津市明治史料館",
+        "url": "https://www.city.numazu.shizuoka.jp/s_yoyaku/htm/01_g02.htm"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:hk-directory-20261209-101": {
     "area": "北海道",

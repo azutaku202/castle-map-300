@@ -35,37 +35,52 @@
   },
   "castle:dir-JMH-052159-0055": {
     "area": "秋田県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-052159-0055",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:59:32+00:00",
     "name": "栗山館跡",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-13T14:59:32+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A0%97%E5%B1%B1%E9%A4%A8%E8%B7%A1%22+%E7%A7%8B%E7%94%B0%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nikaho.akita.jp/material/files/group/40/052141_cultural_property.xlsx",
+        "status": "non_html_manual",
+        "url": "https://www.city.nikaho.akita.jp/material/files/group/40/052141_cultural_property.xlsx"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-102024-0209": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-102024-0209",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:57:33+00:00",
     "name": "松山城跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:57:33+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9D%BE%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.takasaki.gunma.jp/site/cultural-assets/4379.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html",
+        "status": "directory_only",
+        "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-113654-0021": {
     "area": "埼玉県",
@@ -102,20 +117,26 @@
   },
   "castle:dir-JMH-152170-0035": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152170-0035",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:59:28+00:00",
     "name": "西条城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:59:28+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%A5%BF%E6%9D%A1%E5%9F%8E%E8%B7%A1%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.myoko.niigata.jp/fs/2/8/9/1/3/1/_/%E5%A6%99%E9%AB%98%E5%B8%82%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%94%E6%9C%88%EF%BC%91%E6%97%A5%EF%BC%89.xlsx",
+        "status": "non_html_manual",
+        "url": "https://www.city.myoko.niigata.jp/fs/2/8/9/1/3/1/_/%E5%A6%99%E9%AB%98%E5%B8%82%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%94%E6%9C%88%EF%BC%91%E6%97%A5%EF%BC%89.xlsx"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-202096-0078": {
     "area": "長野県",
@@ -152,30 +173,45 @@
   },
   "castle:dir-JMH-432083-0141": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-432083-0141",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:59:54+00:00",
     "name": "霜野城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:59:54+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%9C%9C%E9%87%8E%E5%9F%8E%E8%B7%A1%22+%E7%86%8A%E6%9C%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.yamaga.kumamoto.jp/kiji00396/3_96_11829_up_ktyrydo6.pdf",
+        "status": "access_restricted",
+        "url": "https://www.city.yamaga.kumamoto.jp/kiji00396/3_96_11829_up_ktyrydo6.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:site-katsunuma": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:site-katsunuma",
-    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "lastChecked": "2026-12-09T15:00:02+00:00",
     "name": "勝沼氏館",
-    "nextCheck": "2026-12-11T14:42:22+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T15:00:02+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.pref.yamanashi.jp/bunka/maibun/yamanashinobunkazai_sb0006.html",
+        "status": "directory_only",
+        "url": "https://www.pref.yamanashi.jp/bunka/maibun/yamanashinobunkazai_sb0006.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:bunka-102-00004193": {
     "area": "鳥取県",

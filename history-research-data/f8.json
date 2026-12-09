@@ -1,20 +1,30 @@
 {
   "castle:Q1037429": {
     "area": "京都府",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:Q1037429",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:59:16+00:00",
     "name": "丹波亀山城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:59:16+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%B9%E6%B3%A2%E4%BA%80%E5%B1%B1%E5%9F%8E%22+%E4%BA%AC%E9%83%BD%E5%BA%9C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "9044c1265ab5a08f094fa60a90b76736bb9323f038ba68dc21812947df3bceee",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kameoka.kyoto.jp/site/kirin/1269.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "History1 丹波攻略と平定の拠点「亀山城」について - 亀岡市公式ホームページ",
+        "url": "https://www.city.kameoka.kyoto.jp/site/kirin/1269.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-072036-0106": {
     "area": "福島県",
@@ -35,20 +45,27 @@
   },
   "castle:dir-JMH-083640-0020": {
     "area": "茨城県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-083640-0020",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T15:00:05+00:00",
     "name": "鏡城址",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-13T15:00:05+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%8F%A1%E5%9F%8E%E5%9D%80%22+%E8%8C%A8%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.daigo.ibaraki.jp/page/page008380.html",
+        "status": "directory_only",
+        "url": "https://www.town.daigo.ibaraki.jp/page/page008380.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-113832-0015": {
     "area": "埼玉県",
@@ -277,6 +294,46 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004518": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004518",
+    "lastChecked": "2026-12-09T14:59:04+00:00",
+    "name": "旧外川家住宅（山梨県富士吉田市上吉田） 中門",
+    "nextCheck": "2026-12-11T14:59:04+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "33ba723d44c3e314d011de38229358fe3bbcce666fa6a9fa5b8cb5c8cc68042e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "街路から奥まった敷地に、主屋と離座敷が前後に並び建つ、富士山御師住宅の典型的な屋敷構えをもつ。",
+          "主屋は明和5年(1768)の建築で、年代の明らかなものとしては最も古い富士山御師住宅の遺構である。",
+          "また江戸末期の建築とみられる離座敷は、中央部に神殿を備え、背面に上段の間をつくるなど、富士信仰の流行とともに発展した姿をよくとどめており、この点でも高い歴史的価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "街路から奥まった敷地に、主屋と離座敷が前後に並び建つ、富士山御師住宅の典型的な屋敷構えをもつ。",
+          "主屋は明和5年(1768)の建築で、年代の明らかなものとしては最も古い富士山御師住宅の遺構である。",
+          "このほか中門や水路なども、特徴的な敷地割とともに良好に保存されており貴重である。"
+        ],
+        "officialFields": {
+          "building": "中門",
+          "date": "江戸末期",
+          "era": "江戸末期",
+          "structure": "1間薬医門、切妻造、鉄板葺、左右袖塀附属"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004518",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004518"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-249-6270": {
     "area": "スペイン",
     "attempts": 1,
@@ -338,11 +395,11 @@
   },
   "facility:m81-saigo": {
     "area": "鹿児島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m81-saigo",
-    "lastChecked": "2026-12-09T14:48:43+00:00",
+    "lastChecked": "2026-12-09T15:00:02+00:00",
     "name": "西郷南洲顕彰館",
-    "nextCheck": "2026-12-09T15:48:43+00:00",
+    "nextCheck": "2026-12-09T16:00:02+00:00",
     "observations": [
       {
         "discovered": [
@@ -357,6 +414,26 @@
         "requestedUrl": "https://www.city.kagoshima.lg.jp/faq-bunka-sport/syogaigaku/q6.html",
         "status": "directory_only",
         "url": "https://www.city.kagoshima.lg.jp/faq-bunka-sport/syogaigaku/q6.html"
+      },
+      {
+        "digest": "12a4697cd54a663a3f5765b12586215ebcb5520390dc282b981567dd767cdcd0",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.kago-bunka.pref.kagoshima.jp/facility/%E8%A5%BF%E9%83%B7%E5%8D%97%E6%B4%B2%E9%A1%95%E5%BD%B0%E9%A4%A8/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "西郷南洲顕彰館 | 鹿児島県文化芸術情報発信サイト",
+        "url": "https://www.kago-bunka.pref.kagoshima.jp/facility/%E8%A5%BF%E9%83%B7%E5%8D%97%E6%B4%B2%E9%A1%95%E5%BD%B0%E9%A4%A8/"
+      },
+      {
+        "digest": "36e1e0efd09eb989ca6e40515de66b21586477e50cc14b41eb9ca749062da5a5",
+        "extractVersion": 2,
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%B7%E5%8D%97%E6%B4%B2%E9%A1%95%E5%BD%B0%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "西郷南洲顕彰館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%B7%E5%8D%97%E6%B4%B2%E9%A1%95%E5%BD%B0%E9%A4%A8"
       }
     ],
     "status": "source_found"

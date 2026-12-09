@@ -35,20 +35,27 @@
   },
   "castle:dir-JMH-114081-0045": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-114081-0045",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:58:47+00:00",
     "name": "花園城跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:58:47+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%8A%B1%E5%9C%92%E5%9F%8E%E8%B7%A1%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.town.yorii.saitama.jp/uploaded/attachment/26642.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.yorii.saitama.jp/uploaded/attachment/26642.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "castle:dir-JMH-152056-0081": {
     "area": "新潟県",
@@ -68,20 +75,30 @@
   },
   "castle:dir-JMH-162094-0003": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-162094-0003",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:58:25+00:00",
     "name": "一乗寺城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:58:25+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%80%E4%B9%97%E5%AF%BA%E5%9F%8E%E8%B7%A1%22+%E5%AF%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "f01bd7bb6e1478e566f71f6fe8bd7dacefa59212a5187fb752e7925ae181907e",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.oyabe.toyama.jp/bunkasports/1002986/1002987/1002991.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "指定文化財4（史跡）｜小矢部市公式ホームページ",
+        "url": "https://www.city.oyabe.toyama.jp/bunkasports/1002986/1002987/1002991.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-235610-0047": {
     "area": "愛知県",
@@ -119,20 +136,27 @@
   },
   "castle:dir-JMH-384429-0024": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-384429-0024",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T15:00:07+00:00",
     "name": "長崎城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T15:00:07+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%95%B7%E5%B4%8E%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.ikata.ehime.jp/site/rekishibunka/",
+        "status": "directory_only",
+        "url": "https://www.town.ikata.ehime.jp/site/rekishibunka/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "facility:bunka-102-00003871": {
     "area": "岡山県",
@@ -187,13 +211,57 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004513": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004513",
+    "lastChecked": "2026-12-09T14:58:54+00:00",
+    "name": "明治神宮宝物殿 車寄",
+    "nextCheck": "2026-12-11T14:58:54+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。"
+        ],
+        "digest": "22febfc9d1468ee4d0c837f559b5393e11ce68f4e6698767e57c56062e466624",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。",
+          "明治神宮宝物殿は、わが国の伝統的な建築様式を集成し、力強い造形表現を実現しており、高い価値が認められる。",
+          "また、建物全体を鉄筋コンクリート造とした和風意匠の建築物ではわが国最初期のものであり、建築技術史上においても重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。",
+          "展示施設の中倉を中心として各建物を左右対称に配置した構成で、中心建物を高床とし、校倉(あぜくら)造や寝殿造づくり)などを基調とした独特の和風意匠でまとめている。",
+          "また耐震・耐火のため建物全体を鉄筋コンクリート造とし、中倉では東西30m、南北15mの大空間をつくり出している。",
+          "また、建物全体を鉄筋コンクリート造とした和風意匠の建築物ではわが国最初期のものであり、建築技術史上においても重要である。"
+        ],
+        "officialFields": {
+          "building": "車寄",
+          "date": "大正10年",
+          "era": "大正",
+          "structure": "鉄筋コンクリート造、建築面積103.47平方メートル、切妻造、東西軒唐破風付、銅板葺",
+          "year": "1921"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004513",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004513"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-150-6177": {
     "area": "愛知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-150-6177",
-    "lastChecked": "2026-12-09T14:47:06+00:00",
+    "lastChecked": "2026-12-09T14:59:42+00:00",
     "name": "作手歴史民俗資料館",
-    "nextCheck": "2026-12-09T15:47:06+00:00",
+    "nextCheck": "2026-12-13T14:59:42+00:00",
     "observations": [
       {
         "digest": "06578c0fd7c6300ac3b71faac076b9ee1af87ae1c8b130e37c59aa95ce40deda",
@@ -211,6 +279,15 @@
         "requestedUrl": "https://www.city.shinshiro.lg.jp/kanko/meisyo/furumiyajyoato.html",
         "status": "directory_only",
         "url": "https://www.city.shinshiro.lg.jp/kanko/meisyo/furumiyajyoato.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/shiryokan/tsukude/tsukude-siryokan.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/shiryokan/tsukude/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/shiryokan/tsukude/index.html"
       }
     ],
     "status": "source_found"

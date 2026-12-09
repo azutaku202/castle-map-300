@@ -50,13 +50,30 @@
   },
   "facility:guide-117-6151": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-117-6151",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:35+00:00",
     "name": "岩櫃山平沢登山口観光案内所",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:58:35+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ueda.nagano.jp/contents/sanadakaidou/higashiagatsuma-town.html",
+        "status": "directory_only",
+        "url": "https://www.city.ueda.nagano.jp/contents/sanadakaidou/higashiagatsuma-town.html"
+      },
+      {
+        "discovered": [
+          "https://www.town.higashiagatsuma.gunma.jp/www/contents/1638322723574/index.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.higashiagatsuma.gunma.jp/www/",
+        "status": "directory_only",
+        "url": "https://www.town.higashiagatsuma.gunma.jp/www/"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:hist-20261209-ito-bettei": {
     "area": "山口県",

@@ -44,20 +44,29 @@
   },
   "castle:dir-JMH-044458-0005": {
     "area": "宮城県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-044458-0005",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:57:49+00:00",
     "name": "上狼塚館跡",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-09T15:57:49+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%8A%E7%8B%BC%E5%A1%9A%E9%A4%A8%E8%B7%A1%22+%E5%AE%AE%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.town.kami.miyagi.jp/material/files/group/32/44-kamioinoduka.pdf"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kami.miyagi.jp/kanko_sports_bunka/rekishi_bunkazai/1176.html",
+        "status": "directory_only",
+        "url": "https://www.town.kami.miyagi.jp/kanko_sports_bunka/rekishi_bunkazai/1176.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-093432-0002": {
     "area": "栃木県",
@@ -237,13 +246,34 @@
   },
   "facility:guide-154-6181": {
     "area": "三重県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-154-6181",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:55+00:00",
     "name": "村山龍平記念館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:58:55+00:00",
+    "observations": [
+      {
+        "digest": "ec6709531fed55834fd204a19fd77f70338ba124be432cf260ab24daeff63806",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://kizuna.town.tamaki.mie.jp/bunkasports/bunkagejyutsu/murayama.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "村山龍平記念館｜ 玉城町",
+        "url": "https://kizuna.town.tamaki.mie.jp/bunkasports/bunkagejyutsu/murayama.html"
+      },
+      {
+        "digest": "b7f270fba62c084332aaa96c0580bd4c4212990595a7d135732eefa344305530",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://kizuna.town.tamaki.mie.jp/chosei/shokai/syuuhen.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "田丸城跡周辺散策｜ 玉城町",
+        "url": "https://kizuna.town.tamaki.mie.jp/chosei/shokai/syuuhen.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:m83-yoshii": {
     "area": "群馬県",

@@ -17,20 +17,27 @@
   },
   "castle:dir-JMH-104043-0043": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-104043-0043",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:58:42+00:00",
     "name": "山田城址（古城）",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-13T14:58:42+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B1%B1%E7%94%B0%E5%9F%8E%E5%9D%80%EF%BC%88%E5%8F%A4%E5%9F%8E%EF%BC%89%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.nakanojo.gunma.jp/soshiki/15/1345.html",
+        "status": "directory_only",
+        "url": "https://www.town.nakanojo.gunma.jp/soshiki/15/1345.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-205613-0041": {
     "area": "長野県",
@@ -51,11 +58,11 @@
   },
   "castle:dir-JMH-332097-0071": {
     "area": "岡山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-332097-0071",
-    "lastChecked": "2026-12-09T14:45:47+00:00",
+    "lastChecked": "2026-12-09T14:58:27+00:00",
     "name": "常山城跡",
-    "nextCheck": "2026-12-09T15:45:47+00:00",
+    "nextCheck": "2026-12-13T14:58:27+00:00",
     "observations": [
       {
         "discovered": [
@@ -64,6 +71,13 @@
         "requestedUrl": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/bunkazai-itiran.html",
         "status": "directory_only",
         "url": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/bunkazai-itiran.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.takahashi.lg.jp/bunkazai/map/0106.html",
+        "status": "directory_only",
+        "url": "https://www.city.takahashi.lg.jp/bunkazai/map/0106.html"
       }
     ],
     "status": "source_found"
@@ -168,6 +182,64 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004410": {
+    "area": "島根県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004410",
+    "lastChecked": "2026-12-09T14:57:35+00:00",
+    "name": "木幡家住宅（島根県松江市宍道町） 新座敷棟",
+    "nextCheck": "2026-12-11T14:57:35+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "江戸時代は酒造業を営んだ商家で、藩主の領内巡視などの際に休泊所とされた。",
+          "新座敷棟は、松江藩家老朝日家から建物の一部を移して再利用しつつ建築され、明治五年に上棟した。",
+          "新奥座敷棟は文久四年(一八六四)の建築とみられ、桁行七・六メートル、梁間六・七メートル、二階建、入母屋造及び切妻造、桟瓦葺とし、北側廊下で新座敷棟と奥座敷棟に接続する。",
+          "木幡家住宅の座敷群は、主に明治時代になって整えられた上質なつくりの接客施設で、江戸時代に建てられた主屋と一体となって屋敷構えを構成しており、価値が高い。"
+        ],
+        "digest": "28558f00f4a3beb303a9c48a64da66f694588f18fcce746ebff60c0c27381fb5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "江戸時代は酒造業を営んだ商家で、藩主の領内巡視などの際に休泊所とされた。",
+          "屋敷内の他の建物は、江戸後期から明治期にかけて整備された。",
+          "新座敷棟は、松江藩家老朝日家から建物の一部を移して再利用しつつ建築され、明治五年に上棟した。",
+          "新奥座敷棟は文久四年(一八六四)の建築とみられ、桁行七・六メートル、梁間六・七メートル、二階建、入母屋造及び切妻造、桟瓦葺とし、北側廊下で新座敷棟と奥座敷棟に接続する。",
+          "新蔵は奥座敷棟から南に延びる廊下に接して建ち、明治中期頃の建築とみられる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "屋敷内の他の建物は、江戸後期から明治期にかけて整備された。",
+          "主屋は西面して建ち、正面左方の板塀に御成門と行啓門を開く。",
+          "主屋北東方には新座敷棟と飛雲閣を雁行させ、主屋北東隅から後方に延びる廊下の左右に新奥座敷棟と奥座敷棟を、背後に新蔵を配し、裏通りに面して資材蔵と裏門を建てる。",
+          "また主屋の南東方には、米蔵や三階蔵などが建ち並ぶ。"
+        ],
+        "officialFields": {
+          "building": "新座敷棟",
+          "date": "明治5",
+          "era": "明治",
+          "structure": "桁行一二・四メートル、梁間一〇・六メートル、入母屋造及び切妻造、西面仏間及び茶室附属、南西面主屋に接続、桟瓦葺",
+          "year": "1872"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004410",
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代は酒造業を営んだ商家で、藩主の領内巡視などの際に休泊所とされた。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "木幡家住宅の座敷群は、主に明治時代になって整えられた上質なつくりの接客施設で、江戸時代に建てられた主屋と一体となって屋敷構えを構成しており、価値が高い。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004410"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-212-6230": {
     "area": "イタリア",
     "attempts": 1,
@@ -190,13 +262,28 @@
   },
   "facility:hist-20261209-hi-sasamori": {
     "area": "青森県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-hi-sasamori",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:00+00:00",
     "name": "旧笹森家住宅",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:58:00+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://souma.city.hirosaki.aomori.jp/gaiyou/shisetsu/bukejuutaku.html",
+        "status": "access_restricted",
+        "url": "https://souma.city.hirosaki.aomori.jp/gaiyou/shisetsu/bukejuutaku.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.hirosaki.aomori.jp/oshirase/jouhou/bunkazai300405.html",
+        "status": "directory_only",
+        "url": "https://www.city.hirosaki.aomori.jp/oshirase/jouhou/bunkazai300405.html"
+      }
+    ],
+    "status": "access_restricted"
   },
   "facility:nihonisan-1115": {
     "area": "石川県",

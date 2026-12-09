@@ -84,20 +84,27 @@
   },
   "castle:dir-JMH-394106-0025": {
     "area": "高知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-394106-0025",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:58:50+00:00",
     "name": "能津城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-09T15:58:50+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%83%BD%E6%B4%A5%E5%9F%8E%E8%B7%A1%22+%E9%AB%98%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.vill.hidaka.kochi.jp/kurashi/files/202615184747.pdf",
+        "status": "unavailable",
+        "url": "https://www.vill.hidaka.kochi.jp/kurashi/files/202615184747.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "facility:bunka-102-00004280": {
     "area": "京都府",
@@ -167,13 +174,24 @@
   },
   "facility:hist-20261209-takeda-so": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-takeda-so",
-    "lastChecked": "2026-12-09T14:43:03+00:00",
+    "lastChecked": "2026-12-09T14:59:45+00:00",
     "name": "旧竹田荘",
-    "nextCheck": "2026-12-11T14:43:03+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:45+00:00",
+    "observations": [
+      {
+        "digest": "828fa938304c4080a07d414372adffc4d0f3ec8af81fbef207f0099542feb4de",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.taketa.oita.jp/bunka_rekishi_kanko/yugakukan/3567.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "国指定史跡「旧竹田荘」／竹田市",
+        "url": "https://www.city.taketa.oita.jp/bunka_rekishi_kanko/yugakukan/3567.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:municipal-JMH-041009-0024": {
     "area": "宮城県",

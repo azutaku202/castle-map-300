@@ -158,11 +158,11 @@
   },
   "facility:m82-shimazu": {
     "area": "宮崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m82-shimazu",
-    "lastChecked": "2026-12-09T14:45:09+00:00",
+    "lastChecked": "2026-12-09T14:59:27+00:00",
     "name": "都城島津伝承館",
-    "nextCheck": "2026-12-09T15:45:09+00:00",
+    "nextCheck": "2026-12-09T15:59:27+00:00",
     "observations": [
       {
         "discovered": [],
@@ -178,17 +178,26 @@
         "structuredEvents": [],
         "title": "都城島津伝承館 - 宮崎県都城市ホームページ",
         "url": "https://www.city.miyakonojo.miyazaki.jp/site/shimazu/9001.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.miyakonojo.miyazaki.jp/site/shimazu/91217.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.miyakonojo.miyazaki.jp/site/shimazu/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.miyakonojo.miyazaki.jp/site/shimazu/index.html"
       }
     ],
     "status": "source_found"
   },
   "facility:m91-katsunuma": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m91-katsunuma",
-    "lastChecked": "2026-12-09T14:48:00+00:00",
+    "lastChecked": "2026-12-09T14:59:04+00:00",
     "name": "山梨県立博物館",
-    "nextCheck": "2026-12-09T15:48:00+00:00",
+    "nextCheck": "2026-12-09T15:59:04+00:00",
     "observations": [
       {
         "discovered": [
@@ -207,17 +216,34 @@
         "structuredEvents": [],
         "title": "山梨県／山梨県立博物館",
         "url": "https://www.pref.yamanashi.jp/kenhaku/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://online.bunka.go.jp/heritages/detail/190732/1",
+        "status": "directory_only",
+        "url": "https://online.bunka.go.jp/heritages/detail/190732/1"
+      },
+      {
+        "digest": "1e509cd6bd82a0ac5099f3cc4e53094cd26f8eacb96c2a3e207bea77e8a10edd",
+        "extractVersion": 2,
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "山梨県立博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
       }
     ],
     "status": "source_found"
   },
   "facility:m91-yanagawa-date": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m91-yanagawa-date",
-    "lastChecked": "2026-12-09T14:48:27+00:00",
+    "lastChecked": "2026-12-09T14:59:05+00:00",
     "name": "伊達市保原歴史文化資料館",
-    "nextCheck": "2026-12-09T15:48:27+00:00",
+    "nextCheck": "2026-12-13T14:59:05+00:00",
     "observations": [
       {
         "reason": "ValueError: robots or robots unavailable",
@@ -230,6 +256,13 @@
         "requestedUrl": "https://www.city.fukushima-date.lg.jp/site/datehistory/4413.html",
         "status": "access_restricted",
         "url": "https://www.city.fukushima-date.lg.jp/site/datehistory/4413.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.fukushima-date.lg.jp/soshiki/87/17882.html",
+        "status": "access_restricted",
+        "url": "https://www.city.fukushima-date.lg.jp/soshiki/87/17882.html"
       }
     ],
     "status": "access_restricted"

@@ -108,20 +108,27 @@
   },
   "castle:dir-JMH-222160-0035": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-222160-0035",
-    "lastChecked": "2026-12-09T14:39:48+00:00",
+    "lastChecked": "2026-12-09T14:58:06+00:00",
     "name": "馬伏塚城跡",
-    "nextCheck": "2026-12-11T14:39:48+00:00",
+    "nextCheck": "2026-12-13T14:58:06+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%A6%AC%E4%BC%8F%E5%A1%9A%E5%9F%8E%E8%B7%A1%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/bunka/bunkazai/9715.html",
+        "status": "directory_only",
+        "url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/bunka/bunkazai/9715.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-345458-0031": {
     "area": "広島県",
@@ -380,13 +387,61 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004406": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004406",
+    "lastChecked": "2026-12-09T14:57:34+00:00",
+    "name": "草野家住宅 隠宅蔵",
+    "nextCheck": "2026-12-11T14:57:34+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "また,主屋とともに江戸時代に建築された土蔵も良好に保存されており,価値が高い。"
+        ],
+        "digest": "1ce21d56a8f1e735932ec9209feefdaf6066055adcaa7102324217cf19680201",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "草野家住宅は,日田市豆田町伝統的建造物群保存地区に所在する商家建築で,店舗や仏間,座敷などからなる主屋は,江戸後期から末期にかけて建築され,主屋の後方には土蔵が建ち並んでいる。",
+          "草野家住宅は,九州地方北部における居蔵造の発展した形式を伝える大型の商家建築として重要である。",
+          "また,主屋とともに江戸時代に建築された土蔵も良好に保存されており,価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "草野家住宅は,日田市豆田町伝統的建造物群保存地区に所在する商家建築で,店舗や仏間,座敷などからなる主屋は,江戸後期から末期にかけて建築され,主屋の後方には土蔵が建ち並んでいる。",
+          "主屋の表側は外部を漆喰塗大壁とし重厚な外観を呈しているが,裏側の座敷や仏間などは数寄屋風の意匠を基調としており,瀟洒な座敷飾や細部装飾を備えている。",
+          "また,主屋とともに江戸時代に建築された土蔵も良好に保存されており,価値が高い。"
+        ],
+        "officialFields": {
+          "building": "隠宅蔵",
+          "date": "江戸後期",
+          "era": "江戸後期",
+          "structure": "土蔵造、桁行一一・八メートル、梁間五・二メートル、一部二階建、切妻造、本瓦葺",
+          "year": "1751-1829"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004406",
+        "schoolConnections": [
+          {
+            "evidence": "また,主屋とともに江戸時代に建築された土蔵も良好に保存されており,価値が高い。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004406"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-190-6213": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-190-6213",
-    "lastChecked": "2026-12-09T14:47:54+00:00",
+    "lastChecked": "2026-12-09T14:59:54+00:00",
     "name": "八代市立博物館 未来の森ミュージアム",
-    "nextCheck": "2026-12-09T15:47:54+00:00",
+    "nextCheck": "2026-12-13T14:59:54+00:00",
     "observations": [
       {
         "digest": "f60feedc70a32e0f32e0223d4c3ea5705196632c970e7b3d3c16a636e44c2614",
@@ -402,6 +457,13 @@
         "requestedUrl": "https://www.city.yatsushiro.lg.jp/museum/kiji00322923/index.html",
         "status": "directory_only",
         "url": "https://www.city.yatsushiro.lg.jp/museum/kiji00322923/index.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.yatsushiro.lg.jp/museum/kiji00325676/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.yatsushiro.lg.jp/museum/kiji00325676/index.html"
       }
     ],
     "status": "source_found"
@@ -501,11 +563,11 @@
   },
   "facility:m91-komatsu": {
     "area": "石川県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m91-komatsu",
-    "lastChecked": "2026-12-09T14:48:50+00:00",
+    "lastChecked": "2026-12-09T14:59:22+00:00",
     "name": "小松市埋蔵文化財センター",
-    "nextCheck": "2026-12-09T15:48:50+00:00",
+    "nextCheck": "2026-12-13T14:59:22+00:00",
     "observations": [
       {
         "discovered": [],
@@ -518,17 +580,24 @@
         "requestedUrl": "https://www.city.komatsu.lg.jp/soshiki/1052/",
         "status": "directory_only",
         "url": "https://www.city.komatsu.lg.jp/soshiki/1052/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.komatsu.lg.jp/soshiki/1052/18615.html",
+        "status": "directory_only",
+        "url": "https://www.city.komatsu.lg.jp/soshiki/1052/18615.html"
       }
     ],
     "status": "no_usable_description"
   },
   "facility:merged65-5": {
     "area": "滋賀県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:merged65-5",
-    "lastChecked": "2026-12-09T14:48:31+00:00",
+    "lastChecked": "2026-12-09T14:58:49+00:00",
     "name": "彦根城博物館",
-    "nextCheck": "2026-12-09T15:48:31+00:00",
+    "nextCheck": "2026-12-13T14:58:49+00:00",
     "observations": [
       {
         "discovered": [],
@@ -544,6 +613,16 @@
         "structuredEvents": [],
         "title": "彦根城の観覧案内／彦根市",
         "url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4586.html"
+      },
+      {
+        "digest": "99a93dcb517dd05af241b717cf479b415f2162bba49e908c5ed0b7377b9f7a41",
+        "extractVersion": 2,
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E5%9F%8E%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "彦根城博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E5%9F%8E%E5%8D%9A%E7%89%A9%E9%A4%A8"
       }
     ],
     "status": "source_found"

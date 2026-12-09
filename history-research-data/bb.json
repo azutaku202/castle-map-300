@@ -116,31 +116,50 @@
   },
   "facility:guide-83-6126": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-83-6126",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:34+00:00",
     "name": "城山郷土館（旧山里倉庫）",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:58:34+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/ujouannnai3.html",
+        "status": "directory_only",
+        "url": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/ujouannnai3.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-Q10856308-6351": {
     "area": "京都府",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q10856308-6351",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:23+00:00",
     "name": "田辺城資料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:23+00:00",
+    "observations": [
+      {
+        "digest": "4e2d55b8a94ad32805da84f59e0e1b6774e139dd376dda14412092b4e37b0c23",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.maizuru.kyoto.jp/kyouiku/0000012192.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "田辺城資料館のご案内 | 舞鶴市 公式ホームページ",
+        "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000012192.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:hk-directory-20261209-017": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hk-directory-20261209-017",
-    "lastChecked": "2026-12-09T14:39:59+00:00",
+    "lastChecked": "2026-12-09T14:59:05+00:00",
     "name": "恵庭市郷土資料館",
-    "nextCheck": "2026-12-09T15:39:59+00:00",
+    "nextCheck": "2026-12-09T15:59:05+00:00",
     "observations": [
       {
         "discovered": [],
@@ -149,16 +168,24 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       },
       {
-        "reason": "ValueError: crawl delay exceeds checker limit",
-        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
-        "status": "unavailable",
-        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
-      },
-      {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%81%B5%E5%BA%AD%E5%B8%82%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.eniwa.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.city.eniwa.hokkaido.jp/"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
     "status": "retry"

@@ -254,11 +254,11 @@
   },
   "facility:m45": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m45",
-    "lastChecked": "2026-12-09T14:55:29+00:00",
+    "lastChecked": "2026-12-09T14:58:34+00:00",
     "name": "松前城資料館",
-    "nextCheck": "2026-12-09T15:55:29+00:00",
+    "nextCheck": "2026-12-09T15:58:34+00:00",
     "observations": [
       {
         "digest": "73be88a21c32e5abe146af27db059a88723ab8b17fe8c44df83f7bf0cb767172",
@@ -279,6 +279,13 @@
         "structuredEvents": [],
         "title": "アクセス｜まつまえの文化財",
         "url": "https://www.town.matsumae.hokkaido.jp/bunkazai/detail/00001505.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
     "status": "source_found"

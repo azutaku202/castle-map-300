@@ -140,11 +140,11 @@
   },
   "castle:dir-JMH-292010-0165": {
     "area": "奈良県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-292010-0165",
-    "lastChecked": "2026-12-09T14:48:56+00:00",
+    "lastChecked": "2026-12-09T14:59:31+00:00",
     "name": "多聞城跡",
-    "nextCheck": "2026-12-09T15:48:56+00:00",
+    "nextCheck": "2026-12-13T14:59:31+00:00",
     "observations": [
       {
         "discovered": [
@@ -153,6 +153,13 @@
         "requestedUrl": "https://www.city.nara.lg.jp/site/bunkazai/7927.html",
         "status": "directory_only",
         "url": "https://www.city.nara.lg.jp/site/bunkazai/7927.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nara.lg.jp/site/bunkazai/263742.html",
+        "status": "directory_only",
+        "url": "https://www.city.nara.lg.jp/site/bunkazai/263742.html"
       }
     ],
     "status": "source_found"
@@ -173,6 +180,45 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:bunka-102-00004505": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004505",
+    "lastChecked": "2026-12-09T14:58:38+00:00",
+    "name": "旧高橋家住宅 表門",
+    "nextCheck": "2026-12-11T14:58:38+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "1129e5e756af42024c4cabb98ae9b7e6992949a8e15f922074860825e0bce9a2",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治21年に建てられた主屋は、唐破風造の式台玄関を構える豪壮な外観をもつ。",
+          "旧高橋家住宅の主屋は、近代らしい自由で創意に富んだ意匠になる大型の住宅建築で、明治期の東北地方における豪奢な近代和風住宅のひとつとして貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治21年に建てられた主屋は、唐破風造の式台玄関を構える豪壮な外観をもつ。",
+          "また各室を障壁画や貝片入りの砂壁で飾るとともに、座敷飾りや天井など技巧を凝らした装飾的なつくりで、銘木を多用している点にも特徴がある。",
+          "旧高橋家住宅の主屋は、近代らしい自由で創意に富んだ意匠になる大型の住宅建築で、明治期の東北地方における豪奢な近代和風住宅のひとつとして貴重である。"
+        ],
+        "officialFields": {
+          "building": "表門",
+          "date": "明治後期",
+          "era": "明治",
+          "structure": "薬医門、切妻造、鉄板葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004505",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004505"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:dir-JMH-072125-0005": {
     "area": "福島県",
@@ -364,11 +410,11 @@
   },
   "facility:m87-kushiro-museum": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m87-kushiro-museum",
-    "lastChecked": "2026-12-09T14:48:48+00:00",
+    "lastChecked": "2026-12-09T14:59:24+00:00",
     "name": "釧路市立博物館",
-    "nextCheck": "2026-12-09T15:48:48+00:00",
+    "nextCheck": "2026-12-09T15:59:24+00:00",
     "observations": [
       {
         "discovered": [
@@ -386,6 +432,23 @@
         "requestedUrl": "https://www.city.kushiro.lg.jp/museum/index.html",
         "status": "directory_only",
         "url": "https://www.city.kushiro.lg.jp/museum/index.html"
+      },
+      {
+        "digest": "f6de1c89a72c85166b005175f9da7e1f8383122f074bab0c8f71942d8a5bf393",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kushiro.lg.jp/museum/annnai/infomation/1002696.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "釧路市立博物館　2026年度・2027年度の休館日｜釧路市ホームページ",
+        "url": "https://www.city.kushiro.lg.jp/museum/annnai/infomation/1002696.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.kushiro.lg.jp/museum/bunkazai/1005708/1002737/kushirogawa.html",
+        "status": "directory_only",
+        "url": "https://www.city.kushiro.lg.jp/museum/bunkazai/1005708/1002737/kushirogawa.html"
       }
     ],
     "status": "source_found"
@@ -429,11 +492,11 @@
   },
   "facility:municipal-JMH-112062-0044": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-112062-0044",
-    "lastChecked": "2026-12-09T14:46:48+00:00",
+    "lastChecked": "2026-12-09T14:58:06+00:00",
     "name": "大日塚古墳",
-    "nextCheck": "2026-12-09T15:46:48+00:00",
+    "nextCheck": "2026-12-13T14:58:06+00:00",
     "observations": [
       {
         "discovered": [
@@ -442,6 +505,16 @@
         "requestedUrl": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/2251.html",
         "status": "directory_only",
         "url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/2251.html"
+      },
+      {
+        "digest": "b0c8cad7fb06e19f0bfa7cec4850c937c5b1a9c9b0b08eae7a17f5e47cade79b",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/1/2325.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "大日塚古墳／行田市",
+        "url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/1/2325.html"
       }
     ],
     "status": "source_found"

@@ -58,20 +58,26 @@
   },
   "castle:dir-JMH-192104-0017": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-192104-0017",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:58:14+00:00",
     "name": "一橋陣屋跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:58:14+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%80%E6%A9%8B%E9%99%A3%E5%B1%8B%E8%B7%A1%22+%E5%B1%B1%E6%A2%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.kai.yamanashi.jp/uploaded/attachment/6695.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.kai.yamanashi.jp/uploaded/attachment/6695.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-212199-0131": {
     "area": "岐阜県",
@@ -91,20 +97,26 @@
   },
   "castle:dir-JMH-382035-0098": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382035-0098",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:57:47+00:00",
     "name": "石城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:57:47+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%9F%B3%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.uwajima.ehime.jp/uploaded/attachment/5164.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.uwajima.ehime.jp/uploaded/attachment/5164.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-465054-0033": {
     "area": "鹿児島県",
@@ -220,6 +232,54 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004220"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004471": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004471",
+    "lastChecked": "2026-12-09T14:58:14+00:00",
+    "name": "高室家住宅（山梨県甲府市高室町） 味噌蔵",
+    "nextCheck": "2026-12-11T14:58:14+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "digest": "8b8d26f409a98aa64cd91c374f92e33f45467d183b22f6ef77dd7a78c7675a76",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+          "主屋は、天明8年(1794)に建てられた入母屋造、茅葺の建物で、薬を調合するための調合所や薬草を乾燥させるための屋根裏部屋を設け、医薬業に由来する特徴をみることができる。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、天明8年(1794)に建てられた入母屋造、茅葺の建物で、薬を調合するための調合所や薬草を乾燥させるための屋根裏部屋を設け、医薬業に由来する特徴をみることができる。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "officialFields": {
+          "building": "味噌蔵",
+          "date": "明治24",
+          "era": "明治",
+          "structure": "土蔵造、桁行6.7メートル、梁間3.6メートル、切妻造、桟瓦葺",
+          "year": "1891"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004471",
+        "schoolConnections": [
+          {
+            "evidence": "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004471"
       }
     ],
     "status": "licensed_candidate"

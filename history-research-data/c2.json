@@ -36,20 +36,30 @@
   },
   "castle:Q2970753": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:Q2970753",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:58:03+00:00",
     "name": "田中城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:58:03+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%94%B0%E4%B8%AD%E5%9F%8E%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "04d71a47b54d9ab7a729360dbe5b6c116b63df8ee63939d6c9079ad016395c82",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.fujieda.shizuoka.jp/kyodomuse/19/1445918025035.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "史跡田中城下屋敷／藤枝市ホームページ",
+        "url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/19/1445918025035.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-092037-0031": {
     "area": "栃木県",
@@ -162,6 +172,50 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004017"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004512": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004512",
+    "lastChecked": "2026-12-09T14:58:52+00:00",
+    "name": "明治神宮宝物殿 北廊",
+    "nextCheck": "2026-12-11T14:58:52+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。"
+        ],
+        "digest": "b5aa2e65dcf703b126c39f87cc752a6945060c772e63038cffa083b2dcbc4a88",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。",
+          "明治神宮宝物殿は、わが国の伝統的な建築様式を集成し、力強い造形表現を実現しており、高い価値が認められる。",
+          "また、建物全体を鉄筋コンクリート造とした和風意匠の建築物ではわが国最初期のものであり、建築技術史上においても重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。",
+          "展示施設の中倉を中心として各建物を左右対称に配置した構成で、中心建物を高床とし、校倉(あぜくら)造や寝殿造づくり)などを基調とした独特の和風意匠でまとめている。",
+          "また耐震・耐火のため建物全体を鉄筋コンクリート造とし、中倉では東西30m、南北15mの大空間をつくり出している。",
+          "また、建物全体を鉄筋コンクリート造とした和風意匠の建築物ではわが国最初期のものであり、建築技術史上においても重要である。"
+        ],
+        "officialFields": {
+          "building": "北廊",
+          "date": "大正10年",
+          "era": "大正",
+          "structure": "鉄筋コンクリート造、建築面積26.95平方メートル、切妻造、銅板葺",
+          "year": "1921"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004512",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004512"
       }
     ],
     "status": "licensed_candidate"

@@ -102,20 +102,27 @@
   },
   "castle:dir-JMH-123471-0008": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-123471-0008",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:58:44+00:00",
     "name": "多古藩陣屋跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-13T14:58:44+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%9A%E5%8F%A4%E8%97%A9%E9%99%A3%E5%B1%8B%E8%B7%A1%22+%E5%8D%83%E8%91%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.tako.chiba.jp/category/bunya/kanko/rekishi/",
+        "status": "directory_only",
+        "url": "https://www.town.tako.chiba.jp/category/bunya/kanko/rekishi/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-232149-0081": {
     "area": "愛知県",
@@ -162,6 +169,93 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004025"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004404": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004404",
+    "lastChecked": "2026-12-09T14:57:32+00:00",
+    "name": "草野家住宅 座敷蔵",
+    "nextCheck": "2026-12-11T14:57:32+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "また,主屋とともに江戸時代に建築された土蔵も良好に保存されており,価値が高い。"
+        ],
+        "digest": "11683cd9586adc337b12fa876e0f3f089b2ddf83aa244dc5ce55cae91cb6a824",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "草野家住宅は,日田市豆田町伝統的建造物群保存地区に所在する商家建築で,店舗や仏間,座敷などからなる主屋は,江戸後期から末期にかけて建築され,主屋の後方には土蔵が建ち並んでいる。",
+          "草野家住宅は,九州地方北部における居蔵造の発展した形式を伝える大型の商家建築として重要である。",
+          "また,主屋とともに江戸時代に建築された土蔵も良好に保存されており,価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "草野家住宅は,日田市豆田町伝統的建造物群保存地区に所在する商家建築で,店舗や仏間,座敷などからなる主屋は,江戸後期から末期にかけて建築され,主屋の後方には土蔵が建ち並んでいる。",
+          "主屋の表側は外部を漆喰塗大壁とし重厚な外観を呈しているが,裏側の座敷や仏間などは数寄屋風の意匠を基調としており,瀟洒な座敷飾や細部装飾を備えている。",
+          "また,主屋とともに江戸時代に建築された土蔵も良好に保存されており,価値が高い。"
+        ],
+        "officialFields": {
+          "building": "座敷蔵",
+          "date": "享保16",
+          "era": "江戸後期",
+          "structure": "土蔵造、桁行一五・八メートル、梁間六・六メートル、一部二階建、切妻造、本瓦葺",
+          "year": "1731"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004404",
+        "schoolConnections": [
+          {
+            "evidence": "また,主屋とともに江戸時代に建築された土蔵も良好に保存されており,価値が高い。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004404"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004482": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004482",
+    "lastChecked": "2026-12-09T14:58:21+00:00",
+    "name": "河本家住宅（鳥取県東伯郡琴浦町） 離れ",
+    "nextCheck": "2026-12-11T14:58:21+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "4ee57551e131960d63118cefd51149d2368629821f3cbccd9a5c064bdfa47ca9",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は、豪壮な梁組をもつ貞享5年 (1688)建築の居室部と、数寄屋風で洗練された意匠の宝永4年(1708)建築の客間部で構成される。",
+          "江戸中期の山陰地方における農家の住宅形式をよく伝え、かつ建築年代の明らかな民家としては山陰地方で最古に属し、貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、豪壮な梁組をもつ貞享5年 (1688)建築の居室部と、数寄屋風で洗練された意匠の宝永4年(1708)建築の客間部で構成される。",
+          "主屋の周囲には、江戸後期以後に建てられた蔵などの付属建物が並び建ち、豪農の屋敷構えをよく留めており、高い価値が認められる。"
+        ],
+        "officialFields": {
+          "building": "離れ",
+          "date": "文政3",
+          "era": "江戸後期",
+          "structure": "桁行10.9メートル、梁間6.4メートル、切妻造、東面附属屋附属、桟瓦葺",
+          "year": "1821"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004482",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004482"
       }
     ],
     "status": "licensed_candidate"

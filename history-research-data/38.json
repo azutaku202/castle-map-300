@@ -1,20 +1,30 @@
 {
   "castle:195": {
     "area": "宮崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:195",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:59:34+00:00",
     "name": "延岡城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:59:34+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%BB%B6%E5%B2%A1%E5%9F%8E%22+%E5%AE%AE%E5%B4%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "b50733581d86d0470360806b99b149db3bc92e660e7a1fa081dd8828bff9cd83",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.nobeoka.miyazaki.jp/site/miryoku/1288.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "観光スポット紹介「延岡地域」延岡城跡・城山公園 - 延岡市公式ホームページ",
+        "url": "https://www.city.nobeoka.miyazaki.jp/site/miryoku/1288.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-152081-0006": {
     "area": "新潟県",
@@ -100,20 +110,27 @@
   },
   "castle:dir-JMH-204480-0054": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-204480-0054",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:57:57+00:00",
     "name": "宇留賀城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:57:57+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AE%87%E7%95%99%E8%B3%80%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.village.ikusaka.nagano.jp/kyouiku/bunkazai.htm",
+        "status": "directory_only",
+        "url": "https://www.village.ikusaka.nagano.jp/kyouiku/bunkazai.htm"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-212164-0003": {
     "area": "岐阜県",
@@ -150,20 +167,29 @@
   },
   "castle:dir-JMH-332089-0038": {
     "area": "岡山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-332089-0038",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:57:34+00:00",
     "name": "経山城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-09T15:57:34+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%B5%8C%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E5%B2%A1%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.soja.okayama.jp/soshiki/26/2941.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.soja.okayama.jp/soshiki/26/2877.html",
+        "status": "directory_only",
+        "url": "https://www.city.soja.okayama.jp/soshiki/26/2877.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-364045-0002": {
     "area": "徳島県",
@@ -256,20 +282,27 @@
   },
   "castle:dir-JMH-453838-0004": {
     "area": "宮崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-453838-0004",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:57:50+00:00",
     "name": "垂水城跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T14:57:50+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%9E%82%E6%B0%B4%E5%9F%8E%E8%B7%A1%22+%E5%AE%AE%E5%B4%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.aya.miyazaki.jp/site/tour-guide/9382.html",
+        "status": "directory_only",
+        "url": "https://www.town.aya.miyazaki.jp/site/tour-guide/9382.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-nihonisan-3788": {
     "area": "北海道",

@@ -25,37 +25,53 @@
   },
   "castle:dir-JMH-033057-0003": {
     "area": "岩手県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-033057-0003",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:57:58+00:00",
     "name": "伝法寺館跡",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:57:58+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BC%9D%E6%B3%95%E5%AF%BA%E9%A4%A8%E8%B7%A1%22+%E5%B2%A9%E6%89%8B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.yahaba.iwate.jp/soshiki/kyouiku/manabi/2016021600011/",
+        "status": "directory_only",
+        "url": "https://www.town.yahaba.iwate.jp/soshiki/kyouiku/manabi/2016021600011/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-122131-0044": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-122131-0044",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:59:47+00:00",
     "name": "田間城址",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:59:47+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%94%B0%E9%96%93%E5%9F%8E%E5%9D%80%22+%E5%8D%83%E8%91%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.togane.chiba.jp/0000000436.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.togane.chiba.jp/soshiki/7-4-0-0-0_4.html",
+        "status": "directory_only",
+        "url": "https://www.city.togane.chiba.jp/soshiki/7-4-0-0-0_4.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-192091-0081": {
     "area": "山梨県",
@@ -278,11 +294,11 @@
   },
   "facility:hk-directory-20261209-102": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hk-directory-20261209-102",
-    "lastChecked": "2026-12-09T14:55:19+00:00",
+    "lastChecked": "2026-12-09T14:57:34+00:00",
     "name": "本別町歴史民俗資料館",
-    "nextCheck": "2026-12-09T15:55:19+00:00",
+    "nextCheck": "2026-12-09T15:57:34+00:00",
     "observations": [
       {
         "extractVersion": 2,
@@ -297,9 +313,16 @@
         "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
         "status": "directory_only",
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "retry"
   },
   "facility:m-site-hanamaki": {
     "area": "岩手県",
@@ -329,11 +352,11 @@
   },
   "facility:m87-tono-museum": {
     "area": "岩手県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m87-tono-museum",
-    "lastChecked": "2026-12-09T14:47:50+00:00",
+    "lastChecked": "2026-12-09T14:59:51+00:00",
     "name": "遠野市立博物館",
-    "nextCheck": "2026-12-09T15:47:50+00:00",
+    "nextCheck": "2026-12-13T14:59:51+00:00",
     "observations": [
       {
         "discovered": [
@@ -352,6 +375,26 @@
         "structuredEvents": [],
         "title": "遠野市立博物館 - 遠野市",
         "url": "https://www.city.tono.iwate.jp/index.cfm/48%2C25002%2C166%2C1%2Chtml"
+      },
+      {
+        "digest": "a842785ff200ffb7c227f8edded0972461ced48008239dce5deda6e040118fd6",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tono.iwate.jp/index.cfm/48,25002,166,html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "遠野市立博物館 - 遠野市",
+        "url": "https://www.city.tono.iwate.jp/index.cfm/48,25002,166,html"
+      },
+      {
+        "digest": "3d10e9744ef42c811df92179d76d44a1b2f6878c2b92e2ac0960a3d74d5bcf57",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tono.iwate.jp/index.cfm/48,13270,166,html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "遠野市立博物館からのお知らせ - 遠野市",
+        "url": "https://www.city.tono.iwate.jp/index.cfm/48,13270,166,html"
       }
     ],
     "status": "source_found"

@@ -84,11 +84,11 @@
   },
   "castle:dir-JMH-103632-0045": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-103632-0045",
-    "lastChecked": "2026-12-09T14:47:11+00:00",
+    "lastChecked": "2026-12-09T14:58:39+00:00",
     "name": "庭谷城址",
-    "nextCheck": "2026-12-09T15:47:11+00:00",
+    "nextCheck": "2026-12-13T14:58:39+00:00",
     "observations": [
       {
         "discovered": [
@@ -97,6 +97,16 @@
         "requestedUrl": "https://www.town.kanra.lg.jp/machi/rekishi/kanra/",
         "status": "directory_only",
         "url": "https://www.town.kanra.lg.jp/machi/rekishi/kanra/"
+      },
+      {
+        "digest": "d706cffd8ba47adebd5f7b79c62e01c38f50c0e60e47d8c0524931adbdb733f4",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.kanra.lg.jp/kyouiku/bunkazai/bunkazai/kanra/64.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "甘楽町 | 庭谷城址",
+        "url": "https://www.town.kanra.lg.jp/kyouiku/bunkazai/bunkazai/kanra/64.html"
       }
     ],
     "status": "source_found"
@@ -147,20 +157,27 @@
   },
   "castle:dir-JMH-163236-0024": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-163236-0024",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:58:46+00:00",
     "name": "日中城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:58:46+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%97%A5%E4%B8%AD%E5%9F%8E%E8%B7%A1%22+%E5%AF%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kyoikuka/bunkataiikugakari/2/3/841.html",
+        "status": "directory_only",
+        "url": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kyoikuka/bunkataiikugakari/2/3/841.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-202037-0065": {
     "area": "長野県",
@@ -203,37 +220,56 @@
   },
   "castle:dir-JMH-332020-0057": {
     "area": "岡山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-332020-0057",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:59:23+00:00",
     "name": "猿掛城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:59:23+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%8C%BF%E6%8E%9B%E5%9F%8E%E8%B7%A1%22+%E5%B2%A1%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "9cef5cc879af21505a37482a5a41f1c472d5cd08d9354e73f9000199ecb652c2",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kurashiki.okayama.jp/culture/art/1007596/1007597/1011206/1007737/1007767.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "猿掛城跡（さるかけじょうあと）｜倉敷市公式ホームページ(生涯学習部　文化財保護課)",
+        "url": "https://www.city.kurashiki.okayama.jp/culture/art/1007596/1007597/1011206/1007737/1007767.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-342106-0085": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-342106-0085",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:57:36+00:00",
     "name": "川平山城址",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-09T15:57:36+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B7%9D%E5%B9%B3%E5%B1%B1%E5%9F%8E%E5%9D%80%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.shobara.hiroshima.jp/main/education/shogaigakushu/cat02/02/post_896.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.shobara.hiroshima.jp/main/education/shogaigakushu/cat02/02/post_190.html",
+        "status": "directory_only",
+        "url": "https://www.city.shobara.hiroshima.jp/main/education/shogaigakushu/cat02/02/post_190.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-442127-0310": {
     "area": "大分県",
@@ -262,15 +298,74 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:bunka-102-00004468": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004468",
+    "lastChecked": "2026-12-09T14:58:11+00:00",
+    "name": "高室家住宅（山梨県甲府市高室町） 新蔵",
+    "nextCheck": "2026-12-11T14:58:11+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "digest": "c206bef41fc7db8425e45418204a4acb1d66cee19eae01ae8c7912b2637e5450",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+          "主屋は、天明8年(1791)に建てられた入母屋造、茅葺の建物で、薬を調合するための調合所や薬草を乾燥させるための屋根裏部屋を設け、医薬業に由来する特徴をみることができる。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、天明8年(1791)に建てられた入母屋造、茅葺の建物で、薬を調合するための調合所や薬草を乾燥させるための屋根裏部屋を設け、医薬業に由来する特徴をみることができる。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "officialFields": {
+          "building": "新蔵",
+          "date": "明治10",
+          "era": "明治",
+          "structure": "土蔵造、桁行5.5メートル、梁間4.5メートル、二階建、切妻造、南面庇付、桟瓦葺",
+          "year": "1877"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004468",
+        "schoolConnections": [
+          {
+            "evidence": "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004468"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-183-6206": {
     "area": "福岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-183-6206",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:24+00:00",
     "name": "有馬記念館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:24+00:00",
+    "observations": [
+      {
+        "digest": "a96076a3210872c4d0bf4484bbe86e12b7388a464b29cc6ad69225f31b39edbc",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kurume.fukuoka.jp/1080kankou/2015bunkazai/3070bunkaevent/2024-0402-1708-280.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "久留米市：令和8年度有馬記念館平常展「大名有馬家と久留米城下町」（前期）",
+        "url": "https://www.city.kurume.fukuoka.jp/1080kankou/2015bunkazai/3070bunkaevent/2024-0402-1708-280.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:municipal-JMH-232114-0084": {
     "area": "愛知県",

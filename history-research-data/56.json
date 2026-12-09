@@ -25,11 +25,11 @@
   },
   "castle:dir-JMH-082279-0006": {
     "area": "茨城県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-082279-0006",
-    "lastChecked": "2026-12-09T14:48:26+00:00",
+    "lastChecked": "2026-12-09T14:59:04+00:00",
     "name": "下館城跡",
-    "nextCheck": "2026-12-09T15:48:26+00:00",
+    "nextCheck": "2026-12-13T14:59:04+00:00",
     "observations": [
       {
         "discovered": [
@@ -38,26 +38,42 @@
         "requestedUrl": "https://www.city.chikusei.lg.jp/kyouiku-bunka-sports/bunkazai/page000407.html",
         "status": "directory_only",
         "url": "https://www.city.chikusei.lg.jp/kyouiku-bunka-sports/bunkazai/page000407.html"
+      },
+      {
+        "digest": "8d4a11cd45aba927562569dd47850870432d111f8dff2a09e8ea50bef9f21f9b",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.chikusei.lg.jp/kyouiku-bunka-sports/bunkazai/city-designated/page000388.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "下館城跡 | 筑西市公式ホームページ",
+        "url": "https://www.city.chikusei.lg.jp/kyouiku-bunka-sports/bunkazai/city-designated/page000388.html"
       }
     ],
     "status": "source_found"
   },
   "castle:dir-JMH-182061-0065": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-182061-0065",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:58:13+00:00",
     "name": "村岡山城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:58:13+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9D%91%E5%B2%A1%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E7%A6%8F%E4%BA%95%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.katsuyama.fukui.jp/uploaded/life/1712_36947_misc.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.katsuyama.fukui.jp/uploaded/life/1712_36947_misc.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-212172-0136": {
     "area": "岐阜県",

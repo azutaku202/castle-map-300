@@ -69,37 +69,51 @@
   },
   "castle:dir-JMH-232033-0128": {
     "area": "愛知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-232033-0128",
-    "lastChecked": "2026-12-09T14:39:48+00:00",
+    "lastChecked": "2026-12-09T14:58:09+00:00",
     "name": "吉藤城跡",
-    "nextCheck": "2026-12-11T14:39:48+00:00",
+    "nextCheck": "2026-12-13T14:58:09+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%90%89%E8%97%A4%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/hakubutsukan/1044092/1024202/1036232.html",
+        "status": "directory_only",
+        "url": "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/hakubutsukan/1044092/1024202/1036232.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-362026-0023": {
     "area": "徳島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-362026-0023",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:59:29+00:00",
     "name": "木津城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:59:29+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9C%A8%E6%B4%A5%E5%9F%8E%E8%B7%A1%22+%E5%BE%B3%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.naruto.tokushima.jp/docs/2025012200024/",
+        "status": "access_restricted",
+        "url": "https://www.city.naruto.tokushima.jp/docs/2025012200024/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:dir-JMH-432024-0005": {
     "area": "熊本県",
@@ -130,6 +144,150 @@
     ],
     "status": "source_found"
   },
+  "facility:bunka-102-00004526": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004526",
+    "lastChecked": "2026-12-09T14:59:19+00:00",
+    "name": "旧村山家住宅 書院棟",
+    "nextCheck": "2026-12-11T14:59:19+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "書院棟は大正7年上棟の大型和風建築で、三階を望楼とするなど複雑な立面構成をもち、内部には広大かつ優美な意匠の大広間を備える。",
+          "また茶室棟は明治44年上棟の茶室玄庵を中心とした瀟洒な建築である。"
+        ],
+        "digest": "db0201d0b2fa1f9642ee5eee89cc85fc869df04bf75f5d4382163ffc9288e77c",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "書院棟は大正7年上棟の大型和風建築で、三階を望楼とするなど複雑な立面構成をもち、内部には広大かつ優美な意匠の大広間を備える。",
+          "また茶室棟は明治44年上棟の茶室玄庵を中心とした瀟洒な建築である。",
+          "旧村山家住宅は、阪神間に展開した邸宅群の先駆をなした大規模住宅で、優れた意匠をもつ洋館と、書院棟、茶室棟などの和風建築が一体的かつ極めて良好に保存されており、高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "書院棟",
+          "date": "大正7年",
+          "era": "大正",
+          "structure": "木造、建築面積344.38平方メートル、3階建、一部地下1階、入母屋造及び寄棟造、桟瓦葺及び銅板葺、南東面渡廊下附属、桟瓦葺",
+          "year": "1918"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004526",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004526"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004554": {
+    "area": "山口県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004554",
+    "lastChecked": "2026-12-09T14:59:48+00:00",
+    "name": "旧毛利家本邸 奥土蔵",
+    "nextCheck": "2026-12-11T14:59:48+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。"
+        ],
+        "digest": "b07c06d8e0d933754f9e08f81f71cdb685f84a778774e3b86ce547324be0c8f6",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+          "旧毛利家本邸は、旧長州藩主によって近代に建設された、全体に伝統的な和風意匠を用いた住宅建築である。",
+          "大規模で複雑な構成の建築を、上質な材料や高度な木造技術による贅沢な意匠でまとめるとともに、コンクリート造や鉄骨造、機能的な配置計画など近代的な建築手法を取り入れており、近代における和風住宅の精華を示すものとして重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+          "本館の北側には家政空間をになう各建物が機能的に配置される。"
+        ],
+        "officialFields": {
+          "building": "奥土蔵",
+          "date": "大正5年",
+          "era": "大正",
+          "structure": "土蔵造、建築面積58.21m2、3階建、切妻造、桟瓦葺",
+          "year": "1916"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004554",
+        "schoolConnections": [
+          {
+            "evidence": "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004554"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004562": {
+    "area": "愛媛県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004562",
+    "lastChecked": "2026-12-09T15:00:03+00:00",
+    "name": "萬翠荘（旧久松家別邸） 本館",
+    "nextCheck": "2026-12-11T15:00:03+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "当地は江戸時代まで松山藩家老の屋敷地(2)だったところで、明治時代初頭に民間の宅地に転用された後、明治三十年頃に旧松山藩主久松家(4)が別邸の用地として取得した。",
+          "東京帝国大学建築学科卒業後、明治四十四年から大林組に設計部技師として勤務した後、大正二年に大阪に木子七郎建築事務所を開設し、民間の建築家として活躍した。",
+          "独立後の主な建築作品として、琴ノ浦温山荘(大正四年、重要文化財)、内藤多仲博士記念館(大正十五年)、愛媛県庁舎(昭和四年)などがある。"
+        ],
+        "digest": "2be1dc2c9c2789e0120226701367ba494cc96bdcece8e8befc6930782b9185c0",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "当地は江戸時代まで松山藩家老の屋敷地(2)だったところで、明治時代初頭に民間の宅地に転用された後、明治三十年頃に旧松山藩主久松家(4)が別邸の用地として取得した。",
+          "建設時の当主は久松定謨で、木子七郎の設計により、内装彫刻に木彫家の相原雲楽、装飾画に洋画家の八木彩霞、ステインドグラスに装飾硝子作家の木内真太郎の参加を得た。",
+          "東京帝国大学建築学科卒業後、明治四十四年から大林組に設計部技師として勤務した後、大正二年に大阪に木子七郎建築事務所を開設し、民間の建築家として活躍した。",
+          "独立後の主な建築作品として、琴ノ浦温山荘(大正四年、重要文化財)、内藤多仲博士記念館(大正十五年)、愛媛県庁舎(昭和四年)などがある。",
+          "萬翠荘の土地と建物は、昭和二十九年三月に愛媛県が取得し(土地の一部は未取得)、同六十年二月十五日付で本館が愛媛県指定文化財となっている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "萬翠荘の土地と建物は、昭和二十九年三月に愛媛県が取得し(土地の一部は未取得)、同六十年二月十五日付で本館が愛媛県指定文化財となっている。",
+          "正面中央の玄関を突出して寄棟屋根を立ち上げ、正面東端を張出して尖塔を立てて、左右対称の正面の立面構成に変化をつける。",
+          "外部は、マンサード屋根、二階バルコニーの三連アーチなど、フランスルネサンス様式を基調とした西洋建築様式でまとめられる。",
+          "外壁はタイル張で、基礎部分を花崗岩の張石、腰壁を切石積状に目地を切ったモルタル洗出し仕上げとする。"
+        ],
+        "officialFields": {
+          "building": "本館",
+          "date": "大正11年",
+          "era": "大正",
+          "structure": "鉄筋コンクリート造、建築面積397.76m2、2階建、地下1階、寄棟造、東南隅尖塔・西北隅附属屋付、南面車寄附属、スレート葺及び銅板葺",
+          "year": "1922"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004562",
+        "schoolConnections": [
+          {
+            "evidence": "当地は江戸時代まで松山藩家老の屋敷地(2)だったところで、明治時代初頭に民間の宅地に転用された後、明治三十年頃に旧松山藩主久松家(4)が別邸の用地として取得した。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "当地は江戸時代まで松山藩家老の屋敷地(2)だったところで、明治時代初頭に民間の宅地に転用された後、明治三十年頃に旧松山藩主久松家(4)が別邸の用地として取得した。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004562"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-104-6142": {
     "area": "岩手県",
     "attempts": 1,
@@ -152,17 +310,24 @@
   },
   "facility:hk-directory-20261209-035": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hk-directory-20261209-035",
-    "lastChecked": "2026-12-09T14:43:04+00:00",
+    "lastChecked": "2026-12-09T15:00:07+00:00",
     "name": "門別図書館郷土資料館",
-    "nextCheck": "2026-12-11T14:43:04+00:00",
+    "nextCheck": "2026-12-13T15:00:07+00:00",
     "observations": [
       {
         "discovered": [],
         "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
         "status": "directory_only",
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.hidaka.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.hidaka.hokkaido.jp/"
       }
     ],
     "status": "no_usable_description"

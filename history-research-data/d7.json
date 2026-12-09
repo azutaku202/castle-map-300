@@ -46,20 +46,26 @@
   },
   "castle:dir-JMH-402109-0093": {
     "area": "福岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-402109-0093",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:58:35+00:00",
     "name": "浦館跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:58:35+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B5%A6%E9%A4%A8%E8%B7%A1%22+%E7%A6%8F%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.yame.fukuoka.jp/material/files/group/32/siteiitiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.yame.fukuoka.jp/material/files/group/32/siteiitiran.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-442143-0085": {
     "area": "大分県",
@@ -90,13 +96,21 @@
   },
   "facility:guide-Q10856432-6360": {
     "area": "愛知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q10856432-6360",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:42+00:00",
     "name": "田原市博物館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:42+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.tahara.aichi.jp/shisetsu/bunka/1002484.html",
+        "status": "access_restricted",
+        "url": "https://www.city.tahara.aichi.jp/shisetsu/bunka/1002484.html"
+      }
+    ],
+    "status": "access_restricted"
   },
   "facility:hk-20261209-national-ainu": {
     "area": "北海道",

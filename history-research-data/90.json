@@ -1,28 +1,35 @@
 {
   "castle:13": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:13",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:57:41+00:00",
     "name": "白河小峰城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:57:41+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%99%BD%E6%B2%B3%E5%B0%8F%E5%B3%B0%E5%9F%8E%22+%E7%A6%8F%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.shirakawa.fukushima.jp/page/page009117.html",
+        "status": "directory_only",
+        "url": "https://www.city.shirakawa.fukushima.jp/page/page009117.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:139": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:139",
-    "lastChecked": "2026-12-09T14:47:13+00:00",
+    "lastChecked": "2026-12-09T15:00:09+00:00",
     "name": "佐柿国吉城",
-    "nextCheck": "2026-12-09T15:47:13+00:00",
+    "nextCheck": "2026-12-13T15:00:09+00:00",
     "observations": [
       {
         "discovered": [],
@@ -38,6 +45,18 @@
         "requestedUrl": "https://www.town.fukui-mihama.lg.jp/soshiki/30/493.html",
         "status": "directory_only",
         "url": "https://www.town.fukui-mihama.lg.jp/soshiki/30/493.html"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.fukui-mihama.lg.jp/uploaded/attachment/2695.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.town.fukui-mihama.lg.jp/uploaded/attachment/2695.pdf"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.fukui-mihama.lg.jp/uploaded/attachment/2696.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.town.fukui-mihama.lg.jp/uploaded/attachment/2696.pdf"
       }
     ],
     "status": "source_found"
@@ -89,20 +108,30 @@
   },
   "castle:Q2970766": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:Q2970766",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:58:32+00:00",
     "name": "館山城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:58:32+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%A4%A8%E5%B1%B1%E5%9F%8E%22+%E5%8D%83%E8%91%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "f4b64611dc823f3bcd3c5f82369d818d2e7db6a3c8255764dc5cf68bcf76ae30",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tateyama.chiba.jp/syougaigaku/page100184.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "【市指定史跡】館山城跡 | 館山市役所",
+        "url": "https://www.city.tateyama.chiba.jp/syougaigaku/page100184.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-102024-0178": {
     "area": "群馬県",
@@ -229,6 +258,94 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004076"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004472": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004472",
+    "lastChecked": "2026-12-09T14:58:15+00:00",
+    "name": "高室家住宅（山梨県甲府市高室町） 弁財天堂",
+    "nextCheck": "2026-12-11T14:58:15+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "digest": "2e51834b7bddcbb255082853438e50ce13e75d62e0f73ad65d0505befdc544ee",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+          "主屋は、天明8年(1795)に建てられた入母屋造、茅葺の建物で、薬を調合するための調合所や薬草を乾燥させるための屋根裏部屋を設け、医薬業に由来する特徴をみることができる。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、天明8年(1795)に建てられた入母屋造、茅葺の建物で、薬を調合するための調合所や薬草を乾燥させるための屋根裏部屋を設け、医薬業に由来する特徴をみることができる。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "officialFields": {
+          "building": "弁財天堂",
+          "date": "明治41",
+          "era": "明治",
+          "structure": "桁行1.8メートル、梁間2.4メートル、入母屋造、桟瓦葺",
+          "year": "1908"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004472",
+        "schoolConnections": [
+          {
+            "evidence": "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004472"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004503": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004503",
+    "lastChecked": "2026-12-09T14:58:33+00:00",
+    "name": "旧高橋家住宅 西板倉",
+    "nextCheck": "2026-12-11T14:58:33+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "184beb83f07d8459717ff8e101deca7dffa7644cfb8a85930cff20b8b48076b2",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治21年に建てられた主屋は、唐破風造の式台玄関を構える豪壮な外観をもつ。",
+          "旧高橋家住宅の主屋は、近代らしい自由で創意に富んだ意匠になる大型の住宅建築で、明治期の東北地方における豪奢な近代和風住宅のひとつとして貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治21年に建てられた主屋は、唐破風造の式台玄関を構える豪壮な外観をもつ。",
+          "また各室を障壁画や貝片入りの砂壁で飾るとともに、座敷飾りや天井など技巧を凝らした装飾的なつくりで、銘木を多用している点にも特徴がある。",
+          "旧高橋家住宅の主屋は、近代らしい自由で創意に富んだ意匠になる大型の住宅建築で、明治期の東北地方における豪奢な近代和風住宅のひとつとして貴重である。"
+        ],
+        "officialFields": {
+          "building": "西板倉",
+          "date": "大正13年",
+          "era": "大正",
+          "structure": "木造、建築面積29.12平方メートル、切妻造、鉄板葺",
+          "year": "1924"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004503",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004503"
       }
     ],
     "status": "licensed_candidate"

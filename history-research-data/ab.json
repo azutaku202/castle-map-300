@@ -1,20 +1,27 @@
 {
   "castle:dir-JMH-014818-0008": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-014818-0008",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:58:40+00:00",
     "name": "秋田藩増毛元陣屋跡",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:58:40+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%A7%8B%E7%94%B0%E8%97%A9%E5%A2%97%E6%AF%9B%E5%85%83%E9%99%A3%E5%B1%8B%E8%B7%A1%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.mashike.hokkaido.jp/division/kyouiku/bunkazai.html",
+        "status": "directory_only",
+        "url": "https://www.town.mashike.hokkaido.jp/division/kyouiku/bunkazai.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-104043-0018": {
     "area": "群馬県",
@@ -42,20 +49,27 @@
   },
   "castle:dir-JMH-192091-0121": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-192091-0121",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:59:11+00:00",
     "name": "屋代氏館跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:59:11+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B1%8B%E4%BB%A3%E6%B0%8F%E9%A4%A8%E8%B7%A1%22+%E5%B1%B1%E6%A2%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.hokuto.yamanashi.jp/docs/1932.html",
+        "status": "directory_only",
+        "url": "https://www.city.hokuto.yamanashi.jp/docs/1932.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:site-katsuga": {
     "area": "香川県",
@@ -107,6 +121,41 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004200"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004445": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004445",
+    "lastChecked": "2026-12-09T14:57:55+00:00",
+    "name": "旧玉名干拓施設 末広開東三枚戸樋門",
+    "nextCheck": "2026-12-11T14:57:55+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "982cd881d5c572d45f7862d1333c7550b888af15b76cf11334efe8adf08475f1",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "また、潮害を克服するために駆使された数々の技術は、大正期・昭和初期におけるわが国の干拓地建設技術を知る上で重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "末広開東三枚戸樋門",
+          "date": "明治期/昭和4頃",
+          "era": "明治",
+          "structure": "石造樋門、延長6.9m",
+          "year": "1929"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004445",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004445"
       }
     ],
     "status": "licensed_candidate"
@@ -172,13 +221,34 @@
   },
   "facility:guide-Q2970753-6350": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q2970753-6350",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:07+00:00",
     "name": "史跡田中城下屋敷",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:07+00:00",
+    "observations": [
+      {
+        "digest": "751f0f941c60fc258b33a939918e42c7a04fc00e63177ead38c53507f2b5445a",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.fujieda.shizuoka.jp/kyodomuse/19/1445918025035.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "史跡田中城下屋敷／藤枝市ホームページ",
+        "url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/19/1445918025035.html"
+      },
+      {
+        "digest": "8873dce8590a3d8d0e2f799d4cfcad09f197da62e8ad6c13a897f30ce3e13d25",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.fujieda.shizuoka.jp/soshiki/_shisetsu/1445916395694.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "史跡田中城下屋敷／藤枝市ホームページ",
+        "url": "https://www.city.fujieda.shizuoka.jp/soshiki/_shisetsu/1445916395694.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:m81-fukuoka": {
     "area": "福岡県",
@@ -223,11 +293,11 @@
   },
   "facility:merged65-2": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:merged65-2",
-    "lastChecked": "2026-12-09T14:55:14+00:00",
+    "lastChecked": "2026-12-09T14:57:59+00:00",
     "name": "国立歴史民俗博物館",
-    "nextCheck": "2026-12-09T15:55:14+00:00",
+    "nextCheck": "2026-12-09T15:57:59+00:00",
     "observations": [
       {
         "discovered": [
@@ -248,6 +318,23 @@
         "structuredEvents": [],
         "title": "開館時間・入館料 | 国立歴史民俗博物館",
         "url": "https://www.rekihaku.ac.jp/information/basicinfo/"
+      },
+      {
+        "digest": "d681858fb40889c0a1d7f3a0870e75517ba73ab111b8af74677311ff9fd31611",
+        "extractVersion": 2,
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E6%AD%B4%E5%8F%B2%E6%B0%91%E4%BF%97%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "国立歴史民俗博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E6%AD%B4%E5%8F%B2%E6%B0%91%E4%BF%97%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.rekihaku.ac.jp/publication/book/youran_2026.html",
+        "status": "directory_only",
+        "url": "https://www.rekihaku.ac.jp/publication/book/youran_2026.html"
       }
     ],
     "status": "source_found"
@@ -271,11 +358,11 @@
   },
   "facility:municipal-JMH-432067-0049": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-432067-0049",
-    "lastChecked": "2026-12-09T14:46:46+00:00",
+    "lastChecked": "2026-12-09T14:57:43+00:00",
     "name": "池邊吉十郎の墓",
-    "nextCheck": "2026-12-09T15:46:46+00:00",
+    "nextCheck": "2026-12-13T14:57:43+00:00",
     "observations": [
       {
         "discovered": [
@@ -284,6 +371,16 @@
         "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/564/22145.html",
         "status": "directory_only",
         "url": "https://www.city.tamana.lg.jp/q/aview/564/22145.html"
+      },
+      {
+        "digest": "68cad0b8ba76243a364600f8fa27b86fc6c551a9f39508254868b05b81d8daad",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/344/18527.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "池邊吉十郎の墓｜玉名市",
+        "url": "https://www.city.tamana.lg.jp/q/aview/344/18527.html"
       }
     ],
     "status": "source_found"

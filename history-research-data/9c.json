@@ -166,11 +166,11 @@
   },
   "facility:guide-Q2969505-6348": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q2969505-6348",
-    "lastChecked": "2026-12-09T14:48:45+00:00",
+    "lastChecked": "2026-12-09T14:59:22+00:00",
     "name": "久留里城址資料館",
-    "nextCheck": "2026-12-09T15:48:45+00:00",
+    "nextCheck": "2026-12-13T14:59:22+00:00",
     "observations": [
       {
         "digest": "c11bab169aea82a325058ff038f9b4f769489ca738a25f6ba1376bb6d9e95e67",
@@ -189,6 +189,26 @@
         "requestedUrl": "https://www.city.kimitsu.lg.jp/site/kyoiku/173.html",
         "status": "directory_only",
         "url": "https://www.city.kimitsu.lg.jp/site/kyoiku/173.html"
+      },
+      {
+        "digest": "2c6ee5b783a1722940a96fa3327bb8b3897d3f60222c8cdd37edd03404e9105d",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kimitsu.lg.jp/life/3/10/111/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "久留里城址資料館 - 君津市公式ホームページ",
+        "url": "https://www.city.kimitsu.lg.jp/life/3/10/111/"
+      },
+      {
+        "digest": "0fcda2a6d9830d197e31814422e7d32c3e1459e913a554c0d43c4915150c51ff",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kimitsu.lg.jp/soshiki/54/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "久留里城址資料館 - 君津市公式ホームページ",
+        "url": "https://www.city.kimitsu.lg.jp/soshiki/54/"
       }
     ],
     "status": "source_found"
@@ -212,21 +232,29 @@
   },
   "facility:hist-20261209-ak-odano": {
     "area": "秋田県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-ak-odano",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:25+00:00",
     "name": "角館 小田野家",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:58:25+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.semboku.akita.jp/sightseeing/travel/spot/01-01bukeyashiki.html",
+        "status": "directory_only",
+        "url": "https://www.city.semboku.akita.jp/sightseeing/travel/spot/01-01bukeyashiki.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:m-site-nanbata": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m-site-nanbata",
-    "lastChecked": "2026-12-09T14:47:24+00:00",
+    "lastChecked": "2026-12-09T14:59:07+00:00",
     "name": "難波田城資料館",
-    "nextCheck": "2026-12-09T15:47:24+00:00",
+    "nextCheck": "2026-12-09T15:59:07+00:00",
     "observations": [
       {
         "discovered": [
@@ -243,6 +271,25 @@
         "requestedUrl": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/sisetu-gaiyou.html",
         "status": "directory_only",
         "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/sisetu-gaiyou.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/shisetu-riyou2.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/koutuu-annai.html",
+        "status": "directory_only",
+        "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/koutuu-annai.html"
+      },
+      {
+        "digest": "465fe3a22b719c07d8dda39fa4daf535b13e1a21d9d38c3bbfec629c4b46543f",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/shisetu-riyou2.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "難波田城資料館 -団体見学と施設の貸出し｜富士見市",
+        "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/shisetu-riyou2.html"
       }
     ],
     "status": "source_found"

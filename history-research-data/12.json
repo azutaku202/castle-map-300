@@ -142,20 +142,30 @@
   },
   "castle:dir-JMH-142174-0003": {
     "area": "神奈川県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-142174-0003",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:59:27+00:00",
     "name": "岩原城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:59:27+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B2%A9%E5%8E%9F%E5%9F%8E%E8%B7%A1%22+%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "2126fd2cbb80766b66bdb83a7444428360a246f675302bec8c231c612911a3cd",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.minamiashigara.kanagawa.jp/kurashi/manabi/bunka/bunkazai_shiseki.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "文化財(史跡) | 南足柄市",
+        "url": "https://www.city.minamiashigara.kanagawa.jp/kurashi/manabi/bunka/bunkazai_shiseki.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-442089-0043": {
     "area": "大分県",
@@ -227,6 +237,101 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004441": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004441",
+    "lastChecked": "2026-12-09T14:57:50+00:00",
+    "name": "旧玉名干拓施設 末広開潮受堤防",
+    "nextCheck": "2026-12-11T14:57:50+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "その後、有明海岸の第一線堤防の施設として、干拓地を潮害から守ってきたが、昭和四二年に新たな干拓施設が海側に建設されたことに伴いその役割を終え、今は文化財として保存管理が図られている。",
+          "規模、建設技術及び前掲『昭和貳年熊本県潮害誌』の記述から判断して、現堤防は末広開潮受堤防と同様に大正三年の潮害後に新設されたと推定される。",
+          "門扉設置面の梁の陰刻から、明治四一年の建設が判明する。"
+        ],
+        "digest": "729fbff15ebdb0acd9d7188dfe9d6ce1ac7369ff76f0bccabee8c49660fa9a24",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "その後、有明海岸の第一線堤防の施設として、干拓地を潮害から守ってきたが、昭和四二年に新たな干拓施設が海側に建設されたことに伴いその役割を終え、今は文化財として保存管理が図られている。",
+          "末広開潮受堤防は、全体が緩やかに湾曲する、延長一、二九六・八メートルの石造堤防で、人造石工法を用いて安山岩及び砂岩を上下二段に積み上げた石垣を海側に築く。",
+          "規模、建設技術及び前掲『昭和貳年熊本県潮害誌』の記述から判断して、現堤防は末広開潮受堤防と同様に大正三年の潮害後に新設されたと推定される。",
+          "末広開東三枚戸樋門及び末広開西三枚戸樋門は、末広開と明丑開の境界を流れる明辰川の排水を主な目的として建設された。",
+          "末広開二枚戸樋門は、末広開からの溢水の排出を主な目的として建設された、延長五・四メートルの石造樋門で、安山岩及び溶結凝灰岩を主に用いて、二連の門形通水部を設ける。",
+          "門扉設置面の梁の陰刻から、明治四一年の建設が判明する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "末広開潮受堤防は、全体が緩やかに湾曲する、延長一、二九六・八メートルの石造堤防で、人造石工法を用いて安山岩及び砂岩を上下二段に積み上げた石垣を海側に築く。",
+          "平成一九・二〇年度の調査において、現堤防の石垣から約一・五メートル内側に空積石垣の存在が確認されており、大正三年の潮害後の復旧範囲が末広開潮受堤防のほぼ全域にわたった点も考えあわせると、現堤防は大正三年の潮害後に新設されたと推定される。",
+          "人造石工法を用いて安山岩及び砂岩を積上げた表石垣に鞘石垣を施し、表石垣頂部には波返しをつける。",
+          "表石垣は、安山岩を練積して築き、頂部には波返しをつける。"
+        ],
+        "officialFields": {
+          "building": "末広開潮受堤防",
+          "date": "大正6頃/昭和4頃",
+          "era": "大正",
+          "structure": "石造堤防、延長1296.8m",
+          "year": "1917/1929"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004441",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004441"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004457": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004457",
+    "lastChecked": "2026-12-09T14:57:59+00:00",
+    "name": "旧吉田家住宅（千葉県柏市花野井） 書院",
+    "nextCheck": "2026-12-11T14:57:59+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。"
+        ],
+        "digest": "d8fde7efc0e201be8bd17964148e0773e2ff493dbb1df1138e5b1f4163536045",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。",
+          "主屋は、嘉永7年(1854)に建てられた寄棟造、茅葺の建物で、式台を構え、書院や新座敷を別棟で建てるなど、発達した座敷空間をもつ点に特徴がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、嘉永7年(1854)に建てられた寄棟造、茅葺の建物で、式台を構え、書院や新座敷を別棟で建てるなど、発達した座敷空間をもつ点に特徴がある。",
+          "旧吉田家住宅は、大規模な主屋を中心に質の高い座敷を併設するなど、当地方の農家における住宅形式の到達点を示すものとして高い価値を有している。"
+        ],
+        "officialFields": {
+          "building": "書院",
+          "date": "嘉永7",
+          "era": "江戸末期",
+          "structure": "桁行11.5メートル、梁間8.4メートル、寄棟造、桟瓦葺、東面附属屋 桁行3.9メートル、梁間2.3メートル、北面張出附属、桟瓦葺、小座敷 桁行5.5メートル、梁間4.9メートル、寄棟造、桟瓦葺",
+          "year": "1854"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004457",
+        "schoolConnections": [
+          {
+            "evidence": "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004457"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-234-6252": {
     "area": "ギリシャ",

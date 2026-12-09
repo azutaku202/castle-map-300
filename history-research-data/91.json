@@ -97,20 +97,27 @@
   },
   "castle:dir-JMH-222160-0008": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-222160-0008",
-    "lastChecked": "2026-12-09T14:39:48+00:00",
+    "lastChecked": "2026-12-09T14:57:39+00:00",
     "name": "十二所居館跡",
-    "nextCheck": "2026-12-11T14:39:48+00:00",
+    "nextCheck": "2026-12-13T14:57:39+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%8D%81%E4%BA%8C%E6%89%80%E5%B1%85%E9%A4%A8%E8%B7%A1%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/bunka/bunkazai/9715.html",
+        "status": "directory_only",
+        "url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/bunka/bunkazai/9715.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-322041-0070": {
     "area": "島根県",

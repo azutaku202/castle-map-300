@@ -61,20 +61,27 @@
   },
   "castle:dir-JMH-453838-0015": {
     "area": "宮崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-453838-0015",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:58:37+00:00",
     "name": "肥田木城跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T14:58:37+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%82%A5%E7%94%B0%E6%9C%A8%E5%9F%8E%E8%B7%A1%22+%E5%AE%AE%E5%B4%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.aya.miyazaki.jp/site/tour-guide/9382.html",
+        "status": "directory_only",
+        "url": "https://www.town.aya.miyazaki.jp/site/tour-guide/9382.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:site-koga": {
     "area": "茨城県",
@@ -86,23 +93,86 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:bunka-102-00004506": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004506",
+    "lastChecked": "2026-12-09T14:58:40+00:00",
+    "name": "聖徳記念絵画館",
+    "nextCheck": "2026-12-11T14:58:40+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "設計は、大正七年に実施された設計競技の一等当選案(小林正紹案)を原案とし、明治神宮造営局において佐野利器指導のもと、高橋貞太郎、小林政一が実施設計を行った。",
+          "一等当選の小林正紹は明治四二年工手学校卒業、大蔵省の建築職員として活躍し、枢密院(大正一〇年)、帝国議会議事堂(昭和一一年、現国会議事堂)などの設計に携わった。",
+          "高橋は大正五年に東京帝国大学工科大学建築学科を卒業、明治神宮造営局、宮内省内匠寮などを経て建築事務所を開設し、前田公爵邸(昭和二年)、日本生命館(昭和八年、現髙島屋東京店 重要文化財)などの設計を手がけた。",
+          "小林政一は大正五年に東京帝国大学工科大学建築学科を卒業、大蔵省臨時建築部から明治神宮造営局に転じて聖徳記念絵画館他、外苑工事の一切を担当した後、東京高等工業学校(現東京工業大学)教授、千葉大学教授(後に学長)を歴任した。"
+        ],
+        "digest": "3af08be0ad37ebf877784c29bd7d85c8e5e2545fe47591ac2fa50f552d9b08bc",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "聖徳記念絵画館は外苑の中心施設で、明治天皇と昭憲皇太后の事績を描いた絵画を展示する美術館として計画され、大正八年三月に着工、大正一五年一〇月に竣工した。",
+          "設計は、大正七年に実施された設計競技の一等当選案(小林正紹案)を原案とし、明治神宮造営局において佐野利器指導のもと、高橋貞太郎、小林政一が実施設計を行った。",
+          "施工は主に大倉土木(現大成建設)が担当した。",
+          "一等当選の小林正紹は明治四二年工手学校卒業、大蔵省の建築職員として活躍し、枢密院(大正一〇年)、帝国議会議事堂(昭和一一年、現国会議事堂)などの設計に携わった。",
+          "高橋は大正五年に東京帝国大学工科大学建築学科を卒業、明治神宮造営局、宮内省内匠寮などを経て建築事務所を開設し、前田公爵邸(昭和二年)、日本生命館(昭和八年、現髙島屋東京店 重要文化財)などの設計を手がけた。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "聖徳記念絵画館は外苑の中心施設で、明治天皇と昭憲皇太后の事績を描いた絵画を展示する美術館として計画され、大正八年三月に着工、大正一五年一〇月に竣工した。",
+          "聖徳記念絵画館の建物は、平成一五年度に東京都景観条例の都選定歴史的建造物に選定されている。",
+          "屋根は、絵画室は鉄骨トラス架構の小屋組に銅板葺、中央棟は鉄筋コンクリート造、陸屋根とし、ドームは鉄筋コンクリートシェル構造である。",
+          "中央棟正背面に半円アーチの縦長の開口を三連並べ、無窓の翼廊外壁は、装飾を廃した付柱を並べる。"
+        ],
+        "officialFields": {
+          "date": "大正15年",
+          "era": "大正",
+          "structure": "鉄筋コンクリート造、建築面積2348.52平方メートル、地下1階、銅板葺",
+          "year": "1926"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004506",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004506"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-209-6226": {
     "area": "イギリス",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-209-6226",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:51+00:00",
     "name": "ハーレック城 ビジターセンター",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:58:51+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://cadw.gov.wales/castell-harlech-access-guide",
+        "status": "directory_only",
+        "url": "https://cadw.gov.wales/castell-harlech-access-guide"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://cadw.gov.wales/visit/places-to-visit/castell-harlech",
+        "status": "directory_only",
+        "url": "https://cadw.gov.wales/visit/places-to-visit/castell-harlech"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-Q532489-6340": {
     "area": "愛知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q532489-6340",
-    "lastChecked": "2026-12-09T14:47:30+00:00",
+    "lastChecked": "2026-12-09T14:59:16+00:00",
     "name": "春日井市の発掘調査報告書（市立図書館閲覧資料）",
-    "nextCheck": "2026-12-09T15:47:30+00:00",
+    "nextCheck": "2026-12-13T14:59:16+00:00",
     "observations": [
       {
         "reason": "ValueError: robots or robots unavailable",
@@ -115,6 +185,13 @@
         "requestedUrl": "https://www.city.kasugai.lg.jp/bunka/bunkazai/sinaihakkutsu/index.html",
         "status": "access_restricted",
         "url": "https://www.city.kasugai.lg.jp/bunka/bunkazai/sinaihakkutsu/index.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.kasugai.lg.jp/shisei/gyousei/jouhoukoukai/kaigikoukai/huzoku/k_bunkazai/1038787.html",
+        "status": "access_restricted",
+        "url": "https://www.city.kasugai.lg.jp/shisei/gyousei/jouhoukoukai/kaigikoukai/huzoku/k_bunkazai/1038787.html"
       }
     ],
     "status": "access_restricted"

@@ -69,20 +69,27 @@
   },
   "castle:dir-JMH-232254-0077": {
     "area": "愛知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-232254-0077",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:59:02+00:00",
     "name": "八橋古城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:59:02+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%85%AB%E6%A9%8B%E5%8F%A4%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.chiryu.aichi.jp/shisetsu/bunka/1451813614340.html",
+        "status": "access_restricted",
+        "url": "https://www.city.chiryu.aichi.jp/shisetsu/bunka/1451813614340.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:dir-JMH-282090-0060": {
     "area": "兵庫県",
@@ -180,6 +187,51 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004262"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004415": {
+    "area": "島根県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004415",
+    "lastChecked": "2026-12-09T14:57:40+00:00",
+    "name": "木幡家住宅（島根県松江市宍道町） 米蔵",
+    "nextCheck": "2026-12-11T14:57:40+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋背後の座敷群は,主に明治時代に整えられた上質なつくりの接客施設で,主屋と一体となって屋敷構えを構成しており,価値が高い。"
+        ],
+        "digest": "ce07f5eee152235d979772131cf5a75487e067176d5992b09e180255c6dcb47d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋背後の座敷群は,主に明治時代に整えられた上質なつくりの接客施設で,主屋と一体となって屋敷構えを構成しており,価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋背後の座敷群は,主に明治時代に整えられた上質なつくりの接客施設で,主屋と一体となって屋敷構えを構成しており,価値が高い。",
+          "また,江戸末期にさかのぼる土蔵などの附属建物や宅地も旧態をよくとどめ,山陰地方における商家の特徴を理解する上で重要である。"
+        ],
+        "officialFields": {
+          "building": "米蔵",
+          "date": "江戸末期",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行一一・四メートル、梁間四・九メートル、切妻造、桟瓦葺",
+          "year": "1830-1867"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004415",
+        "schoolConnections": [
+          {
+            "evidence": "主屋背後の座敷群は,主に明治時代に整えられた上質なつくりの接客施設で,主屋と一体となって屋敷構えを構成しており,価値が高い。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004415"
       }
     ],
     "status": "licensed_candidate"

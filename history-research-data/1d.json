@@ -41,11 +41,11 @@
   },
   "castle:dir-JMH-282235-0140": {
     "area": "兵庫県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-282235-0140",
-    "lastChecked": "2026-12-09T14:45:28+00:00",
+    "lastChecked": "2026-12-09T14:58:29+00:00",
     "name": "友政城跡",
-    "nextCheck": "2026-12-09T15:45:28+00:00",
+    "nextCheck": "2026-12-13T14:58:29+00:00",
     "observations": [
       {
         "discovered": [
@@ -54,6 +54,16 @@
         "requestedUrl": "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/1891.html",
         "status": "directory_only",
         "url": "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/1891.html"
+      },
+      {
+        "digest": "0f4b7430ff7b2ec4f4a803124b28fc71b16730bb772c6e630e7d8ae4248259d9",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/2564.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "友政城跡／丹波市ホームページ",
+        "url": "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/2564.html"
       }
     ],
     "status": "source_found"
@@ -77,20 +87,30 @@
   },
   "castle:dir-JMH-442143-0298": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-442143-0298",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:59:21+00:00",
     "name": "安岐城跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T14:59:21+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AE%89%E5%B2%90%E5%9F%8E%E8%B7%A1%22+%E5%A4%A7%E5%88%86%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "f5d93171a12d4d8b0fe4eb6468b169a14b909df87efb0d58cf3b63b7f1e3ba17",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kunisaki.oita.jp/soshiki/bunkazai/bunkazaisimobaru.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "下原地区の文化財 - 大分県国東市ホームページ｜1300年前から続く、仏の里くにさき",
+        "url": "https://www.city.kunisaki.oita.jp/soshiki/bunkazai/bunkazaisimobaru.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "facility:bunka-102-00004228": {
     "area": "東京都",
@@ -169,13 +189,48 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004447": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004447",
+    "lastChecked": "2026-12-09T14:57:57+00:00",
+    "name": "旧玉名干拓施設 末広開二枚戸樋門",
+    "nextCheck": "2026-12-11T14:57:57+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "41c4d7d66c99572f7ec1f71f970d6b588759f41fee60237744e88aee0c5f15d2",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "また、潮害を克服するために駆使された数々の技術は、大正期・昭和初期におけるわが国の干拓地建設技術を知る上で重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "末広開二枚戸樋門",
+          "date": "明治41/昭和4頃",
+          "era": "明治",
+          "structure": "石造樋門、延長5.4m",
+          "year": "1908/1929"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004447",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004447"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-107-6145": {
     "area": "秋田県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-107-6145",
-    "lastChecked": "2026-12-09T14:45:58+00:00",
+    "lastChecked": "2026-12-09T14:58:00+00:00",
     "name": "秋田城跡歴史資料館",
-    "nextCheck": "2026-12-09T15:45:58+00:00",
+    "nextCheck": "2026-12-13T14:58:00+00:00",
     "observations": [
       {
         "discovered": [],
@@ -188,6 +243,13 @@
         "requestedUrl": "https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1003616/1017450/1042069/1040320.html",
         "status": "directory_only",
         "url": "https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1003616/1017450/1042069/1040320.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1003616/1017450/1038079/1036181.html",
+        "status": "directory_only",
+        "url": "https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1003616/1017450/1038079/1036181.html"
       }
     ],
     "status": "no_usable_description"

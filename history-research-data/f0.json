@@ -24,11 +24,11 @@
   },
   "castle:dir-JMH-192074-0011": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-192074-0011",
-    "lastChecked": "2026-12-09T14:47:41+00:00",
+    "lastChecked": "2026-12-09T14:58:21+00:00",
     "name": "武田信義館跡",
-    "nextCheck": "2026-12-09T15:47:41+00:00",
+    "nextCheck": "2026-12-13T14:58:21+00:00",
     "observations": [
       {
         "discovered": [
@@ -37,6 +37,16 @@
         "requestedUrl": "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/1/1337.html",
         "status": "directory_only",
         "url": "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/1/1337.html"
+      },
+      {
+        "digest": "9fc25f77a003ba2a7b17412c193ecfb3c4632a1e42475607ebc9399c8e28b959",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/1/1408.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "武田信義館跡／韮崎市",
+        "url": "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/1/1408.html"
       }
     ],
     "status": "source_found"
@@ -130,13 +140,24 @@
   },
   "castle:site-kawanoe": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:site-kawanoe",
-    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "lastChecked": "2026-12-09T14:59:40+00:00",
     "name": "川之江城",
-    "nextCheck": "2026-12-11T14:42:22+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:40+00:00",
+    "observations": [
+      {
+        "digest": "b165fac0172d3894d7bf4e56c78a7648f311cf2f7787c11ec9a00e026c050042",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.shikokuchuo.ehime.jp/soshiki/30/3616.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "川之江城史の紹介 - 紙あふるるまち～四国中央市～",
+        "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/30/3616.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:bunka-102-00004086": {
     "area": "秋田県",
@@ -281,11 +302,11 @@
   },
   "facility:m-site-katsunoo": {
     "area": "佐賀県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m-site-katsunoo",
-    "lastChecked": "2026-12-09T14:54:53+00:00",
+    "lastChecked": "2026-12-09T14:59:49+00:00",
     "name": "鳥栖市立図書館 2階 勝尾城筑紫氏遺跡常設展示",
-    "nextCheck": "2026-12-09T15:54:53+00:00",
+    "nextCheck": "2026-12-13T14:59:49+00:00",
     "observations": [
       {
         "discovered": [],
@@ -300,6 +321,13 @@
         "requestedUrl": "https://www.city.tosu.lg.jp/site/library/5277.html",
         "status": "directory_only",
         "url": "https://www.city.tosu.lg.jp/site/library/5277.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.tosu.lg.jp/soshiki/13/99070.html",
+        "status": "directory_only",
+        "url": "https://www.city.tosu.lg.jp/soshiki/13/99070.html"
       }
     ],
     "status": "no_usable_description"

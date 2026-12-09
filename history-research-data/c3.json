@@ -165,20 +165,27 @@
   },
   "castle:site-hirajima": {
     "area": "徳島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:site-hirajima",
-    "lastChecked": "2026-12-09T14:39:59+00:00",
+    "lastChecked": "2026-12-09T14:59:00+00:00",
     "name": "平島館",
-    "nextCheck": "2026-12-11T14:39:59+00:00",
+    "nextCheck": "2026-12-13T14:59:00+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B9%B3%E5%B3%B6%E9%A4%A8%22+%E5%BE%B3%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.anan.tokushima.jp/docs/2024072300019/",
+        "status": "directory_only",
+        "url": "https://www.city.anan.tokushima.jp/docs/2024072300019/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:site-miyakonojo": {
     "area": "宮崎県",
@@ -236,6 +243,50 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004351"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004544": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004544",
+    "lastChecked": "2026-12-09T14:59:34+00:00",
+    "name": "明治神宮宝物殿 東西渡廊（西渡廊）",
+    "nextCheck": "2026-12-11T14:59:34+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。"
+        ],
+        "digest": "570ab4f933e9d99153b44b748a50e3021c4f6715995a9cfc649657a136b69a54",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。",
+          "明治神宮宝物殿は、わが国の伝統的な建築様式を集成し、力強い造形表現を実現しており、高い価値が認められる。",
+          "また、建物全体を鉄筋コンクリート造とした和風意匠の建築物ではわが国最初期のものであり、建築技術史上においても重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。",
+          "展示施設の中倉を中心として各建物を左右対称に配置した構成で、中心建物を高床とし、校倉(あぜくら)造や寝殿造づくり)などを基調とした独特の和風意匠でまとめている。",
+          "また耐震・耐火のため建物全体を鉄筋コンクリート造とし、中倉では東西30m、南北15mの大空間をつくり出している。",
+          "また、建物全体を鉄筋コンクリート造とした和風意匠の建築物ではわが国最初期のものであり、建築技術史上においても重要である。"
+        ],
+        "officialFields": {
+          "building": "東西渡廊(西渡廊)",
+          "date": "大正10年",
+          "era": "大正",
+          "structure": "石造及び鉄筋コンクリート造桁橋、橋脚3基、高欄付",
+          "year": "1921"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004544",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004544"
       }
     ],
     "status": "licensed_candidate"

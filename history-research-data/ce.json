@@ -38,11 +38,11 @@
   },
   "castle:dir-JMH-182087-0035": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-182087-0035",
-    "lastChecked": "2026-12-09T14:46:51+00:00",
+    "lastChecked": "2026-12-09T14:58:03+00:00",
     "name": "堀江公番田館跡",
-    "nextCheck": "2026-12-09T15:46:51+00:00",
+    "nextCheck": "2026-12-13T14:58:03+00:00",
     "observations": [
       {
         "discovered": [
@@ -51,6 +51,16 @@
         "requestedUrl": "https://www.city.awara.lg.jp/mokuteki/education/kyoudo/kyoudorekishishiryo/awarashinobunkazai/sisitei/index.html",
         "status": "directory_only",
         "url": "https://www.city.awara.lg.jp/mokuteki/education/kyoudo/kyoudorekishishiryo/awarashinobunkazai/sisitei/index.html"
+      },
+      {
+        "digest": "a87444c5e93d6fdc85df35d9d369591b80f6a47daf32615f93ba85ec6724c23b",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.awara.lg.jp/mokuteki/education/kyoudo/kyoudorekishishiryo/awarashinobunkazai/sisitei/siseki/p006189.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "堀江公番田館跡 | あわら市ホームページ",
+        "url": "https://www.city.awara.lg.jp/mokuteki/education/kyoudo/kyoudorekishishiryo/awarashinobunkazai/sisitei/siseki/p006189.html"
       }
     ],
     "status": "source_found"
@@ -130,15 +140,112 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004499": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004499",
+    "lastChecked": "2026-12-09T14:58:26+00:00",
+    "name": "旧高橋家住宅 主屋",
+    "nextCheck": "2026-12-11T14:58:26+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は明治二一年に上棟され、大工棟梁は丹野源六が務め、建築面積一九九・八〇平方メートル、入母屋造、妻入、鉄板葺である。",
+          "蔵座敷は明治三四年頃の建築と考えられ、桁行八・四メートル、梁間四・八メートル、土蔵造二階建、切妻造、桟瓦葺である。",
+          "東板倉は柱墨書により明治一六年の建築とわかり、桁行七・七メートル、梁間四・八メートル、切妻造で、半間毎に柱を立てて北面に出入口を設ける。",
+          "西板倉は、棟札により大正一三年の建築と判明する。"
+        ],
+        "digest": "797373ed502d8cadcee8b7fbcb754d69efc4f281d145a6c7f87ad929550d7d4e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧高橋家住宅 七棟 主屋、蔵座敷、土蔵、東板倉、西板倉、金庫蔵、表門、土地 旧高橋家住宅は、旧水沢城下南東方の旧武家町に所在し、大畑小路に西面して屋敷地を構える。",
+          "主屋は明治二一年に上棟され、大工棟梁は丹野源六が務め、建築面積一九九・八〇平方メートル、入母屋造、妻入、鉄板葺である。",
+          "蔵座敷は明治三四年頃の建築と考えられ、桁行八・四メートル、梁間四・八メートル、土蔵造二階建、切妻造、桟瓦葺である。",
+          "東板倉は柱墨書により明治一六年の建築とわかり、桁行七・七メートル、梁間四・八メートル、切妻造で、半間毎に柱を立てて北面に出入口を設ける。",
+          "西板倉は、棟札により大正一三年の建築と判明する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧高橋家住宅 七棟 主屋、蔵座敷、土蔵、東板倉、西板倉、金庫蔵、表門、土地 旧高橋家住宅は、旧水沢城下南東方の旧武家町に所在し、大畑小路に西面して屋敷地を構える。",
+          "敷地中央に主屋を建て、大畑小路に面して構える表門の南北に土塀をのばす。",
+          "表門北隣に建つ蔵座敷と主屋との間は、北側を渡廊下で接続し、南側に塀重門及び塀を廻らして内庭を囲う。",
+          "主屋は明治二一年に上棟され、大工棟梁は丹野源六が務め、建築面積一九九・八〇平方メートル、入母屋造、妻入、鉄板葺である。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "明治21年",
+          "era": "明治",
+          "structure": "木造、建築面積199.80平方メートル、入母屋造、妻入、東面玄関唐破風造、南面庇付、鉄板葺",
+          "year": "1888"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004499",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004499"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004502": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004502",
+    "lastChecked": "2026-12-09T14:58:31+00:00",
+    "name": "旧高橋家住宅 東板倉",
+    "nextCheck": "2026-12-11T14:58:31+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "fb0f652cb80f13d34ce7f02a19be3ac1b81836bc3fb85d17956b4835a2c3cffd",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治21年に建てられた主屋は、唐破風造の式台玄関を構える豪壮な外観をもつ。",
+          "旧高橋家住宅の主屋は、近代らしい自由で創意に富んだ意匠になる大型の住宅建築で、明治期の東北地方における豪奢な近代和風住宅のひとつとして貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治21年に建てられた主屋は、唐破風造の式台玄関を構える豪壮な外観をもつ。",
+          "また各室を障壁画や貝片入りの砂壁で飾るとともに、座敷飾りや天井など技巧を凝らした装飾的なつくりで、銘木を多用している点にも特徴がある。",
+          "旧高橋家住宅の主屋は、近代らしい自由で創意に富んだ意匠になる大型の住宅建築で、明治期の東北地方における豪奢な近代和風住宅のひとつとして貴重である。"
+        ],
+        "officialFields": {
+          "building": "東板倉",
+          "date": "明治16年",
+          "era": "明治",
+          "structure": "木造、建築面積36.78平方メートル、切妻造、鉄板葺",
+          "year": "1883"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004502",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004502"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-138-6166": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-138-6166",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:22+00:00",
     "name": "越前大野城天守 資料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:58:22+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/hakubutsukan/kanko/echizenonojyo/onojyo.html",
+        "status": "directory_only",
+        "url": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/hakubutsukan/kanko/echizenonojyo/onojyo.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-Q11567217-6366": {
     "area": "栃木県",
@@ -162,13 +269,24 @@
   },
   "facility:guide-Q11652026-6354": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q11652026-6354",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:28+00:00",
     "name": "長岡藩主牧野家史料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:28+00:00",
+    "observations": [
+      {
+        "digest": "3bf86bee224d1a6692da95f446cb0b5f1a866fbce15166fc6fe2fc8d78baabff",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.nagaoka.niigata.jp/shisetsu/bunka/makinoke.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "長岡藩主牧野家史料館",
+        "url": "https://www.city.nagaoka.niigata.jp/shisetsu/bunka/makinoke.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:hk-directory-20261209-073": {
     "area": "北海道",

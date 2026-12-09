@@ -38,37 +38,53 @@
   },
   "castle:dir-JMH-112259-0018": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-112259-0018",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:59:14+00:00",
     "name": "宮寺氏館跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:59:14+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AE%AE%E5%AF%BA%E6%B0%8F%E9%A4%A8%E8%B7%A1%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.iruma.saitama.jp/soshiki/hakubutsukan/rekishi_bunkazai/3/4/757.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.iruma.saitama.jp/soshiki/hakubutsukan/rekishi_bunkazai/3/4/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.iruma.saitama.jp/soshiki/hakubutsukan/rekishi_bunkazai/3/4/index.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-203092-0036": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-203092-0036",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:58:44+00:00",
     "name": "蟻城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-09T15:58:44+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%9F%BB%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.town.sakuho.nagano.jp/2016/11/28/bunnkazai.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.sakuho.nagano.jp/2016/11/28/bunnkazai.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "castle:dir-JMH-402303-0026": {
     "area": "福岡県",
@@ -176,13 +192,34 @@
   },
   "facility:guide-Q1037429-6331": {
     "area": "京都府",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q1037429-6331",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:54+00:00",
     "name": "亀岡市文化資料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:58:54+00:00",
+    "observations": [
+      {
+        "digest": "ec30a637a224843f9256ed9dff8ea632c38319b2b4476ca9fe55ba3f56771f61",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://museums.city.kameoka.kyoto.jp/about/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "当館について | 亀岡市文化資料館",
+        "url": "https://museums.city.kameoka.kyoto.jp/about/"
+      },
+      {
+        "digest": "9aef8a8de3c3d2ac60468fa9299b8e12d7559c5c18c112ecff33d2e61da5404a",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://museums.city.kameoka.kyoto.jp/exhibition/wouy4rccnn",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "亀岡市文化資料館",
+        "url": "https://museums.city.kameoka.kyoto.jp/exhibition/wouy4rccnn"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:m83-akiyama": {
     "area": "愛媛県",

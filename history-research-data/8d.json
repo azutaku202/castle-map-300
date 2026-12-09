@@ -77,20 +77,27 @@
   },
   "castle:dir-JMH-204510-0017": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-204510-0017",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:58:46+00:00",
     "name": "武居城跡(県史跡)",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:58:46+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%AD%A6%E5%B1%85%E5%9F%8E%E8%B7%A1%28%E7%9C%8C%E5%8F%B2%E8%B7%A1%29%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.vill.asahi.nagano.jp/bunkazai/asahimurashitei/1522.html",
+        "status": "directory_only",
+        "url": "https://www.vill.asahi.nagano.jp/bunkazai/asahimurashitei/1522.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-313700-0001": {
     "area": "鳥取県",
@@ -151,21 +158,32 @@
   },
   "castle:site-iwakiri": {
     "area": "宮城県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:site-iwakiri",
-    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "lastChecked": "2026-12-09T14:58:37+00:00",
     "name": "岩切城",
-    "nextCheck": "2026-12-11T14:42:22+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:58:37+00:00",
+    "observations": [
+      {
+        "digest": "ea24b9239cbd6b04f82ec8a8c7ed7c5dab6dfb65dacbdaa731a6df92b9ebc785",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.pref.miyagi.jp/soshiki/bunkazai/kuni-siseki24.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "指定文化財〈史跡〉岩切城跡 - 宮城県公式ウェブサイト",
+        "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/kuni-siseki24.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:battle-wiki-%E5%B7%9D%E4%B8%AD%E5%B3%B6%E5%8F%A4%E6%88%A6%E5%A0%B4": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:battle-wiki-%E5%B7%9D%E4%B8%AD%E5%B3%B6%E5%8F%A4%E6%88%A6%E5%A0%B4",
-    "lastChecked": "2026-12-09T14:42:23+00:00",
+    "lastChecked": "2026-12-09T14:58:19+00:00",
     "name": "川中島古戦場",
-    "nextCheck": "2026-12-11T14:42:23+00:00",
+    "nextCheck": "2026-12-13T14:58:19+00:00",
     "observations": [
       {
         "digest": "878c7123036a9e7f42bdb4f65788b183c7cbf2a1c2861bcd86dc43c5899c9a66",
@@ -175,6 +193,13 @@
         "structuredEvents": [],
         "title": "川中島古戦場 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E4%B8%AD%E5%B3%B6%E5%8F%A4%E6%88%A6%E5%A0%B4"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nagano.nagano.jp/museum/josetsu/jyousetsu2f.html",
+        "status": "directory_only",
+        "url": "https://www.city.nagano.nagano.jp/museum/josetsu/jyousetsu2f.html"
       }
     ],
     "status": "source_found"
@@ -244,11 +269,11 @@
   },
   "facility:g65-11": {
     "area": "岐阜県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:g65-11",
-    "lastChecked": "2026-12-09T14:45:09+00:00",
+    "lastChecked": "2026-12-09T14:59:36+00:00",
     "name": "墨俣歴史資料館",
-    "nextCheck": "2026-12-09T15:45:09+00:00",
+    "nextCheck": "2026-12-13T14:59:36+00:00",
     "observations": [
       {
         "discovered": [
@@ -258,19 +283,42 @@
         "requestedUrl": "https://www.city.ogaki.lg.jp/0000000723.html",
         "status": "directory_only",
         "url": "https://www.city.ogaki.lg.jp/0000000723.html"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000000/723/itiyajohp.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000000/723/itiyajohp.pdf"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000000/723/map.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000000/723/map.pdf"
       }
     ],
     "status": "source_found"
   },
   "facility:guide-187-6210": {
     "area": "長崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-187-6210",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:07+00:00",
     "name": "五島観光歴史資料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:07+00:00",
+    "observations": [
+      {
+        "digest": "cd03d8d7fa41889c1663fd70b5192fff95e497f12015ae0d10acf26e2ccc57cb",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.goto.nagasaki.jp/rekishi/010/20190204144900.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "ご利用案内｜五島市 まるごとう",
+        "url": "https://www.city.goto.nagasaki.jp/rekishi/010/20190204144900.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:guide-204-6225": {
     "area": "イギリス",
@@ -294,11 +342,11 @@
   },
   "facility:hist-20261209-glover": {
     "area": "長崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-glover",
-    "lastChecked": "2026-12-09T14:47:02+00:00",
+    "lastChecked": "2026-12-09T14:59:31+00:00",
     "name": "グラバー園",
-    "nextCheck": "2026-12-09T15:47:02+00:00",
+    "nextCheck": "2026-12-13T14:59:31+00:00",
     "observations": [
       {
         "discovered": [],
@@ -311,9 +359,26 @@
         "requestedUrl": "https://www.city.nagasaki.lg.jp/page/1212.html",
         "status": "directory_only",
         "url": "https://www.city.nagasaki.lg.jp/page/1212.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nagasaki.lg.jp/page/1201.html",
+        "status": "directory_only",
+        "url": "https://www.city.nagasaki.lg.jp/page/1201.html"
+      },
+      {
+        "digest": "c6e73b622812b670224ec0889baa58e2c76835f024719464ddef9b9d1b24a393",
+        "extractVersion": 2,
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%90%E3%83%BC%E5%9C%92",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "グラバー園 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%90%E3%83%BC%E5%9C%92"
       }
     ],
-    "status": "no_usable_description"
+    "status": "source_found"
   },
   "facility:hk-directory-20261209-034": {
     "area": "北海道",

@@ -18,37 +18,51 @@
   },
   "castle:dir-JMH-142018-0003": {
     "area": "神奈川県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-142018-0003",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:59:59+00:00",
     "name": "衣笠城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-09T15:59:59+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%A1%A3%E7%AC%A0%E5%9F%8E%E8%B7%A1%22+%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.yokosuka.kanagawa.jp/8300/bunkazai/documents/bunkazai_ichiran.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.yokosuka.kanagawa.jp/8300/bunkazai/documents/bunkazai_ichiran.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "castle:dir-JMH-203092-0004": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-203092-0004",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:57:54+00:00",
     "name": "下畑城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-09T15:57:54+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%8B%E7%95%91%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.town.sakuho.nagano.jp/2016/11/28/bunnkazai.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.sakuho.nagano.jp/2016/11/28/bunnkazai.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "castle:dir-JMH-332160-0035": {
     "area": "岡山県",
@@ -69,37 +83,55 @@
   },
   "castle:dir-JMH-342084-0046": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-342084-0046",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:59:05+00:00",
     "name": "翁山城跡（護国山城跡）",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-09T15:59:05+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%BF%81%E5%B1%B1%E5%9F%8E%E8%B7%A1%EF%BC%88%E8%AD%B7%E5%9B%BD%E5%B1%B1%E5%9F%8E%E8%B7%A1%EF%BC%89%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.fuchu.hiroshima.jp/soshiki/kyoiku_iinkai/kyoikuseisakuka/bingokokufu/shinobunkazai/fuchushitei_bunkazai/970.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.fuchu.hiroshima.jp/soshiki/kyoiku_iinkai/kyoikuseisakuka/bingokokufu/shinobunkazai/fuchushitei_bunkazai/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.fuchu.hiroshima.jp/soshiki/kyoiku_iinkai/kyoikuseisakuka/bingokokufu/shinobunkazai/fuchushitei_bunkazai/index.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-342106-0151": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-342106-0151",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:57:39+00:00",
     "name": "蟻腰城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-09T15:57:39+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%9F%BB%E8%85%B0%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.shobara.hiroshima.jp/main/education/shogaigakushu/cat02/02/post_891.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.shobara.hiroshima.jp/main/education/shogaigakushu/cat02/02/post_190.html",
+        "status": "directory_only",
+        "url": "https://www.city.shobara.hiroshima.jp/main/education/shogaigakushu/cat02/02/post_190.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-bunka-401-3032": {
     "area": "沖縄県",
@@ -122,6 +154,53 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004560": {
+    "area": "山口県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004560",
+    "lastChecked": "2026-12-09T14:59:59+00:00",
+    "name": "旧毛利家本邸 門番所",
+    "nextCheck": "2026-12-11T14:59:59+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。"
+        ],
+        "digest": "beaba0e6f178a3e7b9c8f4f49d599704eb55f0ad0354b81a40de79ba302c5c84",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+          "旧毛利家本邸は、旧長州藩主によって近代に建設された、全体に伝統的な和風意匠を用いた住宅建築である。",
+          "大規模で複雑な構成の建築を、上質な材料や高度な木造技術による贅沢な意匠でまとめるとともに、コンクリート造や鉄骨造、機能的な配置計画など近代的な建築手法を取り入れており、近代における和風住宅の精華を示すものとして重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+          "本館の北側には家政空間をになう各建物が機能的に配置される。"
+        ],
+        "officialFields": {
+          "building": "門番所",
+          "date": "大正5年",
+          "era": "大正",
+          "structure": "木造、建築面積14.61m2、入母屋造、桟瓦葺",
+          "year": "1916"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004560",
+        "schoolConnections": [
+          {
+            "evidence": "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004560"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-62-6112": {
     "area": "和歌山県",

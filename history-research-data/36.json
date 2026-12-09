@@ -51,37 +51,50 @@
   },
   "castle:dir-JMH-402109-0138": {
     "area": "福岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-402109-0138",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:59:55+00:00",
     "name": "鷹取城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:59:55+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%B7%B9%E5%8F%96%E5%9F%8E%E8%B7%A1%22+%E7%A6%8F%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.yame.fukuoka.jp/material/files/group/32/siteiitiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.yame.fukuoka.jp/material/files/group/32/siteiitiran.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-422134-0038": {
     "area": "長崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-422134-0038",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:58:32+00:00",
     "name": "釜蓋城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:58:32+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%87%9C%E8%93%8B%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E5%B4%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.unzen.nagasaki.jp/kiji0032902/index.html",
+        "status": "access_restricted",
+        "url": "https://www.city.unzen.nagasaki.jp/kiji0032902/index.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:dir-bunka-401-478": {
     "area": "栃木県",

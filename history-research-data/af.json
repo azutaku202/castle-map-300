@@ -110,20 +110,27 @@
   },
   "castle:dir-JMH-152021-0240": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152021-0240",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:59:56+00:00",
     "name": "鳥越城趾",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:59:56+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%B3%A5%E8%B6%8A%E5%9F%8E%E8%B6%BE%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.museum.city.nagaoka.niigata.jp/know_more/bunkazai_sitei/",
+        "status": "access_restricted",
+        "url": "https://www.museum.city.nagaoka.niigata.jp/know_more/bunkazai_sitei/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:dir-JMH-212172-0126": {
     "area": "岐阜県",
@@ -143,20 +150,29 @@
   },
   "castle:dir-JMH-222208-0007": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-222208-0007",
-    "lastChecked": "2026-12-09T14:39:48+00:00",
+    "lastChecked": "2026-12-09T14:59:44+00:00",
     "name": "葛山氏居館址",
-    "nextCheck": "2026-12-11T14:39:48+00:00",
+    "nextCheck": "2026-12-09T15:59:44+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%91%9B%E5%B1%B1%E6%B0%8F%E5%B1%85%E9%A4%A8%E5%9D%80%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.susono.shizuoka.jp/soshiki/4/5/11/3/16982.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.susono.shizuoka.jp/kanko/6/17708.html",
+        "status": "directory_only",
+        "url": "https://www.city.susono.shizuoka.jp/kanko/6/17708.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-262013-0070": {
     "area": "京都府",
@@ -190,15 +206,69 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004459": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004459",
+    "lastChecked": "2026-12-09T14:58:02+00:00",
+    "name": "旧吉田家住宅（千葉県柏市花野井） 長屋門",
+    "nextCheck": "2026-12-11T14:58:02+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。"
+        ],
+        "digest": "183f54e96b01bb4b8291f0f2a2f960c8d0297002a93a8ea2e734a9ca44359b28",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。",
+          "主屋は、嘉永7年(1854)に建てられた寄棟造、茅葺の建物で、式台を構え、書院や新座敷を別棟で建てるなど、発達した座敷空間をもつ点に特徴がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、嘉永7年(1854)に建てられた寄棟造、茅葺の建物で、式台を構え、書院や新座敷を別棟で建てるなど、発達した座敷空間をもつ点に特徴がある。",
+          "旧吉田家住宅は、大規模な主屋を中心に質の高い座敷を併設するなど、当地方の農家における住宅形式の到達点を示すものとして高い価値を有している。"
+        ],
+        "officialFields": {
+          "building": "長屋門",
+          "date": "天保2",
+          "era": "江戸末期",
+          "structure": "桁行25.0メートル、梁間5.0メートル、寄棟造、北面庇付、桟瓦葺",
+          "year": "1831"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004459",
+        "schoolConnections": [
+          {
+            "evidence": "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004459"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:dir-JMH-192139-0064": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:dir-JMH-192139-0064",
-    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "lastChecked": "2026-12-09T14:59:22+00:00",
     "name": "鳥居畑古戦場跡",
-    "nextCheck": "2026-12-11T14:42:24+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:59:22+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.koshu.yamanashi.jp/docs/2020052700107/file_contents/R6_shiteibunkazai.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.koshu.yamanashi.jp/docs/2020052700107/file_contents/R6_shiteibunkazai.pdf"
+      }
+    ],
+    "status": "retry"
   },
   "facility:m-20261209-nitta": {
     "area": "群馬県",

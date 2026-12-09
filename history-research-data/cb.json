@@ -112,20 +112,27 @@
   },
   "castle:dir-JMH-222208-0006": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-222208-0006",
-    "lastChecked": "2026-12-09T14:39:48+00:00",
+    "lastChecked": "2026-12-09T14:58:28+00:00",
     "name": "葛山城址（葛山氏墓地を含む）",
-    "nextCheck": "2026-12-11T14:39:48+00:00",
+    "nextCheck": "2026-12-13T14:58:28+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%91%9B%E5%B1%B1%E5%9F%8E%E5%9D%80%EF%BC%88%E8%91%9B%E5%B1%B1%E6%B0%8F%E5%A2%93%E5%9C%B0%E3%82%92%E5%90%AB%E3%82%80%EF%BC%89%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.susono.shizuoka.jp/kanko/6/17708.html",
+        "status": "directory_only",
+        "url": "https://www.city.susono.shizuoka.jp/kanko/6/17708.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-322041-0080": {
     "area": "島根県",
@@ -375,13 +382,21 @@
   },
   "facility:guide-283-6310": {
     "area": "ベラルーシ",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-283-6310",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:55+00:00",
     "name": "ニャスヴィシュ城 国立歴史文化博物館保護区",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:58:55+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/1196/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/1196/"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:hk-directory-20261209-049": {
     "area": "北海道",

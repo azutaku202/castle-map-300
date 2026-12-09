@@ -34,20 +34,29 @@
   },
   "castle:dir-JMH-082228-0040": {
     "area": "茨城県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-082228-0040",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:58:50+00:00",
     "name": "津賀城跡",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-09T15:58:50+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B4%A5%E8%B3%80%E5%9F%8E%E8%B7%A1%22+%E8%8C%A8%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://city.kashima.ibaraki.jp/site/bunkazai/50142.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://city.kashima.ibaraki.jp/site/bunkazai/50131.html",
+        "status": "directory_only",
+        "url": "https://city.kashima.ibaraki.jp/site/bunkazai/50131.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-112160-0049": {
     "area": "埼玉県",
@@ -274,26 +283,33 @@
   },
   "castle:dir-nihonisan-555": {
     "area": "長崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-nihonisan-555",
-    "lastChecked": "2026-12-09T14:35:05+00:00",
+    "lastChecked": "2026-12-09T14:58:51+00:00",
     "name": "生池城跡",
-    "nextCheck": "2026-12-10T14:35:05+00:00",
+    "nextCheck": "2026-12-13T14:58:51+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1418/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1418/"
-      },
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%94%9F%E6%B1%A0%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E5%B4%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1418/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1418/"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.iki.nagasaki.jp/material/files/group/48/siteiitiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.iki.nagasaki.jp/material/files/group/48/siteiitiran.pdf"
       }
     ],
-    "status": "retry"
+    "status": "access_restricted"
   },
   "facility:bunka-102-00004149": {
     "area": "岡山県",

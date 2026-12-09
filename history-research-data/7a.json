@@ -19,20 +19,30 @@
   },
   "castle:6": {
     "area": "岩手県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:6",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:59:29+00:00",
     "name": "盛岡城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:59:29+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%9B%9B%E5%B2%A1%E5%9F%8E%22+%E5%B2%A9%E6%89%8B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "c86851647b52c4f5ab0aed56f341932b27b60e3888dead75a860371646c99bc5",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.morioka.iwate.jp/kurashi/midori/koen/1010491",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "盛岡城跡公園（岩手公園）｜盛岡市公式ホームページ",
+        "url": "https://www.city.morioka.iwate.jp/kurashi/midori/koen/1010491"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:Q2969497": {
     "area": "愛知県",
@@ -57,54 +67,77 @@
   },
   "castle:Q994058": {
     "area": "青森県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:Q994058",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:59:08+00:00",
     "name": "八戸城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:59:08+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%85%AB%E6%88%B8%E5%9F%8E%22+%E9%9D%92%E6%A3%AE%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "08a8fde40304cdbeea3e32f798360059aa230b3388ed03343104035ff0b87469",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.hachinohe.aomori.jp/soshikikarasagasu/somuka/hachinoheshinoshokai/1/1/4390.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "【第四回】八戸城の発掘調査／八戸市",
+        "url": "https://www.city.hachinohe.aomori.jp/soshikikarasagasu/somuka/hachinoheshinoshokai/1/1/4390.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-122289-0012": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-122289-0012",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:58:35+00:00",
     "name": "吉岡軽戸の木出城跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-13T14:58:35+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%90%89%E5%B2%A1%E8%BB%BD%E6%88%B8%E3%81%AE%E6%9C%A8%E5%87%BA%E5%9F%8E%E8%B7%A1%22+%E5%8D%83%E8%91%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.yotsukaido.chiba.jp/miryoku/smile/rekishi_bunkazai/bunkazai/4kaido/yshakaishitei.html",
+        "status": "directory_only",
+        "url": "https://www.city.yotsukaido.chiba.jp/miryoku/smile/rekishi_bunkazai/bunkazai/4kaido/yshakaishitei.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-192066-0010": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-192066-0010",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:59:38+00:00",
     "name": "鎌田氏館跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:59:38+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%8E%8C%E7%94%B0%E6%B0%8F%E9%A4%A8%E8%B7%A1%22+%E5%B1%B1%E6%A2%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.otsuki.yamanashi.jp/bunka/bunka/images/bunkazaiichiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.otsuki.yamanashi.jp/bunka/bunka/images/bunkazaiichiran.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-212075-0011": {
     "area": "岐阜県",
@@ -269,11 +302,11 @@
   },
   "facility:hk-20261209-katsuyama-guide": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hk-20261209-katsuyama-guide",
-    "lastChecked": "2026-12-09T14:48:03+00:00",
+    "lastChecked": "2026-12-09T15:00:00+00:00",
     "name": "勝山館跡ガイダンス施設",
-    "nextCheck": "2026-12-09T15:48:03+00:00",
+    "nextCheck": "2026-12-13T15:00:00+00:00",
     "observations": [
       {
         "digest": "ede983a4738b99e39dc6dbc197e8a24a23bd98edbeb18680fcac8db2f6ae2443",
@@ -291,6 +324,20 @@
         "requestedUrl": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00000285.html",
         "status": "directory_only",
         "url": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00000285.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/bun-hogo-bunkagaiyo.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/bun-hogo-bunkagaiyo.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kaminokuni.lg.jp/hotnews/detail_sp/00002867.html",
+        "status": "directory_only",
+        "url": "https://www.town.kaminokuni.lg.jp/hotnews/detail_sp/00002867.html"
       }
     ],
     "status": "source_found"

@@ -129,15 +129,78 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004470": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004470",
+    "lastChecked": "2026-12-09T14:58:13+00:00",
+    "name": "高室家住宅（山梨県甲府市高室町） 籾蔵",
+    "nextCheck": "2026-12-11T14:58:13+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "digest": "d79b783255c47eb84d7b84aa1b30a9bb166a5ef84c72ec921fd7da59eca9f516",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+          "主屋は、天明8年(1793)に建てられた入母屋造、茅葺の建物で、薬を調合するための調合所や薬草を乾燥させるための屋根裏部屋を設け、医薬業に由来する特徴をみることができる。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、天明8年(1793)に建てられた入母屋造、茅葺の建物で、薬を調合するための調合所や薬草を乾燥させるための屋根裏部屋を設け、医薬業に由来する特徴をみることができる。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "officialFields": {
+          "building": "籾蔵",
+          "date": "安政4",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行9.1メートル、梁間4.5メートル、二階建、切妻造、鉄板葺",
+          "year": "1857"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004470",
+        "schoolConnections": [
+          {
+            "evidence": "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004470"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-Q2969919-6361": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q2969919-6361",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:07+00:00",
     "name": "宮島歴史民俗資料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:07+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/143/136488.html",
+        "status": "access_restricted",
+        "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/143/136488.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/143/138750.html",
+        "status": "access_restricted",
+        "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/143/138750.html"
+      }
+    ],
+    "status": "access_restricted"
   },
   "facility:m82-akizuki": {
     "area": "福岡県",

@@ -143,15 +143,69 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004458": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004458",
+    "lastChecked": "2026-12-09T14:58:00+00:00",
+    "name": "旧吉田家住宅（千葉県柏市花野井） 新座敷",
+    "nextCheck": "2026-12-11T14:58:00+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。"
+        ],
+        "digest": "a9d01aedeb51ab58849a0cea52d5fe48df38b915c43396521ab655445b6b36de",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。",
+          "主屋は、嘉永7年(1854)に建てられた寄棟造、茅葺の建物で、式台を構え、書院や新座敷を別棟で建てるなど、発達した座敷空間をもつ点に特徴がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、嘉永7年(1854)に建てられた寄棟造、茅葺の建物で、式台を構え、書院や新座敷を別棟で建てるなど、発達した座敷空間をもつ点に特徴がある。",
+          "旧吉田家住宅は、大規模な主屋を中心に質の高い座敷を併設するなど、当地方の農家における住宅形式の到達点を示すものとして高い価値を有している。"
+        ],
+        "officialFields": {
+          "building": "新座敷",
+          "date": "慶應元",
+          "era": "江戸末期",
+          "structure": "桁行15.2メートル、梁間5.8メートル、寄棟造、北面庇付、南面張出・渡廊下附属、桟瓦葺",
+          "year": "1865"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004458",
+        "schoolConnections": [
+          {
+            "evidence": "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004458"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-152-6179": {
     "area": "三重県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-152-6179",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:36+00:00",
     "name": "城下町テラス－津まん中歴史資料館－",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:58:36+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.info.city.tsu.mie.jp/shisei/keikaku_matizukuri_torikumi/1005750/1005752/1005770/1005772.html",
+        "status": "unavailable",
+        "url": "https://www.info.city.tsu.mie.jp/shisei/keikaku_matizukuri_torikumi/1005750/1005752/1005770/1005772.html"
+      }
+    ],
+    "status": "retry"
   },
   "facility:guide-30-6092": {
     "area": "長野県",
@@ -165,11 +219,11 @@
   },
   "facility:m16": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m16",
-    "lastChecked": "2026-12-09T14:46:08+00:00",
+    "lastChecked": "2026-12-09T14:59:13+00:00",
     "name": "箱館奉行所",
-    "nextCheck": "2026-12-09T15:46:08+00:00",
+    "nextCheck": "2026-12-13T14:59:13+00:00",
     "observations": [
       {
         "digest": "253e14a2abbffc645373b7d922500c8e41dfce6e4786eeba3c296d97320b62e4",
@@ -188,6 +242,20 @@
         "structuredEvents": [],
         "title": "箱館奉行所 | 函館市",
         "url": "https://www.city.hakodate.hokkaido.jp/hakosuku-map/info/2025022700156/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.hakodate.hokkaido.jp/docs/2026112400024/",
+        "status": "directory_only",
+        "url": "https://www.city.hakodate.hokkaido.jp/docs/2026112400024/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.hakodate.hokkaido.jp/docs/2018060800018/",
+        "status": "directory_only",
+        "url": "https://www.city.hakodate.hokkaido.jp/docs/2018060800018/"
       }
     ],
     "status": "source_found"

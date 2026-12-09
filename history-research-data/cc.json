@@ -59,20 +59,30 @@
   },
   "castle:Q11666959": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:Q11666959",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:58:30+00:00",
     "name": "館林城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:58:30+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%A4%A8%E6%9E%97%E5%9F%8E%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "dad6e5a79cd59e04d8535e2b6ca71613372f4e9849c324dc0c5ac0a7f52fd310",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tatebayashi.gunma.jp/s091/kanko/040/050/030/20200104025000.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "指定文化財一覧｜館林市",
+        "url": "https://www.city.tatebayashi.gunma.jp/s091/kanko/040/050/030/20200104025000.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-193844-0003": {
     "area": "山梨県",
@@ -110,11 +120,11 @@
   },
   "castle:dir-municipal-JMH-212016-0163": {
     "area": "岐阜県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-municipal-JMH-212016-0163",
-    "lastChecked": "2026-12-09T14:45:01+00:00",
+    "lastChecked": "2026-12-09T14:59:08+00:00",
     "name": "黒野城跡",
-    "nextCheck": "2026-12-09T15:45:01+00:00",
+    "nextCheck": "2026-12-09T15:59:08+00:00",
     "observations": [
       {
         "discovered": [
@@ -123,6 +133,15 @@
         "requestedUrl": "https://www.city.gifu.lg.jp/kankoubunka/bunkazai/1005549/1019955.html",
         "status": "directory_only",
         "url": "https://www.city.gifu.lg.jp/kankoubunka/bunkazai/1005549/1019955.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/005/554/1005554-01.pdf"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.gifu.lg.jp/kankoubunka/bunkazai/1005549/1021043/1021031/1005554.html",
+        "status": "directory_only",
+        "url": "https://www.city.gifu.lg.jp/kankoubunka/bunkazai/1005549/1021043/1021031/1005554.html"
       }
     ],
     "status": "source_found"
@@ -179,23 +198,44 @@
   },
   "facility:dir-JMH-472077-0059": {
     "area": "沖縄県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:dir-JMH-472077-0059",
-    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "lastChecked": "2026-12-09T14:59:14+00:00",
     "name": "名蔵白水の戦争遺跡群",
-    "nextCheck": "2026-12-11T14:42:24+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:59:14+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.ishigaki.okinawa.jp/material/files/group/41/shiramizuchirashi.pdf"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ishigaki.okinawa.jp/soshiki/bunkazaisisihennsyuka/bunakazaikinanbutu1/1_1/573.html",
+        "status": "directory_only",
+        "url": "https://www.city.ishigaki.okinawa.jp/soshiki/bunkazaisisihennsyuka/bunakazaikinanbutu1/1_1/573.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:guide-129-6158": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-129-6158",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:57:36+00:00",
     "name": "五稜郭であいの館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:57:36+00:00",
+    "observations": [
+      {
+        "digest": "bfd1cba1ecf49dc574a804dbaba2dcde0a895ac0396a7d328adb32adce1ecd95",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/tasuoka-guidance.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "佐久市国史跡龍岡城跡ガイダンスセンター（五稜郭であいの館） | 佐久市ホームページ",
+        "url": "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/tasuoka-guidance.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:guide-156-6183": {
     "area": "滋賀県",

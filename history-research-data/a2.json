@@ -152,13 +152,61 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004507": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004507",
+    "lastChecked": "2026-12-09T14:58:42+00:00",
+    "name": "明治神宮宝物殿 中倉",
+    "nextCheck": "2026-12-11T14:58:42+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治神宮宝物殿 一三棟 中倉、東西倉(二棟)、東西廊(二棟)、東西橋廊(二棟)、東西渡廊(二棟)、北廊、車寄、事務所、正門 明治神宮は、明治天皇と昭憲皇太后を祭る神社として計画されたもので、内務省に設置された明治神宮造営局により、大正四年から同九年にかけて造営された。",
+          "大江は、明治三七年に東京帝国大学工科大学建築学科を卒業、内務省に入り日光社寺大修繕工事などを担当した後、明治神宮造営局技師となり、明治神宮宝物殿では、伊東忠太、佐野利器の指導のもと、全体計画と基本設計を手がけた。",
+          "志知は、大正五年に東京帝国大学工科大学建築学科を卒業後、明治神宮造営局技師となり、明治神宮宝物殿では工事の主任・監督を務めた。"
+        ],
+        "digest": "5cc2095831d9340f639f62f3a62d88068cee1d459e22bfc2c771b0e2cd2aff46",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治神宮宝物殿 一三棟 中倉、東西倉(二棟)、東西廊(二棟)、東西橋廊(二棟)、東西渡廊(二棟)、北廊、車寄、事務所、正門 明治神宮は、明治天皇と昭憲皇太后を祭る神社として計画されたもので、内務省に設置された明治神宮造営局により、大正四年から同九年にかけて造営された。",
+          "明治神宮宝物殿の建設は明治神宮の創建と一体的に計画されたもので、設計案は設計競技として公募されたが、実施計画は設計競技の当選案を採用せず、明治神宮造営局によって立案された。",
+          "大江は、明治三七年に東京帝国大学工科大学建築学科を卒業、内務省に入り日光社寺大修繕工事などを担当した後、明治神宮造営局技師となり、明治神宮宝物殿では、伊東忠太、佐野利器の指導のもと、全体計画と基本設計を手がけた。",
+          "志知は、大正五年に東京帝国大学工科大学建築学科を卒業後、明治神宮造営局技師となり、明治神宮宝物殿では工事の主任・監督を務めた。",
+          "敷地の境界は土塁を廻して限り、正面中央に正門を開き、東西面にそれぞれ掖門、通用門を開く。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "敷地の境界は土塁を廻して限り、正面中央に正門を開き、東西面にそれぞれ掖門、通用門を開く。",
+          "明治神宮宝物殿の建物は、平成一五年度に東京都景観条例の都選定歴史的建造物に選定されている。",
+          "中倉は明治神宮宝物殿の中心となる単層高床の展示施設で、鉄筋コンクリート造、建築面積四二三・五五平方メートル、切妻造、瓦葺である。",
+          "外部は、花崗岩(万成石)で化粧した校倉風の意匠とし、床下の束柱上の組物と床梁を色石粉塗で仕上げる。"
+        ],
+        "officialFields": {
+          "building": "中倉",
+          "date": "大正10年",
+          "era": "大正",
+          "structure": "鉄筋コンクリート造、建築面積423.55平方メートル、切妻造、瓦葺",
+          "year": "1921"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004507",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004507"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:hk-directory-20261209-019": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hk-directory-20261209-019",
-    "lastChecked": "2026-12-09T14:39:59+00:00",
+    "lastChecked": "2026-12-09T14:59:14+00:00",
     "name": "いしかり砂丘の風資料館",
-    "nextCheck": "2026-12-09T15:39:59+00:00",
+    "nextCheck": "2026-12-09T15:59:14+00:00",
     "observations": [
       {
         "discovered": [],
@@ -167,16 +215,24 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       },
       {
-        "reason": "ValueError: crawl delay exceeds checker limit",
-        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
-        "status": "unavailable",
-        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
-      },
-      {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%81%84%E3%81%97%E3%81%8B%E3%82%8A%E7%A0%82%E4%B8%98%E3%81%AE%E9%A2%A8%E8%B3%87%E6%96%99%E9%A4%A8%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ishikari.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.city.ishikari.hokkaido.jp/"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
     "status": "retry"

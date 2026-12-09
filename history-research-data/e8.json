@@ -1,37 +1,50 @@
 {
   "castle:dir-JMH-113433-0042": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-113433-0042",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:57:54+00:00",
     "name": "奈良梨陣屋跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-13T14:57:54+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A5%88%E8%89%AF%E6%A2%A8%E9%99%A3%E5%B1%8B%E8%B7%A1%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.ogawa.saitama.jp/gyosei/sosiki/17/12/1/756.html",
+        "status": "directory_only",
+        "url": "https://www.town.ogawa.saitama.jp/gyosei/sosiki/17/12/1/756.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-272035-0013": {
     "area": "大阪府",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-272035-0013",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:58:33+00:00",
     "name": "原田城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:58:33+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%8E%9F%E7%94%B0%E5%9F%8E%E8%B7%A1%22+%E5%A4%A7%E9%98%AA%E5%BA%9C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunkazai/bunkazai/index.files/bunkazaiitiranR4.7.29.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunkazai/bunkazai/index.files/bunkazaiitiranR4.7.29.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-bunka-401-1135": {
     "area": "山梨県",
@@ -101,6 +114,52 @@
     ],
     "status": "retry"
   },
+  "facility:bunka-102-00004519": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004519",
+    "lastChecked": "2026-12-09T14:59:06+00:00",
+    "name": "片倉館 浴場",
+    "nextCheck": "2026-12-11T14:59:06+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "諏訪湖周辺を本拠地として絹糸の製造を行った片倉製糸紡績株式会社の創立五〇周年記念事業として、創業家である片倉家が私財を投じて建設したもので、昭和二年一月に起工、翌三年一○月二八日に竣工式を行い、同年一一月三日に開館した。",
+          "森山は、明治三〇年に帝国大学工科大学造家学科を卒業、明治三九年から大正一〇年まで台湾総督府営繕課の技師を務めた後、東京に建築設計事務所を開設し、旧久邇宮邸(大正一三年)、両国公会堂(大正一五年)などの設計を手がけた。"
+        ],
+        "digest": "7e98faa3e64d21d635ad9885a848fea66a81ab02e5074e1e1c6d57e715336b5d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "諏訪湖周辺を本拠地として絹糸の製造を行った片倉製糸紡績株式会社の創立五〇周年記念事業として、創業家である片倉家が私財を投じて建設したもので、昭和二年一月に起工、翌三年一○月二八日に竣工式を行い、同年一一月三日に開館した。",
+          "設計は森山松之助、施工は地元の建設業者が担当し、本体工事を小口工業株式会社、庭園工事を竹柏園が請け負った。",
+          "森山は、明治三〇年に帝国大学工科大学造家学科を卒業、明治三九年から大正一〇年まで台湾総督府営繕課の技師を務めた後、東京に建築設計事務所を開設し、旧久邇宮邸(大正一三年)、両国公会堂(大正一五年)などの設計を手がけた。",
+          "浴場は、鉄筋コンクリート造、地上二階建一部三階、地下一階、建築面積六四九・七〇平方メートル、切妻造、スレート葺である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "設計は森山松之助、施工は地元の建設業者が担当し、本体工事を小口工業株式会社、庭園工事を竹柏園が請け負った。",
+          "敷地の東面と北面に石塁を築いて東面二箇所、北面一箇所に門を開き、正面に庭園を整備する。",
+          "一方、背面は大屋根を一段低くして階段形の妻壁で飾り、この両端に八角形平面の浴室換気塔を左右対称に建てる。",
+          "外壁はスクラッチタイル張で、腰壁を切石張、軒まわりと窓まわりをスタッコ塗とし、妻面の頂部や窓の上部など要所をスタッコ装飾で飾る。"
+        ],
+        "officialFields": {
+          "building": "浴場",
+          "date": "昭和3年",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造、建築面積649.70平方メートル、2階建、地下1階、一部3階、切妻造、妻入、正面玄関及び八角塔屋附属、八角換気塔2所付、スレート葺",
+          "year": "1928"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004519",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004519"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-101-6140": {
     "area": "北海道",
     "attempts": 2,
@@ -131,13 +190,24 @@
   },
   "facility:guide-Q11666959-6336": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q11666959-6336",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:46+00:00",
     "name": "館林市第一資料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:46+00:00",
+    "observations": [
+      {
+        "digest": "8bb18389267fd798a9a10ebaec67c0df6e23f63ab1c5ca5677b2657564adb8f5",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tatebayashi.gunma.jp/sp004/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "館林市第一資料館｜館林市第一資料館",
+        "url": "https://www.city.tatebayashi.gunma.jp/sp004/index.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:hk-directory-20261209-060": {
     "area": "北海道",
@@ -351,11 +421,11 @@
   },
   "facility:reg-20261209-kagawa-maibun": {
     "area": "香川県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:reg-20261209-kagawa-maibun",
-    "lastChecked": "2026-12-09T14:47:59+00:00",
+    "lastChecked": "2026-12-09T14:58:39+00:00",
     "name": "香川県埋蔵文化財センター",
-    "nextCheck": "2026-12-09T15:47:59+00:00",
+    "nextCheck": "2026-12-09T15:58:39+00:00",
     "observations": [
       {
         "discovered": [
@@ -375,6 +445,26 @@
         "structuredEvents": [],
         "title": "香川県埋蔵文化財センター第2展示室古代の讃岐｜香川県",
         "url": "https://www.pref.kagawa.lg.jp/maibun/maibun/dai2tenjisitu.html"
+      },
+      {
+        "digest": "817d324ca5eeca5ee85cb2e1b1e45eb105dad747ce194319e98ffadd07484b58",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.pref.kagawa.lg.jp/maibun/maibun/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "香川県埋蔵文化財センター｜香川県",
+        "url": "https://www.pref.kagawa.lg.jp/maibun/maibun/index.html"
+      },
+      {
+        "digest": "e33ea9bf1cfcc8c93a850353204632879105b5799db30ad44dc8098e97bd04f3",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.pref.kagawa.lg.jp/maibun/event/r7/2025kouza4.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "令和7年度第4回香川県埋蔵文化財センター考古学講座を開催します｜香川県",
+        "url": "https://www.pref.kagawa.lg.jp/maibun/event/r7/2025kouza4.html"
       }
     ],
     "status": "source_found"

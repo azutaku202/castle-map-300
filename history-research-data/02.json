@@ -18,37 +18,54 @@
   },
   "castle:Q657667": {
     "area": "三重県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:Q657667",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:57:44+00:00",
     "name": "鳥羽城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:57:44+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%B3%A5%E7%BE%BD%E5%9F%8E%22+%E4%B8%89%E9%87%8D%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "04d299bdffe5bcb88b338c9bf8fe4c31e14453e7e737dc947ff81f44965f76ed",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.toba.mie.jp/kanko_bunka_sports/rekishi_bunkazai/bunkazai/3910.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "県史跡鳥羽城跡／鳥羽市ホームページ",
+        "url": "https://www.city.toba.mie.jp/kanko_bunka_sports/rekishi_bunkazai/bunkazai/3910.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-232122-0168": {
     "area": "愛知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-232122-0168",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:58:59+00:00",
     "name": "岩根城址",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:58:59+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B2%A9%E6%A0%B9%E5%9F%8E%E5%9D%80%22+%E6%84%9B%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/documents/r7-siteibunkazai.pdf",
+        "status": "access_restricted",
+        "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/documents/r7-siteibunkazai.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:dir-JMH-302066-0100": {
     "area": "和歌山県",
@@ -214,13 +231,28 @@
   },
   "facility:guide-95-6135": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-95-6135",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:31+00:00",
     "name": "竹田市歴史文化館 由学館（岡城ガイダンスセンター）",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:58:31+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.taketa.oita.jp/bunka_rekishi_kanko/yugakukan/3472.html",
+        "status": "directory_only",
+        "url": "https://www.city.taketa.oita.jp/bunka_rekishi_kanko/yugakukan/3472.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.taketa.oita.jp/bunka_rekishi_kanko/yugakukan/3452.html",
+        "status": "directory_only",
+        "url": "https://www.city.taketa.oita.jp/bunka_rekishi_kanko/yugakukan/3452.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:hk-directory-20261209-078": {
     "area": "北海道",
@@ -264,11 +296,11 @@
   },
   "facility:municipal-JMH-112062-0045": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-112062-0045",
-    "lastChecked": "2026-12-09T14:46:50+00:00",
+    "lastChecked": "2026-12-09T14:59:07+00:00",
     "name": "梅貞童子の墓",
-    "nextCheck": "2026-12-09T15:46:50+00:00",
+    "nextCheck": "2026-12-13T14:59:07+00:00",
     "observations": [
       {
         "discovered": [
@@ -277,17 +309,27 @@
         "requestedUrl": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/2251.html",
         "status": "directory_only",
         "url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/2251.html"
+      },
+      {
+        "digest": "8ee2f6a6e3cc0f92f06d57df30107479bc26adb6b0a2cdc339c4f69810df6c83",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/1/2268.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "梅貞童子の墓／行田市",
+        "url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/1/2268.html"
       }
     ],
     "status": "source_found"
   },
   "facility:municipal-JMH-113018-0002": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-113018-0002",
-    "lastChecked": "2026-12-09T14:48:05+00:00",
+    "lastChecked": "2026-12-09T14:58:44+00:00",
     "name": "伊奈熊蔵忠勝の墓",
-    "nextCheck": "2026-12-09T15:48:05+00:00",
+    "nextCheck": "2026-12-13T14:58:44+00:00",
     "observations": [
       {
         "discovered": [
@@ -296,6 +338,16 @@
         "requestedUrl": "https://www.town.saitama-ina.lg.jp/0000003730.html",
         "status": "directory_only",
         "url": "https://www.town.saitama-ina.lg.jp/0000003730.html"
+      },
+      {
+        "digest": "bd50ffdfb17c0c574221444b162f080093225379d50173e0cd3ce0224e67b24b",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.saitama-ina.lg.jp/0000003742.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "町指定記念物（史跡）伊奈熊蔵忠勝の墓 | バラのまち埼玉県伊奈町公式ホームページ Ina Town Official Web site",
+        "url": "https://www.town.saitama-ina.lg.jp/0000003742.html"
       }
     ],
     "status": "source_found"

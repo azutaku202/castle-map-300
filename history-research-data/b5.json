@@ -18,11 +18,11 @@
   },
   "castle:dir-JMH-192074-0037": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-192074-0037",
-    "lastChecked": "2026-12-09T14:48:58+00:00",
+    "lastChecked": "2026-12-09T14:59:33+00:00",
     "name": "日ノ出城跡",
-    "nextCheck": "2026-12-09T15:48:58+00:00",
+    "nextCheck": "2026-12-13T14:59:33+00:00",
     "observations": [
       {
         "discovered": [
@@ -31,26 +31,43 @@
         "requestedUrl": "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/1/1337.html",
         "status": "directory_only",
         "url": "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/1/1337.html"
+      },
+      {
+        "digest": "ebff5ae76dddc0e44460e1fe7d7947cdac02acf301c45a1ea6e4e38474abbdfd",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/1/1411.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "日ノ出城跡／韮崎市",
+        "url": "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/1/1411.html"
       }
     ],
     "status": "source_found"
   },
   "castle:dir-JMH-262137-0025": {
     "area": "京都府",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-262137-0025",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:59:31+00:00",
     "name": "塩貝城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:59:31+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A1%A9%E8%B2%9D%E5%9F%8E%E8%B7%A1%22+%E4%BA%AC%E9%83%BD%E5%BA%9C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nantan.kyoto.jp/www/life/112/013/000/index_71573.html",
+        "status": "directory_only",
+        "url": "https://www.city.nantan.kyoto.jp/www/life/112/013/000/index_71573.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-464929-0017": {
     "area": "鹿児島県",

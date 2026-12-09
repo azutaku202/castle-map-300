@@ -18,20 +18,30 @@
   },
   "castle:Q2970819": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:Q2970819",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:57:51+00:00",
     "name": "富岡城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:57:51+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AF%8C%E5%B2%A1%E5%9F%8E%22+%E7%86%8A%E6%9C%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "00d67467e664930bfa8054e361815408aaf0bb19464cb78c094e2599f7fdf6c8",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.pref.kumamoto.jp/soshiki/52/2506.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "熊本県富岡ビジターセンター - 熊本県ホームページ",
+        "url": "https://www.pref.kumamoto.jp/soshiki/52/2506.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-113433-0037": {
     "area": "埼玉県",
@@ -75,11 +85,11 @@
   },
   "castle:dir-JMH-193658-0096": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-193658-0096",
-    "lastChecked": "2026-12-09T14:46:45+00:00",
+    "lastChecked": "2026-12-09T14:57:53+00:00",
     "name": "南部氏館址",
-    "nextCheck": "2026-12-09T15:46:45+00:00",
+    "nextCheck": "2026-12-13T14:57:53+00:00",
     "observations": [
       {
         "discovered": [
@@ -88,6 +98,16 @@
         "requestedUrl": "https://www.town.minobu.lg.jp/page/1580.html",
         "status": "directory_only",
         "url": "https://www.town.minobu.lg.jp/page/1580.html"
+      },
+      {
+        "digest": "8c7084f5037224295350a3833c1d44582cb9bde1dde089365fe7679d9e02622a",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.minobu.lg.jp/page/1754.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "【町指定史跡】南部氏館址 - 身延町ホームページ（生涯学習課(金山博物館内)）",
+        "url": "https://www.town.minobu.lg.jp/page/1754.html"
       }
     ],
     "status": "source_found"

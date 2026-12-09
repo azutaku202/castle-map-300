@@ -90,20 +90,27 @@
   },
   "castle:dir-JMH-162027-0082": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-162027-0082",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:57:43+00:00",
     "name": "守山城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:57:43+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AE%88%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E5%AF%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.takaoka.toyama.jp/soshiki/kyoikuiinkai_bunkazaihogokatsuyoka/1/4/2/4480.html",
+        "status": "directory_only",
+        "url": "https://www.city.takaoka.toyama.jp/soshiki/kyoikuiinkai_bunkazaihogokatsuyoka/1/4/2/4480.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-332071-0027": {
     "area": "岡山県",
@@ -271,15 +278,123 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004474": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004474",
+    "lastChecked": "2026-12-09T14:58:18+00:00",
+    "name": "俳聖殿",
+    "nextCheck": "2026-12-11T14:58:18+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "俳聖殿 一棟 伊賀国上野は、俳聖と称された松尾芭蕉(一六四四~一六九四)の生地で、俳聖殿は、芭蕉生誕三百年を記念して上野城跡(昭和四二年一二月二七日付で史跡指定)の北東の一郭に建設された。"
+        ],
+        "digest": "2c1db5c9b0ba2e0df03a7c039e5aa346bd8b13faa280bf3eac5571bd2724dcd6",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "俳聖殿 一棟 伊賀国上野は、俳聖と称された松尾芭蕉(一六四四~一六九四)の生地で、俳聖殿は、芭蕉生誕三百年を記念して上野城跡(昭和四二年一二月二七日付で史跡指定)の北東の一郭に建設された。",
+          "俳聖殿は、低い切石基壇上に建ち、木造二階建、建築面積一九〇・一三平方メートルである。",
+          "俳聖殿は、八角形平面の一階に円形平面の二階を載せる他に例を見ない構成をもつ、大規模な記念建造物であり、勾配や軒出を変えて変化に富んだ屋根形式をもつなど、伝統建築を基礎にしながら、自由な意匠を採り入れた独創的な造型になる近代和風建築として、価値が高い。",
+          "【参考文献】『三重県近代和風建築総合調査報告書』(三重県教育委員会 二〇〇八年)"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "俳聖殿は、低い切石基壇上に建ち、木造二階建、建築面積一九〇・一三平方メートルである。",
+          "八角形平面の一階に円形平面の二階を載せた構成で、上層屋根は隅丸の変形の宝形造とする。",
+          "川崎克著『芭蕉は生てる』(一九四二年)には、設計段階において伊東忠太が瓦葺から檜皮葺とするように指導したことが記されている。",
+          "なお、平成一六、一七年度に伊賀市指定有形文化財(建造物)として屋根葺替の保存修理工事が実施された。"
+        ],
+        "officialFields": {
+          "date": "昭和17",
+          "era": "昭和",
+          "structure": "木造、建築面積190.13平方メートル、二階建、檜皮葺",
+          "year": "1942"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004474",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004474"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004508": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004508",
+    "lastChecked": "2026-12-09T14:58:44+00:00",
+    "name": "明治神宮宝物殿 東西倉(東倉）",
+    "nextCheck": "2026-12-11T14:58:44+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。"
+        ],
+        "digest": "e767bab81dda5da0478090a71fd3fccb01b683f7be992e328e1c5a7a3a99305d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。",
+          "明治神宮宝物殿は、わが国の伝統的な建築様式を集成し、力強い造形表現を実現しており、高い価値が認められる。",
+          "また、建物全体を鉄筋コンクリート造とした和風意匠の建築物ではわが国最初期のものであり、建築技術史上においても重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。",
+          "展示施設の中倉を中心として各建物を左右対称に配置した構成で、中心建物を高床とし、校倉(あぜくら)造や寝殿造づくり)などを基調とした独特の和風意匠でまとめている。",
+          "また耐震・耐火のため建物全体を鉄筋コンクリート造とし、中倉では東西30m、南北15mの大空間をつくり出している。",
+          "また、建物全体を鉄筋コンクリート造とした和風意匠の建築物ではわが国最初期のものであり、建築技術史上においても重要である。"
+        ],
+        "officialFields": {
+          "building": "東西倉(東倉)",
+          "date": "大正10年",
+          "era": "大正",
+          "structure": "鉄筋コンクリート造、建築面積93.17平方メートル、切妻造、瓦葺",
+          "year": "1921"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004508",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004508"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:dir-JMH-144011-0003": {
     "area": "神奈川県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:dir-JMH-144011-0003",
-    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "lastChecked": "2026-12-09T15:00:05+00:00",
     "name": "三増合戦場跡",
-    "nextCheck": "2026-12-11T14:42:24+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T15:00:05+00:00",
+    "observations": [
+      {
+        "digest": "1d0a5905e622ea5a225e141fe9f8c22e1d34d8ffb3d9b9056e8ceb1a54cad6f8",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.aikawa.kanagawa.jp/sports_bunka/bunka/bunkazaihogo/bunkazai/6763.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "三増合戦場跡／愛川町ホームページ",
+        "url": "https://www.town.aikawa.kanagawa.jp/sports_bunka/bunka/bunkazaihogo/bunkazai/6763.html"
+      },
+      {
+        "discovered": [
+          "https://www.town.aikawa.kanagawa.jp/sports_bunka/bunka/bunkazaihogo/bunkazai/6763.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.aikawa.kanagawa.jp/sports_bunka/bunka/bunkazaihogo/bunkazai/17798.html",
+        "status": "directory_only",
+        "url": "https://www.town.aikawa.kanagawa.jp/sports_bunka/bunka/bunkazaihogo/bunkazai/17798.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:hk-directory-20261209-008": {
     "area": "北海道",

@@ -86,20 +86,27 @@
   },
   "castle:dir-JMH-192040-0059": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-192040-0059",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:59:53+00:00",
     "name": "勝山城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:59:53+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%8B%9D%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E5%B1%B1%E6%A2%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.tsuru.yamanashi.jp/soshiki/shougaigakushuu/bunkashinko_t/1710.html",
+        "status": "directory_only",
+        "url": "https://www.city.tsuru.yamanashi.jp/soshiki/shougaigakushuu/bunkashinko_t/1710.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-362085-0006": {
     "area": "徳島県",
@@ -215,11 +222,11 @@
   },
   "facility:m91-takanashi-yakata": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m91-takanashi-yakata",
-    "lastChecked": "2026-12-09T14:47:01+00:00",
+    "lastChecked": "2026-12-09T14:59:31+00:00",
     "name": "中野市立博物館",
-    "nextCheck": "2026-12-09T15:47:01+00:00",
+    "nextCheck": "2026-12-09T15:59:31+00:00",
     "observations": [
       {
         "discovered": [
@@ -236,6 +243,22 @@
         "requestedUrl": "https://www.city.nakano.nagano.jp/hakubutukan/2026112000040/",
         "status": "directory_only",
         "url": "https://www.city.nakano.nagano.jp/hakubutukan/2026112000040/"
+      },
+      {
+        "discovered": [
+          "https://www.city.nakano.nagano.jp/categories/hakubutukan/about/"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nakano.nagano.jp/hakubutukan/2026092000016/",
+        "status": "directory_only",
+        "url": "https://www.city.nakano.nagano.jp/hakubutukan/2026092000016/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nakano.nagano.jp/docs/2014011602427",
+        "status": "directory_only",
+        "url": "https://www.city.nakano.nagano.jp/docs/2014011602427"
       }
     ],
     "status": "source_found"

@@ -52,37 +52,52 @@
   },
   "castle:dir-JMH-122106-0028": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-122106-0028",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:59:28+00:00",
     "name": "本納城跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:59:28+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9C%AC%E7%B4%8D%E5%9F%8E%E8%B7%A1%22+%E5%8D%83%E8%91%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.mobara.chiba.jp/promotion/0000001120.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.mobara.chiba.jp/soshiki/13-3-0-0-0_6.html",
+        "status": "directory_only",
+        "url": "https://www.city.mobara.chiba.jp/soshiki/13-3-0-0-0_6.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-142123-0008": {
     "area": "神奈川県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-142123-0008",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:59:04+00:00",
     "name": "荻野山中藩陣屋跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:59:04+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%8D%BB%E9%87%8E%E5%B1%B1%E4%B8%AD%E8%97%A9%E9%99%A3%E5%B1%8B%E8%B7%A1%22+%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.atsugi.kanagawa.jp/material/files/group/74/bunkazaiitiransaisin.xls",
+        "status": "non_html_manual",
+        "url": "https://www.city.atsugi.kanagawa.jp/material/files/group/74/bunkazaiitiransaisin.xls"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-204161-0005": {
     "area": "長野県",
@@ -147,20 +162,27 @@
   },
   "castle:dir-JMH-384887-0022": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-384887-0022",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:58:40+00:00",
     "name": "一の森城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:58:40+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%80%E3%81%AE%E6%A3%AE%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kihoku.ehime.jp/site/kanko-e/961.html",
+        "status": "directory_only",
+        "url": "https://www.town.kihoku.ehime.jp/site/kanko-e/961.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-392111-0034": {
     "area": "高知県",
@@ -250,13 +272,21 @@
   },
   "facility:dir-JMH-122343-0003": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:dir-JMH-122343-0003",
-    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "lastChecked": "2026-12-09T14:59:25+00:00",
     "name": "古戦場と里見氏の墓",
-    "nextCheck": "2026-12-11T14:42:24+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:25+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.minamiboso.chiba.jp/0000000913.html",
+        "status": "directory_only",
+        "url": "https://www.city.minamiboso.chiba.jp/0000000913.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-58-6109": {
     "area": "兵庫県",
@@ -277,11 +307,11 @@
   },
   "facility:m1": {
     "area": "東京都",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m1",
-    "lastChecked": "2026-12-09T14:49:03+00:00",
+    "lastChecked": "2026-12-09T14:59:39+00:00",
     "name": "大田区立勝海舟記念館",
-    "nextCheck": "2026-12-09T15:49:03+00:00",
+    "nextCheck": "2026-12-13T14:59:39+00:00",
     "observations": [
       {
         "digest": "747b2561242691d4875f115fcedb7c859dec13c7e9d84f6444c81c1d8400e795",
@@ -300,6 +330,22 @@
         "structuredEvents": [],
         "title": "大田区ホームページ：【プレスリリース】［勝海舟記念館］新しい企画展がスタートします！ 「KOROKU ‐海舟の息子・勝小鹿の生涯‐」",
         "url": "https://www.city.ota.tokyo.jp/kuseijoho/press/releaseR08/2026081001.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ota.tokyo.jp/shisetsu/hakubutsukan/katsu_kinenkan/event/exhibition.html",
+        "status": "directory_only",
+        "url": "https://www.city.ota.tokyo.jp/shisetsu/hakubutsukan/katsu_kinenkan/event/exhibition.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.ota.tokyo.jp/shisetsu/hakubutsukan/katsu_kinenkan/index.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ota.tokyo.jp/shisetsu/hakubutsukan/katsu_kinenkan/topics/2027_tokubetsuten.html",
+        "status": "directory_only",
+        "url": "https://www.city.ota.tokyo.jp/shisetsu/hakubutsukan/katsu_kinenkan/topics/2027_tokubetsuten.html"
       }
     ],
     "status": "source_found"

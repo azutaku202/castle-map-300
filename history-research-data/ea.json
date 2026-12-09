@@ -95,13 +95,20 @@
   },
   "facility:dir-JMH-182061-0036": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:dir-JMH-182061-0036",
-    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "lastChecked": "2026-12-09T14:59:19+00:00",
     "name": "伊知地古戦場",
-    "nextCheck": "2026-12-11T14:42:24+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:19+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.katsuyama.fukui.jp/uploaded/life/1712_36947_misc.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.katsuyama.fukui.jp/uploaded/life/1712_36947_misc.pdf"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-218-6236": {
     "area": "イタリア",
@@ -125,11 +132,11 @@
   },
   "facility:guide-Q11475219-6343": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q11475219-6343",
-    "lastChecked": "2026-12-09T14:38:44+00:00",
+    "lastChecked": "2026-12-09T14:58:25+00:00",
     "name": "岩槻郷土資料館",
-    "nextCheck": "2026-12-09T15:38:44+00:00",
+    "nextCheck": "2026-12-09T15:58:25+00:00",
     "observations": [
       {
         "digest": "9e738683f2c27ca269e8321d946d3766385d70686a6e1c6d16339c5e77f3ba70",
@@ -153,6 +160,17 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B2%A9%E6%A7%BB%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/001/p135130.html",
+          "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/001/p009317.html",
+          "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/001/p009074.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/index.html"
       }
     ],
     "status": "source_found"

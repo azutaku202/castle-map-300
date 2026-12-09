@@ -37,37 +37,53 @@
   },
   "castle:dir-JMH-033057-0015": {
     "area": "岩手県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-033057-0015",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:58:45+00:00",
     "name": "岩清水館跡",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:58:45+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B2%A9%E6%B8%85%E6%B0%B4%E9%A4%A8%E8%B7%A1%22+%E5%B2%A9%E6%89%8B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.yahaba.iwate.jp/soshiki/kyouiku/manabi/2016021600011/",
+        "status": "directory_only",
+        "url": "https://www.town.yahaba.iwate.jp/soshiki/kyouiku/manabi/2016021600011/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-183822-0036": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-183822-0036",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T15:00:07+00:00",
     "name": "池田氏城館跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-09T16:00:07+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B1%A0%E7%94%B0%E6%B0%8F%E5%9F%8E%E9%A4%A8%E8%B7%A1%22+%E7%A6%8F%E4%BA%95%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.town.ikeda.fukui.jp/kurashi/bunka/1452/p002960.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.ikeda.fukui.jp/kurashi/bunka/1452/p001334.html",
+        "status": "directory_only",
+        "url": "https://www.town.ikeda.fukui.jp/kurashi/bunka/1452/p001334.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-282235-0191": {
     "area": "兵庫県",
@@ -206,11 +222,11 @@
   },
   "facility:m91-tate": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m91-tate",
-    "lastChecked": "2026-12-09T14:55:14+00:00",
+    "lastChecked": "2026-12-09T14:59:54+00:00",
     "name": "厚沢部町郷土資料館",
-    "nextCheck": "2026-12-09T15:55:14+00:00",
+    "nextCheck": "2026-12-09T15:59:54+00:00",
     "observations": [
       {
         "extractVersion": 2,
@@ -225,9 +241,16 @@
         "requestedUrl": "https://www.town.assabu.lg.jp/site/kyoiku/11046.html",
         "status": "access_restricted",
         "url": "https://www.town.assabu.lg.jp/site/kyoiku/11046.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "retry"
   },
   "facility:municipal-JMH-042056-0002": {
     "area": "宮城県",

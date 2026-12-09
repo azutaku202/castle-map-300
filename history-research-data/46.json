@@ -91,20 +91,30 @@
   },
   "castle:site-akatsuka": {
     "area": "東京都",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:site-akatsuka",
-    "lastChecked": "2026-12-09T14:39:58+00:00",
+    "lastChecked": "2026-12-09T14:59:13+00:00",
     "name": "赤塚城",
-    "nextCheck": "2026-12-11T14:39:58+00:00",
+    "nextCheck": "2026-12-13T14:59:13+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%B5%A4%E5%A1%9A%E5%9F%8E%22+%E6%9D%B1%E4%BA%AC%E9%83%BD&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "047ea7588a892b8e79c018465505a7b6b5fd5fea5314ea0a198c9677493d5447",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.itabashi.tokyo.jp/bousai/kougai/taiki/1053637/1006054.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "湧水の保全地域｜板橋区公式ホームページ",
+        "url": "https://www.city.itabashi.tokyo.jp/bousai/kougai/taiki/1053637/1006054.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "facility:bunka-102-00004100": {
     "area": "兵庫県",

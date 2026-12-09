@@ -119,20 +119,27 @@
   },
   "castle:dir-JMH-442119-0199": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-442119-0199",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:59:54+00:00",
     "name": "敷田城跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T14:59:54+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%95%B7%E7%94%B0%E5%9F%8E%E8%B7%A1%22+%E5%A4%A7%E5%88%86%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.usa.oita.jp/sougo/soshiki/18/shakaikyoiku/3/bunkazai/2149.html",
+        "status": "directory_only",
+        "url": "https://www.city.usa.oita.jp/sougo/soshiki/18/shakaikyoiku/3/bunkazai/2149.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-bunka-401-61": {
     "area": "北海道",
@@ -158,20 +165,30 @@
   },
   "castle:site-fukushima": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:site-fukushima",
-    "lastChecked": "2026-12-09T14:39:59+00:00",
+    "lastChecked": "2026-12-09T14:57:38+00:00",
     "name": "福島城",
-    "nextCheck": "2026-12-11T14:39:59+00:00",
+    "nextCheck": "2026-12-13T14:57:38+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%A6%8F%E5%B3%B6%E5%9F%8E%22+%E7%A6%8F%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "92dd317dac3277fb82199dc4e176c925831290197ab7424587c4a2235728f70b",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.fukushima.fukushima.jp/soshiki/7/1032/3/2/1/1374.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "福島城下散策マップ／福島市公式ホームページ",
+        "url": "https://www.city.fukushima.fukushima.jp/soshiki/7/1032/3/2/1/1374.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "facility:bunka-102-00003918": {
     "area": "長野県",
@@ -205,6 +222,89 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004444": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004444",
+    "lastChecked": "2026-12-09T14:57:54+00:00",
+    "name": "旧玉名干拓施設 大豊開潮受堤防",
+    "nextCheck": "2026-12-11T14:57:54+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "b2962bcde82bcfae9040c0a87beb27ca1fb7fda95a07f30df830f3e29b36a974",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "また、潮害を克服するために駆使された数々の技術は、大正期・昭和初期におけるわが国の干拓地建設技術を知る上で重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "大豊開潮受堤防",
+          "date": "昭和4",
+          "era": "昭和",
+          "structure": "石造及びコンクリート造堤防、延長716.7m",
+          "year": "1929"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004444",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004444"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004473": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004473",
+    "lastChecked": "2026-12-09T14:58:17+00:00",
+    "name": "高室家住宅（山梨県甲府市高室町） 長屋門",
+    "nextCheck": "2026-12-11T14:58:17+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "digest": "016f1c922b8cf71497cfde5b87c9f84034b36fbc2efde5c9b2da7ed6a9302097",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+          "主屋は、天明8年(1796)に建てられた入母屋造、茅葺の建物で、薬を調合するための調合所や薬草を乾燥させるための屋根裏部屋を設け、医薬業に由来する特徴をみることができる。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、天明8年(1796)に建てられた入母屋造、茅葺の建物で、薬を調合するための調合所や薬草を乾燥させるための屋根裏部屋を設け、医薬業に由来する特徴をみることができる。",
+          "高室家住宅は、江戸時代における医家の施設を現在に伝える希少な遺構であるとともに、屋敷構えは、当地方の伝統的な住宅の構成をよく伝えており、貴重である。"
+        ],
+        "officialFields": {
+          "building": "長屋門",
+          "date": "文久3",
+          "era": "江戸末期",
+          "structure": "桁行19.1メートル、梁間3.6メートル、東面切妻造、西面寄棟造、桟瓦葺",
+          "year": "1863"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004473",
+        "schoolConnections": [
+          {
+            "evidence": "高室家住宅は甲府盆地の中央部に所在する旧家で、代々医薬業を生業とし、江戸時代後期には甲府におかれた幕府の役所の医家を務めた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004473"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:dir-JMH-212067-0167": {
     "area": "岐阜県",
     "attempts": 1,
@@ -223,23 +323,39 @@
   },
   "facility:dir-JMH-342131-0050": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:dir-JMH-342131-0050",
-    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "lastChecked": "2026-12-09T14:58:06+00:00",
     "name": "折敷畑古戦場跡",
-    "nextCheck": "2026-12-11T14:42:24+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:58:06+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.hatsukaichi.hiroshima.jp/uploaded/attachment/93012.pdf",
+        "status": "access_restricted",
+        "url": "https://www.city.hatsukaichi.hiroshima.jp/uploaded/attachment/93012.pdf"
+      }
+    ],
+    "status": "access_restricted"
   },
   "facility:guide-Q846676-6341": {
     "area": "三重県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q846676-6341",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:18+00:00",
     "name": "亀山市歴史博物館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:59:18+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.city.kameyama.mie.jp/docs/2025082500017/file_contents/91.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.kameyama.mie.jp/docs/2025082500017/file_contents/91.pdf"
+      }
+    ],
+    "status": "retry"
   },
   "facility:m82-izumi": {
     "area": "鹿児島県",

@@ -42,20 +42,30 @@
   },
   "castle:dir-JMH-073865-0008": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-073865-0008",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:58:47+00:00",
     "name": "津室館城跡",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-13T14:58:47+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B4%A5%E5%AE%A4%E9%A4%A8%E5%9F%8E%E8%B7%A1%22+%E7%A6%8F%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "31cc99a7c7975bdfcfc96c59310a9478ba7eeec48f263cdb812ff3158bd77e5c",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.vill.tenei.fukushima.jp/soshiki/8/toyokasimazinnzya01.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "豊香島神社本堂 - 天栄村ホームページ",
+        "url": "https://www.vill.tenei.fukushima.jp/soshiki/8/toyokasimazinnzya01.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-092045-0083": {
     "area": "栃木県",
@@ -76,20 +86,27 @@
   },
   "castle:dir-JMH-222267-0054": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-222267-0054",
-    "lastChecked": "2026-12-09T14:39:48+00:00",
+    "lastChecked": "2026-12-09T14:58:15+00:00",
     "name": "滝堺城跡",
-    "nextCheck": "2026-12-11T14:39:48+00:00",
+    "nextCheck": "2026-12-13T14:58:15+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%BB%9D%E5%A0%BA%E5%9F%8E%E8%B7%A1%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.makinohara.shizuoka.jp/site/makinohara-life/1587.html",
+        "status": "directory_only",
+        "url": "https://www.city.makinohara.shizuoka.jp/site/makinohara-life/1587.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-232114-0184": {
     "area": "愛知県",
@@ -288,11 +305,11 @@
   },
   "facility:municipal-JMH-112305-0023": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-112305-0023",
-    "lastChecked": "2026-12-09T14:48:58+00:00",
+    "lastChecked": "2026-12-09T14:59:32+00:00",
     "name": "野火止用水陣屋堀築堤遺構",
-    "nextCheck": "2026-12-09T15:48:58+00:00",
+    "nextCheck": "2026-12-13T14:59:32+00:00",
     "observations": [
       {
         "discovered": [
@@ -301,6 +318,16 @@
         "requestedUrl": "https://www.city.niiza.lg.jp/site/bunkazai/shishitei-ichiran.html",
         "status": "directory_only",
         "url": "https://www.city.niiza.lg.jp/site/bunkazai/shishitei-ichiran.html"
+      },
+      {
+        "digest": "66ad61f8142bd05a16aa8229210b8ea767888ab80cc9d2b4c1dd5f89b665ee99",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.niiza.lg.jp/site/bunkazai/jinyabori-chikutei-ikou.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "野火止用水陣屋堀築堤遺構 - 新座の文化財 - 新座市ホームページ",
+        "url": "https://www.city.niiza.lg.jp/site/bunkazai/jinyabori-chikutei-ikou.html"
       }
     ],
     "status": "source_found"

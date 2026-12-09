@@ -1,20 +1,30 @@
 {
   "castle:17": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:17",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:59:36+00:00",
     "name": "金山城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:59:36+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%87%91%E5%B1%B1%E5%9F%8E%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "3fd06f495175435ed2af2eebb54acd1ecf523a99e5026f39b781aba7a791005d",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.ota.gunma.jp/page/4378.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "金山城跡の概要 - 太田市ホームページ（文化財課）",
+        "url": "https://www.city.ota.gunma.jp/page/4378.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:268": {
     "area": "ノルウェー",
@@ -35,20 +45,27 @@
   },
   "castle:dir-JMH-152099-0002": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152099-0002",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:59:17+00:00",
     "name": "加茂山要害城砦跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:59:17+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%8A%A0%E8%8C%82%E5%B1%B1%E8%A6%81%E5%AE%B3%E5%9F%8E%E7%A0%A6%E8%B7%A1%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.kamo.niigata.jp/docs/30136.html",
+        "status": "directory_only",
+        "url": "https://www.city.kamo.niigata.jp/docs/30136.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-162019-0140": {
     "area": "富山県",
@@ -121,11 +138,11 @@
   },
   "facility:m84-ibaraki-kaizuka": {
     "area": "茨城県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m84-ibaraki-kaizuka",
-    "lastChecked": "2026-12-09T14:47:56+00:00",
+    "lastChecked": "2026-12-09T14:59:52+00:00",
     "name": "上高津貝塚ふるさと歴史の広場",
-    "nextCheck": "2026-12-09T15:47:56+00:00",
+    "nextCheck": "2026-12-13T14:59:52+00:00",
     "observations": [
       {
         "discovered": [
@@ -140,6 +157,16 @@
         "requestedUrl": "https://museum.bunka.go.jp/guide/",
         "status": "directory_only",
         "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "digest": "f1bdafd58a00d2854c79f3e03039fe849fe1f123aeaa83b3422831d93195141f",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tsuchiura.lg.jp/kamitakatsukaizuka/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "上高津貝塚ふるさと歴史の広場 | 土浦市公式ホームページ",
+        "url": "https://www.city.tsuchiura.lg.jp/kamitakatsukaizuka/index.html"
       }
     ],
     "status": "source_found"

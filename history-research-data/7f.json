@@ -1,20 +1,26 @@
 {
   "castle:dir-JMH-032026-0002": {
     "area": "岩手県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-032026-0002",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:58:17+00:00",
     "name": "根城館跡",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:58:17+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A0%B9%E5%9F%8E%E9%A4%A8%E8%B7%A1%22+%E5%B2%A9%E6%89%8B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.miyako.iwate.jp/material/files/group/39/miyakoiki.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.miyako.iwate.jp/material/files/group/39/miyakoiki.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-092029-0085": {
     "area": "栃木県",
@@ -61,11 +67,11 @@
   },
   "castle:dir-JMH-102083-0043": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-102083-0043",
-    "lastChecked": "2026-12-09T14:47:03+00:00",
+    "lastChecked": "2026-12-09T14:58:27+00:00",
     "name": "不動山城跡",
-    "nextCheck": "2026-12-09T15:47:03+00:00",
+    "nextCheck": "2026-12-13T14:58:27+00:00",
     "observations": [
       {
         "discovered": [
@@ -74,6 +80,13 @@
         "requestedUrl": "https://www.city.shibukawa.lg.jp/kankou/000373/000375/p000284.html",
         "status": "directory_only",
         "url": "https://www.city.shibukawa.lg.jp/kankou/000373/000375/p000284.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.shibukawa.lg.jp/kankou/000373/000375/p000285.html",
+        "status": "directory_only",
+        "url": "https://www.city.shibukawa.lg.jp/kankou/000373/000375/p000285.html"
       }
     ],
     "status": "source_found"
@@ -121,20 +134,27 @@
   },
   "castle:dir-JMH-204480-0062": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-204480-0062",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:58:48+00:00",
     "name": "日岐城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:58:48+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%97%A5%E5%B2%90%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.village.ikusaka.nagano.jp/kyouiku/bunkazai.htm",
+        "status": "directory_only",
+        "url": "https://www.village.ikusaka.nagano.jp/kyouiku/bunkazai.htm"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-212211-0023": {
     "area": "岐阜県",
@@ -168,23 +188,81 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004557": {
+    "area": "山口県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004557",
+    "lastChecked": "2026-12-09T14:59:53+00:00",
+    "name": "旧毛利家本邸 二階建物置",
+    "nextCheck": "2026-12-11T14:59:53+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。"
+        ],
+        "digest": "2465b84be509054a06cb95d35d841a184ad82a2b737e46e65f463e666ec9a0f8",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+          "旧毛利家本邸は、旧長州藩主によって近代に建設された、全体に伝統的な和風意匠を用いた住宅建築である。",
+          "大規模で複雑な構成の建築を、上質な材料や高度な木造技術による贅沢な意匠でまとめるとともに、コンクリート造や鉄骨造、機能的な配置計画など近代的な建築手法を取り入れており、近代における和風住宅の精華を示すものとして重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+          "本館の北側には家政空間をになう各建物が機能的に配置される。"
+        ],
+        "officialFields": {
+          "building": "二階建物置",
+          "date": "大正5年",
+          "era": "大正",
+          "structure": "木造、建築面積77.62m2、2階建、切妻造、桟瓦葺、西面下屋附属、鉄板葺",
+          "year": "1916"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004557",
+        "schoolConnections": [
+          {
+            "evidence": "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004557"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-170-6196": {
     "area": "島根県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-170-6196",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:09+00:00",
     "name": "浜田城資料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:09+00:00",
+    "observations": [
+      {
+        "digest": "1b4e8755a629abab995394a152de18552fde7ce22e769ad86ce1fc56d292d174",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.hamada.shimane.jp/www/contents/1779925389550/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "浜田市浜田城資料館 ｜浜田市",
+        "url": "https://www.city.hamada.shimane.jp/www/contents/1779925389550/index.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:guide-21-6087": {
     "area": "東京都",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-21-6087",
-    "lastChecked": "2026-12-09T14:48:20+00:00",
+    "lastChecked": "2026-12-09T14:58:59+00:00",
     "name": "皇居三の丸尚蔵館",
-    "nextCheck": "2026-12-09T15:48:20+00:00",
+    "nextCheck": "2026-12-09T15:58:59+00:00",
     "observations": [
       {
         "discovered": [
@@ -202,6 +280,25 @@
         "requestedUrl": "https://www.kunaicho.go.jp/visit/higashigyoen/index.html",
         "status": "directory_only",
         "url": "https://www.kunaicho.go.jp/visit/higashigyoen/index.html"
+      },
+      {
+        "discovered": [
+          "https://shozokan.nich.go.jp/use-of-images"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://shozokan.nich.go.jp/about",
+        "status": "directory_only",
+        "url": "https://shozokan.nich.go.jp/about"
+      },
+      {
+        "digest": "7c8e04aae03692ba9903185cdd51a7d083abb71a90e73710a83ecf11ec0f2774",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://shozokan.nich.go.jp/use-of-images",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "皇居三の丸尚蔵館収蔵作品等の写真使用について | 皇居三の丸尚蔵館　The Museum of the Imperial Collections, Sannomaru Shozokan",
+        "url": "https://shozokan.nich.go.jp/use-of-images"
       }
     ],
     "status": "source_found"

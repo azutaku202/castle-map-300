@@ -38,20 +38,30 @@
   },
   "castle:dir-JMH-192082-0087": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-192082-0087",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:59:25+00:00",
     "name": "須沢城跡(すさわじょうあと)",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:59:25+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%A0%88%E6%B2%A2%E5%9F%8E%E8%B7%A1%28%E3%81%99%E3%81%95%E3%82%8F%E3%81%98%E3%82%87%E3%81%86%E3%81%82%E3%81%A8%29%22+%E5%B1%B1%E6%A2%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "7d21e4ac15a5a30e44d1541af534d1f794585529cd5f0575d65c56eb2527f326",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.minami-alps.yamanashi.jp/docs/suzawajyo-ato.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "須沢城跡(すさわじょうあと) -  山梨県 南アルプス市 -人がつどい 次世代につなぐ 活力あふれるまち-",
+        "url": "https://www.city.minami-alps.yamanashi.jp/docs/suzawajyo-ato.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-262145-0006": {
     "area": "京都府",
@@ -72,45 +82,63 @@
   },
   "castle:dir-JMH-382141-0194": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382141-0194",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:57:33+00:00",
     "name": "龍ヶ森城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-09T15:57:33+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%BE%8D%E3%83%B6%E6%A3%AE%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/skinenbutsu_shiseki/4733.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/skinenbutsu_shiseki/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/skinenbutsu_shiseki/index.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-392014-0001": {
     "area": "高知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-392014-0001",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:58:15+00:00",
     "name": "吉良城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-09T15:58:15+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%90%89%E8%89%AF%E5%9F%8E%E8%B7%A1%22+%E9%AB%98%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.kochi.kochi.jp/soshiki/90/cas-city-5003200.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.kochi.kochi.jp/soshiki/90/bunnkazai-shishitei2024.html",
+        "status": "directory_only",
+        "url": "https://www.city.kochi.kochi.jp/soshiki/90/bunnkazai-shishitei2024.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-432105-0078": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-432105-0078",
-    "lastChecked": "2026-12-09T14:46:46+00:00",
+    "lastChecked": "2026-12-09T14:59:21+00:00",
     "name": "馬渡城跡",
-    "nextCheck": "2026-12-09T15:46:46+00:00",
+    "nextCheck": "2026-12-13T14:59:21+00:00",
     "observations": [
       {
         "discovered": [
@@ -119,6 +147,12 @@
         "requestedUrl": "https://www.city.kikuchi.lg.jp/article/view/1244/466.html",
         "status": "directory_only",
         "url": "https://www.city.kikuchi.lg.jp/article/view/1244/466.html"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.kikuchi.lg.jp/d?q=bf5a01015ae7ff26b78e5a3eda6fa816.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.kikuchi.lg.jp/d?q=bf5a01015ae7ff26b78e5a3eda6fa816.pdf"
       }
     ],
     "status": "source_found"
@@ -182,6 +216,50 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004515": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004515",
+    "lastChecked": "2026-12-09T14:58:58+00:00",
+    "name": "明治神宮宝物殿 正門",
+    "nextCheck": "2026-12-11T14:58:58+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として 明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。"
+        ],
+        "digest": "e4120d5c541648fa177d1cccfdb597c9fab954dca5ebc8537e6fc1791a091fe8",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として 明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。",
+          "明治神宮宝物殿は、わが国の伝統的な建築様式を集成し、力強い造形表現を実現しており、高い価値が認められる。",
+          "また、建物全体を鉄筋コンクリート造とした和風意匠の建築物ではわが国最初期のものであり、建築技術史上においても重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として 明治神宮宝物殿は境内の北辺に位置し、明治天皇ゆかりの御物を収蔵・展示するための施設として明治神宮造営局の大江新太郎が設計を行い、大正10年に竣工した。",
+          "展示施設の中倉を中心として各建物を左右対称に配置した構成で、中心建物を高床とし、校倉(あぜくら)造や寝殿造づくり)などを基調とした独特の和風意匠でまとめている。",
+          "また耐震・耐火のため建物全体を鉄筋コンクリート造とし、中倉では東西30m、南北15mの大空間をつくり出している。",
+          "また、建物全体を鉄筋コンクリート造とした和風意匠の建築物ではわが国最初期のものであり、建築技術史上においても重要である。"
+        ],
+        "officialFields": {
+          "building": "正門",
+          "date": "大正10年",
+          "era": "大正",
+          "structure": "鉄筋コンクリート造、建築面積87.14平方メートル、切妻造、瓦葺",
+          "year": "1921"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004515",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004515"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-160-6187": {
     "area": "大阪府",
     "attempts": 1,
@@ -207,23 +285,62 @@
   },
   "facility:guide-Q11502191-6357": {
     "area": "山形県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q11502191-6357",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:59:45+00:00",
     "name": "新庄ふるさと歴史センター",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:59:45+00:00",
+    "observations": [
+      {
+        "digest": "145c48c34fb9682a49b157435ea346388c3b2a03007335385134be87d14eb0df",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.shinjo.yamagata.jp/li/030/020/040/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "新庄ふるさと歴史センター - 新庄市",
+        "url": "https://www.city.shinjo.yamagata.jp/li/030/020/040/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.shinjo.yamagata.jp/s022/020/030/20150330152942.html",
+        "status": "directory_only",
+        "url": "https://www.city.shinjo.yamagata.jp/s022/020/030/20150330152942.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:guide-Q11669745-6332": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q11669745-6332",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:57:36+00:00",
     "name": "高崎市歴史民俗資料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:57:36+00:00",
+    "observations": [
+      {
+        "digest": "41288a534f8cda2d2e3bc2923d0183003a72c55ddaa28eda22d10bc8e9478792",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3496.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "高崎市歴史民俗資料館 - 高崎市文化財情報 - 高崎市公式ホームページ",
+        "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3496.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.takasaki.gunma.jp/site/cultural-assets/list67-37.html",
+          "https://www.city.takasaki.gunma.jp/site/cultural-assets/1069.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/25213.html",
+        "status": "directory_only",
+        "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/25213.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:municipal-JMH-112101-0011": {
     "area": "埼玉県",

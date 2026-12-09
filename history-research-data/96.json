@@ -76,37 +76,53 @@
   },
   "castle:dir-JMH-122131-0040": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-122131-0040",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:58:29+00:00",
     "name": "東金城址",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:58:29+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9D%B1%E9%87%91%E5%9F%8E%E5%9D%80%22+%E5%8D%83%E8%91%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.togane.chiba.jp/0000000463.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.togane.chiba.jp/soshiki/7-4-0-0-0_4.html",
+        "status": "directory_only",
+        "url": "https://www.city.togane.chiba.jp/soshiki/7-4-0-0-0_4.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-152269-0055": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152269-0055",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:58:17+00:00",
     "name": "浦沢城址",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:58:17+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B5%A6%E6%B2%A2%E5%9F%8E%E5%9D%80%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.minamiuonuma.niigata.jp/docs/889.html",
+        "status": "directory_only",
+        "url": "https://www.city.minamiuonuma.niigata.jp/docs/889.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-182052-0002": {
     "area": "福井県",
@@ -284,6 +300,41 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004390"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004442": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004442",
+    "lastChecked": "2026-12-09T14:57:51+00:00",
+    "name": "旧玉名干拓施設 明丑開潮受堤防",
+    "nextCheck": "2026-12-11T14:57:51+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "22f237edaa7939763508917a0d0e0ef4fef238b5998a2314da41f9b3469bc65a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "また、潮害を克服するために駆使された数々の技術は、大正期・昭和初期におけるわが国の干拓地建設技術を知る上で重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "明丑開潮受堤防",
+          "date": "大正6頃/昭和4頃",
+          "era": "大正",
+          "structure": "石造及びコンクリート造堤防、延長1500.5m",
+          "year": "1917/1929"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004442",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004442"
       }
     ],
     "status": "licensed_candidate"

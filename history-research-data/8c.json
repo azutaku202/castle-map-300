@@ -93,20 +93,35 @@
   },
   "castle:site-innoshima": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:site-innoshima",
-    "lastChecked": "2026-12-09T14:39:59+00:00",
+    "lastChecked": "2026-12-09T14:58:22+00:00",
     "name": "因島水軍城",
-    "nextCheck": "2026-12-11T14:39:59+00:00",
+    "nextCheck": "2026-12-13T14:58:22+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%9B%A0%E5%B3%B6%E6%B0%B4%E8%BB%8D%E5%9F%8E%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "d3897493d16de3ffd1c1fce0a64dceec1ccb2fec05457fbd74268cb008e89506",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.onomichi.hiroshima.jp/soshiki/38/1042.html",
+        "status": "reference_found",
+        "structuredEvents": [
+          {
+            "date": "昭和58年",
+            "event": "城の築造"
+          }
+        ],
+        "title": "因島水軍城 - 尾道市ホームページ",
+        "url": "https://www.city.onomichi.hiroshima.jp/soshiki/38/1042.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "facility:bunka-102-00003945": {
     "area": "東京都",
@@ -231,13 +246,24 @@
   },
   "facility:guide-Q2970819-6362": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-Q2970819-6362",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:58:36+00:00",
     "name": "富岡ビジターセンター",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:58:36+00:00",
+    "observations": [
+      {
+        "digest": "00d67467e664930bfa8054e361815408aaf0bb19464cb78c094e2599f7fdf6c8",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.pref.kumamoto.jp/soshiki/52/2506.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "熊本県富岡ビジターセンター - 熊本県ホームページ",
+        "url": "https://www.pref.kumamoto.jp/soshiki/52/2506.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:hist-20261209-mie-harada": {
     "area": "三重県",
@@ -357,11 +383,11 @@
   },
   "facility:m84-kumamoto-kofun": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m84-kumamoto-kofun",
-    "lastChecked": "2026-12-09T14:43:08+00:00",
+    "lastChecked": "2026-12-09T14:58:52+00:00",
     "name": "熊本県立装飾古墳館",
-    "nextCheck": "2026-12-11T14:43:08+00:00",
+    "nextCheck": "2026-12-13T14:58:52+00:00",
     "observations": [
       {
         "discovered": [],
@@ -377,6 +403,16 @@
         "structuredEvents": [],
         "title": "熊本県立装飾古墳館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E7%9C%8C%E7%AB%8B%E8%A3%85%E9%A3%BE%E5%8F%A4%E5%A2%B3%E9%A4%A8"
+      },
+      {
+        "digest": "8fedf5c174a5b02caa16396ed90a6a48ef641c1a8d135a18b5c1569188e55690",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://kofunkan.pref.kumamoto.jp/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "【公式】熊本県立装飾古墳館",
+        "url": "https://kofunkan.pref.kumamoto.jp/"
       }
     ],
     "status": "source_found"

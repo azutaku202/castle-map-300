@@ -179,6 +179,52 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004461": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004461",
+    "lastChecked": "2026-12-09T14:58:04+00:00",
+    "name": "旧吉田家住宅（千葉県柏市花野井） 新蔵",
+    "nextCheck": "2026-12-11T14:58:04+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。"
+        ],
+        "digest": "50c023dfd9442fa26e8b97e1a118458ea5eb50ca8ba53b7439c510422d3d0b2e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。",
+          "主屋は、嘉永7年(1854)に建てられた寄棟造、茅葺の建物で、式台を構え、書院や新座敷を別棟で建てるなど、発達した座敷空間をもつ点に特徴がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、嘉永7年(1854)に建てられた寄棟造、茅葺の建物で、式台を構え、書院や新座敷を別棟で建てるなど、発達した座敷空間をもつ点に特徴がある。",
+          "旧吉田家住宅は、大規模な主屋を中心に質の高い座敷を併設するなど、当地方の農家における住宅形式の到達点を示すものとして高い価値を有している。"
+        ],
+        "officialFields": {
+          "building": "新蔵",
+          "date": "天保4",
+          "era": "江戸末期",
+          "structure": "桁行10.9メートル、梁間5.5メートル、二階建、寄棟造、西面庇付、桟瓦葺",
+          "year": "1833"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004461",
+        "schoolConnections": [
+          {
+            "evidence": "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004461"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-295-6321": {
     "area": "ルーマニア",
     "attempts": 1,
@@ -191,11 +237,11 @@
   },
   "facility:hk-directory-20261209-006": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hk-directory-20261209-006",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:59:43+00:00",
     "name": "砂川市郷土資料室",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T14:59:43+00:00",
     "observations": [
       {
         "discovered": [],
@@ -208,17 +254,24 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%A0%82%E5%B7%9D%E5%B8%82%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E5%AE%A4%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.sunagawa.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.city.sunagawa.hokkaido.jp/"
       }
     ],
     "status": "no_usable_description"
   },
   "facility:m81-uozu": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m81-uozu",
-    "lastChecked": "2026-12-09T14:45:00+00:00",
+    "lastChecked": "2026-12-09T14:59:59+00:00",
     "name": "魚津歴史民俗博物館（吉田記念郷土館）",
-    "nextCheck": "2026-12-09T15:45:00+00:00",
+    "nextCheck": "2026-12-13T14:59:59+00:00",
     "observations": [
       {
         "discovered": [],
@@ -231,6 +284,13 @@
         "requestedUrl": "https://ndlsearch.ndl.go.jp/books/R100000001-I16111009810431064",
         "status": "directory_only",
         "url": "https://ndlsearch.ndl.go.jp/books/R100000001-I16111009810431064"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.lib.pref.toyama.jp/ruien/0203.html",
+        "status": "directory_only",
+        "url": "https://www.lib.pref.toyama.jp/ruien/0203.html"
       }
     ],
     "status": "no_usable_description"

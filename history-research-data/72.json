@@ -1,20 +1,27 @@
 {
   "castle:dir-JMH-102016-0140": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-102016-0140",
-    "lastChecked": "2026-12-09T14:39:13+00:00",
+    "lastChecked": "2026-12-09T14:58:16+00:00",
     "name": "宿の平城跡",
-    "nextCheck": "2026-12-11T14:39:13+00:00",
+    "nextCheck": "2026-12-13T14:58:16+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AE%BF%E3%81%AE%E5%B9%B3%E5%9F%8E%E8%B7%A1%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/bunkazaihogo/gyomu/3/2/5106.html",
+        "status": "directory_only",
+        "url": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/bunkazaihogo/gyomu/3/2/5106.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-202177-0069": {
     "area": "長野県",
@@ -100,20 +107,26 @@
   },
   "castle:dir-JMH-422100-0162": {
     "area": "長崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-422100-0162",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:59:11+00:00",
     "name": "高津城址",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:59:11+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%AB%98%E6%B4%A5%E5%9F%8E%E5%9D%80%22+%E9%95%B7%E5%B4%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.iki.nagasaki.jp/material/files/group/48/siteiitiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.iki.nagasaki.jp/material/files/group/48/siteiitiran.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-bunka-401-00003646": {
     "area": "熊本県",
@@ -266,6 +279,99 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004225"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004463": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004463",
+    "lastChecked": "2026-12-09T14:58:07+00:00",
+    "name": "旧吉田家住宅（千葉県柏市花野井） 西門",
+    "nextCheck": "2026-12-11T14:58:07+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。"
+        ],
+        "digest": "ea80ce1ea9679edf2a88701d8493d3be08c25cf246c54b9cd7f3a9af93ad2512",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。",
+          "主屋は、嘉永7年(1854)に建てられた寄棟造、茅葺の建物で、式台を構え、書院や新座敷を別棟で建てるなど、発達した座敷空間をもつ点に特徴がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、嘉永7年(1854)に建てられた寄棟造、茅葺の建物で、式台を構え、書院や新座敷を別棟で建てるなど、発達した座敷空間をもつ点に特徴がある。",
+          "旧吉田家住宅は、大規模な主屋を中心に質の高い座敷を併設するなど、当地方の農家における住宅形式の到達点を示すものとして高い価値を有している。"
+        ],
+        "officialFields": {
+          "building": "西門",
+          "date": "安政3",
+          "era": "江戸末期",
+          "structure": "一間薬医門、切妻造、南面袖塀附属、桟瓦葺",
+          "year": "1856"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004463",
+        "schoolConnections": [
+          {
+            "evidence": "旧吉田家住宅は柏市街の北方に所在する旧家で、江戸時代には下総台地に拓かれた幕府の軍用馬を放牧する御用牧(ごようまき)の管理にあたる牧士を務めた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004463"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004552": {
+    "area": "山口県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004552",
+    "lastChecked": "2026-12-09T14:59:44+00:00",
+    "name": "旧毛利家本邸 台所",
+    "nextCheck": "2026-12-11T14:59:44+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。"
+        ],
+        "digest": "64a793d6654e720fbb7424d9f301787126ce38e16dac4c3ef78e6a961fc8ae18",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+          "旧毛利家本邸は、旧長州藩主によって近代に建設された、全体に伝統的な和風意匠を用いた住宅建築である。",
+          "大規模で複雑な構成の建築を、上質な材料や高度な木造技術による贅沢な意匠でまとめるとともに、コンクリート造や鉄骨造、機能的な配置計画など近代的な建築手法を取り入れており、近代における和風住宅の精華を示すものとして重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+          "本館の北側には家政空間をになう各建物が機能的に配置される。"
+        ],
+        "officialFields": {
+          "building": "台所",
+          "date": "大正5年",
+          "era": "大正",
+          "structure": "木造、建築面積107.79m2、一部地下1階、入母屋造、南面渡廊下・北面洗濯所附属、桟瓦葺",
+          "year": "1916"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004552",
+        "schoolConnections": [
+          {
+            "evidence": "旧毛利家本邸は、旧長州藩主の毛利家が大正5年に建設したもので、防府平野に張り出した多々良山の南麓に所在し、南側に庭園、北側に本館ほか複数の棟からなる住宅を配置する。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004552"
       }
     ],
     "status": "licensed_candidate"
