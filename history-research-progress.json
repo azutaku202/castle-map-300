@@ -1,26 +1,36 @@
 {
-  "attempted": 3484,
+  "attempted": 4202,
   "batch": 720,
   "bulkWikiCheckedCount": 0,
-  "cachedRequests": 101,
-  "directAttempted": 3480,
+  "cachedRequests": 63,
+  "directAttempted": 4200,
   "draftCounts": {
-    "draft_ready": 165,
-    "partial_draft": 262
+    "draft_ready": 177,
+    "partial_draft": 304
   },
   "draftSourcesByKind": {
     "existing_app": 273,
-    "municipal_open": 7,
-    "national": 147
+    "municipal_open": 5,
+    "national": 203
   },
-  "draftsTotal": 427,
+  "draftsTotal": 481,
   "dumpImportedThisRun": 0,
   "dumpMatched": 0,
   "dumpScanComplete": false,
-  "machineEvidenceCount": 199,
+  "individualSourceRequestsRecorded": 2762,
+  "japanSearchCheckedTotal": 0,
+  "japanSearchErrors": [
+    "ValueError: robots or robots unavailable",
+    "ValueError: robots or robots unavailable"
+  ],
+  "japanSearchMatchedTotal": 0,
+  "japanSearchNewChecked": 0,
+  "japanSearchNewMatches": 0,
+  "japanSearchRequests": 2,
+  "machineEvidenceCount": 260,
   "matchedMunicipalNarratives": 20,
-  "networkRequests": 529,
-  "noDraftWithStructuralGaps": 7770,
+  "networkRequests": 810,
+  "noDraftWithStructuralGaps": 7716,
   "notice": "Machine evidence is not a completed or editorially verified story. Never publish automatically.",
   "publicationBlockers": [
     "source_review_not_complete",
@@ -30,14 +40,15 @@
   "reusedExistingDrafts": 273,
   "scope": 8285,
   "statusCounts": {
-    "licensed_candidate": 199,
-    "no_registered_individual_source": 1431,
-    "no_usable_description": 449,
-    "retry": 1202,
-    "source_found": 203
+    "access_restricted": 41,
+    "licensed_candidate": 260,
+    "no_registered_individual_source": 1432,
+    "no_usable_description": 804,
+    "retry": 1254,
+    "source_found": 411
   },
   "structuralGaps": 8197,
   "structuralPass": 88,
-  "unattemptedGaps": 4713,
-  "updated": "2026-12-09T14:46:11+00:00"
+  "unattemptedGaps": 3995,
+  "updated": "2026-12-09T14:49:18+00:00"
 }

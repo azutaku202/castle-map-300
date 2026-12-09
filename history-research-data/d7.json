@@ -88,6 +88,40 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hk-20261209-national-ainu": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-20261209-national-ainu",
+    "lastChecked": "2026-12-09T14:48:13+00:00",
+    "name": "国立アイヌ民族博物館（ウポポイ）",
+    "nextCheck": "2026-12-11T14:48:13+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://nam.go.jp/",
+        "status": "access_restricted",
+        "url": "https://nam.go.jp/"
+      }
+    ],
+    "status": "access_restricted"
+  },
+  "facility:municipal-JMH-112101-0093": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-112101-0093",
+    "lastChecked": "2026-12-09T14:48:44+00:00",
+    "name": "花崎遺跡",
+    "nextCheck": "2026-12-11T14:48:44+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.kazo.lg.jp/soshiki/shougai/kankou/kazochiiki/6497.html",
+        "status": "directory_only",
+        "url": "https://www.city.kazo.lg.jp/soshiki/shougai/kankou/kazochiiki/6497.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:nihonisan-2647": {
     "area": "北海道",
     "attempts": 1,

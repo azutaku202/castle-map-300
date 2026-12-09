@@ -56,6 +56,23 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-082074-0024": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-082074-0024",
+    "lastChecked": "2026-12-09T14:47:56+00:00",
+    "name": "結城城跡",
+    "nextCheck": "2026-12-11T14:47:56+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.yuki.lg.jp/kosodate-kyouiku/shougaigakushuu/bunkazai/bunkazai/shishitei/page003196.html",
+        "status": "directory_only",
+        "url": "https://www.city.yuki.lg.jp/kosodate-kyouiku/shougaigakushuu/bunkazai/bunkazai/shishitei/page003196.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-242012-0139": {
     "area": "三重県",
     "attempts": 1,
@@ -106,6 +123,25 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-462195-0014": {
+    "area": "鹿児島県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-462195-0014",
+    "lastChecked": "2026-12-09T14:48:36+00:00",
+    "name": "川上城跡",
+    "nextCheck": "2026-12-09T15:48:36+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.ichikikushikino.lg.jp/bunka1/kyoiku/bunka/rekishi-03.html"
+        ],
+        "requestedUrl": "https://www.city.ichikikushikino.lg.jp/bunka1/shisekimeisyourisuto.html",
+        "status": "directory_only",
+        "url": "https://www.city.ichikikushikino.lg.jp/bunka1/shisekimeisyourisuto.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:guide-300-6329": {
     "area": "ロシア",
@@ -182,6 +218,52 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:m84-hamahaku": {
+    "area": "静岡県",
+    "attempts": 1,
+    "id": "facility:m84-hamahaku",
+    "lastChecked": "2026-12-09T14:48:31+00:00",
+    "name": "浜松市博物館",
+    "nextCheck": "2026-12-09T15:48:31+00:00",
+    "observations": [
+      {
+        "digest": "8261d92be52a7304cc68ab757528098ef7438ebf6c945eafba370f9c3a809e82",
+        "kind": "official",
+        "requestedUrl": "https://www.city.hamamatsu.shizuoka.jp/hamahaku/01sogo/annai.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "浜松市博物館のご案内／浜松市",
+        "url": "https://www.city.hamamatsu.shizuoka.jp/hamahaku/01sogo/annai.html"
+      },
+      {
+        "digest": "81b2b2576dc2e3ef415e1fb85f3c60864aab69b319d4f1186d224fefba2a2da4",
+        "kind": "official",
+        "requestedUrl": "https://www.city.hamamatsu.shizuoka.jp/hamahaku/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "浜松市博物館／浜松市",
+        "url": "https://www.city.hamamatsu.shizuoka.jp/hamahaku/index.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:municipal-JMH-252018-0089": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-252018-0089",
+    "lastChecked": "2026-12-09T14:47:02+00:00",
+    "name": "園城寺護法社　護法善神堂、唐門、表門、石造橋、本地堂、預坊表門及び門番所",
+    "nextCheck": "2026-12-09T15:47:02+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx",
+        "status": "unavailable",
+        "url": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx"
+      }
+    ],
+    "status": "retry"
   },
   "facility:municipal-JMH-432113-0008": {
     "area": "熊本県",

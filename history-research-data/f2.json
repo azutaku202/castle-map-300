@@ -22,6 +22,23 @@
     ],
     "status": "no_usable_description"
   },
+  "castle:dir-JMH-352080-0099": {
+    "area": "山口県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-352080-0099",
+    "lastChecked": "2026-12-09T14:48:37+00:00",
+    "name": "高森城址",
+    "nextCheck": "2026-12-11T14:48:37+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.iwakuni.lg.jp/soshiki/55/2991.html",
+        "status": "access_restricted",
+        "url": "https://www.city.iwakuni.lg.jp/soshiki/55/2991.html"
+      }
+    ],
+    "status": "access_restricted"
+  },
   "castle:dir-JMH-423220-0007": {
     "area": "長崎県",
     "attempts": 1,
@@ -41,31 +58,71 @@
   },
   "castle:dir-JMH-462047-0007": {
     "area": "鹿児島県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "castle:dir-JMH-462047-0007",
+    "lastChecked": "2026-12-09T14:48:50+00:00",
     "name": "桜之城跡",
+    "nextCheck": "2026-12-11T14:48:50+00:00",
     "observations": [
       {
-        "credit": "jp-municipal-heritage (kazuki-netizen), CC BY 4.0; original municipal source linked",
-        "dataset": "https://github.com/kazuki-netizen/jp-municipal-heritage/tree/2303e533b4bf96d6e26d0fed7d68849e12c4be7d",
-        "dateEvidence": [
-          "指定番号9号；桜之城は薩州島津氏がこの地方を支配した長禄3(1459)年から天文7(1538)年の間に築城されたものと推測されます。",
-          "尚久も永禄5年，32歳の若さで病死し，子忠長の支配となりますが，彼も天正6(1578)年28歳にして串良の地頭として転出し，その後に鹿籠を併領する事になった喜入氏五代季久が，喜入から桜之城入りしました。"
-        ],
-        "digest": "5d0e804da51da6f358b6ced2021ac3928064081ca2c49ae064d296a4046b5bb9",
-        "historyEvidence": [
-          "指定番号9号；桜之城は薩州島津氏がこの地方を支配した長禄3(1459)年から天文7(1538)年の間に築城されたものと推測されます。",
-          "尚久も永禄5年，32歳の若さで病死し，子忠長の支配となりますが，彼も天正6(1578)年28歳にして串良の地頭として転出し，その後に鹿籠を併領する事になった喜入氏五代季久が，喜入から桜之城入りしました。"
-        ],
-        "kind": "municipal_open",
-        "observationEvidence": [],
-        "policy": "https://creativecommons.org/licenses/by/4.0/",
-        "schoolConnections": [],
-        "status": "licensed_candidate",
+        "digest": "1bc138e427e329a3538da6cba8d3067537f8cec0ca4053c16e0f4f180321c815",
+        "kind": "official",
+        "requestedUrl": "https://www.city.makurazaki.lg.jp/site/history/5654.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "桜之城跡（さくらのじょうあと） - 枕崎市ホームページ",
         "url": "https://www.city.makurazaki.lg.jp/site/history/5654.html"
       }
     ],
+    "status": "source_found"
+  },
+  "facility:bunka-102-00004024": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004024",
+    "lastChecked": "2026-12-09T14:46:56+00:00",
+    "name": "旧碓氷峠鉄道施設 第七隧道",
+    "nextCheck": "2026-12-11T14:46:56+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（原文から抽出・未編集）",
+        "dateEvidence": [
+          "橋梁・隧道は明治26年鉄道開通時（橋梁は明治29年に補強）、変電所は大正元年電化時及び昭和12年の建設。"
+        ],
+        "digest": "ebd443d970b673373f407a4bec0af1c051028310e7439901ea20f94d0d21fb7c",
+        "historyEvidence": [
+          "煉瓦造の橋梁７基、隧道11基、変電所３棟等からなる。",
+          "橋梁・隧道は明治26年鉄道開通時（橋梁は明治29年に補強）、変電所は大正元年電化時及び昭和12年の建設。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "煉瓦造の橋梁７基、隧道11基、変電所３棟等からなる。",
+          "橋梁・隧道は明治26年鉄道開通時（橋梁は明治29年に補強）、変電所は大正元年電化時及び昭和12年の建設。"
+        ],
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004024",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004024"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004047": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004047",
+    "lastChecked": "2026-12-09T14:47:20+00:00",
+    "name": "富岩運河水閘施設（中島閘門） 閘門",
+    "nextCheck": "2026-12-11T14:47:20+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004047",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004047"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-152-6179": {
     "area": "三重県",

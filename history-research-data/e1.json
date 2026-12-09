@@ -50,6 +50,23 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-184420-0003": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-184420-0003",
+    "lastChecked": "2026-12-09T14:48:01+00:00",
+    "name": "国吉城址",
+    "nextCheck": "2026-12-11T14:48:01+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.town.fukui-mihama.lg.jp/soshiki/29/461.html",
+        "status": "directory_only",
+        "url": "https://www.town.fukui-mihama.lg.jp/soshiki/29/461.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-212172-0173": {
     "area": "岐阜県",
     "attempts": 1,
@@ -176,6 +193,34 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:m22": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:m22",
+    "lastChecked": "2026-12-09T14:48:13+00:00",
+    "name": "福井市立郷土歴史博物館",
+    "nextCheck": "2026-12-09T15:48:13+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://history-museum.city.fukui.lg.jp/index.html"
+        ],
+        "requestedUrl": "https://history-museum.city.fukui.lg.jp/riyo/index.html",
+        "status": "directory_only",
+        "url": "https://history-museum.city.fukui.lg.jp/riyo/index.html"
+      },
+      {
+        "digest": "cd6303763f6ec1a5e99f179e624ab096e8945017013f763c1bbda5c36b09ef1c",
+        "kind": "official",
+        "requestedUrl": "https://history-museum.city.fukui.lg.jp/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "福井市立郷土歴史博物館",
+        "url": "https://history-museum.city.fukui.lg.jp/"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:municipal-JMH-212032-0069": {
     "area": "岐阜県",

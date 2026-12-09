@@ -72,6 +72,22 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-082201-0030": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-082201-0030",
+    "lastChecked": "2026-12-09T14:47:07+00:00",
+    "name": "手子生城跡",
+    "nextCheck": "2026-12-11T14:47:07+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.tsukuba.lg.jp/material/files/group/156/R7_tsukuba_shiteibunkazaiichiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.tsukuba.lg.jp/material/files/group/156/R7_tsukuba_shiteibunkazaiichiran.pdf"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-112381-0016": {
     "area": "埼玉県",
     "attempts": 1,
@@ -140,6 +156,23 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-242128-0044": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-242128-0044",
+    "lastChecked": "2026-12-09T14:46:57+00:00",
+    "name": "有馬本城跡",
+    "nextCheck": "2026-12-11T14:46:57+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.kumano.lg.jp/tourism/?content=156",
+        "status": "directory_only",
+        "url": "https://www.city.kumano.lg.jp/tourism/?content=156"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-332143-0133": {
     "area": "岡山県",
     "attempts": 1,
@@ -155,6 +188,39 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "castle:dir-JMH-392111-0043": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-392111-0043",
+    "lastChecked": "2026-12-09T14:46:55+00:00",
+    "name": "米倉城跡",
+    "nextCheck": "2026-12-11T14:46:55+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.kochi-konan.lg.jp/material/images/group/21/shishiteiichirann060403.png",
+        "status": "non_html_manual",
+        "url": "https://www.city.kochi-konan.lg.jp/material/images/group/21/shishiteiichirann060403.png"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "castle:dir-JMH-462152-0061": {
+    "area": "鹿児島県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-462152-0061",
+    "lastChecked": "2026-12-09T14:47:44+00:00",
+    "name": "亀城跡",
+    "nextCheck": "2026-12-09T15:47:44+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.satsumasendai.lg.jp/material/files/group/48/satsumasendai_bunkazai.xls",
+        "status": "unavailable",
+        "url": "https://www.city.satsumasendai.lg.jp/material/files/group/48/satsumasendai_bunkazai.xls"
+      }
+    ],
+    "status": "retry"
   },
   "facility:bunka-102-00003964": {
     "area": "山梨県",
@@ -208,6 +274,29 @@
         "requestedUrl": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/bunkakyoyo/bunkazai/kenshiteibunkazai/bunzai_20100126153048508.html",
         "status": "directory_only",
         "url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/bunkakyoyo/bunkazai/kenshiteibunkazai/bunzai_20100126153048508.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:m10": {
+    "area": "鹿児島県",
+    "attempts": 1,
+    "id": "facility:m10",
+    "lastChecked": "2026-12-09T14:47:35+00:00",
+    "name": "維新ふるさと館",
+    "nextCheck": "2026-12-11T14:47:35+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.kagoshima.lg.jp/kanshin/shisetsu/kanko/034.html",
+        "status": "directory_only",
+        "url": "https://www.city.kagoshima.lg.jp/kanshin/shisetsu/kanko/034.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://g-reiki.city.kagoshima.lg.jp/kagoshima2/reiki_honbun/q702RG00000315.html",
+        "status": "directory_only",
+        "url": "https://g-reiki.city.kagoshima.lg.jp/kagoshima2/reiki_honbun/q702RG00000315.html"
       }
     ],
     "status": "no_usable_description"

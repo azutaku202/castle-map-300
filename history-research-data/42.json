@@ -114,6 +114,40 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004060": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004060",
+    "lastChecked": "2026-12-09T14:47:27+00:00",
+    "name": "旧八百津発電所施設 余水路",
+    "nextCheck": "2026-12-11T14:47:27+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（原文から抽出・未編集）",
+        "dateEvidence": [
+          "発電所本館は，八百津水力発電工事の一環として明治44年に竣工し，大正６年には放水口発電所が本館の北西に建設された。"
+        ],
+        "digest": "f10106c5caf251de7f5a57269e1ac3dc67082f76902843adc3f325a69aba53b8",
+        "historyEvidence": [
+          "発電所本館は，八百津水力発電工事の一環として明治44年に竣工し，大正６年には放水口発電所が本館の北西に建設された。",
+          "明治期に建設された関連遺構としては，水槽と余水路が現存する。",
+          "水槽及び余水路は，発電所本館とともに，わが国で最初期の大規模水路式発電所施設の構成を今に伝える貴重な遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治期に建設された関連遺構としては，水槽と余水路が現存する。",
+          "水槽は，煉瓦造及びコンクリート造で高台に位置し，これより石造及びコンクリート造の余水路が木曽川に至る。",
+          "水槽及び余水路は，発電所本館とともに，わが国で最初期の大規模水路式発電所施設の構成を今に伝える貴重な遺構である。"
+        ],
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004060",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004060"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-Q2970698-6376": {
     "area": "東京都",
     "attempts": 1,
@@ -141,6 +175,58 @@
     ],
     "status": "retry"
   },
+  "facility:m-hist-yubikan": {
+    "area": "宮城県",
+    "attempts": 1,
+    "id": "facility:m-hist-yubikan",
+    "lastChecked": "2026-12-09T14:47:59+00:00",
+    "name": "旧有備館および庭園",
+    "nextCheck": "2026-12-09T15:47:59+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.pref.miyagi.jp/soshiki/bunkazai/siseki-meisyou00.html",
+        "status": "directory_only",
+        "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/siseki-meisyou00.html"
+      },
+      {
+        "digest": "07b26e26cf880c9d92265faa836dd8971aa08d34a4970f912d8285b4fbc43cb4",
+        "kind": "official",
+        "requestedUrl": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/kyoikuiinkaijimukyoku/bunkazaika/oosakinotakara/1973.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧有備館および庭園／大崎市",
+        "url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/kyoikuiinkaijimukyoku/bunkazaika/oosakinotakara/1973.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m84-koga": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:m84-koga",
+    "lastChecked": "2026-12-09T14:48:34+00:00",
+    "name": "古河歴史博物館",
+    "nextCheck": "2026-12-09T15:48:34+00:00",
+    "observations": [
+      {
+        "digest": "4f5d2165230c94b5958674516b4f4a4a822e144e195a46505af58fab57af2820",
+        "kind": "official",
+        "requestedUrl": "https://www.city.ibaraki-koga.lg.jp/soshiki/rekihaku/top.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "古河歴史博物館／古河市公式ホームページ",
+        "url": "https://www.city.ibaraki-koga.lg.jp/soshiki/rekihaku/top.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:municipal-JMH-112011-0055": {
     "area": "埼玉県",
     "attempts": 1,
@@ -159,6 +245,23 @@
       }
     ],
     "status": "source_found"
+  },
+  "facility:municipal-JMH-202045-0060": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-202045-0060",
+    "lastChecked": "2026-12-09T14:49:00+00:00",
+    "name": "姥ヶ懐古墳",
+    "nextCheck": "2026-12-09T15:49:00+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.city.okaya.lg.jp/material/files/group/30/14376.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.okaya.lg.jp/material/files/group/30/14376.pdf"
+      }
+    ],
+    "status": "retry"
   },
   "facility:nihonisan-3488": {
     "area": "鳥取県",

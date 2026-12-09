@@ -16,6 +16,23 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-072036-0106": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-072036-0106",
+    "lastChecked": "2026-12-09T14:48:46+00:00",
+    "name": "守山城跡",
+    "nextCheck": "2026-12-09T15:48:46+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.koriyama.lg.jp/soshiki/43/6970.html",
+        "status": "unavailable",
+        "url": "https://www.city.koriyama.lg.jp/soshiki/43/6970.html"
+      }
+    ],
+    "status": "retry"
+  },
   "castle:dir-JMH-083640-0020": {
     "area": "茨城県",
     "attempts": 1,
@@ -67,6 +84,22 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-214019-0178": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-214019-0178",
+    "lastChecked": "2026-12-09T14:47:16+00:00",
+    "name": "清水城趾",
+    "nextCheck": "2026-12-11T14:47:16+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://gifu-opendata.pref.gifu.lg.jp/dataset/202cb697-e266-43f1-a1a3-3259559b85bd/resource/bb48b087-11b4-4ad3-8afc-731243380721/download/214019_cultural_property_municipality-specify_202204.csv",
+        "status": "non_html_manual",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/202cb697-e266-43f1-a1a3-3259559b85bd/resource/bb48b087-11b4-4ad3-8afc-731243380721/download/214019_cultural_property_municipality-specify_202204.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-342106-0024": {
     "area": "広島県",
     "attempts": 1,
@@ -83,6 +116,66 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:bunka-102-00004034": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004034",
+    "lastChecked": "2026-12-09T14:47:07+00:00",
+    "name": "旧徳川家松戸戸定邸 奥座敷棟",
+    "nextCheck": "2026-12-11T14:47:07+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004034",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004034"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004106": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004106",
+    "lastChecked": "2026-12-09T14:48:00+00:00",
+    "name": "旧品川燈台",
+    "nextCheck": "2026-12-11T14:48:00+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（原文から抽出・未編集）",
+        "dateEvidence": [
+          "この灯台は東京湾品川沖第二台場の西端に明治三年に建設された。"
+        ],
+        "digest": "31ad61f7f52e8f1a8702be5f3689b123f520a261b736b0741f0674b5c5d1af02",
+        "historyEvidence": [
+          "この灯台は東京湾品川沖第二台場の西端に明治三年に建設された。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004106",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004106"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004138": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004138",
+    "lastChecked": "2026-12-09T14:48:29+00:00",
+    "name": "三角旧港（三角西港）施設 西端排水路",
+    "nextCheck": "2026-12-11T14:48:29+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004138",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004138"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-249-6270": {
     "area": "スペイン",
@@ -139,6 +232,31 @@
         "structuredEvents": [],
         "title": "徴古館／小諸市オフィシャルサイト",
         "url": "https://www.city.komoro.lg.jp/soshikikarasagasu/kaikoenjimusho/kanko_sangyo/1/1/7075.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m81-saigo": {
+    "area": "鹿児島県",
+    "attempts": 1,
+    "id": "facility:m81-saigo",
+    "lastChecked": "2026-12-09T14:48:43+00:00",
+    "name": "西郷南洲顕彰館",
+    "nextCheck": "2026-12-09T15:48:43+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.kagoshima.lg.jp/kyoiku/kyoiku/syogaigaku/shisetsu/kanko/documents/tokubetsuten.pdf"
+        ],
+        "requestedUrl": "https://www.city.kagoshima.lg.jp/kyoiku/kyoiku/syogaigaku/shisetsu/kanko/047.html",
+        "status": "directory_only",
+        "url": "https://www.city.kagoshima.lg.jp/kyoiku/kyoiku/syogaigaku/shisetsu/kanko/047.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.kagoshima.lg.jp/faq-bunka-sport/syogaigaku/q6.html",
+        "status": "directory_only",
+        "url": "https://www.city.kagoshima.lg.jp/faq-bunka-sport/syogaigaku/q6.html"
       }
     ],
     "status": "source_found"

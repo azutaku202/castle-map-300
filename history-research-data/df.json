@@ -50,6 +50,22 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-213811-0064": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-213811-0064",
+    "lastChecked": "2026-12-09T14:46:54+00:00",
+    "name": "西保北方城跡",
+    "nextCheck": "2026-12-11T14:46:54+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://gifu-opendata.pref.gifu.lg.jp/dataset/2817bc48-978d-4646-8ceb-d4841b796327/resource/2d27cd97-9f43-4013-b272-38ba87b2aa6c/download/213811_cultural_property_municipality-specify_202204.csv",
+        "status": "non_html_manual",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/2817bc48-978d-4646-8ceb-d4841b796327/resource/2d27cd97-9f43-4013-b272-38ba87b2aa6c/download/213811_cultural_property_municipality-specify_202204.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-232149-0007": {
     "area": "愛知県",
     "attempts": 1,
@@ -63,6 +79,23 @@
         "requestedUrl": "https://www.city.gamagori.lg.jp/uploaded/attachment/103593.pdf",
         "status": "unavailable",
         "url": "https://www.city.gamagori.lg.jp/uploaded/attachment/103593.pdf"
+      }
+    ],
+    "status": "retry"
+  },
+  "castle:dir-JMH-332038-0113": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-332038-0113",
+    "lastChecked": "2026-12-09T14:47:56+00:00",
+    "name": "河原山城跡",
+    "nextCheck": "2026-12-09T15:47:56+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.city.tsuyama.lg.jp/common/photo/free/files/13462/202007311642500301418.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.tsuyama.lg.jp/common/photo/free/files/13462/202007311642500301418.pdf"
       }
     ],
     "status": "retry"

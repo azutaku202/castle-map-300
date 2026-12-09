@@ -71,6 +71,58 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:m84-isahaya": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:m84-isahaya",
+    "lastChecked": "2026-12-09T14:48:37+00:00",
+    "name": "諫早市美術・歴史館",
+    "nextCheck": "2026-12-11T14:48:37+00:00",
+    "observations": [
+      {
+        "digest": "0e87ce7e91f4396784db3bbb9fd740afd2f9ffe329bdb7d9875def44c48327fd",
+        "kind": "official",
+        "requestedUrl": "https://www.city.isahaya.nagasaki.jp/site/bireki/2100.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "利用案内 - 諫早市美術・歴史館 - 諫早市",
+        "url": "https://www.city.isahaya.nagasaki.jp/site/bireki/2100.html"
+      },
+      {
+        "digest": "606cd0932950069c091bb5433bb9b09c3cb8506ca1176652018db9b14c9c9bf4",
+        "kind": "official",
+        "requestedUrl": "https://www.city.isahaya.nagasaki.jp/site/bireki/2087.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "施設案内 - 諫早市美術・歴史館 - 諫早市",
+        "url": "https://www.city.isahaya.nagasaki.jp/site/bireki/2087.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:municipal-JMH-232386-0001": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-232386-0001",
+    "lastChecked": "2026-12-09T14:48:53+00:00",
+    "name": "長久手合戦史跡 長久手城趾・堀久太郎秀政本陣地跡・木下勘解由塚",
+    "nextCheck": "2026-12-11T14:48:53+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.nagakute.lg.jp/kanko_bunka_sports/5/6/9039.html",
+        "status": "access_restricted",
+        "url": "https://www.city.nagakute.lg.jp/kanko_bunka_sports/5/6/9039.html"
+      },
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.nagakute.lg.jp/kanko_bunka_sports/5/7/9932.html",
+        "status": "access_restricted",
+        "url": "https://www.city.nagakute.lg.jp/kanko_bunka_sports/5/7/9932.html"
+      }
+    ],
+    "status": "access_restricted"
+  },
   "facility:nihonisan-3793": {
     "area": "北海道",
     "attempts": 1,
@@ -138,5 +190,34 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-goshikizuka": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-goshikizuka",
+    "lastChecked": "2026-12-09T14:46:56+00:00",
+    "name": "五色塚古墳",
+    "nextCheck": "2026-12-09T15:46:56+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.kobe.lg.jp/a21651/kanko/bunka/bunkazai/estate/bunkazai/syokai/goshiki.html",
+          "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/goshikidukaspecial.html"
+        ],
+        "requestedUrl": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/shiseki-meisho.html",
+        "status": "directory_only",
+        "url": "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/shiseki-meisho.html"
+      },
+      {
+        "digest": "cfa7d48c9aec66397b4c3bb1bd124775e9d43c606e5eab051e41924f4dd175f4",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E4%BA%94%E8%89%B2%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "五色塚古墳 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E8%89%B2%E5%A1%9A%E5%8F%A4%E5%A2%B3"
+      }
+    ],
+    "status": "source_found"
   }
 }

@@ -62,6 +62,26 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:Q11494967": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "castle:Q11494967",
+    "lastChecked": "2026-12-09T14:47:18+00:00",
+    "name": "感状山城",
+    "nextCheck": "2026-12-11T14:47:18+00:00",
+    "observations": [
+      {
+        "digest": "bda1eeb56bf090e5f4ff5e49d85ae882299db38fec6e84e6b6363148fa7bd6a4",
+        "kind": "official",
+        "requestedUrl": "https://www.city.aioi.lg.jp/soshiki/shogaigakushu/sigtseeing2.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "国指定史跡　感状山城跡 - 相生市ホームページ",
+        "url": "https://www.city.aioi.lg.jp/soshiki/shogaigakushu/sigtseeing2.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-JMH-202207-0132": {
     "area": "長野県",
     "attempts": 1,
@@ -223,6 +243,32 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:guide-190-6213": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:guide-190-6213",
+    "lastChecked": "2026-12-09T14:47:54+00:00",
+    "name": "八代市立博物館 未来の森ミュージアム",
+    "nextCheck": "2026-12-09T15:47:54+00:00",
+    "observations": [
+      {
+        "digest": "f60feedc70a32e0f32e0223d4c3ea5705196632c970e7b3d3c16a636e44c2614",
+        "kind": "official",
+        "requestedUrl": "https://www.city.yatsushiro.lg.jp/kiji00326755/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "地震に伴う八代市立博物館の臨時休館について / 熊本県八代市",
+        "url": "https://www.city.yatsushiro.lg.jp/kiji00326755/index.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.yatsushiro.lg.jp/museum/kiji00322923/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.yatsushiro.lg.jp/museum/kiji00322923/index.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:guide-266-6287": {
     "area": "ドイツ",
     "attempts": 1,
@@ -255,6 +301,26 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:m24": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "facility:m24",
+    "lastChecked": "2026-12-09T14:47:41+00:00",
+    "name": "史跡金山城跡ガイダンス施設",
+    "nextCheck": "2026-12-11T14:47:41+00:00",
+    "observations": [
+      {
+        "digest": "47cc68b76fbeaf4ecc58e7a9df5c8fb8d37eabd3f7571d0a70173c659e553f1d",
+        "kind": "official",
+        "requestedUrl": "https://www.city.ota.gunma.jp/page/4167.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "史跡金山城跡ガイダンス施設・太田市金山地域交流センター - 太田市ホームページ（文化財課）",
+        "url": "https://www.city.ota.gunma.jp/page/4167.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:m84-okinawa-tsushima": {
     "area": "沖縄県",
@@ -295,6 +361,55 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:m91-komatsu": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "facility:m91-komatsu",
+    "lastChecked": "2026-12-09T14:48:50+00:00",
+    "name": "小松市埋蔵文化財センター",
+    "nextCheck": "2026-12-09T15:48:50+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.komatsu.lg.jp/soshiki/1052/kengakuyakodaitaikennikansurukoto/tenji.html",
+        "status": "directory_only",
+        "url": "https://www.city.komatsu.lg.jp/soshiki/1052/kengakuyakodaitaikennikansurukoto/tenji.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.komatsu.lg.jp/soshiki/1052/",
+        "status": "directory_only",
+        "url": "https://www.city.komatsu.lg.jp/soshiki/1052/"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:merged65-5": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:merged65-5",
+    "lastChecked": "2026-12-09T14:48:31+00:00",
+    "name": "彦根城博物館",
+    "nextCheck": "2026-12-09T15:48:31+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.hikone.lg.jp/section/reiki_int/act/print/print110000423.html",
+        "status": "directory_only",
+        "url": "https://www.city.hikone.lg.jp/section/reiki_int/act/print/print110000423.html"
+      },
+      {
+        "digest": "023812f7ce9305a9da88e3c3a01faf37d36dc169374fc8797a2339c624096fa6",
+        "kind": "official",
+        "requestedUrl": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4586.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "彦根城の観覧案内／彦根市",
+        "url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4586.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:nihonisan-1234": {
     "area": "兵庫県",

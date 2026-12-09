@@ -41,6 +41,45 @@
     ],
     "status": "source_found"
   },
+  "facility:bunka-102-00004125": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004125",
+    "lastChecked": "2026-12-09T14:48:15+00:00",
+    "name": "舞鶴旧鎮守府水道施設 旧接合井",
+    "nextCheck": "2026-12-11T14:48:15+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004125",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004125"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:hk-directory-20261209-069": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-069",
+    "lastChecked": "2026-12-09T14:48:00+00:00",
+    "name": "羽幌町郷土資料館",
+    "nextCheck": "2026-12-09T15:48:00+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.haboro.lg.jp/",
+        "status": "access_restricted",
+        "url": "https://www.town.haboro.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "access_restricted"
+  },
   "facility:m81-kochi-johaku": {
     "area": "高知県",
     "attempts": 1,

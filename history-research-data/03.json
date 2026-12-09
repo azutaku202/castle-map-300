@@ -105,6 +105,26 @@
     ],
     "status": "licensed_candidate"
   },
+  "castle:site-komatsu": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "castle:site-komatsu",
+    "lastChecked": "2026-12-09T14:47:15+00:00",
+    "name": "小松城",
+    "nextCheck": "2026-12-11T14:47:15+00:00",
+    "observations": [
+      {
+        "digest": "29f844228b80e1e3a13f2b6de016c3a7cf51480a566bcaa97a14000ceb49d86b",
+        "kind": "official",
+        "requestedUrl": "https://heritagemap.nabunken.go.jp/statistic/42518-%E5%B0%8F%E6%9D%BE%E5%9F%8E%E8%B7%A1.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "42518-小松城跡",
+        "url": "https://heritagemap.nabunken.go.jp/statistic/42518-%E5%B0%8F%E6%9D%BE%E5%9F%8E%E8%B7%A1.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:bunka-102-00003956": {
     "area": "山梨県",
     "attempts": 1,
@@ -120,6 +140,32 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:m-hist-mantoku": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:m-hist-mantoku",
+    "lastChecked": "2026-12-09T14:48:03+00:00",
+    "name": "万徳院跡歴史公園・ガイダンス施設",
+    "nextCheck": "2026-12-11T14:48:03+00:00",
+    "observations": [
+      {
+        "digest": "cab2f7119bd55fee08e28aeada2dc08bcd81fa0876aba514783b6f2e8840ea39",
+        "kind": "official",
+        "requestedUrl": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/1777.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "万徳院跡歴史公園・ガイダンス施設 - 北広島町ホームページ",
+        "url": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/1777.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/1709.html",
+        "status": "directory_only",
+        "url": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/1709.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:m29": {
     "area": "愛知県",
@@ -216,5 +262,25 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-shodo-hosai-archive": {
+    "area": "香川県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-shodo-hosai-archive",
+    "lastChecked": "2026-12-09T14:48:06+00:00",
+    "name": "土庄町尾崎放哉資料館",
+    "nextCheck": "2026-12-11T14:48:06+00:00",
+    "observations": [
+      {
+        "digest": "1d4141ae5caea800f584c65a9661f3c2c912006ed94c12af8d29e3356244dfae",
+        "kind": "official",
+        "requestedUrl": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/shogai/4/361.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "小豆島尾崎放哉記念館・資料館／土庄町",
+        "url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/shogai/4/361.html"
+      }
+    ],
+    "status": "source_found"
   }
 }

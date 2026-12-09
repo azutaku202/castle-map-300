@@ -16,6 +16,38 @@
     ],
     "status": "retry"
   },
+  "facility:bunka-102-00004029": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004029",
+    "lastChecked": "2026-12-09T14:47:01+00:00",
+    "name": "日本煉瓦製造株式会社旧煉瓦製造施設 旧事務所（日本煉瓦史料館）",
+    "nextCheck": "2026-12-11T14:47:01+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004029",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004029"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004144": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004144",
+    "lastChecked": "2026-12-09T14:48:35+00:00",
+    "name": "舞鶴旧鎮守府水道施設 旧岸谷川上流支流取水堰堤",
+    "nextCheck": "2026-12-11T14:48:35+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004144",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004144"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:guide-117-6151": {
     "area": "群馬県",
     "attempts": 1,
@@ -65,6 +97,78 @@
     "nextCheck": "2026-12-11T14:44:34+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:hk-directory-20261209-089": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-089",
+    "lastChecked": "2026-12-09T14:48:06+00:00",
+    "name": "ふるさと館JRY",
+    "nextCheck": "2026-12-11T14:48:06+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.yubetsu.lg.jp/",
+        "status": "access_restricted",
+        "url": "https://www.town.yubetsu.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "access_restricted"
+  },
+  "facility:m42": {
+    "area": "香川県",
+    "attempts": 1,
+    "id": "facility:m42",
+    "lastChecked": "2026-12-09T14:48:00+00:00",
+    "name": "香川県立ミュージアム",
+    "nextCheck": "2026-12-11T14:48:00+00:00",
+    "observations": [
+      {
+        "digest": "46c04c3c1efebdd15aa6b10c35b7599a91b150793e638e2bbd5b056ecdbd0c9e",
+        "kind": "official",
+        "requestedUrl": "https://www.kmuseum.pref.kagawa.lg.jp/visitor/hours/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "開館時間・休館日 | 【公式】香川県立ミュージアム",
+        "url": "https://www.kmuseum.pref.kagawa.lg.jp/visitor/hours/"
+      },
+      {
+        "digest": "b3ffcb25c9205f549d484ef74c21ad6cb19875c0990603fea0cb6de47c30c7ed",
+        "kind": "official",
+        "requestedUrl": "https://www.kmuseum.pref.kagawa.lg.jp/guide/culture-history/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "文化と歴史 | 【公式】香川県立ミュージアム",
+        "url": "https://www.kmuseum.pref.kagawa.lg.jp/guide/culture-history/"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m47": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:m47",
+    "lastChecked": "2026-12-09T14:47:00+00:00",
+    "name": "もりおか歴史文化館",
+    "nextCheck": "2026-12-11T14:47:00+00:00",
+    "observations": [
+      {
+        "digest": "f4e9d825fe73f84dead2637a6b8b5bcc8394fdc5ef7a7f012037390223a56eb8",
+        "kind": "official",
+        "requestedUrl": "https://www.city.morioka.iwate.jp/shisetsu/kosodate/dakko/1007318.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "施設案内　もりおか歴史文化館｜盛岡市公式ホームページ",
+        "url": "https://www.city.morioka.iwate.jp/shisetsu/kosodate/dakko/1007318.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:municipal-JMH-212032-0233": {
     "area": "岐阜県",

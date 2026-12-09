@@ -84,6 +84,22 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:bunka-102-00004121": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004121",
+    "lastChecked": "2026-12-09T14:48:11+00:00",
+    "name": "舞鶴旧鎮守府水道施設 旧岸谷川上流本流取水堰堤",
+    "nextCheck": "2026-12-11T14:48:11+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004121",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004121"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:hist-20261209-takada": {
     "area": "石川県",
     "attempts": 1,
@@ -150,6 +166,29 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:m83-ibaraki": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:m83-ibaraki",
+    "lastChecked": "2026-12-09T14:48:20+00:00",
+    "name": "茨城県立歴史館（一橋徳川家記念室）",
+    "nextCheck": "2026-12-09T15:48:20+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://kyoiku.pref.ibaraki.jp/art-and-culture/museum/history/",
+        "status": "directory_only",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/museum/history/"
+      },
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.bunkajoho.pref.ibaraki.jp/event-info/13947.html",
+        "status": "unavailable",
+        "url": "https://www.bunkajoho.pref.ibaraki.jp/event-info/13947.html"
+      }
+    ],
+    "status": "retry"
   },
   "facility:nihonisan-1440": {
     "area": "広島県",

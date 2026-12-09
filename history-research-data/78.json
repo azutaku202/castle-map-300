@@ -51,6 +51,23 @@
     ],
     "status": "no_usable_description"
   },
+  "castle:dir-JMH-235610-0050": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-235610-0050",
+    "lastChecked": "2026-12-09T14:48:03+00:00",
+    "name": "田峯城址",
+    "nextCheck": "2026-12-11T14:48:03+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.shitara.lg.jp/soshiki/13/1253.html",
+        "status": "access_restricted",
+        "url": "https://www.town.shitara.lg.jp/soshiki/13/1253.html"
+      }
+    ],
+    "status": "access_restricted"
+  },
   "castle:dir-JMH-342092-0094": {
     "area": "広島県",
     "attempts": 1,
@@ -121,6 +138,26 @@
         "structuredEvents": [],
         "title": "旧古河庭園 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:hk-20261209-hanada": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-20261209-hanada",
+    "lastChecked": "2026-12-09T14:48:04+00:00",
+    "name": "旧花田家番屋",
+    "nextCheck": "2026-12-11T14:48:04+00:00",
+    "observations": [
+      {
+        "digest": "083ab595cf98ce4840602b35589db94fa46fd21e480e13c3052754d98f0f0cb5",
+        "kind": "official",
+        "requestedUrl": "https://www.town.obira.hokkaido.jp/kanko/detail_sp/00002502.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "国指定重要文化財 旧花田家番屋 | おびら観光情報（北海道小平町）",
+        "url": "https://www.town.obira.hokkaido.jp/kanko/detail_sp/00002502.html"
       }
     ],
     "status": "source_found"

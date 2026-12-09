@@ -77,6 +77,29 @@
     ],
     "status": "retry"
   },
+  "facility:hk-directory-20261209-113": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-113",
+    "lastChecked": "2026-12-09T14:47:09+00:00",
+    "name": "中標津町郷土館",
+    "nextCheck": "2026-12-09T15:47:09+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:m84-besshi": {
     "area": "愛媛県",
     "attempts": 1,

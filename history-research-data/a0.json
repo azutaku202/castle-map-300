@@ -53,6 +53,23 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-262145-0006": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "castle:dir-JMH-262145-0006",
+    "lastChecked": "2026-12-09T14:48:45+00:00",
+    "name": "鳶ヶ城跡",
+    "nextCheck": "2026-12-09T15:48:45+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.kizugawa.lg.jp/cmsfiles/contents/0000001/1559/20250806-145539.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.kizugawa.lg.jp/cmsfiles/contents/0000001/1559/20250806-145539.pdf"
+      }
+    ],
+    "status": "retry"
+  },
   "castle:dir-JMH-382141-0194": {
     "area": "愛媛県",
     "attempts": 1,
@@ -87,6 +104,25 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-432105-0078": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-432105-0078",
+    "lastChecked": "2026-12-09T14:46:46+00:00",
+    "name": "馬渡城跡",
+    "nextCheck": "2026-12-09T15:46:46+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.kikuchi.lg.jp/d?q=bf5a01015ae7ff26b78e5a3eda6fa816.pdf"
+        ],
+        "requestedUrl": "https://www.city.kikuchi.lg.jp/article/view/1244/466.html",
+        "status": "directory_only",
+        "url": "https://www.city.kikuchi.lg.jp/article/view/1244/466.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-JMH-462187-0058": {
     "area": "鹿児島県",
     "attempts": 1,
@@ -103,6 +139,71 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:bunka-102-00004159": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004159",
+    "lastChecked": "2026-12-09T14:48:50+00:00",
+    "name": "旧片山家住宅(岡山県高梁市成羽町） 主屋",
+    "nextCheck": "2026-12-11T14:48:50+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（原文から抽出・未編集）",
+        "dateEvidence": [
+          "主屋の建築年代は、主体部が一八世紀末期頃で、文政一三年（一八三〇）までに南側や仏間部を増築し、明治八年には座敷部を新築した。",
+          "旧片山家住宅は、江戸後期の主屋をはじめとして、幕末までに整えられた屋敷構成をよく保持しており、中国地方の山間部における代表的な江戸後期の商家として、価値が高い。"
+        ],
+        "digest": "4254bb118148ccc121f0d9e40d9054e663e575d0f351561325ea14bb12de58d0",
+        "historyEvidence": [
+          "旧片山家住宅 五棟 主屋、宝蔵、米蔵、弁柄蔵、仕事場及び部屋 旧片山家住宅は、岡山県中西部の標高約六〇〇メートルの吉備高原にあって、銅山と弁柄で繁栄した鉱山町吹屋に所在する。",
+          "片山家は、一八世紀中期には当地に居住していたと思われ、初代の浅治郎は宝暦九年（一七五九）から弁柄の製造を始め、安永元年（一七七二）には近隣に弁柄工場を建てたとされている。",
+          "主屋の建築年代は、主体部が一八世紀末期頃で、文政一三年（一八三〇）までに南側や仏間部を増築し、明治八年には座敷部を新築した。",
+          "旧片山家住宅は、江戸後期の主屋をはじめとして、幕末までに整えられた屋敷構成をよく保持しており、中国地方の山間部における代表的な江戸後期の商家として、価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧片山家住宅 五棟 主屋、宝蔵、米蔵、弁柄蔵、仕事場及び部屋 旧片山家住宅は、岡山県中西部の標高約六〇〇メートルの吉備高原にあって、銅山と弁柄で繁栄した鉱山町吹屋に所在する。",
+          "高梁市吹屋（旧成羽町吹屋）は、銅山と弁柄製造の産業を背景に栄えた山間部の町並みで、昭和五二年に重要伝統的建造物群保存地区に選定された。",
+          "旧片山家住宅は、南北に長い敷地を有し、通り沿いには主屋とその西側に宝蔵が建ち並び、主屋の後方には東に米蔵、弁柄蔵、西に仕事場及び部屋がある。",
+          "主屋の建築年代は、主体部が一八世紀末期頃で、文政一三年（一八三〇）までに南側や仏間部を増築し、明治八年には座敷部を新築した。"
+        ],
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004159",
+        "schoolConnections": [
+          {
+            "evidence": "旧片山家住宅は、江戸後期の主屋をはじめとして、幕末までに整えられた屋敷構成をよく保持しており、中国地方の山間部における代表的な江戸後期の商家として、価値が高い。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004159"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:guide-160-6187": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:guide-160-6187",
+    "lastChecked": "2026-12-09T14:49:10+00:00",
+    "name": "四條畷市立歴史民俗資料館",
+    "nextCheck": "2026-12-11T14:49:10+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.shijonawate.lg.jp/site/bunkazai-shiseki/1931.html",
+        "status": "directory_only",
+        "url": "https://www.city.shijonawate.lg.jp/site/bunkazai-shiseki/1931.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.shijonawate.lg.jp/site/bunkazai-shiseki/34701.html",
+        "status": "directory_only",
+        "url": "https://www.city.shijonawate.lg.jp/site/bunkazai-shiseki/34701.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-Q11502191-6357": {
     "area": "山形県",
@@ -137,6 +238,23 @@
         "requestedUrl": "https://www.city.kazo.lg.jp/soshiki/shougai/kankou/kazochiiki/6497.html",
         "status": "directory_only",
         "url": "https://www.city.kazo.lg.jp/soshiki/shougai/kankou/kazochiiki/6497.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:municipal-JMH-212016-0090": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-212016-0090",
+    "lastChecked": "2026-12-09T14:47:24+00:00",
+    "name": "瑞龍寺山頂遺跡",
+    "nextCheck": "2026-12-11T14:47:24+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.gifu.lg.jp/kankoubunka/bunkazai/1005549/1019955.html",
+        "status": "directory_only",
+        "url": "https://www.city.gifu.lg.jp/kankoubunka/bunkazai/1005549/1019955.html"
       }
     ],
     "status": "no_usable_description"
@@ -242,5 +360,25 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-wakkanai-seto": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:reg-20261209-wakkanai-seto",
+    "lastChecked": "2026-12-09T14:47:09+00:00",
+    "name": "旧瀬戸邸",
+    "nextCheck": "2026-12-11T14:47:09+00:00",
+    "observations": [
+      {
+        "digest": "a9e359ce28118b24d8a6dd91bf9ecb0d024cc8ae43903ba62ceeec0ce74f605f",
+        "kind": "official",
+        "requestedUrl": "https://www.city.wakkanai.hokkaido.jp/kyoiku/kakusyushisetsu/setotei.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧瀬戸邸 | 北海道稚内市",
+        "url": "https://www.city.wakkanai.hokkaido.jp/kyoiku/kakusyushisetsu/setotei.html"
+      }
+    ],
+    "status": "source_found"
   }
 }

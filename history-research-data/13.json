@@ -33,6 +33,29 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:Q532489": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "castle:Q532489",
+    "lastChecked": "2026-12-09T14:46:51+00:00",
+    "name": "上条城",
+    "nextCheck": "2026-12-11T14:46:51+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.kasugai.lg.jp/bunka/bunkazai/sinaihakkutsu/1039435.html",
+        "status": "access_restricted",
+        "url": "https://www.city.kasugai.lg.jp/bunka/bunkazai/sinaihakkutsu/1039435.html"
+      },
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.kasugai.lg.jp/bunka/bunkazai/sinaihakkutsu/1024558.html",
+        "status": "access_restricted",
+        "url": "https://www.city.kasugai.lg.jp/bunka/bunkazai/sinaihakkutsu/1024558.html"
+      }
+    ],
+    "status": "access_restricted"
+  },
   "castle:dir-JMH-042161-0090": {
     "area": "宮城県",
     "attempts": 1,
@@ -49,6 +72,25 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-082112-0045": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-082112-0045",
+    "lastChecked": "2026-12-09T14:48:41+00:00",
+    "name": "菅生城址",
+    "nextCheck": "2026-12-09T15:48:41+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.joso.lg.jp/kurashi_gyousei/kurashi/gakkou_kyouiku/isan/cityregi_bunka/historic_site/sugaojyoushi.html"
+        ],
+        "requestedUrl": "https://www.city.joso.lg.jp/kurashi_gyousei/kurashi/gakkou_kyouiku/isan/list.html",
+        "status": "directory_only",
+        "url": "https://www.city.joso.lg.jp/kurashi_gyousei/kurashi/gakkou_kyouiku/isan/list.html"
+      }
+    ],
+    "status": "source_found"
   },
   "castle:dir-JMH-104043-0039": {
     "area": "群馬県",
@@ -218,6 +260,23 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:guide-Q846681-6359": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:guide-Q846681-6359",
+    "lastChecked": "2026-12-09T14:48:12+00:00",
+    "name": "宝達志水町埋蔵文化財センター",
+    "nextCheck": "2026-12-11T14:48:12+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://idmn.w3.kanazawa-u.ac.jp/detail/230",
+        "status": "directory_only",
+        "url": "https://idmn.w3.kanazawa-u.ac.jp/detail/230"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:municipal-JMH-042072-0014": {
     "area": "宮城県",
     "attempts": 1,
@@ -237,6 +296,23 @@
     "nextCheck": "2026-12-11T14:45:22+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:municipal-JMH-112119-0099": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-112119-0099",
+    "lastChecked": "2026-12-09T14:48:33+00:00",
+    "name": "長沖32号古墳",
+    "nextCheck": "2026-12-11T14:48:33+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.honjo.lg.jp/soshiki/kyoikuiinkai/bunkazai/tantoujouhou/bunkazai/1380503567132.html",
+        "status": "directory_only",
+        "url": "https://www.city.honjo.lg.jp/soshiki/kyoikuiinkai/bunkazai/tantoujouhou/bunkazai/1380503567132.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:municipal-JMH-232017-0035": {
     "area": "愛知県",
@@ -332,5 +408,24 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-goshikizuka-museum": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-goshikizuka-museum",
+    "lastChecked": "2026-12-09T14:47:34+00:00",
+    "name": "五色塚古墳館",
+    "nextCheck": "2026-12-09T15:47:34+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.kobe.lg.jp/a21651/goshiki_guidance.html"
+        ],
+        "requestedUrl": "https://www.city.kobe.lg.jp/a21651/kanko/bunka/bunkazai/estate/",
+        "status": "directory_only",
+        "url": "https://www.city.kobe.lg.jp/a21651/kanko/bunka/bunkazai/estate/"
+      }
+    ],
+    "status": "source_found"
   }
 }

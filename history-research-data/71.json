@@ -25,6 +25,22 @@
     ],
     "status": "source_found"
   },
+  "castle:dir-JMH-172057-0079": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-172057-0079",
+    "lastChecked": "2026-12-09T14:49:11+00:00",
+    "name": "正院川尻城跡",
+    "nextCheck": "2026-12-11T14:49:11+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.suzu.lg.jp/uploaded/attachment/8261.csv",
+        "status": "non_html_manual",
+        "url": "https://www.city.suzu.lg.jp/uploaded/attachment/8261.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-202045-0009": {
     "area": "長野県",
     "attempts": 1,
@@ -58,6 +74,25 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-332097-0080": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-332097-0080",
+    "lastChecked": "2026-12-09T14:46:47+00:00",
+    "name": "成羽陣屋跡",
+    "nextCheck": "2026-12-09T15:46:47+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.takahashi.lg.jp/bunkazai/map/0148.html"
+        ],
+        "requestedUrl": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/bunkazai-itiran.html",
+        "status": "directory_only",
+        "url": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/bunkazai-itiran.html"
+      }
+    ],
+    "status": "source_found"
   },
   "castle:dir-bunka-401-876": {
     "area": "新潟県",
@@ -128,6 +163,38 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004031": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004031",
+    "lastChecked": "2026-12-09T14:47:03+00:00",
+    "name": "日本煉瓦製造株式会社旧煉瓦製造施設 備前渠鉄橋",
+    "nextCheck": "2026-12-11T14:47:03+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（原文から抽出・未編集）",
+        "dateEvidence": [],
+        "digest": "a5d368b68e0797a1e09cb35d309e6cfe355af65b940ab20cabb860329ab8fe28",
+        "historyEvidence": [
+          "都市整備のために大量に必要とされた煉瓦製造を目的として、明治２０年に渋沢栄一らによって設立された日本煉瓦製造会社の施設。",
+          "この工場で作られた煉瓦は東京駅を初めとする東京の主要な建築に用いられたことがわかっており、我国近代化の礎をなした施設として貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "都市整備のために大量に必要とされた煉瓦製造を目的として、明治２０年に渋沢栄一らによって設立された日本煉瓦製造会社の施設。",
+          "工場の敷地内には煉瓦焼成のための大規模な煉瓦構造物であるホフマン輪窯、旧事務所、旧変電室が残る。",
+          "又敷地に隣接して、工場と深谷駅を結んでいた専用鉄道（日本で最初の専用鉄道）の軌道敷に備前渠鉄橋と煉瓦構造物が残っている。",
+          "この工場で作られた煉瓦は東京駅を初めとする東京の主要な建築に用いられたことがわかっており、我国近代化の礎をなした施設として貴重である。"
+        ],
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004031",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004031"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-98-6137": {
     "area": "沖縄県",
@@ -245,5 +312,25 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-kochi-terada": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-kochi-terada",
+    "lastChecked": "2026-12-09T14:46:55+00:00",
+    "name": "寺田寅彦記念館",
+    "nextCheck": "2026-12-11T14:46:55+00:00",
+    "observations": [
+      {
+        "digest": "919b7bcc377a1c51c46ea64b24a0d26479a7b60ce4e304a2766bb028074a9547",
+        "kind": "official",
+        "requestedUrl": "https://www.city.kochi.kochi.jp/soshiki/90/kochicitybunkazaisisetukenngaku.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "文化財施設の見学について - 高知市ホームページ（民権・文化財課）",
+        "url": "https://www.city.kochi.kochi.jp/soshiki/90/kochicitybunkazaisisetukenngaku.html"
+      }
+    ],
+    "status": "source_found"
   }
 }

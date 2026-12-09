@@ -77,6 +77,22 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:dir-JMH-212199-0108": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:dir-JMH-212199-0108",
+    "lastChecked": "2026-12-09T14:48:43+00:00",
+    "name": "古戦場之碑",
+    "nextCheck": "2026-12-11T14:48:43+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv",
+        "status": "non_html_manual",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:dir-JMH-382019-0012": {
     "area": "愛媛県",
     "attempts": 1,
@@ -96,6 +112,29 @@
     "nextCheck": "2026-12-11T14:45:15+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:m84-tokyo-adachi": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:m84-tokyo-adachi",
+    "lastChecked": "2026-12-09T14:48:22+00:00",
+    "name": "足立区立郷土博物館",
+    "nextCheck": "2026-12-11T14:48:22+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.adachi.tokyo.jp/",
+        "status": "directory_only",
+        "url": "https://www.city.adachi.tokyo.jp/"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:municipal-JMH-212032-0066": {
     "area": "岐阜県",

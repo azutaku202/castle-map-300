@@ -95,6 +95,41 @@
     ],
     "status": "no_usable_description"
   },
+  "castle:dir-JMH-215058-0014": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-215058-0014",
+    "lastChecked": "2026-12-09T14:48:10+00:00",
+    "name": "和知城址",
+    "nextCheck": "2026-12-11T14:48:10+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://gifu-opendata.pref.gifu.lg.jp/dataset/e32ec2b7-7888-43b5-8658-01ebeddf13ea/resource/a1b92068-5b1a-46d1-9a7f-435b6e04b412/download/215058_cultural_property_municipality-specify_202204.csv",
+        "status": "non_html_manual",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/e32ec2b7-7888-43b5-8658-01ebeddf13ea/resource/a1b92068-5b1a-46d1-9a7f-435b6e04b412/download/215058_cultural_property_municipality-specify_202204.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "castle:dir-JMH-292010-0165": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-292010-0165",
+    "lastChecked": "2026-12-09T14:48:56+00:00",
+    "name": "多聞城跡",
+    "nextCheck": "2026-12-09T15:48:56+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.nara.lg.jp/site/bunkazai/263742.html"
+        ],
+        "requestedUrl": "https://www.city.nara.lg.jp/site/bunkazai/7927.html",
+        "status": "directory_only",
+        "url": "https://www.city.nara.lg.jp/site/bunkazai/7927.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-JMH-464929-0009": {
     "area": "鹿児島県",
     "attempts": 1,
@@ -111,6 +146,40 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:dir-JMH-072125-0005": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:dir-JMH-072125-0005",
+    "lastChecked": "2026-12-09T14:48:52+00:00",
+    "name": "城ノ内古戦場",
+    "nextCheck": "2026-12-11T14:48:52+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.motomiya.lg.jp/site/kanko/239.html",
+        "status": "access_restricted",
+        "url": "https://www.city.motomiya.lg.jp/site/kanko/239.html"
+      }
+    ],
+    "status": "access_restricted"
+  },
+  "facility:guide-131-6160": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:guide-131-6160",
+    "lastChecked": "2026-12-09T14:48:53+00:00",
+    "name": "村上市郷土資料館（おしゃぎり会館）",
+    "nextCheck": "2026-12-11T14:48:53+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.murakami.lg.jp/site/kanko/oshagiri.html",
+        "status": "directory_only",
+        "url": "https://www.city.murakami.lg.jp/site/kanko/oshagiri.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-241-6261": {
     "area": "スウェーデン",
@@ -191,6 +260,23 @@
     ],
     "status": "source_found"
   },
+  "facility:m81-kawanoe": {
+    "area": "愛媛県",
+    "attempts": 1,
+    "id": "facility:m81-kawanoe",
+    "lastChecked": "2026-12-09T14:47:46+00:00",
+    "name": "川之江城天守閣 展示室",
+    "nextCheck": "2026-12-11T14:47:46+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.shikokuchuo.ehime.jp/soshiki/30/3619.html",
+        "status": "directory_only",
+        "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/30/3619.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:m81-miyazaki": {
     "area": "宮崎県",
     "attempts": 1,
@@ -207,6 +293,87 @@
         "structuredEvents": [],
         "title": "宮崎県総合博物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%9C%8C%E7%B7%8F%E5%90%88%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m84-shirotto": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:m84-shirotto",
+    "lastChecked": "2026-12-09T14:49:08+00:00",
+    "name": "四万十市郷土博物館しろっと",
+    "nextCheck": "2026-12-11T14:49:08+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.shimanto.lg.jp/museum/",
+        "status": "directory_only",
+        "url": "https://www.city.shimanto.lg.jp/site/museum/"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:m87-kushiro-museum": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:m87-kushiro-museum",
+    "lastChecked": "2026-12-09T14:48:48+00:00",
+    "name": "釧路市立博物館",
+    "nextCheck": "2026-12-09T15:48:48+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.kushiro.lg.jp/museum/annnai/infomation/1002696.html"
+        ],
+        "requestedUrl": "https://www.city.kushiro.lg.jp/museum/annnai/infomation/1002693.html",
+        "status": "directory_only",
+        "url": "https://www.city.kushiro.lg.jp/museum/annnai/infomation/1002693.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.kushiro.lg.jp/museum/oshirase/1002246/1010811/1002247.html",
+          "https://www.city.kushiro.lg.jp/museum/oshirase/1002266/1019960.html"
+        ],
+        "requestedUrl": "https://www.city.kushiro.lg.jp/museum/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.kushiro.lg.jp/museum/index.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m87-soma-history": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:m87-soma-history",
+    "lastChecked": "2026-12-09T14:47:46+00:00",
+    "name": "相馬市歴史資料収蔵館・郷土蔵",
+    "nextCheck": "2026-12-11T14:47:46+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.soma.fukushima.jp/digital/syuuzoukan/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.soma.fukushima.jp/digital/syuuzoukan/index.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:municipal-JMH-112062-0044": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-112062-0044",
+    "lastChecked": "2026-12-09T14:46:48+00:00",
+    "name": "大日塚古墳",
+    "nextCheck": "2026-12-09T15:46:48+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/1/2325.html"
+        ],
+        "requestedUrl": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/2251.html",
+        "status": "directory_only",
+        "url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/2251.html"
       }
     ],
     "status": "source_found"
@@ -312,5 +479,33 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-izushiru": {
+    "area": "静岡県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-izushiru",
+    "lastChecked": "2026-12-09T14:48:41+00:00",
+    "name": "伊豆の国歴史館いずしる",
+    "nextCheck": "2026-12-11T14:48:41+00:00",
+    "observations": [
+      {
+        "digest": "1ded0e0c98769817911acf16c955c864c929f6a0a855ca5dcf1aea11c5b73f63",
+        "kind": "official",
+        "requestedUrl": "https://www.city.izunokuni.shizuoka.jp/bunka_bunkazai/manabi/bunkazai/izushiru.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "伊豆の国市／伊豆の国歴史館いずしる",
+        "url": "https://www.city.izunokuni.shizuoka.jp/bunka_bunkazai/manabi/bunkazai/izushiru.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.izunokuni.shizuoka.jp/bunka_bunkazai/manabi/bunkazai/izushiru.html"
+        ],
+        "requestedUrl": "https://www.city.izunokuni.shizuoka.jp/bunka_bunkazai/izusiru/tenjisyoukai.html",
+        "status": "directory_only",
+        "url": "https://www.city.izunokuni.shizuoka.jp/bunka_bunkazai/izusiru/tenjisyoukai.html"
+      }
+    ],
+    "status": "source_found"
   }
 }

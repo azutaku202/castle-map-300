@@ -169,6 +169,69 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:m-20261209-ichihara": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:m-20261209-ichihara",
+    "lastChecked": "2026-12-09T14:48:37+00:00",
+    "name": "市原歴史博物館",
+    "nextCheck": "2026-12-11T14:48:37+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.ichihara.lg.jp/bunka/rekishi/1005534/1005539.html",
+        "status": "directory_only",
+        "url": "https://www.city.ichihara.lg.jp/bunka/rekishi/1005534/1005539.html"
+      },
+      {
+        "digest": "f396aaeddfadafdfe553d942487fd906e60a049045eff2c3c5bfcbc07a4bddb3",
+        "kind": "official",
+        "requestedUrl": "https://www.city.ichihara.lg.jp/bunka/rekishi/1005534/1005536.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "博物館の概要｜市原市公式ウェブサイト",
+        "url": "https://www.city.ichihara.lg.jp/bunka/rekishi/1005534/1005536.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m81-nikko-futarasan": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:m81-nikko-futarasan",
+    "lastChecked": "2026-12-09T14:47:26+00:00",
+    "name": "日光二荒山神社宝物館",
+    "nextCheck": "2026-12-11T14:47:26+00:00",
+    "observations": [
+      {
+        "digest": "0254a68045e8418c0f3948d98978005b8c34c926d835d8bb2a9eb1da7e91e376",
+        "kind": "official",
+        "requestedUrl": "https://online.bunka.go.jp/museums/detail/98",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "全国の美術館・博物館情報　文化遺産オンライン",
+        "url": "https://online.bunka.go.jp/museums/detail/98"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:municipal-JMH-112071-0114": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-112071-0114",
+    "lastChecked": "2026-12-09T14:48:25+00:00",
+    "name": "孤塚古墳",
+    "nextCheck": "2026-12-09T15:48:25+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.chichibu.lg.jp/secure/6008/R5%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.chichibu.lg.jp/secure/6008/R5%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:nihonisan-1030": {
     "area": "神奈川県",
     "attempts": 1,

@@ -157,6 +157,40 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hk-20261209-ryoma": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-20261209-ryoma",
+    "lastChecked": "2026-12-09T14:46:49+00:00",
+    "name": "北海道坂本龍馬記念館",
+    "nextCheck": "2026-12-09T15:46:49+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:m-20261209-saitama-pref": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:m-20261209-saitama-pref",
+    "lastChecked": "2026-12-09T14:47:57+00:00",
+    "name": "埼玉県立歴史と民俗の博物館",
+    "nextCheck": "2026-12-11T14:47:57+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.pref.saitama.lg.jp/shisetsu/hakubutsukan/003.html",
+        "status": "directory_only",
+        "url": "https://www.pref.saitama.lg.jp/shisetsu/hakubutsukan/003.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:m81-kumamoto": {
     "area": "熊本県",
     "attempts": 1,

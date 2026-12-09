@@ -147,6 +147,58 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m83-eisei": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:m83-eisei",
+    "lastChecked": "2026-12-09T14:48:26+00:00",
+    "name": "永青文庫",
+    "nextCheck": "2026-12-11T14:48:26+00:00",
+    "observations": [
+      {
+        "digest": "af06e254dd1178b177c20e9c06e873c21d1e59207568fc5e24edcf71d358a49f",
+        "kind": "official",
+        "requestedUrl": "https://www.city.bunkyo.lg.jp/b014/p003842.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "永青文庫 | 文京区",
+        "url": "https://www.city.bunkyo.lg.jp/b014/p003842.html"
+      },
+      {
+        "digest": "aa22bbb16b09c26a78a8620c7357a6ca98d84073a2f2e005c13954c9e849ed5e",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E9%9D%92%E6%96%87%E5%BA%AB",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "永青文庫 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E9%9D%92%E6%96%87%E5%BA%AB"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m84-fukuoka-ito": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fukuoka-ito",
+    "lastChecked": "2026-12-09T14:48:38+00:00",
+    "name": "糸島市立伊都国歴史博物館",
+    "nextCheck": "2026-12-11T14:48:38+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.itoshima.lg.jp/",
+        "status": "directory_only",
+        "url": "https://www.city.itoshima.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:municipal-JMH-212032-0087": {
     "area": "岐阜県",
     "attempts": 1,

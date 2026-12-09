@@ -1,4 +1,24 @@
 {
+  "castle:31": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "castle:31",
+    "lastChecked": "2026-12-09T14:47:44+00:00",
+    "name": "新発田城",
+    "nextCheck": "2026-12-11T14:47:44+00:00",
+    "observations": [
+      {
+        "digest": "7c5c0435a6baf5b25c478bc540335ba287287f87a3ba11b72b51e2be52949c09",
+        "kind": "official",
+        "requestedUrl": "https://www.city.shibata.lg.jp/kanko/bunka/shiro/gaiyo/1005188.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "新発田城の変遷｜新潟県新発田市公式ホームページ",
+        "url": "https://www.city.shibata.lg.jp/kanko/bunka/shiro/gaiyo/1005188.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:Q11646283": {
     "area": "福井県",
     "attempts": 1,
@@ -115,6 +135,22 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004028": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004028",
+    "lastChecked": "2026-12-09T14:47:00+00:00",
+    "name": "旧碓氷峠鉄道施設 旧丸山変電所蓄電池室",
+    "nextCheck": "2026-12-11T14:47:00+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004028",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004028"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:guide-Q2970485-6374": {
     "area": "岐阜県",
     "attempts": 1,
@@ -211,5 +247,39 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-mima-local": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-mima-local",
+    "lastChecked": "2026-12-09T14:48:50+00:00",
+    "name": "美馬市歴史資料館",
+    "nextCheck": "2026-12-11T14:48:50+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.mima.lg.jp/kanko/map/list/11507.html",
+        "status": "directory_only",
+        "url": "https://www.city.mima.lg.jp/kanko/map/list/11507.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:reg-20261209-mito-kairakuen": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-mito-kairakuen",
+    "lastChecked": "2026-12-09T14:48:53+00:00",
+    "name": "偕楽園・好文亭",
+    "nextCheck": "2026-12-11T14:48:53+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.mito.lg.jp/page/6075.html",
+        "status": "directory_only",
+        "url": "https://www.city.mito.lg.jp/page/6075.html"
+      }
+    ],
+    "status": "no_usable_description"
   }
 }

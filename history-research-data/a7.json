@@ -73,6 +73,39 @@
     ],
     "status": "no_usable_description"
   },
+  "castle:dir-JMH-232327-0004": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-232327-0004",
+    "lastChecked": "2026-12-09T14:48:20+00:00",
+    "name": "大野城址",
+    "nextCheck": "2026-12-11T14:48:20+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.aisai.lg.jp/cmsfiles/contents/0000011/11811/bunkazaiitiran.pdf",
+        "status": "access_restricted",
+        "url": "https://www.city.aisai.lg.jp/cmsfiles/contents/0000011/11811/bunkazaiitiran.pdf"
+      }
+    ],
+    "status": "access_restricted"
+  },
+  "castle:dir-JMH-332127-0042": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-332127-0042",
+    "lastChecked": "2026-12-09T14:47:45+00:00",
+    "name": "砥石城跡",
+    "nextCheck": "2026-12-11T14:47:45+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.setouchi.lg.jp/uploaded/attachment/118436.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.setouchi.lg.jp/uploaded/attachment/118436.pdf"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-342092-0159": {
     "area": "広島県",
     "attempts": 1,
@@ -89,6 +122,60 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:site-seijuji": {
+    "area": "青森県",
+    "attempts": 1,
+    "id": "castle:site-seijuji",
+    "lastChecked": "2026-12-09T14:47:58+00:00",
+    "name": "聖寿寺館",
+    "nextCheck": "2026-12-11T14:47:58+00:00",
+    "observations": [
+      {
+        "digest": "abe4b1a111ac182ffa5403a220bb6e6e28526dc021f33248498b577241ebe091",
+        "kind": "official",
+        "requestedUrl": "https://www.town.aomori-nanbu.lg.jp/page/1376.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "史跡聖寿寺館跡 史跡の概要 - 青森県南部町ホームページ",
+        "url": "https://www.town.aomori-nanbu.lg.jp/page/1376.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:bunka-102-00004110": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004110",
+    "lastChecked": "2026-12-09T14:48:01+00:00",
+    "name": "末広橋梁（旧四日市港駅鉄道橋）",
+    "nextCheck": "2026-12-11T14:48:01+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（原文から抽出・未編集）",
+        "dateEvidence": [
+          "末広橋梁は、四日市旧港港湾施設（平成八年十二月十日重要文化財指定）とともに四日市港の発展過程を示す土木遺構として貴重であり、陸上輸送と運河舟運とが拮抗していた時代状況を物語る典型的な橋梁遺構としての歴史的価値を有する。"
+        ],
+        "digest": "9013a5dba3c75cd1c1aa0b89759142c9938875b09399e2fbdb5438c1e7c35e88",
+        "historyEvidence": [
+          "末広橋梁は、三重県四日市港に所在する跳開式の鉄道可動橋で、四日市港修築工事による第一号埋立地（末広町）と第二号埋立地（千歳町）間の千歳運河に架けられている。",
+          "末広橋梁は、四日市旧港港湾施設（平成八年十二月十日重要文化財指定）とともに四日市港の発展過程を示す土木遺構として貴重であり、陸上輸送と運河舟運とが拮抗していた時代状況を物語る典型的な橋梁遺構としての歴史的価値を有する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "末広橋梁は、三重県四日市港に所在する跳開式の鉄道可動橋で、四日市港修築工事による第一号埋立地（末広町）と第二号埋立地（千歳町）間の千歳運河に架けられている。",
+          "全長五八メートル、全体では五連の桁より成るが、鉄道起点寄りの第二連目から第四連目の三連が可動橋本体部にあたり、中央の一連（第三連目）が第二橋脚上に建てられた門型鉄柱側に跳ね上がる可動桁となる。",
+          "可動橋型式は、門型鉄柱の頂部に架け渡されたケーブルにより可動桁の一端を持ち上げるケーブル・タイプで、設計製作は、アメリカ留学の経験を有する山本卯太郎の主宰する山本工務所で、昭和六年十二月の製作になる（可動桁主桁側面中央及び門型鉄柱頭部の銘板による）。",
+          "門型鉄柱は高一五・六二メートルで、一○○ミリ角のアングル材で組み立てられている。"
+        ],
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004110",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004110"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-82-6125": {
     "area": "愛媛県",

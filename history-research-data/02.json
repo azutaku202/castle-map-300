@@ -90,6 +90,71 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:site-hasedo": {
+    "area": "山形県",
+    "attempts": 1,
+    "id": "castle:site-hasedo",
+    "lastChecked": "2026-12-09T14:47:52+00:00",
+    "name": "長谷堂城",
+    "nextCheck": "2026-12-11T14:47:52+00:00",
+    "observations": [
+      {
+        "digest": "1f6f4192124ee13a96226f7356b5ee85b84fc8ac4e06f7943abb5e032aac02eb",
+        "kind": "official",
+        "requestedUrl": "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "市長のやまがた自慢「長谷堂城跡」｜山形市公式ホームページ",
+        "url": "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:bunka-102-00004122": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004122",
+    "lastChecked": "2026-12-09T14:48:12+00:00",
+    "name": "舞鶴旧鎮守府水道施設 岸谷川下流取水堰堤",
+    "nextCheck": "2026-12-11T14:48:12+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004122",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004122"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004183": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004183",
+    "lastChecked": "2026-12-09T14:48:58+00:00",
+    "name": "勝鬨橋",
+    "nextCheck": "2026-12-11T14:48:58+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（原文から抽出・未編集）",
+        "dateEvidence": [
+          "勝鬨橋は、東京市を事業主体とする東京港修築工事の一環として、東京市嘱託員成瀬勝武の指導のもと、東京市技師瀧尾達也及び安宅勝の設計に基づき、同技師徳善義光を中心として建設が進められたもので、昭和七年二月に起工、同一五年六月に竣工した（起工年月は、安宅勝「可動橋勝鬨橋の設計に就て」（『土木学会年次学術講演会講演集』 第一巻 昭和一二年）に、竣工年月は、昭和一五年六月一五日付け『読売新聞』夕刊による。"
+        ],
+        "digest": "d69d7ddb928f4f2bcfc14b1bf82cb82a911111750c5c420c644c45db50bfc795",
+        "historyEvidence": [
+          "勝鬨橋は、東京市を事業主体とする東京港修築工事の一環として、東京市嘱託員成瀬勝武の指導のもと、東京市技師瀧尾達也及び安宅勝の設計に基づき、同技師徳善義光を中心として建設が進められたもので、昭和七年二月に起工、同一五年六月に竣工した（起工年月は、安宅勝「可動橋勝鬨橋の設計に就て」（『土木学会年次学術講演会講演集』 第一巻 昭和一二年）に、竣工年月は、昭和一五年六月一五日付け『読売新聞』夕刊による。",
+          "また、可動橋研究で重要な役割を果たした成瀬勝武の設計指導に基づき建設された、我が国最大の可動支間を有する大規模で、かつ、技術的完成度の高い構造物であり、近代可動橋建設の一つの技術的到達点を示すものとして重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004183",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004183"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-95-6135": {
     "area": "大分県",
     "attempts": 1,
@@ -99,6 +164,29 @@
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:hk-directory-20261209-078": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-078",
+    "lastChecked": "2026-12-09T14:46:55+00:00",
+    "name": "ところ遺跡の森",
+    "nextCheck": "2026-12-11T14:46:55+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.kitami.lg.jp/",
+        "status": "directory_only",
+        "url": "https://www.city.kitami.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:m84-fukuoka-koyanose": {
     "area": "福岡県",
@@ -116,6 +204,44 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:municipal-JMH-112062-0045": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-112062-0045",
+    "lastChecked": "2026-12-09T14:46:50+00:00",
+    "name": "梅貞童子の墓",
+    "nextCheck": "2026-12-09T15:46:50+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/1/2268.html"
+        ],
+        "requestedUrl": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/2251.html",
+        "status": "directory_only",
+        "url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/2251.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:municipal-JMH-113018-0002": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-113018-0002",
+    "lastChecked": "2026-12-09T14:48:05+00:00",
+    "name": "伊奈熊蔵忠勝の墓",
+    "nextCheck": "2026-12-09T15:48:05+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.town.saitama-ina.lg.jp/0000003742.html"
+        ],
+        "requestedUrl": "https://www.town.saitama-ina.lg.jp/0000003730.html",
+        "status": "directory_only",
+        "url": "https://www.town.saitama-ina.lg.jp/0000003730.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:nihonisan-330": {
     "area": "奈良県",

@@ -72,6 +72,22 @@
     ],
     "status": "no_usable_description"
   },
+  "castle:dir-JMH-215031-0017": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-215031-0017",
+    "lastChecked": "2026-12-09T14:47:59+00:00",
+    "name": "下麻生城址",
+    "nextCheck": "2026-12-11T14:47:59+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://gifu-opendata.pref.gifu.lg.jp/dataset/54717cd5-4b19-4946-b016-d0430c31bb0f/resource/ec6a3718-4613-44c8-ac08-90ccc278a969/download/215031_cultural_property_municipality-specify_202204.csv",
+        "status": "non_html_manual",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/54717cd5-4b19-4946-b016-d0430c31bb0f/resource/ec6a3718-4613-44c8-ac08-90ccc278a969/download/215031_cultural_property_municipality-specify_202204.csv"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-222160-0008": {
     "area": "静岡県",
     "attempts": 1,
@@ -89,6 +105,23 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-322041-0070": {
+    "area": "島根県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-322041-0070",
+    "lastChecked": "2026-12-09T14:46:57+00:00",
+    "name": "上ノ山城跡",
+    "nextCheck": "2026-12-11T14:46:57+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.masuda.lg.jp/kanko_bunka_sports/rekishi_bunkazai/bunkazai/2/5212.html",
+        "status": "directory_only",
+        "url": "https://www.city.masuda.lg.jp/kanko_bunka_sports/rekishi_bunkazai/bunkazai/2/5212.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-382035-0044": {
     "area": "愛媛県",
     "attempts": 1,
@@ -105,6 +138,23 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-435147-0003": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-435147-0003",
+    "lastChecked": "2026-12-09T14:48:02+00:00",
+    "name": "上村城址",
+    "nextCheck": "2026-12-09T15:48:02+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.town.asagiri.lg.jp/dl?q=15663_filelib_ac3005f5a5fadd50b210c981efdf35d4.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.asagiri.lg.jp/dl?q=15663_filelib_ac3005f5a5fadd50b210c981efdf35d4.pdf"
+      }
+    ],
+    "status": "retry"
   },
   "facility:guide-298-6325": {
     "area": "ロシア",
@@ -132,6 +182,23 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:municipal-JMH-212024-0152": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-212024-0152",
+    "lastChecked": "2026-12-09T14:47:01+00:00",
+    "name": "遊塚古墳跡",
+    "nextCheck": "2026-12-09T15:47:01+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000012/12659/shiteibunnkazai20250226.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000012/12659/shiteibunnkazai20250226.pdf"
+      }
+    ],
+    "status": "retry"
   },
   "facility:nihonisan-1567": {
     "area": "佐賀県",
@@ -234,5 +301,54 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-hahajima-settlers": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:reg-20261209-hahajima-settlers",
+    "lastChecked": "2026-12-09T14:47:16+00:00",
+    "name": "モットレイ夫婦・良志羅留普墓",
+    "nextCheck": "2026-12-11T14:47:16+00:00",
+    "observations": [
+      {
+        "digest": "b48bd63c6e8461626d19789205fed6c6d20d9b2902125767e842dbbbc76ed679",
+        "kind": "official",
+        "requestedUrl": "https://www.vill.ogasawara.tokyo.jp/sightseeing_haha/info_hahajima/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "母島観光案内 ｜ 小笠原村公式サイト",
+        "url": "https://www.vill.ogasawara.tokyo.jp/sightseeing_haha/info_hahajima/"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:reg-20261209-iizuka-ito": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-iizuka-ito",
+    "lastChecked": "2026-12-09T14:48:37+00:00",
+    "name": "旧伊藤伝右衛門邸",
+    "nextCheck": "2026-12-11T14:48:37+00:00",
+    "observations": [
+      {
+        "digest": "51efe5666c175d958a697f673c8bfa49179452c3cb3b2c8bb84db98b3ad36a17",
+        "kind": "official",
+        "requestedUrl": "https://www.city.iizuka.lg.jp/site/itoutei/12374.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧伊藤伝右衛門邸の概要 - 旧伊藤伝右衛門邸 - 飯塚市（文化課）",
+        "url": "https://www.city.iizuka.lg.jp/site/itoutei/12374.html"
+      },
+      {
+        "digest": "7ee688730777a67a1ec14e84dc337d52dc8ae393a28908cb35b45c5e0886e07c",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E6%97%A7%E4%BC%8A%E8%97%A4%E4%BC%9D%E5%8F%B3%E8%A1%9B%E9%96%80%E9%82%B8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧伊藤伝右衛門邸 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E4%BC%8A%E8%97%A4%E4%BC%9D%E5%8F%B3%E8%A1%9B%E9%96%80%E9%82%B8"
+      }
+    ],
+    "status": "source_found"
   }
 }

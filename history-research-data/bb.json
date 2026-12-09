@@ -72,6 +72,38 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004128": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004128",
+    "lastChecked": "2026-12-09T14:48:18+00:00",
+    "name": "本庄水源地堰堤水道施設 丸井戸",
+    "nextCheck": "2026-12-11T14:48:18+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004128",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004128"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004131": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004131",
+    "lastChecked": "2026-12-09T14:48:22+00:00",
+    "name": "三井石炭鉱業株式会社三池炭鉱旧万田坑施設 第二竪坑櫓",
+    "nextCheck": "2026-12-11T14:48:22+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004131",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004131"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:guide-258-6279": {
     "area": "ドイツ",
     "attempts": 1,
@@ -160,6 +192,22 @@
     ],
     "status": "source_found"
   },
+  "facility:municipal-JMH-111007-0346": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-111007-0346",
+    "lastChecked": "2026-12-09T14:46:47+00:00",
+    "name": "旧野口家住宅",
+    "nextCheck": "2026-12-11T14:46:47+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://www.city.saitama.lg.jp/004/005/006/003/p001267_d/fil/bunkazaiitiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.saitama.lg.jp/004/005/006/003/p001267_d/fil/bunkazaiitiran.pdf"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:nihonisan-189": {
     "area": "岐阜県",
     "attempts": 1,
@@ -216,5 +264,31 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-himeji-maibun": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-himeji-maibun",
+    "lastChecked": "2026-12-09T14:46:51+00:00",
+    "name": "姫路市埋蔵文化財センター",
+    "nextCheck": "2026-12-11T14:46:51+00:00",
+    "observations": [
+      {
+        "digest": "2c6085ac111e407dec2a44e1e5881b63557cd79bde44237658322173bf89529b",
+        "kind": "official",
+        "requestedUrl": "https://www.city.himeji.lg.jp/maibun-center/0000007751.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "開館時間・アクセス | 姫路市埋蔵文化財センター",
+        "url": "https://www.city.himeji.lg.jp/maibun-center/0000007751.html"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.himeji.lg.jp/maibun-center/0000008424.html",
+        "status": "directory_only",
+        "url": "https://www.city.himeji.lg.jp/maibun-center/0000008424.html"
+      }
+    ],
+    "status": "source_found"
   }
 }

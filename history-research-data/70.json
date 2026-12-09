@@ -33,6 +33,25 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-122173-0014": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-122173-0014",
+    "lastChecked": "2026-12-09T14:48:43+00:00",
+    "name": "松ヶ崎城跡",
+    "nextCheck": "2026-12-09T15:48:43+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.kashiwa.lg.jp/bunka/about_kashiwa/culture/rekishi/shiteibunkazai/mu/2891.html"
+        ],
+        "requestedUrl": "https://www.city.kashiwa.lg.jp/bunka/about_kashiwa/culture/rekishi/shiteibunkazai/about/ichiran.html",
+        "status": "directory_only",
+        "url": "https://www.city.kashiwa.lg.jp/bunka/about_kashiwa/culture/rekishi/shiteibunkazai/about/ichiran.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-JMH-182010-0021": {
     "area": "福井県",
     "attempts": 1,
@@ -89,6 +108,23 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "castle:dir-JMH-372021-0086": {
+    "area": "香川県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-372021-0086",
+    "lastChecked": "2026-12-09T14:46:58+00:00",
+    "name": "栗隈城跡（湯舟城跡）",
+    "nextCheck": "2026-12-09T15:46:58+00:00",
+    "observations": [
+      {
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.marugame.lg.jp/uploaded/attachment/8434.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.marugame.lg.jp/uploaded/attachment/8434.pdf"
+      }
+    ],
+    "status": "retry"
   },
   "castle:dir-JMH-473618-0027": {
     "area": "沖縄県",
@@ -222,6 +258,22 @@
     ],
     "status": "retry"
   },
+  "facility:bunka-102-00004136": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004136",
+    "lastChecked": "2026-12-09T14:48:27+00:00",
+    "name": "三角旧港（三角西港）施設 東排水路",
+    "nextCheck": "2026-12-11T14:48:27+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004136",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004136"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:guide-238-6258": {
     "area": "サンマリノ",
     "attempts": 1,
@@ -255,6 +307,29 @@
     ],
     "status": "retry"
   },
+  "facility:hk-directory-20261209-106": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-106",
+    "lastChecked": "2026-12-09T14:46:57+00:00",
+    "name": "史跡北斗遺跡展示館",
+    "nextCheck": "2026-12-11T14:46:57+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.kushiro.lg.jp/",
+        "status": "directory_only",
+        "url": "https://www.city.kushiro.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:m81-nagasaki": {
     "area": "長崎県",
     "attempts": 1,
@@ -274,6 +349,29 @@
       }
     ],
     "status": "source_found"
+  },
+  "facility:m84-ehime-hirose": {
+    "area": "愛媛県",
+    "attempts": 1,
+    "id": "facility:m84-ehime-hirose",
+    "lastChecked": "2026-12-09T14:48:58+00:00",
+    "name": "新居浜市広瀬歴史記念館",
+    "nextCheck": "2026-12-11T14:48:58+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.niihama.lg.jp/",
+        "status": "directory_only",
+        "url": "https://www.city.niihama.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:m84-fukuoka-tenman": {
     "area": "福岡県",
@@ -308,5 +406,34 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-mishima-local": {
+    "area": "静岡県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-mishima-local",
+    "lastChecked": "2026-12-09T14:47:40+00:00",
+    "name": "三島市郷土資料館",
+    "nextCheck": "2026-12-09T15:47:40+00:00",
+    "observations": [
+      {
+        "digest": "5d0f264393bb93f6a19994bdc0a03bc6c7a570c0254cc47f11d385e6e072b473",
+        "kind": "official",
+        "requestedUrl": "https://www.city.mishima.shizuoka.jp/site/kyoudoshiryoukan/18161.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "開館日・休館日等 - 三島市郷土資料館 - 三島市公式ホームページ（郷土資料館）",
+        "url": "https://www.city.mishima.shizuoka.jp/site/kyoudoshiryoukan/18161.html"
+      },
+      {
+        "digest": "dff34f17479034bbaa79cb5158174b23cc4be266607f20b30215fa83c6f9538f",
+        "kind": "official",
+        "requestedUrl": "https://www.city.mishima.shizuoka.jp/site/kyoudoshiryoukan/4755.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "三島宿へようこそ - 三島市郷土資料館 - 三島市公式ホームページ（郷土資料館）",
+        "url": "https://www.city.mishima.shizuoka.jp/site/kyoudoshiryoukan/4755.html"
+      }
+    ],
+    "status": "source_found"
   }
 }

@@ -162,6 +162,26 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:site-shiwa": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "castle:site-shiwa",
+    "lastChecked": "2026-12-09T14:48:09+00:00",
+    "name": "志波城",
+    "nextCheck": "2026-12-11T14:48:09+00:00",
+    "observations": [
+      {
+        "digest": "c325f50c86cd1f40f39af95036d50e4caec0a8ed5a176da899317b076f87ef2b",
+        "kind": "official",
+        "requestedUrl": "https://heritagemap.nabunken.go.jp/statistic/59040-%E5%BF%97%E6%B3%A2%E5%9F%8E%E8%B7%A1.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "59040-志波城跡",
+        "url": "https://heritagemap.nabunken.go.jp/statistic/59040-%E5%BF%97%E6%B3%A2%E5%9F%8E%E8%B7%A1.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:site-yashima": {
     "area": "香川県",
     "attempts": 1,
@@ -171,6 +191,52 @@
     "nextCheck": "2026-12-11T14:42:22+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:bunka-102-00004081": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004081",
+    "lastChecked": "2026-12-09T14:47:43+00:00",
+    "name": "広島平和記念資料館",
+    "nextCheck": "2026-12-11T14:47:43+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（原文から抽出・未編集）",
+        "dateEvidence": [],
+        "digest": "f86bd487e0a7292a1f01a4a01914ca78ac6dd3900984e034dbb7473de33cf045",
+        "historyEvidence": [
+          "鉄筋コンクリート造で、特異な断面形状を持つ柱10本を弓形に二列配置した構造とし、2階の南北面には繊細な縦ルーバーを建て込み、日本的性格を付与している。",
+          "広島平和記念資料館は、広島平和記念都市建設法に基づき最初に着手された平和記念施設で、ピロティの造形やルーバーの意匠などに建築的特徴がよく示されている。",
+          "国際的に高い評価を受けた最初の戦後建築であり、丹下健三の出発点となる建築として重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "鉄筋コンクリート造で、特異な断面形状を持つ柱10本を弓形に二列配置した構造とし、2階の南北面には繊細な縦ルーバーを建て込み、日本的性格を付与している。"
+        ],
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004081",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004081"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004142": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004142",
+    "lastChecked": "2026-12-09T14:48:34+00:00",
+    "name": "三角旧港（三角西港）施設 中之橋",
+    "nextCheck": "2026-12-11T14:48:34+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004142",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004142"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-199-6222": {
     "area": "沖縄県",
@@ -191,6 +257,23 @@
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:m-20261209-hibiya": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:m-20261209-hibiya",
+    "lastChecked": "2026-12-09T14:48:12+00:00",
+    "name": "日比谷図書文化館 常設展示室",
+    "nextCheck": "2026-12-11T14:48:12+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://museum.net.city.chiyoda.lg.jp/list/shisetsu/37.php",
+        "status": "access_restricted",
+        "url": "https://museum.net.city.chiyoda.lg.jp/list/shisetsu/37.php"
+      }
+    ],
+    "status": "access_restricted"
   },
   "facility:nihonisan-1007": {
     "area": "神奈川県",
