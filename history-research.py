@@ -79,7 +79,7 @@ def extract_section(soup,labels,stop):
         if lines[i].rstrip(":：").strip() not in labels: continue
         parts=[]
         for line in lines[i+1:i+100]:
-            if line.rstrip(":：").strip() in stop or re.match(r"Copyright|©|〖文責〗|【文責】",line,re.I): break
+            if line.rstrip(":：").strip() in stop or any(line.startswith(t+" ") or line.startswith(t+"：") for t in stop) or re.match(r"Copyright|©|〖文責〗|【文責】",line,re.I): break
             if re.fullmatch(r"Loading|Zoom Mode|Zeom Level|[▶▷]",line): continue
             if len(line)>8: parts.append(line)
             if sum(map(len,parts))>10000: break
@@ -93,8 +93,26 @@ def analyze(body):
     views=[s for s in sentences if FEATURE.search(s) and not DESIGNATION.search(s)]
     school=[{"topic":t,"evidence":next(s for s in facts if re.search(p,s))} for p,t in CHAPTERS if any(re.search(p,s) for s in facts)]
     # Preserve complete sentences and qualifiers. Never assemble invented dates/people.
-    selected=list(dict.fromkeys([*dates[:2],*facts[:3]]))
-    return {"historyEvidence":selected[:4],"dateEvidence":dates[:4],"observationEvidence":views[:3],"schoolConnections":school[:3]}
+    chosen=set(dates[:3]+facts[:4]+views[:1]); selected=list(dict.fromkeys(s for s in sentences if s in chosen))
+    return {"historyEvidence":selected[:7],"dateEvidence":dates[:6],"observationEvidence":views[:4],"schoolConnections":school[:3]}
+# When reuse permission for narrative text is not established, only extract
+# tightly scoped factual events. A source mention is not a license to copy prose.
+EVENTS={"築城":"城の築造","建立":"建物の建立","創建":"創建","建設":"建設","建築":"建築","開設":"開設","創立":"創立","開館":"開館","再建":"再建","廃城":"廃城","焼失":"焼失","発掘":"発掘調査","移築":"移築","復元":"復元"}
+ERA_NUM=r"(?:[0-9]{1,4}|元|[一二三四五六七八九十百]+)"
+YEAR=r"(?:(?:明治|大正|昭和|平成|令和|慶長|天正|永禄|寛永|元和|嘉永|安政|文久|慶応|享保|天保)"+ERA_NUM+r"(?:\s*\(\d{3,4}\))?年|[12]\d{3}年)"
+def fact_events(name,body):
+    name=unicodedata.normalize("NFKC",name)
+    out=[]
+    for sentence in re.split(r"[。！？\n]",unicodedata.normalize("NFKC",body)):
+        if len(sentence)>240 or DESIGNATION.search(sentence): continue
+        if re.search(r"かつての|別の|模型|模擬|推定|可能性|不明|説がある|伝え|伝承|とされ|と考え|頃|ごろ|約",sentence): continue
+        # A date and predicate must be in a short, subject-explicit clause.
+        # Do not assign the date of a battle, museum or surrounding building to a castle.
+        p=re.escape(name)+r"(?:は|が)[^、。]{0,8}("+YEAR+r")(?:に|、)?(?:[^、。]{0,12}?)("+"|".join(EVENTS)+r")(?:され|し|を行|を開始|した|された)"
+        for m in re.finditer(p,sentence):
+            fact={"date":m.group(1),"event":EVENTS[m.group(2)]}
+            if fact not in out: out.append(fact)
+    return out[:6]
 def extract(row,url,raw,headers,final):
     k=kind(url)
     if not k or kind(final)!=k: return {"status":"redirect_identity_mismatch","url":url}
@@ -103,18 +121,18 @@ def extract(row,url,raw,headers,final):
     name=row["name"]; area=row.get("area","")
     page=soup.get_text("\n",strip=True)
     if k=="national":
-        if national_id(url)!=national_id(final) or not title_match(page[:4500],name): return {"status":"identity_mismatch","url":url}
+        if national_id(url)!=national_id(final) or not title_match(page[:4500],name) or (area and not title_match(page[:4500],area)): return {"status":"identity_mismatch","url":url}
         body=extract_section(soup,{"詳細解説","解説文"},{"関連情報","写真一覧","地図表示","サイトマップ","御意見・お問い合わせ","詳細解説"})
     elif k=="japan_heritage":
         # Both individual property URL and name must match; never use the regional story.
-        if urllib.parse.urlsplit(url).path.rstrip("/")!=urllib.parse.urlsplit(final).path.rstrip("/") or not title_match(title,name): return {"status":"identity_mismatch","url":url}
+        if urllib.parse.urlsplit(url).path.rstrip("/")!=urllib.parse.urlsplit(final).path.rstrip("/") or not title_match(title,name) or (area and not title_match(page,area)): return {"status":"identity_mismatch","url":url}
         body=extract_section(soup,{"概要"},{"ストーリーの位置づけ","ストーリーを読む","同じストーリーの構成文化財をみる","関連情報"})
     else:
         # Other sites may be copyrighted or generic lists. Discover links and
         # record their existence, not copies of their article bodies.
         heading=" ".join(x.get_text(" ",strip=True) for x in soup.select("h1,h2,h3")[:15])
         if title_match(title+" "+heading,name) and (not area or norm(area) in norm(page)):
-            return {"status":"reference_found","url":final,"kind":k,"title":title[:240],"digest":hashlib.sha256(raw).hexdigest()}
+            return {"status":"reference_found","url":final,"kind":k,"title":title[:240],"digest":hashlib.sha256(raw).hexdigest(),"structuredEvents":fact_events(name,page)}
         links=[]
         for a in soup.find_all("a",href=True):
             if not title_match(a.get_text(" ",strip=True),name): continue
@@ -129,7 +147,7 @@ def extract(row,url,raw,headers,final):
         return {"status":"licensed_candidate","url":final,"kind":k,"credit":"文化庁 国指定文化財等データベース（原文から抽出・未編集）","policy":GOV_POLICY,"digest":hashlib.sha256(body.encode()).hexdigest(),**evidence}
     # Portal has municipal authors and possible third-party text. Retain source
     # location and factual keywords only until specific reuse rights are reviewed.
-    return {"status":"reference_found","url":final,"kind":k,"title":title[:240],"policy":JH_POLICY,"digest":hashlib.sha256(body.encode()).hexdigest(),"dateTokens":list(dict.fromkeys(WHEN.findall(body)))[:12],"topics":[x["topic"] for x in evidence["schoolConnections"]]}
+    return {"status":"reference_found","url":final,"kind":k,"title":title[:240],"policy":JH_POLICY,"digest":hashlib.sha256(body.encode()).hexdigest(),"structuredEvents":fact_events(name,body),"dateTokens":list(dict.fromkeys(WHEN.findall(body)))[:12],"topics":[x["topic"] for x in evidence["schoolConnections"]]}
 def fetch(row,url):
     try:
         status,raw,headers,final=net.retrieve(url,{"User-Agent":net.UA,"Accept":"text/html,application/xhtml+xml"})
@@ -191,7 +209,7 @@ def process(row,old,municipal=None):
     for u in remaining[:2]:
         o=fetch(row,u); o["requestedUrl"]=u
         observations=[x for x in observations if x.get("requestedUrl",x["url"])!=u]+[o]
-    if not remaining and not any(x["status"]=="licensed_candidate" for x in observations) and not any(x.get("kind")=="discovery" and x["status"]!="discovery_unavailable" for x in observations):
+    if len(remaining)<=2 and not any(x["status"]=="licensed_candidate" for x in observations) and not any(x.get("kind")=="discovery" and x["status"]!="discovery_unavailable" for x in observations):
         observations=[x for x in observations if x.get("kind")!="discovery"]+[discover(row)]
     best=next((x for x in observations if x["status"]=="licensed_candidate"),None)
     refs=[x for x in observations if x["status"]=="reference_found"]
@@ -219,6 +237,9 @@ def selftest():
     assert direct_urls({"id":"castle:dir-bunka-401-00003540","sourceUrls":[]})==["https://kunishitei.bunka.go.jp/heritage/detail/401/00003540"]
     assert not safe_url("https://user:pass@example.org/")
     assert not title_match("同名の別施設","試験城跡")
+    assert fact_events("試験城","試験城は1600年に築城された。")==[{"date":"1600年","event":"城の築造"}]
+    assert not fact_events("試験城","試験城は1600年に築城されたと伝えられる。")
+    assert not fact_events("試験城","別の城は1600年に築城された。試験城はその隣にある。")
     print("Fixture tests passed")
 def main():
     p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--municipal-data",type=pathlib.Path);p.add_argument("--limit",type=int,default=120);p.add_argument("--selftest",action="store_true");a=p.parse_args()
@@ -238,12 +259,23 @@ def main():
     pending.sort(key=lambda r:(previous.get(r["id"],{}).get("attempts",0),not any(kind(u) in ("national","japan_heritage") for u in direct_urls(r)),r["id"]))
     batch=pending[:max(1,min(a.limit,240))]
     changed=set()
+    deadline=time.monotonic()+25*60
+    # Bound outstanding work so partial results can be committed before job timeout.
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-        futures={pool.submit(process,r,previous.get(r["id"],{}),municipal.get(r["id"])):r for r in batch}
-        for f in concurrent.futures.as_completed(futures):
-            row=futures[f]; result=f.result(); s=shard(row["id"])
-            shards.setdefault(s,{})[row["id"]]=result
-            save(base/(s+".json"),shards[s]);changed.add(s)
+        iterator=iter(batch); futures={}
+        def refill():
+            while len(futures)<5 and time.monotonic()<deadline:
+                row=next(iterator,None)
+                if row is None: break
+                futures[pool.submit(process,row,previous.get(row["id"],{}),municipal.get(row["id"]))]=row
+        refill()
+        while futures:
+            done,_=concurrent.futures.wait(futures,return_when=concurrent.futures.FIRST_COMPLETED)
+            for f in done:
+                row=futures.pop(f); result=f.result(); key=shard(row["id"])
+                shards.setdefault(key,{})[row["id"]]=result
+                save(base/(key+".json"),shards[key]);changed.add(key)
+            refill()
     row_ids={r["id"] for r in rows}
     records={k:v for d in shards.values() for k,v in d.items() if k in row_ids}
     counts=Counter(x["status"] for x in records.values())
