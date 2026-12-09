@@ -192,6 +192,22 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00003921": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00003921",
+    "lastChecked": "2026-12-09T14:43:03+00:00",
+    "name": "旧澤原家住宅（広島県呉市長ノ木町） 表門",
+    "nextCheck": "2026-12-11T14:43:03+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003921",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003921"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:guide-Q657667-6355": {
     "area": "三重県",
     "attempts": 1,
@@ -232,6 +248,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3761/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3761/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-35": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-35",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "前田利長墓所",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/262/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/262/"
       }
     ],
     "status": "retry"

@@ -144,6 +144,22 @@
     ],
     "status": "source_found"
   },
+  "facility:bunka-102-00003927": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00003927",
+    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "name": "旧澤原家住宅（広島県呉市長ノ木町） 新蔵",
+    "nextCheck": "2026-12-11T14:43:09+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003927",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003927"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:guide-180-6203": {
     "area": "高知県",
     "attempts": 1,
@@ -221,6 +237,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3668/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3668/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3063": {
+    "area": "宮崎県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3063",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "女狭穂塚古墳",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4056/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4056/"
       }
     ],
     "status": "retry"

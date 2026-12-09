@@ -33,6 +33,25 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-332097-0005": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-332097-0005",
+    "lastChecked": "2026-12-09T14:43:08+00:00",
+    "name": "三村氏居館跡",
+    "nextCheck": "2026-12-09T15:43:08+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.takahashi.lg.jp/bunkazai/map/0147.html"
+        ],
+        "requestedUrl": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/bunkazai-itiran.html",
+        "status": "directory_only",
+        "url": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/bunkazai-itiran.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:site-koori-nishiyama": {
     "area": "福島県",
     "attempts": 1,
@@ -42,6 +61,22 @@
     "nextCheck": "2026-12-11T14:42:22+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:bunka-102-00003923": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00003923",
+    "lastChecked": "2026-12-09T14:43:05+00:00",
+    "name": "旧澤原家住宅（広島県呉市長ノ木町） 三角蔵",
+    "nextCheck": "2026-12-11T14:43:05+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003923",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003923"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-247-6268": {
     "area": "スペイン",
@@ -112,6 +147,74 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2004/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2004/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3091": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:nihonisan-3091",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "旧北炭夕張炭鉱模擬坑道（夕張市石炭博物館）",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4084/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4084/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-348": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:nihonisan-348",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "南菀寺（三朝温泉）",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1050/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1050/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3771": {
+    "area": "沖縄県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3771",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "首里城　銭蔵跡",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4748/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4748/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4333": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:nihonisan-4333",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "奥家住宅",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5294/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5294/"
       }
     ],
     "status": "retry"

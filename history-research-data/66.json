@@ -131,6 +131,23 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:municipal-JMH-212032-0087": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-212032-0087",
+    "lastChecked": "2026-12-09T14:43:04+00:00",
+    "name": "善右衛門之墓",
+    "nextCheck": "2026-12-11T14:43:04+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html",
+        "status": "directory_only",
+        "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:nihonisan-102": {
     "area": "福井県",
     "attempts": 1,
@@ -161,6 +178,57 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3811/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3811/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3655": {
+    "area": "鹿児島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3655",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "鹿児島城本丸跡",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4632/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4632/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4229": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:nihonisan-4229",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "旧岡田家住宅附棟札釜屋及び洗い場 搾り場",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5190/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5190/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4509": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:nihonisan-4509",
+    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "name": "福聚寺",
+    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5470/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5470/"
       }
     ],
     "status": "retry"

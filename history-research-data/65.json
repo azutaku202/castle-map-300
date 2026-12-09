@@ -106,6 +106,23 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:municipal-JMH-212032-0098": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-212032-0098",
+    "lastChecked": "2026-12-09T14:43:04+00:00",
+    "name": "大原御番所跡",
+    "nextCheck": "2026-12-11T14:43:04+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html",
+        "status": "directory_only",
+        "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:nihonisan-1040": {
     "area": "新潟県",
     "attempts": 1,
@@ -170,6 +187,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/491/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/491/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3466": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3466",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "岡田弥兵衛墓碑",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4447/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4447/"
       }
     ],
     "status": "retry"

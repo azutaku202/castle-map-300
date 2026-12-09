@@ -131,6 +131,42 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hist-20261209-mie-harada": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:hist-20261209-mie-harada",
+    "lastChecked": "2026-12-09T14:43:01+00:00",
+    "name": "原田二郎旧宅",
+    "nextCheck": "2026-12-11T14:43:01+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:m84-kumamoto-kofun": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:m84-kumamoto-kofun",
+    "lastChecked": "2026-12-09T14:43:08+00:00",
+    "name": "熊本県立装飾古墳館",
+    "nextCheck": "2026-12-11T14:43:08+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "digest": "f382b492c032087523012964d7ea07953436e681cc6851b87f64f3cdeb23644a",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E7%9C%8C%E7%AB%8B%E8%A3%85%E9%A3%BE%E5%8F%A4%E5%A2%B3%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "熊本県立装飾古墳館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E7%9C%8C%E7%AB%8B%E8%A3%85%E9%A3%BE%E5%8F%A4%E5%A2%B3%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:nihonisan-2080": {
     "area": "埼玉県",
     "attempts": 1,
@@ -178,6 +214,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3306/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3306/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2974": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2974",
+    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "name": "太田家住宅朝宗亭",
+    "nextCheck": "2026-12-09T15:43:09+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3967/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3967/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3818": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3818",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "天台寺（本堂・仁王門）",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4787/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4787/"
       }
     ],
     "status": "retry"

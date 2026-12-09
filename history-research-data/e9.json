@@ -61,6 +61,29 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:hk-directory-20261209-030": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-030",
+    "lastChecked": "2026-12-09T14:43:04+00:00",
+    "name": "勇武津資料館",
+    "nextCheck": "2026-12-09T15:43:04+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:nihonisan-2154": {
     "area": "京都府",
     "attempts": 1,
@@ -74,6 +97,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3085/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3085/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2967": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2967",
+    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "name": "白山神社の首塚",
+    "nextCheck": "2026-12-09T15:43:09+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3960/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3960/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3296": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3296",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "爪切不動尊",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4284/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4284/"
       }
     ],
     "status": "retry"

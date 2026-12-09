@@ -111,5 +111,22 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:nihonisan-4383": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:nihonisan-4383",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "多聞寺跡",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5344/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5344/"
+      }
+    ],
+    "status": "retry"
   }
 }

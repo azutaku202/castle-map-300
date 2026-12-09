@@ -70,6 +70,26 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hist-20261209-tokyo-kyu-furukawa": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:hist-20261209-tokyo-kyu-furukawa",
+    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "name": "旧古河庭園",
+    "nextCheck": "2026-12-11T14:43:09+00:00",
+    "observations": [
+      {
+        "digest": "8b15f1f48639e5a106118de3282fbdb7616384f41f8f49ea3ee3cc891aac5d74",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧古河庭園 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:nihonisan-1136": {
     "area": "石川県",
     "attempts": 1,
@@ -134,6 +154,57 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3412/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3412/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3067": {
+    "area": "宮崎県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3067",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "古墳への小径（記紀の道）",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4060/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4060/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3726": {
+    "area": "鹿児島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3726",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "知覧武家屋敷の茶生垣",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4703/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4703/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-514": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:nihonisan-514",
+    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "name": "般若寺跡",
+    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1386/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1386/"
       }
     ],
     "status": "retry"

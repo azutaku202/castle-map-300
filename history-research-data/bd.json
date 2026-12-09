@@ -155,5 +155,65 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:hk-directory-20261209-063": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-063",
+    "lastChecked": "2026-12-09T14:43:05+00:00",
+    "name": "和寒町郷土資料館",
+    "nextCheck": "2026-12-11T14:43:05+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "digest": "875bc86f177cdc38d6562ddc106c1906a32fa8db9706d462fa65ba63f5408d34",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%92%8C%E5%AF%92%E7%94%BA%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "和寒町郷土資料館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E5%AF%92%E7%94%BA%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:nihonisan-3916": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3916",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "益子参考館登り窯",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4884/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4884/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-47": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-47",
+    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "name": "土蔵造りのまち資料館（旧室崎家住宅）",
+    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/286/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/286/"
+      }
+    ],
+    "status": "retry"
   }
 }

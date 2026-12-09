@@ -54,6 +54,25 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:municipal-JMH-432067-0024": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-432067-0024",
+    "lastChecked": "2026-12-09T14:43:08+00:00",
+    "name": "安世寺墓塔群",
+    "nextCheck": "2026-12-09T15:43:08+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.tamana.lg.jp/q/aview/344/512.html"
+        ],
+        "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/564/22145.html",
+        "status": "directory_only",
+        "url": "https://www.city.tamana.lg.jp/q/aview/564/22145.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:nihonisan-1539": {
     "area": "愛媛県",
     "attempts": 1,
@@ -118,6 +137,74 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3815/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3815/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2834": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2834",
+    "lastChecked": "2026-12-09T14:43:03+00:00",
+    "name": "津金御所前遺跡出土品",
+    "nextCheck": "2026-12-09T15:43:03+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3827/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3827/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3023": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3023",
+    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "name": "福真磨崖仏",
+    "nextCheck": "2026-12-09T15:43:09+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4016/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4016/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4015": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:nihonisan-4015",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "旧長浜駅舎",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4982/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4982/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4351": {
+    "area": "和歌山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-4351",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "加太淡嶋神社",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5312/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5312/"
       }
     ],
     "status": "retry"

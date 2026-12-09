@@ -19,6 +19,43 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hist-20261209-tokyo-kiyosumi": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:hist-20261209-tokyo-kiyosumi",
+    "lastChecked": "2026-12-09T14:43:07+00:00",
+    "name": "清澄庭園",
+    "nextCheck": "2026-12-11T14:43:07+00:00",
+    "observations": [
+      {
+        "digest": "2d32eb104da4d712ad164b627b0bec1df3d3b93ecc2b7487bee96f06d90fd3d6",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%BE%84%E5%BA%AD%E5%9C%92",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "清澄庭園 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%BE%84%E5%BA%AD%E5%9C%92"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:municipal-JMH-212032-0233": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-212032-0233",
+    "lastChecked": "2026-12-09T14:43:07+00:00",
+    "name": "横山六兵衛の墓",
+    "nextCheck": "2026-12-11T14:43:07+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html",
+        "status": "directory_only",
+        "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:nihonisan-1029": {
     "area": "神奈川県",
     "attempts": 1,
@@ -32,6 +69,57 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1892/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1892/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3019": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3019",
+    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "name": "川中不動",
+    "nextCheck": "2026-12-09T15:43:09+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4012/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4012/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3618": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3618",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "田中家住宅",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4596/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4596/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4287": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:nihonisan-4287",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "智識寺跡",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5248/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5248/"
       }
     ],
     "status": "retry"

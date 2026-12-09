@@ -93,5 +93,39 @@
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-3426": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:nihonisan-3426",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "金剛寺の建造物群",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4407/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4407/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4205": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:nihonisan-4205",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "天野街道",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5168/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5168/"
+      }
+    ],
+    "status": "retry"
   }
 }

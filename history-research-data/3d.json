@@ -49,6 +49,16 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:hist-20261209-oyakuen": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "facility:hist-20261209-oyakuen",
+    "lastChecked": "2026-12-09T14:43:01+00:00",
+    "name": "御薬園（会津松平氏庭園）",
+    "nextCheck": "2026-12-11T14:43:01+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:nihonisan-1323": {
     "area": "和歌山県",
     "attempts": 1,
@@ -113,6 +123,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3062/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3062/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3513": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3513",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "樗谿神社、本殿、唐門、拝殿及び幣殿",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4494/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4494/"
       }
     ],
     "status": "retry"

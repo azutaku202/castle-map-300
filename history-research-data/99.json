@@ -32,5 +32,62 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:hk-directory-20261209-039": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-039",
+    "lastChecked": "2026-12-09T14:43:04+00:00",
+    "name": "様似郷土館",
+    "nextCheck": "2026-12-09T15:43:04+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4520": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-4520",
+    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "name": "高島新地旧堤防跡(八代海干拓遺跡)",
+    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5564/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5564/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4525": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-4525",
+    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "name": "旧郡築新地甲号樋門　附・潮受堤防(八代海干拓遺跡)",
+    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5485/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5485/"
+      }
+    ],
+    "status": "retry"
   }
 }

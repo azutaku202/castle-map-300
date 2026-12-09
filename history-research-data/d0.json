@@ -180,5 +180,39 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-3762": {
+    "area": "沖縄県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3762",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "天使館跡",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4739/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4739/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-46": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-46",
+    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "name": "筏井家住宅",
+    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/284/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/284/"
+      }
+    ],
+    "status": "retry"
   }
 }

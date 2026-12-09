@@ -101,6 +101,23 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:hk-directory-20261209-035": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-035",
+    "lastChecked": "2026-12-09T14:43:04+00:00",
+    "name": "門別図書館郷土資料館",
+    "nextCheck": "2026-12-11T14:43:04+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:nihonisan-1066": {
     "area": "新潟県",
     "attempts": 1,
@@ -165,6 +182,74 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3292/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3292/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2881": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2881",
+    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "name": "藤内遺跡出土品",
+    "nextCheck": "2026-12-09T15:43:09+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3874/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3874/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3176": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3176",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "封内経界図誌",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4164/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4164/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3580": {
+    "area": "香川県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3580",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "塩飽本島高無坊山石切丁場跡",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4561/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4561/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-571": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-571",
+    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "name": "山田大王神社",
+    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1434/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1434/"
       }
     ],
     "status": "retry"

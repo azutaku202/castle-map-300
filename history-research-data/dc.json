@@ -86,5 +86,22 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:nihonisan-3797": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:nihonisan-3797",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "碓氷勝三郎商店の酒蔵",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4768/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4768/"
+      }
+    ],
+    "status": "retry"
   }
 }

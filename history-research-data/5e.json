@@ -111,5 +111,48 @@
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:hk-directory-20261209-066": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-066",
+    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "name": "留萌市海のふるさと館",
+    "nextCheck": "2026-12-11T14:43:12+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "digest": "301cbabc69e2c1bf5a224e7c7fd8f3198944a9987beb4a7894de7483d8398b94",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E7%95%99%E8%90%8C%E5%B8%82%E6%B5%B7%E3%81%AE%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "留萌市海のふるさと館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%95%99%E8%90%8C%E5%B8%82%E6%B5%B7%E3%81%AE%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:nihonisan-3925": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:nihonisan-3925",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "八王子城跡御主殿出土品",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4892/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4892/"
+      }
+    ],
+    "status": "retry"
   }
 }

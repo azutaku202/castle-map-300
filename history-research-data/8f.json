@@ -44,5 +44,32 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:hist-20261209-mie-hasegawa": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:hist-20261209-mie-hasegawa",
+    "lastChecked": "2026-12-09T14:43:01+00:00",
+    "name": "旧長谷川治郎兵衛家",
+    "nextCheck": "2026-12-11T14:43:01+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-3652": {
+    "area": "鹿児島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3652",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "鹿児島城跡大手口跡",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4629/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4629/"
+      }
+    ],
+    "status": "retry"
   }
 }

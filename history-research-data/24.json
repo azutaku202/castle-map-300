@@ -143,6 +143,23 @@
     ],
     "status": "source_found"
   },
+  "facility:m84-kumamoto-honmyo": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:m84-kumamoto-honmyo",
+    "lastChecked": "2026-12-09T14:43:06+00:00",
+    "name": "本妙寺宝物館",
+    "nextCheck": "2026-12-11T14:43:06+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:nihonisan-2660": {
     "area": "山形県",
     "attempts": 1,
@@ -156,6 +173,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3653/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3653/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2913": {
+    "area": "静岡県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2913",
+    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "name": "三嶋大社",
+    "nextCheck": "2026-12-09T15:43:09+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3906/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3906/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-548": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:nihonisan-548",
+    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "name": "壱岐古墳群（掛木古墳）",
+    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1411/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1411/"
       }
     ],
     "status": "retry"

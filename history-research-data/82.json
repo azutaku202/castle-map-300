@@ -109,6 +109,26 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hist-20261209-takayama-jinya": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:hist-20261209-takayama-jinya",
+    "lastChecked": "2026-12-09T14:43:03+00:00",
+    "name": "高山陣屋",
+    "nextCheck": "2026-12-11T14:43:03+00:00",
+    "observations": [
+      {
+        "digest": "e411fba259abb0492290dfddfbb3777fa550171fa3d66aa8fdd077631d11749f",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "高山陣屋 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:nihonisan-2072": {
     "area": "埼玉県",
     "attempts": 1,
@@ -139,6 +159,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3447/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3447/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-312": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:nihonisan-312",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "伝飛鳥板蓋宮跡",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/962/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/962/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3197": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3197",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "旧上毛モスリン事務所",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4185/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4185/"
       }
     ],
     "status": "retry"

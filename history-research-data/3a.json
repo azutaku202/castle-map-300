@@ -109,5 +109,39 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:municipal-JMH-212032-0118": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-212032-0118",
+    "lastChecked": "2026-12-09T14:43:04+00:00",
+    "name": "宮ノ上遺跡",
+    "nextCheck": "2026-12-11T14:43:04+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html",
+        "status": "directory_only",
+        "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:nihonisan-4518": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-4518",
+    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "name": "八代城跡(八代城跡群)",
+    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5479/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5479/"
+      }
+    ],
+    "status": "retry"
   }
 }

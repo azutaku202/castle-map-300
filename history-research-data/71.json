@@ -145,5 +145,39 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:nihonisan-3024": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3024",
+    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "name": "応暦寺",
+    "nextCheck": "2026-12-09T15:43:09+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4017/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4017/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4164": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:nihonisan-4164",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "第１竪坑",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5127/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5127/"
+      }
+    ],
+    "status": "retry"
   }
 }

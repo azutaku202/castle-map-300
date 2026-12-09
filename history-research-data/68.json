@@ -117,6 +117,16 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:hist-20261209-shoka": {
+    "area": "山口県",
+    "attempts": 1,
+    "id": "facility:hist-20261209-shoka",
+    "lastChecked": "2026-12-09T14:43:01+00:00",
+    "name": "松下村塾",
+    "nextCheck": "2026-12-11T14:43:01+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:nihonisan-1041": {
     "area": "新潟県",
     "attempts": 1,
@@ -130,6 +140,57 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1904/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1904/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2902": {
+    "area": "静岡県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2902",
+    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "name": "笹原一里塚",
+    "nextCheck": "2026-12-09T15:43:09+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3895/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3895/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4181": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:nihonisan-4181",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "蹴上インクライン",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5144/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5144/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4370": {
+    "area": "和歌山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-4370",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "堀越癪観音",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5331/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5331/"
       }
     ],
     "status": "retry"

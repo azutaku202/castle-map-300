@@ -135,6 +135,29 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hk-directory-20261209-057": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-057",
+    "lastChecked": "2026-12-09T14:43:04+00:00",
+    "name": "鷹栖町郷土資料館",
+    "nextCheck": "2026-12-09T15:43:04+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:nihonisan-1051": {
     "area": "新潟県",
     "attempts": 1,
@@ -182,6 +205,57 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/175/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/175/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2998": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2998",
+    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "name": "鬼が築いた石段",
+    "nextCheck": "2026-12-09T15:43:09+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3991/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3991/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-494": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:nihonisan-494",
+    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "name": "大宰府跡[政庁跡]",
+    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1366/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1366/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-558": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:nihonisan-558",
+    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "name": "ともづな石",
+    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1421/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1421/"
       }
     ],
     "status": "retry"

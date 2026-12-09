@@ -139,6 +139,25 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-432105-0062": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-432105-0062",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "亀尾城跡",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.kikuchi.lg.jp/d?q=1f28ef29249632112dba307863292787.pdf"
+        ],
+        "requestedUrl": "https://www.city.kikuchi.lg.jp/article/view/1244/466.html",
+        "status": "directory_only",
+        "url": "https://www.city.kikuchi.lg.jp/article/view/1244/466.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:nihonisan-1000": {
     "area": "神奈川県",
     "attempts": 1,
@@ -192,6 +211,23 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3697/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3697/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3075": {
+    "area": "宮崎県",
+    "attempts": 1,
+    "id": "facility:nihonisan-3075",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "生目古墳群出土遺物",
+    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4068/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4068/"
       }
     ],
     "status": "retry"

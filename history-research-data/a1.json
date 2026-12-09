@@ -128,6 +128,26 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:municipal-JMH-112119-0041": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-112119-0041",
+    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "name": "小島八幡山古墳",
+    "nextCheck": "2026-12-11T14:43:10+00:00",
+    "observations": [
+      {
+        "digest": "f58d4af492e05ef3ad8c9129dc2d99a07235e1b308103f5360f396877285b5f6",
+        "kind": "official",
+        "requestedUrl": "https://www.city.honjo.lg.jp/soshiki/kyoikuiinkai/bunkazai/tantoujouhou/bunkazai/1380503567132.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "市指定文化財（記念物）／本庄市",
+        "url": "https://www.city.honjo.lg.jp/soshiki/kyoikuiinkai/bunkazai/tantoujouhou/bunkazai/1380503567132.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:nihonisan-1097": {
     "area": "新潟県",
     "attempts": 1,
@@ -175,6 +195,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3774/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3774/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-3943": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:nihonisan-3943",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "絹の道（浜街道）",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4910/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4910/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4051": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:nihonisan-4051",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "長田円右衛門顕彰碑",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5018/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5018/"
       }
     ],
     "status": "retry"

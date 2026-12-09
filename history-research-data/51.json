@@ -153,5 +153,39 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:nihonisan-2859": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2859",
+    "lastChecked": "2026-12-09T14:43:06+00:00",
+    "name": "尖石遺跡",
+    "nextCheck": "2026-12-09T15:43:06+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3852/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3852/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-4371": {
+    "area": "和歌山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-4371",
+    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "name": "葛城蔵王権現社",
+    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5332/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5332/"
+      }
+    ],
+    "status": "retry"
   }
 }
