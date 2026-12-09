@@ -155,8 +155,33 @@ def discover(row):
         return {"status":"discovery_only","kind":"discovery","url":endpoint,"discovered":links[:3],"notice":"Search results; identity not confirmed"}
     except Exception as e:
         return {"status":"discovery_unavailable","kind":"discovery","url":endpoint,"reason":type(e).__name__+": "+str(e)[:180]}
-def process(row,old):
+def municipal_index(path,rows):
+    """Pinned CC BY 4.0 municipal dataset. Match stable identifier, name and prefecture."""
+    if not path or not path.is_dir(): return {}
+    wanted={}
+    for row in rows:
+        m=re.search(r"JMH-\d+-\d+",row["id"])
+        if m: wanted.setdefault(m.group(),[]).append(row)
+    out={}
+    for p in sorted(path.glob("*.jsonl")):
+        with p.open(encoding="utf-8") as f:
+            for line in f:
+                try: data=json.loads(line)
+                except ValueError: continue
+                if data.get("jmh_id") not in wanted: continue
+                body=data.get("description")
+                source=safe_url(data.get("source_url"))
+                if not isinstance(body,str) or len(body)<45 or not source or not HISTORY.search(body): continue
+                e=analyze(body)
+                # Notes such as quantities and designation dates alone are not history.
+                if not e["historyEvidence"] or not e["dateEvidence"]: continue
+                for row in wanted[data["jmh_id"]]:
+                    if norm(row["name"])!=norm(data.get("name")) or norm(row.get("area"))!=norm(data.get("pref")): continue
+                    out[row["id"]]={"status":"licensed_candidate","kind":"municipal_open","url":source,"credit":"jp-municipal-heritage (kazuki-netizen), CC BY 4.0; original municipal source linked","policy":"https://creativecommons.org/licenses/by/4.0/","dataset":"https://github.com/kazuki-netizen/jp-municipal-heritage/tree/2303e533b4bf96d6e26d0fed7d68849e12c4be7d","digest":hashlib.sha256(body.encode()).hexdigest(),**e}
+    return out
+def process(row,old,municipal=None):
     existing=list(old.get("observations",[]))
+    if municipal and not any(x.get("kind")=="municipal_open" for x in existing): existing.append(municipal)
     checked={x.get("requestedUrl",x["url"]) for x in existing if x["status"] not in {"unavailable"}}
     urls=direct_urls(row)+[u for o in existing for u in o.get("discovered",[])]
     urls=list(dict.fromkeys(urls))
@@ -166,8 +191,8 @@ def process(row,old):
     for u in remaining[:2]:
         o=fetch(row,u); o["requestedUrl"]=u
         observations=[x for x in observations if x.get("requestedUrl",x["url"])!=u]+[o]
-    if not remaining and not any(x.get("kind")=="discovery" for x in observations):
-        observations.append(discover(row))
+    if not remaining and not any(x["status"]=="licensed_candidate" for x in observations) and not any(x.get("kind")=="discovery" and x["status"]!="discovery_unavailable" for x in observations):
+        observations=[x for x in observations if x.get("kind")!="discovery"]+[discover(row)]
     best=next((x for x in observations if x["status"]=="licensed_candidate"),None)
     refs=[x for x in observations if x["status"]=="reference_found"]
     if best: status="licensed_candidate"
@@ -196,7 +221,7 @@ def selftest():
     assert not title_match("同名の別施設","試験城跡")
     print("Fixture tests passed")
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--limit",type=int,default=120);p.add_argument("--selftest",action="store_true");a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--municipal-data",type=pathlib.Path);p.add_argument("--limit",type=int,default=120);p.add_argument("--selftest",action="store_true");a=p.parse_args()
     selftest()
     if a.selftest: return
     if not a.repo: p.error("--repo required")
@@ -204,6 +229,7 @@ def main():
     subprocess.run(["node","story-audit.cjs",str(work)],cwd=root,check=True)
     audit=read(work/"story-coverage.json",{});rows=audit["rows"]
     assert len({r["id"] for r in rows})==len(rows)
+    municipal=municipal_index(a.municipal_data,rows)
     base=root/"history-research-data"; base.mkdir(exist_ok=True)
     shards={}
     for f in base.glob("[0-9a-f][0-9a-f].json"): shards[f.stem]=read(f,{})
@@ -213,7 +239,7 @@ def main():
     batch=pending[:max(1,min(a.limit,240))]
     changed=set()
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-        futures={pool.submit(process,r,previous.get(r["id"],{})):r for r in batch}
+        futures={pool.submit(process,r,previous.get(r["id"],{}),municipal.get(r["id"])):r for r in batch}
         for f in concurrent.futures.as_completed(futures):
             row=futures[f]; result=f.result(); s=shard(row["id"])
             shards.setdefault(s,{})[row["id"]]=result
@@ -224,7 +250,7 @@ def main():
     # Preview contains licensed evidence only, never marks an entry as reviewed.
     preview={id:{"name":r["name"],"area":r["area"],"candidate":next(o for o in r["observations"] if o["status"]=="licensed_candidate")} for id,r in records.items() if r["status"]=="licensed_candidate"}
     (root/"story-auto-data.js").write_text("'use strict';\n// Machine-extracted official evidence. NOT editorially reviewed.\nwindow.CASTLE_STORY_AUTO_EVIDENCE="+json.dumps(preview,ensure_ascii=False,separators=(",",":")).replace("\u2028","\\u2028").replace("\u2029","\\u2029")+";\n",encoding="utf-8")
-    report={"updated":stamp(),"scope":len(rows),"structuralPass":audit["summary"]["passesStructuralGate"],"structuralGaps":audit["summary"]["requiresFurtherWork"],"attempted":len(records),"unattemptedGaps":sum(bool(r["gaps"]) and r["id"] not in records for r in rows),"statusCounts":dict(counts),"batch":len(batch),"machineEvidenceCount":len(preview),"publicationEligible":False,"notice":"Machine evidence is not a completed or editorially verified story. Never publish automatically."}
+    report={"updated":stamp(),"scope":len(rows),"structuralPass":audit["summary"]["passesStructuralGate"],"structuralGaps":audit["summary"]["requiresFurtherWork"],"attempted":len(records),"unattemptedGaps":sum(bool(r["gaps"]) and r["id"] not in records for r in rows),"statusCounts":dict(counts),"batch":len(batch),"machineEvidenceCount":len(preview),"matchedMunicipalNarratives":len(municipal),"publicationEligible":False,"notice":"Machine evidence is not a completed or editorially verified story. Never publish automatically."}
     save(root/"history-research-progress.json",report)
     print(json.dumps(report,ensure_ascii=False))
 if __name__=="__main__": main()
