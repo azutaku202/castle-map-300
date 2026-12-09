@@ -2,7 +2,7 @@
 (()=>{
 const moved=new Set((window.CASTLE_DIRECTORY_DATA||[]).map(c=>c.legacyHistoricId).filter(Boolean));
 const $=id=>document.getElementById(id), base=[...window.CASTLE_MUSEUMS,...(window.CASTLE_HISTORIC_SPOTS||[]).filter(m=>!moved.has(m.id)),...(window.CASTLE_BATTLE_DIRECTORY||[])], KEY='shiro.archive.museums.v1';
-let mode='all',bridge=null,shown=[],related=null,catalog=null;try{const v=localStorage.getItem(KEY);if(['all','museum','historic','battle','archaeology','person','town','building','castle','people','off'].includes(v))mode=v;}catch{}
+let mode='all',bridge=null,shown=[],related=null,catalog=null,detailKey=null;try{const v=localStorage.getItem(KEY);if(['all','museum','historic','battle','archaeology','person','town','building','castle','people','off'].includes(v))mode=v;}catch{}
 const valid=m=>Number.isFinite(m.lat)&&Number.isFinite(m.lon)&&Math.abs(m.lat)<85&&Math.abs(m.lon)<=180&&!!m.positionSource;
 const norm=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[\s\u3000]/g,'');
 const arr=x=>Array.isArray(x)?x:[];
@@ -46,6 +46,7 @@ function notices(m,day){return (m.temporary||[]).filter(t=>/^\d{4}-\d{2}-\d{2}$/
 function activeClosure(m,day){return !!m.closureOngoing||notices(m,day).some(t=>t.kind==='closure');}
 function today(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
 function detail(m){
+ detailKey={id:m.id,name:m.name,area:m.area,official:m.official};
  window.CASTLE_GUIDE.stopStorySpeech();const d=$('museum-detail'),root=$('museum-detail-body');$('museum-detail-name').textContent=m.name;root.replaceChildren();
  root.append(el('p',m.area+' ／ '+(isHistoric(m)?siteLabel(m):m.castles.length?'城郭関連資料館':'歴史資料・関連施設'),'museum-sub'));
  window.CASTLE_GUIDE.visitGuideCard(root,m,true);
@@ -69,5 +70,6 @@ function render(limit=120){if(typeof limit!=='number')limit=120;const rating=$('
 function open(c=null){related=c;$('museum-query').value='';$('museum-list-kind').value='all';$('museum-list-region').value='all';$('museum-beginner-filter').value='all';$('museum-list-title').textContent=c?c.name+'の関連資料館':'資料館・歴史施設';$('museum-catalog-count').textContent=`全${catalogue().length}件（うち公的台帳のみ ${catalogue().filter(m=>m.verification==='directory').length}件） ／ 地図の参考座標あり ${catalogue().filter(valid).length}件。四国 ${filtered('','all','shikoku').length}件・九州沖縄 ${filtered('','all','kyushu').length}件。`;render();if(!$('museum-list').open)$('museum-list').showModal();}
 function attach(c,id){const node=$(id);if(!node)return;const n=filtered('','all','all',c).length;node.textContent=n?`関連資料館を表示（${n}件）`:'関連資料館の収録状況を見る';node.onclick=()=>open(c);}
 function init(b){bridge=b;$('museum-layer-mode').value=mode;$('museum-layer-mode').onchange=e=>setMode(e.target.value);$('museum-open').onclick=()=>open();$('museum-close').onclick=()=>$('museum-list').close();$('museum-detail-close').onclick=()=>$('museum-detail').close();$('museum-query').oninput=render;$('museum-list-kind').onchange=render;$('museum-list-region').onchange=render;$('museum-beginner-filter').onchange=render;}
-window.CASTLE_MUSEUM_LAYER={isHistoric,isCastleSite,siteCategory,siteLabel,siteMark,init,draw,hits,hitTest,detail,open,attach,filtered,valid,setMode,apple,notices,catalogue,activeClosure};
+function refreshCatalogue(){catalog=null;const list=catalogue();if(typeof document!=='undefined'){if($('museum-list')?.open){$('museum-catalog-count').textContent='全'+list.length+'件（最新の配信済み資料を反映）';render();}if($('museum-detail')?.open&&detailKey){const current=list.find(m=>m.id===detailKey.id&&m.name===detailKey.name)||list.find(m=>m.name===detailKey.name&&m.area===detailKey.area&&m.official===detailKey.official);if(current){const scroll=$('museum-detail').scrollTop;detail(current);$('museum-detail').scrollTop=scroll;}}}bridge?.redraw();}
+window.CASTLE_MUSEUM_LAYER={refreshCatalogue,isHistoric,isCastleSite,siteCategory,siteLabel,siteMark,init,draw,hits,hitTest,detail,open,attach,filtered,valid,setMode,apple,notices,catalogue,activeClosure};
 })();
