@@ -130,6 +130,26 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:dir-JMH-142140-0008": {
+    "area": "神奈川県",
+    "attempts": 1,
+    "id": "facility:dir-JMH-142140-0008",
+    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "name": "実蒔原古戦場",
+    "nextCheck": "2026-12-11T14:42:24+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:guide-Q1028562-6335": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:guide-Q1028562-6335",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "大村市歴史資料館",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:hk-directory-20261209-003": {
     "area": "北海道",
     "attempts": 1,
@@ -155,6 +175,91 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%98%9F%E3%81%AE%E9%99%8D%E3%82%8B%E9%87%8C%E7%99%BE%E5%B9%B4%E8%A8%98%E5%BF%B5%E9%A4%A8%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-1178": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1178",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "光寿庵跡",
+    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2041/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2041/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-1366": {
+    "area": "島根県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1366",
+    "lastChecked": "2026-12-09T14:42:23+00:00",
+    "name": "萱ノ鉄穴場跡",
+    "nextCheck": "2026-12-09T15:42:23+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2221/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2221/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2322": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2322",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "楠戸家住宅",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3253/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3253/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2654": {
+    "area": "山形県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2654",
+    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "name": "山寺",
+    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3647/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3647/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2755": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2755",
+    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "name": "大田原市歴史民俗資料館収蔵資料",
+    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3748/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3748/"
       }
     ],
     "status": "retry"

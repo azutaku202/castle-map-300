@@ -207,5 +207,72 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:guide-244-6265": {
+    "area": "スペイン",
+    "attempts": 1,
+    "id": "facility:guide-244-6265",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "シグエンサ教区古美術博物館",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:hk-directory-20261209-024": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-024",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "岩内町郷土館",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-121": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:nihonisan-121",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "旧旭座",
+    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/595/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/595/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2329": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2329",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "倉敷紡績記念館",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3260/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3260/"
+      }
+    ],
+    "status": "retry"
   }
 }

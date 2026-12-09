@@ -96,5 +96,85 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:guide-192-6215": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:guide-192-6215",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "豊後森藩資料館",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:guide-56-6107": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:guide-56-6107",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "情報館 天空の城",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:hk-directory-20261209-029": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-029",
+    "lastChecked": "2026-12-09T14:42:30+00:00",
+    "name": "苫小牧市美術博物館",
+    "nextCheck": "2026-12-11T14:42:30+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "digest": "54a60eb31480e6d4eb1197a3b080aa1d0f23657ac048536aa402bdd157a77e36",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E8%8B%AB%E5%B0%8F%E7%89%A7%E5%B8%82%E7%BE%8E%E8%A1%93%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "苫小牧市美術博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%8B%AB%E5%B0%8F%E7%89%A7%E5%B8%82%E7%BE%8E%E8%A1%93%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:nihonisan-2222": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2222",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "橘寺",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3153/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3153/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2350": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2350",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "劔神社本殿",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3281/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3281/"
+      }
+    ],
+    "status": "retry"
   }
 }

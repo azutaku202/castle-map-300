@@ -157,5 +157,49 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:guide-252-6273": {
+    "area": "セルビア",
+    "attempts": 1,
+    "id": "facility:guide-252-6273",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "ベオグラード軍事博物館",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-1049": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1049",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "幅上遺跡出土品",
+    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1912/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1912/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-1345": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1345",
+    "lastChecked": "2026-12-09T14:42:23+00:00",
+    "name": "大神山神社奥宮",
+    "nextCheck": "2026-12-09T15:42:23+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2200/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2200/"
+      }
+    ],
+    "status": "retry"
   }
 }

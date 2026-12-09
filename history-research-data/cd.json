@@ -31,5 +31,72 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:guide-290-6316": {
+    "area": "マルタ",
+    "attempts": 1,
+    "id": "facility:guide-290-6316",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "要塞建築解説センター",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-1442": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1442",
+    "lastChecked": "2026-12-09T14:42:23+00:00",
+    "name": "長迫公園（旧海軍墓地）",
+    "nextCheck": "2026-12-09T15:42:23+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2417/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2417/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-171": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:nihonisan-171",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "史跡岐阜城跡（織田信長居館跡）出土金箔飾り瓦",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/719/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/719/"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.gifu.lg.jp/kankoubunka/bunkazai/1005549/1019955.html",
+        "status": "directory_only",
+        "url": "https://www.city.gifu.lg.jp/kankoubunka/bunkazai/1005549/1019955.html"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2825": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2825",
+    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "name": "天神前遺跡出土品",
+    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3818/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3818/"
+      }
+    ],
+    "status": "retry"
   }
 }

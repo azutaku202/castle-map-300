@@ -103,5 +103,49 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:dir-JMH-132012-0061": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:dir-JMH-132012-0061",
+    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "name": "廿里（とどり）古戦場",
+    "nextCheck": "2026-12-11T14:42:24+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-142": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:nihonisan-142",
+    "lastChecked": "2026-12-09T14:42:23+00:00",
+    "name": "若狭国分寺",
+    "nextCheck": "2026-12-09T15:42:23+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/660/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/660/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2071": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2071",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "旧忍町信用組合店舗",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3002/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3002/"
+      }
+    ],
+    "status": "retry"
   }
 }

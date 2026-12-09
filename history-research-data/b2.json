@@ -107,5 +107,59 @@
       }
     ],
     "status": "source_found"
+  },
+  "castle:site-yanagawa": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "castle:site-yanagawa",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "柳川城",
+    "nextCheck": "2026-12-11T14:42:22+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:dir-JMH-442054-0142": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:dir-JMH-442054-0142",
+    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "name": "西南戦役古戦場陸地峠",
+    "nextCheck": "2026-12-11T14:42:24+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-1331": {
+    "area": "和歌山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1331",
+    "lastChecked": "2026-12-09T14:42:23+00:00",
+    "name": "太地角右衛門の墓",
+    "nextCheck": "2026-12-09T15:42:23+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5739/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5739/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2224": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2224",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "飛鳥寺",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3155/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3155/"
+      }
+    ],
+    "status": "retry"
   }
 }

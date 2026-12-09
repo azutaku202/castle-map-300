@@ -104,5 +104,48 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:bunka-102-00003920": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00003920",
+    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "name": "旧澤原家住宅（広島県呉市長ノ木町） 前座敷",
+    "nextCheck": "2026-12-11T14:42:28+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003920",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003920"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:dir-JMH-422053-0027": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:dir-JMH-422053-0027",
+    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "name": "菅無田古戦場の跡",
+    "nextCheck": "2026-12-11T14:42:24+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-2241": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2241",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "中瀬鉱山関連遺構・中瀬鉱山町",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3172/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3172/"
+      }
+    ],
+    "status": "retry"
   }
 }

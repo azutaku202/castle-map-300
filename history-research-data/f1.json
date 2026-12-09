@@ -102,5 +102,83 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:g65-10": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:g65-10",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "清洲城天主閣（歴史展示）",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-1017": {
+    "area": "神奈川県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1017",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "長谷寺",
+    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1880/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1880/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-112": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:nihonisan-112",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "熊川番所",
+    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/573/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/573/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-1533": {
+    "area": "愛媛県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1533",
+    "lastChecked": "2026-12-09T14:42:23+00:00",
+    "name": "武志（務司）城跡と中渡（中途）城跡",
+    "nextCheck": "2026-12-09T15:42:23+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2508/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2508/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2378": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2378",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "旧瀧田家住宅",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3309/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3309/"
+      }
+    ],
+    "status": "retry"
   }
 }

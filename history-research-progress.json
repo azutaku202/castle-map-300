@@ -1,23 +1,26 @@
 {
-  "attempted": 1327,
+  "attempted": 2047,
   "batch": 720,
   "bulkWikiCheckedCount": 0,
-  "cachedRequests": 38,
-  "directAttempted": 1320,
+  "cachedRequests": 15,
+  "directAttempted": 2040,
   "draftCounts": {
-    "draft_ready": 156,
-    "partial_draft": 261
+    "draft_ready": 157,
+    "partial_draft": 263
   },
   "draftSourcesByKind": {
     "existing_app": 273,
-    "municipal_open": 6,
-    "national": 138
+    "municipal_open": 8,
+    "national": 139
   },
-  "draftsTotal": 417,
-  "machineEvidenceCount": 183,
+  "draftsTotal": 420,
+  "dumpImportedThisRun": 0,
+  "dumpMatched": 0,
+  "dumpScanComplete": false,
+  "machineEvidenceCount": 186,
   "matchedMunicipalNarratives": 20,
-  "networkRequests": 758,
-  "noDraftWithStructuralGaps": 7780,
+  "networkRequests": 420,
+  "noDraftWithStructuralGaps": 7777,
   "notice": "Machine evidence is not a completed or editorially verified story. Never publish automatically.",
   "publicationBlockers": [
     "source_review_not_complete",
@@ -27,16 +30,16 @@
   "reusedExistingDrafts": 273,
   "scope": 8285,
   "statusCounts": {
-    "licensed_candidate": 183,
-    "no_registered_individual_source": 965,
-    "no_usable_description": 113,
-    "retry": 38,
-    "source_found": 28
+    "licensed_candidate": 186,
+    "no_registered_individual_source": 1259,
+    "no_usable_description": 134,
+    "retry": 427,
+    "source_found": 41
   },
   "structuralGaps": 8197,
   "structuralPass": 88,
-  "unattemptedGaps": 6870,
-  "updated": "2026-12-09T14:40:03+00:00",
+  "unattemptedGaps": 6150,
+  "updated": "2026-12-09T14:42:37+00:00",
   "wikiApiRequests": 2,
   "wikiApiSuccesses": 0,
   "wikiCandidateCount": 0,
@@ -44,11 +47,5 @@
     "ValueError: robots or robots unavailable",
     "ValueError: robots or robots unavailable"
   ],
-  "wikiTitlesChecked": 0,
-  "wikidataCandidates": 0,
-  "wikidataChecked": 0,
-  "wikidataErrors": [
-    "ValueError: robots or robots unavailable",
-    "ValueError: robots or robots unavailable"
-  ]
+  "wikiTitlesChecked": 0
 }

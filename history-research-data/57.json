@@ -107,6 +107,42 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:guide-300-6329": {
+    "area": "ロシア",
+    "attempts": 1,
+    "id": "facility:guide-300-6329",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "武器庫博物館",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:hist-20261209-yoshijima": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:hist-20261209-yoshijima",
+    "lastChecked": "2026-12-09T14:42:29+00:00",
+    "name": "吉島家住宅",
+    "nextCheck": "2026-12-11T14:42:29+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000848/1004122.html",
+        "status": "directory_only",
+        "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000848/1004122.html"
+      },
+      {
+        "digest": "dae945dc8736c6fd87cf4144e98ba79fde3e71784be74278d2b8d118bfa83521",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%B3%B6%E5%AE%B6%E4%BD%8F%E5%AE%85",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "吉島家住宅 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%B3%B6%E5%AE%B6%E4%BD%8F%E5%AE%85"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:hk-directory-20261209-011": {
     "area": "北海道",
     "attempts": 1,
@@ -129,5 +165,22 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:nihonisan-2157": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:nihonisan-2157",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "丹後ちりめん歴史館",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3088/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3088/"
+      }
+    ],
+    "status": "retry"
   }
 }

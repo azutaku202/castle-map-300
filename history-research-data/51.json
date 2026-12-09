@@ -109,5 +109,49 @@
       }
     ],
     "status": "source_found"
+  },
+  "facility:guide-Q11288338-6385": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "facility:guide-Q11288338-6385",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "埋蔵文化財学習の館",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-1027": {
+    "area": "神奈川県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1027",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "旧川喜多邸別邸（旧和辻邸）",
+    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1890/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1890/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2143": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:nihonisan-2143",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "籠神社奥宮真名井神社",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3074/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3074/"
+      }
+    ],
+    "status": "retry"
   }
 }

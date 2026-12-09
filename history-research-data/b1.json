@@ -15,5 +15,66 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:site-takanashi-yakata": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "castle:site-takanashi-yakata",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "高梨氏館",
+    "nextCheck": "2026-12-11T14:42:22+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-1026": {
+    "area": "神奈川県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1026",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "旧華頂宮邸",
+    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1889/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1889/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-1073": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1073",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "正面ヶ原Ａ遺跡",
+    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1936/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1936/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2210": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2210",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "今井町",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3141/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3141/"
+      }
+    ],
+    "status": "retry"
   }
 }

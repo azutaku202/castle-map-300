@@ -117,5 +117,66 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:dir-JMH-162108-0135": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:dir-JMH-162108-0135",
+    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "name": "田屋川原古戦場",
+    "nextCheck": "2026-12-11T14:42:24+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-1097": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1097",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "上野原遺跡・同 出土品",
+    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1960/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1960/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-203": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:nihonisan-203",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "斎王尾野湊御禊場跡",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/35/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/35/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2781": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2781",
+    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "name": "越中一宮高瀬神社",
+    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3774/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3774/"
+      }
+    ],
+    "status": "retry"
   }
 }

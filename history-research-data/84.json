@@ -40,5 +40,39 @@
       }
     ],
     "status": "source_found"
+  },
+  "facility:nihonisan-2147": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:nihonisan-2147",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "ちりめん街道（与謝野町加悦伝統的建造物群保存地区）",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3078/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3078/"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-223": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:nihonisan-223",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "五箇荘金堂",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/134/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/134/"
+      }
+    ],
+    "status": "retry"
   }
 }

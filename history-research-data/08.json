@@ -32,5 +32,88 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:site-koori-nishiyama": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "castle:site-koori-nishiyama",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "桑折西山城",
+    "nextCheck": "2026-12-11T14:42:22+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:guide-247-6268": {
+    "area": "スペイン",
+    "attempts": 1,
+    "id": "facility:guide-247-6268",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "アビラ城壁 カルメン門の展示空間・城壁公開",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:guide-47-6102": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:guide-47-6102",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "伊賀上野城天守",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:guide-Q2968200-6358": {
+    "area": "宮崎県",
+    "attempts": 1,
+    "id": "facility:guide-Q2968200-6358",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "綾城（城内歴史資料館）",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:hk-directory-20261209-023": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-023",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "かかし古里館",
+    "nextCheck": "2026-12-11T14:42:27+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "digest": "41b790fb191a8069eb0e4beccbb422e827c2bd7a874e3878ffa1e7b899fdb77e",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%8B%E3%81%97%E5%8F%A4%E9%87%8C%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "かかし古里館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%8B%E3%81%97%E5%8F%A4%E9%87%8C%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:nihonisan-1141": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1141",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "旧中村家住宅",
+    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2004/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2004/"
+      }
+    ],
+    "status": "retry"
   }
 }

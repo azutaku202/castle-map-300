@@ -65,6 +65,16 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:hist-20261209-ak-kawarada": {
+    "area": "秋田県",
+    "attempts": 1,
+    "id": "facility:hist-20261209-ak-kawarada",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "角館 河原田家",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:hk-directory-20261209-004": {
     "area": "北海道",
     "attempts": 1,
@@ -120,6 +130,23 @@
     ],
     "status": "retry"
   },
+  "facility:m84-fukuoka-noko": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fukuoka-noko",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "亀陽文庫 能古博物館",
+    "nextCheck": "2026-12-11T14:42:27+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:nihonisan-1006": {
     "area": "神奈川県",
     "attempts": 1,
@@ -139,6 +166,23 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%88%90%E5%B0%B1%E9%99%A2%22+%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-20": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:nihonisan-20",
+    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "name": "咸宜園関係歴史資料",
+    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/102/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/102/"
       }
     ],
     "status": "retry"

@@ -84,6 +84,16 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:dir-JMH-162027-0029": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:dir-JMH-162027-0029",
+    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "name": "弓清水古戦場",
+    "nextCheck": "2026-12-11T14:42:24+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:hk-directory-20261209-001": {
     "area": "北海道",
     "attempts": 1,
@@ -106,5 +116,48 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:m84-fukuoka-tagawa": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fukuoka-tagawa",
+    "lastChecked": "2026-12-09T14:42:31+00:00",
+    "name": "田川市石炭・歴史博物館",
+    "nextCheck": "2026-12-11T14:42:31+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "digest": "689fc165d743259522a49d126ff31726e826212bf6b6c2729349b5da67c2055e",
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B7%9D%E5%B8%82%E7%9F%B3%E7%82%AD%E3%83%BB%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "田川市石炭・歴史博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B7%9D%E5%B8%82%E7%9F%B3%E7%82%AD%E3%83%BB%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:nihonisan-2660": {
+    "area": "山形県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2660",
+    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "name": "大石田河岸絵図",
+    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3653/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3653/"
+      }
+    ],
+    "status": "retry"
   }
 }

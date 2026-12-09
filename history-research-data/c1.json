@@ -66,5 +66,52 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:site-suzaki": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "castle:site-suzaki",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "洲崎館",
+    "nextCheck": "2026-12-11T14:42:22+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:guide-236-6254": {
+    "area": "ギリシャ",
+    "attempts": 1,
+    "id": "facility:guide-236-6254",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "聖ヨハネ修道院 宝物館",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:guide-72-6119": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:guide-72-6119",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "安芸高田市歴史民俗博物館",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-2735": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2735",
+    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "name": "乃木希典那須野旧宅",
+    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3728/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3728/"
+      }
+    ],
+    "status": "retry"
   }
 }

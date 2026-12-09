@@ -152,6 +152,16 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "facility:guide-269-6291": {
+    "area": "ハンガリー",
+    "attempts": 1,
+    "id": "facility:guide-269-6291",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "ブダペスト歴史博物館・城博物館",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:hk-20261209-kaitaku-village": {
     "area": "北海道",
     "attempts": 1,
@@ -171,6 +181,23 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%87%8E%E5%A4%96%E5%8D%9A%E7%89%A9%E9%A4%A8+%E5%8C%97%E6%B5%B7%E9%81%93%E9%96%8B%E6%8B%93%E3%81%AE%E6%9D%91%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-1237": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:nihonisan-1237",
+    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "name": "畑田遺跡の棒状石製品",
+    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2102/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2102/"
       }
     ],
     "status": "retry"

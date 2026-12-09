@@ -205,6 +205,16 @@
     ],
     "status": "retry"
   },
+  "facility:guide-238-6258": {
+    "area": "サンマリノ",
+    "attempts": 1,
+    "id": "facility:guide-238-6258",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "チェスタ塔 古武器博物館",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
   "facility:hk-20261209-asahikawa": {
     "area": "北海道",
     "attempts": 1,
@@ -224,6 +234,23 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%97%AD%E5%B7%9D%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:nihonisan-2504": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:nihonisan-2504",
+    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "name": "菊池川流域の装飾古墳群　大坊（だいぼう）古墳",
+    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3497/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3497/"
       }
     ],
     "status": "retry"

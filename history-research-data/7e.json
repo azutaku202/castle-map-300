@@ -139,5 +139,58 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:bunka-102-00003918": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00003918",
+    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "name": "深澤家住宅（長野県塩尻市大字贄川） 南蔵",
+    "nextCheck": "2026-12-11T14:42:24+00:00",
+    "observations": [
+      {
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003918",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003918"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:dir-JMH-342131-0050": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:dir-JMH-342131-0050",
+    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "name": "折敷畑古戦場跡",
+    "nextCheck": "2026-12-11T14:42:24+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:guide-Q846676-6341": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:guide-Q846676-6341",
+    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "name": "亀山市歴史博物館",
+    "nextCheck": "2026-12-11T14:42:25+00:00",
+    "observations": [],
+    "status": "no_registered_individual_source"
+  },
+  "facility:nihonisan-2646": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:nihonisan-2646",
+    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "name": "上川アイヌに関する資料一式 （川村カ子トアイヌ記念館）",
+    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3639/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3639/"
+      }
+    ],
+    "status": "retry"
   }
 }
