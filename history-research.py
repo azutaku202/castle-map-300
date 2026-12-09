@@ -48,12 +48,24 @@ def safe_url(u):
         if len(u)>1400 or re.search(r"/(?:login|logout|search|cart|admin)(?:/|$)",p.path,re.I): return None
         return urllib.parse.urlunsplit((p.scheme,p.netloc,p.path,p.query,""))
     except (ValueError,TypeError): return None
+
+# Older municipal domains were used before the .lg.jp migration.
+PREFECTURE_DOMAINS=dict(zip("北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県".split(),"hokkaido aomori iwate miyagi akita yamagata fukushima ibaraki tochigi gunma saitama chiba tokyo kanagawa niigata toyama ishikawa fukui yamanashi nagano gifu shizuoka aichi mie shiga kyoto osaka hyogo nara wakayama tottori shimane okayama hiroshima yamaguchi tokushima kagawa ehime kochi fukuoka saga nagasaki kumamoto oita miyazaki kagoshima okinawa".split()))
+def legacy_municipal(host):
+    m=re.fullmatch(r"(?:[a-z0-9-]+\.)*(?:city|town|vill|village|ku)\.[a-z0-9-]+\.([a-z]+)\.jp",host)
+    if not m:m=re.fullmatch(r"(?:[a-z0-9-]+\.)*pref\.([a-z]+)\.jp",host)
+    return m.group(1) if m and m.group(1) in PREFECTURE_DOMAINS.values() else None
+def locality_match(area,page,url):
+    if not area:return False
+    if norm(area) in norm(page):return True
+    return bool(area in PREFECTURE_DOMAINS and legacy_municipal(urllib.parse.urlsplit(url).hostname or "")==PREFECTURE_DOMAINS[area])
+
 def kind(u):
     p=urllib.parse.urlsplit(u); h=p.hostname or ""
     if h==GOV and re.fullmatch(r"/heritage/detail/\d+/\d+/?",p.path): return "national"
     if h==JH and re.fullmatch(r"/ja/culturalproperties/result/\d+/?",p.path): return "japan_heritage"
     if h in (GOV,JH): return None
-    if h.endswith(".lg.jp") or h.endswith(".go.jp") or h.endswith(".ac.jp"): return "official"
+    if h.endswith(".lg.jp") or h.endswith(".go.jp") or h.endswith(".ac.jp") or legacy_municipal(h) or h=="whc.unesco.org" or h.endswith(".gov.uk") or h.endswith(".gov.wales"): return "official"
     if re.fullmatch(r"[a-z-]+\.wikipedia\.org",h) and p.path.startswith("/wiki/"): return "reference"
     return None
 def national_id(u):
@@ -133,7 +145,7 @@ def extract(row,url,raw,headers,final):
         # Other sites may be copyrighted or generic lists. Discover links and
         # record their existence, not copies of their article bodies.
         heading=" ".join(x.get_text(" ",strip=True) for x in soup.select("h1,h2,h3")[:15])
-        if title_match(title+" "+heading,name) and (not area or norm(area) in norm(page)):
+        if title_match(title+" "+heading,name) and locality_match(area,page,final):
             return {"status":"reference_found","url":final,"kind":k,"title":title[:240],"digest":hashlib.sha256(raw).hexdigest(),"structuredEvents":fact_events(name,page)}
         links=[]
         for a in soup.find_all("a",href=True):
@@ -292,6 +304,9 @@ def selftest():
     assert fact_events("試験城","試験城は1600年に築城された。")==[{"date":"1600年","event":"城の築造"}]
     assert not fact_events("試験城","試験城は1600年に築城されたと伝えられる。")
     assert not fact_events("試験城","別の城は1600年に築城された。試験城はその隣にある。")
+    assert kind("https://www.city.kawagoe.saitama.jp/museum/")=="official"
+    assert locality_match("埼玉県","川越城","https://www.city.kawagoe.saitama.jp/museum/")
+    assert not locality_match("東京都","川越城","https://www.city.kawagoe.saitama.jp/museum/")
     bulk.selftest()
     print("Fixture tests passed")
 def main():
@@ -343,7 +358,7 @@ def main():
     for rid in wd_checked:
         row=row_map[rid];store(row,apply_observation(previous.get(rid,{}),row,wd_matches.get(rid),wikidataChecked=True))
     flush()
-    now=stamp(); pending=[r for r in rows if r["gaps"] and (r["id"] not in previous or previous[r["id"]].get("nextCheck","")<=now)]
+    now=stamp(); pending=[r for r in rows if r["gaps"] and (r["id"] not in previous or previous[r["id"]].get("nextCheck","")<=now or any(u not in {x.get("requestedUrl",x["url"]) for x in previous[r["id"]].get("observations",[])} for u in direct_urls(r)))]
     pending.sort(key=lambda r:(previous.get(r["id"],{}).get("attempts",0),not any(kind(u) in ("national","japan_heritage") for u in direct_urls(r)),r["id"]))
     # Keep a separate queue per host: one active job per primary origin,
     # while distinct origins proceed concurrently. Existing robots/crawl delays remain authoritative.
