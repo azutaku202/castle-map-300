@@ -15,11 +15,28 @@ def unique(values):
     return list(dict.fromkeys(values))
 def atom(s):
     return clean(s)
-def draft(row,record):
-    observations=record.get("observations",[])
+VIEW=re.compile(r"石垣|土塁|堀切|空堀|水堀|曲輪|門跡|基壇|礎石|主屋|天守|櫓|梁|屋根|瓦|柱|外壁|出土|壁画|石室|墳丘|前方後円|井戸|街路|町並み|水路|庭園|遺構")
+DESIGNATION=re.compile(r"指定年月日|指定された|指定を受け|登録された|登録を受け|文化財に指定|史跡に指定")
+def existing_observation(row,existing):
+    if not existing or clean(existing.get("name",""))!=clean(row["name"]) or clean(existing.get("area",""))!=clean(row.get("area","")):return None
+    body=existing.get("text","")
+    if not isinstance(body,str) or not existing.get("source","").startswith("https://"):return None
+    paragraphs=[x.strip() for x in re.findall(r"[^。！？\n]+[。！？]?",body) if len(x.strip())>=18]
+    history=[x for x in paragraphs if EVENT.search(x) and not DESIGNATION.search(x)]
+    dates=[x for x in paragraphs if WHEN.search(x) and not DESIGNATION.search(x)]
+    if not history or not dates:return None
+    school=[{"topic":t.strip(),"evidence":body[:200]} for t in re.split(r"／| / ",existing.get("school","")) if t.strip()]
+    views=[x for x in paragraphs if VIEW.search(x) and not DESIGNATION.search(x)]
+    if existing.get("look"):views=[existing["look"]]+views
+    return {"status":"licensed_candidate","kind":"existing_app","url":existing["source"],"credit":"アプリ収録済みの出典付き個別解説（既存文章の再利用）","digest":hashlib.sha256(body.encode()).hexdigest(),"historyEvidence":paragraphs[:8],"dateEvidence":dates[:6],"observationEvidence":views[:4],"schoolConnections":school,"additionalSources":[{"credit":l,"url":u} for l,u in existing.get("sources",[]) if u.startswith("https://")]}
+
+def draft(row,record,existing=None):
+    observations=list(record.get("observations",[]))
+    reused=existing_observation(row,existing)
+    if reused:observations.append(reused)
     # Licensed source text only. Keep original phrasing and uncertainty, do
     # not claim source-described structures can currently be seen.
-    bests=[o for o in observations if o.get("status")=="licensed_candidate" and o.get("kind") in ("national","municipal_open") and o.get("digest") and o.get("policy")]
+    bests=[o for o in observations if o.get("status")=="licensed_candidate" and o.get("kind") in ("national","municipal_open","wiki_ccby_sa","existing_app") and o.get("digest") and (o.get("policy") or o.get("kind")=="existing_app")]
     bests.sort(key=lambda o:(len(o.get("historyEvidence",[])),len(o.get("dateEvidence",[])),len(o.get("observationEvidence",[]))),reverse=True)
     candidates=[]
     for o in bests:
@@ -41,10 +58,12 @@ def draft(row,record):
         if not views: gaps.append("site_observation")
         if not school: gaps.append("school_connection")
         body="\n".join(text)
-        d={"name":row["name"],"area":row.get("area",""),"status":"draft_ready" if not gaps else "partial_draft","method":"licensed_extractive","gaps":gaps,"paragraphs":text,"school":school,"chronology":dates,"observations":views,"glossary":[[k,v] for k,v in GLOSSARY.items() if k in body][:6],"sources":[{"url":o["url"],"credit":o["credit"],"policy":o["policy"],"dataset":o.get("dataset"),"evidenceDigest":o["digest"]}],"note":"公開資料の文章を抜粋し、文字表記・段落を整理した自動編集版。伝承・推定は原資料の表記に従う。現地の公開状況は別途確認。"}
+        ref_only=o.get("kind")=="wiki_ccby_sa"
+        if ref_only:gaps.append("independent_official_source")
+        d={"name":row["name"],"area":row.get("area",""),"status":"reference_draft" if ref_only else ("draft_ready" if not gaps else "partial_draft"),"method":o.get("kind","licensed_extractive"),"gaps":gaps,"paragraphs":text,"school":school,"chronology":dates,"observations":views,"glossary":[[k,v] for k,v in GLOSSARY.items() if k in body][:6],"sources":[{"url":o["url"],"credit":o["credit"],"policy":o.get("policy"),"dataset":o.get("dataset"),"evidenceDigest":o["digest"],"articleUrl":o.get("articleUrl")}]+o.get("additionalSources",[]),"note":("Wikipediaの該当版からの参考抜粋（CC BY-SA 4.0）。公的資料との照合前。個別資料の確認が必要。" if ref_only else "公開資料・既存解説の文章を抜粋し、文字表記・段落を整理した自動編集版。伝承・推定は原資料の表記に従う。現地の公開状況は別途確認。")}
         candidates.append(d)
     if candidates:
-        d=min(candidates,key=lambda x:(len(x["gaps"]),-sum(map(len,x["paragraphs"]))))
+        d=min(candidates,key=lambda x:(x["status"]=="reference_draft",len(x["gaps"]),-sum(map(len,x["paragraphs"]))))
     else:
         events=[]
         sources=[]
@@ -54,7 +73,8 @@ def draft(row,record):
                 if isinstance(e,dict) and WHEN.search(str(e.get("date",""))) and e.get("event"):
                     item={"date":e["date"],"event":e["event"],"url":o["url"]}
                     if item not in events: events.append(item)
-            sources.append({"url":o["url"],"credit":"個別の公開資料（事実項目のみ抽出）","evidenceDigest":o.get("digest")})
+            sources.append({"url":o["url"],"credit":o.get("credit","個別の公開資料（事実項目のみ抽出）"),"evidenceDigest":o.get("digest"),"policy":o.get("policy")})
+            sources.extend({"url":u,"credit":"構造化データに記録された原出典（未照合）"} for u in o.get("referenceUrls",[]) if u.startswith("https://"))
         if not events: return None
         # Conflicting dates remain alternatives requiring verification.
         event_dates={}
@@ -74,6 +94,8 @@ def tests():
     assert draft(row,{"observations":[{"status":"reference_found","url":"https://example.org"}]}) is None
     assert draft(row,{"observations":[dict(ob,policy="")]}) is None
     assert draft(row,{"observations":[dict(ob,observationEvidence=[])]})["status"]=="partial_draft"
+    assert draft(row,{"observations":[dict(ob,kind="wiki_ccby_sa")]})["status"]=="reference_draft"
+    assert "independent_official_source" in draft(row,{"observations":[dict(ob,kind="wiki_ccby_sa")]})["gaps"]
     print("Story composition tests passed")
 def main():
     p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--selftest",action="store_true");a=p.parse_args()
@@ -84,18 +106,45 @@ def main():
     rows={r["id"]:r for r in audit["rows"]}
     records={}
     for f in sorted((root/"history-research-data").glob("[0-9a-f][0-9a-f].json")): records.update(json.loads(f.read_text(encoding="utf-8")))
+    existing_path=root/"research-work/existing-individual-stories.json"
+    existing=json.loads(existing_path.read_text(encoding="utf-8")) if existing_path.exists() else {}
     drafts={}
-    for id,record in records.items():
-        row=rows.get(id)
-        if not row or not row["gaps"] or clean(row["name"])!=clean(record["name"]) or clean(row.get("area",""))!=clean(record.get("area","")):continue
-        d=draft(row,record)
+    for id,row in rows.items():
+        if not row["gaps"]:continue
+        record=records.get(id,{})
+        if record and (clean(row["name"])!=clean(record["name"]) or clean(row.get("area",""))!=clean(record.get("area",""))):record={}
+        d=draft(row,record,existing.get(id))
         if d:drafts[id]=d
+    # Flag identical long narratives attached to different places instead of inflating readiness.
+    duplicates={}
+    for id,d in drafts.items():
+        if not d["paragraphs"]:continue
+        key=hashlib.sha256(clean(" ".join(d["paragraphs"])).encode()).hexdigest()
+        duplicates.setdefault(key,[]).append(id)
+    for group in duplicates.values():
+        if len({(clean(rows[id]["name"]),clean(rows[id].get("area",""))) for id in group})<=1:continue
+        for id in group:
+            d=drafts[id]
+            d["gaps"]=unique(d["gaps"]+["duplicate_text_review"])
+            if d["status"]=="draft_ready":d["status"]="partial_draft"
+            d.pop("digest",None)
+            d["digest"]=hashlib.sha256(json.dumps(d,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
+    # Complete per-ID ledger: an empty/failed source never counts as a history.
+    ledger=[]
+    for id,row in rows.items():
+        d=drafts.get(id);rec=records.get(id,{})
+        ledger.append({"id":id,"name":row["name"],"area":row.get("area",""),"structuralPass":not row["gaps"],"structuralGaps":row["gaps"],"researchStatus":rec.get("status","unattempted"),"draftStatus":d["status"] if d else None,"draftGaps":d["gaps"] if d else [],"draftSources":[x.get("url") for x in d["sources"]] if d else [],"reviewed":False})
+    assert len(ledger)==len(rows) and len({x["id"] for x in ledger})==len(rows)
+    write(root/"history-quality-ledger.json",{"scope":len(rows),"rows":ledger})
     payload=json.dumps(drafts,ensure_ascii=False,separators=(",",":")).replace("\u2028","\\u2028").replace("\u2029","\\u2029")
     (root/"story-draft-data.js").write_text("'use strict';\n// Source-backed machine drafts; NOT approved narratives.\nwindow.CASTLE_STORY_DRAFTS="+payload+";\n",encoding="utf-8")
     progress_path=root/"history-research-progress.json"
     progress=json.loads(progress_path.read_text(encoding="utf-8"))
     progress["draftCounts"]=dict(Counter(d["status"] for d in drafts.values()))
     progress["draftsTotal"]=len(drafts)
+    progress["reusedExistingDrafts"]=sum(d["method"]=="existing_app" for d in drafts.values())
+    progress["draftSourcesByKind"]=dict(Counter(d["method"] for d in drafts.values()))
+    progress["noDraftWithStructuralGaps"]=sum(bool(r["gaps"]) and id not in drafts for id,r in rows.items())
     progress["publicationEligible"]=False
     progress["publicationBlockers"]=["source_review_not_complete"]+(["incomplete_individual_stories"] if audit["summary"]["requiresFurtherWork"] else [])
     write(progress_path,progress)
