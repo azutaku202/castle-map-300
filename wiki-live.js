@@ -183,42 +183,58 @@ async function runTravelInfoSteps(steps,signal,report){
  }
  return results;
 }
-let travelInfoSteps=()=>[];
+function travelPrepNetwork(n){const c=n.connection||n.mozConnection||n.webkitConnection;if(n.onLine===false)return {allow:false,text:'オフライン：保存済み情報は利用できます'};if(c?.saveData||c?.type==='cellular')return {allow:false,text:'モバイル通信・節約設定：新規取得を停止'};if(c?.type==='wifi'||c?.type==='ethernet')return {allow:true,text:'Wi-Fi・有線接続：保存できます'};return {allow:true,text:'接続中：Wi-Fiか確認してから保存してください'};}
+function travelPrepCounts(target,done,saved,existing,missing,failed){return {target,done,saved,existing,missing,failed,complete:done===target&&missing===0&&failed===0&&saved+existing===target};}
+function validPrepReceipt(x){return !!x&&Number.isFinite(x.at)&&x.at>0&&x.at<=Date.now()+60000&&typeof x.message==='string'&&x.message.length<=300&&['research','sources','photos'].every(k=>typeof x[k]==='string'&&x[k].length<=700);}
+let travelInfoSteps=()=>[],travelPrepStatus=async()=>null,refreshTravelPrep=()=>{};
 function initOfflinePhotoPanel(){
  const $=id=>document.getElementById(id),root=$('offline-photo-panel');if(!root||root.dataset.ready)return;root.dataset.ready='1';
  const scope=$('offline-photo-scope'),area=$('offline-photo-area'),go=$('offline-photo-go'),stop=$('offline-photo-stop'),status=$('offline-photo-summary'),result=$('offline-photo-result'),bar=$('offline-photo-progress');let job=null;
  const main=window.CASTLES||[],extra=[...(window.CASTLE_PREMIUM_DATA||[]),...(window.CASTLE_DIRECTORY_DATA||[])];
  for(const name of [...new Set([...main,...extra].filter(c=>c.group!==3&&c.area).map(c=>c.area))].sort((a,b)=>a.localeCompare(b,'ja'))){const o=el('option',name);o.value=name;area.append(o);}
  const pool=()=>selectPhotoPack(main,extra,scope.value,area.value,photoIdentity);
- async function refresh(){const selected=pool();$('offline-photo-area-label').hidden=scope.value!=='area';$('offline-photo-target').textContent='対象 '+selected.length+'城（代表画像1枚ずつ）';try{const s=await caches.open(archiveName),keys=new Set((await s.keys()).map(r=>r.url));const n=selected.filter(c=>keys.has(imageKey(c))).length;const gallery=[...keys].filter(k=>k.startsWith(new URL('__castle_saved_gallery__/',archiveBase).href)).length;status.textContent='選択範囲：'+n+' / '+selected.length+'城保存済み。追加資料画像：端末全体で '+gallery+'枚。';}catch{status.textContent='写真の保存状況を確認できません。';}}
- function busy(on){scope.disabled=on;area.disabled=on;go.disabled=on;stop.hidden=!on;}
+ const include=$('offline-photo-include'),prefKey='castle-travel-prep-pref-v1:'+archiveBase.href,receiptKey='castle-travel-prep-receipt-v1:'+archiveBase.href;
+ let missingRows=[],shown=60,refreshGeneration=0;
+ try{const p=JSON.parse(localStorage.getItem(prefKey)||'null');if(p&&['main','jp','eu','area','all'].includes(p.scope)){scope.value=p.scope;if([...area.options].some(x=>x.value===p.area))area.value=p.area;if(typeof p.include==='boolean')include.checked=p.include;}}catch{}
+ function savePrefs(){try{localStorage.setItem(prefKey,JSON.stringify({scope:scope.value,area:area.value,include:include.checked}));}catch{}}
+ const pretty=x=>x&&Number.isFinite(new Date(x).getTime())?new Date(x).toLocaleString('ja-JP'):'未取得';
+ function readReceipt(){try{const x=JSON.parse(localStorage.getItem(receiptKey)||'null');return validPrepReceipt(x)?x:null;}catch{return null;}}
+ function receipt(){const x={at:Date.now(),message:result.textContent,research:$('travel-prep-research').textContent,sources:$('travel-prep-sources').textContent,photos:$('travel-prep-photos').textContent};if(validPrepReceipt(x)){try{localStorage.setItem(receiptKey,JSON.stringify(x))}catch{}$('travel-prep-last').textContent='前回の一括保存：'+pretty(x.at)+' ／ '+x.message;}}
+ function drawMissing(){const q=normalized($('travel-prep-missing-search').value),list=$('travel-prep-missing-list');list.replaceChildren();const rows=missingRows.filter(c=>!q||normalized(c.name+' '+c.area).includes(q));$('travel-prep-missing-count').textContent=missingRows.length+'城の代表画像が未保存（保存記録に基づく）。'+(q?' 検索結果 '+rows.length+'城。':'');for(const c of rows.slice(0,shown)){const line=el('div',null,'prep-missing-row');line.append(el('strong',c.name),el('small',c.area||''));list.append(line);}if(!rows.length)list.append(el('p',q?'一致する城はありません。':'選択範囲の未保存記録はありません。','detail-note'));$('travel-prep-missing-more').hidden=rows.length<=shown;}
+ $('travel-prep-missing-search').oninput=()=>{shown=60;drawMissing();};$('travel-prep-missing-more').onclick=()=>{shown+=60;drawMissing();};
+ function updateNetwork(){const n=travelPrepNetwork(navigator);$('travel-prep-network').textContent=n.text;go.disabled=!!job||!n.allow;}
+ async function refreshReadiness(){updateNetwork();try{const x=await travelPrepStatus();if(x){$('travel-prep-app').textContent='アプリ本体：'+(x.app||'未確認');$('travel-prep-freshness').textContent='配信情報：'+pretty(x.research?.publishedAt)+' ／ 最終一括情報確認：'+pretty(x.research?.lastOK)+' ／ 公式出典収集：'+pretty(x.sources?.checkedAt);if(x.sources?.totals){const n=x.sources.totals;$('travel-prep-freshness').textContent+='（取得失敗 '+(n.unavailable||0)+'件、変更 '+(n.changed||0)+'件）';}}}catch{$('travel-prep-app').textContent='アプリ保存状況を確認できません。';}
+ try{const e=await navigator.storage?.estimate?.();if(e&&Number.isFinite(e.quota)&&Number.isFinite(e.usage)){const mb=n=>(n/1048576).toFixed(1)+' MB';$('travel-prep-capacity').textContent='ブラウザの使用量：'+mb(e.usage)+' ／ 推定残り '+mb(Math.max(0,e.quota-e.usage))+'（端末全体の空き容量とは異なります）';}else $('travel-prep-capacity').textContent='この端末では保存容量の推定値を取得できません。';}catch{$('travel-prep-capacity').textContent='保存容量を確認できません。';}}
+ const previous=readReceipt();if(previous){$('travel-prep-last').textContent='前回の一括保存：'+pretty(previous.at)+' ／ '+previous.message;for(const k of ['research','sources','photos'])$('travel-prep-'+k).textContent='前回：'+previous[k];}
+ async function refresh(){const token=++refreshGeneration,selected=pool();$('offline-photo-area-label').hidden=scope.value!=='area';$('travel-prep-photo-controls').hidden=!include.checked;$('offline-photo-target').textContent='対象 '+selected.length+'城（代表画像1枚ずつ）';updateNetwork();if(!include.checked)return;status.textContent='写真の保存記録を確認中…';try{const s=await caches.open(archiveName),keys=new Set((await s.keys()).map(r=>r.url));if(token!==refreshGeneration)return;missingRows=selected.filter(c=>!keys.has(imageKey(c)));const n=selected.length-missingRows.length;const gallery=[...keys].filter(k=>k.startsWith(new URL('__castle_saved_gallery__/',archiveBase).href)).length;status.textContent='選択範囲：'+n+' / '+selected.length+'城の保存記録。追加資料画像：端末全体で '+gallery+'枚。';shown=60;drawMissing();}catch{if(token===refreshGeneration){status.textContent='写真の保存状況を確認できません。';missingRows=[];$('travel-prep-missing-count').textContent='保存状態は未確認です。';$('travel-prep-missing-list').replaceChildren();$('travel-prep-missing-more').hidden=true;}}}
+ function busy(on){scope.disabled=on;area.disabled=on;include.disabled=on;stop.hidden=!on;updateNetwork();}
  go.onclick=async()=>{
   if(job||photoBusy){result.textContent='別の写真取得が実行中です。';return;}
   if(!photoAllowed(true,photoMode(),navigator,document.hidden)){result.textContent='通信状態・データ節約設定を確認してください。Wi-Fi推奨です。';return;}
   const targets=$('offline-photo-include').checked?pool():[];
   if(!confirm('城・資料館の最新配信情報と公式出典の収集結果を保存します。'+(targets.length?' 写真：'+targets.length+'城。':' 写真は今回は省略。')+' Wi-Fi接続を確認し、この画面を開いたまま実行してください。'))return;
-  const ctrl=new AbortController();job=ctrl;photoBusy=true;busy(true);bar.hidden=false;bar.max=Math.max(1,targets.length);bar.value=0;
+  const ctrl=new AbortController();job=ctrl;photoBusy=true;busy(true);bar.hidden=false;bar.max=2+targets.length;bar.value=0;
   let done=0,saved=0,existing=0,missing=0,failed=0,errors=0,info=[];
   $('travel-prep-research').textContent='未実行';$('travel-prep-sources').textContent='未実行';$('travel-prep-photos').textContent=targets.length?'情報取得後に開始':'今回は省略';$('offline-photo-include').disabled=true;
   const cancel=()=>ctrl.abort();
   window.addEventListener('offline',cancel,{once:true,signal:ctrl.signal});
   const conn=navigator.connection||navigator.mozConnection||navigator.webkitConnection;conn?.addEventListener?.('change',()=>{if(!photoAllowed(true,photoMode(),navigator,document.hidden))cancel();},{signal:ctrl.signal});
-  try{const steps=travelInfoSteps();result.textContent='最新情報を取得中…';info=await runTravelInfoSteps(steps,ctrl.signal,(id,message)=>{const row=$('travel-prep-'+id);if(row)row.textContent=message;});if(steps.length!==2){result.textContent='情報更新の接続に失敗しました。';}if(!ctrl.signal.aborted&&targets.length){$('travel-prep-photos').textContent='写真を保存中…';const store=await caches.open(archiveName);
+  try{const steps=travelInfoSteps();result.textContent='最新情報を取得中…';info=await runTravelInfoSteps(steps,ctrl.signal,(id,message)=>{const row=$('travel-prep-'+id);if(row)row.textContent=message;if(message!=='取得中…')bar.value=Math.min(bar.max,bar.value+1);});if(steps.length!==2){result.textContent='情報更新の接続に失敗しました。';}if(!ctrl.signal.aborted&&targets.length){$('travel-prep-photos').textContent='写真を保存中…';const store=await caches.open(archiveName);
    for(const c of targets){
     if(ctrl.signal.aborted||!photoAllowed(true,photoMode(),navigator,document.hidden))break;
     $('travel-prep-photos').textContent=(done+1)+' / '+targets.length+'：'+c.name+'　保存 '+saved+'・既存 '+existing+'・画像なし '+missing+'・失敗 '+failed;
     try{if(await readSavedPhoto(c,store)){existing++;}else{const v=await representativePhoto(c,ctrl.signal);if(ctrl.signal.aborted)break;if(v?.f){await storePhotoRecord(c,v.f,v.kind||'照合済み資料画像',store,ctrl.signal,true);saved++;}else missing++;}errors=0;}
-    catch(e){if(ctrl.signal.aborted)break;failed++;errors++;if(/quota/i.test(String(e?.name)+' '+String(e?.message))){bar.value=++done;break;}}
-    bar.value=++done;if(errors>=5)break;if(done<targets.length)await new Promise(r=>setTimeout(r,400+Math.min(errors,4)*800));
+    catch(e){if(ctrl.signal.aborted)break;failed++;errors++;if(/quota/i.test(String(e?.name)+' '+String(e?.message))){bar.value=2+(++done);break;}}
+    bar.value=2+(++done);if(errors>=5)break;if(done<targets.length)await new Promise(r=>setTimeout(r,400+Math.min(errors,4)*800));
    }
    $('travel-prep-photos').textContent=(done===targets.length?'確認完了':'中断・保存済みは維持')+'：'+done+' / '+targets.length+'城。新規保存 '+saved+'、既存 '+existing+'、画像未確認 '+missing+'、失敗 '+failed+'。';}else if(targets.length)$('travel-prep-photos').textContent='中止';
-   const infoOK=info.length===2&&info.every(x=>x.ok);const photoOK=done===targets.length&&!missing&&!failed;result.textContent=ctrl.signal.aborted?'中断しました。取得済み情報は端末に保持しています。':infoOK&&photoOK?'選択した配信情報・写真の保存を確認しました。':'一部の情報・写真は未取得です。各項目の結果を確認し、必要に応じて再実行してください。';
+   const infoOK=info.length===2&&info.every(x=>x.ok);const photoOK=travelPrepCounts(targets.length,done,saved,existing,missing,failed).complete;result.textContent=ctrl.signal.aborted?'中断しました。取得済み情報は端末に保持しています。':infoOK&&photoOK?'選択した配信情報・写真の保存を確認しました。':'一部の情報・写真は未取得です。各項目の結果を確認し、必要に応じて再実行してください。';
   }catch{result.textContent='保存を開始できません。端末の保存領域を確認してください。';}
-  finally{ctrl.abort();job=null;photoBusy=false;busy(false);$('offline-photo-include').disabled=false;await refresh();initPhotoStatus().catch(()=>{});}
+  finally{receipt();ctrl.abort();job=null;photoBusy=false;busy(false);await refresh();await refreshReadiness();initPhotoStatus().catch(()=>{});}
  };
- stop.onclick=()=>job?.abort();scope.onchange=refresh;area.onchange=refresh;$('offline-photo-check').onclick=refresh;
- root.closest('dialog')?.addEventListener('close',()=>job?.abort());document.addEventListener('visibilitychange',()=>{if(document.hidden)job?.abort();});
- refresh();
+ stop.onclick=()=>job?.abort();scope.onchange=area.onchange=include.onchange=()=>{savePrefs();refresh();};$('offline-photo-check').onclick=()=>{refresh();refreshReadiness();};refreshTravelPrep=()=>{refresh();refreshReadiness();};for(const ev of ['online','offline'])window.addEventListener(ev,updateNetwork);(navigator.connection||navigator.mozConnection||navigator.webkitConnection)?.addEventListener?.('change',updateNetwork);
+ root.closest('dialog')?.addEventListener('close',()=>job?.abort());document.addEventListener('visibilitychange',()=>{if(document.hidden)job?.abort();else if(root.closest('dialog')?.open)refreshTravelPrep();});
+ updateNetwork();
 }
 async function syncPhotos({manual=false,mode=photoMode()}={}){
  if(photoBusy||Date.now()-lastPhotoStart<45000)return {started:false};
@@ -262,6 +278,6 @@ function preview(panel,c){
 }
 /* CASTLE_EDITORIAL_PHOTOS_END */
 
-window.CASTLE_WIKI_LIVE={mount,stop,preview,stopPreview,syncPhotos,consumeApprovedUpdate,initPhotoStatus,photoAllowed,setTravelInfoSteps:fn=>{if(typeof fn==='function')travelInfoSteps=fn;}};
+window.CASTLE_WIKI_LIVE={mount,stop,preview,stopPreview,syncPhotos,consumeApprovedUpdate,initPhotoStatus,photoAllowed,refreshTravelPrep:()=>refreshTravelPrep(),setTravelPrepStatus:fn=>{if(typeof fn==='function')travelPrepStatus=fn;},setTravelInfoSteps:fn=>{if(typeof fn==='function')travelInfoSteps=fn;}};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initOfflinePhotoPanel,{once:true});else initOfflinePhotoPanel();
 })();

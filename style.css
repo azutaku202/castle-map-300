@@ -470,3 +470,14 @@ header .topbuttons .castle-bgm-start{font-size:11px;padding:5px;min-height:36px;
 .detail-recovery-status p,.guide-tab-recovery p{margin:0 0 6px}
 .detail-recovery-status button,.guide-tab-recovery button{min-height:40px}
 #detail-open,#full-detail{touch-action:manipulation;cursor:pointer;pointer-events:auto}
+
+/* Dedicated offline travel-preparation screen, outside the map controls. */
+#travel-prep-dialog{width:min(680px,calc(100vw - 20px));max-width:calc(100vw - 20px);max-height:90vh;max-height:90dvh;overflow:auto;overscroll-behavior:contain;padding:0;background:var(--paper);color:var(--text);border:1px solid var(--line);border-radius:18px}
+#travel-prep-dialog>.dialog-title{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0;padding:15px 18px;background:var(--paper);border-bottom:1px solid var(--line)}
+#travel-prep-title{font-size:clamp(19px,4.8vw,25px);margin:3px 0;overflow-wrap:anywhere}#travel-prep-close{flex:none;min-height:44px}
+#offline-photo-panel{padding:16px 18px 20px;margin:0}#offline-photo-panel p,#offline-photo-panel dd{overflow-wrap:anywhere}
+#offline-photo-panel .prep-overview{padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--surface,var(--paper));margin:0 0 12px;display:grid;gap:6px}#offline-photo-panel .prep-overview p{margin:0;line-height:1.5}#travel-prep-network{font-weight:750}
+#offline-photo-panel label:not(.check){display:grid;gap:5px;margin:9px 0}#offline-photo-panel select,#offline-photo-panel input[type=search]{width:100%;min-height:44px;min-width:0;font-size:16px}
+#offline-photo-panel [hidden]{display:none!important}#offline-photo-panel .prep-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}#offline-photo-panel .prep-actions button{min-height:44px}#offline-photo-go{flex:1 1 220px;font-weight:750}#offline-photo-progress{width:100%;height:13px;accent-color:var(--accent)}
+#travel-prep-missing{border:1px solid var(--line);border-radius:9px;padding:9px;margin:8px 0}#travel-prep-missing summary{cursor:pointer;min-height:30px;font-weight:650}#travel-prep-missing-list{max-height:250px;overflow:auto;overscroll-behavior:contain}#travel-prep-missing-list .prep-missing-row{display:flex;justify-content:space-between;gap:8px;padding:8px 4px;border-bottom:1px solid var(--line);font-size:13px}#travel-prep-missing-list small{color:var(--muted);flex:none}#travel-prep-settings{margin:8px 0;min-height:44px}
+@media(max-width:400px){#travel-prep-dialog>.dialog-title{padding:12px}#offline-photo-panel{padding:12px}#travel-prep-dialog{max-height:94dvh}#offline-photo-panel .prep-actions button{flex-grow:1}}

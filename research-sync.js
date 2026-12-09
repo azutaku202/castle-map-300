@@ -72,7 +72,7 @@ function start({baseline,onApply,onWatch,onStatus,onAllowed}){
     if(signal?.aborted)throw Error('中止');write('feed',raw);feed=candidate;onApply(candidate.castles);changed=true;
    }
    try{const raw=decode(await fetchFile('research-watch.json',MAX,signal)),w=parse(raw,validWatch);if(signal?.aborted)throw Error('中止');if(!watch?.checkedAt||w.checkedAt&&w.checkedAt>=watch.checkedAt){write('watch',raw);watch=w;onWatch(w);}else watchError=true;}catch{watchError=true;}
-   lastOK=Date.now();try{write('lastOK',String(lastOK))}catch{}
+   if(!watchError&&!signal?.aborted){lastOK=Date.now();try{write('lastOK',String(lastOK))}catch{}}
    status=(changed?'確認済みの新しい情報を保存しました。':'公開済み情報は最新です。')+(watchError?' 公式ページの監視結果は取得できませんでした。':'');
    return {ok:!watchError&&!signal?.aborted,status:signal?.aborted?'中止：取得済み情報は保持。':status,date:feed.publishedAt,watchAt:watch?.checkedAt||null};
   }catch(e){status='更新できませんでした。保存済み情報を使用します。'+(e.name==='AbortError'?'（通信タイムアウト）':'（'+String(e.message||'通信エラー').slice(0,150)+'）');return {ok:false,status:signal?.aborted?'中止：取得済み情報は保持。':status};}
@@ -80,7 +80,7 @@ function start({baseline,onApply,onWatch,onStatus,onAllowed}){
  }
  function setMode(m){if(!['wifi','manual'].includes(m))return;mode=m;try{write('mode',m)}catch{}status=m==='manual'?'手動更新：保存済み情報を使用':'Wi-Fi自動更新を有効にしました。';report();if(m==='wifi')check({reconnect:true});}
  window.addEventListener('online',()=>check({reconnect:true}));window.addEventListener('offline',()=>{status='オフライン：保存済み情報を使用';report()});window.addEventListener('focus',()=>check());document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});conn?.addEventListener?.('change',()=>check({reconnect:true}));setInterval(()=>check(),60000);setTimeout(()=>check(),0);
- return {check,setMode};
+ return {check,setMode,getState:()=>({publishedAt:feed.publishedAt,revision:feed.revision,lastOK,watchAt:watch?.checkedAt||null,busy})};
 }
 window.CASTLE_INFO_SYNC={start,validFeed,validMeta,validWatch,policy};
 })();

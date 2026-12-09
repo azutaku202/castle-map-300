@@ -30,12 +30,13 @@ async function checkMap(){
   $('reset').click();await settle();const initial=zoom();
   check($('map-display-tools').hidden,'map tools initially collapsed');$('map-tools-toggle').click();check(!$('map-display-tools').hidden,'map tools expand');$('map-tools-toggle').click();check($('map-display-tools').hidden,'map tools collapse');
   $('mode-hub-open').click();check($('mode-hub').open,'mode hub opens from header');check($('mode-hub-open').getAttribute('aria-expanded')==='true','mode hub expanded state');
-  for(const id of ['mode-map','mode-castle-list','museum-open','rail-explorer-open','vc-open','history-atlas-open','people-open','daily-open','journal-open','castle-game-open'])check($('mode-hub').contains($(id)),'mode grouped: '+id);
+  for(const id of ['mode-map','mode-castle-list','museum-open','rail-explorer-open','vc-open','info-sync-quick','history-atlas-open','people-open','daily-open','journal-open','castle-game-open'])check($('mode-hub').contains($(id)),'mode grouped: '+id);
   $('mode-map').click();check(!$('mode-hub').open,'map mode closes hub');
   $('mode-hub-open').click();$('mode-castle-list').click();check(!$('mode-hub').open&&$('list').open,'mode opens castle list directly');$('list').close();
   $('mode-hub-open').click();$('people-open').click();check(!$('mode-hub').open&&$('people-dialog').open,'mode opens people directly');$('people-dialog').close();
   $('mode-hub-open').click();$('history-atlas-open').click();check(!$('mode-hub').open&&$('history-atlas-dialog').open,'history mode opens independently of notebook');$('history-atlas-dialog').close();
   $('mode-hub-open').click();$('vc-open').click();check(!$('mode-hub').open&&$('visit-compare').open,'comparison mode opens directly');$('visit-compare').close();
+  check(!$('app').querySelector('header #info-sync-quick'),'prep launcher removed from header');$('mode-hub-open').click();check($('info-sync-quick').querySelector('.mode-copy'),'prep card content retained');$('info-sync-quick').click();check(!$('mode-hub').open&&$('travel-prep-dialog').open,'prep opens dedicated dialog');$('travel-prep-close').click();check(!$('travel-prep-dialog').open,'prep closes');$('settings').click();$('travel-prep-settings').click();check(!$('options').open&&$('travel-prep-dialog').open,'settings opens prep directly');$('travel-prep-close').click();await pause(40);check($('options').open,'prep returns to settings');$('options').close();
   
   const input=$('query');input.value='五稜郭';input.dispatchEvent(new Event('input',{bubbles:true}));check(!$('search-results').hidden&&$('search-results').querySelector('.result b')?.textContent==='五稜郭','exact castle first');
   $('search-results').querySelector('.map-search-head button').click();check($('search-results').hidden&&input.value==='五稜郭','close search preserves query');$('map-search-clear').click();check(!input.value&&$('search-results').hidden,'clear search');input.blur();
