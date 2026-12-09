@@ -5,7 +5,7 @@ const EXTRA_CATALOG=[...(window.CASTLE_PREMIUM_DATA||[]),...(window.CASTLE_DIREC
 const validExtra=c=>Number.isFinite(c.lat)&&Number.isFinite(c.lon);
 const EUROPE_LOCALITIES=["イニシュモア島","ウィンザー","ウォリック","エディンバラ","カーフィリー","カナーヴォン","コンウィ","ドーヴァー","ハーレック","ロンドン","ヨーク","フェラーラ","アンドリア","ナポリ","ヴェローナ","ローマ","イーモラ","ミラノ","サン・レーオ","アッシジ","ポルトヴェネレ","エルバ島ポルトフェッラーイオ","タリン","ハイデンライヒシュタイン","フォルヒテンシュタイン","ヴェルフェン","ザルツブルク","ラウンスドルフ","マーストリヒト","ナフプリオ周辺","ナフプリオ","ミキネス","ロドス島リンドス","ミストラ（スパルタ近郊）","ロドス島ロードス","パトモス島","ドゥブロヴニク","サンマリノ市","ヴェトー","ベリンツォーナ","マリエフレッド","グラナダ","コカ","シグエンサ","セゴビア","ベルモンテ（クエンカ県）","アビラ","コルドバ","トレド","スピシュスケー・ポドフラジエ","リュブリャナ","ベオグラード","プラハ","チェスキー・クルムロフ","ヘルシンゲル","ヒレレズ","アイゼナハ","コーブルク","ハイデルベルク","カウプ","ヴィーアシェム","ブラウバッハ","コッヘム","バート・ホンブルク","ニュルンベルク","ローテンブルク","イスタンブール","オスロ","ブダペスト","ヘルシンキ","アンジェ","アンボワーズ","ヴィトレ","レ・ザンドリ","シノン","タラスコン","マルセイユ沖イフ島","フジェール","モン・サン・ミシェル","エグ・モルト","カルカソンヌ","ヴィディン","ニャスヴィシュ","ディナン","ゲント","マルボルク","リスボン","シントラ","オビドス","バレッタ","リガ","ヴィリニュス","ファドゥーツ","フネドアラ","ブラン","ヴィアンデン","ルクセンブルク市","カザン","ヴェリーキー・ノヴゴロド","モスクワ"];
 const placeJP=c=>c.group===3?(EUROPE_LOCALITIES[c.id-201]||c.name):c.place;
-const VERSION='10.1.40';
+const VERSION='10.1.41';
 const FEATURES={prefFill:'訪問済み都道府県を塗りつぶす',prefAuto:'城の訪問記録から都道府県を自動判定',accessInfo:'公式案内・交通評価を表示',accessColors:'アクセス評価でピンを色分け',cluster:'密集ピンをまとめる（文字なし）',favoriteRings:'お気に入りを強調',rememberMap:'前回の地図位置を記憶',visitHistory:'再訪問・日付履歴',fieldInfo:'登城口・スタンプ・御城印情報',photos:'写真の縮小保存',historyMore:'歴史・文化財調査の案内',tripPlans:'旅行コース・予算・持ち物',extraStats:'訪問統計・カレンダー',record:'城巡り記録（御城印・スタンプ・メモ・予定）',nearby:'近くの名城（直線距離）',facilities:'関連資料館・博物館',materials:'歴史資料・発掘報告書',prep:'登城前の公式情報確認',journal:'達成率・記録一覧・訪問計画',largePins:'大きなピン',doubleZoom:'ダブルタップ・ダブルクリック拡大',countryBorders:'国境を表示',prefBorders:'都道府県境を表示',showScale:'縮尺を表示',visitColors:'訪問済みの色分け',directDetail:'城をタップして直接詳細を開く',hideFiltersFull:'全画面時は絞り込みボタンを省略',startFull:'起動時から全画面',hideSearchFull:'全画面時は検索欄も隠す',strongBorders:'境界線を濃くする',visitTicks:'訪問済みのチェックマーク',contrastMap:'海と陸の色をはっきりさせる',motionEffects:'アニメーション・御城印風の演出'};const PREF='shiro.archive.options.v4';let prefs={prefFill:true,prefAuto:true,accessInfo:true,accessColors:false,cluster:false,favoriteRings:true,rememberMap:true,visitHistory:true,fieldInfo:true,photos:false,historyMore:true,tripPlans:true,extraStats:true,record:true,nearby:true,facilities:true,materials:true,prep:true,journal:true,largePins:false,doubleZoom:true,countryBorders:true,prefBorders:true,showScale:true,visitColors:true,directDetail:false,hideFiltersFull:true,startFull:false,hideSearchFull:false,strongBorders:false,visitTicks:true,contrastMap:false,motionEffects:true};let filters={favorite:false,plan:false,noStamp:false,noGojoin:false,area:'',kind:'',access:''};let detailId=null;
 const DEFAULT_PREFS={...prefs};
 const PREF_NAMES=["北海道","青森県","岩手県","宮城県","秋田県","山形県","福島県","茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県","新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県","三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県","鳥取県","島根県","岡山県","広島県","山口県","徳島県","香川県","愛媛県","高知県","福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県","沖縄県"];const RESEARCH=window.CASTLE_RESEARCH||{};
@@ -512,5 +512,93 @@ function initVisitDate(){const input=$('#check-visit-date');input.onchange=()=>{
 let sourceWatch=null;
 function refreshLiveResearch(){window.CASTLE_GUIDE.resetSearch();sync();if($('#options').open)renderResearchProgress();const c=byId.get(detailId);if(c&&$('#detail').open){updateDetailResearchFields(c);renderResearch(c);window.CASTLE_GUIDE.mount(c,false,true);}}
 function initInfoSync(){const mode=$('#info-sync-mode'),button=$('#info-sync-now'),status=$('#info-sync-status'),quick=$('#info-sync-quick');try{const api=window.CASTLE_INFO_SYNC.start({baseline:{schema:1,revision:window.CASTLE_RESEARCH_REVISION,publishedAt:window.CASTLE_RESEARCH_PUBLISHED,castles:RESEARCH},onApply:data=>{for(const [id,v]of Object.entries(data))RESEARCH[id]=window.CASTLE_GUIDE.mergeResearch(id,supplementResearch(id,v));refreshLiveResearch();},onWatch:w=>{sourceWatch=w;const c=byId.get(detailId);if(c&&$('#detail').open)renderResearch(c);},onStatus:x=>{mode.value=x.mode;button.disabled=x.busy;quick.disabled=x.busy;quick.textContent=x.busy?'更新中…':'情報更新';status.textContent=x.status+(x.lastOK?' 最終取得：'+new Date(x.lastOK).toLocaleString('ja-JP'):'');$('#info-sync-revision').textContent='情報データ配信日：'+new Date(x.publishedAt).toLocaleString('ja-JP')+'（公式確認日とは別）';$('#info-sync-watch').textContent=x.watchAt?'公式ページの最終監視：'+new Date(x.watchAt).toLocaleString('ja-JP'):'公式ページの自動監視：まだ実行結果なし';}});mode.onchange=()=>api.setMode(mode.value);button.onclick=()=>api.check({manual:true});quick.onclick=()=>{if(!$('#options').open)$('#settings').click();$('#info-sync-panel').scrollIntoView({block:'start'});api.check({manual:true});};}catch{button.disabled=true;quick.onclick=()=>{if(!$('#options').open)$('#settings').click();$('#info-sync-panel').scrollIntoView({block:'start'});};status.textContent='情報の自動更新を開始できませんでした。同梱の情報を維持します。';}}
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshResearchDate();});window.addEventListener('focus',refreshResearchDate);setInterval(refreshResearchDate,30000);window.CASTLE_DAILY.init(c=>{choose(c,true);fillDetails(c,groups[c.group]);});window.CASTLE_ONLINE.init({redraw:()=>{scale=clampScale(scale);schedule();},notify:toast});window.CASTLE_OFFLINE_DETAIL.init({redraw:schedule,selected:()=>selected||extraSelected,focus:p=>{if(region!==p.region)changeRegion(p.region);clearGesture();selected=null;extraSelected=null;selectedMuseum=null;center=project((p.b[1]+p.b[3])/2,(p.b[0]+p.b[2])/2);scale=clampScale(Math.max(900,Math.min(W/(p.b[3]-p.b[1]),H/(project(0,p.b[2])[1]-project(0,p.b[0])[1]))*.85));sync();}});window.CASTLE_TERRAIN.init({redraw:schedule,selected:()=>selected||extraSelected});window.CASTLE_ACCURACY.init({redraw:schedule});window.CASTLE_MUSEUM_LAYER.init({redraw:schedule,select:selectMuseum,selected:()=>selectedMuseum,focus:m=>{if(region!==m.region)changeRegion(m.region);center=project(m.lon,m.lat);if(m.imported)scale=clampScale(Math.max(scale,900));selectMuseum(m);}});window.CASTLE_PREMIUM.init({refresh:()=>sync(),focus:c=>selectExtra(c),select:c=>selectExtra(c,false)});initVisitDate();initV5();initExtras();refreshSnapshot();new ResizeObserver(resize).observe(svg);const fullMapOverlayObserver=new ResizeObserver(syncFullMapInsets);fullMapOverlayObserver.observe($('#map-footer'));fullMapOverlayObserver.observe($('#startup-update'));if(prefs.startFull)setFullMap(true);else{resize();sync();}restoreInitialView();initOffline();initInfoSync();const openCastleFromIndex=(id,dialog)=>{const c=byId.get(Number(id)),e=EXTRA_CATALOG.find(x=>String(x.id)===id);if(!c&&!e)return;const normal=$('#detail'),extra=$('#premium-castle-detail');if(normal.open&&!confirm('別の城を開きます。未保存の記録は保存されません。続けますか？'))return;if(dialog.open)dialog.close();for(const d of [normal,extra])if(d.open)d.close();if(c){choose(c,true);fillDetails(c,groups[c.group]);}else window.CASTLE_PREMIUM.detail(e);};window.CASTLE_PEOPLE.setOpenCastle(openCastleFromIndex);window.CASTLE_GUIDE.setOpenCastle(openCastleFromIndex);window.CASTLE_GUIDE.initAtlas();initGeo();window.CASTLE_RAIL.init({redraw:schedule,focus:station=>{const normal=$('#detail'),extra=$('#premium-castle-detail');if(normal.open&&!confirm('城の詳細を閉じます。未保存の記録は保存されません。続けますか？'))return false;for(const d of [normal,extra])if(d.open)d.close();if(region!=='jp')changeRegion('jp');clearGesture();selected=null;extraSelected=null;selectedMuseum=null;center=project(station.lon,station.lat);scale=clampScale(Math.max(scale,window.CASTLE_RAIL.stationTier(station).minScale));window.CASTLE_RAIL.setLayer(true);sync();return true;}});window.CASTLE_SOURCE_REFRESH.init(VERSION);window.CASTLE_STARTUP_UPDATE.init(VERSION);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshResearchDate();});window.addEventListener('focus',refreshResearchDate);setInterval(refreshResearchDate,30000);window.CASTLE_DAILY.init(c=>{choose(c,true);fillDetails(c,groups[c.group]);});window.CASTLE_ONLINE.init({redraw:()=>{scale=clampScale(scale);schedule();},notify:toast});window.CASTLE_OFFLINE_DETAIL.init({redraw:schedule,selected:()=>selected||extraSelected,focus:p=>{if(region!==p.region)changeRegion(p.region);clearGesture();selected=null;extraSelected=null;selectedMuseum=null;center=project((p.b[1]+p.b[3])/2,(p.b[0]+p.b[2])/2);scale=clampScale(Math.max(900,Math.min(W/(p.b[3]-p.b[1]),H/(project(0,p.b[2])[1]-project(0,p.b[0])[1]))*.85));sync();}});window.CASTLE_TERRAIN.init({redraw:schedule,selected:()=>selected||extraSelected});window.CASTLE_ACCURACY.init({redraw:schedule});window.CASTLE_MUSEUM_LAYER.init({redraw:schedule,select:selectMuseum,selected:()=>selectedMuseum,focus:m=>{if(region!==m.region)changeRegion(m.region);center=project(m.lon,m.lat);if(m.imported)scale=clampScale(Math.max(scale,900));selectMuseum(m);}});window.CASTLE_PREMIUM.init({refresh:()=>sync(),focus:c=>selectExtra(c),select:c=>selectExtra(c,false)});initVisitDate();initV5();initExtras();refreshSnapshot();new ResizeObserver(resize).observe(svg);const fullMapOverlayObserver=new ResizeObserver(syncFullMapInsets);fullMapOverlayObserver.observe($('#map-footer'));fullMapOverlayObserver.observe($('#startup-update'));if(prefs.startFull)setFullMap(true);else{resize();sync();}restoreInitialView();initOffline();initInfoSync();const openCastleFromIndex=(id,dialog)=>{const c=byId.get(Number(id)),e=EXTRA_CATALOG.find(x=>String(x.id)===id);if(!c&&!e)return;const normal=$('#detail'),extra=$('#premium-castle-detail');if(normal.open&&!confirm('別の城を開きます。未保存の記録は保存されません。続けますか？'))return;if(dialog.open)dialog.close();for(const d of [normal,extra])if(d.open)d.close();if(c){choose(c,true);fillDetails(c,groups[c.group]);}else window.CASTLE_PREMIUM.detail(e);};window.CASTLE_PEOPLE.setOpenCastle(openCastleFromIndex);window.CASTLE_GUIDE.setOpenCastle(openCastleFromIndex);window.CASTLE_GUIDE.initAtlas();initGeo();window.CASTLE_RAIL.init({redraw:schedule,focus:station=>{const normal=$('#detail'),extra=$('#premium-castle-detail');if(normal.open&&!confirm('城の詳細を閉じます。未保存の記録は保存されません。続けますか？'))return false;for(const d of [normal,extra])if(d.open)d.close();if(region!=='jp')changeRegion('jp');clearGesture();selected=null;extraSelected=null;selectedMuseum=null;center=project(station.lon,station.lat);scale=clampScale(Math.max(scale,window.CASTLE_RAIL.stationTier(station).minScale));window.CASTLE_RAIL.setLayer(true);sync();return true;}});window.CASTLE_SOURCE_REFRESH.init(VERSION);function initVisitCompare(){
+ const dlg=$('#visit-compare'),guide=window.CASTLE_GUIDE,museums=window.CASTLE_MUSEUM_LAYER;
+ if(!dlg)return;
+ const key=(c,m)=>`${m?'museum':'castle'}:${String(c.id)}`;
+ let slots=[],catalog=null;const cap=4;
+ const norm=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,x=>String.fromCharCode(x.charCodeAt(0)-96));
+ function loadCatalogue(){
+  if(catalog)return catalog;
+  const found=new Map();
+  for(const [list,m] of [[C,false],[EXTRA_CATALOG,false],[museums.catalogue(),true]])for(const c of list){
+   if(!c?.name||c.id==null)continue;const id=key(c,m);if(found.has(id))continue;
+   found.set(id,{id,c,m,name:norm(c.name),terms:norm([c.name,c.area,c.place,c.kind,c.siteCategory,c.reading,c.yomi,...(Array.isArray(c.aliases)?c.aliases:[])].filter(Boolean).join(' '))});
+  }
+  catalog=found;return catalog;
+ }
+ function restore(){
+  try{const saved=JSON.parse(sessionStorage.getItem('castle.visit-compare.v1')||'[]');if(Array.isArray(saved)){const all=loadCatalogue();slots=[...new Set(saved.filter(x=>typeof x==='string'&&all.has(x)))].slice(0,cap).map(x=>all.get(x));}}catch{}
+ }
+ function persist(){try{sessionStorage.setItem('castle.visit-compare.v1',JSON.stringify(slots.map(x=>x.id)));}catch{}}
+ function textValue(x){return typeof x==='string'?x.trim():typeof x==='number'&&Number.isFinite(x)?String(x):Array.isArray(x)?x.filter(y=>typeof y==='string'&&y.trim()).join(' ／ '):''}
+ function link(root,label,url){try{const u=new URL(url);if(u.protocol!=='https:')return;const a=el('a',label);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';root.append(a);}catch{}}
+ function field(value,source='',label='出典 ↗'){return {value:textValue(value),source,label};}
+ function openEntry(item){
+  dlg.close();if($('#list').open)$('#list').close();
+  if(item.m){museums.detail(item.c);return;}
+  if(typeof item.c.id==='string'){window.CASTLE_PREMIUM.detail(item.c);return;}
+  choose(item.c,true);fillDetails(item.c,groups[item.c.group]);
+ }
+ function toggle(c,m=false){
+  if(!c)return;const id=key(c,m),i=slots.findIndex(x=>x.id===id);
+  if(i>=0)slots.splice(i,1);
+  else if(slots.length<cap)slots.push(loadCatalogue().get(id)||{id,c,m});
+  else{ $('#vc-status').textContent='比較は4件までです。いずれかを外してください。';return; }
+  persist();render();
+ }
+ function show(c=null,m=false){
+  if(c&&!slots.some(x=>x.id===key(c,m))){if(slots.length<cap){slots.push(loadCatalogue().get(key(c,m))||{id:key(c,m),c,m});persist();}}
+  $('#vc-query').value='';$('#vc-date').value=$('#vc-date').value||localDay();render();if(!dlg.open)dlg.showModal();
+  if(c&&!slots.some(x=>x.id===key(c,m)))$('#vc-status').textContent='比較は4件までです。いずれかを外してから追加してください。';
+ }
+ function type(item){return item.m?museums.siteLabel(item.c):(groups[item.c.group]||'追加城郭');}
+ function pos(item){return item.m?museums.valid(item.c):validExtra(item.c);}
+ function info(item,first){
+  const {c,m}=item,b=guide.beginner(c),h=m?null:guide.history(c),a=h?.addition||{},d=m?c:RESEARCH[c.id]||{},r=m?null:guide.access(c),date=$('#vc-date').value||localDay(),official=d.official||c.official||'',closed=d.closed||a.closed||'',hours=d.hours||a.hours||'',fee=d.fee||a.fee||'';
+  let visitDate=field('登録された見学日条件なし');
+  try{const cal=window.CASTLE_CALENDAR.evaluate(d,date,m?c.region!=='eu':c.group!==3);const labels={closed:'休館条件に該当',warning:'注意・要確認',unknown:'要確認',clear:'登録休館条件に該当なし（営業保証ではない）'};visitDate=field([labels[cal.state]||'要確認',cal.reason,...(cal.active||[]).map(x=>x.text)].filter(Boolean).join(' ／ '),(cal.active||[]).find(x=>x.source)?.source||official);}catch{}
+  const km=pos(item)&&pos(first)?guide.distanceKm(first.c,c):Infinity;
+  return [
+   field([c.area,c.place,c.kind||a.kind||type(item)].filter(Boolean).join(' ／ ')),
+   field([b.label,b.reason,b.checked?'個別確認日：'+b.checked:''].filter(Boolean).join(' ／ '),b.source),
+   field(m?d.access||'': [r.label,r.route,r.detail].filter(Boolean).join(' ／ '),m?d.accessSource||official:r.source),
+   field(Number.isFinite(km)?item.id===first.id?'基準地点':km<1?'約 '+Math.round(km*1000)+' m':'約 '+km.toFixed(1)+' km':'座標未収録のため比較不可'),
+   visitDate,
+   field(hours,d.hoursSource||official),
+   field(closed,d.closedSource||official),
+   field(fee,d.feeSource||official),
+   field([d.notice,d.status,a.visitStatus].map(textValue).filter(Boolean).join(' ／ '),d.noticeSource||a.visitStatusSource||official),
+   field(m?d.exhibits:a.highlights||c.highlights,m?official:a.highlightsSource||a.historySource||c.historySource),
+   field(m?'施設の訪問記録には非対応':(typeof c.id==='string'?window.CASTLE_PREMIUM.isVisited(c):visited(c))?'訪問済み':'未訪問'),
+   field(official?'施設・自治体の公式案内':'登録されている個別資料',official||c.historySource||c.positionSource||c.sources?.[0]||c.source)
+  ];
+ }
+ const labels=['所在地・種類','初心者向け判定','交通・徒歩負担','最初の地点からの直線距離','指定日の公開条件','開館・公開時間','定休日','料金','公開制限・注意','見どころ','訪問記録','参照資料'];
+ function renderResults(){
+  const root=$('#vc-results');root.replaceChildren();const q=norm($('#vc-query').value.trim()),terms=q.split(/\s+/).filter(Boolean);
+  if(!terms.length){root.append(el('p','城名・史跡名・地域名を入力して比較候補を探せます。','detail-note'));return;}
+  const rows=[...loadCatalogue().values()].filter(x=>terms.every(t=>x.terms.includes(t))).sort((a,b)=>Number(b.name===q)-Number(a.name===q)||Number(b.name.startsWith(q))-Number(a.name.startsWith(q))||a.c.name.localeCompare(b.c.name,'ja'));
+  $('#vc-found').textContent=rows.length+'件'+(rows.length>30?'（先頭30件）':'');
+  for(const item of rows.slice(0,30)){const on=slots.some(x=>x.id===item.id),row=el('div',undefined,'vc-result'),copy=el('div');copy.append(el('strong',item.c.name),el('small',[item.c.area,type(item)].filter(Boolean).join(' ／ ')));const btn=action(on?'外す':'追加',()=>toggle(item.c,item.m));btn.setAttribute('aria-pressed',String(on));btn.setAttribute('aria-label',item.c.name+(on?'を比較から外す':'を比較に追加'));btn.disabled=!on&&slots.length>=cap;row.append(copy,btn);root.append(row);}
+ }
+ function render(){
+  $('#vc-status').textContent=slots.length+' / '+cap+'件選択中';$('#vc-found').textContent='';$('#vc-clear').disabled=!slots.length;
+  const root=$('#vc-table');root.replaceChildren();
+  if(!slots.length){root.append(el('p','地図で選んだ場所、または検索結果から最大4件を追加してください。','detail-note'));renderResults();return;}
+  const table=el('table'),head=el('thead'),hr=el('tr'),blank=el('th','比較項目');blank.scope='col';hr.append(blank);
+  for(const item of slots){const th=el('th');th.scope='col';th.append(el('strong',item.c.name),el('small',type(item)));const b=action('外す',()=>toggle(item.c,item.m));b.setAttribute('aria-label',item.c.name+'を比較から外す');th.append(b);hr.append(th);}
+  head.append(hr);table.append(head);const body=el('tbody'),all=slots.map(x=>info(x,slots[0]));
+  labels.forEach((label,i)=>{const row=el('tr'),th=el('th',label);th.scope='row';row.append(th);for(const list of all){const f=list[i],td=el('td',f.value||'個別情報の収録なし');if(f.source)link(td,f.label,f.source);row.append(td);}body.append(row);});
+  const bottom=el('tr'),th=el('th','詳細を確認');th.scope='row';bottom.append(th);
+  for(const item of slots){const td=el('td');td.append(action('詳細を見る',()=>openEntry(item)));if(pos(item)){const u=item.m?museums.apple(item.c):window.CASTLE_ACCURACY.apple(item.c);link(td,'Appleマップ ↗',u);}bottom.append(td);}
+  body.append(bottom);table.append(body);root.append(table);renderResults();
+ }
+ $('#vc-query').addEventListener('input',()=>{$('#vc-found').textContent='';renderResults();});
+ $('#vc-date').addEventListener('change',render);$('#vc-close').onclick=()=>dlg.close();
+ $('#vc-clear').onclick=()=>{slots=[];persist();render();};
+ $('#vc-open').onclick=()=>show();$('#vc-list-open').onclick=()=>show();$('#vc-selected').onclick=()=>show(selectedMuseum||extraSelected||selected,!!selectedMuseum);$('#vc-full').onclick=$('#vc-selected').onclick;
+ restore();
+}
+window.CASTLE_STARTUP_UPDATE.init(VERSION);initVisitCompare();
 })();

@@ -404,3 +404,26 @@ header .topbuttons .castle-bgm-start{font-size:11px;padding:5px;min-height:36px;
 
 /* Beginner advice: known difficult is distinct from insufficient information. */
 .beginner-rating[data-rating="recommended"]{border-left-color:#308458}.beginner-rating[data-rating="conditional"]{border-left-color:#ad7f29}.beginner-rating[data-rating="caution"]{border-left-color:#bd752b}.beginner-rating[data-rating="not_recommended"]{border-left-color:#c14d41}.beginner-rating[data-rating="unknown"]{border-left-color:var(--muted)}.beginner-tip{margin:10px 0;padding:9px 10px;background:var(--surface,var(--paper));border:1px solid var(--line);border-radius:8px}.beginner-tip strong{font-size:13px;margin:0}.beginner-overview{display:grid;grid-template-columns:1fr;gap:0;margin:8px 0;font-size:13px;line-height:1.55}.beginner-overview .guide-field{display:grid;grid-template-columns:minmax(0,1fr);padding:7px 0;border-bottom:1px solid var(--line);gap:3px}.beginner-overview dt{font-size:12px;color:var(--muted);font-weight:650}.beginner-overview dd{margin:0;overflow-wrap:anywhere}.beginner-rating .beginner-evidence{margin-top:8px}.beginner-overview .guide-missing{color:var(--muted)}
+
+/* Visit comparison: independent from visit records and travel-plan storage. */
+#visit-compare{width:min(96vw,1100px);max-width:1100px;max-height:90dvh;padding:16px;overflow:auto}
+#visit-compare .vc-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:12px 0}
+#visit-compare label{display:flex;flex-direction:column;gap:5px;font-weight:600}
+#visit-compare input{min-width:0;max-width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;color:var(--text);background:var(--surface,var(--paper))}
+#vc-status{font-weight:600;align-self:center}
+#vc-table{overflow:auto;max-height:56dvh;border:1px solid var(--line);border-radius:10px;background:var(--surface,var(--paper));overscroll-behavior:contain}
+#vc-table table{width:100%;border-collapse:separate;border-spacing:0;font-size:.9rem;line-height:1.55}
+#vc-table th,#vc-table td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
+#vc-table thead th{position:sticky;top:0;z-index:2;background:var(--paper);min-width:12rem}
+#vc-table tr>th:first-child{position:sticky;left:0;z-index:1;min-width:7rem;max-width:9rem;background:var(--paper);font-weight:600}
+#vc-table thead th:first-child{z-index:3}
+#vc-table td{min-width:12rem;overflow-wrap:anywhere}
+#vc-table th small,#vc-table th button,#vc-table td a{display:block;margin-top:6px}
+#vc-table td a{color:var(--accent);font-size:.85em}
+#vc-table button,#vc-results button{min-height:40px}
+#vc-table>p{padding:12px}
+#visit-compare .vc-search{margin-top:20px}
+#vc-results .vc-result{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+#vc-results .vc-result small{display:block;color:var(--muted);margin-top:3px}
+#vc-results .vc-result button{flex:none}
+@media(max-width:600px){#visit-compare{width:calc(100vw - 16px);padding:12px}#vc-table th,#vc-table td{padding:9px}#vc-table tr>th:first-child{min-width:5.5rem;max-width:6.5rem}#vc-table thead th,#vc-table td{min-width:10.5rem}#vc-table{max-height:52dvh}}
