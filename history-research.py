@@ -13,6 +13,8 @@ net=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(net)
 bspec=importlib.util.spec_from_file_location('history_bulk', HERE/'history-bulk.py')
 bulk=importlib.util.module_from_spec(bspec); bspec.loader.exec_module(bulk)
+jspec=importlib.util.spec_from_file_location('history_japan_search', HERE/'history-japan-search.py')
+archive=importlib.util.module_from_spec(jspec);jspec.loader.exec_module(archive)
 GOV="kunishitei.bunka.go.jp"
 JH="japan-heritage.bunka.go.jp"
 GOV_POLICY="https://kunishitei.bunka.go.jp/top/policy"
@@ -201,7 +203,8 @@ def fetch(row,url):
         if "html" not in headers.get("Content-Type","").lower(): return {"status":"non_html_manual","url":url}
         return extract(row,url,raw,headers,final)
     except Exception as e:
-        return {"status":"unavailable","url":url,"reason":type(e).__name__+": "+str(e)[:180]}
+        reason=type(e).__name__+": "+str(e)[:180]
+        return {"status":"access_restricted" if "robots" in reason.lower() else "unavailable","url":url,"reason":reason}
 def discover(row):
     """Search Wikipedia's public API only for possible individually named sources.
     Search matches are not location verification and never count as a history."""
@@ -281,6 +284,7 @@ def process(row,old,municipal=None):
     elif refs or any(x.get("discovered") for x in observations): status="source_found"
     elif not urls: status="no_registered_individual_source"
     elif any(x["status"]=="unavailable" for x in observations): status="retry"
+    elif any(x["status"]=="access_restricted" for x in observations): status="access_restricted"
     else: status="no_usable_description"
     pending=any(u not in {x.get("requestedUrl",x["url"]) for x in observations if x["status"]!="unavailable"} for u in urls)
     pending=pending or any(u not in {x.get("requestedUrl",x["url"]) for x in observations} for o in observations for u in o.get("discovered",[]))
@@ -308,9 +312,10 @@ def selftest():
     assert locality_match("埼玉県","川越城","https://www.city.kawagoe.saitama.jp/museum/")
     assert not locality_match("東京都","川越城","https://www.city.kawagoe.saitama.jp/museum/")
     bulk.selftest()
+    archive.selftest()
     print("Fixture tests passed")
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--municipal-data",type=pathlib.Path);p.add_argument("--limit",type=int,default=720);p.add_argument("--wiki-requests",type=int,default=0);p.add_argument("--enable-wikidata-api",action="store_true");p.add_argument("--offline",action="store_true");p.add_argument("--selftest",action="store_true");a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--municipal-data",type=pathlib.Path);p.add_argument("--limit",type=int,default=720);p.add_argument("--wiki-requests",type=int,default=0);p.add_argument("--enable-wikidata-api",action="store_true");p.add_argument("--archive-requests",type=int,default=20);p.add_argument("--offline",action="store_true");p.add_argument("--selftest",action="store_true");a=p.parse_args()
     selftest()
     if a.selftest: return
     if not a.repo: p.error("--repo required")
@@ -358,12 +363,27 @@ def main():
     for rid in wd_checked:
         row=row_map[rid];store(row,apply_observation(previous.get(rid,{}),row,wd_matches.get(rid),wikidataChecked=True))
     flush()
-    now=stamp(); pending=[r for r in rows if r["gaps"] and (r["id"] not in previous or previous[r["id"]].get("nextCheck","")<=now or any(u not in {x.get("requestedUrl",x["url"]) for x in previous[r["id"]].get("observations",[])} for u in direct_urls(r)))]
+    archive_checked,archive_found,archive_stats=(set(),{}, {}) if a.offline or not a.archive_requests else archive.lookup(rows,previous,fetch_json,norm,fact_events,safe_url,kind,locality_match,limit=max(0,min(a.archive_requests,20)))
+    for rid in archive_checked|set(archive_found):
+        row=row_map[rid]
+        old=previous.get(rid,{})
+        store(row,apply_observation(old,row,archive_found.get(rid),japanSearchChecked=rid in archive_checked))
+    flush()
+    now=stamp(); pending=[r for r in rows if r["gaps"] and (r["id"] not in previous or previous[r["id"]].get("nextCheck","")<=now or any(u not in {x.get("requestedUrl",x["url"]) for x in previous[r["id"]].get("observations",[])} for u in remaining_urls(r,previous[r["id"]])[1]))]
     pending.sort(key=lambda r:(previous.get(r["id"],{}).get("attempts",0),not any(kind(u) in ("national","japan_heritage") for u in direct_urls(r)),r["id"]))
     # Keep a separate queue per host: one active job per primary origin,
     # while distinct origins proceed concurrently. Existing robots/crawl delays remain authoritative.
     groups=defaultdict(deque)
-    for row in pending:groups[primary_host(row,previous.get(row["id"],{}))].append(row)
+    # First classify rows with no registered or newly discovered source without consuming network slots.
+    for row in pending:
+        old=previous.get(row["id"],{})
+        urls,todo=remaining_urls(row,old)
+        if not todo:
+            if not old or (not urls and old.get("status") in (None,"bulk_lookup_only")):
+                store(row,apply_observation(old,row,None,status="no_registered_individual_source" if not urls else "no_new_source",lastChecked=stamp(),nextCheck=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(days=7)).isoformat(timespec="seconds")))
+            continue
+        groups[primary_host(row,old)].append(row)
+    flush()
     deadline=time.monotonic()+22*60
     maximum=0 if a.offline else max(1,min(a.limit,1200)); completed=0; started=0
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
@@ -394,7 +414,7 @@ def main():
     # Preview contains licensed evidence only, never marks an entry as reviewed.
     preview={id:{"name":r["name"],"area":r["area"],"candidate":next((o for o in r["observations"] if o["status"]=="licensed_candidate" and o.get("kind")!="wiki_ccby_sa"),next(o for o in r["observations"] if o["status"]=="licensed_candidate"))} for id,r in records.items() if r["status"]=="licensed_candidate"}
     (root/"story-auto-data.js").write_text("'use strict';\n// Machine-extracted official evidence. NOT editorially reviewed.\nwindow.CASTLE_STORY_AUTO_EVIDENCE="+json.dumps(preview,ensure_ascii=False,separators=(",",":")).replace("\u2028","\\u2028").replace("\u2029","\\u2029")+";\n",encoding="utf-8")
-    report={"updated":stamp(),"scope":len(rows),"structuralPass":audit["summary"]["passesStructuralGate"],"structuralGaps":audit["summary"]["requiresFurtherWork"],"attempted":len(records),"unattemptedGaps":sum(bool(r["gaps"]) and r["id"] not in records for r in rows),"statusCounts":dict(counts),"batch":completed,"directAttempted":sum(x.get("attempts",0)>0 for x in records.values()),"bulkWikiCheckedCount":sum(bool(x.get("bulkWikiTitles")) for x in records.values()),"machineEvidenceCount":len(preview),"dumpMatched":dump.get("matched",0),"dumpImportedThisRun":dump_added,"dumpScanComplete":bool(dump.get("complete")),**bulkstats,**wdstats,**dict(_STATS),"matchedMunicipalNarratives":len(municipal),"publicationEligible":False,"notice":"Machine evidence is not a completed or editorially verified story. Never publish automatically."}
+    report={"updated":stamp(),"scope":len(rows),"structuralPass":audit["summary"]["passesStructuralGate"],"structuralGaps":audit["summary"]["requiresFurtherWork"],"attempted":len(records),"unattemptedGaps":sum(bool(r["gaps"]) and r["id"] not in records for r in rows),"statusCounts":dict(counts),"batch":completed,"directAttempted":sum(x.get("attempts",0)>0 for x in records.values()),"individualSourceRequestsRecorded":sum(any(o.get("requestedUrl") for o in x.get("observations",[])) for x in records.values()),"japanSearchCheckedTotal":sum(bool(x.get("japanSearchChecked")) for x in records.values()),"japanSearchMatchedTotal":sum(any(o.get("kind")=="japan_search_reference" for o in x.get("observations",[])) for x in records.values()),"bulkWikiCheckedCount":sum(bool(x.get("bulkWikiTitles")) for x in records.values()),"machineEvidenceCount":len(preview),"dumpMatched":dump.get("matched",0),"dumpImportedThisRun":dump_added,"dumpScanComplete":bool(dump.get("complete")),**bulkstats,**wdstats,**archive_stats,**dict(_STATS),"matchedMunicipalNarratives":len(municipal),"publicationEligible":False,"notice":"Machine evidence is not a completed or editorially verified story. Never publish automatically."}
     save(root/"history-research-progress.json",report)
     print(json.dumps(report,ensure_ascii=False))
 if __name__=="__main__": main()
