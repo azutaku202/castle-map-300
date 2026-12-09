@@ -19,7 +19,7 @@ function migrateBgmLevel(raw,done){const c=settings(raw);if(!done&&Number.isFini
 let cfg=settings(null);try{cfg=migrateBgmLevel(JSON.parse(localStorage.getItem(KEY)||'null'),localStorage.getItem('castle-bgm-level-10119')==='1');localStorage.setItem(KEY,JSON.stringify(cfg));localStorage.setItem('castle-bgm-level-10119','1');if(localStorage.getItem('castle-se-level-10118')!=='1'){if(cfg.seVolume===12)cfg.seVolume=45;localStorage.setItem(KEY,JSON.stringify(cfg));localStorage.setItem('castle-se-level-10118','1')}}catch{}
 const $=id=>document.getElementById(id),status=$('castle-bgm-status'),dlg=$('castle-bgm-consent'),toggle=$('castle-bgm-enabled'),volume=$('castle-bgm-volume'),volumeOut=$('castle-bgm-volume-value'),saveBtn=$('castle-bgm-save'),promptStatus=$('castle-bgm-prompt-status'),accept=$('castle-bgm-accept'),skip=$('castle-bgm-skip');
 if(!dlg||!toggle||!volume)return;
-let ctx=null,autoAttempted=false,active=true,items=new Map(),reading=null,job=null,serial=0,request=null,source=null,sourceGain=null,master=null,failed=null,currentId=null,storageError=false,gameResult=false,retiring=new Set(),decoded=new Map(),lastFx=-1000,ownIds=new Set(),sharedIds=new Set(),deleteBusy=false,failedIds=new Set(),lastError='',sessionTimer=null;
+let ctx=null,autoAttempted=false,active=true,items=new Map(),reading=null,job=null,serial=0,request=null,source=null,sourceGain=null,master=null,failed=null,currentId=null,storageError=false,gameResult=false,retiring=new Set(),decoded=new Map(),lastFx=-1000,lastFxKind='',lastGesture=-Infinity,fxSerial=0,ownIds=new Set(),sharedIds=new Set(),deleteBusy=false,failedIds=new Set(),lastError='',sessionTimer=null;
 function audioSession(on){setAudioSession(navigator,on)}
 function wantsMusic(){return cfg.choice==='accepted'&&cfg.enabled&&cfg.volume>0&&active&&!document.hidden&&!!scene()}
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(cfg))}catch{}}
@@ -40,7 +40,46 @@ function autoStart(){if(wantsMusic())unlock(false)}
 function recover(){if(cfg.choice!=='accepted'||!items.size&&!reading){openPrompt();return}failedIds.clear();failed=null;lastError='';decoded.clear();stop();if(wantsMusic()){try{if(navigator.audioSession)navigator.audioSession.type='ambient'}catch{}clearTimeout(sessionTimer);sessionTimer=setTimeout(()=>{if(wantsMusic()){audioSession(true);sync()}},0)}unlock(true);void load();sync()}
 function scene(){const region=document.querySelector('[data-region="eu"][aria-pressed="true"]')?'eu':'jp';return route(region,[...document.querySelectorAll('dialog[open]')].map(x=>x.id),cfg.mode,gameResult)}
 function sync(){const wanted=wantsMusic()?choose(scene(),new Map([...items].filter(([id])=>!failedIds.has(id))),cfg.mode):null;if(!wanted){if(request||source||retiring.size)stop();if(!wantsMusic())audioSession(false);ui();return}if(!ctx||ctx.state!=='running'){ui();return}master.gain.setTargetAtTime(cfg.volume/100,ctx.currentTime,.12);if(wanted===currentId){if(request){serial++;request=null}ui();return}if(wanted===request||wanted===failed)return;request=wanted;const generation=++serial,entry=items.get(wanted);getBuffer(wanted,entry).then(buffer=>{if(generation!==serial||request!==wanted||!active||document.hidden||!cfg.enabled||ctx.state!=='running'){if(generation===serial)request=null;return}const next=ctx.createBufferSource(),gain=ctx.createGain(),t=ctx.currentTime;next.buffer=buffer;next.loop=true;gain.gain.value=0;next.connect(gain);gain.connect(master);next.start();gain.gain.linearRampToValueAtTime(1,t+.45);if(source)fadeOut(source,sourceGain);source=next;sourceGain=gain;currentId=wanted;request=null;failed=null;ui()}).catch(error=>{if(generation===serial){request=null;failed=wanted;failedIds.add(wanted);lastError=String(error?.message||error||'デコード失敗').slice(0,180);console.warn('Castle BGM',wanted,lastError);ui();sync()}})}
-function effect(kind='select'){if(!cfg.se||!cfg.seVolume||!active||document.hidden||!ctx||ctx.state!=='running'||performance.now()-lastFx<110)return;lastFx=performance.now();const pitches=kind==='region'?[392,523]:[523,659],t=ctx.currentTime;for(let i=0;i<pitches.length;i++){const o=ctx.createOscillator(),g=ctx.createGain(),at=t+i*.045;o.type='sine';o.frequency.value=pitches[i];g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(Math.max(.0002,cfg.seVolume/100*.30),at+.008);g.gain.exponentialRampToValueAtTime(.0001,at+.11);o.connect(g);g.connect(ctx.destination);o.start(at);o.stop(at+.12);o.onended=()=>{o.disconnect();g.disconnect()}}}
+// Original synthesized UI earcons; frequency, delay, duration, gain, waveform, optional slide.
+const UI_FX=Object.freeze({
+ tap:[[420,0,.065,.12,'triangle',360]],
+ select:[[523,0,.085,.16,'sine'],[659,.045,.10,.17,'sine']],
+ open:[[330,0,.115,.16,'triangle',415],[523,.045,.13,.19,'sine',659],[784,.095,.11,.09,'sine']],
+ close:[[659,0,.085,.16,'sine',523],[392,.045,.13,.17,'triangle',294]],
+ region:[[392,0,.095,.17,'sine'],[523,.055,.115,.18,'sine']],
+ tab:[[587,0,.07,.15,'sine'],[740,.033,.08,.10,'sine']],
+ zoomIn:[[440,0,.085,.13,'sine',670]],
+ zoomOut:[[540,0,.085,.13,'sine',345]],
+ on:[[440,0,.075,.13,'triangle'],[660,.04,.09,.14,'sine']],
+ off:[[500,0,.075,.13,'sine'],[330,.04,.09,.12,'triangle']],
+ confirm:[[523,0,.105,.15,'sine'],[659,.055,.12,.16,'sine'],[784,.115,.16,.16,'sine']],
+ undo:[[440,0,.08,.13,'triangle',340],[392,.042,.085,.1,'sine']],
+ search:[[490,0,.075,.12,'sine',570]],
+ link:[[660,0,.085,.12,'sine',810]],
+ reset:[[370,0,.08,.12,'triangle'],[440,.045,.09,.14,'sine']],
+ visit:[[392,0,.17,.16,'triangle'],[523,.12,.16,.17,'triangle'],[659,.24,.16,.17,'triangle'],[784,.36,.48,.16,'triangle'],[523,.36,.48,.10,'sine'],[659,.36,.48,.10,'sine'],[262,.36,.48,.07,'sine'],[1047,.44,.32,.08,'sine']]
+});
+function effect(kind='select'){
+ if(!cfg.se||!cfg.seVolume||!active||document.hidden)return;
+ if(!Object.prototype.hasOwnProperty.call(UI_FX,kind))kind='tap';
+ const now=performance.now(),priority=['open','close','confirm','visit'].includes(kind);
+ if(lastFxKind==='visit'&&kind!=='visit'&&now-lastFx<850)return;
+ if(kind!=='visit'&&now-lastFx<(priority&&kind!==lastFxKind?0:85))return;
+ if(!ctx||ctx.state==='closed')return;
+ const request=++fxSerial,captured=ctx;lastFx=now;lastFxKind=kind;
+ const play=()=>{
+  if(request!==fxSerial||captured!==ctx||ctx.state!=='running'||!cfg.se||!cfg.seVolume||!active||document.hidden||performance.now()-now>450)return;
+  const t=ctx.currentTime;
+  for(const [freq,delay,duration,level,type,end] of UI_FX[kind]){
+   try{const o=ctx.createOscillator(),g=ctx.createGain(),at=t+delay,peak=Math.max(.0002,cfg.seVolume/100*level);
+    o.type=type;o.frequency.setValueAtTime(freq,at);if(end)o.frequency.exponentialRampToValueAtTime(end,at+duration*.80);
+    g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(peak,at+.008);g.gain.exponentialRampToValueAtTime(.0001,at+duration);
+    o.connect(g);g.connect(ctx.destination);o.onended=()=>{o.disconnect();g.disconnect()};o.start(at);o.stop(at+duration+.012);
+   }catch{}
+  }
+ };
+ if(ctx.state==='running')play();else if(now-lastGesture<450)resumeAudio(ctx,play);
+}
 function openPrompt(){failed=null;promptStatus.textContent='選曲済み '+TRACKS.length+' 曲。OFFLINEの保存音源を優先利用し、不足分だけ保存します。全曲約 '+(TRACKS.reduce((a,t)=>a+t.size,0)/1048576).toFixed(1)+' MiB。';if(!dlg.open)dlg.showModal();ui();void load()}
 async function download(){if(job)return;unlock();job=new AbortController();const j=job;ui();try{await load();for(const t of TRACKS){if(j.signal.aborted)throw Error('中止');if(items.has(t.id)){try{await validate(items.get(t.id).blob,t);continue}catch{items.delete(t.id)}}if(!navigator.onLine)throw Error('不足分の保存にはWi-Fi接続が必要です');promptStatus.textContent='保存中 '+(items.size+1)+' / '+TRACKS.length+'：'+t.title;const u=new URL('/offline-tools/'+t.file,location.origin);u.searchParams.set('offline-install','4.1.63');const r=await fetch(u,{cache:'no-store',redirect:'error',signal:j.signal});if(!r.ok)throw Error('配布音源を取得できません');const blob=await r.blob();const raw=await validate(blob,t);const AC=window.OfflineAudioContext||window.webkitOfflineAudioContext;if(AC){const b=await decode(new AC(1,1,24000),raw);if(!b||b.duration<1||b.duration>600)throw Error('音源を再生できません')}const row={id:t.id,blob,compression:'gzip',packHash:t.sha256,savedAt:Date.now()};await put(row);ownIds.add(t.id);items.set(t.id,row)}if(j.signal.aborted)throw Error('中止');cfg.choice='accepted';cfg.enabled=true;persist();failed=null;dlg.close();sync()}catch(e){promptStatus.textContent=j.signal.aborted?'保存を中止しました。保存済みの曲は次回再利用します。':'保存できません：'+String(e.message||e)+'。再試行できます。'}finally{job=null;ui()}}
 function decline(){if(job){job.abort();return}if(cfg.choice==='pending'){cfg.choice='declined';cfg.enabled=false;persist()}dlg.close();sync()}
@@ -56,7 +95,59 @@ volume.oninput=()=>{cfg.volume=Number(volume.value);persist();failed=null;sync()
 saveBtn.onclick=openPrompt;accept.onclick=()=>void download();skip.onclick=decline;dlg.addEventListener('cancel',e=>{e.preventDefault();decline()});
 $('castle-bgm-retry').onclick=recover;
 const list=$('castle-bgm-credits');for(const t of TRACKS){const p=document.createElement('li'),a=document.createElement('a');a.href=t.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=t.title+' / '+t.author;p.append(a);list.append(p)}
-for(const name of ['pointerdown','pointerup','touchend','click','keydown'])document.addEventListener(name,e=>{if(e.isTrusted===false)return;unlock(true);sync()},{capture:true,passive:true});
+for(const name of ['pointerdown','pointerup','touchend','click','keydown'])document.addEventListener(name,e=>{if(e.isTrusted===false)return;lastGesture=performance.now();unlock(true);sync()},{capture:true,passive:true});
+// Feedback follows real state changes. The game retains its own in-game audio.
+const controls='button,[role="button"],[role="tab"],a[href],summary';
+function controlKind(el,wasExpanded,wasPressed){
+ const id=el.id||'',expanded=el.getAttribute('aria-expanded'),pressed=el.getAttribute('aria-pressed');
+ if(expanded!==null&&expanded!==wasExpanded)return expanded==='true'?'open':'close';
+ if(el.tagName==='SUMMARY')return el.parentElement?.open?'open':'close';
+ if(id==='full-map')return pressed==='true'?'open':'close';
+ if(['clear','full-clear','map-search-clear','people-back'].includes(id))return 'close';
+ if(['zoom-in','outline-zoom','map-choice-zoom'].includes(id))return 'zoomIn';
+ if(id==='zoom-out')return 'zoomOut';
+ if(id==='reset'||/reset|clear-focus/.test(id))return 'reset';
+ if(/undo/.test(id))return 'undo';
+ if(el.matches('[data-region]')||id==='full-region')return 'region';
+ if(el.matches('[role="tab"]')||/(?:^|-)tab(?:-|$)/.test(id))return 'tab';
+ if(pressed!==null&&pressed!==wasPressed)return pressed==='true'?'on':'off';
+ return el.tagName==='A'?'link':'tap';
+}
+function deferredControl(kind){
+ const mark=fxSerial;setTimeout(()=>{if(mark===fxSerial&&active&&!document.hidden)effect(typeof kind==='function'?kind():kind)},0);
+}
+document.addEventListener('click',e=>{
+ if(!e.isTrusted)return;
+ const el=e.target?.closest?.(controls);
+ if(!el||el.matches(':disabled,[aria-disabled="true"]')||el.closest('#castle-game-dialog'))return;
+ const expanded=el.getAttribute('aria-expanded'),pressed=el.getAttribute('aria-pressed');
+ deferredControl(()=>controlKind(el,expanded,pressed));
+},true);
+document.addEventListener('change',e=>{
+ if(!e.isTrusted)return;
+ const el=e.target;if(!el?.matches?.('select,input[type="checkbox"],input[type="radio"],input[type="range"],input[type="date"],input[type="color"]')||el.closest('#castle-game-dialog')||el.id==='castle-se-enabled')return;
+ deferredControl(el.matches('input[type="checkbox"],input[type="radio"]')?(el.checked?'on':'off'):'select');
+},true);
+document.addEventListener('keydown',e=>{
+ if(e.isTrusted&&!e.repeat&&e.key==='Enter'&&e.target?.matches?.('input[type="search"]'))deferredControl('search');
+},true);
+new MutationObserver(records=>{
+ const changes=new Map();
+ for(const r of records){
+  const el=r.target,attr=r.attributeName;
+  if(attr==='open'&&['DIALOG','DETAILS'].includes(el.tagName)||attr==='aria-expanded'&&el.matches('button,[role="button"]')){
+   if(!changes.has(el))changes.set(el,r);
+  }
+ }
+ let opened=false,closed=false;
+ for(const [el,r] of changes){
+  const was=r.attributeName==='open'?r.oldValue!==null:r.oldValue==='true';
+  const is=r.attributeName==='open'?el.open:el.getAttribute('aria-expanded')==='true';
+  if(was===is)continue;if(is)opened=true;else closed=true;
+ }
+ if(opened)effect('open');else if(closed)effect('close');
+}).observe(document.body,{subtree:true,attributes:true,attributeOldValue:true,attributeFilter:['open','aria-expanded']});
+
 $('castle-bgm-start').onclick=recover;
 let scheduled=false;new MutationObserver(records=>{if(!records.some(r=>r.target.tagName==='DIALOG'||r.target.matches?.('[data-region]')))return;if(!scheduled){scheduled=true;requestAnimationFrame(()=>{scheduled=false;sync()})}}).observe(document.body,{subtree:true,attributes:true,attributeFilter:['open','aria-pressed']});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(sessionTimer);stop();decoded.clear();audioSession(false)}else{autoAttempted=false;failed=null;failedIds.clear();lastError='';autoStart();sync()}ui()});window.addEventListener('pagehide',()=>{active=false;clearTimeout(sessionTimer);stop();decoded.clear();audioSession(false)});window.addEventListener('pageshow',()=>{active=true;autoAttempted=false;failed=null;autoStart();if(cfg.choice==='accepted')void load();sync()});dlg.addEventListener('close',()=>sync());

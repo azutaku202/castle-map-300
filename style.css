@@ -348,3 +348,37 @@ header .topbuttons .castle-bgm-start{font-size:11px;padding:5px;min-height:36px;
  #app.full-map #full-selection{bottom:calc(var(--full-map-footer-height) + 96px)}
  #app.full-map #current-location-panel{bottom:calc(var(--full-map-footer-height) + 142px)}
 }
+
+
+/* v10.1.32: interaction feedback without altering map geometry. */
+:root{--castle-ui-ease:cubic-bezier(.2,.78,.23,1);--castle-ui-enter:220ms;--castle-ui-exit:165ms}
+@media (prefers-reduced-motion:no-preference){
+ :root:not([data-motion-effects=off]) :is(button,a[href],summary,[role=button],[role=tab]):not(:disabled){transition:scale 100ms var(--castle-ui-ease)}
+ :root:not([data-motion-effects=off]) :is(button,a[href],summary,[role=button],[role=tab]):not(:disabled):active{scale:.965}
+ :root:not([data-motion-effects=off]) :is(button,[role=tab])[aria-pressed=true]{transition:scale 100ms var(--castle-ui-ease),background-color 140ms ease,color 140ms ease}
+ :root:not([data-motion-effects=off]) dialog[open]{animation:castleUiDialogEnter var(--castle-ui-enter) var(--castle-ui-ease) both}
+ :root:not([data-motion-effects=off]) dialog[open]::backdrop{animation:castleUiBackdropEnter var(--castle-ui-enter) ease-out both}
+ :root:not([data-motion-effects=off]) details[open]>:not(summary){animation:castleUiDisclosure 160ms var(--castle-ui-ease) both}
+}
+@keyframes castleUiDialogEnter{from{opacity:.15;scale:.975;translate:0 9px}to{opacity:1;scale:1;translate:0 0}}
+@keyframes castleUiBackdropEnter{from{opacity:0}to{opacity:1}}
+@keyframes castleUiDisclosure{from{opacity:.25;translate:0 -3px}to{opacity:1;translate:0 0}}
+/* Discrete transitions preserve native dialog semantics; unsupported browsers use entry animation. */
+@supports (transition-behavior:allow-discrete) and (overlay:auto){
+ @media (prefers-reduced-motion:no-preference){
+  :root:not([data-motion-effects=off]) dialog{
+   animation:none!important;opacity:0;scale:.975;translate:0 9px;
+   transition:opacity var(--castle-ui-exit) ease-in,scale var(--castle-ui-exit) ease-in,translate var(--castle-ui-exit) ease-in,display var(--castle-ui-exit) allow-discrete,overlay var(--castle-ui-exit) allow-discrete;
+  }
+  :root:not([data-motion-effects=off]) dialog[open]{opacity:1;scale:1;translate:0 0;transition-duration:var(--castle-ui-enter);transition-timing-function:var(--castle-ui-ease)}
+  :root:not([data-motion-effects=off]) dialog::backdrop{animation:none!important;opacity:0;transition:opacity var(--castle-ui-exit) ease-in,display var(--castle-ui-exit) allow-discrete,overlay var(--castle-ui-exit) allow-discrete}
+  :root:not([data-motion-effects=off]) dialog[open]::backdrop{opacity:1;transition-duration:var(--castle-ui-enter)}
+  @starting-style{
+   :root:not([data-motion-effects=off]) dialog[open]{opacity:0;scale:.975;translate:0 9px}
+   :root:not([data-motion-effects=off]) dialog[open]::backdrop{opacity:0}
+  }
+  :root:not([data-motion-effects=off]) #map-display-tools{opacity:1;scale:1;translate:0 0;transform-origin:top right;transition:opacity 150ms ease,scale 150ms var(--castle-ui-ease),translate 150ms var(--castle-ui-ease),display 150ms allow-discrete}
+  :root:not([data-motion-effects=off]) #map-display-tools[hidden]{opacity:0;scale:.98;translate:0 -5px}
+  @starting-style{ :root:not([data-motion-effects=off]) #map-display-tools:not([hidden]){opacity:0;scale:.98;translate:0 -5px} }
+ }
+}
