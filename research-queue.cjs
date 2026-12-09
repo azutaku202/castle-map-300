@@ -4,7 +4,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const registry=require('./source-registry.json');
 global.window=global;
-for(const f of ['data.js','premium-data.js','research.js','extras.js','accuracy-data.js','museum-data.js','guide-data.js','guide.js','museums.js'])require('./'+f);
+for(const f of ['data.js','premium-data.js','research.js','extras.js','accuracy-data.js','museum-data.js','castle-directory-data.js','historic-spots.js','guide-data.js','guide.js','museums.js'])require('./'+f);
 const out=process.argv[2]||'research-work';
 const areas=new Map([...CASTLES,...CASTLE_PREMIUM_DATA].map(c=>[String(c.id),c.area]));
 const tasks=[];
@@ -23,6 +23,7 @@ for(const m of CASTLE_MUSEUM_LAYER.catalogue()){
  if(!fields.length)continue;
  add('facility:'+m.id,m.name,m.area,'facility',fields,[m.official,...(m.sources||[])],2+Math.min(3,fields.length));
 }
+for(const [type,rows] of [['castle',[...CASTLES,...CASTLE_PREMIUM_DATA,...CASTLE_DIRECTORY_DATA]],['facility',CASTLE_MUSEUM_LAYER.catalogue()]])for(const c of rows){const a=CASTLE_GUIDE.beginnerAudit(c,type==='facility',false);if(a.missing.length)add('beginner:'+type+':'+c.id,c.name,c.area,'beginner',a.missing,a.sources,2+a.missing.length);}
 if(new Set(tasks.map(t=>t.id)).size!==tasks.length)throw Error('duplicate task IDs');
 // Heavy tasks go first within priority; least-loaded lane receives next task.
 const lanes=Array.from({length:12},(_,i)=>({lane:i+1,weight:0,count:0}));

@@ -23,6 +23,7 @@ jobs:
           node audit.cjs
           node source-registry.cjs
           node research-queue.cjs research-work
+          node beginner-audit.cjs research-work
       - name: Upload review assignments
         uses: actions/upload-artifact@v4
         with:

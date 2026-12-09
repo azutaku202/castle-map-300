@@ -15,6 +15,24 @@ function grade(w){return w<=10?1:w<=20?2:w<=40?3:4;}
 function access(c){const d=data(c),a=A[c.id]||{};const now=new Date(),month=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');if(!a.ratingBlocked&&Number.isInteger(a.level)&&a.level>=1&&a.level<=4&&a.ratingMonth===month&&(new Set(a.ratingSources||[]).size>=4||(new Set(a.ratingSources||[]).size>=2&&['weekday-out','weekday-return','weekend-out','weekend-return'].every(x=>a.ratingCoverage?.includes(x)))))return {kind:'verified',grade:a.level,label:'アクセス'+labels[a.level],detail:a.ratingReason,route:a.route||d.route,source:a.accessSource||d.accessSource};const segment=walkSegments[c.id];const today=month+'-'+String(now.getDate()).padStart(2,'0');const seasonalExpired=typeof a.walkValidUntil==='string'&&today>a.walkValidUntil;const w=seasonalExpired?null:Number.isFinite(a.walk)?a.walk:typeof d.walk==='number'&&Number.isFinite(d.walk)?d.walk:segment?.minutes??null;const u=a.walkSource||a.accessSource||d.accessSource;if(w!==null&&w>=0&&u)return {kind:'walk',grade:grade(w),label:(a.routeScope==='trailhead_only'?'登山口までの区間：':'徒歩負担：')+labels[grade(w)]+'（暫定）',detail:(a.walkSegment?a.walkSegment+'：':segment&&!Number.isFinite(a.walk)&&!Number.isFinite(d.walk)?segment.segment+'：':'公式案内の一経路：')+'徒歩約'+w+'分。登城・運行間隔・乗換・帰路・代替経路は別に確認。',route:a.route||d.route,source:u};if(a.walkDistance?.text&&a.walkDistance?.source)return {kind:'distance',grade:0,label:'総合評価：未判定',detail:a.walkDistance.segment+'：'+a.walkDistance.text+'（出典の距離表記。徒歩時間に換算しない）',route:a.route||d.route,source:a.accessSource||a.walkDistance.source};const st=d.stationCandidate;if(st&&Number.isFinite(st.km)&&!st.notSuggested&&st.km<=10)return {kind:'distance',grade:0,label:'総合評価：未判定',detail:'駅候補 '+st.name+' ／ 直線約'+st.km.toFixed(1)+'km。実際の徒歩経路・運行状況・登城口とは異なる。',route:a.route||d.route,source:a.accessSource||d.accessSource};return {kind:'pending',grade:0,label:'総合評価：未判定',detail:'判断に必要な往復時刻表・歩行条件が未照合。',route:a.route||d.route,source:a.accessSource||d.accessSource};}
 // Visitor recommendation is distinct from confirmed physical difficulty.
 const BEGINNER_RESEARCH=[
+{"names":["五稜郭","五稜郭跡"],"area":"北海道","key":"recommended","reason":"函館バスの五稜郭公園入口から徒歩約10分。園内の遺構と箱館奉行所の展示を合わせて見学しやすい。園路や積雪、交通の運行状況は事前確認。","source":"https://www.city.hakodate.hokkaido.jp/docs/2014012100700/","sources":["https://www.city.hakodate.hokkaido.jp/docs/2014021000039/"],"details":{"public":"公園・史跡の見学案内あり","access":"五稜郭公園入口から徒歩約10分","learning":"箱館奉行所の歴史・復元展示","walk":"公園内の歩行・積雪条件は個別確認"},"checked":"2026-12-09"},
+{"names":["箱館奉行所"],"area":"北海道","key":"recommended","reason":"函館バスの警察署前から約8分。復元建築、歴史展示、映像を一緒に見学できます。開館時間は季節によって異なります。","source":"https://hakodate-bugyosho.jp/access/","sources":["https://www.city.hakodate.hokkaido.jp/hakosuku-map/info/2025022700156/"],"details":{"public":"開館時間・休館日を公式掲載","access":"警察署前バス停から徒歩約8分","learning":"再現・歴史発見・映像・建築復元の展示","walk":"公式のバス停からの徒歩区間あり"},"checked":"2026-12-09"},
+{"names":["五稜郭タワー"],"area":"北海道","key":"recommended","reason":"五稜郭公園入口バス停から約5分。展望施設と史跡見学を組み合わせやすい。季節運行のシャトル便は運行日を確認。","source":"https://www.goryokaku-tower.co.jp/access/","details":{"access":"五稜郭公園入口から徒歩約5分","walk":"公式徒歩案内あり"},"checked":"2026-12-09"},
+{"names":["旧弘道館","弘道館"],"area":"茨城県","key":"recommended","reason":"水戸駅から徒歩または約3分のバス経路。徒歩には坂と階段があり、正門ではなく通用門から入る。","source":"https://kodokan-ibaraki.jp/access/","details":{"public":"料金所・入口の案内あり","access":"水戸駅北口から弘道館停留所へ約3分","walk":"徒歩経路に坂と階段あり"},"checked":"2026-12-09"},
+{"names":["常磐公園","常磐公園（偕楽園）","偕楽園・好文亭"],"area":"茨城県","key":"recommended","reason":"水戸駅から偕楽園行きバス約15分。季節別の開園時間と好文亭の見学案内あり。好文亭内部の階段は別途確認。","source":"https://www.city.mito.lg.jp/page/6075.html","details":{"public":"開園時間・好文亭の開亭時間を掲載","access":"水戸駅からバス約15分","learning":"水戸藩の歴史的庭園・好文亭"},"checked":"2026-12-09"},
+{"names":["旧江戸城田安門 田安門","旧江戸城田安門 櫓門"],"area":"東京都","key":"recommended","reason":"九段下駅から田安門を経て北の丸公園に入れます。現存する江戸城の門を見学でき、環境省は段差に配慮した経路も案内しています。","source":"https://www.env.go.jp/garden/kokyogaien/2_guide/kitanomarukoen_access.html","sources":["https://www.env.go.jp/garden/kokyogaien/1_intro/his_09.html"],"details":{"public":"北の丸公園の入口","access":"九段下駅から田安門口への案内","learning":"環境省の門の歴史解説","walk":"バリアフリー経路案内あり"},"checked":"2026-12-09"},
+{"names":["旧江戸城清水門 清水門","旧江戸城清水門 櫓門"],"area":"東京都","key":"conditional","reason":"北の丸公園に残る江戸城東側の門。地下鉄でアクセスしやすい一方、清水門そのものの段差や足元の条件は訪問前に確認。","source":"https://www.env.go.jp/garden/kokyogaien/1_intro/his_09.html","sources":["https://www.env.go.jp/garden/kokyogaien/2_guide/kitanomarukoen_access.html"],"details":{"public":"北の丸地区の歴史遺構","access":"九段下・竹橋方面の公園アクセス案内","learning":"環境省による歴史解説"},"checked":"2026-12-09"},
+{"names":["旧江戸城外桜田門 外桜田門","旧江戸城外桜田門 櫓門"],"area":"東京都","key":"recommended","reason":"地下鉄桜田門駅から旧江戸城外桜田門への案内経路が公開されています。皇居外苑の門を外観から見学する初回コースに適します。","source":"https://www.env.go.jp/garden/kokyogaien/2_guide/kokyogaien_access.html","sources":["https://www.env.go.jp/garden/kokyogaien/1_intro/history.html"],"details":{"public":"皇居外苑の屋外見学経路","access":"桜田門駅から外桜田門への経路","learning":"環境省の歴史案内","walk":"バリアフリー経路案内あり"},"checked":"2026-12-09"},
+{"names":["旧堀田邸（さくら庭園）","旧堀田邸"],"area":"千葉県","key":"recommended","reason":"JR・京成佐倉駅から徒歩約20分、旧堀田邸入口停留所から約3分。文化財建築と庭園を見学できます。","source":"https://www.city.sakura.lg.jp/tourism/2/13040.html","sources":["https://www.city.sakura.lg.jp/soshiki/bunkaka/QA/18865.html"],"details":{"public":"文化財施設の来館案内","access":"旧堀田邸入口から徒歩3分","learning":"藩主邸宅・庭園","walk":"徒歩経路の目安あり"},"checked":"2026-12-09"},
+{"names":["佐倉順天堂記念館","旧佐倉順天堂"],"area":"千葉県","key":"recommended","reason":"京成佐倉駅から徒歩約20分、順天堂病院バス停からすぐ。医療史に関係する公開施設。旧堀田邸からの徒歩ルート案内もあります。","source":"https://www.city.sakura.lg.jp/soshiki/bunkaka/QA/18865.html","sources":["https://www.city.sakura.lg.jp/soshiki/bunkaka/bunkazai/sisetsu/hotta/17999.html"],"details":{"public":"市の文化財施設利用案内","access":"京成佐倉駅からバスで順天堂病院下車","learning":"医学史の記念館","walk":"旧堀田邸から約10分の案内あり"},"checked":"2026-12-09"},
+{"names":["高山陣屋","高山陣屋跡"],"area":"岐阜県","key":"recommended","reason":"高山駅・高山濃飛バスセンターから徒歩約10分。公開時間と約30分の見学目安があり、高校生以下は無料。","source":"https://jinya.gifu.jp/guide/access/","sources":["https://jinya.gifu.jp/guide/info/","https://jinya.gifu.jp/"],"details":{"public":"季節別開館時間・休館日・料金の案内","access":"高山駅から徒歩10分","learning":"公開されている歴史的陣屋","walk":"見学時間の目安30分"},"checked":"2026-12-09"},
+{"names":["高山陣屋（御蔵）"],"area":"岐阜県","key":"conditional","reason":"高山陣屋は高山駅から徒歩約10分。御蔵の個別公開範囲は陣屋の最新案内で確認。陣屋全体の公開条件を御蔵内部にも適用しない。","source":"https://jinya.gifu.jp/guide/access/","sources":["https://jinya.gifu.jp/guide/info/"],"details":{"access":"陣屋の入口まで駅から徒歩10分","learning":"陣屋に属する文化財"},"checked":"2026-12-09"},
+{"names":["屋島","屋島（山上）"],"area":"香川県","key":"conditional","reason":"JR屋島駅・ことでん屋島駅から山上へのシャトルバスあり。山上・古戦場周辺の散策範囲は広いので、帰りの便と歩行範囲を事前に確認。","source":"https://www.kotoden.co.jp/publichtm/bus/rosen/yashima/index.html","sources":["https://www.my-kagawa.jp/point/298"],"details":{"public":"山上の観光案内あり","access":"JR屋島駅・ことでん屋島駅から山上シャトルバス","learning":"源平合戦ゆかりの史跡案内"},"checked":"2026-12-09"},
+{"names":["白老仙台藩陣屋跡"],"area":"北海道","key":"caution","reason":"自治体が発掘調査に伴う規制と史跡内公衆トイレ閉鎖のお知らせを掲載。公開されている範囲を確認し、規制区域へ入らない。","source":"https://www.town.shiraoi.hokkaido.jp/edu/29","sources":["https://online.bunka.go.jp/heritages/detail/209380"],"details":{"public":"発掘規制・トイレ閉鎖のお知らせあり","learning":"文化庁の史跡解説と関連資料館"},"checked":"2026-12-09"},
+{"names":["松前藩戸切地陣屋跡"],"area":"北海道","key":"conditional","reason":"北斗市が史跡公園として散策できると案内。清川口駅から車約10分の案内があるが、公共交通での最終区間・帰路は別途確認。","source":"https://www.city.hokuto.hokkaido.jp/institution/shisetsu/hekirichijinya/","details":{"public":"史跡公園として整備","access":"清川口駅から車10分の案内","learning":"星形城郭の遺構と市の解説"},"checked":"2026-12-09"},
+{"names":["長篠城","長篠城跡"],"area":"愛知県","key":"conditional","reason":"JR長篠城駅から徒歩約8分。史跡周辺の見学コースと保存館があるが、駅停車はおおむね1時間に1本の案内なので帰路を事前確認。","source":"https://www.city.shinshiro.lg.jp/mokuteki/shisetu/shiryokan/nagashinojyoshi/goannai.html","sources":["https://www.city.shinshiro.lg.jp/mokuteki/shisetu/shiryokan/nagashinojyoshi/yokoso.html"],"details":{"public":"市の史跡見学コース案内","access":"長篠城駅から徒歩8分、停車間隔に注意","learning":"保存館・周辺史跡の見学","walk":"駅からの徒歩案内あり"},"checked":"2026-12-09"},
+{"names":["長篠城址史跡保存館"],"area":"愛知県","key":"conditional","reason":"長篠城駅から徒歩8分。戦いの経過や戦跡模型の展示があり、学びやすい。電車がおおむね1時間に1本なので時刻確認が必要。","source":"https://www.city.shinshiro.lg.jp/mokuteki/shisetu/shiryokan/nagashinojyoshi/yokoso.html","details":{"public":"9時から17時・定休日案内","access":"長篠城駅から徒歩8分、停車間隔に注意","learning":"戦いの歴史・模型展示","walk":"公式徒歩案内あり"},"checked":"2026-12-09"},
+{"names":["新城設楽原歴史資料館","設楽原歴史資料館","新城市設楽原歴史資料館"],"area":"愛知県","key":"conditional","reason":"三河東郷駅から徒歩約15分の案内。飯田線の往復時刻と展示の公開条件は訪問前に確認。","source":"https://www.city.shinshiro.lg.jp/mokuteki/shisetu/shiryokan/shitaragahara/access.html","details":{"access":"三河東郷駅から徒歩15分","walk":"公式徒歩案内あり"},"checked":"2026-12-09"},
 {"name":"関ヶ原古戦場","area":"岐阜県","key":"recommended","reason":"関ケ原駅から記念館を経由し、主要な史跡を巡る約3kmの初心者向け徒歩コースが公開されています。山間部を含む長距離コースは別です。","source":"https://www.sekigahara1600.com/feature/kessen.html"},
 {"name":"川中島古戦場","area":"長野県","key":"recommended","reason":"長野駅からバス約20分で古戦場停留所下車すぐ。史跡公園と長野市立博物館、予約制ボランティアガイドを組み合わせられます。","source":"https://www.city.nagano.nagano.jp/n150800/contents/p002956.html"},
 {"name":"川中島古戦場史跡公園","area":"長野県","key":"recommended","reason":"長野駅から直通バスで約20分。公園内の史跡と隣接博物館、予約制ガイドで学べます。","source":"https://www.city.nagano.nagano.jp/n150800/contents/p002956.html"},
@@ -36,15 +54,32 @@ const BEGINNER_RESEARCH=[
  {name:'岐阜関ケ原古戦場記念館',area:'岐阜県',key:'recommended',reason:'映像・展示・展望室で戦いを学べます。1階映像は予約優先、2階と5階は予約なしでも見学可能。',source:'https://sekigahara.pref.gifu.lg.jp/'}
 ];
 const BEGINNER_LABELS={recommended:'初心者におすすめ',conditional:'条件付きでおすすめ',caution:'初心者は要注意',not_recommended:'初回の訪問には非推奨'};
-const beginnerResult=(key,reason,source,checked,evidence)=>({key,label:BEGINNER_LABELS[key],reason,source,checked:checked||'',evidence});
+const beginnerResult=(key,reason,source,checked,evidence,review=null)=>({key,label:BEGINNER_LABELS[key],reason,source,checked:checked||'',evidence,review});
+function beginnerResearch(c,now=day()){return BEGINNER_RESEARCH.find(x=>x.area===c.area&&(!x.validUntil||now<=x.validUntil)&&(x.names?x.names.includes(c.name):c.name===x.name||c.name.startsWith(x.name+'（')));}
+function researchResult(x){return beginnerResult(x.key,x.reason,x.source,x.checked||'2026-12-09','公式案内を個別照合',x);}
+const presentVisit=x=>typeof x==='string'&&x.trim().length>0&&!/^(?:未確認|未調査|未収録|不明|要確認|調査中)/.test(x.trim());
+function beginnerAudit(c,facility=Array.isArray(c.castleIds)&&Array.isArray(c.people),withStation=true){
+ const b=facility?facilityBeginner(c):beginner(c),a=facility?{}:A[c.id]||{},d=facility?{}:data(c),r=facility?null:access(c),review=b.review?.details||{},fields={};
+ const put=(k,value,source)=>{fields[k]=presentVisit(value)&&source?{value,source}:{value:'',source:''};};
+ put('public',review.public||(facility&&c.verification!=='directory'?(c.closureOngoing?'長期休館の案内':c.hours):a.visitStatus||a.hours||d.hours),review.public?b.source:facility?c.official:a.visitStatusSource||a.official||d.official);
+ put('access',review.access||(facility?c.access:r?.route),review.access?b.source:facility?c.accessSource:r?.source);
+ put('learning',review.learning||(facility&&c.verification!=='directory'?c.exhibits:a.highlights),review.learning?b.source:facility?c.official:a.historySource||d.official);
+ put('walk',review.walk||(facility?c.terrain:a.terrain||d.terrain),review.walk?b.source:facility?c.terrainSource:a.terrainSource);
+ const missing=Object.keys(fields).filter(k=>!fields[k].value);const located=Number.isFinite(c.lat)&&Number.isFinite(c.lon)&&(!facility||!!c.positionSource);if(!located)missing.push('position');
+ const candidate=withStation&&located?railNearest(c,1,50)[0]:null;
+ const station=candidate?{name:railName(candidate.item),km:Number(candidate.km.toFixed(2)),routes:candidate.routes,source:stationSource}:null;
+ const sources=[...new Set([b.source,...(b.review?.sources||[]),c.official,c.source,c.positionSource,...(c.sources||[]),...Object.values(fields).map(x=>x.source)].filter(u=>typeof u==='string'&&u.startsWith('https://')))];
+ return {key:b.key,label:b.label,reason:b.reason,evidence:b.evidence,checked:b.checked,fields,missing,station,sources,located};
+}
+function beginnerMatches(c,key){return !key||key==='all'||beginner(c).key===key;}
 function facilityBeginner(m){
  const out=(key,reason,evidence='収録資料に基づく評価')=>beginnerResult(key,reason,m.official||(m.sources||[])[0],m.checked,evidence);
  const status=[m.status,m.relation,m.exhibits,m.hours,m.closed].filter(Boolean).join(' '),now=day();
- const reviewedWarning=BEGINNER_RESEARCH.find(x=>x.key==='caution'&&x.area===m.area&&(!x.validUntil||now<=x.validUntil)&&x.name===m.name);if(reviewedWarning)return beginnerResult(reviewedWarning.key,reviewedWarning.reason,reviewedWarning.source,'2026-12-09','公式案内を個別照合');
+ const reviewedWarning=beginnerResearch(m,now);if(reviewedWarning?.key==='caution')return researchResult(reviewedWarning);
  const active=(m.temporary||[]).some(t=>t.kind==='closure'&&t.start<=now&&now<=t.end);
  if(m.closureOngoing||active||/一般公開されていません|一般公開(?:なし|休止|中止)|通常の個人公開は休止|見学不可|立入禁止|立ち入り禁止|遠景でご見学|再開未確認|公開再開時期未確認|現在改修休館中/.test(status))return out('caution','公開休止・立入制限等の案内があります。現地へ向かう前に公式案内を確認してください。');
- const researched=BEGINNER_RESEARCH.find(x=>x.area===m.area&&(!x.validUntil||now<=x.validUntil)&&(m.name===x.name||m.name.startsWith(x.name+'（')));
- if(researched)return beginnerResult(researched.key,researched.reason,researched.source,'2026-12-09','公式案内を個別照合');
+ const researched=beginnerResearch(m,now);
+ if(researched)return researchResult(researched);
  const confirmed=!!m.official&&!!m.checked&&m.verification!=='directory',hours=String(m.hours||''),exhibits=String(m.exhibits||'');
  const usefulHours=confirmed&&/\d{1,2}[:：時]|終日|常時公開|自由見学|随時見学/.test(hours)&&!/未確認|不明|要確認|非公開/.test(hours);
  const learning=confirmed&&exhibits.length>=16&&!/^(?:未確認|未調査|不明|資料未収録)/.test(exhibits)&&/展示|解説|紹介|学ぶ|再現|復元|模型|パネル|公開|見学|資料|建築|遺構/.test(exhibits);
@@ -65,6 +100,7 @@ function beginner(c){
  const d=data(c),a=A[c.id]||{},r=access(c),type=String(a.kind||c.kind||''),terrain=[a.terrain,d.terrain].filter(Boolean).join(' '),status=[a.visitStatus,c.designation].filter(Boolean).join(' ');
  const out=(key,reason,evidence='収録資料に基づく評価')=>beginnerResult(key,reason,a.visitStatusSource||r.source||a.terrainSource||d.official||c.source||(c.sources||[])[0],a.checked||d.checked,evidence);
  if(/立入禁止|立ち入り禁止|一般公開されていません|一般公開なし|非公開|通行止め|見学不可|上陸不可|閉鎖/.test(status))return out('caution','公開・通行制限の案内があります。許可された範囲だけを見学してください。');
+ const researched=beginnerResearch(c);if(researched)return researchResult(researched);
  if(!Number.isFinite(c.lat)||!Number.isFinite(c.lon))return out('not_recommended','城固有の位置が未確認のため、初回の訪問先には勧めません。実際の難易度は未確定です。','個別調査不足による保守的判定');
  const mountain=/山城|平山城|山岳|山頂/.test(type),rough=/急坂|急斜面|険しい|滑りやすい|登山道|獣道|未整備|崖|藪/.test(terrain),limited=['trailhead_only','taxi_only','car_only','entry_only','museum_origin','museum_only','booking_only','car_trailhead'].includes(a.routeScope);
  if(rough||r.kind==='verified'&&r.grade>=3||r.kind==='walk'&&r.grade>=3)return out('caution','登城路や徒歩・交通の負担が大きい可能性があります。装備・天候・帰路を確認してください。');
@@ -73,7 +109,15 @@ function beginner(c){
  if(r.kind==='walk'&&r.grade<=2)return out('conditional','出典付きの徒歩区間は比較的短いですが、往復交通・登城路・公開条件は未確定です。');
  return out('not_recommended','公開条件・登城路・往復交通の個別資料が不足しています。初回訪問には勧めません。実際の難易度は未確定です。','個別調査不足による保守的判定');
 }
-function beginnerCard(root,c){const b=beginner(c),box=el('section',null,'beginner-rating');box.dataset.rating=b.key;box.append(el('small','初心者向け・訪問の目安'),el('strong',b.label),el('p',b.reason),el('small',b.evidence));if(b.checked)box.append(el('small','収録資料の確認日：'+b.checked));if(b.source)sourceList(box,[['判定に関連する収録資料・公式確認先',b.source]]);root.append(box);return box;}
+function beginnerCard(root,c,facility=Array.isArray(c.castleIds)&&Array.isArray(c.people)){
+ const b=beginnerAudit(c,facility),box=el('section',null,'beginner-rating');box.dataset.rating=b.key;box.append(el('small','初心者向け・訪問の目安'),el('strong',b.label),el('p',b.reason),el('small',b.evidence));if(b.checked)box.append(el('small','収録資料の確認日：'+b.checked));
+ const fold=el('details',null,'beginner-evidence');fold.append(el('summary','判定根拠・調査項目（'+(5-b.missing.length)+'/5）'));
+ const dl=el('dl',null,'guide-facts');for(const [k,label] of [['public','公開・見学条件'],['access','交通'],['learning','解説・見学内容'],['walk','歩行条件']]){const row=b.fields[k];field(dl,label,row.value||'個別資料不足');if(row.source)link(fold,label+'の出典 ↗',row.source);}
+ field(dl,'位置情報',b.located?'収録参考地点あり（入口と異なる場合あり）':'施設固有座標なし');fold.append(dl);
+ if(b.station){fold.append(el('p','最寄りの収録鉄道駅候補：'+b.station.name+'／直線約'+b.station.km+'km。道路経路・時刻表・入口を示すものではありません。','guide-note'));link(fold,'国土交通省・鉄道データ（2024年度）↗',b.station.source);}
+ if(b.missing.length)fold.append(el('p','個別資料が不足する項目を調査済みとはみなしません。非推奨は、実際に立入不可・高難度と断定した評価ではありません。','guide-note'));
+ box.append(fold);sourceList(box,b.sources.map((u,i)=>['判定関連資料 '+(i+1),u]));root.append(box);return box;
+}
 const facilityAliases={'一乗谷朝倉氏遺跡博物館':'福井県立一乗谷朝倉氏遺跡博物館','駿府城 東御門・巽櫓':'東御門・巽櫓','掛川城御殿':'掛川城二の丸御殿','城とまちミュージアム':'城とまちミュージアム（犬山市文化史料館）','れきしるこまき':'れきしるこまき（小牧山城史跡情報館）','史跡 勝瑞城館跡 展示室':'勝瑞城館跡現場事務所 展示室','長浜城歴史博物館':'長浜市長浜城歴史博物館'};
 function facilityKey(m){return String(facilityAliases[m.name]||m.name||'').normalize('NFKC').replace(/[\s\u3000・（）()]/g,'').replace(/^(?:史跡|国指定史跡|市立)/,'').toLowerCase();}
 function facilities(c){const d=data(c),list=[],index=new Map();const add=m=>{if(!m?.name)return;const key=facilityKey(m),old=index.get(key);if(old){for(const k of ['address','exhibits','hours','closed','fee','official','checked'])if(!old[k]&&m[k])old[k]=m[k];old.sources=[...new Set([...(old.sources||[]),...(m.sources||[])])];return;}index.set(key,m);list.push(m);};
@@ -146,7 +190,7 @@ function museum(root,c){
   const card=el('article',null,'guide-museum'),head=el('div',null,'guide-museum-head');
   const active=(m.temporary||[]).filter(t=>t.start&&t.end&&t.start<=now&&now<=t.end),closure=!!m.closureOngoing||active.some(t=>t.kind==='closure');
   if(closure)head.append(el('span','休館案内あり','guide-closure-label'));
-  head.append(el('h4',m.name));if(m.relation)head.append(el('p',m.relation,'guide-note'));card.append(head);
+  head.append(el('h4',m.name));if(m.relation)head.append(el('p',m.relation,'guide-note'));card.append(head);beginnerCard(card,{...m,area:m.area||c.area,region:m.region||(c.group===3?'eu':'jp')},true);
   if(m.closureOngoing||active.length){const notice=el('div',null,'guide-alert guide-alert-compact');if(m.closureOngoing)notice.append(el('p','長期休館の案内あり。再開日は公式案内で確認。'));for(const t of active){notice.append(el('p',t.text+'（'+t.start+'〜'+t.end+'）'));if(t.source)link(notice,'公式のお知らせ ↗',t.source);}card.append(notice);}
   const exhibit=m.exhibits||m.description;if(exhibit){const intro=el('p',exhibit,'guide-museum-exhibits');card.append(intro);}
   const facts=el('dl',null,'guide-facts guide-facility-facts');field(facts,'開館時間',period(m,'hours'));field(facts,'休館日',period(m,'closed'));field(facts,'料金',period(m,'fee'));card.append(facts);
@@ -502,7 +546,7 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
   const focus=button('地図で駅と城を見る',()=>{if(railHooks.focus?.(s.item)!==false){$('rail-dialog').close();}});root.append(focus);
   const rows=railRelated(s.item);root.append(el('h4','直線30km以内の収録城郭　'+rows.length+'件'));
   if(!rows.length)root.append(el('p','範囲内に収録城郭はありません。','rail-note'));
-  for(const x of rows){const b=button('',()=>{if(openRelatedCastle)openRelatedCastle(String(x.item.id),$('rail-dialog'));});b.className='rail-castle-result';b.append(el('strong',x.item.name),el('span',x.item.area+' ／ 直線約 '+x.km.toFixed(2)+'km'));root.append(b);}
+  for(const x of rows){const b=button('',()=>{if(openRelatedCastle)openRelatedCastle(String(x.item.id),$('rail-dialog'));});b.className='rail-castle-result';b.append(el('strong',x.item.name),el('span',x.item.area+' ／ 直線約 '+x.km.toFixed(2)+'km ／ '+beginner(x.item).label));root.append(b);}
  }
  function renderRailSearch(){
   const root=$('rail-station-list');root.replaceChildren();const q=$('rail-station-query').value.trim();if(!q){root.append(el('p','駅名・路線名・鉄道事業者から検索。例：太田、両毛線、信州中野','rail-note'));return;}
@@ -548,5 +592,5 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
  const railApi={index:railIndex,within:railWithin,nearest:railNearest,search:railSearch,related:railRelated,init:initRail,draw:drawRail,setLayer:railSet,open:openRail,castlePanel:railCastlePanel,stationTier:railTier,mapEnabled:railMapEnabled,matchingStation:matchingRailStation,labelScales:RAIL_LABEL_SCALE};
  window.CASTLE_RAIL=railApi;
 
-window.CASTLE_GUIDE={access,beginner,facilityBeginner,beginnerCard,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm,fullTextSearch,resetSearch,dateRange,collectAtlasEvents,atlasFilter,compareCastle,initAtlas,openAtlas};
+window.CASTLE_GUIDE={access,beginner,facilityBeginner,beginnerCard,beginnerAudit,beginnerMatches,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm,fullTextSearch,resetSearch,dateRange,collectAtlasEvents,atlasFilter,compareCastle,initAtlas,openAtlas};
 })();
