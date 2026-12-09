@@ -1357,6 +1357,128 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
   }
  ]
 ]);
+ for(const [id,record] of [
+ [
+  "31",
+  {
+   "name": "新発田城",
+   "area": "新潟県",
+   "hook": "溝口氏が築いた城とその復旧",
+   "text": "1598年、初代藩主溝口秀勝の時代に築城が始まりました。堀や土居の整備を先行させ、櫓や御殿が順次建てられました。1668年の火災と翌年の地震で被害を受け、1670年に復旧が始まりました。",
+   "school": "豊臣政権末期の大名配置・江戸時代の藩政",
+   "look": "本丸表門や三階櫓など、古図に記録された施設の配置を確認し、現存建築と後世の復元を区別しよう。",
+   "source": "https://www.city.shibata.lg.jp/kanko/bunka/shiro/gaiyo/1005188.html",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "32",
+  {
+   "name": "春日山城",
+   "area": "新潟県",
+   "hook": "越後の上杉謙信の広大な山城",
+   "text": "戦国時代に上杉謙信が本拠とした城です。山上の本丸の下に二の丸・三の丸などが配され、周辺の尾根にも砦や堀・土塁が設けられていました。発掘では周辺の中世の居館に関わる資料も発見されています。",
+   "school": "戦国大名の領国支配・上杉氏",
+   "look": "本丸跡、大井戸、二の丸・三の丸の位置を地図で確認し、山全体を利用した城の広がりを考えよう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/850",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "33",
+  {
+   "name": "高岡城",
+   "area": "富山県",
+   "hook": "隠居した前田利長が築いた城",
+   "text": "1609年、富山城の火災を受けて前田利長が新たな居城を築きました。利長の死後、1615年に一国一城令で廃城となりましたが、加賀藩の米や塩の貯蔵施設などが置かれ、城跡は維持されました。",
+   "school": "江戸幕府の一国一城令・加賀藩",
+   "look": "広い本丸を囲む水堀や三方の馬出にあたる区画から、近世初期の縄張りの特徴を読み取ろう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003893",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "34",
+  {
+   "name": "七尾城",
+   "area": "石川県",
+   "hook": "能登の守護畠山氏の本拠",
+   "text": "能登の守護畠山氏の拠点となった山城です。1577年、上杉謙信の攻撃で落城しました。山上の本丸を中心に二の丸・三の丸などが並び、桜馬場などに石垣が残ります。",
+   "school": "室町幕府の守護・戦国大名の勢力拡大",
+   "look": "桜馬場の石垣や本丸と各曲輪の高低差を見比べ、尾根を生かした城の構造を考えよう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/993",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "35",
+  {
+   "name": "金沢城",
+   "area": "石川県",
+   "hook": "加賀藩前田氏の居城",
+   "text": "1580年に佐久間盛政が城郭の整備に取り組み、賤ヶ岳の戦いの後には前田利家が城主となりました。1631年の大火後の造営で城の区画が整えられ、江戸時代を通して前田氏の政治拠点となりました。",
+   "school": "織田・豊臣政権の成立・加賀藩と幕藩体制",
+   "look": "石川門と三十間長屋の現存建築、各時代に積み直された石垣や城内の区画を見比べよう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003596",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "37",
+  {
+   "name": "一乗谷城",
+   "area": "福井県",
+   "hook": "谷の館と山城から成る朝倉氏の本拠",
+   "text": "1471年に朝倉敏景が一乗谷に本拠を移し、1573年に織田信長に滅ぼされるまで朝倉氏の拠点となりました。谷の館や家臣の居住地、城戸という防御施設と背後の山城が一体となっていたことが調査で明らかになっています。",
+   "school": "戦国大名の城下町・織田信長の勢力拡大",
+   "look": "山城部分の曲輪と、谷に残る朝倉館跡や上下の城戸を地図で比べよう。城郭と居住地を一体として理解できる。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003445",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "39",
+  {
+   "name": "岐阜城",
+   "area": "岐阜県",
+   "hook": "信長が全国統一を目指した拠点",
+   "text": "斎藤氏の居城であった稲葉山城を1567年に織田信長が手に入れました。翌年、信長は足利義昭を擁して京都に入りました。1569年にルイス・フロイスが訪れた記録もあり、山麓の居館跡の発掘成果との比較が進んでいます。",
+   "school": "織田信長と足利義昭・ヨーロッパとの交流",
+   "look": "山頂部の石垣や井戸の痕跡、山麓の居館跡の巨石列や庭園遺構を比較し、現在の模擬天守と当時の遺構を区別しよう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003701",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "40",
+  {
+   "name": "山中城",
+   "area": "静岡県",
+   "hook": "小田原の西を守った北条氏の支城",
+   "text": "16世紀中頃に北条氏が西方の防備を目的として築いたとされる城です。1589年頃の拡張と考えられる遺構も確認され、1590年の豊臣秀吉による小田原攻めに伴って落城し、廃城となりました。",
+   "school": "戦国大名の領国支配・豊臣秀吉の全国統一",
+   "look": "西の丸の障子堀や岱崎出丸の土塁・堀を見て、土を用いた城の防御構造を考えよう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/1331",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ]
+])curatedStorySupplements.set(id,record);
  function storyModel(c,isFacility=false){
   const addition=curatedStorySupplements.get(String(c.id));
   if(!isFacility&&addition&&storyName(c.name)===storyName(addition.name)&&storyName(c.area)===storyName(addition.area))return {...addition,level:'自治体・文化庁等の個別資料に基づく解説',paragraphs:sentences(addition.text),sources:[['個別資料の出典',addition.source],...addition.extraSources]};
