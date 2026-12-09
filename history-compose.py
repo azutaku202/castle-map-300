@@ -6,7 +6,7 @@ Approved narratives remain separate from machine-generated reading guides.
 import argparse, hashlib, json, pathlib, re, unicodedata
 from collections import Counter
 EVENT=re.compile(r"築城|創建|建立|建設|建築|改修|廃城|移転|開設|開館|創立|出土|発掘|居城|治め|支配|藩主|焼失|再建|戦い|利用|使用|営ま|造ら|つくら|建て|設け|築か|住居|墓|埋葬|造営")
-WHEN=re.compile(r"[0-9０-９]{3,4}[）)]?年|[0-9０-９]{1,2}世紀|(?:縄文|弥生|古墳|飛鳥|奈良|平安|鎌倉|南北朝|室町|戦国|安土桃山|江戸|明治|大正|昭和)時代|幕末|(?:明治|大正|昭和|平成|慶長|天正|永禄|嘉永|安政|文久|慶応|寛永|享保|天保)[元一二三四五六七八九十0-9０-９]+年")
+WHEN=re.compile(r"(?:[一-龯]{2}[元一二三四五六七八九十0-9０-９]+年\s*[（(][12１２][0-9０-９]{3}[）)])|[0-9０-９]{3,4}[）)]?年|[0-9０-９]{1,2}世紀|(?:縄文|弥生|古墳|飛鳥|奈良|平安|鎌倉|南北朝|室町|戦国|安土桃山|江戸|明治|大正|昭和)時代|幕末|(?:明治|大正|昭和|平成|慶長|天正|永禄|嘉永|安政|文久|慶応|寛永|享保|天保)[元一二三四五六七八九十0-9０-９]+年")
 # A glossary, not a substitute for the site's own history.
 GLOSSARY={"曲輪":"くるわ：城内の堀や土塁などで区切られた区画。","堀切":"ほりきり：尾根を掘り切って通行を妨げる防御施設。","土塁":"どるい：土を盛って造った防御施設。","虎口":"こぐち：城の出入口。","藩校":"はんこう：藩が設けた教育機関。","基壇":"きだん：建物を載せるために築かれた土台。","礎石":"そせき：建物の柱などを支える石。","チャシ":"アイヌ文化にみられる区画施設。用途は場所ごとに異なる。","墳丘":"ふんきゅう：古墳などの盛り土の部分。","出土":"発掘などで地下から遺物が見つかること。","居館":"武士や領主などの住まいとなった館。","転封":"大名の領地を別の場所に移すこと。","土橋":"堀を渡れるように土で造られた通路。"}
 def clean(s):
@@ -25,12 +25,17 @@ def draft(row,record):
     for o in bests:
         text=unique([atom(x) for x in o.get("historyEvidence",[]) if isinstance(x,str) and len(clean(x))>=18])
         text=[x for x in text if not re.search(r"サイトマップ|お問い合わせ|関連情報 指定",x)]
-        # Selection remains in source order. Formatting is a reversible edit.
+        # Preserve stored source sentence order; older harvests may have ranked excerpts. Formatting is a reversible edit.
         historical=[x for x in text if EVENT.search(x)]
-        dates=unique([atom(x) for x in o.get("dateEvidence",[]) if isinstance(x,str) and WHEN.search(x)])
+        dates=unique([atom(x) for x in o.get("dateEvidence",[])+o.get("historyEvidence",[]) if isinstance(x,str) and WHEN.search(x)])
         views=unique([atom(x) for x in o.get("observationEvidence",[]) if isinstance(x,str) and len(clean(x))>=15])
         school=unique([str(x["topic"]) for x in o.get("schoolConnections",[]) if isinstance(x,dict) and x.get("topic") and x.get("evidence")])
         if not historical or not dates: continue
+        if not school:
+            whole=" ".join(text+dates)
+            for pattern,topic in [(r"琉球|三山統一|尚真王","琉球王国の成立と交流"),(r"安土桃山|豊臣秀吉|豊臣秀長|織田信長","織田・豊臣政権と全国統一"),(r"江戸時代|幕藩|藩主","江戸時代の社会"),(r"戦国|戦国大名","戦国時代の地域社会"),(r"明治|大正","近代日本の社会"),(r"中世","中世の社会")]:
+                if re.search(pattern,whole): school.append(topic)
+            school=unique(school)[:3]
         gaps=[]
         if len(text)<2 or len("".join(text))<85: gaps.append("narrative_detail")
         if not views: gaps.append("site_observation")
