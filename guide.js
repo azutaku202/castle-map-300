@@ -312,22 +312,38 @@ function visitGuideModel(c,facility=false){
 function visitGuideCard(root,c,facility=false){
  const model=visitGuideModel(c,facility);if(!model)return;
  const card=el('section',null,'visit-guide-card'),statusLabels={sourced:'出典付き',reference:'参考・一部確認',guidance:'準備の目安',missing:'未確認',not_applicable:'対象外'};
- card.append(el('h3','現地訪問ガイド'),el('p','行く前に必要な9項目をまとめました。資料の出典と確認範囲を明示しています。','guide-note'));
- const count=model.coverage;card.append(el('p','出典付き '+count.sourced+' / 9　参考 '+count.reference+'　目安 '+count.guidance+'　未確認 '+count.missing+(count.notApplicable?'　対象外 '+count.notApplicable:''),'visit-guide-count'));
+ card.append(el('h3','現地訪問ガイド'));
+ if(model.transit?.length){
+  const section=el('section',null,'visit-transit'),head=el('h4','駅からの行き方');section.append(head);
+  for(const route of model.transit){
+   const item=el('article',null,'visit-route'),top=el('div',null,'visit-route-head');top.append(el('strong',route.name));if(route.total!==null)top.append(el('b','約'+route.total+'分','visit-route-total'));item.append(top);
+   item.append(el('small',route.scope+(route.total!==null?'・待ち時間別':''),'guide-note'));
+   if(route.steps.length){const list=el('ol',null,'visit-route-steps');for(const s of route.steps){const li=el('li'),mode=el('span',s.label,'visit-route-mode'),dest=el('div',null,'visit-route-dest');dest.append(el('strong',s.from+' → '+s.to));if(s.detail)dest.append(el('small',s.detail,'guide-note'));li.append(mode,dest,el('b',Number.isFinite(s.minutes)?'約'+s.minutes+'分':'時間記載なし','visit-route-minutes'));list.append(li);}item.append(list);}
+   else item.append(el('p',route.text,'visit-guide-value'));
+   if(route.note)item.append(el('p',route.note,'guide-note'));
+   const sources=el('details',null,'visit-guide-source');sources.append(el('summary','交通案内の出典'));[route.source,...(route.sources||[])].forEach((u,i)=>link(sources,'公式資料 '+(i+1)+' ↗',u));item.append(sources);
+   section.append(item);
+  }card.append(section);
+ }
  const dl=el('dl',null,'visit-guide-list');
  for(const f of model.fields){
   const row=el('div',null,'visit-guide-row'),label=el('dt',f.label),dd=el('dd');
-  const tag=el('small',statusLabels[f.status],'visit-guide-status');tag.dataset.status=f.status;label.append(tag);
+  if(model.transit?.length&&['station','access'].includes(f.key))continue;
+  if(f.status==='missing'){
+   if(f.key==='restricted'){dd.append(el('p','公開範囲が分からない場所には入らないでください。','visit-guide-value'));const u=c.official||(facility?null:data(c).official);if(u)link(dd,'管理者の案内 ↗',u);}
+   else dd.append(el('p','—','visit-guide-value'));
+   row.append(label,dd);dl.append(row);continue;
+  }
+  if(f.status==='guidance'){const tag=el('small','服装・準備の目安','visit-guide-status');label.append(tag);}
   dd.append(el('p',f.value,'visit-guide-value'));
-  if(f.note)dd.append(el('p',f.note,'guide-note'));
+  if(f.note&&!/^(?:個別の|個別史料|収録済み|収録案内|地形の出典|一般的な時代名)/.test(f.note))dd.append(el('p',f.note,'guide-note'));
   if(f.checked)dd.append(el('small','資料の確認日：'+f.checked,'guide-note'));
   if(f.sources.length){const details=el('details',null,'visit-guide-source'),list=el('div');details.append(el('summary','出典（'+f.sources.length+'件）'),list);f.sources.forEach((u,i)=>link(list,'資料 '+(i+1)+' ↗',u));dd.append(details);}
-  if(f.status!=='sourced'&&f.status!=='not_applicable')link(dd,'この項目を公式資料で調べる ↗',officialSearch(c,f.query));
   row.append(label,dd);dl.append(row);
  }
  card.append(dl);
  const controls=el('div',null,'visit-guide-controls'),message=el('small','','guide-note');
- const lines=[model.name+'（'+model.area+'）｜現地訪問ガイド',...model.fields.map(f=>f.label+' ['+statusLabels[f.status]+']\n'+f.value+(f.note?'\n'+f.note:'')+(f.sources.length?'\n'+f.sources.join('\n'):''))];
+ const lines=[model.name+'（'+model.area+'）｜現地訪問ガイド',...model.fields.filter(f=>f.status!=='missing').map(f=>f.label+'\n'+f.value+(f.note?'\n'+f.note:'')+(f.sources.length?'\n'+f.sources.join('\n'):''))];
  controls.append(button('まとめをコピー',async()=>{try{await navigator.clipboard.writeText(lines.join('\n\n'));message.textContent='コピーしました。';}catch{const t=el('textarea');t.value=lines.join('\n\n');t.readOnly=true;card.append(t);t.focus();t.select();message.textContent='コピーできない場合は選択した文章を手動でコピーしてください。';}}),message);
  card.append(controls);root.append(card);
 }

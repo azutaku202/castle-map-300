@@ -239,3 +239,15 @@
 .visit-guide-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--line)}
 .visit-guide-card textarea{width:100%;min-height:120px;margin-top:8px;box-sizing:border-box}
 @media(max-width:480px){.visit-guide-row{grid-template-columns:1fr;gap:5px}.visit-guide-row dt{display:flex;align-items:baseline;justify-content:space-between;gap:6px}.visit-guide-status{margin:0;text-align:right}.visit-guide-card{padding:12px}}
+
+/* Route steps: clear distinction between vehicle, foot and ascent. */
+.visit-transit{margin:12px 0 16px}.visit-transit h4{margin:0 0 8px;font-size:16px}
+.visit-route{border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0;min-width:0}
+.visit-route-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.visit-route-total{font-size:20px;color:var(--text);white-space:nowrap}
+.visit-route-steps{list-style:none;margin:9px 0;padding:0}
+.visit-route-steps li{display:grid;grid-template-columns:minmax(55px,auto) minmax(0,1fr) auto;gap:8px;align-items:start;border-top:1px solid var(--line);padding:9px 0;line-height:1.5}
+.visit-route-mode{background:var(--paper);font-weight:700;font-size:12px;border:1px solid var(--line);border-radius:5px;padding:3px 5px;text-align:center}
+.visit-route-dest{min-width:0;overflow-wrap:anywhere;font-size:13px}.visit-route-dest small{display:block}
+.visit-route-minutes{font-size:13px;white-space:nowrap}
+@media(max-width:420px){.visit-route-steps li{grid-template-columns:60px minmax(0,1fr);gap:4px 8px}.visit-route-minutes{grid-column:2}.visit-route-total{font-size:18px}}

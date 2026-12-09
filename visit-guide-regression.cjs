@@ -17,3 +17,10 @@ m=build({...base,research:{route:'JR函館駅から市電、タワーまで徒�
 assert.match(get(m,'station').value,/函館駅/);assert.match(get(m,'duration').value,/45〜90分/);assert.equal(get(m,'restricted').status,'sourced');
 m=build({...base,audit:{fields:{public:{value:'9時〜17時、通常の休館日は別途確認。',source:src}}}});assert.notEqual(get(m,'restricted').status,'sourced');
 console.log('PASS: station route fallback, recorded visit duration, date-bounded restrictions and no fake restrictions');
+
+m=build({site:{id:17,name:'金山城',area:'群馬県',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,80);assert.equal(m.transit[0].steps[1].label,'登山・山道');assert.match(get(m,'duration').value,/60〜90分/);
+m=build({site:{id:2,name:'五稜郭',area:'北海道',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,34);assert.equal(m.transit[1].total,27);assert.match(get(m,'stamp').value,/いたくら柳野/);
+m=build({site:{id:19,name:'川越城',area:'埼玉県',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,null);assert.equal(m.transit[0].steps[0].minutes,null);assert.match(get(m,'duration').value,/55分/);
+m=build({site:{id:78,name:'丸亀城',area:'香川県',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,null);
+m=build({site:{id:17,name:'別の金山城',area:'試験県',group:1},today:'2026-12-09'});assert.equal(m.transit.length,0);
+console.log('PASS: official route segments, separate hike time, route totals, missing bus time, exact site match');
