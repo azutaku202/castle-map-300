@@ -1,4 +1,21 @@
 {
+  "castle:dir-JMH-042170-0011": {
+    "area": "宮城県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-042170-0011",
+    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "name": "小野館跡",
+    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "observations": [
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B0%8F%E9%87%8E%E9%A4%A8%E8%B7%A1%22+%E5%AE%AE%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_registered_individual_source"
+  },
   "facility:bunka-102-00003903": {
     "area": "宮崎県",
     "attempts": 1,
@@ -20,5 +37,44 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00003904": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:bunka-102-00003904",
+    "lastChecked": "2026-12-09T14:39:14+00:00",
+    "name": "遺愛学院（旧遺愛女学校） 本館",
+    "nextCheck": "2026-12-11T14:39:14+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（原文から抽出・未編集）",
+        "dateEvidence": [
+          "遺愛学院（旧遺愛女学校）一棟 本館、附建設関係文書四点 遺愛女学校は、明治一五年二月、函館市元町のハリストス正教会の隣地に創立された。",
+          "明治後期に元町校舎の移転が計画され、明治三六年一〇月に五稜郭の南の現在地を購入し、同三九年六月に本館定礎式を行い、同四一年一月一六日に開校式が行われた。",
+          "近年、遺愛学院所蔵の本館建設関係書類として、「函館遺愛女學校本校舎新築工事仕様書」（明治三八年頃）、「本工事圖面仕様書ニ對スル変更及模様替調」（明治三九年一月一〇日付）、「第二回変更箇条」（明治三九年）、「遺愛女學校建築契約書」（明治三九年二月一二日付）が確認された（これらを附指定とする）。"
+        ],
+        "digest": "22b35bf6da0f7caded264c8e60b198d50249490158bcdf26570b666f75dc39a7",
+        "historyEvidence": [
+          "遺愛学院（旧遺愛女学校）一棟 本館、附建設関係文書四点 遺愛女学校は、明治一五年二月、函館市元町のハリストス正教会の隣地に創立された。",
+          "明治後期に元町校舎の移転が計画され、明治三六年一〇月に五稜郭の南の現在地を購入し、同三九年六月に本館定礎式を行い、同四一年一月一六日に開校式が行われた。",
+          "近年、遺愛学院所蔵の本館建設関係書類として、「函館遺愛女學校本校舎新築工事仕様書」（明治三八年頃）、「本工事圖面仕様書ニ對スル変更及模様替調」（明治三九年一月一〇日付）、「第二回変更箇条」（明治三九年）、「遺愛女學校建築契約書」（明治三九年二月一二日付）が確認された（これらを附指定とする）。",
+          "これによって、本館は設計が米国人建築家ガーディナー、工事請負が函館の埴谷長次郎と判明した。",
+          "本館は、木造二階建、桁行五二・七メートル、梁間一五・五メートルの寄棟造で、北正面中央に車寄付玄関を設け、翼部では東西端および北面の東西両端を、幅九・一メートル、四・五メートルの規模で突出させる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "本館は、木造二階建、桁行五二・七メートル、梁間一五・五メートルの寄棟造で、北正面中央に車寄付玄関を設け、翼部では東西端および北面の東西両端を、幅九・一メートル、四・五メートルの規模で突出させる。",
+          "玄関上部と翼部の突出は切妻屋根とし、ペディメントを飾る。",
+          "翼部の入隅には四分の一円形部を設け、円錐屋根とする。",
+          "基礎は煉瓦造布基礎、小屋組はクイーンポストトラス、屋根は全て鉄板葺である。"
+        ],
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003904",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003904"
+      }
+    ],
+    "status": "licensed_candidate"
   }
 }

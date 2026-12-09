@@ -15,5 +15,34 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:m84-tochigi-yamagata": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:m84-tochigi-yamagata",
+    "lastChecked": "2026-12-09T14:39:16+00:00",
+    "name": "山縣有朋記念館",
+    "nextCheck": "2026-12-09T15:39:16+00:00",
+    "observations": [
+      {
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3726/",
+        "status": "unavailable",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3726/"
+      },
+      {
+        "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B1%B1%E7%B8%A3%E6%9C%89%E6%9C%8B%E8%A8%98%E5%BF%B5%E9%A4%A8%22+%E6%A0%83%E6%9C%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "retry"
   }
 }
