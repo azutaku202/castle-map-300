@@ -315,18 +315,24 @@ function visitFold(parent,label,fill){
  fold.append(el('summary',label),body);parent.append(fold);let done=false;
  fold.addEventListener('toggle',()=>{if(fold.open&&!done){done=true;fill(body);}});return fold;
 }
-function visitRouteCard(parent,route){
+function visitRouteCard(parent,route,compact=true){
  const item=el('article',null,'visit-route'),top=el('div',null,'visit-route-head');
  const range=(n,m)=>'約'+n+(m!=null&&m!==n?'〜'+m:'')+'分';
  top.append(el('strong',route.name));
  if(Number.isFinite(route.total))top.append(el('b',range(route.total,route.totalMax),'visit-route-total'));
  item.append(top);
- if(route.scope&&route.scope!=='掲載された経路・区間')item.append(el('small',route.scope+(Number.isFinite(route.total)?'・待ち時間別':''),'guide-note'));
- if(route.steps?.length){
+ const includesVehicle=route.steps?.some(s=>!['walk','hike','bike'].includes(s.mode)),scope=route.scope&&route.scope!=='掲載された経路・区間'?route.scope:'';
+ if(includesVehicle&&Number.isFinite(route.total))item.append(el('small',[scope,'待ち時間別'].filter(Boolean).join('・'),'guide-note'));
+ else if(scope&&(!route.steps?.length||/まで|別|起点|区間/.test(scope)&&!scope.includes(route.steps[route.steps.length-1]?.to+'まで')))item.append(el('small',scope,'guide-note'));
+ if(route.steps?.length===1&&compact&&Number.isFinite(route.total)){
+  const s=route.steps[0],line=el('p',s.from+' → '+s.to,'visit-single-route');
+  item.append(line);
+  if(s.detail&&/予約|指定便|季節|運休|限定|工事|注意|急|通行|期間|山道|上り|別/.test(s.detail))item.append(el('small',s.detail,'guide-note'));
+ }else if(route.steps?.length){
   const list=el('ol',null,'visit-route-steps');
   for(const s of route.steps){
    const li=el('li'),dest=el('div',null,'visit-route-dest');dest.append(el('strong',s.from+' → '+s.to));
-   if(s.detail)dest.append(el('small',s.detail,'guide-note'));
+   if(s.detail&&(!compact||/予約|指定便|季節|運休|限定|工事|注意|急|通行|期間|山道|上り|別/.test(s.detail)))dest.append(el('small',s.detail,'guide-note'));
    li.append(el('span',s.label,'visit-route-mode'),dest,el('b',Number.isFinite(s.minutes)?range(s.minutes,s.minutesMax):'時間不明','visit-route-minutes'));list.append(li);
   }item.append(list);
   if(!Number.isFinite(route.total)&&route.steps.some(s=>!Number.isFinite(s.minutes)))item.append(el('small','合計時間は算出できません。','guide-note'));
@@ -335,7 +341,7 @@ function visitRouteCard(parent,route){
   for(const t of window.CASTLE_VISIT_GUIDE.routeTextParts(route.text))p.append(el('span',t.text,t.mode?'visit-inline-mode':''));
   item.append(p);
  }
- if(route.note)item.append(el('p',route.note,'guide-note'));
+ if(route.note&&(!compact||!/^(?:市電と徒歩の合計。待ち時間・乗換移動は含まない。)$/.test(route.note)))item.append(el('p',route.note,'guide-note'));
  parent.append(item);
 }
 function visitGuideCard(root,c,facility=false,mode='overview'){
@@ -363,7 +369,7 @@ function visitGuideCard(root,c,facility=false,mode='overview'){
   const section=el('section',null,'visit-transit');
   if(mode!=='traffic')section.append(el('h4','行き方'));
   visitRouteCard(section,view.preferred);
-  if(view.alternate.length)visitFold(section,'ほかの行き方（'+view.alternate.length+'）',body=>view.alternate.forEach(r=>visitRouteCard(body,r)));
+  if(view.alternate.length)visitFold(section,'ほかの行き方（'+view.alternate.length+'）',body=>view.alternate.forEach(r=>visitRouteCard(body,r,false)));
   card.append(section);
  }else{
   const section=el('section',null,'visit-transit');
@@ -399,7 +405,7 @@ function visitGuideCard(root,c,facility=false,mode='overview'){
  const routes=model.transit||[];
  if(cited.length||routes.length)visitFold(card,'出典・詳しい案内',body=>{
   for(const f of cited){const s=el('div',null,'visit-source-group');s.append(el('strong',f.label));if(f.checked)s.append(el('small',f.checked,'guide-note'));for(const [i,u] of f.sources.entries())link(s,'資料 '+(i+1)+' ↗',u);body.append(s);}
-  for(const r of routes){const s=el('div',null,'visit-source-group');s.append(el('strong',r.name));for(const [i,u] of [...new Set([r.source,...(r.sources||[])])].entries())link(s,'交通案内 '+(i+1)+' ↗',u);body.append(s);}
+  for(const r of routes){const s=el('div',null,'visit-source-group');s.append(el('strong',r.name));visitRouteCard(s,r,false);for(const [i,u] of [...new Set([r.source,...(r.sources||[])])].entries())link(s,'交通案内 '+(i+1)+' ↗',u);body.append(s);}
   const msg=el('small','','guide-note'),lines=[model.name+'（'+model.area+'）｜訪問ガイド',...model.fields.filter(f=>f.status!=='missing').map(f=>f.label+'\n'+f.value+(f.note?'\n'+f.note:'')+(f.sources.length?'\n'+f.sources.join('\n'):''))];
   body.append(button('まとめをコピー',async()=>{try{await navigator.clipboard.writeText(lines.join('\n\n'));msg.textContent='コピーしました。';}catch{const t=el('textarea');t.value=lines.join('\n\n');t.readOnly=true;body.append(t);t.focus();t.select();msg.textContent='選択した文章をコピーできます。';}}),msg);
  });
@@ -409,9 +415,6 @@ function visitGuideCard(root,c,facility=false,mode='overview'){
 function overview(root,c,select){
  const d=data(c),a=A[c.id]||{},h=history(c);
  visitGuideCard(root,c);
- const actions=el('div',null,'visit-next-actions');
- for(const [label,key] of [['歴史を知る','hist'],['見どころ','sights']])actions.append(button(label,()=>select(key)));
- root.append(actions);
  visitFold(root,'城の詳しい情報・関連史跡',root=>{
  beginnerCard(root,c);
  const info=el('dl',null,'guide-facts');field(info,'所在地',a.address||d.address||c.address||h.heritage?.address||c.area);field(info,'城の種類',a.kind||c.kind);field(info,'主な城主・勢力',h.owners||h.catalog?.founder,c);field(info,'築城・改修年代',h.catalog?.years);if(a.timeline?.length)field(info,'年表の最初の収録年代',a.timeline[0][0]);root.append(info);if(a.ownersEvidence){note(root,a.ownersEvidence);sourceList(root,[['城主・関係勢力の出典',a.ownersSource]]);}
