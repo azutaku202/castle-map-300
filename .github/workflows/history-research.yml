@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'history-research.py'
+      - 'history-compose.py'
       - '.github/workflows/history-research.yml'
   workflow_dispatch:
   schedule:
@@ -45,6 +46,7 @@ jobs:
         run: |
           python3 -m pip install --disable-pip-version-check beautifulsoup4==4.13.4
           python3 automation/history-research.py --selftest
+          python3 automation/history-compose.py --selftest
           node --check research/guide.js
           node --check research/story-auto-data.js
           node --check research/sw.js
@@ -52,7 +54,9 @@ jobs:
         id: collect
         run: |
           python3 automation/history-research.py --repo research --municipal-data municipal/data --limit 120
+          python3 automation/history-compose.py --repo research
           node --check research/story-auto-data.js
+          node --check research/story-draft-data.js
           cp research/research-work/story-coverage.json research/story-coverage.json
           cat research/history-research-progress.json >> "$GITHUB_STEP_SUMMARY"
       - name: Save research checkpoints (non-force push)
@@ -61,11 +65,13 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for path in history-research-data story-auto-data.js story-coverage.json history-research-progress.json; do
+          for path in history-research-data story-auto-data.js story-draft-data.js story-coverage.json history-research-progress.json; do
             if test -e "$path"; then git add -f -- "$path"; fi
           done
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Collect individual history evidence and checkpoint research'
+          git fetch origin research/school-history-stories-20261209
+          git rebase FETCH_HEAD
           git push origin HEAD:refs/heads/research/school-history-stories-20261209
       - name: Upload audit
         if: always()
