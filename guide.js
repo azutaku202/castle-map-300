@@ -1040,6 +1040,19 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
   if(s.look){const tip=el('div',null,'story-tip');tip.append(el('strong','現地ではここに注目'),el('p',s.look));card.append(tip);}
   const terms=s.glossary||storyTerms.filter(([word])=>s.text.includes(word)).slice(0,4);if(terms.length){const fold=el('details',null,'story-words');fold.append(el('summary','歴史用語をやさしく説明'));const dl=el('dl');for(const [word,meaning] of terms)dl.append(el('dt',word),el('dd',meaning));fold.append(dl);card.append(fold)}
   if(regional){const region=el('div',null,'story-tip');region.append(el('strong','日本遺産の地域史とのつながり'),el('p',regional.name));link(region,'文化庁・地域のストーリー ↗',regional.url);link(region,'文化庁・この構成文化財 ↗',regional.property);card.append(region)}sourceList(card,s.sources);if(s.metadata||s.unconfirmed)link(card,'公式資料を調べる ↗',officialSearch(c,'歴史 由来 文化財 公式'));
+  // Separate official source excerpts from authored history; do not promote to storyModel.
+  const machine=window.CASTLE_STORY_AUTO_EVIDENCE?.[(isFacility?'facility:':'castle:')+c.id];
+  if(machine&&storyName(machine.name)===storyName(c.name)&&storyName(machine.area)===storyName(c.area)){
+   const evidence=machine.candidate;
+   if(evidence?.kind==='national'&&evidence.status==='licensed_candidate'){
+    const fold=el('details',null,'story-words');fold.append(el('summary','文化庁の個別資料（自動収集・要編集確認）'));
+    note(fold,'以下は文化庁の解説から抽出した文章です。編集・史実の再照合前の資料で、完成済みのあらすじではありません。');
+    for(const p of evidence.historyEvidence||[])fold.append(el('p',p));
+    if(evidence.observationEvidence?.length){fold.append(el('h4','遺構・建物などの記述'));for(const p of evidence.observationEvidence)fold.append(el('p',p));}
+    if(evidence.schoolConnections?.length){fold.append(el('h4','教科書との関連候補'));for(const x of evidence.schoolConnections)fold.append(el('p',x.topic));}
+    sourceList(fold,[[evidence.credit,evidence.url],['文字情報の利用条件',evidence.policy]]);card.append(fold);
+   }
+  }
   root.append(card);if(!s.metadata){speechControl(card,s);observeStorySpeech()}return card;
  }
 
