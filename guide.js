@@ -995,7 +995,371 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
   const choices=buildStoryEvidence().get(storyPlaceKey(c))||[],urls=new Set(siteUrls(c));
   return choices.find(x=>urls.has(x.url))||null;
  }
+ // Individual public-source supplementation. Exact ID, name and prefecture checks.
+ const curatedStorySupplements=new Map([
+ [
+  "1",
+  {
+   "name": "根室半島チャシ跡群",
+   "area": "北海道",
+   "hook": "海辺に築かれたアイヌのチャシ",
+   "text": "根室に残るチャシは16～18世紀頃に造られたと考えられますが、正確な築造年は分かっていません。砦だけでなく祭祀や見張りなどにも利用されたとされ、海に面した崖を取り込む構造が特徴です。",
+   "school": "アイヌの文化と北方の交流",
+   "look": "ヲンネモトの岬に設けられた二つの平坦面と、ノツカマフ1・2号の堀の深さ・形の違いに注目。",
+   "source": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/kyoikuiinkai/kyoikushiryokan/siryoukann/6677.html",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "3",
+  {
+   "name": "松前城",
+   "area": "北海道",
+   "hook": "幕末の北方警備の城",
+   "text": "松前慶広が1600年に造営を始めた福山城を前身とします。北方警備の幕命を受けた松前崇広の時代に新たな城の建設が進み、1854年に完成しました。1949年の火災で旧天守と東塀が焼失し、本丸御門は残りました。",
+   "school": "幕藩体制・アイヌと和人・幕末の海防",
+   "look": "現存する本丸御門の櫓門の造りと、復元された天守を区別して見よう。",
+   "source": "https://www.town.matsumae.hokkaido.jp/bunkazai/detail_sp/00001632.html",
+   "extraSources": [
+    [
+     "個別資料の出典",
+     "https://kunishitei.bunka.go.jp/heritage/detail/401/17"
+    ]
+   ],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "4",
+  {
+   "name": "弘前城",
+   "area": "青森県",
+   "hook": "江戸後期に造り直された天守",
+   "text": "津軽藩の二代藩主津軽信枚の時代に築かれた当初の五重天守は、1627年に落雷で焼けたと伝わります。九代藩主津軽寧親の時代、1810年に現在の三重三階天守が完成しました。東北に現存する貴重な天守です。",
+   "school": "江戸時代の藩政・近世城郭の建築",
+   "look": "外側に面する東・南の装飾と、城内に面する北・西の簡素な造りを比べてみよう。",
+   "source": "https://www.city.hirosaki.aomori.jp/gaiyou/bunkazai/kuni/kuni9.html",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "5",
+  {
+   "name": "根城",
+   "area": "青森県",
+   "hook": "南部氏の中世の居館",
+   "text": "八戸市博物館の解説では1334年に南部師行が築いたとされ、1627年の領地替えまで八戸地域の拠点として使われました。発掘調査をもとに、本丸では安土桃山時代の館や付属施設が復原されています。",
+   "school": "建武の新政・南北朝時代・地方武士の生活",
+   "look": "復原された主殿、工房、蔵、馬屋の配置から、武士の館が生活と政治の場だったことを考えよう。",
+   "source": "https://hachinohe-city-museum.jp/guide_square/",
+   "extraSources": [
+    [
+     "個別資料の出典",
+     "https://kunishitei.bunka.go.jp/heritage/detail/401/95"
+    ]
+   ],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "6",
+  {
+   "name": "盛岡城",
+   "area": "岩手県",
+   "hook": "南部氏が新たな藩の中心を整えた城",
+   "text": "南部信直が三戸から不来方へ本拠地を移すことを決め、1597年に利直を責任者として築城に着手したと伝えられます。江戸時代の盛岡藩の中心となった城跡は、公園として整備されています。",
+   "school": "戦国時代から江戸時代への移行・藩の成立",
+   "look": "本丸の高い石垣と周囲の段差を見比べ、城の区画がどのように分けられていたか考えよう。",
+   "source": "https://www.city.morioka.iwate.jp/kurashi/midori/koen/1010491.html",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "7",
+  {
+   "name": "多賀城",
+   "area": "宮城県",
+   "hook": "奈良時代の東北の政治拠点",
+   "text": "724年に大野東人が創建した古代の城柵です。陸奥国の行政や軍事に関わる機関が置かれ、広い城域の中心には政庁がありました。戦国時代の城とは役割が異なり、古代国家の地方統治を考えることができます。",
+   "school": "奈良時代・律令国家の地方統治",
+   "look": "政庁跡の整備された建物位置と城域の広さを見比べ、政務や儀式を担った場所の規模を想像しよう。",
+   "source": "https://www.tagakan.jp/view/detail.html?content=2",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "8",
+  {
+   "name": "仙台城",
+   "area": "宮城県",
+   "hook": "伊達氏の政治拠点と変化した石垣",
+   "text": "1601年に伊達政宗が本丸の築造を始め、1638年には二代忠宗が二の丸の造営に着手しました。江戸時代を通じて伊達氏の居城となりました。発掘では地震後の修復などによる石垣の三段階の変化が判明しました。",
+   "school": "関ヶ原以後の大名配置・江戸時代の藩政",
+   "look": "本丸北側の石垣と広瀬川に面する崖の位置を比べよう。古い石垣が新しい石垣の内側で発見された点にも注目。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/3371",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "9",
+  {
+   "name": "久保田城",
+   "area": "秋田県",
+   "hook": "佐竹氏の新しい城下町",
+   "text": "関ヶ原の戦いの後、秋田へ移された佐竹義宣が神明山に城を構え、城下町を整備しました。江戸時代の警備を担った御物頭御番所が残り、本丸の表門は文献や発掘成果を参考に再建されています。",
+   "school": "関ヶ原の戦い・大名の移封・城下町",
+   "look": "再建された表門と、江戸時代の建物である御物頭御番所の役割と建築の違いを確認しよう。",
+   "source": "https://www.city.akita.lg.jp/shisetsu/hakubutukan-tpsyokan/1011113/1006562.html",
+   "extraSources": [
+    [
+     "個別資料の出典",
+     "https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1002685/1009873/1002279.html"
+    ],
+    [
+     "個別資料の出典",
+     "https://www.city.akita.lg.jp/kurashi/doro-koen/1003685/1007159/1009758/1007264.html"
+    ]
+   ],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "10",
+  {
+   "name": "山形城",
+   "area": "山形県",
+   "hook": "最上氏と鳥居氏が整えた平城",
+   "text": "1356年に斯波兼頼が築いたと伝わります。最上義光の時代の城郭が現在の原形とされ、最上氏が改易された1622年以降、鳥居忠政が二の丸の防御施設を整えたと伝えられています。",
+   "school": "室町幕府の地方支配・戦国大名・江戸幕府の改易",
+   "look": "本丸と二の丸の堀・土塁の位置を確認し、城域が何重にも区画されていた様子を考えよう。",
+   "source": "https://www.city.yamagata-yamagata.lg.jp/kurashi/koen/1006541/1006545/1015528.html",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "12",
+  {
+   "name": "会津若松城",
+   "area": "福島県",
+   "hook": "戦国から戊辰戦争までの会津の城",
+   "text": "黒川城を前身とするとされ、1590年に入った蒲生氏郷が近世の城郭へ改めました。1643年に保科正之が領主となり、以後その家系が治めました。1868年の戊辰戦争では籠城戦の舞台となり、天守は1874年に取り壊された後、1965年に復元されました。",
+   "school": "豊臣政権の大名配置・幕藩体制・戊辰戦争",
+   "look": "復元天守の赤瓦や西出丸・北出丸の配置から、寒冷地の建築と近世城郭の変化を考えよう。",
+   "source": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2012110600030/",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "13",
+  {
+   "name": "白河小峰城",
+   "area": "福島県",
+   "hook": "奥州への入口を守った城",
+   "text": "南北朝時代に結城親朝が城を構えたことに始まると伝わり、江戸時代には丹羽長重が大規模に改修しました。戊辰戦争で多くの建物が焼け、三重櫓は1991年、前御門は1994年に調査や絵図をもとに木造で復元されました。",
+   "school": "南北朝時代・江戸時代の大名配置・戊辰戦争",
+   "look": "三重櫓と前御門の復元建築、東日本大震災で被災し修復された石垣を見比べよう。",
+   "source": "https://shirakawa-area-navi.jp/highlight.php?code=78&mode=detail",
+   "extraSources": [
+    [
+     "個別資料の出典",
+     "https://www.city.shirakawa.fukushima.jp/page/page009117.html"
+    ]
+   ],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "17",
+  {
+   "name": "金山城",
+   "area": "群馬県",
+   "hook": "下剋上と北条氏の支配を伝える山城",
+   "text": "1469年に岩松家純の命で築造されたと考えられます。その後、横瀬氏（のちの由良氏）が城主となり、さらに北条氏の支配下に入りました。豊臣秀吉による小田原攻めの結果、1590年に廃城となりました。",
+   "school": "戦国時代の下剋上・豊臣秀吉の全国統一",
+   "look": "日の池や大手虎口付近の石造施設、尾根を断つ堀切を観察し、復元整備と発掘された遺構を区別しよう。",
+   "source": "https://www.city.ota.gunma.jp/page/4378.html",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "18",
+  {
+   "name": "鉢形城",
+   "area": "埼玉県",
+   "hook": "川の地形を防御に利用した城",
+   "text": "文化庁の解説では1473年に長尾景春が築いたとされ、のちに北条氏邦の拠点となりました。1590年、豊臣秀吉の小田原攻めに関連して城は攻められ、廃城となりました。荒川と深沢川に挟まれた地形を生かした城です。",
+   "school": "戦国大名の関東支配・豊臣秀吉の全国統一",
+   "look": "荒川に面する崖と深沢川の谷、本丸や三の曲輪の土塁・堀の位置を見比べよう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/601",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "19",
+  {
+   "name": "川越城",
+   "area": "埼玉県",
+   "hook": "江戸を北から支えた城と御殿",
+   "text": "1457年に上杉持朝の命を受けた太田道真・道灌親子が築いたと伝わります。江戸時代には幕府の重臣が城主となりました。1848年、松平斉典の時代に造られた本丸御殿は、現在その一部が保存されています。",
+   "school": "室町時代の関東・江戸幕府の譜代大名と藩政",
+   "look": "御殿の玄関と大広間、家老詰所を比較し、大名の公的な仕事と家臣の役割を想像しよう。",
+   "source": "https://www.city.kawagoe.saitama.jp/museum/honmaru/1014722.html",
+   "extraSources": [
+    [
+     "個別資料の出典",
+     "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1003828/1003829/1003836.html"
+    ]
+   ],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "21",
+  {
+   "name": "江戸城",
+   "area": "東京都",
+   "hook": "幕府の中心に拡大した城",
+   "text": "1457年に太田道灌が築城したとされ、北条氏の支城を経て1590年に徳川家康の居城となりました。秀忠・家光の時代にも拡張が続き、1636年に大規模な城郭が完成したといわれます。",
+   "school": "豊臣秀吉の全国統一・江戸幕府の成立と大名統制",
+   "look": "皇居外苑の堀と東御苑の城郭遺構から、幕府の中心を囲んだ防御施設の規模を考えよう。",
+   "source": "https://www.env.go.jp/garden/kokyogaien/1_intro/his_01.html",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "22",
+  {
+   "name": "八王子城",
+   "area": "東京都",
+   "hook": "北条氏の山城と麓の館",
+   "text": "北条氏照が滝山城から拠点を移した城で、1590年の豊臣秀吉による北条氏攻めで落城しました。山頂の本丸などの区画と、城山川に沿った麓の居館部分を持ち、堀や石垣の痕跡が残ります。",
+   "school": "戦国大名の関東支配・豊臣秀吉の全国統一",
+   "look": "御主殿周辺と山上の曲輪の位置関係を案内図で確認し、居住・政治の場と防御の場の違いに注目しよう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/718",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "24",
+  {
+   "name": "武田氏館",
+   "area": "山梨県",
+   "hook": "武田三代が暮らした館",
+   "text": "武田信虎が築いた館で、信玄、勝頼へと三代にわたり受け継がれました。1581年、勝頼が韮崎の新府城へ拠点を移すと役割を終えました。現在の武田神社境内を含む一帯に館の痕跡が残ります。",
+   "school": "戦国大名の領国支配・武田氏の興亡",
+   "look": "館の中心部を囲んだ堀と土塁、西曲輪などの位置を見て、武将の館と天守のある城の違いを考えよう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/1122",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "25",
+  {
+   "name": "甲府城",
+   "area": "山梨県",
+   "hook": "豊臣政権が関東を意識して築いた城",
+   "text": "1590年に甲斐が豊臣方の支配下となり、浅野長政・幸長の時代に本格的な造営が進められました。1600年頃に完成したと考えられ、江戸時代には甲府藩主の居城や幕府直轄地の管理拠点となりました。",
+   "school": "豊臣政権と徳川氏・江戸幕府の地方支配",
+   "look": "天守台や稲荷曲輪の自然石を用いた野面積みの石垣に注目。曲輪の高低差から城の構造を考えよう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004059",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "26",
+  {
+   "name": "松代城",
+   "area": "長野県",
+   "hook": "海津城から真田氏の藩の中心へ",
+   "text": "武田氏が川中島の支配拠点として築いた海津城を前身とし、1561年の川中島の戦いの頃には完成していたと考えられます。城主は変遷し、1622年に真田信之が入封して以降は真田氏が領有しました。",
+   "school": "川中島の戦い・関ヶ原以後の大名配置・幕藩体制",
+   "look": "城跡と付属指定された新御殿跡の位置を案内図で確認し、戦国時代の拠点が藩政の中心へ変化したことを考えよう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/1199",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "27",
+  {
+   "name": "上田城",
+   "area": "長野県",
+   "hook": "真田昌幸と徳川氏の対立",
+   "text": "1583年に真田昌幸が築城しました。1585年には徳川方の攻撃を受け、1600年の関ヶ原の戦いの際にも真田氏と徳川秀忠の軍が上田で対立しました。本丸や二の丸に堀・土塁などが残っています。",
+   "school": "戦国時代の真田氏・関ヶ原の戦い",
+   "look": "尼ヶ淵の河岸段丘と本丸南側の石垣、虎口付近の区画から地形を生かした城の造りを考えよう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/1173",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "29",
+  {
+   "name": "松本城",
+   "area": "長野県",
+   "hook": "深志城から近世の城下町へ",
+   "text": "戦国時代には深志城と呼ばれ、武田氏が信濃を支配する拠点となりました。1590年に石川数正が入り、数正・康長親子の時代に城と城下町の整備が進められました。江戸時代は藩主が交代しながら維持されました。",
+   "school": "戦国大名の領国支配・近世城下町・幕藩体制",
+   "look": "現存する国宝天守と本丸の内堀、二の丸・三の丸を囲んだ堀の位置を比べよう。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/1167",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ],
+ [
+  "30",
+  {
+   "name": "高遠城",
+   "area": "長野県",
+   "hook": "戦国の防御施設と江戸時代の藩校",
+   "text": "諏訪氏一族が支配していた高遠に武田氏が進出し、城を築きました。その後は保科氏や鳥居氏などを経て内藤氏が幕末まで城主となりました。1860年に城内に藩校進徳館が設けられました。",
+   "school": "戦国大名の信濃支配・江戸時代の藩政と教育",
+   "look": "三峰川と藤沢川の合流部に面する段丘、曲輪間の深い空堀や土塁、藩校進徳館の位置に注目。",
+   "source": "https://kunishitei.bunka.go.jp/heritage/detail/401/1192",
+   "extraSources": [],
+   "kind": "history",
+   "reviewed": "2026-12-10"
+  }
+ ]
+]);
  function storyModel(c,isFacility=false){
+  const addition=curatedStorySupplements.get(String(c.id));
+  if(!isFacility&&addition&&storyName(c.name)===storyName(addition.name)&&storyName(c.area)===storyName(addition.area))return {...addition,level:'自治体・文化庁等の個別資料に基づく解説',paragraphs:sentences(addition.text),sources:[['個別資料の出典',addition.source],...addition.extraSources]};
   const authored=storyEntries.get(String(c.id))||storyEntries.get(String(c.legacyHistoricId||''));
   if(authored)return {...authored,level:authored.kind==='modern'?'現代施設・城郭ではない':'個別資料に基づく解説',school:authored.school||schoolLink(authored.text),paragraphs:sentences(authored.text),sources:[['個別資料の出典',authored.source],...(authored.extraSources||[])]};
   const h=history(c),a=h.addition||{},item=h.items.find(x=>x.confirmed&&sourced(x.source))||h.items[0];
