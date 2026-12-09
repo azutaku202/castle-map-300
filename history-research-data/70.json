@@ -1,4 +1,44 @@
 {
+  "castle:Q11455035": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "castle:Q11455035",
+    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "name": "宮津城",
+    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "observations": [
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AE%AE%E6%B4%A5%E5%9F%8E%22+%E4%BA%AC%E9%83%BD%E5%BA%9C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-212032-0039": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-212032-0039",
+    "lastChecked": "2026-12-09T14:38:43+00:00",
+    "name": "久々野城址",
+    "nextCheck": "2026-12-11T14:38:43+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html",
+        "status": "directory_only",
+        "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html"
+      },
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B9%85%E3%80%85%E9%87%8E%E5%9F%8E%E5%9D%80%22+%E5%B2%90%E9%98%9C%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-bunka-401-00004097": {
     "area": "和歌山県",
     "attempts": 1,

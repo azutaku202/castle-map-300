@@ -78,5 +78,28 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:hk-directory-20261209-002": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-002",
+    "lastChecked": "2026-12-09T14:38:42+00:00",
+    "name": "美唄市郷土史料館",
+    "nextCheck": "2026-12-11T14:38:42+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "kind": "discovery",
+        "reason": "ValueError: robots or robots unavailable",
+        "status": "discovery_unavailable",
+        "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%BE%8E%E5%94%84%E5%B8%82%E9%83%B7%E5%9C%9F%E5%8F%B2%E6%96%99%E9%A4%A8%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_usable_description"
   }
 }
