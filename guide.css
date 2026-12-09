@@ -212,3 +212,11 @@
 .power-point-details{margin-top:15px}.power-point-details summary{padding:12px;cursor:pointer;font-weight:700}
 #power-area-map:focus-visible{outline:2px solid var(--accent)}
 @media(prefers-reduced-motion:reduce){.power-area-shape{transition:none}}
+
+/* Readable, source-labelled introductory historical narrative. */
+.story-card{border:1px solid var(--line);border-radius:15px;background:var(--surface);color:var(--text);padding:clamp(12px,3vw,19px);margin:12px 0;line-height:1.75;overflow-wrap:anywhere}
+.story-kicker{color:var(--muted);font-size:11px;letter-spacing:.06em;font-weight:650}.story-title{font-size:clamp(18px,4.5vw,23px);margin:4px 0 0;line-height:1.35}.story-status{display:inline-block;font-size:11px;color:var(--muted);margin:4px 0 8px}.story-hook{font-size:clamp(16px,4vw,20px);line-height:1.5;margin:8px 0 10px}
+.story-text p{margin:7px 0;font-size:15px;line-height:1.8}.story-tip{border-left:3px solid var(--accent);padding:6px 0 6px 11px;margin:12px 0}.story-tip p{margin:2px 0 0}.story-tip strong{font-size:12px}
+.story-card[data-level=missing] .story-status,.story-card[data-level=reference] .story-status{color:var(--muted);border-bottom:1px dashed currentColor}
+.story-words{margin:10px 0}.story-words summary{cursor:pointer;font-weight:650}.story-words dt{font-weight:700;margin-top:7px}.story-words dd{margin:0 0 5px}
+.story-metadata,.story-voice-note{display:block;color:var(--muted);font-size:12px}.story-card button{min-height:42px;margin:8px 0 0;padding:7px 12px}.story-card .guide-source-fold{margin:10px 0}
