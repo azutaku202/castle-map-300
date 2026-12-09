@@ -1,0 +1,36 @@
+'use strict';
+const assert=require('node:assert/strict'),{build}=require('./visit-guide.js');
+const src='https://example.org/official',base={site:{id:1,name:'試験城',area:'試験県',group:1},today:'2026-12-09'};
+const get=(m,k)=>m.fields.find(x=>x.key===k);
+let m=build(base);assert.equal(m.fields.length,9);assert.equal(get(m,'restricted').status,'missing');assert.equal(get(m,'duration').status,'missing');assert.equal(get(m,'stamp').status,'missing');
+m=build({...base,audit:{station:{name:'A駅',km:2,source:src},fields:{access:{value:'A駅からバス、B停留所から徒歩8分。',source:src}}},addition:{routeScope:'trailhead_only'}});
+assert.equal(get(m,'station').status,'reference');assert.match(get(m,'station').note,/全区間の所要時間は別途確認/);assert.match(get(m,'access').note,/登山口/);assert.equal(get(m,'duration').status,'missing');
+m=build({...base,audit:{station:{name:'A駅',km:2,source:src}}});assert.match(get(m,'station').value,/直線/);assert.doesNotMatch(get(m,'station').value,/分/);
+m=build({...base,addition:{visitStatus:'工事中の北側は立入禁止',visitStatusSource:src},audit:{fields:{walk:{value:'急な山道',source:src}}},legacy:{fields:[['stamp','受付','開館中',src]],history:{remains:'石垣が現存',source:src}},history:[{body:'戊辰戦争の拠点となった。',source:src,confirmed:true}]});
+assert.equal(get(m,'restricted').status,'sourced');assert.equal(get(m,'equipment').status,'guidance');assert.equal(get(m,'stamp').status,'sourced');assert.equal(get(m,'remains').status,'sourced');assert.match(get(m,'school').value,/戊辰戦争/);
+m=build({...base,site:{...base.site,visitGuide:{duration:{value:'30分',source:src,status:'sourced',checked:'2026-12-01',validUntil:'2026-12-02'}}}});assert.equal(get(m,'duration').status,'missing');
+m=build({...base,site:{...base.site,visitGuide:{duration:{value:'約30分',source:src,status:'sourced',checked:'2026-12-09'}}}});assert.equal(get(m,'duration').status,'sourced');
+m=build({...base,facility:true,site:{id:'x',name:'試験遺跡',verification:'directory',status:'文化財',exhibits:'戊辰戦争',official:src},story:{metadata:true,text:'戊辰戦争',sources:[['source',src]]}});assert.equal(get(m,'school').status,'missing');
+assert.equal(Object.values(m.coverage).reduce((a,b)=>a+b,0),9);console.log('PASS: 9 fields, explicit sources, station scope, safety, stamp, curriculum, expired facts, directory records');
+
+m=build({...base,research:{route:'JR函館駅から市電、タワーまで徒歩約10分。',accessSource:src,terrain:'石段あり。公式目安は拝観45〜90分。',temporary:[{kind:'restriction',start:'2026-10-01',end:'2027-02-28',text:'工事のため北側が規制。',source:src}]},audit:{fields:{access:{value:'公園入口から徒歩約5分。',source:src},public:{value:'9時〜17時、通常の休館日は別途確認。',source:src}}}});
+assert.match(get(m,'station').value,/函館駅/);assert.match(get(m,'duration').value,/45〜90分/);assert.equal(get(m,'restricted').status,'sourced');
+m=build({...base,audit:{fields:{public:{value:'9時〜17時、通常の休館日は別途確認。',source:src}}}});assert.notEqual(get(m,'restricted').status,'sourced');
+console.log('PASS: station route fallback, recorded visit duration, date-bounded restrictions and no fake restrictions');
+
+m=build({site:{id:17,name:'金山城',area:'群馬県',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,80);assert.equal(m.transit[0].steps[1].label,'登山・山道');assert.match(get(m,'duration').value,/60〜90分/);
+m=build({site:{id:2,name:'五稜郭',area:'北海道',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,34);assert.equal(m.transit[1].total,27);assert.match(get(m,'stamp').value,/いたくら柳野/);
+m=build({site:{id:19,name:'川越城',area:'埼玉県',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,null);assert.equal(m.transit[0].steps[0].minutes,null);assert.match(get(m,'duration').value,/55分/);
+m=build({site:{id:78,name:'丸亀城',area:'香川県',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,null);
+m=build({site:{id:17,name:'別の金山城',area:'試験県',group:1},today:'2026-12-09'});assert.equal(m.transit.length,0);
+console.log('PASS: official route segments, separate hike time, route totals, missing bus time, exact site match');
+
+m=build({site:{id:54,name:'大阪城',area:'大阪府',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,15);assert.equal(m.transit[0].totalMax,20);assert.match(get(m,'station').value,/15〜20分/);
+m=build({site:{id:29,name:'松本城',area:'長野県',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,20);assert.equal(m.transit[1].total,null);assert.match(get(m,'duration').value,/45〜60分/);
+m=build({site:{id:84,name:'高知城',area:'高知県',group:1},route:{route:'高知城前停留所から徒歩',source:src},today:'2026-12-09'});assert.equal(m.transit.length,1);assert.match(get(m,'duration').value,/60分/);
+console.log('PASS: ranged walking time, partial bus routes and facts-only records');
+
+const {routeTextParts}=require('./visit-guide.js');
+const sample='高崎駅からバスで約30分、停留所から徒歩約15分。別の入口まで20分。';
+const parts=routeTextParts(sample);assert.equal(parts.map(x=>x.text).join(''),sample);assert.equal(parts.filter(x=>x.mode).map(x=>x.text).join('/'),'バスで約30分/徒歩約15分');assert.equal(routeTextParts('駅から約20分。').filter(x=>x.mode).length,0);
+console.log('PASS: legacy route highlighting preserves wording and never infers unnamed modes');

@@ -1,0 +1,1020 @@
+'use strict';
+// Pure visitor-guide model. Derived guidance is never represented as a verified fact.
+const VISIT_VERIFIED={
+ "2": {
+  "name": "五稜郭",
+  "area": "北海道",
+  "routes": [
+   {
+    "name": "市電＋徒歩",
+    "source": "https://www.goryokaku-tower.co.jp/access/",
+    "steps": [
+     {
+      "mode": "tram",
+      "from": "函館駅前",
+      "to": "五稜郭公園前",
+      "minutes": 16,
+      "detail": ""
+     },
+     {
+      "mode": "walk",
+      "from": "五稜郭公園前",
+      "to": "五稜郭跡",
+      "minutes": 18,
+      "detail": ""
+     }
+    ],
+    "scope": "五稜郭跡まで",
+    "sources": [
+     "https://www.city.hakodate.hokkaido.jp/docs/2014012100700/"
+    ],
+    "note": "市電と徒歩の合計。待ち時間・乗換移動は含まない。"
+   },
+   {
+    "name": "路線バス＋徒歩",
+    "source": "https://www.goryokaku-tower.co.jp/access/",
+    "steps": [
+     {
+      "mode": "bus",
+      "from": "函館駅前",
+      "to": "五稜郭公園入口",
+      "minutes": 17,
+      "detail": ""
+     },
+     {
+      "mode": "walk",
+      "from": "五稜郭公園入口",
+      "to": "五稜郭跡",
+      "minutes": 10,
+      "detail": ""
+     }
+    ],
+    "scope": "五稜郭跡まで",
+    "sources": [
+     "https://www.city.hakodate.hokkaido.jp/docs/2014012100700/"
+    ]
+   },
+   {
+    "name": "タクシー",
+    "source": "https://www.city.hakodate.hokkaido.jp/docs/2014012100700/",
+    "steps": [
+     {
+      "mode": "taxi",
+      "from": "JR函館駅",
+      "to": "五稜郭",
+      "minutes": 15,
+      "detail": ""
+     }
+    ],
+    "scope": "五稜郭まで"
+   }
+  ],
+  "fields": {
+   "remains": {
+    "value": "堀・石垣などが残る。土蔵（兵糧庫）は築造当時の現存建物。箱館奉行所は2010年の復元。",
+    "source": "https://www.city.hakodate.hokkaido.jp/docs/2014012100380/",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "stamp": {
+    "value": "箱館奉行所向かい・お休処いたくら柳野の入口前（屋外）",
+    "source": "https://www.goryokaku-tower.co.jp/info/20260401-11978/",
+    "note": "公園開門時間内。タワーでの設置は終了。",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "school": {
+    "value": "幕末・開港・明治維新・戊辰戦争（箱館戦争）",
+    "source": "https://www.city.hakodate.hokkaido.jp/docs/2014012100380/",
+    "note": "幕府の役所から旧幕府軍の拠点へ。明治維新期の政権交代と結び付く。",
+    "status": "reference",
+    "checked": "2026-12-09"
+   }
+  }
+ },
+ "17": {
+  "name": "金山城",
+  "area": "群馬県",
+  "routes": [
+   {
+    "name": "徒歩・登山",
+    "source": "https://www.city.ota.gunma.jp/page/4140.html",
+    "steps": [
+     {
+      "mode": "walk",
+      "from": "太田駅北口",
+      "to": "金山城跡ガイダンス施設",
+      "minutes": 50,
+      "detail": "2.8km。大光院以北は上り坂。"
+     },
+     {
+      "mode": "hike",
+      "from": "ガイダンス施設",
+      "to": "実城（本丸）",
+      "minutes": 30,
+      "detail": "西山ハイキングコース"
+     }
+    ],
+    "scope": "本丸まで"
+   },
+   {
+    "name": "タクシー＋徒歩",
+    "source": "https://www.city.ota.gunma.jp/page/4140.html",
+    "steps": [
+     {
+      "mode": "taxi",
+      "from": "太田駅北口",
+      "to": "山上駐車場",
+      "minutes": 12,
+      "detail": ""
+     },
+     {
+      "mode": "walk",
+      "from": "山上駐車場",
+      "to": "実城（本丸）",
+      "minutes": 15,
+      "detail": "舗装された管理用道路"
+     }
+    ],
+    "scope": "本丸まで"
+   }
+  ],
+  "fields": {
+   "duration": {
+    "value": "60〜90分（山上主要部）／詳しく見るなら120〜180分",
+    "source": "https://www.city.ota.gunma.jp/page/4140.html",
+    "note": "西城起点の探訪時間。駅からの移動時間とは別。",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "place": {
+    "value": "山城・ハイキング。山麓からは登山道、山上駐車場からは舗装路。",
+    "source": "https://www.city.ota.gunma.jp/page/4140.html",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "equipment": {
+    "value": "滑りにくい靴・長ズボン・飲料",
+    "source": "https://www.city.ota.gunma.jp/page/4140.html",
+    "note": "山道を歩く場合の準備の目安。",
+    "status": "guidance",
+    "checked": "2026-12-09"
+   },
+   "stamp": {
+    "value": "南曲輪休憩所",
+    "source": "https://www.city.ota.gunma.jp/page/4140.html",
+    "note": "山麓のガイダンス施設ではない。",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   }
+  }
+ },
+ "19": {
+  "name": "川越城",
+  "area": "埼玉県",
+  "routes": [
+   {
+    "name": "東武バス＋徒歩",
+    "source": "https://www.city.kawagoe.saitama.jp/museum/honmaru/1011573.html",
+    "steps": [
+     {
+      "mode": "bus",
+      "from": "川越駅または本川越駅",
+      "to": "札の辻",
+      "minutes": null,
+      "detail": "蔵のまち経由"
+     },
+     {
+      "mode": "walk",
+      "from": "札の辻",
+      "to": "本丸御殿",
+      "minutes": 10,
+      "detail": ""
+     }
+    ],
+    "scope": "本丸御殿まで"
+   },
+   {
+    "name": "巡回バス＋徒歩",
+    "source": "https://www.city.kawagoe.saitama.jp/museum/honmaru/1011573.html",
+    "steps": [
+     {
+      "mode": "bus",
+      "from": "川越駅・本川越駅方面",
+      "to": "博物館・美術館前",
+      "minutes": null,
+      "detail": "小江戸巡回バス"
+     },
+     {
+      "mode": "walk",
+      "from": "博物館・美術館前",
+      "to": "本丸御殿",
+      "minutes": 1,
+      "detail": ""
+     }
+    ],
+    "scope": "本丸御殿まで"
+   },
+   {
+    "name": "名所めぐりバス＋徒歩",
+    "source": "https://www.city.kawagoe.saitama.jp/museum/honmaru/1011573.html",
+    "steps": [
+     {
+      "mode": "bus",
+      "from": "川越駅方面",
+      "to": "博物館前",
+      "minutes": null,
+      "detail": "小江戸名所めぐりバス等"
+     },
+     {
+      "mode": "walk",
+      "from": "博物館前",
+      "to": "本丸御殿",
+      "minutes": 1,
+      "detail": ""
+     }
+    ],
+    "scope": "本丸御殿まで"
+   }
+  ],
+  "fields": {
+   "remains": {
+    "value": "1848年再建の本丸御殿の玄関・大広間が現存。家老詰所は移築復元。",
+    "source": "https://koedo.or.jp/spot_007/",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "duration": {
+    "value": "約55分（本丸御殿）",
+    "source": "https://koedo.or.jp/route/%E5%9F%8E%E4%B8%8B%E7%94%BA%E3%83%BB%E5%B7%9D%E8%B6%8A-%E6%AD%B4%E5%8F%B2%E3%82%81%E3%81%90%E3%82%8A%E3%82%B3%E3%83%BC%E3%82%B9/",
+    "note": "観光協会のモデルコースにおける滞在時間。",
+    "status": "reference",
+    "checked": "2026-12-09"
+   },
+   "stamp": {
+    "value": "開館日：本丸御殿／通常休館日：初雁公園休憩所",
+    "source": "https://www.city.kawagoe.saitama.jp/museum/1013697/1014724.html",
+    "note": "いずれも9〜17時。年末年始の設置先は年度ごとの案内を優先。",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "place": {
+    "value": "市街地の平城跡・本丸御殿の建物見学",
+    "source": "https://www.city.kawagoe.saitama.jp/museum/honmaru/1011573.html",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "equipment": {
+    "value": "普段着・歩きやすい靴",
+    "source": "https://www.city.kawagoe.saitama.jp/museum/honmaru/1011573.html",
+    "note": "一般的な市街地・建物見学の準備。",
+    "status": "guidance",
+    "checked": "2026-12-09"
+   }
+  }
+ },
+ "29": {
+  "name": "松本城",
+  "area": "長野県",
+  "routes": [
+   {
+    "name": "徒歩",
+    "source": "https://www.matsumoto-castle.jp/access",
+    "steps": [
+     {
+      "mode": "walk",
+      "from": "JR松本駅",
+      "to": "松本城",
+      "minutes": 20,
+      "detail": ""
+     }
+    ],
+    "scope": "松本城まで"
+   },
+   {
+    "name": "周遊バス＋徒歩",
+    "source": "https://www.matsumoto-castle.jp/access",
+    "steps": [
+     {
+      "mode": "bus",
+      "from": "松本駅お城口",
+      "to": "松本城・市役所前",
+      "minutes": 10,
+      "detail": "タウンスニーカー北コース"
+     },
+     {
+      "mode": "walk",
+      "from": "松本城・市役所前",
+      "to": "松本城",
+      "minutes": null,
+      "detail": ""
+     }
+    ],
+    "scope": "停留所から先の徒歩は別"
+   }
+  ],
+  "fields": {
+   "duration": {
+    "value": "天守内45〜60分（平均）",
+    "source": "https://www.matsumoto-castle.jp/info",
+    "note": "空いている日は30〜40分程度。繁忙期は入城待ちあり。",
+    "status": "sourced",
+    "checked": "2026-12-09",
+    "sources": [
+     "https://www.matsumoto-castle.jp/faq"
+    ]
+   },
+   "remains": {
+    "value": "国宝・現存木造天守（五重六階）",
+    "source": "https://www.matsumoto-castle.jp/info",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "restricted": {
+    "value": "入場制限時の庭園は指定順路を利用。階段付近の撮影は禁止。",
+    "source": "https://www.matsumoto-castle.jp/info",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "place": {
+    "value": "市街地の平城。天守内は約140段の急階段。",
+    "source": "https://www.matsumoto-castle.jp/info",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "equipment": {
+    "value": "動きやすい服装・滑りにくい靴。急階段に注意。",
+    "source": "https://www.matsumoto-castle.jp/info",
+    "note": "歩行条件に基づく服装の目安。",
+    "status": "guidance",
+    "checked": "2026-12-09"
+   }
+  }
+ },
+ "43": {
+  "name": "犬山城",
+  "area": "愛知県",
+  "routes": [
+   {
+    "name": "徒歩",
+    "source": "https://inuyama-castle.jp/access/",
+    "steps": [
+     {
+      "mode": "walk",
+      "from": "犬山駅西口",
+      "to": "犬山城",
+      "minutes": 20,
+      "detail": "本町通を経由"
+     }
+    ],
+    "scope": "犬山城まで"
+   }
+  ],
+  "fields": {
+   "duration": {
+    "value": "30〜40分",
+    "source": "https://inuyama-castle.jp/faq/",
+    "note": "繁忙期は天守への入場待ちが60分以上になる場合あり。",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "stamp": {
+    "value": "入場門2階の管理事務所（有料区域内）",
+    "source": "https://inuyama-castle.jp/faq/",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "remains": {
+    "value": "国宝の現存天守・石垣・空堀。天守以外の建物は現存していない。",
+    "source": "https://inuyama-castle.jp/about/access/castle-town-map",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "place": {
+    "value": "城下町の街歩き＋高台の天守見学。天守内には狭く急な階段。",
+    "source": "https://inuyama-castle.jp/guidance/",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "equipment": {
+    "value": "動きやすい服装。天守内は靴を脱ぐ。大型荷物はロッカーへ。",
+    "source": "https://inuyama-castle.jp/guidance/",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "restricted": {
+    "value": "石垣に登らない。天守内は土足・大型荷物の持ち込み禁止。",
+    "source": "https://inuyama-castle.jp/guidance/",
+    "note": "2027年1月4日〜2月28日は天守4階の一部が工事で立入制限予定。",
+    "status": "sourced",
+    "checked": "2026-12-09",
+    "sources": [
+     "https://inuyama-castle.jp/news/detail/256/?date=2026"
+    ]
+   }
+  }
+ },
+ "44": {
+  "name": "名古屋城",
+  "area": "愛知県",
+  "routes": [
+   {
+    "name": "地下鉄駅から徒歩",
+    "source": "https://www.nagoyajo.city.nagoya.jp/access/",
+    "steps": [
+     {
+      "mode": "walk",
+      "from": "名城線 名古屋城駅7番出口",
+      "to": "名古屋城",
+      "minutes": 5,
+      "detail": ""
+     }
+    ],
+    "scope": "城の入口まで"
+   },
+   {
+    "name": "名鉄駅から徒歩",
+    "source": "https://www.nagoyajo.city.nagoya.jp/access/",
+    "steps": [
+     {
+      "mode": "walk",
+      "from": "名鉄瀬戸線 東大手駅",
+      "to": "名古屋城",
+      "minutes": 15,
+      "detail": ""
+     }
+    ],
+    "scope": "城の入口まで"
+   },
+   {
+    "name": "観光バス直行便",
+    "source": "https://www.nagoyajo.city.nagoya.jp/topics/2026/04/20260417_4864.html",
+    "steps": [
+     {
+      "mode": "bus",
+      "from": "名古屋駅バスターミナル",
+      "to": "名古屋城",
+      "minutes": 15,
+      "detail": "メーグル急行・指定便"
+     }
+    ],
+    "scope": "名古屋城停留所まで"
+   }
+  ],
+  "fields": {
+   "duration": {
+    "value": "60〜90分（本丸御殿を含む）",
+    "source": "https://www.nagoyajo.city.nagoya.jp/info/",
+    "note": "正門・東門から本丸御殿までは徒歩約10分。",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "restricted": {
+    "value": "天守閣は閉館中。城内、本丸御殿などは見学可能。",
+    "source": "https://www.nagoyajo.city.nagoya.jp/info/faq/",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "place": {
+    "value": "市街地の平城。城内散策・本丸御殿などの屋内見学。",
+    "source": "https://www.nagoyajo.city.nagoya.jp/info/",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "remains": {
+    "value": "本丸御殿は復元建築。城内に重要文化財の建物や石垣が残る。",
+    "source": "https://www.nagoyajo.city.nagoya.jp/info/faq/",
+    "note": "本丸御殿の復元案内も参照。",
+    "status": "sourced",
+    "checked": "2026-12-09",
+    "sources": [
+     "https://www.nagoyajo.city.nagoya.jp/guide/honmarugoten/"
+    ]
+   }
+  }
+ },
+ "51": {
+  "name": "安土城",
+  "area": "滋賀県",
+  "routes": [
+   {
+    "name": "徒歩",
+    "source": "https://www.azuchi-nobunaga.com/guide",
+    "steps": [
+     {
+      "mode": "walk",
+      "from": "JR安土駅",
+      "to": "安土城址受付",
+      "minutes": 20,
+      "detail": ""
+     }
+    ],
+    "scope": "受付まで"
+   },
+   {
+    "name": "自転車",
+    "source": "https://www.azuchi-nobunaga.com/guide",
+    "steps": [
+     {
+      "mode": "bike",
+      "from": "JR安土駅",
+      "to": "安土城址受付",
+      "minutes": 10,
+      "detail": ""
+     }
+    ],
+    "scope": "受付まで"
+   },
+   {
+    "name": "タクシー",
+    "source": "https://www.azuchi-nobunaga.com/guide",
+    "steps": [
+     {
+      "mode": "taxi",
+      "from": "JR安土駅",
+      "to": "安土城址受付",
+      "minutes": 7,
+      "detail": ""
+     }
+    ],
+    "scope": "受付まで"
+   }
+  ],
+  "fields": {
+   "duration": {
+    "value": "45〜90分",
+    "source": "https://www.azuchi-nobunaga.com/guide",
+    "note": "受付から城址の拝観。駅からの移動時間は別。",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "place": {
+    "value": "山城。城内は坂・石段が中心で足元が悪い場所がある。",
+    "source": "https://www.azuchi-nobunaga.com/guide",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "equipment": {
+    "value": "滑りにくい靴・動きやすい服装。必要なら受付横の杖を利用。",
+    "source": "https://www.azuchi-nobunaga.com/guide",
+    "note": "足元への注意と杖の案内は公式。服装と靴は準備の目安。",
+    "status": "guidance",
+    "checked": "2026-12-09"
+   }
+  }
+ },
+ "54": {
+  "name": "大阪城",
+  "area": "大阪府",
+  "routes": [
+   {
+    "name": "徒歩（谷町四丁目駅）",
+    "source": "https://www.osakacastle.net/question/?lang=ja",
+    "steps": [
+     {
+      "mode": "walk",
+      "from": "Osaka Metro 谷町四丁目駅",
+      "to": "大阪城天守閣",
+      "minutes": 15,
+      "detail": "大手門経由は比較的平坦。",
+      "minutesMax": 20
+     }
+    ],
+    "scope": "天守閣まで"
+   },
+   {
+    "name": "徒歩（JR大阪城公園駅・森ノ宮駅）",
+    "source": "https://www.osakacastle.net/question/?lang=ja",
+    "steps": [
+     {
+      "mode": "walk",
+      "from": "JR大阪城公園駅または森ノ宮駅",
+      "to": "大阪城天守閣",
+      "minutes": 15,
+      "detail": "",
+      "minutesMax": 20
+     }
+    ],
+    "scope": "天守閣まで"
+   }
+  ],
+  "fields": {
+   "duration": {
+    "value": "約60分（天守閣）",
+    "source": "https://www.osaka-info.jp/spot/osaka-castle-main-keep/",
+    "note": "観光案内の目安。公園全体の散策は別。",
+    "status": "reference",
+    "checked": "2026-12-09"
+   },
+   "stamp": {
+    "value": "天守閣1階インフォメーションカウンター",
+    "source": "https://www.osakacastle.net/guide/",
+    "note": "開館時間内・有料区域。",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "remains": {
+    "value": "現天守は1931年の再建。豊臣期・徳川期の城跡と区別。",
+    "source": "https://osaka-info.jp/experience/ja/osaka/spot/200",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "place": {
+    "value": "広い城址公園を歩き、博物館になっている天守を見学。谷町四丁目側の大手門経由は比較的平坦。",
+    "source": "https://www.osakacastle.net/question/?lang=ja",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "restricted": {
+    "value": "天守館内の撮影禁止区域では撮影不可。一般車・タクシーは原則公園内へ乗入不可。",
+    "source": "https://www.osakacastle.net/guide/",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09",
+    "sources": [
+     "https://www.osakacastlepark.jp/articles/detail.html?id=3"
+    ]
+   }
+  }
+ },
+ "59": {
+  "name": "姫路城",
+  "area": "兵庫県",
+  "routes": [
+   {
+    "name": "徒歩",
+    "source": "https://www.city.himeji.lg.jp/castle/0000007671.html",
+    "steps": [
+     {
+      "mode": "walk",
+      "from": "JR姫路駅または山陽姫路駅",
+      "to": "姫路城",
+      "minutes": 20,
+      "detail": ""
+     }
+    ],
+    "scope": "姫路城まで"
+   },
+   {
+    "name": "神姫バス＋徒歩",
+    "source": "https://www.city.himeji.lg.jp/castle/0000007671.html",
+    "steps": [
+     {
+      "mode": "bus",
+      "from": "姫路駅北口",
+      "to": "大手門前",
+      "minutes": null,
+      "detail": ""
+     },
+     {
+      "mode": "walk",
+      "from": "大手門前",
+      "to": "姫路城",
+      "minutes": 5,
+      "detail": ""
+     }
+    ],
+    "scope": "姫路城まで"
+   }
+  ],
+  "fields": {
+   "duration": {
+    "value": "90〜120分（城全体）",
+    "source": "https://www.city.himeji.lg.jp/faq/faq_detail.php?frmId=241",
+    "note": "繁忙期は120〜180分程度の待ち時間が発生する場合あり。",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   }
+  }
+ },
+ "77": {
+  "name": "高松城",
+  "area": "香川県",
+  "routes": [
+   {
+    "name": "徒歩（ことでん）",
+    "source": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/bunzai201806.html",
+    "steps": [
+     {
+      "mode": "walk",
+      "from": "高松築港駅",
+      "to": "玉藻公園",
+      "minutes": 2,
+      "detail": ""
+     }
+    ],
+    "scope": "玉藻公園まで"
+   },
+   {
+    "name": "徒歩（JR）",
+    "source": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/bunzai201806.html",
+    "steps": [
+     {
+      "mode": "walk",
+      "from": "JR高松駅",
+      "to": "玉藻公園",
+      "minutes": 5,
+      "detail": ""
+     }
+    ],
+    "scope": "玉藻公園まで"
+   }
+  ],
+  "fields": {
+   "place": {
+    "value": "駅近くの城址公園・水辺の城郭遺構を散策。",
+    "source": "https://www.city.takamatsu.kagawa.jp/kurashi/kurashi/shisetsu/park/tamamo/bunzai201806.html",
+    "note": "公園としての案内。",
+    "status": "reference",
+    "checked": "2026-12-09"
+   }
+  }
+ },
+ "78": {
+  "name": "丸亀城",
+  "area": "香川県",
+  "routes": [
+   {
+    "name": "徒歩",
+    "source": "https://www.city.marugame.lg.jp/site/castle/8645.html",
+    "steps": [
+     {
+      "mode": "walk",
+      "from": "JR丸亀駅南口",
+      "to": "丸亀城",
+      "minutes": 15,
+      "detail": ""
+     },
+     {
+      "mode": "walk",
+      "from": "大手門",
+      "to": "天守",
+      "minutes": 20,
+      "detail": "城内の上り区間"
+     }
+    ],
+    "scope": "城まで15分・大手門から天守は別区間",
+    "noTotal": true
+   }
+  ],
+  "fields": {
+   "stamp": {
+    "value": "天守内・資料館",
+    "source": "https://www.city.marugame.lg.jp/site/castle/8645.html",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "place": {
+    "value": "城内は大手門から天守まで徒歩約20分の上り。",
+    "source": "https://www.city.marugame.lg.jp/site/castle/8645.html",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "equipment": {
+    "value": "滑りにくい歩きやすい靴・動きやすい服装",
+    "source": "https://www.city.marugame.lg.jp/site/castle/8645.html",
+    "note": "天守への徒歩移動に備えた準備の目安。",
+    "status": "guidance",
+    "checked": "2026-12-09"
+   }
+  }
+ },
+ "81": {
+  "name": "松山城",
+  "area": "愛媛県",
+  "routes": [
+   {
+    "name": "路線バス＋ロープウェイ＋徒歩",
+    "source": "https://www.matsuyamajo.jp/guide/access.html",
+    "steps": [
+     {
+      "mode": "bus",
+      "from": "路線番号52の停留所",
+      "to": "ロープウェイ前",
+      "minutes": null,
+      "detail": ""
+     },
+     {
+      "mode": "walk",
+      "from": "ロープウェイ前",
+      "to": "東雲口駅舎",
+      "minutes": 0,
+      "detail": ""
+     },
+     {
+      "mode": "lift",
+      "from": "東雲口駅舎",
+      "to": "長者ヶ平",
+      "minutes": null,
+      "detail": ""
+     },
+     {
+      "mode": "walk",
+      "from": "長者ヶ平",
+      "to": "天守",
+      "minutes": 10,
+      "detail": ""
+     }
+    ],
+    "scope": "バス停から天守まで・乗車時間別"
+   },
+   {
+    "name": "徒歩・登城道",
+    "source": "https://www.matsuyamajo.jp/guide/access.html",
+    "steps": [
+     {
+      "mode": "hike",
+      "from": "県庁裏登城道または黒門口登城道",
+      "to": "本丸広場",
+      "minutes": 25,
+      "detail": ""
+     }
+    ],
+    "scope": "登城道起点から本丸広場まで"
+   }
+  ],
+  "fields": {
+   "duration": {
+    "value": "約90分（ロープウェイ往復・天守見学）",
+    "source": "https://www.matsuyamajo.jp/guide/qa.html",
+    "note": "天守見学のみ約30分。",
+    "status": "sourced",
+    "checked": "2026-12-09",
+    "sources": [
+     "https://www.matsuyamajo.jp/guide/walking.html"
+    ]
+   },
+   "remains": {
+    "value": "江戸時代以前の現存天守（重要文化財）",
+    "source": "https://www.matsuyamajo.jp/guide/qa.html",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "place": {
+    "value": "山城。ロープウェイ・リフト利用または登城道を歩く。天守内は急な階段。",
+    "source": "https://www.matsuyamajo.jp/guide/access.html",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09",
+    "sources": [
+     "https://www.matsuyamajo.jp/guide/qa.html"
+    ]
+   },
+   "equipment": {
+    "value": "歩きやすい靴・動きやすい服装。天守内の急階段に注意。",
+    "source": "https://www.matsuyamajo.jp/guide/qa.html",
+    "note": "服装は歩行条件からの目安。",
+    "status": "guidance",
+    "checked": "2026-12-09"
+   }
+  }
+ },
+ "84": {
+  "name": "高知城",
+  "area": "高知県",
+  "routes": [],
+  "fields": {
+   "duration": {
+    "value": "約60分",
+    "source": "https://kochipark.jp/kochijyo/faq/",
+    "note": "平均の見学目安。",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "place": {
+    "value": "追手門から本丸まで158段、天守内40段の階段。",
+    "source": "https://kochipark.jp/kochijyo/faq/",
+    "note": "",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   },
+   "equipment": {
+    "value": "動きやすい服装・滑りにくい靴。階段が多い。",
+    "source": "https://kochipark.jp/kochijyo/faq/",
+    "note": "服装は階段の状況からの目安。",
+    "status": "guidance",
+    "checked": "2026-12-09"
+   },
+   "restricted": {
+    "value": "本丸は夜間の24時間開放の対象外。",
+    "source": "https://kochipark.jp/kochijyo/faq/",
+    "note": "天守は開館時間内に見学。",
+    "status": "sourced",
+    "checked": "2026-12-09"
+   }
+  }
+ }
+};
+
+// Highlight explicitly named modes and durations without inferring mode for bare times.
+function routeTextParts(value){
+ const s=String(value||''),rx=/(?:徒歩|歩いて|ハイキング|登山道|登城道|路線バス|観光バス|シャトルバス|コミュニティバス|バス|市電|路面電車|ロープウェ[ーイ]|ケーブルカー|リフト|タクシー|自転車|自動車|フェリー|船|鉄道|電車)(?:で|にて|利用|乗車|経由|に乗って|の所要時間は)?\s*(?:約|およそ)?\s*(?:\d+(?:[〜～\-–]\d+)?\s*(?:時間(?:\s*\d+分)?|分)(?:程度|弱|強)?)?/g;
+ const parts=[];let index=0;
+ for(const m of s.matchAll(rx)){if(m.index>index)parts.push({text:s.slice(index,m.index),mode:false});parts.push({text:m[0],mode:true});index=m.index+m[0].length;}
+ if(index<s.length)parts.push({text:s.slice(index),mode:false});return parts;
+}
+
+function makeVisitGuide(input){
+ const c=input.site||{},a=input.addition||{},d=input.research||{},b=input.audit||{},legacy=input.legacy||{},story=input.story||{},facility=!!input.facility,now=input.today||'';
+ const fields=[],valid=v=>typeof v==='string'&&v.trim()&&!/^(未確認|未調査|未収録|不明|要確認|調査中)(?:$|[（(。・])/.test(v.trim()),src=v=>typeof v==='string'&&/^https:\/\/[^ \s]+$/.test(v),tidy=v=>String(v||'').trim(),unique=x=>[...new Set(x.filter(src))];
+ const labels={remains:'現存状況',station:'最寄駅からの時間',access:'アクセス',duration:'現地見学の所要時間',restricted:'立入禁止・公開範囲',equipment:'装備・服装',place:'どんな場所？',stamp:'スタンプ設置場所',school:'教科書との関連'};
+ const queries={remains:'現存 遺構 復元 公式',station:'最寄駅 徒歩 バス 所要時間 公式',access:'交通アクセス 登城口 公式',duration:'見学 所要時間 モデルコース 公式',restricted:'立入禁止 非公開 通行止め 公式',equipment:'服装 登山道 装備 注意 公式',place:'見学路 地形 園内案内 公式',stamp:'スタンプ 設置場所 公式',school:'歴史 関連 史料 公式'};
+ function add(key,value,status,sources=[],note='',checked=''){
+  const u=unique(sources);
+  if(status==='sourced'&&!u.length)status='reference';
+  fields.push({key,label:labels[key],value:tidy(value),status,sources:u,note:tidy(note),checked:tidy(checked),query:queries[key]});
+ }
+ const bf=k=>b.fields?.[k]||{},r=input.route||{},rawRoute=valid(bf('access').value)?bf('access').value:valid(r.route)?r.route:facility&&valid(c.access)?c.access:'',routeSource=bf('access').source||r.source||(facility?c.accessSource:a.accessSource||d.accessSource),terrain=valid(bf('walk').value)?bf('walk').value:valid(a.terrain)?a.terrain:valid(d.terrain)?d.terrain:facility&&valid(c.terrain)?c.terrain:'',terrainSource=bf('walk').source||a.terrainSource||d.terrainSource||(facility?c.terrainSource:'');
+ const history=(input.history||[]).filter(x=>x.confirmed&&src(x.source)&&valid(x.body));
+ const visibleText=history.flatMap(x=>String(x.body).split(/(?<=。)|\n/).map(t=>({text:t.trim(),source:x.source}))).filter(x=>/現存|復元|復興|模擬天守|遺構[^。]{0,22}残|石垣[^。]{0,15}残|土塁[^。]{0,15}残|天守[^。]{0,15}(?:焼失|現存しない)/.test(x.text)).slice(0,2);
+ const statusText=[a.visitStatus,bf('public').value,facility?c.status:'',facility?c.relation:''].filter(valid);
+ const terrainKnown=!!terrain&&src(terrainSource),terrainGeneral=terrain||'';
+ const scope=({trailhead_only:'登山口付近まで',entry_only:'入口まで',museum_origin:'資料館起点',museum_only:'資料館まで',taxi_only:'タクシーのみ',car_only:'自動車のみ',booking_only:'予約・催行条件あり',car_trailhead:'駐車場起点'})[a.routeScope]||'';
+ const rem=legacy.history;
+ if(valid(rem?.remains)&&src(rem.source))add('remains',rem.remains,'sourced',[rem.source],'現存建造物と復元・整備された部分を区別。');
+ else if(visibleText.length)add('remains',visibleText.map(x=>x.text).join('\n'),'reference',visibleText.map(x=>x.source),'歴史資料に明記された内容。最新の保存・公開状況は別途確認。');
+ else if(!facility&&valid(a.highlights))add('remains',a.highlights,'reference',[a.highlightsSource||a.historySource],'見どころの収録資料。現存・復元の内訳は未確認。');
+ else if(valid(bf('learning').value)&&src(bf('learning').source)&&/現存|復元|遺構|石垣|土塁|空堀|水堀|曲輪|天守|御殿|古墳|門|建造物/.test(bf('learning').value))add('remains',bf('learning').value,'reference',[bf('learning').source],'収録済みの見どころ。現存・復元の区分は個別資料で確認。',b.checked);
+ else add('remains','現存建造物・遺構・復元の区分は未確認。','missing');
+ const routes=[{value:rawRoute,source:routeSource},{value:a.route,source:a.accessSource},{value:d.route,source:d.accessSource},{value:c.access,source:c.accessSource}].filter(x=>valid(x.value)&&src(x.source));
+ const stationRoute=routes.find(x=>/駅|station/i.test(x.value)&&/\d+\s*(?:分|時間|min|hour)/i.test(x.value));
+ const stationDirect=stationRoute&&/(?:駅(?:[東西南北]口)?(?:から|より)|station[^。]{0,10}(?:from|walk))[^。、;\n]{0,14}(?:徒歩|walk)[^。、;\n]{0,12}\d+\s*(?:分|min)/i.test(stationRoute.value)&&!/バス|タクシー|乗車|車で|ロープウェ|市電|bus|taxi/i.test(stationRoute.value);
+ const candidate=b.station&&valid(b.station.name)&&Number.isFinite(b.station.km)?b.station:null;
+ const nearNote=candidate?'地理上の駅候補：'+candidate.name+'（直線約'+candidate.km+' km）。入口・道路経路・利用可能な駅とは限りません。':'最寄り駅そのものは未確認。';
+ if(stationRoute)add('station',stationRoute.value,'reference',[stationRoute.source,candidate?.source],(stationDirect?'掲載駅からの徒歩案内。':'駅起点の経路または区間時間。全区間の所要時間は別途確認。')+(scope?' 確認範囲：'+scope+'。':'')+' '+nearNote,b.checked);
+ else if(candidate)add('station',candidate.name+'（直線約'+candidate.km+' km）','reference',[candidate.source],'徒歩時間・バス経路は未確認。直線距離から時間を推定しません。');
+ else add('station','最寄り駅・駅からの所要時間は未確認。','missing');
+ if(rawRoute)add('access',[...new Set([rawRoute,...routes.map(x=>x.value)])].slice(0,3).join('\n'),src(routeSource)?'sourced':'reference',[routeSource,...routes.map(x=>x.source)],scope?'確認範囲：'+scope+'。その先の経路は未確認。':'掲載された経路。往復の運行時刻・入口は別に確認。',b.checked);
+ else add('access','個別の交通案内は未収録。','missing',[],'地図のピンは入口を保証しません。');
+ const durCandidates=[{value:a.visitDuration,source:a.visitDurationSource},{value:d.visitDuration,source:d.visitDurationSource},{value:c.visitDuration,source:c.visitDurationSource}].filter(x=>valid(x.value)&&src(x.source));
+ if(durCandidates.length)add('duration',durCandidates[0].value,'sourced',[durCandidates[0].source],'移動・待ち時間とは別。');
+ else {const memo=[{value:a.terrain,source:a.terrainSource||a.accessSource},{value:d.terrain,source:d.terrainSource||d.accessSource},{value:bf('walk').value,source:bf('walk').source}].filter(x=>valid(x.value)&&src(x.source)).flatMap(x=>x.value.split(/(?<=。)|\n/).map(t=>({text:t.trim(),source:x.source}))).find(x=>/(?:見学|拝観|散策|周遊)(?:時間|の目安|目安|コース)?(?:は|約|およそ|：|:|に)?\s*\d+(?:[〜～\-–]\d+)?\s*(?:分|時間)|(?:見学|拝観|散策|周遊)(?:時間|の目安|目安|コース).{0,12}\d+(?:[〜～\-–]\d+)?\s*(?:分|時間)/.test(x.text)&&!/駅|登山口|駐車場|バス停|停留所/.test(x.text));
+ if(memo)add('duration',memo.text,'reference',[memo.source],'収録済みの案内メモ。所要時間の原文・対象範囲は再確認。');
+ else {const v=input.review?.reason||'',u=input.review?.source;if(src(u)&&/(?:見学|散策|周遊)(?:時間|コース)[^。]{0,35}(?:\d+分|\d+時間)|\d+(?:[〜～-]\d+)?時間の(?:見学|散策|周遊)コース/.test(v))add('duration',v,'reference',[u],'収録案内のモデルコース。移動時間とは区別。',input.review?.checked);else add('duration','見学時間は未確認。','missing',[],'交通時間を見学時間として転用しません。');}}
+ const restrictRx=/立入禁止|立ち入り禁止|立入り禁止|立ち入らない|立入制限|通行止め|通行禁止|非公開|見学不可|閉鎖|私有地|臨時休館|長期休館|改修休館|全面休館|臨時休園|公開停止|上陸不可|規制区域|区間が規制|方面が規制|公開制限|立ち入りでき/;
+ const restrictions=[{value:a.visitStatus,source:a.visitStatusSource,checked:a.checked},{value:bf('public').value,source:bf('public').source,checked:b.checked},...(facility?[{value:c.status,source:c.official,checked:c.checked},{value:c.relation,source:c.official,checked:c.checked}]:[])].filter(x=>valid(x.value)&&src(x.source)&&restrictRx.test(x.value));
+ for(const t of [...(facility?c.temporary||[]:d.temporary||[]),...(facility?[]:a.temporary||[])])if(['closure','restriction'].includes(t.kind)&&now&&typeof t.start==='string'&&typeof t.end==='string'&&t.start<=now&&now<=t.end&&valid(t.text)&&src(t.source))restrictions.push({value:t.text,source:t.source,checked:facility?c.checked:d.checked||a.checked});
+ if(restrictions.length)add('restricted',[...new Set(restrictions.map(x=>x.value))].join('\n'),'sourced',restrictions.map(x=>x.source),'収録されている規制のみ。これ以外が立入可能という意味ではありません。',restrictions[0].checked);
+ else if(statusText.some(v=>/公開|開館|見学|開園/.test(v))&&src(bf('public').source))add('restricted',bf('public').value||'公開の案内あり','reference',[bf('public').source],'公開区域以外の制限・私有地の範囲は未確認。',b.checked);
+ else add('restricted','立入可否・禁止区域は未確認。','missing',[],'柵の先・私有地・工事区域には入らず、現地掲示と管理者の案内を優先。');
+ const rough=/獣道|藪漕ぎ|登山道|山道|滑落|崩落|急斜面|登山靴|登山装備|未整備/.test(terrainGeneral)&&!/登山装備(?:は|が)?(?:不要|必要ない)|山道(?:は|が)?(?:ない|ありません)|登山道(?:は|が)?(?:ない|ありません)/.test(terrainGeneral),slope=/坂|階段|石段|起伏|斜面/.test(terrainGeneral),walk=/平地|市街地|舗装|公園|整備された園路|平坦/.test(terrainGeneral);
+ if(terrainKnown&&rough)add('equipment','滑りにくい靴・長ズボン・飲料。登山道の状態によって登山靴等を準備。','guidance',[terrainSource],'収録地形からの一般的な準備案。個別に必須の装備は公式案内を優先。');
+ else if(terrainKnown&&(slope||walk))add('equipment','歩きやすい靴・動きやすい服装。天候に合わせた対策。','guidance',[terrainSource],'収録地形に基づく一般的な準備案。');
+ else add('equipment','歩きやすい靴を基本に、現地の地形・天候・装備条件を事前確認。','guidance',[],'個別の装備条件は未確認。登山装備が不要とは判断していません。');
+ if(terrainKnown)add('place',(rough?'山道・登山を含む可能性':slope?'坂・階段・起伏のある見学':walk?'街歩き・整備された場所の見学':'個別の地形・見学環境')+'：'+terrain,'sourced',[terrainSource],'収録案内の範囲に限る。',b.checked);
+ else if(terrain)add('place',terrain,'reference',[],'地形の出典未確認。実際に登山が必要かは判断できません。');
+ else if(valid(a.kind||c.kind))add('place',a.kind||c.kind,'reference',[],'史跡の分類。実際の歩行路・登山の必要性・公開条件は未確認。');
+ else if(facility&&/博物館|資料館|史料館|記念館|歴史館|展示館/.test(c.name||'')&&c.verification!=='directory'&&src(c.official))add('place','展示・資料を扱う施設','reference',[c.official],'館内見学の可否・地形は別途確認。');
+ else add('place','現地の種類・歩行環境を確認できていません。','missing');
+ const stamps=(legacy.fields||[]).filter(x=>Array.isArray(x)&&x[0]==='stamp'&&valid(x[1])&&src(x[3]));
+ if(stamps.length)add('stamp',stamps.map(x=>x[1]+(valid(x[2])?'（'+x[2]+'）':'')).join('\n'),'sourced',stamps.map(x=>x[3]),'設置場所・利用条件は変更される場合があります。','2026-12-03');
+ else if(!facility&&(c.group===1||c.group===2))add('stamp','公式スタンプの設置場所は未収録。','missing',[],'日本城郭協会または管理施設の公式案内で確認。');
+ else add('stamp','独自・公式スタンプの設置有無は未確認。','missing');
+ const words=['縄文時代','弥生時代','古墳時代','大化の改新','律令','平城京','平安京','遣唐使','摂関政治','院政','鎌倉時代','鎌倉幕府','足利氏','北条氏','承久の乱','元寇','建武の新政','室町時代','室町幕府','南北朝','応仁の乱','戦国時代','戦国大名','戦国期','織田信長','豊臣秀吉','徳川家康','安土城','小田原攻め','関ヶ原の戦い','大坂の陣','江戸時代','江戸幕府','参勤交代','鎖国','開国','黒船','幕末','明治維新','明治時代','戊辰戦争','箱館戦争','廃藩置県','日清戦争','日露戦争','第一次世界大戦','第二次世界大戦','大日本帝国憲法','世界遺産','ローマ帝国','十字軍','百年戦争','宗教改革','フランス革命'];
+ const material=history.map(x=>({text:x.body,source:x.source}));if(!story.metadata&&!story.unconfirmed&&valid(story.text)&&src(story.sources?.[0]?.[1]))material.unshift({text:story.text,source:story.sources[0][1]});
+ const hits=words.map(w=>({w,items:material.filter(x=>x.text.includes(w))})).filter(x=>x.items.length).slice(0,6);
+ if(hits.length)add('school',hits.map(x=>x.w).join('・'),'reference',hits.flatMap(x=>x.items.map(t=>t.source)),'個別史料に明記された学習関連語。教科書の掲載有無・ページ・学年を確認したものではありません。');
+ else add('school','教科書に関連づけられる個別史料の確認が必要。','missing',[],'一般的な時代名だけで特定の事件との関係を断定しません。');
+ // Explicitly researched facts override automatic summaries, never silently inferred.
+ const curated=!facility&&VISIT_VERIFIED[String(c.id)]?.name===c.name&&VISIT_VERIFIED[String(c.id)]?.area===c.area?VISIT_VERIFIED[String(c.id)]:null;
+ const authored={...(d.visitGuide||{}),...(a.visitGuide||{}),...(curated?.fields||{}),...(c.visitGuide||{})};
+ for(let i=0;i<fields.length;i++){
+  const f=fields[i],v=authored[f.key];
+  if(!v||!valid(v.value)||!src(v.source)||!['sourced','reference','guidance','not_applicable'].includes(v.status)||!/^20\d\d-\d\d-\d\d$/.test(v.checked||'')||(v.validUntil&&now&&v.validUntil<now))continue;
+  if(f.key==='restricted'&&v.status==='not_applicable')continue;
+  fields[i]={...f,value:tidy(v.value),status:v.status,sources:unique([v.source,...(Array.isArray(v.sources)?v.sources:[])]),note:tidy(v.note),checked:v.checked};
+ }
+
+ const modeNames={walk:'徒歩',hike:'登山・山道',bus:'バス',tram:'路面電車',train:'鉄道',taxi:'タクシー',car:'車',bike:'自転車',boat:'船',lift:'ロープウェイ・リフト'};
+ const modesFor=s=>{const modes=[];for(const [key,re] of [['bus',/バス|bus/i],['tram',/市電|路面電車|tram/i],['train',/電車|鉄道|train/i],['taxi',/タクシー|taxi/i],['car',/自動車|自家用車|車で|car\b/i],['bike',/自転車|bicycle/i],['boat',/船|フェリー|ferry/i],['lift',/ロープウェ[ーイ]|ケーブルカー|リフト|cable car/i],['hike',/登山道|ハイキング|山道/],['walk',/徒歩|歩いて|walk/i]])if(re.test(s))modes.push(modeNames[key]);return modes;};
+ const authoredRoutes=Array.isArray(c.visitRoutes)?c.visitRoutes:Array.isArray(a.visitRoutes)?a.visitRoutes:Array.isArray(d.visitRoutes)?d.visitRoutes:null;
+ const structured=(curated?.routes?.length?curated.routes:authoredRoutes||[]).filter(x=>valid(x.name)&&src(x.source)&&Array.isArray(x.steps)&&x.steps.length&&x.steps.every(s=>modeNames[s.mode]&&valid(s.from)&&valid(s.to)&&(s.minutes==null||Number.isFinite(s.minutes)&&s.minutes>=0)&&(s.minutesMax==null||Number.isFinite(s.minutes)&&Number.isFinite(s.minutesMax)&&s.minutesMax>=s.minutes))&&(!x.validUntil||!now||now<=x.validUntil));
+ const transit=structured.length?structured.map(x=>({...x,steps:x.steps.map(s=>({...s,label:modeNames[s.mode]})),total:!x.noTotal&&x.steps.every(s=>Number.isFinite(s.minutes))?x.steps.reduce((n,s)=>n+s.minutes,0):null,totalMax:!x.noTotal&&x.steps.every(s=>Number.isFinite(s.minutes))?x.steps.reduce((n,s)=>n+(s.minutesMax??s.minutes),0):null})):routes.filter((x,i,arr)=>arr.findIndex(y=>y.value===x.value)===i).slice(0,3).map(x=>({name:modesFor(x.value).join('・')||'公式交通案内',source:x.source,text:x.value,scope:scope||'掲載された経路・区間',steps:[],total:null}));
+ if(structured.length){const first=transit[0],textRoute=x=>x.steps.map(s=>s.from+' → '+s.to+'（'+s.label+(Number.isFinite(s.minutes)?' 約'+s.minutes+(s.minutesMax!=null&&s.minutesMax!==s.minutes?'〜'+s.minutesMax:'')+'分':'')+'）').join(' / ')+(x.total!==null?'　合計約'+x.total+(x.totalMax!=null&&x.totalMax!==x.total?'〜'+x.totalMax:'')+'分（待ち時間別）':'')+'｜'+x.scope;
+ const s=fields.find(f=>f.key==='station'),ac=fields.find(f=>f.key==='access');
+ Object.assign(s,{value:textRoute(first),status:'sourced',sources:unique([first.source,...(first.sources||[])]),note:'経路の終点を明記。',checked:curated?'2026-12-09':first.checked||''});
+ Object.assign(ac,{value:transit.map(x=>x.name+'：'+textRoute(x)).join('\n'),status:'sourced',sources:unique(transit.flatMap(x=>[x.source,...(x.sources||[])])),note:'待ち時間・混雑時間は含まない。',checked:curated?'2026-12-09':first.checked||''});}
+
+ return {id:String(c.id??''),name:tidy(c.name),area:tidy(c.area),fields,transit,coverage:{sourced:fields.filter(f=>f.status==='sourced').length,reference:fields.filter(f=>f.status==='reference').length,guidance:fields.filter(f=>f.status==='guidance').length,missing:fields.filter(f=>f.status==='missing').length,notApplicable:fields.filter(f=>f.status==='not_applicable').length}};
+}
+if(typeof window!=='undefined')window.CASTLE_VISIT_GUIDE={build:makeVisitGuide,routeTextParts};
+if(typeof module!=='undefined'&&module.exports)module.exports={build:makeVisitGuide,routeTextParts};

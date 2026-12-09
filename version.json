@@ -1,5 +1,5 @@
 {
-  "version": "10.1.39",
+  "version": "10.1.40",
   "files": [
     "./",
     "./index.html",
@@ -36,6 +36,7 @@
     "./museums.css",
     "./startup-update.js",
     "./guide-data.js",
+    "./visit-guide.js",
     "./guide.js",
     "./people.js",
     "./guide.css",
@@ -67,16 +68,16 @@
   ],
   "assets": {
     "index.html": {
-      "bytes": 67938,
-      "sha256": "94078aa728ed3ec0fc7f5af7c740b1a27a6099a25ed65b78dc0ef807ed169290"
+      "bytes": 67982,
+      "sha256": "363ea251a94b5ee9e37282892476b6c45d8aae9bd4617b73aa2f059970768896"
     },
     "style.css": {
       "bytes": 66052,
       "sha256": "ab82a85d9b235f51f60597b1a88c9e7453019b40eb40c54fbd93cad9c3a2e808"
     },
     "app.js": {
-      "bytes": 143668,
-      "sha256": "af96eebe9a0db10952669aff6e2fe2619ce26ef966b7da075940120cd2eef6a0"
+      "bytes": 143763,
+      "sha256": "48ce2ae0c63778fb18164f477ca714eb6467c010557e25718a92c83bfc6f9baf"
     },
     "data.js": {
       "bytes": 221390,
@@ -179,8 +180,8 @@
       "sha256": "f739bb09a9094ab77f141d409d42eb9439da5fdc79874cfec95ddf974a2d9ccc"
     },
     "museums.js": {
-      "bytes": 16619,
-      "sha256": "c98f3783d2d6a294b4156f973a96f84d77a6dc789c065ad029e794e763d9efb5"
+      "bytes": 16669,
+      "sha256": "196b7679bb25750760da832a1efcd3066bdab18874dc3e566281840fcce87149"
     },
     "museums.css": {
       "bytes": 6662,
@@ -195,12 +196,12 @@
       "sha256": "77fc3b52b3fa7531f6e10a693d8952f23e5bf6feadbfb0fc2ae5ccd15eb0e1d4"
     },
     "guide.js": {
-      "bytes": 178240,
-      "sha256": "948a650c1ff56feca25c75d285a52845624b6c0996fb629ba87799ebcebb2454"
+      "bytes": 183085,
+      "sha256": "17c26f46196b2f4da21cd7475f5af1e5b4f070bc3537a8355a4524c494a91dac"
     },
     "guide.css": {
-      "bytes": 35353,
-      "sha256": "f4ac5174502938bfd1218b8e959e9beffbd5e8d85a903eb4f683dfccfbb1db82"
+      "bytes": 38534,
+      "sha256": "e11ec6a07f2e5cdffcc8a4e385cea079400c29d0ce8a986993ffdbe6a0ceb39c"
     },
     "wiki-live.js": {
       "bytes": 26017,
@@ -309,6 +310,10 @@
     "POWER-MODEL-LICENSE.txt": {
       "bytes": 34523,
       "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    "visit-guide.js": {
+      "bytes": 43962,
+      "sha256": "4527b6283b03f1dbdf3e4ef3063ece7636fde30574ae2acab128447742f716ed"
     }
   }
 }
