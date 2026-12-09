@@ -60,7 +60,7 @@ jobs:
         id: collect
         run: |
           node automation/history-inventory.cjs research
-          python3 automation/history-research.py --repo research --municipal-data municipal/data --limit 720 --wiki-requests 50
+          python3 automation/history-research.py --repo research --municipal-data municipal/data --limit 720 --wiki-requests 0
           python3 automation/history-compose.py --repo research
           node --check research/story-auto-data.js
           node --check research/story-draft-data.js
