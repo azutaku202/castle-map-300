@@ -2,8 +2,8 @@
 """Resumable, evidence-first research queue. No API key or paid model.
 Only the research branch receives machine candidates; structural checks are not editorial approval.
 """
-import argparse, concurrent.futures, datetime as dt, hashlib, importlib.util, json, pathlib, re, subprocess, time, unicodedata, urllib.parse
-from collections import Counter
+import argparse, concurrent.futures, datetime as dt, hashlib, importlib.util, json, pathlib, re, subprocess, threading, time, unicodedata, urllib.error, urllib.parse
+from collections import Counter, OrderedDict, defaultdict, deque
 from functools import lru_cache
 from bs4 import BeautifulSoup
 
@@ -11,6 +11,8 @@ HERE=pathlib.Path(__file__).resolve().parent
 spec=importlib.util.spec_from_file_location("castle_source_check", HERE/"source-check.py")
 net=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(net)
+bspec=importlib.util.spec_from_file_location('history_bulk', HERE/'history-bulk.py')
+bulk=importlib.util.module_from_spec(bspec); bspec.loader.exec_module(bulk)
 GOV="kunishitei.bunka.go.jp"
 JH="japan-heritage.bunka.go.jp"
 GOV_POLICY="https://kunishitei.bunka.go.jp/top/policy"
@@ -148,9 +150,41 @@ def extract(row,url,raw,headers,final):
     # Portal has municipal authors and possible third-party text. Retain source
     # location and factual keywords only until specific reuse rights are reviewed.
     return {"status":"reference_found","url":final,"kind":k,"title":title[:240],"policy":JH_POLICY,"digest":hashlib.sha256(body.encode()).hexdigest(),"structuredEvents":fact_events(name,body),"dateTokens":list(dict.fromkeys(WHEN.findall(body)))[:12],"topics":[x["topic"] for x in evidence["schoolConnections"]]}
+# Single-flight URL cache for a single run. Raw pages never enter the repository.
+_CACHE=OrderedDict()
+_CACHE_LOCK=threading.Lock()
+_BLOCKED=set()
+_STATS=Counter()
+def cached_retrieve(url,accept):
+    key=(url,accept); host=urllib.parse.urlsplit(url).hostname
+    with _CACHE_LOCK:
+        if host in _BLOCKED: raise ValueError("host rate-limited during this run")
+        f=_CACHE.get(key);owner=f is None
+        if owner:
+            f=concurrent.futures.Future();_CACHE[key]=f;_STATS["networkRequests"]+=1
+            while len(_CACHE)>48:
+                victim=next((k for k,v in _CACHE.items() if v.done() and k!=key),None)
+                if victim is None:break
+                del _CACHE[victim]
+        else:
+            _CACHE.move_to_end(key);_STATS["cachedRequests"]+=1
+    if owner:
+        try:
+            data=net.retrieve(url,{"User-Agent":net.UA,"Accept":accept})
+            f.set_result(data)
+        except Exception as exc:
+            if isinstance(exc,urllib.error.HTTPError) and exc.code in (429,503):
+                with _CACHE_LOCK:_BLOCKED.add(host)
+            f.set_exception(exc)
+    return f.result()
+def fetch_json(url):
+    status,raw,headers,final=cached_retrieve(url,"application/json")
+    if status!=200 or urllib.parse.urlsplit(final).hostname!=urllib.parse.urlsplit(url).hostname:raise ValueError("API HTTP or host mismatch")
+    return json.loads(raw)
+
 def fetch(row,url):
     try:
-        status,raw,headers,final=net.retrieve(url,{"User-Agent":net.UA,"Accept":"text/html,application/xhtml+xml"})
+        status,raw,headers,final=cached_retrieve(url,"text/html,application/xhtml+xml")
         if status!=200: return {"status":"http_"+str(status),"url":url}
         if "html" not in headers.get("Content-Type","").lower(): return {"status":"non_html_manual","url":url}
         return extract(row,url,raw,headers,final)
@@ -162,9 +196,7 @@ def discover(row):
     query='"'+row["name"].replace('"','')+'" '+row.get("area","")
     endpoint="https://ja.wikipedia.org/w/api.php?"+urllib.parse.urlencode({"action":"query","list":"search","srsearch":query,"srlimit":5,"format":"json","utf8":1})
     try:
-        status,raw,headers,final=net.retrieve(endpoint,{"User-Agent":net.UA,"Accept":"application/json"})
-        if status!=200: raise ValueError("HTTP "+str(status))
-        data=json.loads(raw)
+        data=fetch_json(endpoint)
         links=[]
         for item in data.get("query",{}).get("search",[]):
             title=item.get("title","")
@@ -197,13 +229,33 @@ def municipal_index(path,rows):
                     if norm(row["name"])!=norm(data.get("name")) or norm(row.get("area"))!=norm(data.get("pref")): continue
                     out[row["id"]]={"status":"licensed_candidate","kind":"municipal_open","url":source,"credit":"jp-municipal-heritage (kazuki-netizen), CC BY 4.0; original municipal source linked","policy":"https://creativecommons.org/licenses/by/4.0/","dataset":"https://github.com/kazuki-netizen/jp-municipal-heritage/tree/2303e533b4bf96d6e26d0fed7d68849e12c4be7d","digest":hashlib.sha256(body.encode()).hexdigest(),**e}
     return out
+def remaining_urls(row,old):
+    observations=old.get("observations",[])
+    checked={x["requestedUrl"] for x in observations if x.get("requestedUrl") and x["status"]!="unavailable"}
+    # Support older checkpoints, but don't mistake a dataset record for an actual page request.
+    checked.update(x["url"] for x in observations if not x.get("requestedUrl") and x.get("kind") not in ("municipal_open","wiki_ccby_sa","wikidata_cc0","discovery") and x.get("status")!="unavailable")
+    urls=list(dict.fromkeys(direct_urls(row)+[u for o in observations for u in o.get("discovered",[])]))
+    tried=set(old.get("bulkWikiTitles",[]))
+    todo=[u for u in urls if u not in checked and not (bulk.wiki_title(u) in tried and any(x.get("kind")=="wiki_ccby_sa" for x in observations))]
+    return urls,todo
+def primary_host(row,old):
+    _,todo=remaining_urls(row,old)
+    return urllib.parse.urlsplit(todo[0]).hostname if todo else "ja.wikipedia.org"
+def apply_observation(old,row,obs=None,**fields):
+    old={**old,"id":row["id"],"name":row["name"],"area":row.get("area",""),"attempts":old.get("attempts",0),**fields}
+    previous=list(old.get("observations",[]))
+    if obs:
+        previous=[x for x in previous if not (x.get("kind")==obs.get("kind") and x.get("url")==obs.get("url"))]+[obs]
+    old["observations"]=previous
+    if any(x["status"]=="licensed_candidate" for x in previous):old["status"]="licensed_candidate"
+    elif any(x["status"]=="reference_found" for x in previous):old["status"]="source_found"
+    else:old.setdefault("status","bulk_lookup_only")
+    return old
+
 def process(row,old,municipal=None):
     existing=list(old.get("observations",[]))
     if municipal and not any(x.get("kind")=="municipal_open" for x in existing): existing.append(municipal)
-    checked={x.get("requestedUrl",x["url"]) for x in existing if x["status"] not in {"unavailable"}}
-    urls=direct_urls(row)+[u for o in existing for u in o.get("discovered",[])]
-    urls=list(dict.fromkeys(urls))
-    remaining=[u for u in urls if u not in checked]
+    urls,remaining=remaining_urls(row,old)
     attempt=old.get("attempts",0)+1
     observations=existing[:]
     for u in remaining[:2]:
@@ -211,7 +263,7 @@ def process(row,old,municipal=None):
         observations=[x for x in observations if x.get("requestedUrl",x["url"])!=u]+[o]
     if len(remaining)<=2 and not any(x["status"]=="licensed_candidate" for x in observations) and not any(x.get("kind")=="discovery" and x["status"]!="discovery_unavailable" for x in observations):
         observations=[x for x in observations if x.get("kind")!="discovery"]+[discover(row)]
-    best=next((x for x in observations if x["status"]=="licensed_candidate"),None)
+    best=next((x for x in observations if x["status"]=="licensed_candidate" and x.get("kind")!="wiki_ccby_sa"),None) or next((x for x in observations if x["status"]=="licensed_candidate"),None)
     refs=[x for x in observations if x["status"]=="reference_found"]
     if best: status="licensed_candidate"
     elif refs or any(x.get("discovered") for x in observations): status="source_found"
@@ -222,9 +274,9 @@ def process(row,old,municipal=None):
     pending=pending or any(u not in {x.get("requestedUrl",x["url"]) for x in observations} for o in observations for u in o.get("discovered",[]))
     # First pass over every ID before repeats. Network failures get backoff;
     # exhausted cases are revisited in later rounds without pretending success.
-    wait=1 if pending and attempt<3 else min(30,2**min(attempt,5))
-    due=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(days=wait)).isoformat(timespec="seconds")
-    return {"id":row["id"],"name":row["name"],"area":row.get("area",""),"attempts":attempt,"lastChecked":stamp(),"nextCheck":due,"status":status,"observations":observations}
+    wait=dt.timedelta(hours=1) if pending and attempt<4 else dt.timedelta(days=min(30,2**min(attempt,5)))
+    due=(dt.datetime.now(dt.timezone.utc)+wait).isoformat(timespec="seconds")
+    return {**old,"id":row["id"],"name":row["name"],"area":row.get("area",""),"attempts":attempt,"lastChecked":stamp(),"nextCheck":due,"status":status,"observations":observations}
 def shard(id): return hashlib.sha256(id.encode()).hexdigest()[:2]
 def selftest():
     h=BeautifulSoup("<html><title>国指定文化財</title><p>名称：試験城跡</p><div>指定年月日：2020年</div><h2>詳細解説</h2><p>戦国時代の城で、1550年に築城されたと伝えられる。山の曲輪と石垣が残る。発掘調査によって当時の建物跡が確認された。江戸時代に廃城となったと伝えられる。</p><p>サイトマップ</p></html>","html.parser")
@@ -240,9 +292,10 @@ def selftest():
     assert fact_events("試験城","試験城は1600年に築城された。")==[{"date":"1600年","event":"城の築造"}]
     assert not fact_events("試験城","試験城は1600年に築城されたと伝えられる。")
     assert not fact_events("試験城","別の城は1600年に築城された。試験城はその隣にある。")
+    bulk.selftest()
     print("Fixture tests passed")
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--municipal-data",type=pathlib.Path);p.add_argument("--limit",type=int,default=120);p.add_argument("--selftest",action="store_true");a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--municipal-data",type=pathlib.Path);p.add_argument("--limit",type=int,default=720);p.add_argument("--wiki-requests",type=int,default=50);p.add_argument("--selftest",action="store_true");a=p.parse_args()
     selftest()
     if a.selftest: return
     if not a.repo: p.error("--repo required")
@@ -254,35 +307,68 @@ def main():
     base=root/"history-research-data"; base.mkdir(exist_ok=True)
     shards={}
     for f in base.glob("[0-9a-f][0-9a-f].json"): shards[f.stem]=read(f,{})
-    previous={k:v for d in shards.values() for k,v in d.items()}
+    row_map={r["id"]:r for r in rows}
+    previous={k:v for d in shards.values() for k,v in d.items() if k in row_map and norm(v.get("name"))==norm(row_map[k]["name"]) and norm(v.get("area"))==norm(row_map[k].get("area"))}
+    changed=set()
+    def store(row,result):
+        key=shard(row["id"]);previous[row["id"]]=result
+        shards.setdefault(key,{})[row["id"]]=result;changed.add(key)
+    def flush():
+        for key in sorted(changed):save(base/(key+".json"),shards[key])
+        changed.clear()
+    # Exact-ID open-data matches can be processed for the whole catalogue at once.
+    for rid,obs in municipal.items():
+        row=row_map[rid]
+        old=previous.get(rid,{})
+        if row["gaps"] and not any(x.get("kind")=="municipal_open" for x in old.get("observations",[])):
+            store(row,apply_observation(old,row,obs))
+    flush()
+    wiki_tried,wiki_matches,bulkstats=bulk.lookup(rows,previous,fetch_json,analyze,max_requests=max(0,min(a.wiki_requests,50)))
+    for rid,titles in wiki_tried.items():
+        row=row_map[rid];old=previous.get(rid,{})
+        merged=list(dict.fromkeys(old.get("bulkWikiTitles",[])+titles))
+        store(row,apply_observation(old,row,wiki_matches.get(rid),bulkWikiTitles=merged))
+    wd_checked,wd_matches,wdstats=bulk.wikidata_lookup(rows,previous,fetch_json)
+    for rid in wd_checked:
+        row=row_map[rid];store(row,apply_observation(previous.get(rid,{}),row,wd_matches.get(rid),wikidataChecked=True))
+    flush()
     now=stamp(); pending=[r for r in rows if r["gaps"] and (r["id"] not in previous or previous[r["id"]].get("nextCheck","")<=now)]
     pending.sort(key=lambda r:(previous.get(r["id"],{}).get("attempts",0),not any(kind(u) in ("national","japan_heritage") for u in direct_urls(r)),r["id"]))
-    batch=pending[:max(1,min(a.limit,240))]
-    changed=set()
-    deadline=time.monotonic()+25*60
-    # Bound outstanding work so partial results can be committed before job timeout.
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-        iterator=iter(batch); futures={}
+    # Keep a separate queue per host: one active job per primary origin,
+    # while distinct origins proceed concurrently. Existing robots/crawl delays remain authoritative.
+    groups=defaultdict(deque)
+    for row in pending:groups[primary_host(row,previous.get(row["id"],{}))].append(row)
+    deadline=time.monotonic()+22*60
+    maximum=max(1,min(a.limit,1200)); completed=0; started=0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+        futures={}; busy=set()
         def refill():
-            while len(futures)<5 and time.monotonic()<deadline:
-                row=next(iterator,None)
-                if row is None: break
-                futures[pool.submit(process,row,previous.get(row["id"],{}),municipal.get(row["id"]))]=row
+            nonlocal started
+            while len(futures)<12 and time.monotonic()<deadline and started<maximum:
+                candidates=[h for h,q in groups.items() if q and h not in busy]
+                if not candidates:break
+                host=min(candidates,key=lambda h:(previous.get(groups[h][0]["id"],{}).get("attempts",0),started>0 and h in _BLOCKED,-len(groups[h]),str(h)))
+                row=groups[host].popleft();busy.add(host);started+=1
+                futures[pool.submit(process,row,previous.get(row["id"],{}),municipal.get(row["id"]))]=(row,host)
         refill()
         while futures:
             done,_=concurrent.futures.wait(futures,return_when=concurrent.futures.FIRST_COMPLETED)
             for f in done:
-                row=futures.pop(f); result=f.result(); key=shard(row["id"])
-                shards.setdefault(key,{})[row["id"]]=result
-                save(base/(key+".json"),shards[key]);changed.add(key)
+                row,host=futures.pop(f);busy.discard(host)
+                try:result=f.result()
+                except Exception as exc:
+                    old=previous.get(row["id"],{})
+                    result=apply_observation(old,row,None,lastError=type(exc).__name__+": "+str(exc)[:160],nextCheck=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(hours=1)).isoformat(timespec="seconds"))
+                store(row,result);completed+=1
+            if completed%12==0:flush()
             refill()
-    row_ids={r["id"] for r in rows}
-    records={k:v for d in shards.values() for k,v in d.items() if k in row_ids}
+    flush()
+    records=previous
     counts=Counter(x["status"] for x in records.values())
     # Preview contains licensed evidence only, never marks an entry as reviewed.
-    preview={id:{"name":r["name"],"area":r["area"],"candidate":next(o for o in r["observations"] if o["status"]=="licensed_candidate")} for id,r in records.items() if r["status"]=="licensed_candidate"}
+    preview={id:{"name":r["name"],"area":r["area"],"candidate":next((o for o in r["observations"] if o["status"]=="licensed_candidate" and o.get("kind")!="wiki_ccby_sa"),next(o for o in r["observations"] if o["status"]=="licensed_candidate"))} for id,r in records.items() if r["status"]=="licensed_candidate"}
     (root/"story-auto-data.js").write_text("'use strict';\n// Machine-extracted official evidence. NOT editorially reviewed.\nwindow.CASTLE_STORY_AUTO_EVIDENCE="+json.dumps(preview,ensure_ascii=False,separators=(",",":")).replace("\u2028","\\u2028").replace("\u2029","\\u2029")+";\n",encoding="utf-8")
-    report={"updated":stamp(),"scope":len(rows),"structuralPass":audit["summary"]["passesStructuralGate"],"structuralGaps":audit["summary"]["requiresFurtherWork"],"attempted":len(records),"unattemptedGaps":sum(bool(r["gaps"]) and r["id"] not in records for r in rows),"statusCounts":dict(counts),"batch":len(batch),"machineEvidenceCount":len(preview),"matchedMunicipalNarratives":len(municipal),"publicationEligible":False,"notice":"Machine evidence is not a completed or editorially verified story. Never publish automatically."}
+    report={"updated":stamp(),"scope":len(rows),"structuralPass":audit["summary"]["passesStructuralGate"],"structuralGaps":audit["summary"]["requiresFurtherWork"],"attempted":len(records),"unattemptedGaps":sum(bool(r["gaps"]) and r["id"] not in records for r in rows),"statusCounts":dict(counts),"batch":completed,"directAttempted":sum(x.get("attempts",0)>0 for x in records.values()),"bulkWikiCheckedCount":sum(bool(x.get("bulkWikiTitles")) for x in records.values()),"machineEvidenceCount":len(preview),**bulkstats,**wdstats,**dict(_STATS),"matchedMunicipalNarratives":len(municipal),"publicationEligible":False,"notice":"Machine evidence is not a completed or editorially verified story. Never publish automatically."}
     save(root/"history-research-progress.json",report)
     print(json.dumps(report,ensure_ascii=False))
 if __name__=="__main__": main()
