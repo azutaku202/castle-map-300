@@ -20,12 +20,12 @@ function selectRows(rows,filters,memos={}){
   if(filters.area&&r.area!==filters.area)return false;
   if(filters.type&&!String(r.id).startsWith(filters.type+':'))return false;
   if(filters.gap&&!allGaps(r).includes(filters.gap))return false;
-  if(words.length&&!words.every(q=>norm(r.name+' '+r.area+' '+r.id).includes(q)))return false;
+  if(words.length){const haystack=norm(r.name+' '+r.area+' '+r.id);if(!words.every(q=>haystack.includes(q)))return false;}
   switch(filters.status){
    case 'needs_draft':return !r.structuralPass&&!r.draftStatus;
    case 'access':return isAccess(r);
    case 'no_source':return isNoSource(r);
-   case 'memo':return Object.hasOwn(memos,r.id);
+   case 'memo':return Object.prototype.hasOwnProperty.call(memos,r.id);
    case 'unattempted':return !r.structuralPass&&r.researchStatus==='unattempted';
    case 'structural_pass':return r.structuralPass;
    case '':case undefined:return true;
@@ -65,7 +65,7 @@ function badge(parent,text,kind){parent.append(el('span',text,'tag'+(kind?' '+ki
 function dtString(s){if(!s)return '不明';const d=new Date(s);return Number.isNaN(d.getTime())?'不明':d.toLocaleString('ja-JP',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'})+' JST'}
 async function request(url,type='json',timeout=30000){const c=new AbortController(),timer=setTimeout(()=>c.abort(),timeout);try{const r=await fetch(url,{signal:c.signal,cache:'no-cache',credentials:'omit'});if(!r.ok)throw Error('HTTP '+r.status);return type==='text'?await r.text():await r.json()}finally{clearTimeout(timer)}}
 function raw(path,revision=snapshot?.revision){if(!/^[a-f0-9]{40}$/.test(revision||''))throw Error('固定版を取得できません');return RAW+revision+'/'+path}
-function loadDetailFile(path,type='json'){const rev=snapshot?.revision;const key=rev+'/'+path;if(!detailCache.has(key)){let p=request(raw(path,rev),type).catch(e=>{detailCache.delete(key);throw e});detailCache.set(key,p)}return detailCache.get(key)}
+function loadDetailFile(path,type='json'){const rev=snapshot?.revision;const key=rev+'/'+path;if(!detailCache.has(key)){let p=Promise.resolve().then(()=>request(raw(path,rev),type)).catch(e=>{detailCache.delete(key);throw e});detailCache.set(key,p)}return detailCache.get(key)}
 function statusMessage(text){$('load-status').textContent=text}
 function setSnapshot(value,label,fromFile=false){snapshot=validateSnapshot(value);rows=snapshot.ledger.rows;imported=fromFile;detailCache.clear();$('updated').textContent='保存時刻：'+dtString(snapshot.progress.updated);$('revision').href=snapshot.revision?'https://github.com/'+REPO+'/tree/'+snapshot.revision:'https://github.com/'+REPO+'/tree/'+BRANCH;$('revision').textContent=snapshot.revision?'固定版 '+snapshot.revision.slice(0,8)+' ↗':'調査ブランチ ↗';statusMessage(label);setOptions();renderSummary();renderRegions();renderRows(true);$('save-snapshot').disabled=false}
 async function refresh(manual=false){
@@ -110,7 +110,7 @@ async function openDetail(id){
  if(drafts.status==='fulfilled')renderDraft(body,drafts.value[id]);else if(r.draftStatus)body.append(el('p','原稿本文を取得できませんでした。台帳の情報は表示しています。','notice'));
  if(audit.status==='fulfilled'){const row=audit.value.rows?.find(v=>v.id===id);if(row?.sourceUrls?.length){const s=section(body,'登録済みの調査先');for(const u of uniq(row.sourceUrls))sourceBlock(s,'資料・調査先',u)}}
  if(checkpoint.status==='fulfilled'){const c=checkpoint.value[id];if(c){const s=section(body,'取得記録');s.append(el('p','確認日時：'+dtString(c.lastChecked)+' ／ 次回確認：'+dtString(c.nextCheck),'muted'));for(const o of c.observations||[]){const q=el('div',null,'source');badge(q,ERRORS[o.status]||STATUS[o.status]||o.status,o.status==='unavailable'||o.status==='access_restricted'?'bad':'');if(o.title)q.append(el('p',o.title));addLink(q,o.url,'取得先 ↗');if(o.reason)q.append(el('p',o.reason,'muted'));for(const u of uniq(o.discovered||[])){q.append(el('p','候補資料'));addLink(q,u,u)}if(o.historyEvidence?.length){const d=el('details');d.append(el('summary','取得した根拠文'));lines(d,o.historyEvidence);q.append(d)}if(o.structuredEvents?.length)lines(q,o.structuredEvents.map(x=>String(x.date||'')+' '+String(x.event||'')));s.append(q)}}}
- if(!r.draftStatus&&checkpoint.status!=='fulfilled')body.append(el('p','取得記録は未保存、または現在取得できません。','muted'));
+ if(checkpoint.status!=='fulfilled')body.append(el('p','取得記録は未保存、または現在取得できません。','muted'));
 }
 function download(name,body,mime){const a=el('a');a.href=URL.createObjectURL(new Blob([body],{type:mime}));a.download=name;document.body.append(a);a.click();const url=a.href;a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)}
 function readFile(input,max){const f=input.files?.[0];input.value='';if(!f)return Promise.resolve(null);if(f.size>max)return Promise.reject(Error('ファイルが大きすぎます'));return f.text().then(JSON.parse)}
