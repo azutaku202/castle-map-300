@@ -13,19 +13,53 @@ function officialSearch(c,suffix){const u=new URL('https://www.google.com/search
 function data(c){return window.CASTLE_RESEARCH?.[c.id]||{};}
 function grade(w){return w<=10?1:w<=20?2:w<=40?3:4;}
 function access(c){const d=data(c),a=A[c.id]||{};const now=new Date(),month=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');if(!a.ratingBlocked&&Number.isInteger(a.level)&&a.level>=1&&a.level<=4&&a.ratingMonth===month&&(new Set(a.ratingSources||[]).size>=4||(new Set(a.ratingSources||[]).size>=2&&['weekday-out','weekday-return','weekend-out','weekend-return'].every(x=>a.ratingCoverage?.includes(x)))))return {kind:'verified',grade:a.level,label:'アクセス'+labels[a.level],detail:a.ratingReason,route:a.route||d.route,source:a.accessSource||d.accessSource};const segment=walkSegments[c.id];const today=month+'-'+String(now.getDate()).padStart(2,'0');const seasonalExpired=typeof a.walkValidUntil==='string'&&today>a.walkValidUntil;const w=seasonalExpired?null:Number.isFinite(a.walk)?a.walk:typeof d.walk==='number'&&Number.isFinite(d.walk)?d.walk:segment?.minutes??null;const u=a.walkSource||a.accessSource||d.accessSource;if(w!==null&&w>=0&&u)return {kind:'walk',grade:grade(w),label:(a.routeScope==='trailhead_only'?'登山口までの区間：':'徒歩負担：')+labels[grade(w)]+'（暫定）',detail:(a.walkSegment?a.walkSegment+'：':segment&&!Number.isFinite(a.walk)&&!Number.isFinite(d.walk)?segment.segment+'：':'公式案内の一経路：')+'徒歩約'+w+'分。登城・運行間隔・乗換・帰路・代替経路は別に確認。',route:a.route||d.route,source:u};if(a.walkDistance?.text&&a.walkDistance?.source)return {kind:'distance',grade:0,label:'総合評価：未判定',detail:a.walkDistance.segment+'：'+a.walkDistance.text+'（出典の距離表記。徒歩時間に換算しない）',route:a.route||d.route,source:a.accessSource||a.walkDistance.source};const st=d.stationCandidate;if(st&&Number.isFinite(st.km)&&!st.notSuggested&&st.km<=10)return {kind:'distance',grade:0,label:'総合評価：未判定',detail:'駅候補 '+st.name+' ／ 直線約'+st.km.toFixed(1)+'km。実際の徒歩経路・運行状況・登城口とは異なる。',route:a.route||d.route,source:a.accessSource||d.accessSource};return {kind:'pending',grade:0,label:'総合評価：未判定',detail:'判断に必要な往復時刻表・歩行条件が未照合。',route:a.route||d.route,source:a.accessSource||d.accessSource};}
-function beginner(c){
- const d=data(c),a=A[c.id]||{},r=access(c),type=String(a.kind||c.kind||''),terrain=[a.terrain,d.terrain].filter(Boolean).join(' '),status=String(a.visitStatus||'');
- const out=(key,label,reason)=>({key,label,reason});
- if(!Number.isFinite(c.lat)||!Number.isFinite(c.lon))return out('unknown','判定保留','城固有の位置が未確認です。訪問先と公開条件を確認してください。');
- if(/立入禁止|立ち入り禁止|一般公開されていません|一般公開なし|非公開|通行止め|見学不可|上陸不可|閉鎖/.test(status))return out('caution','初心者は要注意','公開・通行制限の案内があります。公式の最新条件を確認し、許可された範囲だけを見学してください。');
- const mountain=/山城|平山城|山岳|山頂/.test(type),rough=/急坂|急斜面|険しい|滑りやすい|登山道|獣道|未整備|崖|藪/.test(terrain),limited=['trailhead_only','taxi_only','car_only','entry_only','museum_origin','museum_only','booking_only','car_trailhead'].includes(a.routeScope);
- if(rough||r.kind==='verified'&&r.grade>=3||r.kind==='walk'&&r.grade>=3)return out('caution','初心者は要注意','登城路や徒歩・交通の負担が大きい可能性があります。装備・天候・帰路を確認してください。');
- if(mountain||limited)return out('conditional','条件付きでおすすめ','山城または経路条件があります。登城路、往復交通、公開範囲を確認してから訪問してください。');
- if(r.kind==='verified'&&r.grade<=2&&!status)return out('recommended','初心者におすすめ','今月の往復交通の確認に基づく目安です。現地の公開条件・階段などは別途確認してください。');
- if(r.kind==='walk'&&r.grade<=2)return out('conditional','条件付きでおすすめ','出典付きの徒歩区間は比較的短いですが、往復交通・登城路・公開条件は未確定です。');
- return out('unknown','判定保留','公開条件・登城路・往復交通の情報が不足しています。駅の直線距離や知名度だけでは判定しません。');
+// Visitor recommendation is distinct from confirmed physical difficulty.
+const BEGINNER_RESEARCH=[
+ {name:'大田区立勝海舟記念館',area:'東京都',key:'recommended',reason:'洗足池駅から徒歩6分。開館・歴史展示の案内があり、初めての歴史施設見学に適しています。',source:'https://www.city.ota.tokyo.jp/shisetsu/hakubutsukan/katsu_kinenkan/kinenkan/access.html'},
+ {name:'高知県立坂本龍馬記念館',area:'高知県',key:'recommended',reason:'高知駅から直通バス、龍馬記念館前から徒歩約2分。桂浜からの徒歩経路は急坂と階段があるため、記念館前の停留所を推奨。',source:'https://www.ryoma-kinenkan.jp/visit/access.html'},
+ {name:'ジョン万次郎資料館',area:'高知県',key:'conditional',reason:'生涯や航海を学べる展示と開館案内があります。中村駅から路線バスで乗換が必要なため、往復時刻を確認して訪問。',source:'https://www.johnmung.info/'},
+ {name:'高松市歴史資料館',area:'香川県',key:'caution',reason:'2025年5月7日から2027年秋頃まで改修休館予定。仮事務所は展示なし。再開前は見学目的の訪問を勧めません。',source:'https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/rekishi/20250112140040195.html'},
+ {name:'史跡足利学校',area:'栃木県',key:'conditional',reason:'JR足利駅から徒歩10分。2027年3月25日まで屋根修理予定で一部参観範囲に制限あり。見学可能範囲を確認してください。',source:'https://www.city.ashikaga.tochigi.jp/education/000031/'},
+ {name:'岐阜関ケ原古戦場記念館',area:'岐阜県',key:'recommended',reason:'映像・展示・展望室で戦いを学べます。1階映像は予約優先、2階と5階は予約なしでも見学可能。',source:'https://sekigahara.pref.gifu.lg.jp/'}
+];
+const BEGINNER_LABELS={recommended:'初心者におすすめ',conditional:'条件付きでおすすめ',caution:'初心者は要注意',not_recommended:'初回の訪問には非推奨'};
+const beginnerResult=(key,reason,source,checked,evidence)=>({key,label:BEGINNER_LABELS[key],reason,source,checked:checked||'',evidence});
+function facilityBeginner(m){
+ const out=(key,reason,evidence='収録資料に基づく評価')=>beginnerResult(key,reason,m.official||(m.sources||[])[0],m.checked,evidence);
+ const status=[m.status,m.relation,m.exhibits,m.hours,m.closed].filter(Boolean).join(' '),now=day();
+ const active=(m.temporary||[]).some(t=>t.kind==='closure'&&t.start<=now&&now<=t.end);
+ if(m.closureOngoing||active||/一般公開されていません|一般公開(?:なし|休止|中止)|通常の個人公開は休止|見学不可|立入禁止|立ち入り禁止|遠景でご見学|再開未確認|公開再開時期未確認|現在改修休館中/.test(status))return out('caution','公開休止・立入制限等の案内があります。現地へ向かう前に公式案内を確認してください。');
+ const researched=BEGINNER_RESEARCH.find(x=>x.area===m.area&&(m.name===x.name||m.name.startsWith(x.name+'（')));
+ if(researched)return beginnerResult(researched.key,researched.reason,researched.source,'2026-12-09','公式案内を個別照合');
+ const confirmed=!!m.official&&!!m.checked&&m.verification!=='directory',hours=String(m.hours||''),exhibits=String(m.exhibits||'');
+ const usefulHours=confirmed&&/\d{1,2}[:：時]|終日|常時公開|自由見学|随時見学/.test(hours)&&!/未確認|不明|要確認|非公開/.test(hours);
+ const learning=confirmed&&exhibits.length>=16&&!/^(?:未確認|未調査|不明|資料未収録)/.test(exhibits)&&/展示|解説|紹介|学ぶ|再現|復元|模型|パネル|公開|見学|資料|建築|遺構/.test(exhibits);
+ const reserve=/完全予約制|事前予約(?:が必要|必須)|要予約|予約制|団体のみ|ガイド同行/.test([hours,m.status,m.relation].filter(Boolean).join(' '));
+ const rough=/急坂|急斜面|険しい|滑りやすい|獣道|登山道|未整備|崖|藪|渡船|船でのみ|上陸制限/.test([m.status,m.relation,m.access,m.terrain].filter(Boolean).join(' '));
+ const located=Number.isFinite(m.lat)&&Number.isFinite(m.lon)&&!!m.positionSource;
+ const address=!!m.address&&m.address!==m.area&&m.address.length>String(m.area||'').length+2;
+ if(rough)return out('caution','歩行・移動・見学上の負担を示す情報があります。装備、交通、公開範囲を確認してください。');
+ if(reserve)return out('conditional','予約・見学条件があります。個人利用の条件を事前に確認してください。');
+ if(m.verification==='directory'||m.imported)return out('not_recommended','文化財台帳で存在は確認できますが、一般公開・現地解説・歩行条件を確認できる個別資料が不足しています。初心者の初回訪問先としては勧めません。実際の難易度が高いと確定したわけではありません。','個別調査不足による保守的判定');
+ if(usefulHours&&learning&&(located||address)&&m.facilityType!=='historic')return out('recommended','公開時間と展示・解説内容に基づく学びやすさの目安です。公共交通・段差・臨時休館は別途確認してください。');
+ if(usefulHours&&learning)return out('conditional','公開・見学内容は収録済みです。史跡の歩行条件や施設の正確な位置、交通を確認してください。');
+ if(usefulHours||learning)return out('conditional','見学時間または解説内容の出典付き情報があります。不足する条件を訪問前に確認してください。');
+ return out('not_recommended','一般公開、解説・展示、交通・歩行条件の個別資料が不足しています。初回の行先には勧めません。実際の難易度は未確定です。','個別調査不足による保守的判定');
 }
-function beginnerCard(root,c){const b=beginner(c),box=el('section',null,'beginner-rating');box.dataset.rating=b.key;box.append(el('small','初心者向け・訪問の目安'),el('strong',b.label),el('p',b.reason));root.append(box);return box;}
+function beginner(c){
+ if(Array.isArray(c.castleIds)&&Array.isArray(c.people))return facilityBeginner(c);
+ const d=data(c),a=A[c.id]||{},r=access(c),type=String(a.kind||c.kind||''),terrain=[a.terrain,d.terrain].filter(Boolean).join(' '),status=[a.visitStatus,c.designation].filter(Boolean).join(' ');
+ const out=(key,reason,evidence='収録資料に基づく評価')=>beginnerResult(key,reason,a.visitStatusSource||r.source||a.terrainSource||d.official||c.source||(c.sources||[])[0],a.checked||d.checked,evidence);
+ if(/立入禁止|立ち入り禁止|一般公開されていません|一般公開なし|非公開|通行止め|見学不可|上陸不可|閉鎖/.test(status))return out('caution','公開・通行制限の案内があります。許可された範囲だけを見学してください。');
+ if(!Number.isFinite(c.lat)||!Number.isFinite(c.lon))return out('not_recommended','城固有の位置が未確認のため、初回の訪問先には勧めません。実際の難易度は未確定です。','個別調査不足による保守的判定');
+ const mountain=/山城|平山城|山岳|山頂/.test(type),rough=/急坂|急斜面|険しい|滑りやすい|登山道|獣道|未整備|崖|藪/.test(terrain),limited=['trailhead_only','taxi_only','car_only','entry_only','museum_origin','museum_only','booking_only','car_trailhead'].includes(a.routeScope);
+ if(rough||r.kind==='verified'&&r.grade>=3||r.kind==='walk'&&r.grade>=3)return out('caution','登城路や徒歩・交通の負担が大きい可能性があります。装備・天候・帰路を確認してください。');
+ if(mountain||limited)return out('conditional','山城または経路条件があります。登城路、往復交通、公開範囲を確認してから訪問してください。');
+ if(r.kind==='verified'&&r.grade<=2&&!a.visitStatus)return out('recommended','今月の往復交通の確認に基づく目安です。現地の公開条件・階段などは別途確認してください。');
+ if(r.kind==='walk'&&r.grade<=2)return out('conditional','出典付きの徒歩区間は比較的短いですが、往復交通・登城路・公開条件は未確定です。');
+ return out('not_recommended','公開条件・登城路・往復交通の個別資料が不足しています。初回訪問には勧めません。実際の難易度は未確定です。','個別調査不足による保守的判定');
+}
+function beginnerCard(root,c){const b=beginner(c),box=el('section',null,'beginner-rating');box.dataset.rating=b.key;box.append(el('small','初心者向け・訪問の目安'),el('strong',b.label),el('p',b.reason),el('small',b.evidence));if(b.checked)box.append(el('small','収録資料の確認日：'+b.checked));if(b.source)sourceList(box,[['判定に関連する収録資料・公式確認先',b.source]]);root.append(box);return box;}
 const facilityAliases={'一乗谷朝倉氏遺跡博物館':'福井県立一乗谷朝倉氏遺跡博物館','駿府城 東御門・巽櫓':'東御門・巽櫓','掛川城御殿':'掛川城二の丸御殿','城とまちミュージアム':'城とまちミュージアム（犬山市文化史料館）','れきしるこまき':'れきしるこまき（小牧山城史跡情報館）','史跡 勝瑞城館跡 展示室':'勝瑞城館跡現場事務所 展示室','長浜城歴史博物館':'長浜市長浜城歴史博物館'};
 function facilityKey(m){return String(facilityAliases[m.name]||m.name||'').normalize('NFKC').replace(/[\s\u3000・（）()]/g,'').replace(/^(?:史跡|国指定史跡|市立)/,'').toLowerCase();}
 function facilities(c){const d=data(c),list=[],index=new Map();const add=m=>{if(!m?.name)return;const key=facilityKey(m),old=index.get(key);if(old){for(const k of ['address','exhibits','hours','closed','fee','official','checked'])if(!old[k]&&m[k])old[k]=m[k];old.sources=[...new Set([...(old.sources||[]),...(m.sources||[])])];return;}index.set(key,m);list.push(m);};
@@ -500,5 +534,5 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
  const railApi={index:railIndex,within:railWithin,nearest:railNearest,search:railSearch,related:railRelated,init:initRail,draw:drawRail,setLayer:railSet,open:openRail,castlePanel:railCastlePanel,stationTier:railTier,mapEnabled:railMapEnabled,matchingStation:matchingRailStation,labelScales:RAIL_LABEL_SCALE};
  window.CASTLE_RAIL=railApi;
 
-window.CASTLE_GUIDE={access,beginner,beginnerCard,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm,fullTextSearch,resetSearch,dateRange,collectAtlasEvents,atlasFilter,compareCastle,initAtlas,openAtlas};
+window.CASTLE_GUIDE={access,beginner,facilityBeginner,beginnerCard,facilities,history,mount,selectTab,mergeResearch,matchesAccess,audit,facilityKey,discover,setOpenCastle,distanceKm,fullTextSearch,resetSearch,dateRange,collectAtlasEvents,atlasFilter,compareCastle,initAtlas,openAtlas};
 })();
