@@ -5,6 +5,9 @@ on:
     paths:
       - 'history-research.py'
       - 'history-compose.py'
+      - 'history-national.py'
+      - 'history-finalize.py'
+      - 'history-japan-search.py'
       - 'history-bulk.py'
       - 'history-inventory.cjs'
       - 'history-merge.py'
@@ -52,6 +55,7 @@ jobs:
           python3 automation/history-research.py --selftest
           python3 automation/history-compose.py --selftest
           python3 automation/history-merge.py --selftest
+          python3 automation/history-finalize.py --selftest
           node --check automation/history-inventory.cjs
           node --check research/guide.js
           node --check research/story-auto-data.js
@@ -60,8 +64,9 @@ jobs:
         id: collect
         run: |
           node automation/history-inventory.cjs research
-          python3 automation/history-research.py --repo research --municipal-data municipal/data --limit 720 --wiki-requests 0
+          python3 automation/history-research.py --repo research --municipal-data municipal/data --limit 1200 --wiki-requests 0 --archive-requests 0
           python3 automation/history-compose.py --repo research
+          python3 automation/history-finalize.py --repo research
           node --check research/story-auto-data.js
           node --check research/story-draft-data.js
           cp research/research-work/story-coverage.json research/story-coverage.json
@@ -84,7 +89,7 @@ jobs:
           incoming="$(mktemp -d)"
           if test -d history-research-data; then cp -a history-research-data/. "$incoming/"; fi
           stage_generated() {
-            for path in history-research-data story-auto-data.js story-draft-data.js story-coverage.json history-research-progress.json history-quality-ledger.json; do
+            for path in history-research-data story-auto-data.js story-draft-data.js story-coverage.json history-research-progress.json history-quality-ledger.json history-compiled.json; do
               if test -e "$path"; then git add -f -- "$path"; fi
             done
           }
@@ -102,6 +107,7 @@ jobs:
             node ../automation/history-inventory.cjs .
             python3 ../automation/history-research.py --repo . --offline
             python3 ../automation/history-compose.py --repo .
+            python3 ../automation/history-finalize.py --repo .
             node --check story-auto-data.js
             node --check story-draft-data.js
             cp research-work/story-coverage.json story-coverage.json
@@ -121,5 +127,6 @@ jobs:
             research/research-work/story-coverage.csv
             research/history-research-progress.json
             research/history-quality-ledger.json
+            research/history-compiled.json
           if-no-files-found: ignore
           retention-days: 7
