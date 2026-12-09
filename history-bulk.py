@@ -46,7 +46,7 @@ def candidate(row,page,analyze):
     if not evidence.get("historyEvidence"):return None
     rev=page["lastrevid"]
     return {"status":"licensed_candidate","kind":"wiki_ccby_sa","url":WIKI+"/w/index.php?oldid="+str(rev),"articleUrl":page.get("canonicalurl") or WIKI+"/wiki/"+urllib.parse.quote(page["title"].replace(" ","_")),"credit":"日本語版Wikipedia「"+page["title"]+"」の執筆者（CC BY-SA 4.0・抜粋・機械編集）","policy":LICENSE,"revision":rev,"digest":hashlib.sha256(page["extract"].encode()).hexdigest(),"referenceOnly":True,**evidence}
-def lookup(rows,previous,fetch_json,analyze,max_requests=18):
+def lookup(rows,previous,fetch_json,analyze,max_requests=50):
     """Try up to 20 distinct titles per API request; only keep verified matches.
     Cache resolved title attempts per ID; do not mark transient errors as successful lookup.
     """
@@ -59,7 +59,7 @@ def lookup(rows,previous,fetch_json,analyze,max_requests=18):
         for t in terms(row):
             if t not in tried:index[t].append(row)
     # Interleave prefectures so that the first 360 titles aren't only the same locality.
-    keys=sorted(index,key=lambda t:(len(index[t]),t))
+    keys=sorted(index,key=lambda t:(not any(t in [wiki_title(u) for u in row.get('sourceUrls',[])] for row in index[t]),hashlib.sha256(t.encode()).hexdigest()))
     requests=0; successes=0; attempted=defaultdict(list); candidates={}; failures=[]
     for start in range(0,min(len(keys),20*max_requests),20):
         names=keys[start:start+20]; requests+=1
@@ -89,6 +89,63 @@ def lookup(rows,previous,fetch_json,analyze,max_requests=18):
                 e=candidate(row,page,analyze)
                 if e and rid not in candidates:candidates[rid]=e
     return attempted,candidates,{"wikiApiRequests":requests,"wikiApiSuccesses":successes,"wikiTitlesChecked":sum(map(len,attempted.values())),"wikiCandidateCount":len(candidates),"wikiErrors":failures}
+COUNTRIES={"イギリス":"Q145","フランス":"Q142","ドイツ":"Q183","スペイン":"Q29","ポルトガル":"Q45","イタリア":"Q38","オーストリア":"Q40","スイス":"Q39","チェコ":"Q213","ポーランド":"Q36","ハンガリー":"Q28","ルーマニア":"Q218","スロバキア":"Q214","スロベニア":"Q215","クロアチア":"Q224","ベルギー":"Q31","オランダ":"Q55","デンマーク":"Q35","ノルウェー":"Q20","スウェーデン":"Q34","フィンランド":"Q33","エストニア":"Q191","ラトビア":"Q211","リトアニア":"Q37","アイルランド":"Q27","ギリシャ":"Q41","ブルガリア":"Q219","日本":"Q17","ルクセンブルク":"Q32","セルビア":"Q403","モンテネグロ":"Q236","ウクライナ":"Q212","トルコ":"Q43","ロシア":"Q159"}
+def values(entity,p):
+    return [x for x in entity.get("claims",{}).get(p,[]) if x.get("rank")!="deprecated" and x.get("mainsnak",{}).get("snaktype")=="value"]
+def value(x): return x.get("mainsnak",{}).get("datavalue",{}).get("value")
+def qid(row):
+    m=re.fullmatch(r"castle:(Q[1-9]\d*)",row["id"])
+    return m.group(1) if m else None
+def wd_event(row,entity):
+    country=COUNTRIES.get(row.get("area"))
+    if not country:return None
+    if not any(isinstance(value(x),dict) and value(x).get("id")==country for x in values(entity,"P17")):return None
+    names=[x.get("value","") for x in entity.get("labels",{}).values()]
+    names += [x.get("value","") for a in entity.get("aliases",{}).values() for x in a]
+    if not any(same_name(row["name"],n) for n in names):return None
+    events=[];refs=[]
+    for prop,label in [("P571","成立・創始"),("P1619","公式開設"),("P576","廃止・消滅")]:
+        for x in values(entity,prop):
+            v=value(x)
+            if not isinstance(v,dict) or v.get("precision",0)<9 or not x.get("references") or x.get("qualifiers"):continue
+            # Skip other calendars, unknown precision and unreferenced statements.
+            if not str(v.get("calendarmodel","")).endswith("/Q1985727"):continue
+            m=re.match(r"^\+0*(\d{1,4})-",str(v.get("time","")))
+            if not m or not 1<=int(m.group(1))<=dt.datetime.now(dt.timezone.utc).year:continue
+            sources=[]
+            for ref in x["references"]:
+                for p in ("P854","P248"):
+                    for snak in ref.get("snaks",{}).get(p,[]):
+                        val=snak.get("datavalue",{}).get("value")
+                        if isinstance(val,str) and val.startswith("https://"):sources.append(val)
+                        elif isinstance(val,dict) and re.fullmatch(r"Q[1-9]\d*",str(val.get("id",""))):sources.append("https://www.wikidata.org/wiki/"+val["id"])
+            if not sources:continue
+            events.append({"date":str(int(m.group(1)))+"年","event":label+"（Wikidata記録）","references":list(dict.fromkeys(sources))[:5]})
+            refs+=sources
+    if not events:return None
+    return {"status":"reference_found","kind":"wikidata_cc0","url":"https://www.wikidata.org/wiki/"+entity["id"],"credit":"Wikidata CC0・出典付きの事実項目","policy":"https://creativecommons.org/publicdomain/zero/1.0/","digest":hashlib.sha256(json.dumps(events,sort_keys=True).encode()).hexdigest(),"structuredEvents":events,"referenceUrls":list(dict.fromkeys(refs))[:12]}
+def wikidata_lookup(rows,previous,fetch_json):
+    targets={qid(r):r for r in rows if qid(r) and r.get("gaps") and not previous.get(r["id"],{}).get("wikidataChecked")}
+    results={};checked=set();errors=[]
+    ids=sorted(targets)
+    for i in range(0,len(ids),15):
+        chunk=ids[i:i+15]
+        url="https://www.wikidata.org/w/api.php?"+urllib.parse.urlencode({"action":"wbgetentities","ids":"|".join(chunk),"props":"labels|aliases|claims","languages":"ja|en","format":"json","maxlag":"5"})
+        try:
+            data=fetch_json(url)
+            if "error" in data or not isinstance(data.get("entities"),dict):raise ValueError("invalid entity response")
+        except Exception as exc:
+            errors.append(type(exc).__name__+": "+str(exc)[:160])
+            if len(errors)>=2:break
+            continue
+        for q in chunk:
+            row=targets[q];checked.add(row["id"])
+            ent=data["entities"].get(q,{})
+            if ent.get("id")!=q:continue
+            event=wd_event(row,ent)
+            if event:results[row["id"]]=event
+    return checked,results,{"wikidataChecked":len(checked),"wikidataCandidates":len(results),"wikidataErrors":errors}
+
 def selftest():
     assert wiki_title("https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E5%9F%8E")=="江戸城"
     r={"id":"test","name":"試験城跡","area":"東京都","gaps":["source"],"sourceUrls":[]}
@@ -101,5 +158,8 @@ def selftest():
         return {"query":{"pages":[p]}}
     a,c,m=lookup([r],{},api,lambda s:{"historyEvidence":[s]})
     assert "test" in a and c["test"]["referenceOnly"] and c["test"]["revision"]==2
-    print("Bulk identity and revision fixtures passed")
+    ent={"id":"Q1","labels":{"ja":{"value":"試験城"}},"claims":{"P17":[{"mainsnak":{"snaktype":"value","datavalue":{"value":{"id":"Q142"}}}}],"P571":[{"mainsnak":{"snaktype":"value","datavalue":{"value":{"time":"+1500-00-00T00:00:00Z","precision":9,"calendarmodel":"http://www.wikidata.org/entity/Q1985727"}}},"references":[{"snaks":{"P854":[{"datavalue":{"value":"https://example.org"}}]}}]}]}}
+    assert wd_event({"name":"試験城","area":"フランス"},ent)["structuredEvents"][0]["date"]=="1500年"
+    assert not wd_event({"name":"試験城","area":"ドイツ"},ent)
+    print("Bulk identity, revision and referenced entity fixtures passed")
 if __name__=="__main__":selftest()
