@@ -792,20 +792,50 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
  }
  function schoolLink(raw){
   const chapters=[['小田原攻め|小田原征伐|小田原落城|奥州仕置|全国統一','豊臣秀吉の全国統一'],['関ヶ原','関ヶ原の戦いと江戸幕府の成立'],['大坂の陣|大坂夏の陣|大坂冬の陣','豊臣氏滅亡と幕藩体制の形成'],['ペリー|黒船|開国|外国船|海防','幕末の対外関係と開国'],['戊辰戦争|箱館戦争|会津戦争','明治維新と戊辰戦争'],['廃藩置県|廃藩|明治維新','明治維新と近代国家の成立'],['南北朝|後醍醐|足利尊氏','建武の新政と南北朝の動乱'],['応仁の乱','室町幕府と応仁の乱'],['川中島','戦国時代の武田氏と上杉氏'],['本能寺','織田信長と豊臣秀吉'],['縄文時代','縄文時代の生活'],['弥生時代','弥生時代の稲作と社会'],['古墳時代','古墳時代の地域社会'],['律令|国分寺|国府','律令国家と地方支配'],['源頼朝|鎌倉幕府','鎌倉幕府の成立と武士の支配'],['琉球王国|三山時代','琉球王国の成立と交流'],['藩校','江戸時代の学問・教育'],['参勤交代|譜代大名|外様大名','江戸幕府の大名統制'],['太平洋戦争|沖縄戦','第二次世界大戦と日本'],['産業革命|鉄道建設','明治時代の産業と交通']];
-  return chapters.filter(([p])=>new RegExp(p).test(raw)).map(x=>x[1]).slice(0,3).join(' ／ ');
+  const era=[['旧石器','旧石器時代の生活'],['縄文','縄文時代の生活'],['弥生','弥生時代の稲作と社会'],['古墳','古墳時代の社会'],['飛鳥','飛鳥時代の政治と文化'],['奈良時代','奈良時代の国家と文化'],['平安時代','平安時代の政治と文化'],['鎌倉時代','鎌倉時代の武士と社会'],['室町時代','室町時代の政治と文化'],['戦国時代','戦国大名と地域社会'],['江戸時代','江戸時代の政治と社会'],['明治時代','明治の近代化'],['大正時代','大正時代の社会'],['ノルマン|ウィリアム1世','ノルマン人とイングランド'],['十字軍','中世ヨーロッパと十字軍'],['神聖ローマ帝国','中世ヨーロッパの政治'],['オスマン','オスマン帝国'],['ルネサンス','ルネサンス'],['フランス革命','フランス革命'],['ナポレオン','ナポレオン時代'],['第一次世界大戦','第一次世界大戦'],['第二次世界大戦','第二次世界大戦']];
+  const exact=chapters.filter(([p])=>new RegExp(p).test(raw)).map(x=>x[1]);
+  return [...new Set(exact.length?exact:era.filter(([p])=>new RegExp(p).test(raw)).map(x=>x[1]))].slice(0,3).join(' ／ ');
+ }
+ // Reuse a researched narrative only when both locality/name and the individual source agree.
+ const storyName=n=>String(n||'').normalize('NFKC').replace(/[\s　]/g,'');
+ const storyURL=u=>typeof u==='string'?u.replace(/#.*$/,'').replace(/\/$/,''):'';
+ const storyPlaceKey=c=>storyName(c.area)+'|'+storyName(c.name);
+ const siteUrls=c=>[c.historySource,c.official,c.source,...(c.sources||[])].map(storyURL).filter(Boolean);
+ let storyEvidenceIndex;
+ function buildStoryEvidence(){
+  if(storyEvidenceIndex)return storyEvidenceIndex;
+  const ix=new Map(),add=(c,body,source,look='',timeline=[],timelineSource='',lookSource='')=>{
+   const text=readable(body),url=storyURL(source),key=storyPlaceKey(c);
+   if(!c.name||!c.area||!sourced(source)||text.length<28)return;
+   if(!ix.has(key))ix.set(key,[]);
+   ix.get(key).push({text,source,url,look,timeline,timelineSource,lookSource});
+  };
+  for(const c of [...(window.CASTLES||[]),...(window.CASTLE_PREMIUM_DATA||[])]){
+   const h=history(c),a=h.addition||{};
+   for(const item of h.items)if(item.confirmed)add(c,item.body,item.source,a.highlights||'',a.timeline||[],a.timelineSource||'',a.highlightsSource||a.historySource||'');
+  }
+  for(const c of window.CASTLE_MUSEUMS||[]){
+   if(c.imported||c.directory||c.verification==='directory')continue;
+   if(!/^(?:文化財・歴史スポット|公開資料|未確認)/.test(readable(c.exhibits)))add(c,c.exhibits,c.official);
+  }
+  storyEvidenceIndex=ix;return ix;
+ }
+ function exactStoryEvidence(c){
+  const choices=buildStoryEvidence().get(storyPlaceKey(c))||[],urls=new Set(siteUrls(c));
+  return choices.find(x=>urls.has(x.url))||null;
  }
  function storyModel(c,isFacility=false){
   const authored=storyEntries.get(String(c.id))||storyEntries.get(String(c.legacyHistoricId||''));
   if(authored)return {...authored,level:authored.kind==='modern'?'現代施設・城郭ではない':'個別資料に基づく解説',school:authored.school||schoolLink(authored.text),paragraphs:sentences(authored.text),sources:[['個別資料の出典',authored.source],...(authored.extraSources||[])]};
-  const context=storyContext(c,isFacility),h=isFacility?null:history(c),a=h?.addition||{},item=h?.items?.find(x=>x.confirmed&&sourced(x.source))||h?.items?.[0];
+  const h=history(c),a=h.addition||{},item=h.items.find(x=>x.confirmed&&sourced(x.source))||h.items[0];
   const exhibition=readable(c.exhibits),metadata=!!(c.directory||c.imported||c.verification==='directory');
   const informative=exhibition.length>=28&&!metadata&&!/^(?:文化財・歴史スポット|公開資料|未確認)/.test(exhibition);
-  const raw=readable(item?.body||(!isFacility?c.history:informative?exhibition:''));
+  const evidence=exactStoryEvidence(c),raw=readable(item?.body||c.history||(informative?exhibition:'')||evidence?.text);
   if(raw){
-   const source=item?.source||(isFacility?c.official:c.historySource),parts=sentences(raw);const chronology=(a.timeline||[]).filter(x=>Array.isArray(x)&&typeof x[0]==='string'&&typeof x[1]==='string'&&x[0].trim()&&x[1].trim()).slice(0,8);
+   const source=item?.source||c.historySource||(informative?c.official:evidence?.source),parts=sentences(raw);const chronology=(a.timeline||evidence?.timeline||[]).filter(x=>Array.isArray(x)&&typeof x[0]==='string'&&typeof x[1]==='string'&&x[0].trim()&&x[1].trim()).slice(0,8);
    const glossary=storyTerms.filter(([word])=>raw.includes(word)).slice(0,4);
-   const good=sourced(source)&&Boolean(isFacility||item?.confirmed);
-   return {level:good?'収録資料に基づく概要':'参考概要・出典要確認',hook:c.name+'の沿革',school:schoolLink(raw),text:raw,paragraphs:parts.length?parts:[raw],look:a.highlights||'',glossary,chronology,sources:[['概要の出典',source],['年表の出典',a.timelineSource||a.historySource],['見学情報の出典',a.highlightsSource||a.historySource]].filter(x=>sourced(x[1])),unconfirmed:!good};
+   const good=sourced(source)&&Boolean(item?.confirmed||informative&&source===c.official||evidence&&raw===evidence.text&&source===evidence.source);
+   return {level:good?'収録資料に基づく概要':'参考概要・出典要確認',hook:c.name+(informative&&!item?'の展示内容':'の沿革'),school:schoolLink(raw),text:raw,paragraphs:parts.length?parts:[raw],look:a.highlights||evidence?.look||'',glossary,chronology,sources:[['概要の出典',source],['年表の出典',a.timelineSource||a.historySource||evidence?.timelineSource],['見学情報の出典',a.highlightsSource||a.historySource||evidence?.lookSource]].filter(x=>sourced(x[1])),unconfirmed:!good};
   }
   return {level:'個別資料の調査が必要',hook:c.name,text:'',paragraphs:[],look:'',metadata:true,sources:[['掲載元・調査先',c.official||c.source||c.sources?.[0]]]};
  }
@@ -825,9 +855,9 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
   });
   root.append(b,msg);const d=root.closest('dialog');if(d)d.addEventListener('close',()=>{if(currentSpeechButton===b)stopStorySpeech()},{once:true});
  }
- document.addEventListener('visibilitychange',()=>{if(document.hidden)stopStorySpeech()});
- const storySpeechObserver=new MutationObserver(()=>{if(currentSpeechButton&&(!currentSpeechButton.isConnected||!currentSpeechButton.closest('dialog')?.open))stopStorySpeech()});
- function observeStorySpeech(){if(document.body)storySpeechObserver.observe(document.body,{childList:true,subtree:true})}
+ if(typeof document!=='undefined')document.addEventListener('visibilitychange',()=>{if(document.hidden)stopStorySpeech()});
+ const storySpeechObserver=typeof MutationObserver==='function'?new MutationObserver(()=>{if(currentSpeechButton&&(!currentSpeechButton.isConnected||!currentSpeechButton.closest('dialog')?.open))stopStorySpeech()}):null;
+ function observeStorySpeech(){if(typeof document!=='undefined'&&document.body)storySpeechObserver?.observe(document.body,{childList:true,subtree:true})}
  function storyCard(root,c,isFacility=false){
   const s=storyModel(c,isFacility),regional=heritageContext(c),card=el('section',null,'story-card');card.dataset.level=s.metadata?'missing':s.unconfirmed?'reference':'sourced';
   card.append(el('div','教科書から地域の歴史へ','story-kicker'),el('h3',s.metadata?'個別解説の調査状況':s.kind&&s.kind!=='history'&&s.kind!=='uncertain-castle'?'施設・史跡の位置付け':'この場所のあらすじ','story-title'),el('small',s.level,'story-status'),el('h4',s.hook,'story-hook'));
