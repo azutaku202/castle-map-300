@@ -24,3 +24,8 @@ m=build({site:{id:19,name:'川越城',area:'埼玉県',group:1},today:'2026-12-0
 m=build({site:{id:78,name:'丸亀城',area:'香川県',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,null);
 m=build({site:{id:17,name:'別の金山城',area:'試験県',group:1},today:'2026-12-09'});assert.equal(m.transit.length,0);
 console.log('PASS: official route segments, separate hike time, route totals, missing bus time, exact site match');
+
+m=build({site:{id:54,name:'大阪城',area:'大阪府',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,15);assert.equal(m.transit[0].totalMax,20);assert.match(get(m,'station').value,/15〜20分/);
+m=build({site:{id:29,name:'松本城',area:'長野県',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,20);assert.equal(m.transit[1].total,null);assert.match(get(m,'duration').value,/45〜60分/);
+m=build({site:{id:84,name:'高知城',area:'高知県',group:1},route:{route:'高知城前停留所から徒歩',source:src},today:'2026-12-09'});assert.equal(m.transit.length,1);assert.match(get(m,'duration').value,/60分/);
+console.log('PASS: ranged walking time, partial bus routes and facts-only records');

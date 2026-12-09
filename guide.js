@@ -316,9 +316,9 @@ function visitGuideCard(root,c,facility=false){
  if(model.transit?.length){
   const section=el('section',null,'visit-transit'),head=el('h4','駅からの行き方');section.append(head);
   for(const route of model.transit){
-   const item=el('article',null,'visit-route'),top=el('div',null,'visit-route-head');top.append(el('strong',route.name));if(route.total!==null)top.append(el('b','約'+route.total+'分','visit-route-total'));item.append(top);
+   const item=el('article',null,'visit-route'),top=el('div',null,'visit-route-head');top.append(el('strong',route.name));if(route.total!==null)top.append(el('b','約'+route.total+(route.totalMax!=null&&route.totalMax!==route.total?'〜'+route.totalMax:'')+'分','visit-route-total'));item.append(top);
    item.append(el('small',route.scope+(route.total!==null?'・待ち時間別':''),'guide-note'));
-   if(route.steps.length){const list=el('ol',null,'visit-route-steps');for(const s of route.steps){const li=el('li'),mode=el('span',s.label,'visit-route-mode'),dest=el('div',null,'visit-route-dest');dest.append(el('strong',s.from+' → '+s.to));if(s.detail)dest.append(el('small',s.detail,'guide-note'));li.append(mode,dest,el('b',Number.isFinite(s.minutes)?'約'+s.minutes+'分':'時間記載なし','visit-route-minutes'));list.append(li);}item.append(list);}
+   if(route.steps.length){const list=el('ol',null,'visit-route-steps');for(const s of route.steps){const li=el('li'),mode=el('span',s.label,'visit-route-mode'),dest=el('div',null,'visit-route-dest');dest.append(el('strong',s.from+' → '+s.to));if(s.detail)dest.append(el('small',s.detail,'guide-note'));li.append(mode,dest,el('b',Number.isFinite(s.minutes)?'約'+s.minutes+(s.minutesMax!=null&&s.minutesMax!==s.minutes?'〜'+s.minutesMax:'')+'分':'—','visit-route-minutes'));list.append(li);}item.append(list);}
    else item.append(el('p',route.text,'visit-guide-value'));
    if(route.note)item.append(el('p',route.note,'guide-note'));
    const sources=el('details',null,'visit-guide-source');sources.append(el('summary','交通案内の出典'));[route.source,...(route.sources||[])].forEach((u,i)=>link(sources,'公式資料 '+(i+1)+' ↗',u));item.append(sources);
