@@ -15,6 +15,9 @@ bspec=importlib.util.spec_from_file_location('history_bulk', HERE/'history-bulk.
 bulk=importlib.util.module_from_spec(bspec); bspec.loader.exec_module(bulk)
 jspec=importlib.util.spec_from_file_location('history_japan_search', HERE/'history-japan-search.py')
 archive=importlib.util.module_from_spec(jspec);jspec.loader.exec_module(archive)
+nspec=importlib.util.spec_from_file_location('history_national', HERE/'history-national.py')
+national=importlib.util.module_from_spec(nspec);nspec.loader.exec_module(national)
+EXTRACT_VERSION=2
 GOV="kunishitei.bunka.go.jp"
 JH="japan-heritage.bunka.go.jp"
 GOV_POLICY="https://kunishitei.bunka.go.jp/top/policy"
@@ -137,8 +140,13 @@ def extract(row,url,raw,headers,final):
     name=row["name"]; area=row.get("area","")
     page=soup.get_text("\n",strip=True)
     if k=="national":
-        if national_id(url)!=national_id(final) or not title_match(page[:4500],name) or (area and not title_match(page[:4500],area)): return {"status":"identity_mismatch","url":url}
-        body=extract_section(soup,{"詳細解説","解説文"},{"関連情報","写真一覧","地図表示","サイトマップ","御意見・お問い合わせ","詳細解説"})
+        f=national.fields(soup); ident=national_id(url)
+        if ident!=national_id(final) or not national.matches(row,f,norm): return {"status":"identity_mismatch","url":url}
+        profile=national.profile(f,ident[0]);body=national.prose(soup)
+        evidence=analyze(body) if body else {"historyEvidence":[],"dateEvidence":[],"observationEvidence":[],"schoolConnections":[]}
+        if not evidence["historyEvidence"] and not (profile.get("structure") and (profile.get("year") or profile.get("era"))):
+            return {"status":"no_individual_description","url":final,"officialFields":profile}
+        return {"status":"licensed_candidate","url":final,"kind":"national","credit":"文化庁 国指定文化財等データベース（個別記載から抽出）","policy":GOV_POLICY,"digest":hashlib.sha256((body+json.dumps(profile,ensure_ascii=False,sort_keys=True)).encode()).hexdigest(),"officialFields":profile,"profileOnly":not bool(evidence["historyEvidence"]),**evidence}
     elif k=="japan_heritage":
         # Both individual property URL and name must match; never use the regional story.
         if urllib.parse.urlsplit(url).path.rstrip("/")!=urllib.parse.urlsplit(final).path.rstrip("/") or not title_match(title,name) or (area and not title_match(page,area)): return {"status":"identity_mismatch","url":url}
@@ -251,7 +259,9 @@ def remaining_urls(row,old):
     checked.update(x["url"] for x in observations if not x.get("requestedUrl") and x.get("kind") not in ("municipal_open","wiki_ccby_sa","wikidata_cc0","discovery") and x.get("status")!="unavailable")
     urls=list(dict.fromkeys(direct_urls(row)+[u for o in observations for u in o.get("discovered",[])]))
     tried=set(old.get("bulkWikiTitles",[]))
-    todo=[u for u in urls if u not in checked and not (bulk.wiki_title(u) in tried and any(x.get("kind")=="wiki_ccby_sa" for x in observations))]
+    # Recheck older incomplete official extractions once with the building-aware parser.
+    recheck={x.get("requestedUrl",x["url"]) for x in observations if x.get("extractVersion",1)<EXTRACT_VERSION and kind(x.get("requestedUrl",x["url"]))=="national" and (x.get("status") in ("identity_mismatch","no_individual_description","metadata_only") or (x.get("status")=="licensed_candidate" and not x.get("dateEvidence")))}
+    todo=[u for u in urls if (u not in checked or u in recheck) and not (bulk.wiki_title(u) in tried and any(x.get("kind")=="wiki_ccby_sa" for x in observations))]
     return urls,todo
 def primary_host(row,old):
     _,todo=remaining_urls(row,old)
@@ -274,7 +284,10 @@ def process(row,old,municipal=None):
     attempt=old.get("attempts",0)+1
     observations=existing[:]
     for u in remaining[:2]:
-        o=fetch(row,u); o["requestedUrl"]=u
+        o=fetch(row,u); o["requestedUrl"]=u; o["extractVersion"]=EXTRACT_VERSION
+        prior=[x for x in observations if x.get("requestedUrl",x["url"])==u]
+        if o["status"]!="licensed_candidate" and any(x.get("status")=="licensed_candidate" for x in prior):
+            continue
         observations=[x for x in observations if x.get("requestedUrl",x["url"])!=u]+[o]
     # Do not repeatedly call blocked search APIs. The bulk dump supplies article discovery.
     # Only actual fetched or matched evidence is stored.
@@ -313,6 +326,7 @@ def selftest():
     assert not locality_match("東京都","川越城","https://www.city.kawagoe.saitama.jp/museum/")
     bulk.selftest()
     archive.selftest()
+    national.selftest()
     print("Fixture tests passed")
 def main():
     p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--municipal-data",type=pathlib.Path);p.add_argument("--limit",type=int,default=720);p.add_argument("--wiki-requests",type=int,default=0);p.add_argument("--enable-wikidata-api",action="store_true");p.add_argument("--archive-requests",type=int,default=20);p.add_argument("--offline",action="store_true");p.add_argument("--selftest",action="store_true");a=p.parse_args()
