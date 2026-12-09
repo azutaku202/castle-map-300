@@ -1531,7 +1531,7 @@
         "水戸城"
       ],
       "needs": {
-        "museum": false,
+        "museum": true,
         "walk": false,
         "rating": false
       },
@@ -1577,6 +1577,15 @@
             "source": "https://komonsan.jp/giretsukan/",
             "status": "通常の個人公開は休止中。10名以上の団体は事前申込みで公開可能。",
             "relation": "城郭・藩政・地域史・歴史人物等の関連施設（関係は展示概要を参照）"
+          },
+          {
+            "name": "偕楽園・好文亭",
+            "missing": [
+              "fee"
+            ],
+            "source": "https://www.city.mito.lg.jp/page/6075.html",
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
           }
         ],
         "route": true,
@@ -1593,7 +1602,9 @@
           "https://timetables.jreast.co.jp/2612/timetable/tt1471/1471020.html",
           "https://timetables.jreast.co.jp/2612/timetable/tt1471/1471021.html"
         ],
-        "missing": []
+        "missing": [
+          "museum-details"
+        ]
       },
       "sources": [
         {
@@ -1746,6 +1757,15 @@
           ],
           "facilities": [
             "常磐神社 義烈館"
+          ]
+        },
+        {
+          "url": "https://www.city.mito.lg.jp/page/6075.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "偕楽園・好文亭"
           ]
         }
       ]
@@ -4386,9 +4406,9 @@
           {
             "name": "三島市郷土資料館",
             "missing": [],
-            "source": "https://www.city.mishima.shizuoka.jp/site/kyoudoshiryoukan/4656.html",
-            "status": "",
-            "relation": "山中城関係資料の常設展示（城外・三島駅近く）"
+            "source": "https://www.city.mishima.shizuoka.jp/site/kyoudoshiryoukan/18161.html",
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
           }
         ],
         "route": true,
@@ -4418,6 +4438,24 @@
             "access"
           ],
           "facilities": []
+        },
+        {
+          "url": "https://www.city.mishima.shizuoka.jp/site/kyoudoshiryoukan/18161.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "三島市郷土資料館"
+          ]
+        },
+        {
+          "url": "https://www.city.mishima.shizuoka.jp/site/kyoudoshiryoukan/4755.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "三島市郷土資料館"
+          ]
         },
         {
           "url": "https://www.city.mishima.shizuoka.jp/site/kyoudoshiryoukan/4656.html",
@@ -6111,7 +6149,7 @@
         "大阪城"
       ],
       "needs": {
-        "museum": false,
+        "museum": true,
         "walk": false,
         "rating": false
       },
@@ -6136,6 +6174,24 @@
             "source": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/shogai/4/505.html",
             "status": "自治体・運営者の案内を確認",
             "relation": "大阪城の石垣・築城技術の関連資料館（小豆島）"
+          },
+          {
+            "name": "大坂城石垣石丁場跡（小豆島石丁場跡）",
+            "missing": [
+              "hours",
+              "closed",
+              "fee"
+            ],
+            "source": "https://www.town.shodoshima.lg.jp/kanko/other_info/tradition/bunkazai/3488.html",
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
+          },
+          {
+            "name": "大阪歴史博物館",
+            "missing": [],
+            "source": "https://www.osakamushis.jp/visit/fee.html",
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
           }
         ],
         "route": true,
@@ -6150,7 +6206,9 @@
           "https://kensaku.osakametro.co.jp/timetable/ja/subway/dia/station/26137/1020/1",
           "https://kensaku.osakametro.co.jp/timetable/subway/dia/station/26032/1020/2"
         ],
-        "missing": []
+        "missing": [
+          "museum-details"
+        ]
       },
       "sources": [
         {
@@ -6235,6 +6293,33 @@
           ],
           "facilities": [
             "大坂城残石資料館"
+          ]
+        },
+        {
+          "url": "https://www.town.shodoshima.lg.jp/kanko/other_info/tradition/bunkazai/3488.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "大坂城石垣石丁場跡（小豆島石丁場跡）"
+          ]
+        },
+        {
+          "url": "https://www.osakamushis.jp/visit/fee.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "大阪歴史博物館"
+          ]
+        },
+        {
+          "url": "https://www.osakamushis.jp/visit/access.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "大阪歴史博物館"
           ]
         },
         {
@@ -6644,6 +6729,13 @@
             "source": "https://rekihaku.pref.hyogo.lg.jp/guide/information/",
             "status": "既存収録情報・今回の個別再照合なし",
             "relation": ""
+          },
+          {
+            "name": "姫路市埋蔵文化財センター",
+            "missing": [],
+            "source": "https://www.city.himeji.lg.jp/maibun-center/0000007751.html",
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
           }
         ],
         "route": true,
@@ -6707,6 +6799,24 @@
           ],
           "facilities": [
             "兵庫県立歴史博物館"
+          ]
+        },
+        {
+          "url": "https://www.city.himeji.lg.jp/maibun-center/0000007751.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "姫路市埋蔵文化財センター"
+          ]
+        },
+        {
+          "url": "https://www.city.himeji.lg.jp/maibun-center/0000008424.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "姫路市埋蔵文化財センター"
           ]
         },
         {
@@ -8593,6 +8703,13 @@
             "source": "https://www.kmuseum.pref.kagawa.lg.jp/news/post-13480/",
             "status": "公式・自治体等の案内を照合。個別資料の展示は会期による。",
             "relation": "高松藩主松平家・藩庭の関連展示。現在の展示品は要確認。"
+          },
+          {
+            "name": "栗林公園",
+            "missing": [],
+            "source": "https://ritsuringarden.com/ritsurin/",
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
           }
         ],
         "route": true,
@@ -8766,6 +8883,15 @@
           ],
           "facilities": [
             "栗林公園 商工奨励館（県立ミュージアムサテライト展示）"
+          ]
+        },
+        {
+          "url": "https://ritsuringarden.com/ritsurin/",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "栗林公園"
           ]
         }
       ]
@@ -9594,7 +9720,7 @@
         "福岡城"
       ],
       "needs": {
-        "museum": false,
+        "museum": true,
         "walk": false,
         "rating": false
       },
@@ -9621,6 +9747,17 @@
             "relation": "福岡城跡内の古代史関連展示"
           },
           {
+            "name": "旧母里太兵衛邸長屋門",
+            "missing": [
+              "hours",
+              "closed",
+              "fee"
+            ],
+            "source": "https://www.fukuoka-bunkazai.jp/frmSearchList04_Yukei_SubTypeList.aspx?subType=5",
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
+          },
+          {
             "name": "福岡城・鴻臚館案内処 三の丸スクエア",
             "missing": [],
             "source": "https://fukuokajyo.com/facility/sannomaru-square/",
@@ -9640,7 +9777,9 @@
           "https://subway.city.fukuoka.lg.jp/pdf/daiya/hakata.pdf",
           "https://subway.city.fukuoka.lg.jp/pdf/daiya/akasaka.pdf"
         ],
-        "missing": []
+        "missing": [
+          "museum-details"
+        ]
       },
       "sources": [
         {
@@ -9732,6 +9871,15 @@
           ],
           "facilities": [
             "鴻臚館跡展示館"
+          ]
+        },
+        {
+          "url": "https://www.fukuoka-bunkazai.jp/frmSearchList04_Yukei_SubTypeList.aspx?subType=5",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "旧母里太兵衛邸長屋門"
           ]
         },
         {
@@ -17872,7 +18020,7 @@
         "引田城"
       ],
       "needs": {
-        "museum": false,
+        "museum": true,
         "walk": false,
         "rating": true
       },
@@ -17885,11 +18033,20 @@
         "museumStatus": "",
         "museumFields": [
           {
-            "name": "東かがわ市歴史民俗資料館",
+            "name": "讃州井筒屋敷",
             "missing": [],
+            "source": "https://sansyuidutsuyashiki.com/access/",
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
+          },
+          {
+            "name": "東かがわ市歴史民俗資料館",
+            "missing": [
+              "fee"
+            ],
             "source": "https://www.higashikagawa.jp/soshikikarasagasu/shogaigakushuka/gyomuannai/8/shiryoukan/index.html",
-            "status": "",
-            "relation": ""
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
           }
         ],
         "route": true,
@@ -17902,6 +18059,7 @@
         "ratingMonth": "",
         "ratingSources": [],
         "missing": [
+          "museum-details",
           "rating"
         ]
       },
@@ -17919,6 +18077,24 @@
             "access"
           ],
           "facilities": []
+        },
+        {
+          "url": "https://sansyuidutsuyashiki.com/access/",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "讃州井筒屋敷"
+          ]
+        },
+        {
+          "url": "https://www.my-kagawa.jp/point/21",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "讃州井筒屋敷"
+          ]
         },
         {
           "url": "https://www.higashikagawa.jp/soshikikarasagasu/shogaigakushuka/gyomuannai/8/shiryoukan/index.html",
@@ -29028,7 +29204,7 @@
         "館林城"
       ],
       "needs": {
-        "museum": false,
+        "museum": true,
         "walk": false,
         "rating": true
       },
@@ -29040,6 +29216,17 @@
         "museumAbsence": null,
         "museumStatus": "",
         "museumFields": [
+          {
+            "name": "旧秋元別邸",
+            "missing": [
+              "hours",
+              "closed",
+              "fee"
+            ],
+            "source": "https://www.akimotobettei.jp/",
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
+          },
           {
             "name": "館林市第一資料館",
             "missing": [],
@@ -29058,6 +29245,7 @@
         "ratingMonth": "",
         "ratingSources": [],
         "missing": [
+          "museum-details",
           "rating"
         ]
       },
@@ -29075,6 +29263,15 @@
             "access"
           ],
           "facilities": []
+        },
+        {
+          "url": "https://www.akimotobettei.jp/",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "旧秋元別邸"
+          ]
         },
         {
           "url": "https://www.city.tatebayashi.gunma.jp/sp004/index.html",
@@ -34281,11 +34478,11 @@
             "relation": "代官所・武家住宅。城郭遺構とは区別。"
           },
           {
-            "name": "伊豆の国歴史館 いずしる",
+            "name": "伊豆の国歴史館いずしる",
             "missing": [],
             "source": "https://www.city.izunokuni.shizuoka.jp/bunka_bunkazai/manabi/bunkazai/izushiru.html",
-            "status": "",
-            "relation": "韮山城の資料を扱う市立歴史館（2026年5月31日開館）"
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
           }
         ],
         "route": true,
@@ -34357,7 +34554,7 @@
             "museum"
           ],
           "facilities": [
-            "伊豆の国歴史館 いずしる"
+            "伊豆の国歴史館いずしる"
           ]
         },
         {
@@ -34366,7 +34563,7 @@
             "museum"
           ],
           "facilities": [
-            "伊豆の国歴史館 いずしる"
+            "伊豆の国歴史館いずしる"
           ]
         },
         {
@@ -39948,6 +40145,217 @@
           ]
         }
       ]
+    },
+    "site-gochaku": {
+      "name": "御着城",
+      "position": {
+        "lat": 34.818759,
+        "lon": 134.74088
+      },
+      "aliases": [
+        "御着城"
+      ],
+      "needs": {
+        "museum": false,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": true,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [
+          {
+            "name": "姫路市埋蔵文化財センター",
+            "missing": [],
+            "source": "https://www.city.himeji.lg.jp/maibun-center/0000007751.html",
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
+          }
+        ],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.city.himeji.lg.jp/maibun-center/0000008424.html",
+          "kinds": [
+            "history",
+            "museum"
+          ],
+          "facilities": [
+            "姫路市埋蔵文化財センター"
+          ]
+        },
+        {
+          "url": "https://www.city.himeji.lg.jp/maibun-center/0000007751.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "姫路市埋蔵文化財センター"
+          ]
+        }
+      ]
+    },
+    "site-makabe": {
+      "name": "真壁城",
+      "position": {
+        "lat": 36.27537,
+        "lon": 140.107692
+      },
+      "aliases": [
+        "真壁城"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": true,
+        "museumDisplayUnconfirmed": true,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [
+          {
+            "name": "真壁伝承館歴史資料館",
+            "missing": [],
+            "source": "https://www.city.sakuragawa.lg.jp/sp/education/bunkazai/page006835.html",
+            "status": "公式・自治体等の公開案内を参照。参考座標あり。",
+            "relation": "関連地域の歴史・文化を扱う施設。特定の城郭の常設展示は個別確認が必要。"
+          }
+        ],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum-current-status",
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.city.sakuragawa.lg.jp/page/page000497.html",
+          "kinds": [
+            "history"
+          ],
+          "facilities": []
+        },
+        {
+          "url": "https://www.city.sakuragawa.lg.jp/sp/education/bunkazai/page006835.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "真壁伝承館歴史資料館"
+          ]
+        },
+        {
+          "url": "https://www.city.sakuragawa.lg.jp/education/syougai_gakusyu/page002155.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "真壁伝承館歴史資料館"
+          ]
+        }
+      ]
+    },
+    "site-hoshigajo": {
+      "name": "星ヶ城",
+      "position": {
+        "lat": 34.515331,
+        "lon": 134.317431
+      },
+      "aliases": [
+        "星ヶ城"
+      ],
+      "needs": {
+        "museum": true,
+        "walk": true,
+        "rating": true
+      },
+      "review": {
+        "history": true,
+        "historySourced": true,
+        "museum": true,
+        "museumDisplayUnconfirmed": false,
+        "museumAbsence": null,
+        "museumStatus": "",
+        "museumFields": [
+          {
+            "name": "小豆島町立図書館（星ヶ城出土資料展示）",
+            "missing": [
+              "fee"
+            ],
+            "source": "https://www.town.shodoshima.lg.jp/gyousei/kosodate_kyoiku/library/1349.html",
+            "status": "公式・自治体等の公開案内を参照。施設固有座標未照合・一覧のみ。",
+            "relation": "星ヶ城の出土資料に関連。"
+          }
+        ],
+        "route": false,
+        "scope": "unknown",
+        "walk": false,
+        "walkDistance": false,
+        "walkQualitative": false,
+        "visitStatus": "",
+        "rating": false,
+        "ratingMonth": "",
+        "ratingSources": [],
+        "missing": [
+          "museum-details",
+          "route",
+          "walking",
+          "rating"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.town.shodoshima.lg.jp/gyousei/kosodate_kyoiku/bunkazai/1/5935.html",
+          "kinds": [
+            "history",
+            "museum"
+          ],
+          "facilities": [
+            "小豆島町立図書館（星ヶ城出土資料展示）"
+          ]
+        },
+        {
+          "url": "https://www.town.shodoshima.lg.jp/gyousei/kosodate_kyoiku/library/1349.html",
+          "kinds": [
+            "museum"
+          ],
+          "facilities": [
+            "小豆島町立図書館（星ヶ城出土資料展示）"
+          ]
+        }
+      ]
     }
   },
   "standaloneMuseums": {
@@ -41709,6 +42117,402 @@
       "sources": [
         "https://www.town.yakumo.lg.jp/soshiki/kyoudo/",
         "https://hokkaido-digital-museum.jp/facility/yakumo-town-museum/"
+      ]
+    },
+    "reg-20261209-chichijima-vc": {
+      "name": "小笠原ビジターセンター",
+      "sources": [
+        "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/shisetsu/visitorcenter/ogasawara.html",
+        "https://www.ogasawaramura.com/visitorcenter/"
+      ]
+    },
+    "reg-20261209-hahajima-rose": {
+      "name": "ロース記念館",
+      "sources": [
+        "https://hahajima.com/sights/site/?postid=247",
+        "https://www.gotokyo.org/jp/spot/538/index.html"
+      ]
+    },
+    "reg-20261209-kanrin-grave": {
+      "name": "咸臨丸墓地",
+      "sources": [
+        "https://www.vill.ogasawara.tokyo.jp/sightseeing_chichi/info_chichijima/"
+      ]
+    },
+    "reg-20261209-ogasawara-shrine": {
+      "name": "小笠原神社",
+      "sources": [
+        "https://www.vill.ogasawara.tokyo.jp/sightseeing_chichi/info_chichijima/",
+        "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/kokuritsu/ogasawara/titijima/history.html"
+      ]
+    },
+    "reg-20261209-hahajima-settlers": {
+      "name": "モットレイ夫婦・良志羅留普墓",
+      "sources": [
+        "https://www.vill.ogasawara.tokyo.jp/sightseeing_haha/info_hahajima/"
+      ]
+    },
+    "reg-20261209-oshima-museum": {
+      "name": "大島町郷土資料館",
+      "sources": [
+        "https://www.izu-oshima.or.jp/about.html",
+        "https://izuoshima-geo.org/know/shisetsu.html"
+      ]
+    },
+    "reg-20261209-habu-minatoya": {
+      "name": "踊り子の里資料館（旧港屋旅館）",
+      "sources": [
+        "https://www.izu-oshima.or.jp/about.html"
+      ]
+    },
+    "reg-20261209-toshima-museum": {
+      "name": "利島村郷土資料館",
+      "sources": [
+        "https://www.gotokyo.org/jp/spot/654/index.html"
+      ]
+    },
+    "reg-20261209-niijima-museum": {
+      "name": "新島村博物館",
+      "sources": [
+        "https://www.niijima.com/facility/community/hakubutsukan/",
+        "https://www.gotokyo.org/jp/spot/478/index.html"
+      ]
+    },
+    "reg-20261209-kozushima-museum": {
+      "name": "神津島村郷土資料館",
+      "sources": [
+        "https://www.vill.kouzushima.tokyo.jp/kankou/",
+        "https://kozushima.com/kanko/meisho/other/249/"
+      ]
+    },
+    "reg-20261209-miyake-museum": {
+      "name": "三宅島郷土資料館",
+      "sources": [
+        "https://www.miyakejima.gr.jp/see/kyoudoshiryoukan/"
+      ]
+    },
+    "reg-20261209-miyake-office": {
+      "name": "島役所跡",
+      "sources": [
+        "https://www.miyakejima.gr.jp/see/"
+      ]
+    },
+    "reg-20261209-mikura-museum": {
+      "name": "御蔵島観光資料館（郷土資料展示）",
+      "sources": [
+        "https://mikura-isle.com/info-2/museum/"
+      ]
+    },
+    "reg-20261209-hachijo-museum": {
+      "name": "八丈島歴史民俗資料館",
+      "sources": [
+        "https://www.town.hachijo.tokyo.jp/kanko-bunka/bunka-rekishi/minzokushiryoukan/"
+      ]
+    },
+    "reg-20261209-aogashima-return": {
+      "name": "還住の碑",
+      "sources": [
+        "https://www.t-treasureislands.metro.tokyo.lg.jp/spotlist/aogashima/453021-monument-to-kanjuhomecoming.html"
+      ]
+    },
+    "reg-20261209-aogashima-sasaki": {
+      "name": "佐々木次郎太夫屋敷跡",
+      "sources": [
+        "https://www.vill.aogashima.tokyo.jp/tourism/spot.html"
+      ]
+    },
+    "reg-20261209-rishiri-town": {
+      "name": "利尻町立博物館",
+      "sources": [
+        "https://rishiri-town.jp/%E6%95%99%E8%82%B2/%E5%88%A9%E5%B0%BB%E7%94%BA%E5%8D%9A%E7%89%A9%E9%A4%A8/"
+      ]
+    },
+    "reg-20261209-rishiri-fuji": {
+      "name": "利尻島郷土資料館",
+      "sources": [
+        "https://hokkaido-digital-museum.jp/facility/rishiri-historical-museum/",
+        "https://www.visit-hokkaido.jp/spot/detail_11379.html"
+      ]
+    },
+    "reg-20261209-wakkanai-seto": {
+      "name": "旧瀬戸邸",
+      "sources": [
+        "https://www.city.wakkanai.hokkaido.jp/kyoiku/kakusyushisetsu/setotei.html"
+      ]
+    },
+    "reg-20261209-wakkanai-karafuto": {
+      "name": "稚内市樺太記念館",
+      "sources": [
+        "https://www.city.wakkanai.hokkaido.jp/kyoiku/kakusyushisetsu/karafuto_museum.html"
+      ]
+    },
+    "reg-20261209-rebun-museum": {
+      "name": "礼文町郷土資料館",
+      "sources": [
+        "https://www.town.rebun.hokkaido.jp/kyoiku/detail/00000523.html"
+      ]
+    },
+    "reg-20261209-yakushima-local": {
+      "name": "屋久島町歴史民俗資料館",
+      "sources": [
+        "https://yakukan.jp/spot/6998.html"
+      ]
+    },
+    "reg-20261209-yakusugi": {
+      "name": "屋久杉自然館",
+      "sources": [
+        "https://www.town.yakushima.kagoshima.jp/soshiki/kanko_machizukuri/kankosushin/kankospot/kankoshisetu/826.html"
+      ]
+    },
+    "reg-20261209-kosugidani": {
+      "name": "小杉谷集落跡",
+      "sources": [
+        "https://yakukan.jp/about/"
+      ]
+    },
+    "reg-20261209-yakushima-yaku": {
+      "name": "益救神社",
+      "sources": [
+        "https://yakukan.jp/about/"
+      ]
+    },
+    "reg-20261209-shodo-hosai": {
+      "name": "小豆島尾崎放哉記念館",
+      "sources": [
+        "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/shogai/4/361.html"
+      ]
+    },
+    "reg-20261209-shodo-hosai-archive": {
+      "name": "土庄町尾崎放哉資料館",
+      "sources": [
+        "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/shogai/4/361.html"
+      ]
+    },
+    "reg-20261209-shodo-school": {
+      "name": "岬の分教場（苗羽小学校旧田浦分校校舎）",
+      "sources": [
+        "https://www.24hitomi.or.jp/eigamura/bunkyoujyou",
+        "https://www.town.shodoshima.lg.jp/kanko/other_info/tradition/bunkazai/3488.html"
+      ]
+    },
+    "reg-20261209-kagawa-maibun": {
+      "name": "香川県埋蔵文化財センター",
+      "sources": [
+        "https://www.pref.kagawa.lg.jp/maibun/maibun/gaiyou.html",
+        "https://www.pref.kagawa.lg.jp/maibun/maibun/dai2tenjisitu.html"
+      ]
+    },
+    "reg-20261209-sanuki-kokufu": {
+      "name": "讃岐国府跡",
+      "sources": [
+        "https://www.pref.kagawa.lg.jp/maibun/maibun/"
+      ]
+    },
+    "reg-20261209-shodo-sajiki": {
+      "name": "池田の桟敷",
+      "sources": [
+        "https://www.town.shodoshima.lg.jp/kanko/other_info/tradition/bunkazai/3488.html"
+      ]
+    },
+    "reg-20261209-mima-local": {
+      "name": "美馬市歴史資料館",
+      "sources": [
+        "https://www.city.mima.lg.jp/kanko/map/list/11507.html",
+        "https://japan-heritage.bunka.go.jp/ja/news/5382/"
+      ]
+    },
+    "reg-20261209-iya-kita": {
+      "name": "武家屋敷旧喜多家",
+      "sources": [
+        "https://www.awanavi.jp/archives/spot/2070",
+        "https://nishi-awa.jp/contents/662/"
+      ]
+    },
+    "reg-20261209-kiragawa-town": {
+      "name": "吉良川まちなみ館",
+      "sources": [
+        "https://www.city.muroto.kochi.jp/pages/page0333.php"
+      ]
+    },
+    "reg-20261209-kiragawa-festival": {
+      "name": "おまつり館",
+      "sources": [
+        "https://www.city.muroto.kochi.jp/pages/page0333.php"
+      ]
+    },
+    "reg-20261209-kochi-sekikawa": {
+      "name": "高知市旧関川家住宅民家資料館",
+      "sources": [
+        "https://www.city.kochi.kochi.jp/soshiki/90/kochicitybunkazaisisetukenngaku.html",
+        "https://www.city.kochi.kochi.jp/site/kanko/kyusekigawakejyutakuminka.html"
+      ]
+    },
+    "reg-20261209-kochi-terada": {
+      "name": "寺田寅彦記念館",
+      "sources": [
+        "https://www.city.kochi.kochi.jp/soshiki/90/kochicitybunkazaisisetukenngaku.html"
+      ]
+    },
+    "reg-20261209-tosashimizu-shinnen": {
+      "name": "真念庵",
+      "sources": [
+        "https://www.city.tosashimizu.kochi.jp/kanko/g05_shinnenan.html"
+      ]
+    },
+    "reg-20261209-uchiko-kamihaga": {
+      "name": "木蝋資料館上芳我邸",
+      "sources": [
+        "https://www.town.uchiko.ehime.jp/site/hozonsenta/kamihaga.html"
+      ]
+    },
+    "reg-20261209-mishima-rakujukan": {
+      "name": "楽寿館",
+      "sources": [
+        "https://www.city.mishima.shizuoka.jp/site/rakujyuen/5421.html",
+        "https://www.city.mishima.shizuoka.jp/site/rakujyuen/5429.html"
+      ]
+    },
+    "reg-20261209-mishima-treasure": {
+      "name": "三嶋大社宝物館",
+      "sources": [
+        "https://www.mishimataisha.or.jp/treasure"
+      ]
+    },
+    "reg-20261209-kobe-maibun": {
+      "name": "神戸市埋蔵文化財センター",
+      "sources": [
+        "https://www.city.kobe.lg.jp/culture/culture/institution/center/access/",
+        "https://www.city.kobe.lg.jp/culture/culture/institution/center/center/index.html"
+      ]
+    },
+    "reg-20261209-hyogotsu": {
+      "name": "兵庫県立兵庫津ミュージアム",
+      "sources": [
+        "https://hyogo-no-tsu.jp/guide/",
+        "https://hyogo-no-tsu.jp/access/"
+      ]
+    },
+    "reg-20261209-hyogotsu-pref": {
+      "name": "初代県庁館",
+      "sources": [
+        "https://hyogo-no-tsu.jp/first_generation/",
+        "https://hyogo-no-tsu.jp/guide/"
+      ]
+    },
+    "reg-20261209-goshikizuka": {
+      "name": "五色塚古墳",
+      "sources": [
+        "https://www.city.kobe.lg.jp/j39681/kuyakusho/tarumiku/shoukai/gaiyou/shiseki-meisho.html"
+      ]
+    },
+    "reg-20261209-goshikizuka-museum": {
+      "name": "五色塚古墳館",
+      "sources": [
+        "https://www.city.kobe.lg.jp/a21651/kanko/bunka/bunkazai/estate/"
+      ]
+    },
+    "reg-20261209-arima-taiko": {
+      "name": "太閤の湯殿館",
+      "sources": [
+        "https://kobe-rekishiisan.city.kobe.lg.jp/visit-historicsite/"
+      ]
+    },
+    "reg-20261209-kobe-city-museum": {
+      "name": "神戸市立博物館",
+      "sources": [
+        "https://www.kobecitymuseum.jp/guide/"
+      ]
+    },
+    "reg-20261209-sakai-yamaguchi": {
+      "name": "堺市立町家歴史館 山口家住宅",
+      "sources": [
+        "https://www.sakai-machiyamuseums.com/machiyamuseum/"
+      ]
+    },
+    "reg-20261209-sakai-seigakuin": {
+      "name": "堺市立町家歴史館 清学院",
+      "sources": [
+        "https://www.sakai-machiyamuseums.com/machiyamuseum/"
+      ]
+    },
+    "reg-20261209-sakai-gunsmith": {
+      "name": "鉄炮鍛冶屋敷",
+      "sources": [
+        "https://www.sakai-machiyamuseums.com/machiyamuseum/"
+      ]
+    },
+    "reg-20261209-osaka-tekijuku": {
+      "name": "適塾",
+      "sources": [
+        "https://www.tekijuku.osaka-u.ac.jp/ja/access"
+      ]
+    },
+    "reg-20261209-kyoto-yagi": {
+      "name": "八木邸（新選組壬生屯所遺跡）",
+      "sources": [
+        "https://www.kyoto-kankou.or.jp/info_search/6462",
+        "https://ja.kyoto.travel/ryoma/area04.html"
+      ]
+    },
+    "reg-20261209-kyoto-maekawa": {
+      "name": "旧前川邸",
+      "sources": [
+        "https://ja.kyoto.travel/ryoma/area04.html"
+      ]
+    },
+    "reg-20261209-kyoto-teradaya": {
+      "name": "寺田屋",
+      "sources": [
+        "https://www.kyoto-kankou.or.jp/info_search/3710"
+      ]
+    },
+    "reg-20261209-kyoto-sumiya": {
+      "name": "角屋もてなしの文化美術館",
+      "sources": [
+        "https://ja.kyoto.travel/tourism/single01.php?category_id=11&tourism_id=704"
+      ]
+    },
+    "reg-20261209-kurashiki-nozaki": {
+      "name": "旧野﨑家住宅（野﨑家塩業歴史館）",
+      "sources": [
+        "https://www.nozakike.or.jp/",
+        "https://www.okayama-kanko.jp/spot/detail_10299.html"
+      ]
+    },
+    "reg-20261209-ashimori-garden": {
+      "name": "近水園",
+      "sources": [
+        "https://www.okayama-kanko.jp/spot/detail_10053.html"
+      ]
+    },
+    "reg-20261209-iizuka-ito": {
+      "name": "旧伊藤伝右衛門邸",
+      "sources": [
+        "https://www.city.iizuka.lg.jp/site/itoutei/12374.html"
+      ]
+    },
+    "reg-20261209-chikujo-kurauchi": {
+      "name": "旧藏内邸",
+      "sources": [
+        "https://www.crossroadfukuoka.jp/spot/11267"
+      ]
+    },
+    "reg-20261209-oiso-yoshida": {
+      "name": "旧吉田茂邸",
+      "sources": [
+        "https://www.town.oiso.kanagawa.jp/oisomuseum/kyuyoshidatei/info/index.html"
+      ]
+    },
+    "reg-20261209-kashiwa-yoshida": {
+      "name": "旧吉田家住宅歴史公園",
+      "sources": [
+        "https://former-yoshida.jp/visit/"
+      ]
+    },
+    "reg-20261209-fukaya-nakanchi": {
+      "name": "旧渋沢邸「中の家」",
+      "sources": [
+        "https://www.city.fukaya.saitama.jp/shibusawa_eiichi/bunkaisan/1425343509929.html"
       ]
     }
   }
