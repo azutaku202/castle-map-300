@@ -1044,13 +1044,13 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
   const machine=window.CASTLE_STORY_AUTO_EVIDENCE?.[(isFacility?'facility:':'castle:')+c.id];
   if(machine&&storyName(machine.name)===storyName(c.name)&&storyName(machine.area)===storyName(c.area)){
    const evidence=machine.candidate;
-   if(evidence?.kind==='national'&&evidence.status==='licensed_candidate'){
-    const fold=el('details',null,'story-words');fold.append(el('summary','文化庁の個別資料（自動収集・要編集確認）'));
-    note(fold,'以下は文化庁の解説から抽出した文章です。編集・史実の再照合前の資料で、完成済みのあらすじではありません。');
+   if(['national','municipal_open'].includes(evidence?.kind)&&evidence.status==='licensed_candidate'){
+    const fold=el('details',null,'story-words');fold.append(el('summary','個別の公開資料（自動収集・要編集確認）'));
+    note(fold,'以下は出典の解説や記録から抽出した文章です。編集・史実の再照合前の資料で、完成済みのあらすじではありません。');
     for(const p of evidence.historyEvidence||[])fold.append(el('p',p));
     if(evidence.observationEvidence?.length){fold.append(el('h4','遺構・建物などの記述'));for(const p of evidence.observationEvidence)fold.append(el('p',p));}
     if(evidence.schoolConnections?.length){fold.append(el('h4','教科書との関連候補'));for(const x of evidence.schoolConnections)fold.append(el('p',x.topic));}
-    sourceList(fold,[[evidence.credit,evidence.url],['文字情報の利用条件',evidence.policy]]);card.append(fold);
+    sourceList(fold,[[evidence.credit,evidence.url],['文字情報の利用条件',evidence.policy],['加工データの出典',evidence.dataset]]);card.append(fold);
    }
   }
   root.append(card);if(!s.metadata){speechControl(card,s);observeStorySpeech()}return card;
