@@ -18,37 +18,53 @@
   },
   "castle:dir-JMH-092029-0166": {
     "area": "栃木県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-092029-0166",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:56:46+00:00",
     "name": "多田木砦跡",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-09T15:56:46+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%9A%E7%94%B0%E6%9C%A8%E7%A0%A6%E8%B7%A1%22+%E6%A0%83%E6%9C%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p000819.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p001321.html",
+        "status": "directory_only",
+        "url": "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p001321.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-104043-0020": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-104043-0020",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:56:23+00:00",
     "name": "城峯城址",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-13T14:56:23+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%9F%8E%E5%B3%AF%E5%9F%8E%E5%9D%80%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.nakanojo.gunma.jp/soshiki/15/1345.html",
+        "status": "directory_only",
+        "url": "https://www.town.nakanojo.gunma.jp/soshiki/15/1345.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-282090-0231": {
     "area": "兵庫県",

@@ -1,20 +1,47 @@
 {
   "castle:Q2968200": {
     "area": "宮崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:Q2968200",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:56:23+00:00",
     "name": "綾城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:56:23+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%B6%BE%E5%9F%8E%22+%E5%AE%AE%E5%B4%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.aya.miyazaki.jp/site/tour-guide/1187.html",
+        "status": "directory_only",
+        "url": "https://www.town.aya.miyazaki.jp/site/tour-guide/1187.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
+  },
+  "castle:dir-JMH-204854-0020": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-204854-0020",
+    "lastChecked": "2026-12-09T14:55:44+00:00",
+    "name": "大宮城址",
+    "nextCheck": "2026-12-09T15:55:44+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.vill.hakuba.lg.jp/gyosei/soshikikarasagasu/shogaigakushusportska/hakubamurakominkan/3/bunkazai/8043.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.vill.hakuba.lg.jp/gyosei/kosodate_kyoiku_sports_bunka/bunka/bunkazai/8120.html",
+        "status": "directory_only",
+        "url": "https://www.vill.hakuba.lg.jp/gyosei/kosodate_kyoiku_sports_bunka/bunka/bunkazai/8120.html"
+      }
+    ],
+    "status": "source_found"
   },
   "castle:dir-JMH-392111-0036": {
     "area": "高知県",
@@ -34,20 +61,45 @@
   },
   "castle:dir-JMH-442119-0115": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-442119-0115",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:56:40+00:00",
     "name": "飯田城跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T14:56:40+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%A3%AF%E7%94%B0%E5%9F%8E%E8%B7%A1%22+%E5%A4%A7%E5%88%86%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.usa.oita.jp/sougo/soshiki/18/shakaikyoiku/3/bunkazai/2149.html",
+        "status": "directory_only",
+        "url": "https://www.city.usa.oita.jp/sougo/soshiki/18/shakaikyoiku/3/bunkazai/2149.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
+  },
+  "castle:dir-JMH-465330-0013": {
+    "area": "鹿児島県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-465330-0013",
+    "lastChecked": "2026-12-09T14:55:42+00:00",
+    "name": "後蘭孫八の城跡",
+    "nextCheck": "2026-12-11T14:55:42+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.wadomari.lg.jp/kyouiku/kurashi/shakaikyoiku/gejutsu/bunkazai.html",
+        "status": "directory_only",
+        "url": "https://www.town.wadomari.lg.jp/kyouiku/kurashi/shakaikyoiku/gejutsu/bunkazai.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:bunka-102-00004013": {
     "area": "群馬県",

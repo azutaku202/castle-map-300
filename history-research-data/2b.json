@@ -52,54 +52,73 @@
   },
   "castle:dir-JMH-122343-0067": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-122343-0067",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:56:16+00:00",
     "name": "平松城址",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-13T14:56:16+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B9%B3%E6%9D%BE%E5%9F%8E%E5%9D%80%22+%E5%8D%83%E8%91%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.minamiboso.chiba.jp/0000000913.html",
+        "status": "directory_only",
+        "url": "https://www.city.minamiboso.chiba.jp/0000000913.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-152170-0028": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152170-0028",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:58+00:00",
     "name": "鳥坂城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:56:58+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%B3%A5%E5%9D%82%E5%9F%8E%E8%B7%A1%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.myoko.niigata.jp/fs/2/8/9/1/3/1/_/%E5%A6%99%E9%AB%98%E5%B8%82%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%94%E6%9C%88%EF%BC%91%E6%97%A5%EF%BC%89.xlsx",
+        "status": "non_html_manual",
+        "url": "https://www.city.myoko.niigata.jp/fs/2/8/9/1/3/1/_/%E5%A6%99%E9%AB%98%E5%B8%82%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%94%E6%9C%88%EF%BC%91%E6%97%A5%EF%BC%89.xlsx"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-202011-0112": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-202011-0112",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:55:48+00:00",
     "name": "若槻山城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:55:48+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%8B%A5%E6%A7%BB%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nagano.nagano.jp/documents/842/20260301_bunnkazaiichirann.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.nagano.nagano.jp/documents/842/20260301_bunnkazaiichirann.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-216046-0018": {
     "area": "岐阜県",
@@ -119,20 +138,29 @@
   },
   "castle:dir-JMH-222160-0004": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-222160-0004",
-    "lastChecked": "2026-12-09T14:39:48+00:00",
+    "lastChecked": "2026-12-09T14:56:53+00:00",
     "name": "久野城址",
-    "nextCheck": "2026-12-11T14:39:48+00:00",
+    "nextCheck": "2026-12-09T15:56:53+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B9%85%E9%87%8E%E5%9F%8E%E5%9D%80%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.fukuroi.shizuoka.jp/soshiki/syougyou/2/bunkazai/shiteibunkazai/9949.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/bunka/bunkazai/9715.html",
+        "status": "directory_only",
+        "url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/bunka/bunkazai/9715.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-342025-0026": {
     "area": "広島県",
@@ -186,6 +214,55 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004145"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004283": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004283",
+    "lastChecked": "2026-12-09T14:55:37+00:00",
+    "name": "淀川旧分流施設 毛馬洗堰",
+    "nextCheck": "2026-12-11T14:55:37+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "完成後、大正期から昭和初期にかけて、洪水防御機能の向上等を目的として、洗堰の補強・嵩上、閘門の改修・増設等が行われ、昭和四九年には新分流施設の建設に伴い機能を停止し、改修工事等が実施されている。",
+          "毛馬第一閘門の北側には、旧分流施設の建設を含む淀川での工事の経緯が記された、大阪府技手西村慥爾設計による石造、高さ一〇・六メートルの淀川改修紀功碑(明治四三年頃建設)が建つ。",
+          "また、旧淀川浚渫後の水位低下に起因する長柄運河等における水運上の障害を解消するため、第一閘門の下流に毛馬第二閘門が建設されている(大正三年二月着工、七年七月竣工。",
+          "昭和五六年に、新分流施設建設後の旧淀川護岸法線の変更に伴い、閘室を四三・〇メートル縮小し、閘尾部を上流側に移動する工事を実施しているが、全体として当初の構えを残している。"
+        ],
+        "digest": "40da12c4f228e0373b73ba4bfeee77354d167957867bb8355bbcadd122ab76e7",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "淀川旧分流施設は、内務省が実施した淀川改良工事の一環として、大阪市街地及び大阪港における水害を未然に防ぐために築かれた放水路を、旧川から分流することを目的として建設された。",
+          "土木監督署技師沖野忠雄の計画に基づき、同原田貞介及び三池貞一郎の協力を得て、建設機械を用いて直轄施工されたもので、旧淀川に流入する水量を調節するために築かれた毛馬洗堰、水位の異なる淀川と旧淀川間の通航を可能とするために築かれた毛馬第一閘門よりなる。",
+          "完成後、大正期から昭和初期にかけて、洪水防御機能の向上等を目的として、洗堰の補強・嵩上、閘門の改修・増設等が行われ、昭和四九年には新分流施設の建設に伴い機能を停止し、改修工事等が実施されている。",
+          "毛馬第一閘門の北側には、旧分流施設の建設を含む淀川での工事の経緯が記された、大阪府技手西村慥爾設計による石造、高さ一〇・六メートルの淀川改修紀功碑(明治四三年頃建設)が建つ。",
+          "また、旧淀川浚渫後の水位低下に起因する長柄運河等における水運上の障害を解消するため、第一閘門の下流に毛馬第二閘門が建設されている(大正三年二月着工、七年七月竣工。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "淀川旧分流施設は、内務省が実施した淀川改良工事の一環として、大阪市街地及び大阪港における水害を未然に防ぐために築かれた放水路を、旧川から分流することを目的として建設された。",
+          "毛馬洗堰は、延長一八・四メートルの煉瓦造及びコンクリート造構造物で、右岸側に延長九・〇メートルの翼壁を附属する。",
+          "煉瓦造及びコンクリート造井筒基礎の上に、幅一・九メートルの煉瓦造堰柱四基を三・六メートル間隔で配し、頂部には欠円アーチ形の鉄筋コンクリート造橋梁を架け、その上に胸壁を立ち上げる。",
+          "堰柱及び橋梁の上下流各面に花崗岩を貼り、天端には角落材等の運搬に利用されたレールを付ける。"
+        ],
+        "officialFields": {
+          "building": "毛馬洗堰",
+          "date": "明治43",
+          "era": "明治",
+          "structure": "煉瓦造、コンクリート造及び鉄筋コンクリート造洗堰、延長一八・四メートル、右岸翼部附属",
+          "year": "1910"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004283",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004283"
       }
     ],
     "status": "licensed_candidate"

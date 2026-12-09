@@ -50,6 +50,49 @@
     ],
     "status": "retry"
   },
+  "facility:bunka-102-00004394": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004394",
+    "lastChecked": "2026-12-09T14:56:57+00:00",
+    "name": "石谷家住宅 五号・六号蔵",
+    "nextCheck": "2026-12-11T14:56:57+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "石谷家住宅は,山林経営を主として営んでいた旧家の住宅で,大正8年から昭和4年にかけて屋敷全体の造営が行われた。"
+        ],
+        "digest": "c19fa4bc494783b1de46a6af12d3cfdc5574254b0e944af7204304dbad2b89fe",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "石谷家住宅は,山林経営を主として営んでいた旧家の住宅で,大正8年から昭和4年にかけて屋敷全体の造営が行われた。",
+          "広大な敷地の中央に建つ主屋は昭和3年の竣工で,敷地内には, 主屋を中心に座敷や米蔵などが並び建っている。",
+          "石谷家住宅は,優れた意匠をもつ大型の近代和風建築として重要であるとともに,質の高い土蔵などの附属屋や庭園がよく残り,豪壮な屋敷構えを伝えている点でも価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "広大な敷地の中央に建つ主屋は昭和3年の竣工で,敷地内には, 主屋を中心に座敷や米蔵などが並び建っている。",
+          "主屋は,智頭地方特産の良質な杉材などの銘木を用い,高度な架構技術により宏壮な土間空間を創る大型の建物で,座敷の細部意匠も洗練されたつくりになる。",
+          "石谷家住宅は,優れた意匠をもつ大型の近代和風建築として重要であるとともに,質の高い土蔵などの附属屋や庭園がよく残り,豪壮な屋敷構えを伝えている点でも価値が高い。"
+        ],
+        "officialFields": {
+          "building": "五号・六号蔵",
+          "date": "明治前期",
+          "era": "明治",
+          "structure": "土蔵造、建築面積六三・二九平方メートル、二階建、切妻造、東面及び南面廊下附属、桟瓦葺",
+          "year": "1868-1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004394",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004394"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:dir-JMH-182061-0036": {
     "area": "福井県",
     "attempts": 1,
@@ -116,11 +159,11 @@
   },
   "facility:hist-20261209-mie-gojoban": {
     "area": "三重県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-mie-gojoban",
-    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "lastChecked": "2026-12-09T14:56:16+00:00",
     "name": "御城番屋敷",
-    "nextCheck": "2026-12-11T14:42:28+00:00",
+    "nextCheck": "2026-12-09T15:56:16+00:00",
     "observations": [
       {
         "digest": "5e075c1b96c585eb0c7639494376a492c6419380c3ef906b7176dd197b8e424c",
@@ -130,6 +173,23 @@
         "structuredEvents": [],
         "title": "御城番屋敷 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%9F%8E%E7%95%AA%E5%B1%8B%E6%95%B7"
+      },
+      {
+        "digest": "a2d57bc3093ede4cb212fd0469200e5ae1a46a6dfd6d2f5ccba4bbca35fc21fe",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.matsusaka.mie.jp/site/culture-info/list270.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "御城番屋敷 - 文化情報 - お肉のまち 松阪市公式ホームページ",
+        "url": "https://www.city.matsusaka.mie.jp/site/culture-info/list270.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.matsusaka.mie.jp/site/culture-info/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.matsusaka.mie.jp/site/culture-info/index.html"
       }
     ],
     "status": "source_found"

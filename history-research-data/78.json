@@ -18,11 +18,11 @@
   },
   "castle:dir-JMH-083101-0018": {
     "area": "茨城県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-083101-0018",
-    "lastChecked": "2026-12-09T14:45:55+00:00",
+    "lastChecked": "2026-12-09T14:56:42+00:00",
     "name": "大山城跡",
-    "nextCheck": "2026-12-09T15:45:55+00:00",
+    "nextCheck": "2026-12-13T14:56:42+00:00",
     "observations": [
       {
         "discovered": [
@@ -31,6 +31,16 @@
         "requestedUrl": "https://www.town.shirosato.lg.jp/kyouikuiinkai/bunkazai-shiryoukan/machishitei-bukazai/shiseki/",
         "status": "directory_only",
         "url": "https://www.town.shirosato.lg.jp/kyouikuiinkai/bunkazai-shiryoukan/machishitei-bukazai/shiseki/"
+      },
+      {
+        "digest": "6460d571585caccd60f324cb40b51c8100c8374e1265209baa2b7945a283b011",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.shirosato.lg.jp/kyouikuiinkai/bunkazai-shiryoukan/machishitei-bukazai/shiseki/page000048.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "大山城跡 | 城里町教育委員会 | 城里町公式ホームページ",
+        "url": "https://www.town.shirosato.lg.jp/kyouikuiinkai/bunkazai-shiryoukan/machishitei-bukazai/shiseki/page000048.html"
       }
     ],
     "status": "source_found"
@@ -70,20 +80,27 @@
   },
   "castle:dir-JMH-342092-0094": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-342092-0094",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:56:16+00:00",
     "name": "本亀城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:56:16+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9C%AC%E4%BA%80%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.miyoshi.hiroshima.jp/soshiki/49/3527.html",
+        "status": "directory_only",
+        "url": "https://www.city.miyoshi.hiroshima.jp/soshiki/49/3527.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-345458-0051": {
     "area": "広島県",
@@ -101,6 +118,45 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:bunka-102-00004227": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004227",
+    "lastChecked": "2026-12-09T14:55:06+00:00",
+    "name": "旧三河島汚水処分場喞筒場施設 沈砂池及び濾格室（東）",
+    "nextCheck": "2026-12-11T14:55:06+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧三河島汚水処分場喞筒場施設は、隅田川中流に位置する旧下水処理場施設で、東京市区改正事業の一環として、東京市技師米元(よねもと)晋一(しんいち)を中心として建設が進められ、大正11年3月に運用を開始した。"
+        ],
+        "digest": "a91b72fb252dc1445830f4a47eecd826ce001c07e2c9b2c0cc67f0b813570848",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧三河島汚水処分場喞筒場施設は、隅田川中流に位置する旧下水処理場施設で、東京市区改正事業の一環として、東京市技師米元(よねもと)晋一(しんいち)を中心として建設が進められ、大正11年3月に運用を開始した。",
+          "旧三河島汚水処分場喞筒場施設は、わが国最初の近代下水処理場である旧三河島汚水処分場の代表的遺構として、高い歴史的価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧三河島汚水処分場喞筒場施設は、わが国最初の近代下水処理場である旧三河島汚水処分場の代表的遺構として、高い歴史的価値が認められる。"
+        ],
+        "officialFields": {
+          "building": "沈砂池及び濾格室(東)",
+          "date": "大正10",
+          "era": "大正",
+          "year": "1921"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004227",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004227"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-237-6256": {
     "area": "クロアチア",

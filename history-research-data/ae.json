@@ -1,20 +1,27 @@
 {
   "castle:210": {
     "area": "イギリス",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:210",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:55:46+00:00",
     "name": "ロンドン塔",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:55:46+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3%E5%A1%94%22+%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/488/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/488/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:266": {
     "area": "ドイツ",

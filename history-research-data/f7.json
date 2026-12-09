@@ -1,54 +1,80 @@
 {
   "castle:Q11535106": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:Q11535106",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:56:59+00:00",
     "name": "栃尾城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:56:59+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A0%83%E5%B0%BE%E5%9F%8E%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "8158faa009f90ed71bf6a41d152ef4d9bac483b995b8c9f9652a97196f7514b2",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.nagaoka.niigata.jp/kankou/rekishi/shiro/tochiojyoato.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "栃尾城跡（謙信公旗揚げの地）",
+        "url": "https://www.city.nagaoka.niigata.jp/kankou/rekishi/shiro/tochiojyoato.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-092029-0101": {
     "area": "栃木県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-092029-0101",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:56:26+00:00",
     "name": "中里城跡（柳田氏居館跡）",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-09T15:56:26+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%AD%E9%87%8C%E5%9F%8E%E8%B7%A1%EF%BC%88%E6%9F%B3%E7%94%B0%E6%B0%8F%E5%B1%85%E9%A4%A8%E8%B7%A1%EF%BC%89%22+%E6%A0%83%E6%9C%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p004323.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p001321.html",
+        "status": "directory_only",
+        "url": "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p001321.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-102016-0039": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-102016-0039",
-    "lastChecked": "2026-12-09T14:39:13+00:00",
+    "lastChecked": "2026-12-09T14:55:56+00:00",
     "name": "中村城跡",
-    "nextCheck": "2026-12-11T14:39:13+00:00",
+    "nextCheck": "2026-12-13T14:55:56+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%AD%E6%9D%91%E5%9F%8E%E8%B7%A1%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/bunkazaihogo/gyomu/3/2/5106.html",
+        "status": "directory_only",
+        "url": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/bunkazaihogo/gyomu/3/2/5106.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-221309-0099": {
     "area": "静岡県",
@@ -86,20 +112,26 @@
   },
   "castle:dir-JMH-382060-0004": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382060-0004",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:55:54+00:00",
     "name": "西条藩陣屋跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:55:54+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%A5%BF%E6%9D%A1%E8%97%A9%E9%99%A3%E5%B1%8B%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.saijo.ehime.jp/uploaded/attachment/62415.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/62415.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-462217-0060": {
     "area": "鹿児島県",
@@ -165,6 +197,31 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:hk-directory-20261209-072": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-072",
+    "lastChecked": "2026-12-09T14:55:17+00:00",
+    "name": "浜頓別町郷土資料館",
+    "nextCheck": "2026-12-09T15:55:17+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.hamatonbetsu.hokkaido.jp/",
+        "status": "access_restricted",
+        "url": "https://www.town.hamatonbetsu.hokkaido.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "access_restricted"
   },
   "facility:nihonisan-1052": {
     "area": "新潟県",

@@ -51,22 +51,49 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-092037-0031": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-092037-0031",
+    "lastChecked": "2026-12-09T14:54:51+00:00",
+    "name": "皆川城址",
+    "nextCheck": "2026-12-11T14:54:51+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.tochigi.lg.jp/site/culture/1542.html",
+        "status": "directory_only",
+        "url": "https://www.city.tochigi.lg.jp/site/culture/1542.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-102067-0021": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-102067-0021",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:56:59+00:00",
     "name": "荘田城跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:56:59+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%8D%98%E7%94%B0%E5%9F%8E%E8%B7%A1%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.numata.gunma.jp/kyouiku/bunkazai/ichiran/shi/1000878.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.numata.gunma.jp/kyouiku/bunkazai/ichiran/shi/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.numata.gunma.jp/kyouiku/bunkazai/ichiran/shi/index.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "facility:bunka-102-00003916": {
     "area": "長野県",
@@ -138,6 +165,31 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:m84-kagawa-uni": {
+    "area": "香川県",
+    "attempts": 1,
+    "id": "facility:m84-kagawa-uni",
+    "lastChecked": "2026-12-09T14:55:07+00:00",
+    "name": "香川大学博物館",
+    "nextCheck": "2026-12-11T14:55:07+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.museum.kagawa-u.ac.jp/",
+        "status": "access_restricted",
+        "url": "https://www.museum.kagawa-u.ac.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "access_restricted"
   },
   "facility:m84-okayama-takahashi": {
     "area": "岡山県",

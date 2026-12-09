@@ -124,13 +124,30 @@
   },
   "facility:hist-20261209-mie-hasegawa": {
     "area": "三重県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-mie-hasegawa",
-    "lastChecked": "2026-12-09T14:43:01+00:00",
+    "lastChecked": "2026-12-09T14:56:57+00:00",
     "name": "旧長谷川治郎兵衛家",
-    "nextCheck": "2026-12-11T14:43:01+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:56:57+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.matsusaka.mie.jp/site/culture-info/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.matsusaka.mie.jp/site/culture-info/index.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.matsusaka.mie.jp/site/kanko/kyuhasegawajirobeeke.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.matsusaka.mie.jp/site/kanko/spotinfo.html",
+        "status": "directory_only",
+        "url": "https://www.city.matsusaka.mie.jp/site/kanko/spotinfo.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:m26": {
     "area": "静岡県",

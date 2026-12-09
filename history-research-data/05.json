@@ -1,20 +1,27 @@
 {
   "castle:dir-JMH-052167-0134": {
     "area": "秋田県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-052167-0134",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:55:52+00:00",
     "name": "古城山城跡（角館城址）",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-13T14:55:52+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%8F%A4%E5%9F%8E%E5%B1%B1%E5%9F%8E%E8%B7%A1%EF%BC%88%E8%A7%92%E9%A4%A8%E5%9F%8E%E5%9D%80%EF%BC%89%22+%E7%A7%8B%E7%94%B0%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.semboku.akita.jp/citizens/12_07shi.html",
+        "status": "directory_only",
+        "url": "https://www.city.semboku.akita.jp/citizens/12_07shi.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-132128-0006": {
     "area": "東京都",
@@ -54,20 +61,27 @@
   },
   "castle:dir-JMH-182052-0013": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-182052-0013",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:57:01+00:00",
     "name": "小山城址",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:57:01+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B0%8F%E5%B1%B1%E5%9F%8E%E5%9D%80%22+%E7%A6%8F%E4%BA%95%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/shokai/bunkazai.html",
+        "status": "directory_only",
+        "url": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/shokai/bunkazai.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-462217-0012": {
     "area": "鹿児島県",
@@ -130,11 +144,11 @@
   },
   "castle:dir-municipal-JMH-202053-0053": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-municipal-JMH-202053-0053",
-    "lastChecked": "2026-12-09T14:42:29+00:00",
+    "lastChecked": "2026-12-09T14:56:01+00:00",
     "name": "知久平城跡",
-    "nextCheck": "2026-12-09T15:42:29+00:00",
+    "nextCheck": "2026-12-13T14:56:01+00:00",
     "observations": [
       {
         "discovered": [
@@ -143,9 +157,37 @@
         "requestedUrl": "https://www.city.iida.lg.jp/site/bunkazai/shitei-list.html",
         "status": "directory_only",
         "url": "https://www.city.iida.lg.jp/site/bunkazai/shitei-list.html"
+      },
+      {
+        "digest": "e307f72b2c5725ab6398ff904593fa42d65c16abad2b6d2a51657ad1a1944d12",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.iida.lg.jp/site/bunkazai/chikudairajo.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "知久平城跡 - 飯田市ホームページ",
+        "url": "https://www.city.iida.lg.jp/site/bunkazai/chikudairajo.html"
       }
     ],
     "status": "source_found"
+  },
+  "castle:dir-municipal-JMH-232297-0018": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "castle:dir-municipal-JMH-232297-0018",
+    "lastChecked": "2026-12-09T14:54:54+00:00",
+    "name": "沓掛城址",
+    "nextCheck": "2026-12-11T14:54:54+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.toyoake.lg.jp/3938.htm",
+        "status": "access_restricted",
+        "url": "https://www.city.toyoake.lg.jp/3938.htm"
+      }
+    ],
+    "status": "access_restricted"
   },
   "facility:guide-159-6186": {
     "area": "大阪府",

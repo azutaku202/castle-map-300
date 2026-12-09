@@ -16,6 +16,23 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-062030-0089": {
+    "area": "山形県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-062030-0089",
+    "lastChecked": "2026-12-09T14:54:56+00:00",
+    "name": "藤島城跡",
+    "nextCheck": "2026-12-11T14:54:56+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.tsuruoka.lg.jp/bunka/rekishi/shitei-bunka-ichiran.files/13_historic_sites.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.tsuruoka.lg.jp/bunka/rekishi/shitei-bunka-ichiran.files/13_historic_sites.pdf"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-123471-0007": {
     "area": "千葉県",
     "attempts": 1,
@@ -52,20 +69,27 @@
   },
   "castle:dir-JMH-384844-0040": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-384844-0040",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:56:24+00:00",
     "name": "目黒城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-09T15:56:24+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%9B%AE%E9%BB%92%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "facility:guide-38-6100": {
     "area": "岐阜県",

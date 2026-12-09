@@ -59,20 +59,27 @@
   },
   "castle:dir-JMH-152226-0249": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152226-0249",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:29+00:00",
     "name": "虫川城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-09T15:56:29+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%99%AB%E5%B7%9D%E5%9F%8E%E8%B7%A1%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.joetsu.niigata.jp/uploaded/attachment/277869.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/277869.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "castle:dir-JMH-202142-0055": {
     "area": "長野県",
@@ -157,6 +164,52 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004359": {
+    "area": "沖縄県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004359",
+    "lastChecked": "2026-12-09T14:56:30+00:00",
+    "name": "津嘉山酒造所施設 主屋",
+    "nextCheck": "2026-12-11T14:56:30+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "津嘉山酒造所は昭和二年から三年にかけて施設を現在地に建設し、泡盛の生産をはじめたとみられる。",
+          "主屋と麹屋は昭和三年頃の建築で、主屋は板札から設計者島袋純一、施工者金城徳三郎が判明する。"
+        ],
+        "digest": "73ae46559fec43b834d237d70480421079a5ecf4148d161b2523610950645b6f",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "津嘉山酒造所施設 二棟 主屋、麹屋、土地 津嘉山酒造所施設は、名護市内の西南に位置する旧名護町の市街地に所在する。",
+          "津嘉山酒造所は昭和二年から三年にかけて施設を現在地に建設し、泡盛の生産をはじめたとみられる。",
+          "主屋と麹屋は昭和三年頃の建築で、主屋は板札から設計者島袋純一、施工者金城徳三郎が判明する。",
+          "【参考文献】 『沖縄県近代和風建築総合調査報告書』(沖縄県教育委員会 二〇〇二年) 『沖縄県近代化遺産(建造物)総合調査報告書』(沖縄県教育委員会 二〇〇四年)"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "津嘉山酒造所施設 二棟 主屋、麹屋、土地 津嘉山酒造所施設は、名護市内の西南に位置する旧名護町の市街地に所在する。",
+          "敷地はほぼ矩形で、通りに南面し、中央南寄りに主屋、その北に麹屋を配し、周囲に塀を廻らし、南辺中央に正門を構える。",
+          "主屋南面中央から南北に内塀と門を設け、主屋東方に庭園をつくる。",
+          "主屋と麹屋は昭和三年頃の建築で、主屋は板札から設計者島袋純一、施工者金城徳三郎が判明する。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "昭和3",
+          "era": "昭和",
+          "structure": "木造、建築面積三三〇・四九平方メートル、寄棟造、本瓦葺",
+          "year": "1928"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004359",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004359"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:nihonisan-2769": {
     "area": "富山県",

@@ -18,20 +18,26 @@
   },
   "castle:dir-JMH-202011-0191": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-202011-0191",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:02+00:00",
     "name": "手子塚城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:56:02+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%89%8B%E5%AD%90%E5%A1%9A%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nagano.nagano.jp/documents/842/20260301_bunnkazaiichirann.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.nagano.nagano.jp/documents/842/20260301_bunnkazaiichirann.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-202193-0009": {
     "area": "長野県",
@@ -121,6 +127,81 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004298": {
+    "area": "秋田県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004298",
+    "lastChecked": "2026-12-09T14:55:51+00:00",
+    "name": "金家住宅 米蔵",
+    "nextCheck": "2026-12-11T14:55:51+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "d776369b0c9ab1a96dce44efbd00a202640c066b7704b5119cd8166cc9ee5c51",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "米蔵",
+          "date": "大正2",
+          "era": "大正",
+          "structure": "土蔵造、建築面積39.78m2、蔵前附属、鉄板葺",
+          "year": "1913"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004298",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004298"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004342": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004342",
+    "lastChecked": "2026-12-09T14:56:16+00:00",
+    "name": "旧魚梁瀬森林鉄道施設 バンダ島隧道",
+    "nextCheck": "2026-12-11T14:56:16+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。"
+        ],
+        "digest": "bb5da9b2d3558c656c8dbc4c373e1f902cd914f6eb056d2980b28b79d64de65d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。",
+          "わが国最初期の森林鉄道施設の一つであり,通常の鉄道構造物とは異なる構法や規模で建設された橋梁や隧道が,旧態を良好に保持しながらまとまって残り,林業技術史上,貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。",
+          "わが国最初期の森林鉄道施設の一つであり,通常の鉄道構造物とは異なる構法や規模で建設された橋梁や隧道が,旧態を良好に保持しながらまとまって残り,林業技術史上,貴重である。",
+          "また,二股橋と堀ヶ生橋はそれぞれ無筋コンクリート造及び充腹式鉄筋コンクリート造橋梁として,近代における最大級の径間を実現した構造物であり,コンクリート技術史上,高い価値がある。"
+        ],
+        "officialFields": {
+          "building": "バンダ島隧道",
+          "date": "明治44",
+          "era": "明治",
+          "structure": "石造隧道、延長37.5m、西坑門翼壁及び上部擁壁附属",
+          "year": "1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004342",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004342"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:dir-JMH-132012-0061": {
     "area": "東京都",
     "attempts": 1,
@@ -130,6 +211,37 @@
     "nextCheck": "2026-12-11T14:42:24+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:m-hist-sengoku-niwa": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:m-hist-sengoku-niwa",
+    "lastChecked": "2026-12-09T14:55:25+00:00",
+    "name": "戦国の庭歴史館",
+    "nextCheck": "2026-12-09T15:55:25+00:00",
+    "observations": [
+      {
+        "digest": "373b02e100aff8bc37c01b3295cd166375414cfe474ddc8820cee54ec8581626",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/1780.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "北広島町 戦国の庭歴史館・吉川元春館跡歴史公園 - 北広島町ホームページ",
+        "url": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/1780.html"
+      },
+      {
+        "digest": "e6348920c707c195eae72b14335da213da26debc3a1f003d904632063c5d4553",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/1779.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "戦国の庭歴史館・吉川元春館跡歴史公園 - 北広島町ホームページ",
+        "url": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/1779.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:m84-fuk-kawara": {
     "area": "福岡県",

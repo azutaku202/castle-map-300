@@ -1,20 +1,27 @@
 {
   "castle:264": {
     "area": "ドイツ",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:264",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:15+00:00",
     "name": "リーメスとザールブルク城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:15+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%AA%E3%83%BC%E3%83%A1%E3%82%B9%E3%81%A8%E3%82%B6%E3%83%BC%E3%83%AB%E3%83%96%E3%83%AB%E3%82%AF%E5%9F%8E%22+%E3%83%89%E3%82%A4%E3%83%84&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/430/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/430/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:37": {
     "area": "福井県",
@@ -112,20 +119,70 @@
   },
   "castle:dir-JMH-402079-0004": {
     "area": "福岡県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-402079-0004",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:56:09+00:00",
     "name": "佐留垣城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-09T15:56:09+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BD%90%E7%95%99%E5%9E%A3%E5%9F%8E%E8%B7%A1%22+%E7%A6%8F%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.city.yanagawa.fukuoka.jp/fs/2/4/2/3/_/___.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.yanagawa.fukuoka.jp/fs/2/4/2/3/_/___.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
+  },
+  "facility:bunka-102-00004262": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004262",
+    "lastChecked": "2026-12-09T14:55:25+00:00",
+    "name": "シャトーカミヤ旧醸造場施設 事務室",
+    "nextCheck": "2026-12-11T14:55:25+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "7f29e1d4255ddf8218388adff59901c96631fa9188775e517a99daee48144114",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "本格的なワイナリーの創設を目論む神谷伝兵衛が、この地一帯に葡萄栽培の適地を見いだし、南北に長い約一六○町歩を葡萄栽培地として入手し、その北寄りの敷地の一画に醗酵室等のワイン醸造施設を建設、整備したのが現存するシャトーカミヤ旧醸造場施設である。",
+          "事務室は、煉瓦造二階建、建築面積三○八・五二平方メートルで、中央部に醗酵室と連絡する通路を南北に通し、通路の西面に事務所玄関、東面に貴賓室玄関を開ける。",
+          "醗酵室は、煉瓦造地上二階地下一階建、建築面積四三六・七五平方メートルで、西面には地階床と同レベルの煉瓦造平屋建のもと地下室苗木場が附属し、南面西寄りの貯蔵庫との入隅部にはもと洗滌場を主体とする越屋根付き煉瓦造平屋建を設け、内部北面の階段で醗酵室地階と連絡する。",
+          "貯蔵庫は、煉瓦造平屋建、建築面積四○四・五八平方メートルで、南妻を寄棟とする。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "事務室は、煉瓦造二階建、建築面積三○八・五二平方メートルで、中央部に醗酵室と連絡する通路を南北に通し、通路の西面に事務所玄関、東面に貴賓室玄関を開ける。",
+          "外観は、東西両端部にマンサード屋根を載せたフレンチ・ルネッサンス様式を基調とするが、中央部を前面に薄く突出させ、その右手に時計塔を立ち上げ、東面二階にバルコニー、西面に階段室を設けるなど非対称の構成とする。",
+          "外部意匠は、正面中央部二階にパラディアン・モチーフの三連窓を配し、上部に切妻破風を重ねて蜂と葡萄の鏝絵で飾り、一階通路入口は両脇のトスカナ式円柱が半円アーチを支え、アーチに「CHÂTEAU D.KAMIYA」と記す。",
+          "内部意匠は、一階事務所を四本の独立円柱で前室と主室に分け、主室西面に煖炉を備えるほか、二階応接室(大広間)では、各開口部上部にペディメントを配し、南面中央に煖炉と鏡、北面に二箇所の煖炉を備え、天井には装飾天井板を張る。"
+        ],
+        "officialFields": {
+          "building": "事務室",
+          "date": "明治36",
+          "era": "明治",
+          "structure": "煉瓦造、建築面積308.52m2、二階一部一階建、鉄板葺、時計塔付",
+          "year": "1903"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004262",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004262"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-Q909308-6337": {
     "area": "福井県",
@@ -139,13 +196,21 @@
   },
   "facility:hist-20261209-ak-ishiguro": {
     "area": "秋田県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-ak-ishiguro",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:56:18+00:00",
     "name": "角館 石黒家",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:56:18+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.semboku.akita.jp/sightseeing/travel/spot/01-01bukeyashiki.html",
+        "status": "directory_only",
+        "url": "https://www.city.semboku.akita.jp/sightseeing/travel/spot/01-01bukeyashiki.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:m83-eisei": {
     "area": "東京都",

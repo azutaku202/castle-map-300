@@ -1,20 +1,30 @@
 {
   "castle:82": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:82",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:55:52+00:00",
     "name": "大洲城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:55:52+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%A7%E6%B4%B2%E5%9F%8E%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "476ca99aed6b3d21efdeb6d9c42031bd3f8a5eef198d1eb9cffea7b481f6da6e",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.ozu.ehime.jp/site/kanko/1223.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "大洲城 - 大洲市観光情報 - 大洲市ホームページ",
+        "url": "https://www.city.ozu.ehime.jp/site/kanko/1223.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-bunka-401-1536": {
     "area": "三重県",

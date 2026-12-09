@@ -48,11 +48,11 @@
   },
   "castle:dir-JMH-152251-0031": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152251-0031",
-    "lastChecked": "2026-12-09T14:45:29+00:00",
+    "lastChecked": "2026-12-09T14:56:20+00:00",
     "name": "平地山城跡",
-    "nextCheck": "2026-12-09T15:45:29+00:00",
+    "nextCheck": "2026-12-13T14:56:20+00:00",
     "observations": [
       {
         "discovered": [
@@ -61,26 +61,61 @@
         "requestedUrl": "https://www.city.uonuma.lg.jp/site/bunkazai/2579.html",
         "status": "directory_only",
         "url": "https://www.city.uonuma.lg.jp/site/bunkazai/2579.html"
+      },
+      {
+        "digest": "7db5dd16e204b6e77e373eef45cb0d8786d68871cc9417b18e47009f2bf85ac7",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.uonuma.lg.jp/site/bunkazai/1038131.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "平地山城跡（へちやまじょうせき） - 魚沼市の文化財 - 魚沼市ホームページ（生涯学習課）",
+        "url": "https://www.city.uonuma.lg.jp/site/bunkazai/1038131.html"
       }
     ],
     "status": "source_found"
   },
+  "castle:dir-JMH-285013-0005": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-285013-0005",
+    "lastChecked": "2026-12-09T14:55:38+00:00",
+    "name": "三日月藩乃井野陣屋跡",
+    "nextCheck": "2026-12-09T15:55:38+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.town.sayo.lg.jp/kyouikuiinkai/ann.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.sayo.lg.jp/kyouikuiinkai/ann.pdf"
+      }
+    ],
+    "status": "retry"
+  },
   "castle:dir-JMH-332101-0064": {
     "area": "岡山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-332101-0064",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:57:02+00:00",
     "name": "西山城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:57:02+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%A5%BF%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E5%B2%A1%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/124.html",
+        "status": "directory_only",
+        "url": "https://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/124"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-344621-0131": {
     "area": "広島県",
@@ -101,9 +136,11 @@
   },
   "castle:dir-JMH-363839-0006": {
     "area": "徳島県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "castle:dir-JMH-363839-0006",
+    "lastChecked": "2026-12-09T14:55:40+00:00",
     "name": "古城址",
+    "nextCheck": "2026-12-11T14:55:40+00:00",
     "observations": [
       {
         "credit": "jp-municipal-heritage (kazuki-netizen), CC BY 4.0; original municipal source linked",
@@ -222,11 +259,11 @@
   },
   "facility:municipal-JMH-112011-0036": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-112011-0036",
-    "lastChecked": "2026-12-09T14:44:41+00:00",
+    "lastChecked": "2026-12-09T14:56:53+00:00",
     "name": "市指定史跡 舟塚古墳",
-    "nextCheck": "2026-12-09T15:44:41+00:00",
+    "nextCheck": "2026-12-13T14:56:53+00:00",
     "observations": [
       {
         "discovered": [
@@ -235,6 +272,16 @@
         "requestedUrl": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html",
         "status": "directory_only",
         "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html"
+      },
+      {
+        "digest": "9caf29b4055cf7ff93d9761977647663ffff22f4dea5966b0c9a9100828b9c5b",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1003884/1003885/1003901.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "市指定史跡　舟塚古墳｜川越市",
+        "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1003884/1003885/1003901.html"
       }
     ],
     "status": "source_found"

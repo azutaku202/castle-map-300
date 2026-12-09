@@ -109,6 +109,31 @@
     ],
     "status": "source_found"
   },
+  "facility:m36": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:m36",
+    "lastChecked": "2026-12-09T14:54:56+00:00",
+    "name": "鳥取城跡・仁風閣 展示館",
+    "nextCheck": "2026-12-11T14:54:56+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.tottori.lg.jp/page/6242.html",
+        "status": "directory_only",
+        "url": "https://www.city.tottori.lg.jp/page/6242.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.tottori.lg.jp/page/6226.html",
+        "status": "directory_only",
+        "url": "https://www.city.tottori.lg.jp/page/6226.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:municipal-JMH-113620-0003": {
     "area": "埼玉県",
     "attempts": 1,
@@ -203,5 +228,26 @@
     "nextCheck": "2026-12-11T14:45:26+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:reg-20261209-oiso-yoshida": {
+    "area": "神奈川県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-oiso-yoshida",
+    "lastChecked": "2026-12-09T14:55:34+00:00",
+    "name": "旧吉田茂邸",
+    "nextCheck": "2026-12-11T14:55:34+00:00",
+    "observations": [
+      {
+        "digest": "5080262ec98b0c1d229b43f1593e6ba6aee57f3d4b2e5e7aeb19dcad8ee3a4ec",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.oiso.kanagawa.jp/oisomuseum/kyuyoshidatei/info/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "利用案内／大磯町ホームページ",
+        "url": "https://www.town.oiso.kanagawa.jp/oisomuseum/kyuyoshidatei/info/index.html"
+      }
+    ],
+    "status": "source_found"
   }
 }

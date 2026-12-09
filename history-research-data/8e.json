@@ -49,20 +49,29 @@
   },
   "castle:dir-JMH-072010-0062": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-072010-0062",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:56:49+00:00",
     "name": "苅松田城跡",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-09T15:56:49+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%8B%85%E6%9D%BE%E7%94%B0%E5%9F%8E%E8%B7%A1%22+%E7%A6%8F%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.fukushima.fukushima.jp/soshiki/7/1032/2/1/8/2567.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.fukushima.fukushima.jp/soshiki/7/1032/2/1/1/701.html",
+        "status": "directory_only",
+        "url": "https://www.city.fukushima.fukushima.jp/soshiki/7/1032/2/1/1/701.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-082163-0036": {
     "area": "茨城県",
@@ -102,20 +111,27 @@
   },
   "castle:dir-JMH-202207-0041": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-202207-0041",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:55:53+00:00",
     "name": "塔ノ原城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:55:53+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A1%94%E3%83%8E%E5%8E%9F%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.azumino.nagano.jp/site/kyoiku/10156.html",
+        "status": "directory_only",
+        "url": "https://www.city.azumino.nagano.jp/site/kyoiku/10156.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-313891-0008": {
     "area": "鳥取県",
@@ -149,6 +165,86 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004263": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004263",
+    "lastChecked": "2026-12-09T14:55:26+00:00",
+    "name": "シャトーカミヤ旧醸造場施設 醗酵室",
+    "nextCheck": "2026-12-11T14:55:26+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "10528ce6b7c3c473bac503e733bd2cbfb85c476f4796803bbacb3a6117554def",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "本施設は、明治中期の本格的な煉瓦造ワイン醸造所の主要部がほぼ完存しており、高い歴史的価値がある。",
+          "また事務室は、シャトーを名乗るに相応しい意匠を有し、明治中期の煉瓦造建築の意匠水準を計るうえでも価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "本施設は、明治中期の本格的な煉瓦造ワイン醸造所の主要部がほぼ完存しており、高い歴史的価値がある。",
+          "また事務室は、シャトーを名乗るに相応しい意匠を有し、明治中期の煉瓦造建築の意匠水準を計るうえでも価値が高い。"
+        ],
+        "officialFields": {
+          "building": "醗酵室",
+          "date": "明治36",
+          "era": "明治",
+          "structure": "煉瓦造、建築面積436.75m2、地上二階地下一階建、鉄板葺、西面及び南面突出部附属",
+          "year": "1903"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004263",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004263"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004284": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004284",
+    "lastChecked": "2026-12-09T14:55:38+00:00",
+    "name": "淀川旧分流施設 毛馬第一閘門",
+    "nextCheck": "2026-12-11T14:55:38+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "9c11dd36563b2942db703535fcbfefc1a0fb1ca48497e2dda5e5f2a42e0968b0",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "淀川旧分流施設は、内務省による淀川改良工事として、土木監督署技師沖野忠雄の計画に基づき、建設された。",
+          "毛馬洗堰は、明治43年1月の竣工になり、延長18.4mの煉瓦造及びコンクリート造構造物で、翼壁を附属する。",
+          "淀川旧分流施設は、わが国最初期の高水工事であるとともに、初めて大型建設機械を導入して実施された淀川改良工事の代表的遺構として、近代河川史上、高い価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "毛馬洗堰は、明治43年1月の竣工になり、延長18.4mの煉瓦造及びコンクリート造構造物で、翼壁を附属する。",
+          "馬第一閘門は、明治40年8月竣工になり、長さ105.7m規模の煉瓦造及びコンクリート造構造物で、閘室、閘頭部、閘尾部よりなる。",
+          "淀川旧分流施設は、わが国最初期の高水工事であるとともに、初めて大型建設機械を導入して実施された淀川改良工事の代表的遺構として、近代河川史上、高い価値がある。"
+        ],
+        "officialFields": {
+          "building": "毛馬第一閘門",
+          "date": "明治40",
+          "era": "明治",
+          "structure": "煉瓦造及びコンクリート造閘門、延長一〇五・七メートル 閘室、閘頭部(門扉二枚、給排水扉開閉装置一式、引上式制水門扉開閉装置一式及び跨閘橋一基を含む)及び閘尾部(門扉二枚及び給排水扉開閉装置一式を含む)よりなる",
+          "year": "1907"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004284",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004284"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:dir-JMH-193658-0076": {
     "area": "山梨県",

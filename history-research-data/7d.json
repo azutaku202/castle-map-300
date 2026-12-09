@@ -140,13 +140,62 @@
   },
   "castle:site-kawagoe-yakata": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:site-kawagoe-yakata",
-    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "lastChecked": "2026-12-09T14:55:57+00:00",
     "name": "河越館",
-    "nextCheck": "2026-12-11T14:42:22+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:55:57+00:00",
+    "observations": [
+      {
+        "digest": "e2d05e11caaa2f72bb974624ef61ae9cb34147a192eeef26e4a63f1f28e2b7e3",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1003800/1003823.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "国指定史跡　河越館跡｜川越市",
+        "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1003800/1003823.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:bunka-102-00004376": {
+    "area": "青森県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004376",
+    "lastChecked": "2026-12-09T14:56:35+00:00",
+    "name": "旧大湊水源地水道施設 乙水槽",
+    "nextCheck": "2026-12-11T14:56:35+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧大湊水源地水道施設は,艦船補給用水の確保を主な目的として建設された施設で,横須賀鎮守府経理部建築科の計画及び設計により,明治35年から43年にかけて建設された。"
+        ],
+        "digest": "ea529d52521e4472f011505f6794d7755528cb056f758d60b5d86ae3f2d0f7b2",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧大湊水源地水道施設は,艦船補給用水の確保を主な目的として建設された施設で,横須賀鎮守府経理部建築科の計画及び設計により,明治35年から43年にかけて建設された。",
+          "旧大湊水源地水道施設は,東北地方で最初に建設された近代水道施設であり,近代水道史上,高い価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "乙水槽",
+          "date": "明治43",
+          "era": "明治",
+          "structure": "煉瓦造水槽、面積四・七五平方メートル、上屋附属",
+          "year": "1910"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004376",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004376"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-195-6218": {
     "area": "宮崎県",
@@ -177,6 +226,31 @@
         "requestedUrl": "https://www.vill.chihayaakasaka.osaka.jp/kanko/rekishi/index.html",
         "status": "directory_only",
         "url": "https://www.vill.chihayaakasaka.osaka.jp/kanko/rekishi/index.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:hk-directory-20261209-067": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-067",
+    "lastChecked": "2026-12-09T14:55:31+00:00",
+    "name": "小平町観光交流センター",
+    "nextCheck": "2026-12-11T14:55:31+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.obira.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.obira.hokkaido.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
     "status": "no_usable_description"

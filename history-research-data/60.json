@@ -21,20 +21,30 @@
   },
   "castle:138": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:138",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:05+00:00",
     "name": "越前大野城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:05+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%B6%8A%E5%89%8D%E5%A4%A7%E9%87%8E%E5%9F%8E%22+%E7%A6%8F%E4%BA%95%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "9840416f250c099c798eaf2f2488bd46eecbccd498565d1c675e98d92e25cbc2",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/hakubutsukan/kanko/echizenonojyo/onojyo.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "越前大野城　施設紹介　大野市公式ウェブサイト",
+        "url": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/hakubutsukan/kanko/echizenonojyo/onojyo.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:30": {
     "area": "長野県",
@@ -121,20 +131,27 @@
   },
   "castle:dir-JMH-073300-0005": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-073300-0005",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:56:39+00:00",
     "name": "太郎布駒形ノ館跡",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-13T14:56:39+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%AA%E9%83%8E%E5%B8%83%E9%A7%92%E5%BD%A2%E3%83%8E%E9%A4%A8%E8%B7%A1%22+%E7%A6%8F%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.kaneyama.fukushima.jp/site/kanko/20120726-20.html",
+        "status": "access_restricted",
+        "url": "https://www.town.kaneyama.fukushima.jp/site/kanko/20120726-20.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:dir-JMH-092045-0101": {
     "area": "栃木県",
@@ -243,6 +260,54 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004233": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004233",
+    "lastChecked": "2026-12-09T14:55:12+00:00",
+    "name": "手塚家住宅（長野県塩尻市大字奈良井） 土蔵",
+    "nextCheck": "2026-12-11T14:55:12+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "手塚家は中山道の旧奈良井宿において、江戸時代を通じて問屋を主とする宿場内の要職を代々務めた。",
+          "手塚家住宅は、建築年代が明らかで、江戸時代末期の木曽地方における問屋建築の姿を留めるものとして高い価値があり、また重要伝統的建造物群保存地区に選定されている塩尻市奈良井の宿場町を代表する町家建築である。"
+        ],
+        "digest": "9e451e63db457d50d0f0d04d4639bebf08f7df26d478127728daf30eb2f62f6f",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "手塚家は中山道の旧奈良井宿において、江戸時代を通じて問屋を主とする宿場内の要職を代々務めた。",
+          "中山道に面して建つ主屋と、後方に接続する別棟座敷が天保11年(1840)に建てられた。",
+          "手塚家住宅は、建築年代が明らかで、江戸時代末期の木曽地方における問屋建築の姿を留めるものとして高い価値があり、また重要伝統的建造物群保存地区に選定されている塩尻市奈良井の宿場町を代表する町家建築である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "中山道に面して建つ主屋と、後方に接続する別棟座敷が天保11年(1840)に建てられた。",
+          "主屋は、一階に問屋業のための会所を設け、これとは別に、上客のための玄関と、洗練された意匠をもつ座敷を備えている。"
+        ],
+        "officialFields": {
+          "building": "土蔵",
+          "date": "文久3",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行11.4m、梁間3.7m、二階建、切妻造、鉄板葺",
+          "year": "1963"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004233",
+        "schoolConnections": [
+          {
+            "evidence": "手塚家は中山道の旧奈良井宿において、江戸時代を通じて問屋を主とする宿場内の要職を代々務めた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004233"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-Q657667-6355": {
     "area": "三重県",

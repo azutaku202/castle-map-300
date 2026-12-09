@@ -1,37 +1,58 @@
 {
   "castle:206": {
     "area": "イギリス",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:206",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:45+00:00",
     "name": "カナーヴォン城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:45+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%AB%E3%83%8A%E3%83%BC%E3%83%B4%E3%82%A9%E3%83%B3%E5%9F%8E%22+%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://cadw.gov.wales/visit/places-to-visit/castell-caernarfon",
+        "status": "directory_only",
+        "url": "https://cadw.gov.wales/visit/places-to-visit/castell-caernarfon"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/374/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/374/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-162043-0006": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-162043-0006",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:08+00:00",
     "name": "北山（金山谷）城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-09T15:56:08+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%8C%97%E5%B1%B1%EF%BC%88%E9%87%91%E5%B1%B1%E8%B0%B7%EF%BC%89%E5%9F%8E%E8%B7%A1%22+%E5%AF%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 406: Not Acceptable",
+        "requestedUrl": "https://www.city.uozu.toyama.jp/attach/EDIT/074/074140.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.uozu.toyama.jp/attach/EDIT/074/074140.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "castle:dir-JMH-174076-0055": {
     "area": "石川県",
@@ -52,20 +73,27 @@
   },
   "castle:dir-JMH-232114-0187": {
     "area": "愛知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-232114-0187",
-    "lastChecked": "2026-12-09T14:39:48+00:00",
+    "lastChecked": "2026-12-09T14:56:06+00:00",
     "name": "武節城址",
-    "nextCheck": "2026-12-11T14:39:48+00:00",
+    "nextCheck": "2026-12-13T14:56:06+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%AD%A6%E7%AF%80%E5%9F%8E%E5%9D%80%22+%E6%84%9B%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1005361.html",
+        "status": "directory_only",
+        "url": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1005361.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-254258-0005": {
     "area": "滋賀県",

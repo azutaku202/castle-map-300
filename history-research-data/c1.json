@@ -34,20 +34,29 @@
   },
   "castle:dir-JMH-102024-0091": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-102024-0091",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:55:49+00:00",
     "name": "多胡館跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:55:49+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%9A%E8%83%A1%E9%A4%A8%E8%B7%A1%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.takasaki.gunma.jp/site/cultural-assets/5002.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html",
+        "status": "directory_only",
+        "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-152161-0030": {
     "area": "新潟県",
@@ -67,20 +76,27 @@
   },
   "castle:dir-JMH-162043-0008": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-162043-0008",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:39+00:00",
     "name": "坪野城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-09T15:56:39+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%9D%AA%E9%87%8E%E5%9F%8E%E8%B7%A1%22+%E5%AF%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 406: Not Acceptable",
+        "requestedUrl": "https://www.city.uozu.toyama.jp/attach/EDIT/074/074140.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.uozu.toyama.jp/attach/EDIT/074/074140.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "castle:dir-JMH-212148-0040": {
     "area": "岐阜県",
@@ -117,20 +133,27 @@
   },
   "castle:dir-JMH-384844-0007": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-384844-0007",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:55:51+00:00",
     "name": "大森城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-09T15:55:51+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%A7%E6%A3%AE%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "castle:dir-municipal-JMH-112038-0054": {
     "area": "埼玉県",
@@ -158,6 +181,46 @@
     "nextCheck": "2026-12-11T14:42:22+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:bunka-102-00004206": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004206",
+    "lastChecked": "2026-12-09T14:54:55+00:00",
+    "name": "旧鍋島家住宅 土蔵",
+    "nextCheck": "2026-12-11T14:54:55+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "6ae6fd38ed97ba36e61f7783674d3cfc82e15ad46535dfe5c02fa35f44473576",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧鍋島家住宅は,神代城趾東側の旧武家地神代小路の北西端にある,もと神代鍋島家の住宅建築である。",
+          "主屋は,中庭を囲んで建つ玄関部,客間部,居間部,家政部で構成され,昭和5年に建てられた。",
+          "また,雲仙島原地方における代表的な近代和風住宅建築であるとともに,重要伝統的建造物群保存地区に選定された神代小路の特色である武家屋敷の構えを残し,保存地区の中核施設として,高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は,中庭を囲んで建つ玄関部,客間部,居間部,家政部で構成され,昭和5年に建てられた。",
+          "各建物は,和室を基本とし,要所に座敷飾りを備え,天井や板欄間など,各部の造作も丁寧なつくりとしている。"
+        ],
+        "officialFields": {
+          "building": "土蔵",
+          "date": "明治後期",
+          "era": "明治",
+          "structure": "土蔵造、建築面積40.00平方メートル、二階建、桟瓦葺、東面渡廊下附属",
+          "year": "1868-1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004206",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004206"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-236-6254": {
     "area": "ギリシャ",
@@ -188,6 +251,37 @@
     "nextCheck": "2026-12-11T14:44:57+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:m45": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:m45",
+    "lastChecked": "2026-12-09T14:55:29+00:00",
+    "name": "松前城資料館",
+    "nextCheck": "2026-12-09T15:55:29+00:00",
+    "observations": [
+      {
+        "digest": "73be88a21c32e5abe146af27db059a88723ab8b17fe8c44df83f7bf0cb767172",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.matsumae.hokkaido.jp/bunkazai/detail/00001504.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "料金・営業時間｜まつまえの文化財",
+        "url": "https://www.town.matsumae.hokkaido.jp/bunkazai/detail/00001504.html"
+      },
+      {
+        "digest": "5f52eeeb0729d944b7e497d9a38993ace610799d21a55039b6b6d5276f9dbcf8",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.matsumae.hokkaido.jp/bunkazai/detail/00001505.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "アクセス｜まつまえの文化財",
+        "url": "https://www.town.matsumae.hokkaido.jp/bunkazai/detail/00001505.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:m84-yashimaji": {
     "area": "香川県",

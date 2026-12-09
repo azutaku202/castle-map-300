@@ -1,20 +1,30 @@
 {
   "castle:116": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:116",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:33+00:00",
     "name": "沼田城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:33+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B2%BC%E7%94%B0%E5%9F%8E%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "741a92235a9b060d6450382cee1ea5bda4f540ebf1f18297b87d03762a641d4d",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.numata.gunma.jp/kanko/1004186/1004286/1004287/1004307.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "沼田城跡｜沼田市公式ホームページ",
+        "url": "https://www.city.numata.gunma.jp/kanko/1004186/1004286/1004287/1004307.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:193": {
     "area": "大分県",
@@ -124,20 +134,26 @@
   },
   "castle:dir-JMH-202011-0099": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-202011-0099",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:55:48+00:00",
     "name": "横田城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:55:48+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A8%AA%E7%94%B0%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nagano.nagano.jp/documents/842/20260301_bunnkazaiichirann.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.nagano.nagano.jp/documents/842/20260301_bunnkazaiichirann.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-221309-0300": {
     "area": "静岡県",
@@ -238,6 +254,51 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004387": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004387",
+    "lastChecked": "2026-12-09T14:56:44+00:00",
+    "name": "旧志免鉱業所竪坑櫓 旧志免鉱業所竪坑櫓",
+    "nextCheck": "2026-12-11T14:56:44+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧志免鉱業所竪坑櫓は、艦船用石炭及び海軍工廠等で使用する工場用石炭の採掘施設として、第四海軍燃料廠採鉱課の計画及び設計に基づき、昭和一六年から一八年にかけて建設された(着工及び竣工年代は、「運輸省志免鉱業所下層炭開発計画に就て」(猪俣昇 『日本鉱業会誌』 第六四巻第七二三号 昭和二三年)による。"
+        ],
+        "digest": "9df1c854e0ef6d412fa5083fc28be8131eb9afaf3c5534e70fd1e60d57f21874",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧志免鉱業所竪坑櫓 一棟 旧志免鉱業所竪坑櫓は、福岡市の東側に広がる糟屋炭田のほぼ中央に位置する。",
+          "旧志免鉱業所竪坑櫓は、艦船用石炭及び海軍工廠等で使用する工場用石炭の採掘施設として、第四海軍燃料廠採鉱課の計画及び設計に基づき、昭和一六年から一八年にかけて建設された(着工及び竣工年代は、「運輸省志免鉱業所下層炭開発計画に就て」(猪俣昇 『日本鉱業会誌』 第六四巻第七二三号 昭和二三年)による。",
+          "旧志免鉱業所竪坑櫓は、竪坑櫓の中で最も発達した形式である「塔櫓巻型」の竪坑櫓のうち、近代に建設されたわが国で唯一の現存遺構として貴重である。",
+          "また、近代の鉄筋コンクリート造構造物の中で、わが国有数の高さを誇る高層構造物であり、近代建設技術史上、価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧志免鉱業所竪坑櫓 一棟 旧志免鉱業所竪坑櫓は、福岡市の東側に広がる糟屋炭田のほぼ中央に位置する。",
+          "旧志免鉱業所竪坑櫓は、艦船用石炭及び海軍工廠等で使用する工場用石炭の採掘施設として、第四海軍燃料廠採鉱課の計画及び設計に基づき、昭和一六年から一八年にかけて建設された(着工及び竣工年代は、「運輸省志免鉱業所下層炭開発計画に就て」(猪俣昇 『日本鉱業会誌』 第六四巻第七二三号 昭和二三年)による。",
+          "竪坑櫓は、東西一五・三メートル、南北一二・三メートル、高さ四七・六メートルの鉄筋コンクリート造八階建の構造物で、南面して建つ。",
+          "竪坑のケージを昇降させる巻揚機を櫓上部に設置するいわゆる「塔櫓巻型」で、一階から五階までは吹抜けの構造とし、六階以上は機械設備等の収容のために床及び壁で囲み、東西北面に張出部をつくる。"
+        ],
+        "officialFields": {
+          "building": "旧志免鉱業所竪坑櫓",
+          "date": "昭和18",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造、建築面積二七〇・七一平方メートル、地上八階地下一階建、塔屋付",
+          "year": "1943"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004387",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004387"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:g65-03": {
     "area": "栃木県",
     "attempts": 1,
@@ -254,6 +315,24 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:guide-Q109360225-6380": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:guide-Q109360225-6380",
+    "lastChecked": "2026-12-09T14:54:52+00:00",
+    "name": "伊奈城趾公園・伊奈本多家写真展示",
+    "nextCheck": "2026-12-11T14:54:52+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.toyokawa.lg.jp/kanko_bunka_sports/bunka_geijutsu/8/1/11729.html",
+        "status": "access_restricted",
+        "url": "https://www.city.toyokawa.lg.jp/kanko_bunka_sports/bunka_geijutsu/8/1/11729.html"
+      }
+    ],
+    "status": "access_restricted"
   },
   "facility:m-site-takino": {
     "area": "埼玉県",

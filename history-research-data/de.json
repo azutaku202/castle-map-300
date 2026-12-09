@@ -1,20 +1,27 @@
 {
   "castle:245": {
     "area": "スペイン",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:245",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:05+00:00",
     "name": "セゴビアのアルカサル",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:05+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%BB%E3%82%B4%E3%83%93%E3%82%A2%E3%81%AE%E3%82%A2%E3%83%AB%E3%82%AB%E3%82%B5%E3%83%AB%22+%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/311",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/311"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-042161-0100": {
     "area": "宮城県",
@@ -52,11 +59,11 @@
   },
   "castle:dir-JMH-102041-0015": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-102041-0015",
-    "lastChecked": "2026-12-09T14:45:18+00:00",
+    "lastChecked": "2026-12-09T14:56:13+00:00",
     "name": "西今井中世館跡",
-    "nextCheck": "2026-12-09T15:45:18+00:00",
+    "nextCheck": "2026-12-13T14:56:13+00:00",
     "observations": [
       {
         "discovered": [
@@ -65,26 +72,40 @@
         "requestedUrl": "https://www.city.isesaki.lg.jp/soshiki/kyoikubu/hogo/bunkazaihogo/shitei/2272.html",
         "status": "directory_only",
         "url": "https://www.city.isesaki.lg.jp/soshiki/kyoikubu/hogo/bunkazaihogo/shitei/2272.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.isesaki.lg.jp/soshiki/kyoikubu/hogo/bunkazaihogo/shitei/shiseki/2539.html",
+        "status": "directory_only",
+        "url": "https://www.city.isesaki.lg.jp/soshiki/kyoikubu/hogo/bunkazaihogo/shitei/shiseki/2539.html"
       }
     ],
     "status": "source_found"
   },
   "castle:dir-JMH-152021-0001": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152021-0001",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:39+00:00",
     "name": "あら城",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:56:39+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%81%82%E3%82%89%E5%9F%8E%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.museum.city.nagaoka.niigata.jp/know_more/bunkazai_sitei/",
+        "status": "access_restricted",
+        "url": "https://www.museum.city.nagaoka.niigata.jp/know_more/bunkazai_sitei/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:dir-JMH-162043-0036": {
     "area": "富山県",
@@ -139,20 +160,27 @@
   },
   "castle:dir-JMH-442054-0024": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-442054-0024",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:55:56+00:00",
     "name": "栂牟礼城跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-09T15:55:56+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A0%82%E7%89%9F%E7%A4%BC%E5%9F%8E%E8%B7%A1%22+%E5%A4%A7%E5%88%86%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 406: Not Acceptable",
+        "requestedUrl": "https://www.city.saiki.oita.jp/kiji0033505/3_3505_52505_up_m3jbbunk.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.saiki.oita.jp/kiji0033505/3_3505_52505_up_m3jbbunk.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "facility:guide-281-6308": {
     "area": "フランス",
@@ -163,6 +191,34 @@
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:guide-Q7496432-6381": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:guide-Q7496432-6381",
+    "lastChecked": "2026-12-09T14:55:09+00:00",
+    "name": "奈良県立図書情報館",
+    "nextCheck": "2026-12-09T15:55:09+00:00",
+    "observations": [
+      {
+        "digest": "27bed6edbd756584603f5b4aef420b231537f5618f41a58baea0af282fcdb395",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.library.pref.nara.jp/guide",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "利用案内 | 奈良県立図書情報館",
+        "url": "https://www.library.pref.nara.jp/guide"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.pref.nara.lg.jp/ikasu-nara/naranoshiro/shigisanjo/index.html",
+        "status": "directory_only",
+        "url": "https://www.pref.nara.lg.jp/ikasu-nara/naranoshiro/shigisanjo/index.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:m81-manjiro-house": {
     "area": "高知県",

@@ -49,6 +49,24 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:dir-JMH-234427-0010": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:dir-JMH-234427-0010",
+    "lastChecked": "2026-12-09T14:55:10+00:00",
+    "name": "村木砦古戦場",
+    "nextCheck": "2026-12-11T14:55:10+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.aichi-higashiura.lg.jp/kanko_bunka/bunkazai/shiteibunnkazai/1474604215376.html",
+        "status": "access_restricted",
+        "url": "https://www.town.aichi-higashiura.lg.jp/kanko_bunka/bunkazai/shiteibunnkazai/1474604215376.html"
+      }
+    ],
+    "status": "access_restricted"
+  },
   "facility:g65-12": {
     "area": "京都府",
     "attempts": 1,
@@ -198,11 +216,11 @@
   },
   "facility:municipal-JMH-432067-0023": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-432067-0023",
-    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "lastChecked": "2026-12-09T14:55:56+00:00",
     "name": "大野伊勢守紀光隆の墓",
-    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "nextCheck": "2026-12-13T14:55:56+00:00",
     "observations": [
       {
         "discovered": [
@@ -211,6 +229,16 @@
         "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/564/22145.html",
         "status": "directory_only",
         "url": "https://www.city.tamana.lg.jp/q/aview/564/22145.html"
+      },
+      {
+        "digest": "3bcda2bad6d9eb77a7e719d8d3bbf3477370e7584549f882668dc33a3d08db26",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/341/18484.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "大野伊勢守紀光隆の墓｜玉名市",
+        "url": "https://www.city.tamana.lg.jp/q/aview/341/18484.html"
       }
     ],
     "status": "source_found"

@@ -74,37 +74,57 @@
   },
   "castle:dir-JMH-162108-0069": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-162108-0069",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:10+00:00",
     "name": "寺家新屋敷古館跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:56:10+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AF%BA%E5%AE%B6%E6%96%B0%E5%B1%8B%E6%95%B7%E5%8F%A4%E9%A4%A8%E8%B7%A1%22+%E5%AF%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "f9735f54f967ee8f2b6a52794a1c0c7aa9ca46f6d5fbdad6745baa23cafdbee0",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://culture-archives.city.nanto.toyama.jp/culture/bunkazai/bunkazai0174/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "南砺市文化芸術アーカイブズ",
+        "url": "https://culture-archives.city.nanto.toyama.jp/culture/bunkazai/bunkazai0174/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-192082-0048": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-192082-0048",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:16+00:00",
     "name": "加賀美遠光館跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:56:16+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%8A%A0%E8%B3%80%E7%BE%8E%E9%81%A0%E5%85%89%E9%A4%A8%E8%B7%A1%22+%E5%B1%B1%E6%A2%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "490d87b638398b7cc0718dff39f40ae4de38565d7f90b65294722367bae66283",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.minami-alps.yamanashi.jp/docs/kagamienkokanato.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "加賀美遠光館跡 -  山梨県 南アルプス市 -人がつどい 次世代につなぐ 活力あふれるまち-",
+        "url": "https://www.city.minami-alps.yamanashi.jp/docs/kagamienkokanato.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-232211-0030": {
     "area": "愛知県",
@@ -181,26 +201,33 @@
   },
   "castle:dir-nihonisan-1552": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-nihonisan-1552",
-    "lastChecked": "2026-12-09T14:35:04+00:00",
+    "lastChecked": "2026-12-09T14:56:46+00:00",
     "name": "美可崎城跡",
-    "nextCheck": "2026-12-10T14:35:04+00:00",
+    "nextCheck": "2026-12-13T14:56:46+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2527/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2527/"
-      },
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%BE%8E%E5%8F%AF%E5%B4%8E%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2527/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2527/"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/58347.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/58347.pdf"
       }
     ],
-    "status": "retry"
+    "status": "access_restricted"
   },
   "castle:site-matsuoka": {
     "area": "長野県",
@@ -249,6 +276,44 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004279": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004279",
+    "lastChecked": "2026-12-09T14:55:33+00:00",
+    "name": "舞鶴旧鎮守府倉庫施設 舞鶴海軍兵器廠雑器庫並預兵器庫",
+    "nextCheck": "2026-12-11T14:55:33+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "舞鶴鎮守府は明治34年に開庁され、魚形水雷庫、予備艦兵器庫、弾丸庫並小銃庫、雑器庫並預兵器庫の4棟は、舞鶴海軍兵器廠の武器倉庫として、需品庫3棟は、舞鶴海軍需品庫の需品倉庫として、開庁後明治36年までに建設された。"
+        ],
+        "digest": "b01f46385d2a221aef175a023860785794604060a69f04fac3208752d81ee624",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "舞鶴鎮守府は明治34年に開庁され、魚形水雷庫、予備艦兵器庫、弾丸庫並小銃庫、雑器庫並預兵器庫の4棟は、舞鶴海軍兵器廠の武器倉庫として、需品庫3棟は、舞鶴海軍需品庫の需品倉庫として、開庁後明治36年までに建設された。",
+          "また舞鶴海軍兵器廠魚形水雷庫は、現存最古級の鉄骨造建築であり、建築技術史上の高い価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "舞鶴海軍兵器廠雑器庫並預兵器庫",
+          "date": "明治35",
+          "era": "明治",
+          "structure": "煉瓦造、建築面積七五六・○五平方メートル、二階建、スレート葺",
+          "year": "1902"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004279",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004279"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-268-6290": {
     "area": "ノルウェー",
     "attempts": 1,
@@ -268,6 +333,26 @@
     "nextCheck": "2026-12-11T14:45:14+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:municipal-JMH-113018-0004": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:municipal-JMH-113018-0004",
+    "lastChecked": "2026-12-09T14:54:47+00:00",
+    "name": "春日家の墓",
+    "nextCheck": "2026-12-09T15:54:47+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.town.saitama-ina.lg.jp/0000003743.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.saitama-ina.lg.jp/0000003730.html",
+        "status": "directory_only",
+        "url": "https://www.town.saitama-ina.lg.jp/0000003730.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:municipal-JMH-202088-0028": {
     "area": "長野県",

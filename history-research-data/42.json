@@ -46,6 +46,24 @@
     ],
     "status": "licensed_candidate"
   },
+  "castle:Q11559695": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "castle:Q11559695",
+    "lastChecked": "2026-12-09T14:55:46+00:00",
+    "name": "淀城",
+    "nextCheck": "2026-12-11T14:55:46+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www2.city.kyoto.lg.jp/html/somu/rekishi/fm/nenpyou/toshi_nenpyo.html",
+        "status": "directory_only",
+        "url": "https://www2.city.kyoto.lg.jp/html/somu/rekishi/fm/nenpyou/toshi_nenpyo.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-112020-0151": {
     "area": "埼玉県",
     "attempts": 1,
@@ -148,6 +166,46 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004303": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004303",
+    "lastChecked": "2026-12-09T14:55:56+00:00",
+    "name": "石岡第一発電所施設 第一号水路橋",
+    "nextCheck": "2026-12-11T14:55:56+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。"
+        ],
+        "digest": "5d2e8fa172a66a013727f56a5d9588e672dff193414bdc20b675c55390cc3e4e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。",
+          "とりわけ本館は、わが国に現存する最古級の鉄筋コンクリート造建築物として貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。"
+        ],
+        "officialFields": {
+          "building": "第一号水路橋",
+          "date": "明治44",
+          "era": "明治",
+          "structure": "鉄筋コンクリート造単アーチ橋、橋長12.2m",
+          "year": "1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004303",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004303"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-Q2970698-6376": {
     "area": "東京都",
     "attempts": 1,
@@ -174,6 +232,31 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:hk-directory-20261209-045": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-045",
+    "lastChecked": "2026-12-09T14:55:21+00:00",
+    "name": "森町遺跡発掘調査事務所",
+    "nextCheck": "2026-12-11T14:55:21+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.hokkaido-mori.lg.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.hokkaido-mori.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:m-hist-yubikan": {
     "area": "宮城県",
@@ -203,11 +286,11 @@
   },
   "facility:m84-koga": {
     "area": "茨城県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m84-koga",
-    "lastChecked": "2026-12-09T14:48:34+00:00",
+    "lastChecked": "2026-12-09T14:55:51+00:00",
     "name": "古河歴史博物館",
-    "nextCheck": "2026-12-09T15:48:34+00:00",
+    "nextCheck": "2026-12-13T14:55:51+00:00",
     "observations": [
       {
         "digest": "4f5d2165230c94b5958674516b4f4a4a822e144e195a46505af58fab57af2820",
@@ -223,6 +306,16 @@
         "requestedUrl": "https://museum.bunka.go.jp/guide/",
         "status": "directory_only",
         "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "digest": "9c4fc2df632f7873cb252c5813aaed83e54b731579ec1f2e21fc826e517261b0",
+        "extractVersion": 2,
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E6%B2%B3%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "古河歴史博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E6%B2%B3%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
       }
     ],
     "status": "source_found"

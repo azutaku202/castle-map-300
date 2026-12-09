@@ -50,22 +50,49 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-172014-0164": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-172014-0164",
+    "lastChecked": "2026-12-09T14:55:47+00:00",
+    "name": "堅田城跡",
+    "nextCheck": "2026-12-09T15:55:47+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/bunkazaihogoka/gyomuannai/3/1/1/siteibunkazai/5/5818.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/bunkazaihogoka/gyomuannai/3/1/1/4285.html",
+        "status": "directory_only",
+        "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/bunkazaihogoka/gyomuannai/3/1/1/4285.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-JMH-202207-0052": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-202207-0052",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:55:59+00:00",
     "name": "小岩嶽城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:55:59+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B0%8F%E5%B2%A9%E5%B6%BD%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.azumino.nagano.jp/site/kyoiku/10156.html",
+        "status": "directory_only",
+        "url": "https://www.city.azumino.nagano.jp/site/kyoiku/10156.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-282090-0091": {
     "area": "兵庫県",

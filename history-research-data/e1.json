@@ -35,20 +35,26 @@
   },
   "castle:dir-JMH-052159-0052": {
     "area": "秋田県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-052159-0052",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:56:59+00:00",
     "name": "安倍館跡",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-13T14:56:59+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AE%89%E5%80%8D%E9%A4%A8%E8%B7%A1%22+%E7%A7%8B%E7%94%B0%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nikaho.akita.jp/material/files/group/40/052141_cultural_property.xlsx",
+        "status": "non_html_manual",
+        "url": "https://www.city.nikaho.akita.jp/material/files/group/40/052141_cultural_property.xlsx"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-184420-0003": {
     "area": "福井県",
@@ -85,20 +91,27 @@
   },
   "castle:dir-JMH-232114-0029": {
     "area": "愛知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-232114-0029",
-    "lastChecked": "2026-12-09T14:39:48+00:00",
+    "lastChecked": "2026-12-09T14:55:52+00:00",
     "name": "飯盛城址",
-    "nextCheck": "2026-12-11T14:39:48+00:00",
+    "nextCheck": "2026-12-13T14:55:52+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%A3%AF%E7%9B%9B%E5%9F%8E%E5%9D%80%22+%E6%84%9B%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1005361.html",
+        "status": "directory_only",
+        "url": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1005361.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-232211-0143": {
     "area": "愛知県",
@@ -241,11 +254,11 @@
   },
   "facility:municipal-JMH-432067-0040": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-432067-0040",
-    "lastChecked": "2026-12-09T14:45:49+00:00",
+    "lastChecked": "2026-12-09T14:56:38+00:00",
     "name": "明人林均吾墓",
-    "nextCheck": "2026-12-09T15:45:49+00:00",
+    "nextCheck": "2026-12-13T14:56:38+00:00",
     "observations": [
       {
         "discovered": [
@@ -254,6 +267,16 @@
         "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/564/22145.html",
         "status": "directory_only",
         "url": "https://www.city.tamana.lg.jp/q/aview/564/22145.html"
+      },
+      {
+        "digest": "a3e7969d4aef43e23cabd7a003a91479e55c372e28d29dad78cbe5ffcef1cc84",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/344/31156.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "明人林均吾墓｜玉名市",
+        "url": "https://www.city.tamana.lg.jp/q/aview/344/31156.html"
       }
     ],
     "status": "source_found"

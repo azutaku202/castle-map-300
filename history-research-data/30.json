@@ -88,11 +88,11 @@
   },
   "castle:dir-bunka-401-1256": {
     "area": "岐阜県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-bunka-401-1256",
-    "lastChecked": "2026-12-09T14:33:49+00:00",
+    "lastChecked": "2026-12-09T14:56:11+00:00",
     "name": "高山陣屋跡",
-    "nextCheck": "2026-12-10T14:33:49+00:00",
+    "nextCheck": "2026-12-13T14:56:11+00:00",
     "observations": [
       {
         "credit": "文化庁 国指定文化財等データベース（原文から抽出・未編集）",
@@ -126,10 +126,18 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1256"
       },
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2060/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2060/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B",
+        "status": "directory_only",
+        "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B"
       }
     ],
     "status": "licensed_candidate"
@@ -149,6 +157,46 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004304": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004304",
+    "lastChecked": "2026-12-09T14:55:57+00:00",
+    "name": "石岡第一発電所施設 第二号水路橋",
+    "nextCheck": "2026-12-11T14:55:57+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。"
+        ],
+        "digest": "48c212cc5cdef358175daab071d0202c82cbda1dde2e4f36ac5759e7782b4e32",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。",
+          "とりわけ本館は、わが国に現存する最古級の鉄筋コンクリート造建築物として貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。"
+        ],
+        "officialFields": {
+          "building": "第二号水路橋",
+          "date": "明治44",
+          "era": "明治",
+          "structure": "鉄筋コンクリート造単アーチ橋、橋長20.0m",
+          "year": "1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004304",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004304"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:m81-sasayama": {
     "area": "兵庫県",

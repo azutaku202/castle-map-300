@@ -148,11 +148,11 @@
   },
   "castle:dir-JMH-152251-0028": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152251-0028",
-    "lastChecked": "2026-12-09T14:45:11+00:00",
+    "lastChecked": "2026-12-09T14:56:06+00:00",
     "name": "小平尾城跡",
-    "nextCheck": "2026-12-09T15:45:11+00:00",
+    "nextCheck": "2026-12-13T14:56:06+00:00",
     "observations": [
       {
         "discovered": [
@@ -161,6 +161,16 @@
         "requestedUrl": "https://www.city.uonuma.lg.jp/site/bunkazai/2579.html",
         "status": "directory_only",
         "url": "https://www.city.uonuma.lg.jp/site/bunkazai/2579.html"
+      },
+      {
+        "digest": "d7f8a76804d46f1b1d07433e3d8219307e0c8c628448175a360268e6cb90842a",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.uonuma.lg.jp/site/bunkazai/1037829.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "小平尾城跡（おびろうじょうせき） - 魚沼市の文化財 - 魚沼市ホームページ（生涯学習課）",
+        "url": "https://www.city.uonuma.lg.jp/site/bunkazai/1037829.html"
       }
     ],
     "status": "source_found"
@@ -203,20 +213,50 @@
   },
   "castle:dir-JMH-202029-0023": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-202029-0023",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:31+00:00",
     "name": "伊深城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-09T15:56:31+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BC%8A%E6%B7%B1%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.matsumoto.nagano.jp/soshiki/134/4009.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.matsumoto.nagano.jp/soshiki/134/51911.html",
+        "status": "directory_only",
+        "url": "https://www.city.matsumoto.nagano.jp/soshiki/134/51911.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
+  },
+  "castle:dir-JMH-214043-0005": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-214043-0005",
+    "lastChecked": "2026-12-09T14:55:18+00:00",
+    "name": "本郷城跡",
+    "nextCheck": "2026-12-11T14:55:18+00:00",
+    "observations": [
+      {
+        "digest": "3bea439919d88270c695b9a6951f0cb3fc576177803f7f20912a6528503e7776",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.gifu-ikeda.lg.jp/kankou/0000000525.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "本郷城跡　池田町史跡 | 岐阜県揖斐郡池田町",
+        "url": "https://www.town.gifu-ikeda.lg.jp/kankou/0000000525.html"
+      }
+    ],
+    "status": "source_found"
   },
   "castle:dir-JMH-232211-0146": {
     "area": "愛知県",
@@ -268,6 +308,37 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "castle:dir-tourist-178": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "castle:dir-tourist-178",
+    "lastChecked": "2026-12-09T14:55:23+00:00",
+    "name": "道の駅かもがわ円城",
+    "nextCheck": "2026-12-11T14:55:23+00:00",
+    "observations": [
+      {
+        "digest": "e9d69a76eaef0844d29292156c97c148c08f6c87b285d8dd4ede521670222532",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.kibichuo.lg.jp/site/kanko/47.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "道の駅「かもがわ円城」 - 吉備中央町ホームページ",
+        "url": "https://www.town.kibichuo.lg.jp/site/kanko/47.html"
+      },
+      {
+        "digest": "e4ff085426d374848fe45e3147c48c0a639d2915297f8bb53da24b534ddc0d26",
+        "extractVersion": 2,
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E3%81%8B%E3%82%82%E3%81%8C%E3%82%8F%E5%86%86%E5%9F%8E",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "道の駅かもがわ円城 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E3%81%8B%E3%82%82%E3%81%8C%E3%82%8F%E5%86%86%E5%9F%8E"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:bunka-102-00004003": {
     "area": "栃木県",

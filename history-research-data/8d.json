@@ -34,20 +34,46 @@
   },
   "castle:dir-JMH-132055-0003": {
     "area": "東京都",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-132055-0003",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:56:36+00:00",
     "name": "今井城跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:56:36+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BB%8A%E4%BA%95%E5%9F%8E%E8%B7%A1%22+%E6%9D%B1%E4%BA%AC%E9%83%BD&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.ome.tokyo.jp/site/provincial-history-museum/2825.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ome.tokyo.jp/site/provincial-history-museum/3143.html",
+        "status": "directory_only",
+        "url": "https://www.city.ome.tokyo.jp/site/provincial-history-museum/3143.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
+  },
+  "castle:dir-JMH-173614-0031": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-173614-0031",
+    "lastChecked": "2026-12-09T14:55:41+00:00",
+    "name": "龍ヶ峰城跡",
+    "nextCheck": "2026-12-11T14:55:41+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.tsubata.lg.jp/uploaded/attachment/4858.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/4858.pdf"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-204510-0017": {
     "area": "長野県",
@@ -85,20 +111,26 @@
   },
   "castle:dir-JMH-382060-0005": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382060-0005",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:55:54+00:00",
     "name": "高尾城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:55:54+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%AB%98%E5%B0%BE%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.saijo.ehime.jp/uploaded/attachment/62415.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/62415.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-464520-0016": {
     "area": "鹿児島県",
@@ -168,6 +200,47 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004344": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004344",
+    "lastChecked": "2026-12-09T14:56:18+00:00",
+    "name": "旧魚梁瀬森林鉄道施設 明神口橋",
+    "nextCheck": "2026-12-11T14:56:18+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。"
+        ],
+        "digest": "e47cbcd021679f0b1a852fdf86e0b4c779daaaa783aa5b6dd839b8ec239d581a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。",
+          "わが国最初期の森林鉄道施設の一つであり,通常の鉄道構造物とは異なる構法や規模で建設された橋梁や隧道が,旧態を良好に保持しながらまとまって残り,林業技術史上,貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。",
+          "わが国最初期の森林鉄道施設の一つであり,通常の鉄道構造物とは異なる構法や規模で建設された橋梁や隧道が,旧態を良好に保持しながらまとまって残り,林業技術史上,貴重である。",
+          "また,二股橋と堀ヶ生橋はそれぞれ無筋コンクリート造及び充腹式鉄筋コンクリート造橋梁として,近代における最大級の径間を実現した構造物であり,コンクリート技術史上,高い価値がある。"
+        ],
+        "officialFields": {
+          "building": "明神口橋",
+          "date": "昭和4",
+          "era": "昭和",
+          "year": "1929"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004344",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004344"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:g65-11": {
     "area": "岐阜県",

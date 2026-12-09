@@ -1,37 +1,68 @@
 {
   "castle:255": {
     "area": "デンマーク",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:255",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:13+00:00",
     "name": "クロンボー城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:13+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%AF%E3%83%AD%E3%83%B3%E3%83%9C%E3%83%BC%E5%9F%8E%22+%E3%83%87%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%AF&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/696/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/696/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-033812-0015": {
     "area": "岩手県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-033812-0015",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:56:43+00:00",
     "name": "丸子館跡",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-09T15:56:43+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%B8%E5%AD%90%E9%A4%A8%E8%B7%A1%22+%E5%B2%A9%E6%89%8B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/036/100/05.pdf",
+        "status": "unavailable",
+        "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/036/100/05.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
+  },
+  "castle:dir-JMH-074470-0099": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-074470-0099",
+    "lastChecked": "2026-12-09T14:55:26+00:00",
+    "name": "駒寄城跡",
+    "nextCheck": "2026-12-11T14:55:26+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.minamiaizu.lg.jp/material/files/group/15/bunnkazaijyouhou.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.town.minamiaizu.lg.jp/material/files/group/15/bunnkazaijyouhou.pdf"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-092029-0293": {
     "area": "栃木県",
@@ -69,20 +100,29 @@
   },
   "castle:dir-JMH-342041-0117": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-342041-0117",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:56:31+00:00",
     "name": "椋梨城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-09T15:56:31+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A4%8B%E6%A2%A8%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.mihara.hiroshima.jp/uploaded/attachment/3462.pdf"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.mihara.hiroshima.jp/site/kyouiku/si-sitei.html",
+        "status": "directory_only",
+        "url": "https://www.city.mihara.hiroshima.jp/site/kyouiku/si-sitei.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-362026-0018": {
     "area": "徳島県",
@@ -100,6 +140,31 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:guide-Q11646283-6384": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:guide-Q11646283-6384",
+    "lastChecked": "2026-12-09T14:54:50+00:00",
+    "name": "敦賀市立博物館",
+    "nextCheck": "2026-12-11T14:54:50+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.tsuruga.lg.jp/page/4002.html",
+        "status": "directory_only",
+        "url": "https://www.city.tsuruga.lg.jp/page/4002.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.tsuruga.lg.jp/page/4440.html",
+        "status": "directory_only",
+        "url": "https://www.city.tsuruga.lg.jp/page/4440.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-Q2970671-6347": {
     "area": "千葉県",
@@ -127,6 +192,52 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:hk-directory-20261209-085": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-085",
+    "lastChecked": "2026-12-09T14:55:25+00:00",
+    "name": "小清水町郷土資料館",
+    "nextCheck": "2026-12-11T14:55:25+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.koshimizu.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.koshimizu.hokkaido.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:m-site-oyama-totomi": {
+    "area": "静岡県",
+    "attempts": 1,
+    "id": "facility:m-site-oyama-totomi",
+    "lastChecked": "2026-12-09T14:55:47+00:00",
+    "name": "展望台小山城",
+    "nextCheck": "2026-12-11T14:55:47+00:00",
+    "observations": [
+      {
+        "digest": "8e230d5240dc23d0ef5ca5cb8e3a0f2ad25934da1752318bb17ab76fc1ed72ab",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.yoshida.shizuoka.jp/2350.htm",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "展望台小山城/ようこそ吉田町へ",
+        "url": "https://www.town.yoshida.shizuoka.jp/2350.htm"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:m81-dazaifu": {
     "area": "福岡県",
@@ -167,11 +278,11 @@
   },
   "facility:municipal-JMH-112011-0012": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-112011-0012",
-    "lastChecked": "2026-12-09T14:44:40+00:00",
+    "lastChecked": "2026-12-09T14:56:13+00:00",
     "name": "市指定史跡 愛宕神社古墳",
-    "nextCheck": "2026-12-09T15:44:40+00:00",
+    "nextCheck": "2026-12-13T14:56:13+00:00",
     "observations": [
       {
         "discovered": [
@@ -180,6 +291,16 @@
         "requestedUrl": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html",
         "status": "directory_only",
         "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html"
+      },
+      {
+        "digest": "0981ce3d03ab2cd8bcecca7a383cddecbb5e1136662a88e9e7b157750d90f7a5",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1003884/1003885/1003902.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "市指定史跡　愛宕神社古墳｜川越市",
+        "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1003884/1003885/1003902.html"
       }
     ],
     "status": "source_found"

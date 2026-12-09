@@ -34,20 +34,27 @@
   },
   "castle:236": {
     "area": "ギリシャ",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:236",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:00+00:00",
     "name": "聖ヨハネ城郭修道院",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:00+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%81%96%E3%83%A8%E3%83%8F%E3%83%8D%E5%9F%8E%E9%83%AD%E4%BF%AE%E9%81%93%E9%99%A2%22+%E3%82%AE%E3%83%AA%E3%82%B7%E3%83%A3&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/942/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/942/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-192104-0017": {
     "area": "山梨県",
@@ -131,6 +138,91 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004198": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004198",
+    "lastChecked": "2026-12-09T14:54:47+00:00",
+    "name": "旧美歎水源地水道施設 三号濾過池",
+    "nextCheck": "2026-12-11T14:54:47+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧美歎水源地水道施設は,鳥取市民の飲料水の確保と公衆衛生の向上を主な目的として,鳥取市技師長三田善太郎の計画及び設計に基づき,建設され,大正4年9月より給水を開始した上水道施設である。"
+        ],
+        "digest": "95e5bd9a63c5053fa46e95d4855df79ff1431871ddd10be83ae859b3e894821a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧美歎水源地水道施設は,鳥取市民の飲料水の確保と公衆衛生の向上を主な目的として,鳥取市技師長三田善太郎の計画及び設計に基づき,建設され,大正4年9月より給水を開始した上水道施設である。",
+          "旧美歎水源地水道施設は,山陰地方で最初に建設された近代水道施設の代表的遺構であり,貯水池のみならず,量水施設や濾過施設なども良好な状態で保存されていることから,近代水道施設の構成を知る上で,高い歴史的価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧美歎水源地水道施設は,山陰地方で最初に建設された近代水道施設の代表的遺構であり,貯水池のみならず,量水施設や濾過施設なども良好な状態で保存されていることから,近代水道施設の構成を知る上で,高い歴史的価値が認められる。"
+        ],
+        "officialFields": {
+          "building": "三号濾過池",
+          "date": "大正4",
+          "era": "大正",
+          "structure": "煉瓦造及びコンクリート造、面積663.45平方メートル、制水井附属",
+          "year": "1915"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004198",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004198"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004220": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004220",
+    "lastChecked": "2026-12-09T14:54:57+00:00",
+    "name": "早稲田大学大隈記念講堂",
+    "nextCheck": "2026-12-11T14:54:57+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "早稲田大学創立者である大隈重信に対する記念事業の中核として計画され、大正一五年二月に起工、昭和二年一○月一五日に竣工し、創立四五周年にあたる同月二○日に開館した。",
+          "佐藤功一(一八七八~一九四一)は、明治三六年東京帝国大学工科大学建築学科を卒業し、三重県技師、宮内省内匠寮御用掛を経て、同四三年に早稲田大学理工科講師を嘱託され、同四四年に教授となる。",
+          "昭和一六年の死去まで早稲田大学建築学科の教授を務め、村野藤吾、今井兼次ら多くの建築家を育てたことで知られる。"
+        ],
+        "digest": "35b6efb9d937b2308dbec6e3234a34bb1df0394fe407f72ebef8ab8f62609888",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "早稲田大学大隈記念講堂 一棟 早稲田大学大隈記念講堂は、早稲田大学本部が所在する西早稲田キャンパスの正門の向かいに位置する大隈庭園の南端に西面して建つ。",
+          "早稲田大学創立者である大隈重信に対する記念事業の中核として計画され、大正一五年二月に起工、昭和二年一○月一五日に竣工し、創立四五周年にあたる同月二○日に開館した。",
+          "設計主任は早稲田大学建築学科教授の佐藤功一で、同助教授の佐藤武夫が実施設計を、同教授の内藤多仲が構造を担当した。",
+          "佐藤功一(一八七八~一九四一)は、明治三六年東京帝国大学工科大学建築学科を卒業し、三重県技師、宮内省内匠寮御用掛を経て、同四三年に早稲田大学理工科講師を嘱託され、同四四年に教授となる。",
+          "昭和一六年の死去まで早稲田大学建築学科の教授を務め、村野藤吾、今井兼次ら多くの建築家を育てたことで知られる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "早稲田大学大隈記念講堂 一棟 早稲田大学大隈記念講堂は、早稲田大学本部が所在する西早稲田キャンパスの正門の向かいに位置する大隈庭園の南端に西面して建つ。",
+          "外廊は、大隈庭園側に下細りの円柱を並べた半円アーチのアーケードとし、床は鉄平石の乱敷き、天井はリブ付きの四分ヴォールト状とし、大講堂側の壁面はスクラッチタイル張りに尖頭三葉形アーチの窓を開ける。"
+        ],
+        "officialFields": {
+          "date": "昭和2",
+          "era": "昭和",
+          "structure": "鉄骨鉄筋コンクリート造、建築面積1,225.95平方メートル、三階建、地下一階、鉄筋コンクリート造時計塔付 附・棟札 1枚 昭和2年4月16日",
+          "year": "1927"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004220",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004220"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-188-6211": {
     "area": "長崎県",

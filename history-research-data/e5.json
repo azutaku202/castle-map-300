@@ -1,20 +1,27 @@
 {
   "castle:269": {
     "area": "ハンガリー",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:269",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:18+00:00",
     "name": "ブダ城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:18+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%96%E3%83%80%E5%9F%8E%22+%E3%83%8F%E3%83%B3%E3%82%AC%E3%83%AA%E3%83%BC&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/400/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/400/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:271": {
     "area": "フランス",
@@ -51,37 +58,52 @@
   },
   "castle:dir-JMH-102024-0199": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-102024-0199",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:56:06+00:00",
     "name": "長根城跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:56:06+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%95%B7%E6%A0%B9%E5%9F%8E%E8%B7%A1%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.takasaki.gunma.jp/site/cultural-assets/5504.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html",
+        "status": "directory_only",
+        "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-104558-0002": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-104558-0002",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:56:43+00:00",
     "name": "小川城址",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-13T14:56:43+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B0%8F%E5%B7%9D%E5%9F%8E%E5%9D%80%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.minakami.gunma.jp/life/10bunka_sports/bunkazai/files/r080401_shiteibunnkazaiichiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.town.minakami.gunma.jp/life/10bunka_sports/bunkazai/files/r080401_shiteibunnkazaiichiran.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-152021-0059": {
     "area": "新潟県",
@@ -174,20 +196,27 @@
   },
   "castle:dir-JMH-453838-0003": {
     "area": "宮崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-453838-0003",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:56:40+00:00",
     "name": "内屋敷城跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T14:56:40+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%86%85%E5%B1%8B%E6%95%B7%E5%9F%8E%E8%B7%A1%22+%E5%AE%AE%E5%B4%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.aya.miyazaki.jp/site/tour-guide/9382.html",
+        "status": "directory_only",
+        "url": "https://www.town.aya.miyazaki.jp/site/tour-guide/9382.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "facility:bunka-102-00003901": {
     "area": "宮崎県",
@@ -278,6 +307,24 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:guide-Q11563138-6389": {
+    "area": "秋田県",
+    "attempts": 1,
+    "id": "facility:guide-Q11563138-6389",
+    "lastChecked": "2026-12-09T14:54:47+00:00",
+    "name": "秋田市土崎みなと歴史伝承館",
+    "nextCheck": "2026-12-09T15:54:47+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 503: Service Unavailable",
+        "requestedUrl": "https://common3.pref.akita.lg.jp/heritage-map/ruins/detail.html?ruins_id=2340",
+        "status": "unavailable",
+        "url": "https://common3.pref.akita.lg.jp/heritage-map/ruins/detail.html?ruins_id=2340"
+      }
+    ],
+    "status": "retry"
   },
   "facility:m37": {
     "area": "岡山県",

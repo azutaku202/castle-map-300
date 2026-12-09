@@ -1,20 +1,27 @@
 {
   "castle:209": {
     "area": "イギリス",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:209",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:55:45+00:00",
     "name": "ハーレック城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:55:45+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%8F%E3%83%BC%E3%83%AC%E3%83%83%E3%82%AF%E5%9F%8E%22+%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/374/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/374/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:78": {
     "area": "香川県",
@@ -117,6 +124,91 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004345": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004345",
+    "lastChecked": "2026-12-09T14:56:19+00:00",
+    "name": "旧魚梁瀬森林鉄道施設 釜ヶ谷桟道",
+    "nextCheck": "2026-12-11T14:56:19+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。"
+        ],
+        "digest": "37db089fa4e2be10bd5c838933b08e1d69e173ff484a713720cad375097e69e7",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。",
+          "わが国最初期の森林鉄道施設の一つであり,通常の鉄道構造物とは異なる構法や規模で建設された橋梁や隧道が,旧態を良好に保持しながらまとまって残り,林業技術史上,貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。",
+          "わが国最初期の森林鉄道施設の一つであり,通常の鉄道構造物とは異なる構法や規模で建設された橋梁や隧道が,旧態を良好に保持しながらまとまって残り,林業技術史上,貴重である。",
+          "また,二股橋と堀ヶ生橋はそれぞれ無筋コンクリート造及び充腹式鉄筋コンクリート造橋梁として,近代における最大級の径間を実現した構造物であり,コンクリート技術史上,高い価値がある。"
+        ],
+        "officialFields": {
+          "building": "釜ヶ谷桟道",
+          "date": "昭和2",
+          "era": "昭和",
+          "structure": "石造単アーチ橋、橋長12.3m、親柱二基及び高欄付、南北擁壁附属",
+          "year": "1927"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004345",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004345"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004382": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004382",
+    "lastChecked": "2026-12-09T14:56:39+00:00",
+    "name": "旧西尾家住宅 離れ東棟",
+    "nextCheck": "2026-12-11T14:56:39+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "西尾家は,近世末に仙洞御料の庄屋を務めた家で,現存する住宅は,明治26年から大正年間にかけて建築された。"
+        ],
+        "digest": "e4a95293b2f5d9af3a077fadb4a05c887e949827e032ca4f3f6dcf454a809435",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "西尾家は,近世末に仙洞御料の庄屋を務めた家で,現存する住宅は,明治26年から大正年間にかけて建築された。",
+          "主屋は明治28年に上棟された大型の建物で,室内意匠の質も高い。",
+          "旧西尾家住宅は,大規模な主屋をはじめ,瀟洒な意匠になる離れや茶室などが建ち並び,関西地方における都市近郊の大型近代和風建築として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は明治28年に上棟された大型の建物で,室内意匠の質も高い。",
+          "また離れ東棟は,数寄屋風を基調に当時最新の洋風意匠を取り入れた軽快で上質な建物である。",
+          "旧西尾家住宅は,大規模な主屋をはじめ,瀟洒な意匠になる離れや茶室などが建ち並び,関西地方における都市近郊の大型近代和風建築として価値が高い。"
+        ],
+        "officialFields": {
+          "building": "離れ東棟",
+          "date": "大正15",
+          "era": "大正",
+          "structure": "木造、建築面積九二・九一平方メートル、桟瓦葺、表門・渡廊下附属",
+          "year": "1926"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004382",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004382"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:g65-02": {
     "area": "滋賀県",
     "attempts": 1,
@@ -149,13 +241,34 @@
   },
   "facility:hist-20261209-mie-harada": {
     "area": "三重県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-mie-harada",
-    "lastChecked": "2026-12-09T14:43:01+00:00",
+    "lastChecked": "2026-12-09T14:56:33+00:00",
     "name": "原田二郎旧宅",
-    "nextCheck": "2026-12-11T14:43:01+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:56:33+00:00",
+    "observations": [
+      {
+        "digest": "d00e8f60fc178273ba6d3aa9c47e3cd1422ba233747164542f4bb99ff439993b",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.matsusaka.mie.jp/site/culture-info/haradajiro-kokai.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "原田二郎旧宅　一般公開 - 文化情報 - お肉のまち 松阪市公式ホームページ",
+        "url": "https://www.city.matsusaka.mie.jp/site/culture-info/haradajiro-kokai.html"
+      },
+      {
+        "digest": "a72393fc3a27bdf73873ca0102b4126a434502123a450e0b5d349838459ebcf1",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.matsusaka.mie.jp/site/culture-info/haradajirokyutaku.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "原田二郎旧宅 - 文化情報 - お肉のまち 松阪市公式ホームページ",
+        "url": "https://www.city.matsusaka.mie.jp/site/culture-info/haradajirokyutaku.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:hk-20261209-ryoma": {
     "area": "北海道",
@@ -221,6 +334,27 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:m84-jurobe": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:m84-jurobe",
+    "lastChecked": "2026-12-09T14:55:12+00:00",
+    "name": "徳島県立阿波十郎兵衛屋敷",
+    "nextCheck": "2026-12-11T14:55:12+00:00",
+    "observations": [
+      {
+        "digest": "ac47231b78dbcb3d0f8a7a9e3b2726e84e61353f4079b154f6b3251c28254235",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.pref.tokushima.lg.jp/FAQ/docs/00026826",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "徳島県立阿波十郎兵衛屋敷の利用方法、利用時間及び休館日、交通手段などが知りたい。｜徳島県庁コールセンター すだちくんコール",
+        "url": "https://www.pref.tokushima.lg.jp/FAQ/docs/00026826"
+      }
+    ],
+    "status": "source_found"
+  },
   "facility:m84-kumamoto-kofun": {
     "area": "熊本県",
     "attempts": 1,
@@ -259,11 +393,11 @@
   },
   "facility:municipal-JMH-432067-0030": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-432067-0030",
-    "lastChecked": "2026-12-09T14:44:57+00:00",
+    "lastChecked": "2026-12-09T14:56:07+00:00",
     "name": "尾田貝塚",
-    "nextCheck": "2026-12-09T15:44:57+00:00",
+    "nextCheck": "2026-12-13T14:56:07+00:00",
     "observations": [
       {
         "discovered": [
@@ -272,6 +406,16 @@
         "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/564/22145.html",
         "status": "directory_only",
         "url": "https://www.city.tamana.lg.jp/q/aview/564/22145.html"
+      },
+      {
+        "digest": "549a7b8c1414d51a81921ea8fb882b6d64cdfc43b534e017ecb7bfdec3881818",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/344/16164.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "尾田貝塚｜玉名市",
+        "url": "https://www.city.tamana.lg.jp/q/aview/344/16164.html"
       }
     ],
     "status": "source_found"

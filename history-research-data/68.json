@@ -68,20 +68,29 @@
   },
   "castle:dir-JMH-102024-0175": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-102024-0175",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:55:54+00:00",
     "name": "鑰掛城跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:55:54+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%91%B0%E6%8E%9B%E5%9F%8E%E8%B7%A1%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.takasaki.gunma.jp/site/cultural-assets/6930.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html",
+        "status": "directory_only",
+        "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-122360-0014": {
     "area": "千葉県",
@@ -165,6 +174,43 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004244": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004244",
+    "lastChecked": "2026-12-09T14:55:19+00:00",
+    "name": "竹村家住宅（高知県高岡郡佐川町） 土蔵",
+    "nextCheck": "2026-12-11T14:55:19+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "7538f58bdc602ce5f937896b935f46122fa250e8bf2e049001edf5c06031665d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は、東側の店舗部と西側の座敷部からなり、店舗部は安永9年(1780)頃、座敷部は天保9年(1838)の建築とみられる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、東側の店舗部と西側の座敷部からなり、店舗部は安永9年(1780)頃、座敷部は天保9年(1838)の建築とみられる。"
+        ],
+        "officialFields": {
+          "building": "土蔵",
+          "date": "江戸末期",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行4.9m、梁間3.0m、二階建、切妻造、桟瓦葺、東面庇付",
+          "year": "1830-1867"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004244",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004244"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:hist-20261209-shoka": {
     "area": "山口県",

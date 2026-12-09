@@ -35,20 +35,29 @@
   },
   "castle:dir-JMH-202177-0028": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-202177-0028",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:37+00:00",
     "name": "前山城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-09T15:56:37+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%89%8D%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.files/c138.pdf"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.saku.nagano.jp/bunka/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.html",
+        "status": "directory_only",
+        "url": "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-202207-0139": {
     "area": "長野県",
@@ -69,20 +78,27 @@
   },
   "castle:dir-JMH-242012-0077": {
     "area": "三重県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-242012-0077",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:56:23+00:00",
     "name": "戸木城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:56:23+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%88%B8%E6%9C%A8%E5%9F%8E%E8%B7%A1%22+%E4%B8%89%E9%87%8D%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1004679/1004682.html",
+        "status": "directory_only",
+        "url": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1004679/1004682.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-432024-0079": {
     "area": "熊本県",
@@ -122,20 +138,30 @@
   },
   "castle:dir-JMH-442143-0007": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-442143-0007",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:55:58+00:00",
     "name": "富来城跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T14:55:58+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AF%8C%E6%9D%A5%E5%9F%8E%E8%B7%A1%22+%E5%A4%A7%E5%88%86%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "a20a5396c3115fb9e194a1dd36188b3efa7b5f135851e19631c0daf919750061",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kunisaki.oita.jp/soshiki/bunkazai/bunkazaitomikuura.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "富来浦地区の文化財 - 大分県国東市ホームページ｜1300年前から続く、仏の里くにさき",
+        "url": "https://www.city.kunisaki.oita.jp/soshiki/bunkazai/bunkazaitomikuura.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-462233-0029": {
     "area": "鹿児島県",
@@ -257,6 +283,53 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004368": {
+    "area": "青森県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004368",
+    "lastChecked": "2026-12-09T14:56:32+00:00",
+    "name": "旧大湊水源地水道施設 第一引入口",
+    "nextCheck": "2026-12-11T14:56:32+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "施設は、大湊水雷団の艦船補給用水の確保を主な目的として、横須賀鎮守府経理部建築科の計画及び設計に基づき建設が行われたもので、明治三五年竣工の第一引入口(竣工年は「明治三五年度工事竣工報告(海軍拡張費、建築費、水雷隊建築費)」(防衛省防衛研究所所蔵)による。",
+          ")及び四三年竣工の乙水槽(竣工年は「明治四二年度工事竣工報告(整備費、建築費、横須賀鎮守府建築費)」(防衛省防衛研究所所蔵)による。"
+        ],
+        "digest": "6f08732335c557dd1b435eae653a3104117a6a555fa5b5cef89814242a716704",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "施設は、大湊水雷団の艦船補給用水の確保を主な目的として、横須賀鎮守府経理部建築科の計画及び設計に基づき建設が行われたもので、明治三五年竣工の第一引入口(竣工年は「明治三五年度工事竣工報告(海軍拡張費、建築費、水雷隊建築費)」(防衛省防衛研究所所蔵)による。",
+          ")、拡張工事の一環として建設された同四二年竣工の沈澄池堰堤(竣工年は、堰堤背面の上部に付けられた銘板による。",
+          ")及び四三年竣工の乙水槽(竣工年は「明治四二年度工事竣工報告(整備費、建築費、横須賀鎮守府建築費)」(防衛省防衛研究所所蔵)による。",
+          "第一引入口は、宇田川の中流域に位置する一辺三・〇メートルの枡形の石造構造物で、東側に堰堤、南側に通水溜、溢水口及び余水路が連続的に築かれる。",
+          "旧大湊水源地水道施設は、東北地方で最初に建設された近代水道施設であり、近代水道史上、価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "第一引入口は、宇田川の中流域に位置する一辺三・〇メートルの枡形の石造構造物で、東側に堰堤、南側に通水溜、溢水口及び余水路が連続的に築かれる。",
+          "堰堤から取り入れた流水の上澄みを通水溜に送り、そこから貯水池等に送水する機能をもち、余水は溢水口から余水路を経由して宇田川に放流する。",
+          "沈澄池堰堤は、第一引入口の上流に位置する堤長二七・五メートル、堤高九・〇メートルの重力アーチ式石造堰堤で、上流側に石造の沈澄池及び水路、下流側に石造水路が連続的に築かれる。",
+          "第一引入口とは別系統の施設で、大近川からの導水と宇田川の流水に含まれる土砂を沈澱し、その上澄みを乙水槽に送水する機能をもち、余水は下流側の石造水路に放流する。"
+        ],
+        "officialFields": {
+          "building": "第一引入口",
+          "date": "明治35",
+          "era": "明治",
+          "structure": "石造引入口、面積九・一八平方メートル、堰堤・通水溜・溢水口及び余水路附属",
+          "year": "1902"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004368",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004368"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:dir-JMH-152081-0019": {
     "area": "新潟県",
     "attempts": 1,
@@ -305,13 +378,21 @@
   },
   "facility:hist-20261209-ak-iwahashi": {
     "area": "秋田県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-ak-iwahashi",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:56:36+00:00",
     "name": "角館 岩橋家",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:56:36+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.semboku.akita.jp/sightseeing/travel/spot/01-01bukeyashiki.html",
+        "status": "directory_only",
+        "url": "https://www.city.semboku.akita.jp/sightseeing/travel/spot/01-01bukeyashiki.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:municipal-JMH-112186-0058": {
     "area": "埼玉県",

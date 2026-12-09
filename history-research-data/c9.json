@@ -1,20 +1,27 @@
 {
   "castle:257": {
     "area": "ドイツ",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:257",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:14+00:00",
     "name": "ヴァルトブルク城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:14+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%B4%E3%82%A1%E3%83%AB%E3%83%88%E3%83%96%E3%83%AB%E3%82%AF%E5%9F%8E%22+%E3%83%89%E3%82%A4%E3%83%84&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/897",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/897"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:29": {
     "area": "長野県",
@@ -100,20 +107,27 @@
   },
   "castle:dir-JMH-332071-0027": {
     "area": "岡山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-332071-0027",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:56:11+00:00",
     "name": "小笹丸城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:56:11+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B0%8F%E7%AC%B9%E4%B8%B8%E5%9F%8E%E8%B7%A1%22+%E5%B2%A1%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://mahoroba.city.ibara.okayama.jp/result.php?taisho=bun",
+        "status": "directory_only",
+        "url": "https://mahoroba.city.ibara.okayama.jp/result.php?taisho=bun"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-345458-0035": {
     "area": "広島県",
@@ -148,6 +162,24 @@
       }
     ],
     "status": "retry"
+  },
+  "castle:dir-JMH-423831-0006": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-423831-0006",
+    "lastChecked": "2026-12-09T14:55:32+00:00",
+    "name": "本城岳山城址",
+    "nextCheck": "2026-12-11T14:55:32+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.ojika.lg.jp/soshiki/kyouikuiinkai/1/bunnkazai-rekisiminnzokusiryoukann/204.html",
+        "status": "directory_only",
+        "url": "https://www.town.ojika.lg.jp/soshiki/kyouikuiinkai/1/bunnkazai-rekisiminnzokusiryoukann/204.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "castle:dir-bunka-401-00003859": {
     "area": "岐阜県",
@@ -192,6 +224,49 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003859"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004393": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004393",
+    "lastChecked": "2026-12-09T14:56:56+00:00",
+    "name": "石谷家住宅 三号・四号蔵",
+    "nextCheck": "2026-12-11T14:56:56+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "石谷家住宅は,山林経営を主として営んでいた旧家の住宅で,大正8年から昭和4年にかけて屋敷全体の造営が行われた。"
+        ],
+        "digest": "8387df6a543df93740d1f2b46373cc0ed1e52defd51f63bd868a3f348b00a953",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "石谷家住宅は,山林経営を主として営んでいた旧家の住宅で,大正8年から昭和4年にかけて屋敷全体の造営が行われた。",
+          "広大な敷地の中央に建つ主屋は昭和3年の竣工で,敷地内には, 主屋を中心に座敷や米蔵などが並び建っている。",
+          "石谷家住宅は,優れた意匠をもつ大型の近代和風建築として重要であるとともに,質の高い土蔵などの附属屋や庭園がよく残り,豪壮な屋敷構えを伝えている点でも価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "広大な敷地の中央に建つ主屋は昭和3年の竣工で,敷地内には, 主屋を中心に座敷や米蔵などが並び建っている。",
+          "主屋は,智頭地方特産の良質な杉材などの銘木を用い,高度な架構技術により宏壮な土間空間を創る大型の建物で,座敷の細部意匠も洗練されたつくりになる。",
+          "石谷家住宅は,優れた意匠をもつ大型の近代和風建築として重要であるとともに,質の高い土蔵などの附属屋や庭園がよく残り,豪壮な屋敷構えを伝えている点でも価値が高い。"
+        ],
+        "officialFields": {
+          "building": "三号・四号蔵",
+          "date": "大正11",
+          "era": "大正",
+          "structure": "土蔵造、建築面積六二・三〇平方メートル、二階建、切妻造、東面庇付、桟瓦葺 附・棟札 一枚 大正一一年一〇月",
+          "year": "1922"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004393",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004393"
       }
     ],
     "status": "licensed_candidate"

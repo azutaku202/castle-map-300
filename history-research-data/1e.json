@@ -68,20 +68,27 @@
   },
   "castle:292": {
     "area": "リトアニア",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:292",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:56:27+00:00",
     "name": "城郭都市ヴィリニュス",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:56:27+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%9F%8E%E9%83%AD%E9%83%BD%E5%B8%82%E3%83%B4%E3%82%A3%E3%83%AA%E3%83%8B%E3%83%A5%E3%82%B9%22+%E3%83%AA%E3%83%88%E3%82%A2%E3%83%8B%E3%82%A2&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/541",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/541"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-033812-0021": {
     "area": "岩手県",
@@ -113,6 +120,24 @@
         "requestedUrl": "https://www.city.niigata.lg.jp/kanko/bunka/rekishi/bunkazai/ichiran/bunka/kinenbutsu.html",
         "status": "directory_only",
         "url": "https://www.city.niigata.lg.jp/kanko/bunka/rekishi/bunkazai/ichiran/bunka/kinenbutsu.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "castle:dir-JMH-173843-0045": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-173843-0045",
+    "lastChecked": "2026-12-09T14:55:36+00:00",
+    "name": "木尾嶽城跡",
+    "nextCheck": "2026-12-11T14:55:36+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.shika.lg.jp/page/2480.html",
+        "status": "directory_only",
+        "url": "https://www.town.shika.lg.jp/page/2480.html"
       }
     ],
     "status": "no_usable_description"
@@ -167,6 +192,23 @@
       }
     ],
     "status": "retry"
+  },
+  "castle:dir-JMH-394289-0010": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-394289-0010",
+    "lastChecked": "2026-12-09T14:55:25+00:00",
+    "name": "佐賀城址",
+    "nextCheck": "2026-12-11T14:55:25+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kuroshio.lg.jp/img/files/pv/sosiki/docs/open-date/2026/cultural_property2026.csv",
+        "status": "non_html_manual",
+        "url": "https://www.town.kuroshio.lg.jp/img/files/pv/sosiki/docs/open-date/2026/cultural_property2026.csv"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "castle:site-nabekura-tono": {
     "area": "岩手県",
@@ -226,6 +268,71 @@
         "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003949",
         "status": "identity_mismatch",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003949"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004201": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004201",
+    "lastChecked": "2026-12-09T14:54:50+00:00",
+    "name": "旧美歎水源地水道施設 接合井",
+    "nextCheck": "2026-12-11T14:54:50+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧美歎水源地水道施設は,鳥取市民の飲料水の確保と公衆衛生の向上を主な目的として,鳥取市技師長三田善太郎の計画及び設計に基づき,建設され,大正4年9月より給水を開始した上水道施設である。"
+        ],
+        "digest": "3b38a2738bd2f32c4eeb7956a76128ea784477fc32aaa9d22a47137f5c72210a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧美歎水源地水道施設は,鳥取市民の飲料水の確保と公衆衛生の向上を主な目的として,鳥取市技師長三田善太郎の計画及び設計に基づき,建設され,大正4年9月より給水を開始した上水道施設である。",
+          "旧美歎水源地水道施設は,山陰地方で最初に建設された近代水道施設の代表的遺構であり,貯水池のみならず,量水施設や濾過施設なども良好な状態で保存されていることから,近代水道施設の構成を知る上で,高い歴史的価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧美歎水源地水道施設は,山陰地方で最初に建設された近代水道施設の代表的遺構であり,貯水池のみならず,量水施設や濾過施設なども良好な状態で保存されていることから,近代水道施設の構成を知る上で,高い歴史的価値が認められる。"
+        ],
+        "officialFields": {
+          "building": "接合井",
+          "date": "大正4",
+          "era": "大正",
+          "structure": "煉瓦造及びコンクリート造、面積7.47平方メートル",
+          "year": "1915"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004201",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004201"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:hk-directory-20261209-098": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-098",
+    "lastChecked": "2026-12-09T14:55:36+00:00",
+    "name": "清水町郷土史料館",
+    "nextCheck": "2026-12-11T14:55:36+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.shimizu.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.shimizu.hokkaido.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
     "status": "no_usable_description"

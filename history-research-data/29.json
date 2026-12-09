@@ -90,37 +90,51 @@
   },
   "castle:dir-JMH-232122-0061": {
     "area": "愛知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-232122-0061",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:56:09+00:00",
     "name": "桜井城址",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:56:09+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A1%9C%E4%BA%95%E5%9F%8E%E5%9D%80%22+%E6%84%9B%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/documents/r7-siteibunkazai.pdf",
+        "status": "access_restricted",
+        "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/documents/r7-siteibunkazai.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:dir-JMH-384844-0030": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-384844-0030",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:56:09+00:00",
     "name": "森城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-09T15:56:09+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A3%AE%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "facility:bunka-102-00003931": {
     "area": "高知県",
@@ -153,6 +167,46 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004207": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004207",
+    "lastChecked": "2026-12-09T14:54:56+00:00",
+    "name": "旧鍋島家住宅 長屋門",
+    "nextCheck": "2026-12-11T14:54:56+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "d073cc66136ed1d3de732905a2f3eebb597cd7756284dfc5e265e8d2b2a6e752",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧鍋島家住宅は,神代城趾東側の旧武家地神代小路の北西端にある,もと神代鍋島家の住宅建築である。",
+          "主屋は,中庭を囲んで建つ玄関部,客間部,居間部,家政部で構成され,昭和5年に建てられた。",
+          "また,雲仙島原地方における代表的な近代和風住宅建築であるとともに,重要伝統的建造物群保存地区に選定された神代小路の特色である武家屋敷の構えを残し,保存地区の中核施設として,高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は,中庭を囲んで建つ玄関部,客間部,居間部,家政部で構成され,昭和5年に建てられた。",
+          "各建物は,和室を基本とし,要所に座敷飾りを備え,天井や板欄間など,各部の造作も丁寧なつくりとしている。"
+        ],
+        "officialFields": {
+          "building": "長屋門",
+          "date": "江戸末期",
+          "era": "江戸末期",
+          "structure": "木造、建築面積115.14平方メートル、二階建、桟瓦葺、西面庇付、北面下屋附属",
+          "year": "1830-1867"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004207",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004207"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-Q866621-6368": {
     "area": "福岡県",

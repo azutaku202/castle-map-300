@@ -108,6 +108,31 @@
     "observations": [],
     "status": "no_registered_individual_source"
   },
+  "facility:hk-directory-20261209-062": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-062",
+    "lastChecked": "2026-12-09T14:55:28+00:00",
+    "name": "中富良野町郷土館",
+    "nextCheck": "2026-12-09T15:55:28+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.nakafurano.lg.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.nakafurano.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:m81-kaminomachi": {
     "area": "愛媛県",
     "attempts": 1,
@@ -166,11 +191,11 @@
   },
   "facility:municipal-JMH-432067-0024": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-432067-0024",
-    "lastChecked": "2026-12-09T14:43:08+00:00",
+    "lastChecked": "2026-12-09T14:55:59+00:00",
     "name": "安世寺墓塔群",
-    "nextCheck": "2026-12-09T15:43:08+00:00",
+    "nextCheck": "2026-12-13T14:55:59+00:00",
     "observations": [
       {
         "discovered": [
@@ -179,6 +204,16 @@
         "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/564/22145.html",
         "status": "directory_only",
         "url": "https://www.city.tamana.lg.jp/q/aview/564/22145.html"
+      },
+      {
+        "digest": "3c8372d48e4d6454f7608814bc4bca711b88a7e1e3feee9e9b6099ecd09e62bb",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/344/512.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "安世寺墓塔群｜玉名市",
+        "url": "https://www.city.tamana.lg.jp/q/aview/344/512.html"
       }
     ],
     "status": "source_found"

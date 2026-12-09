@@ -35,20 +35,29 @@
   },
   "castle:dir-JMH-102024-0146": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-102024-0146",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:55:49+00:00",
     "name": "天狗山の古城跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T15:55:49+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%81%AE%E5%8F%A4%E5%9F%8E%E8%B7%A1%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.takasaki.gunma.jp/site/cultural-assets/5548.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html",
+        "status": "directory_only",
+        "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-242161-0168": {
     "area": "三重県",
@@ -130,6 +139,48 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004221": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004221",
+    "lastChecked": "2026-12-09T14:54:59+00:00",
+    "name": "旧千葉家住宅（岩手県遠野市綾織町） 主屋",
+    "nextCheck": "2026-12-11T14:54:59+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "6e1cab174b6631b75197a362700cc871c86a6c8ed8715f656b637665baacdfd7",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "千葉家住宅 五棟 主屋、土蔵、石蔵、稲荷社、大工小屋、土地 千葉家は遠野市西郊の山麓に所在し、南斜面を造成して築いた石垣上に小城のような屋敷を構える。",
+          "千葉家の由緒は詳らかでないが、江戸中期には農業を営んでいたとみられ、江戸末期に士分格を得、天保の飢饉の際に、四代喜右衛門が救済普請として主屋などを建設したと伝える。",
+          "また主屋周囲には、江戸末期から大正期にかけて建設された附属建物が残り、その特異な敷地構成とともに豪農の屋敷構えをよく保持しており、宅地と併せて保存を図る。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "千葉家住宅 五棟 主屋、土蔵、石蔵、稲荷社、大工小屋、土地 千葉家は遠野市西郊の山麓に所在し、南斜面を造成して築いた石垣上に小城のような屋敷を構える。",
+          "千葉家の由緒は詳らかでないが、江戸中期には農業を営んでいたとみられ、江戸末期に士分格を得、天保の飢饉の際に、四代喜右衛門が救済普請として主屋などを建設したと伝える。",
+          "宅地の前面に長大な石垣を野面に積み、中央に主屋を南面して構える。",
+          "大工小屋とハセ小屋も主屋と同じ頃に建てられたとみられ、その後、嘉永二年(一八四九)に稲荷社が建てられ、明治四五年に土蔵、大正末期に石蔵が建てられて屋敷構えが整い、さらに昭和四二年に納屋が改築された。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "江戸末期",
+          "era": "江戸末期",
+          "structure": "桁行26.0m、梁間11.7m、寄棟造、茅葺、馬屋 桁行14.9m、梁間10.7m、正面入母屋造、茅葺、東面庇付",
+          "year": "1830-1867"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004221",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004221"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:hk-directory-20261209-028": {
     "area": "北海道",
     "attempts": 1,
@@ -155,11 +206,11 @@
   },
   "facility:m84-oita-reki": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m84-oita-reki",
-    "lastChecked": "2026-12-09T14:47:58+00:00",
+    "lastChecked": "2026-12-09T14:55:56+00:00",
     "name": "大分県立歴史博物館（宇佐風土記の丘）",
-    "nextCheck": "2026-12-09T15:47:58+00:00",
+    "nextCheck": "2026-12-13T14:55:56+00:00",
     "observations": [
       {
         "discovered": [],
@@ -172,6 +223,13 @@
         "requestedUrl": "https://museum.bunka.go.jp/guide/",
         "status": "directory_only",
         "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "directory_only",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
       }
     ],
     "status": "no_usable_description"

@@ -34,20 +34,27 @@
   },
   "castle:250": {
     "area": "スロバキア",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:250",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:10+00:00",
     "name": "スピシュスキー城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:10+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%B9%E3%83%94%E3%82%B7%E3%83%A5%E3%82%B9%E3%82%AD%E3%83%BC%E5%9F%8E%22+%E3%82%B9%E3%83%AD%E3%83%90%E3%82%AD%E3%82%A2&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/620",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/620"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-212032-0094": {
     "area": "岐阜県",
@@ -124,20 +131,26 @@
   },
   "castle:dir-JMH-382035-0044": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382035-0044",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:56:09+00:00",
     "name": "吉田藩陣屋跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:56:09+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%90%89%E7%94%B0%E8%97%A9%E9%99%A3%E5%B1%8B%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.uwajima.ehime.jp/uploaded/attachment/5164.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.uwajima.ehime.jp/uploaded/attachment/5164.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-435147-0003": {
     "area": "熊本県",
@@ -155,6 +168,44 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:bunka-102-00004334": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004334",
+    "lastChecked": "2026-12-09T14:56:12+00:00",
+    "name": "忠谷家住宅 新蔵",
+    "nextCheck": "2026-12-11T14:56:12+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "3a18d7edad4c9c274ea719f6b468661d6c05e2853b36d86e4a3f49c7145e730b",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "忠谷家住宅は,加賀市加賀橋立伝統的建造物群保存地区に所在する北前船の船主の住宅で,天保年間(1830~1843)に建てられたとみられる主屋の周囲に,新座敷や土蔵が建つ。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "忠谷家住宅は,加賀市加賀橋立伝統的建造物群保存地区に所在する北前船の船主の住宅で,天保年間(1830~1843)に建てられたとみられる主屋の周囲に,新座敷や土蔵が建つ。",
+          "忠谷家住宅の主屋は,橋立集落における住居形態の展開を知る上で重要な住宅である。"
+        ],
+        "officialFields": {
+          "building": "新蔵",
+          "date": "大正4",
+          "era": "大正",
+          "structure": "土蔵造、桁行七・三メートル、梁間四・五メートル、二階建、切妻造、蔵前附属、桟瓦葺",
+          "year": "1915"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004334",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004334"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-298-6325": {
     "area": "ロシア",

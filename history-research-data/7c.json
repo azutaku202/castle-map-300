@@ -48,6 +48,23 @@
     ],
     "status": "licensed_candidate"
   },
+  "castle:dir-JMH-174637-0023": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-174637-0023",
+    "lastChecked": "2026-12-09T14:55:31+00:00",
+    "name": "松波城址",
+    "nextCheck": "2026-12-11T14:55:31+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.noto.lg.jp/material/files/group/13/0000021240.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.town.noto.lg.jp/material/files/group/13/0000021240.pdf"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-212148-0030": {
     "area": "岐阜県",
     "attempts": 1,
@@ -115,13 +132,21 @@
   },
   "facility:hist-20261209-ak-kawarada": {
     "area": "秋田県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-ak-kawarada",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:57:01+00:00",
     "name": "角館 河原田家",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:57:01+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.semboku.akita.jp/sightseeing/travel/spot/01-01bukeyashiki.html",
+        "status": "directory_only",
+        "url": "https://www.city.semboku.akita.jp/sightseeing/travel/spot/01-01bukeyashiki.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:hk-directory-20261209-004": {
     "area": "北海道",
@@ -171,6 +196,31 @@
       },
       {
         "discovered": [],
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:hk-directory-20261209-099": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-099",
+    "lastChecked": "2026-12-09T14:55:40+00:00",
+    "name": "大樹町郷土資料館",
+    "nextCheck": "2026-12-11T14:55:40+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.taiki.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.taiki.hokkaido.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
         "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
         "status": "directory_only",
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
@@ -266,11 +316,11 @@
   },
   "facility:municipal-JMH-112321-0037": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-112321-0037",
-    "lastChecked": "2026-12-09T14:45:40+00:00",
+    "lastChecked": "2026-12-09T14:56:29+00:00",
     "name": "旗本内藤家歴代の墓所",
-    "nextCheck": "2026-12-09T15:45:40+00:00",
+    "nextCheck": "2026-12-09T15:56:29+00:00",
     "observations": [
       {
         "discovered": [
@@ -279,6 +329,15 @@
         "requestedUrl": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/bunkazai/1006058.html",
         "status": "directory_only",
         "url": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/bunkazai/1006058.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/kankobutsu/1002318/1006345.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/bunkazai/1002311/1006140.html",
+        "status": "directory_only",
+        "url": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/bunkazai/1002311/1006140.html"
       }
     ],
     "status": "source_found"

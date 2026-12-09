@@ -18,37 +18,54 @@
   },
   "castle:170": {
     "area": "島根県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:170",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:51+00:00",
     "name": "浜田城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:51+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B5%9C%E7%94%B0%E5%9F%8E%22+%E5%B3%B6%E6%A0%B9%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "e13df87c7e59006063401008e43ff766bbd03cf6c62c71cac6de54d906e6b06a",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.hamada.shimane.jp/www/contents/1392950863464/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "浜田城跡｜浜田市",
+        "url": "https://www.city.hamada.shimane.jp/www/contents/1392950863464/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:253": {
     "area": "チェコ",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:253",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:11+00:00",
     "name": "プラハ城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:11+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%97%E3%83%A9%E3%83%8F%E5%9F%8E%22+%E3%83%81%E3%82%A7%E3%82%B3&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/616",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/616"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-222097-0039": {
     "area": "静岡県",
@@ -109,20 +126,27 @@
   },
   "castle:dir-JMH-332071-0049": {
     "area": "岡山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-332071-0049",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:56:45+00:00",
     "name": "正霊山城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:56:45+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%AD%A3%E9%9C%8A%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E5%B2%A1%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://mahoroba.city.ibara.okayama.jp/result.php?taisho=bun",
+        "status": "directory_only",
+        "url": "https://mahoroba.city.ibara.okayama.jp/result.php?taisho=bun"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-402133-0016": {
     "area": "福岡県",

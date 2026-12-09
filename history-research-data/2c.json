@@ -35,20 +35,27 @@
   },
   "castle:dir-JMH-112186-0043": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-112186-0043",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:55:51+00:00",
     "name": "庁鼻和城跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-13T14:55:51+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%BA%81%E9%BC%BB%E5%92%8C%E5%9F%8E%E8%B7%A1%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/fukayashishiteinobunkazai/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/fukayashishiteinobunkazai/index.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-262013-0066": {
     "area": "京都府",
@@ -68,37 +75,50 @@
   },
   "castle:dir-JMH-362026-0010": {
     "area": "徳島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-362026-0010",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:56:58+00:00",
     "name": "土佐泊城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:56:58+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%9C%9F%E4%BD%90%E6%B3%8A%E5%9F%8E%E8%B7%A1%22+%E5%BE%B3%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.naruto.tokushima.jp/docs/2025012100140/",
+        "status": "access_restricted",
+        "url": "https://www.city.naruto.tokushima.jp/docs/2025012100140/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:dir-JMH-382060-0035": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382060-0035",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:57:02+00:00",
     "name": "大浜城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:57:02+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%A7%E6%B5%9C%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.saijo.ehime.jp/uploaded/attachment/62415.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/62415.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-bunka-401-3066": {
     "area": "沖縄県",
@@ -161,6 +181,54 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004232": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004232",
+    "lastChecked": "2026-12-09T14:55:11+00:00",
+    "name": "手塚家住宅（長野県塩尻市大字奈良井） 別棟座敷",
+    "nextCheck": "2026-12-11T14:55:11+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "手塚家は中山道の旧奈良井宿において、江戸時代を通じて問屋を主とする宿場内の要職を代々務めた。",
+          "手塚家住宅は、建築年代が明らかで、江戸時代末期の木曽地方における問屋建築の姿を留めるものとして高い価値があり、また重要伝統的建造物群保存地区に選定されている塩尻市奈良井の宿場町を代表する町家建築である。"
+        ],
+        "digest": "e3721b5ecc97f589f204442472802917f2ae6885b46867d61d730e5ccf66f1ea",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "手塚家は中山道の旧奈良井宿において、江戸時代を通じて問屋を主とする宿場内の要職を代々務めた。",
+          "中山道に面して建つ主屋と、後方に接続する別棟座敷が天保11年(1840)に建てられた。",
+          "手塚家住宅は、建築年代が明らかで、江戸時代末期の木曽地方における問屋建築の姿を留めるものとして高い価値があり、また重要伝統的建造物群保存地区に選定されている塩尻市奈良井の宿場町を代表する町家建築である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "中山道に面して建つ主屋と、後方に接続する別棟座敷が天保11年(1840)に建てられた。",
+          "主屋は、一階に問屋業のための会所を設け、これとは別に、上客のための玄関と、洗練された意匠をもつ座敷を備えている。"
+        ],
+        "officialFields": {
+          "building": "別棟座敷",
+          "date": "天保11",
+          "era": "江戸末期",
+          "structure": "桁行9.9m、梁間15.9m、切妻造、鉄板葺、西面廊下及び便所附属",
+          "year": "1840"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004232",
+        "schoolConnections": [
+          {
+            "evidence": "手塚家は中山道の旧奈良井宿において、江戸時代を通じて問屋を主とする宿場内の要職を代々務めた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004232"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-250-6271": {
     "area": "スロバキア",
     "attempts": 1,
@@ -213,13 +281,21 @@
   },
   "facility:hist-20261209-ak-aoyagi": {
     "area": "秋田県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-ak-aoyagi",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:56:05+00:00",
     "name": "角館 青柳家",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:56:05+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.semboku.akita.jp/sightseeing/travel/spot/01-01bukeyashiki.html",
+        "status": "directory_only",
+        "url": "https://www.city.semboku.akita.jp/sightseeing/travel/spot/01-01bukeyashiki.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:m-20261209-nagano": {
     "area": "長野県",

@@ -136,6 +136,46 @@
     ],
     "status": "retry"
   },
+  "facility:bunka-102-00004230": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004230",
+    "lastChecked": "2026-12-09T14:55:09+00:00",
+    "name": "旧三河島汚水処分場喞筒場施設 喞筒室",
+    "nextCheck": "2026-12-11T14:55:09+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧三河島汚水処分場喞筒場施設は、隅田川中流に位置する旧下水処理場施設で、東京市区改正事業の一環として、東京市技師米元(よねもと)晋一(しんいち)を中心として建設が進められ、大正11年3月に運用を開始した。"
+        ],
+        "digest": "1d200e35937cd3160a89ab139a1057da3ab043dc48887c3320a39e1e848d1c6f",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧三河島汚水処分場喞筒場施設は、隅田川中流に位置する旧下水処理場施設で、東京市区改正事業の一環として、東京市技師米元(よねもと)晋一(しんいち)を中心として建設が進められ、大正11年3月に運用を開始した。",
+          "旧三河島汚水処分場喞筒場施設は、わが国最初の近代下水処理場である旧三河島汚水処分場の代表的遺構として、高い歴史的価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧三河島汚水処分場喞筒場施設は、わが国最初の近代下水処理場である旧三河島汚水処分場の代表的遺構として、高い歴史的価値が認められる。"
+        ],
+        "officialFields": {
+          "building": "喞筒室",
+          "date": "大正10",
+          "era": "大正",
+          "structure": "鉄骨及び鉄筋コンクリート造、建築面積1,155.91平方メートル、一部三階建、スレート葺、鉄筋コンクリート造桁橋2基附属 附・ヴェンチュリーメーター 1基 鋼製",
+          "year": "1921"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004230",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004230"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-270-6293": {
     "area": "フィンランド",
     "attempts": 1,
@@ -165,6 +205,24 @@
     "nextCheck": "2026-12-11T14:44:39+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:m82-tachibana": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m82-tachibana",
+    "lastChecked": "2026-12-09T14:55:09+00:00",
+    "name": "立花家史料館",
+    "nextCheck": "2026-12-09T15:55:09+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.pref.fukuoka.lg.jp/site/kyouiku/bunkazaihogoka-rekisisiryoukan20260907.html",
+        "status": "unavailable",
+        "url": "https://www.pref.fukuoka.lg.jp/site/kyouiku/bunkazaihogoka-rekisisiryoukan20260907.html"
+      }
+    ],
+    "status": "retry"
   },
   "facility:municipal-JMH-112186-0015": {
     "area": "埼玉県",

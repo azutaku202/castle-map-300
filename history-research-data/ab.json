@@ -18,20 +18,27 @@
   },
   "castle:dir-JMH-104043-0018": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-104043-0018",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T14:56:09+00:00",
     "name": "八幡城址",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-13T14:56:09+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%85%AB%E5%B9%A1%E5%9F%8E%E5%9D%80%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.nakanojo.gunma.jp/soshiki/15/1345.html",
+        "status": "directory_only",
+        "url": "https://www.town.nakanojo.gunma.jp/soshiki/15/1345.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-192091-0121": {
     "area": "山梨県",
@@ -52,13 +59,57 @@
   },
   "castle:site-katsuga": {
     "area": "香川県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:site-katsuga",
-    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "lastChecked": "2026-12-09T14:56:36+00:00",
     "name": "勝賀城",
-    "nextCheck": "2026-12-11T14:42:22+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:56:36+00:00",
+    "observations": [
+      {
+        "digest": "96890114c0b79ee7c9024b867b5ed166a7e19fd8225a70b299f24e181d82068c",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/shiteibunkazai/shiseki/katsugajo.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "勝賀城跡｜高松市",
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/shiteibunkazai/shiseki/katsugajo.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:bunka-102-00004200": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004200",
+    "lastChecked": "2026-12-09T14:54:49+00:00",
+    "name": "旧美歎水源地水道施設 五号濾過池",
+    "nextCheck": "2026-12-11T14:54:49+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "de923da7631e94884dc2bee49bf7ddc5323497175c5868b8c8475fb9dd410a2f",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "五号濾過池",
+          "date": "昭和3以前",
+          "era": "昭和",
+          "structure": "煉瓦造及びコンクリート造、面積502.85平方メートル、制水井附属",
+          "year": "1928"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004200",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004200"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-163-6190": {
     "area": "兵庫県",
@@ -145,6 +196,58 @@
         "structuredEvents": [],
         "title": "福岡市博物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:m87-shibechari-museum": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:m87-shibechari-museum",
+    "lastChecked": "2026-12-09T14:55:05+00:00",
+    "name": "新ひだか町博物館",
+    "nextCheck": "2026-12-11T14:55:05+00:00",
+    "observations": [
+      {
+        "digest": "b5d0c8fc2b93420cc4cf79f4f256250dcaeae4f1c1341d83bd010d732526bf7d",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.hidaka.pref.hokkaido.lg.jp/hk/kks/ainuculture/shinhidaka/single_ainu_shinhidaka_hakubutsukan.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "新ひだか町博物館 - 日高振興局保健環境部環境生活課",
+        "url": "https://www.hidaka.pref.hokkaido.lg.jp/hk/kks/ainuculture/shinhidaka/single_ainu_shinhidaka_hakubutsukan.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:merged65-2": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:merged65-2",
+    "lastChecked": "2026-12-09T14:55:14+00:00",
+    "name": "国立歴史民俗博物館",
+    "nextCheck": "2026-12-09T15:55:14+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.rekihaku.ac.jp/publication/book/youran_2026.html",
+          "https://www.rekihaku.ac.jp/news/volunteer_2027.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.rekihaku.ac.jp/",
+        "status": "directory_only",
+        "url": "https://www.rekihaku.ac.jp/"
+      },
+      {
+        "digest": "fe9b352bd17880ab37938861cf1bf0f080bdfd20535d2d939a277c4260b0ee2f",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.rekihaku.ac.jp/information/basicinfo/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "開館時間・入館料 | 国立歴史民俗博物館",
+        "url": "https://www.rekihaku.ac.jp/information/basicinfo/"
       }
     ],
     "status": "source_found"

@@ -1,54 +1,75 @@
 {
   "castle:237": {
     "area": "クロアチア",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:237",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:01+00:00",
     "name": "城郭都市ドゥブロヴニク",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:01+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%9F%8E%E9%83%AD%E9%83%BD%E5%B8%82%E3%83%89%E3%82%A5%E3%83%96%E3%83%AD%E3%83%B4%E3%83%8B%E3%82%AF%22+%E3%82%AF%E3%83%AD%E3%82%A2%E3%83%81%E3%82%A2&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/95",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/95"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:248": {
     "area": "スペイン",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:248",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:07+00:00",
     "name": "城郭都市コルドバ",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:07+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%9F%8E%E9%83%AD%E9%83%BD%E5%B8%82%E3%82%B3%E3%83%AB%E3%83%89%E3%83%90%22+%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/313",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/313"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-204480-0047": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-204480-0047",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:46+00:00",
     "name": "大城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:56:46+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%A7%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.village.ikusaka.nagano.jp/kyouiku/bunkazai.htm",
+        "status": "directory_only",
+        "url": "https://www.village.ikusaka.nagano.jp/kyouiku/bunkazai.htm"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-224618-0013": {
     "area": "静岡県",
@@ -69,37 +90,69 @@
   },
   "castle:dir-JMH-384844-0027": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-384844-0027",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:55:58+00:00",
     "name": "朝児城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-09T15:55:58+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9C%9D%E5%85%90%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
+  },
+  "castle:dir-JMH-454044-0002": {
+    "area": "宮崎県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-454044-0002",
+    "lastChecked": "2026-12-09T14:55:22+00:00",
+    "name": "高城城跡",
+    "nextCheck": "2026-12-11T14:55:22+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kijo.lg.jp/sosikikarasagasu/kyouikuiinkai_kyouikuka/1_1/1/513.html",
+        "status": "directory_only",
+        "url": "https://www.town.kijo.lg.jp/sosikikarasagasu/kyouikuiinkai_kyouikuka/1_1/1/513.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "castle:dir-municipal-JMH-112011-0003": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-municipal-JMH-112011-0003",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:55:55+00:00",
     "name": "仙波氏館跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T14:55:55+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BB%99%E6%B3%A2%E6%B0%8F%E9%A4%A8%E8%B7%A1%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html",
+        "status": "directory_only",
+        "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-municipal-JMH-202070-0011": {
     "area": "長野県",
@@ -176,6 +229,42 @@
       }
     ],
     "status": "source_found"
+  },
+  "facility:m-site-matsuoka": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:m-site-matsuoka",
+    "lastChecked": "2026-12-09T14:55:27+00:00",
+    "name": "高森町歴史民俗資料館 時の駅",
+    "nextCheck": "2026-12-11T14:55:27+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.nagano-takamori.lg.jp/branding/docs-branding/13114.html",
+        "status": "directory_only",
+        "url": "https://www.town.nagano-takamori.lg.jp/branding/docs-branding/13114.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:m-site-sannohe": {
+    "area": "青森県",
+    "attempts": 1,
+    "id": "facility:m-site-sannohe",
+    "lastChecked": "2026-12-09T14:55:35+00:00",
+    "name": "三戸町立歴史民俗資料館・三戸城温故館",
+    "nextCheck": "2026-12-11T14:55:35+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.sannohe.aomori.jp/soshiki/kyouikuiinkaijimukyoku/rekishi_bunka/4339.html",
+        "status": "directory_only",
+        "url": "https://www.town.sannohe.aomori.jp/soshiki/kyouikuiinkaijimukyoku/rekishi_bunka/4339.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:m15": {
     "area": "愛媛県",

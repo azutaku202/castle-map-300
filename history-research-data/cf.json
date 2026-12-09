@@ -35,20 +35,27 @@
   },
   "castle:dir-JMH-442119-0016": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-442119-0016",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:56:09+00:00",
     "name": "龍王城跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T14:56:09+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%BE%8D%E7%8E%8B%E5%9F%8E%E8%B7%A1%22+%E5%A4%A7%E5%88%86%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.usa.oita.jp/sougo/soshiki/18/shakaikyoiku/3/bunkazai/2149.html",
+        "status": "directory_only",
+        "url": "https://www.city.usa.oita.jp/sougo/soshiki/18/shakaikyoiku/3/bunkazai/2149.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "facility:bunka-102-00003891": {
     "area": "三重県",
@@ -83,6 +90,53 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003891"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004335": {
+    "area": "静岡県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004335",
+    "lastChecked": "2026-12-09T14:56:14+00:00",
+    "name": "旧遠江国報徳社公会堂（大日本報徳社大講堂） 旧遠江国報徳社公会堂（大日本報徳社大講堂）",
+    "nextCheck": "2026-12-11T14:56:14+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧遠江国報徳社公会堂(大日本報徳社大講堂) 一棟 旧遠江国報徳社公会堂は、明治三六年、旧掛川城北東の敷地のほぼ中央に、二宮尊徳の教えを体系化し、農村改良の必要性を実践的に説く報徳思想を、宣伝普及する中心拠点として建設された。",
+          "なお、敷地内には、静岡県指定文化財(平成一三年一一月二六日指定)の正門(石造、明治四二年建築)、淡山記念報徳図書館(鉄筋コンクリート造、昭和二年建築)、掛川市指定文化財(平成七年一二月二七日指定)の仰徳記念館(木造、昭和一五年移築)、仰徳学寮(木造、昭和一五年移築)、翼北学舎(木造、明治三二年移築)がある。"
+        ],
+        "digest": "7fcd31cc711a21ad97f91e433c585eef9b334967e4bad3d858888c69792e01c3",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧遠江国報徳社公会堂(大日本報徳社大講堂) 一棟 旧遠江国報徳社公会堂は、明治三六年、旧掛川城北東の敷地のほぼ中央に、二宮尊徳の教えを体系化し、農村改良の必要性を実践的に説く報徳思想を、宣伝普及する中心拠点として建設された。",
+          "なお、敷地内には、静岡県指定文化財(平成一三年一一月二六日指定)の正門(石造、明治四二年建築)、淡山記念報徳図書館(鉄筋コンクリート造、昭和二年建築)、掛川市指定文化財(平成七年一二月二七日指定)の仰徳記念館(木造、昭和一五年移築)、仰徳学寮(木造、昭和一五年移築)、翼北学舎(木造、明治三二年移築)がある。",
+          "公会堂は、正門の正面に東面して建ち、桁行二〇・〇メートル、梁間一五・八メートル、南北棟の木造二階建、入母屋造、桟瓦葺とする。",
+          "旧遠江国報徳社公会堂は、明治初期に全国に広まった報徳運動の中心機関の公会堂であり、伝統的な木造建築の形式に則りながら、一階が和風、二階が洋風の特徴ある外観を有し、また大広間には吊り構造の桟敷を設けるなど開放的な空間構成も巧みであり、わが国の大規模な近代和風建築の公会堂の代表として重要である。",
+          "【参考文献】 『大日本報徳社建造物群調査報告書』(掛川市教育委員会 一九九五年) 『大日本報徳社大講堂保存修復工事報告書』(社団法人 大日本報徳社 二〇〇八年) 『静岡県近代和風建築総合調査報告書』(静岡県教育委員会 二〇〇二年)"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "公会堂は、正門の正面に東面して建ち、桁行二〇・〇メートル、梁間一五・八メートル、南北棟の木造二階建、入母屋造、桟瓦葺とする。",
+          "桁行一六・四メートル、梁間一二・七メートルの二階建主体部の正側面三方に一間幅、背面に四尺幅の下屋が廻り、一階正面中央には間口五・五メートルの式台と車寄からなる玄関を突出させる。",
+          "さらに二階の合計八箇所の出隅には、鼠漆喰仕上の柱型に、柱頭や柱身、柱礎を思わせる装飾を施す。",
+          "二階東正面の突出部両側の出隅には二本の円柱が作り出され、柱頭にはアカンサス、柱身にはフルーティングが施されている。"
+        ],
+        "officialFields": {
+          "building": "旧遠江国報徳社公会堂(大日本報徳社大講堂)",
+          "date": "明治36",
+          "era": "明治",
+          "structure": "木造、建築面積三一五・〇九平方メートル、二階建、入母屋造、正面玄関及び背面便所附属、桟瓦葺",
+          "year": "1903"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004335",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004335"
       }
     ],
     "status": "licensed_candidate"

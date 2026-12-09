@@ -48,20 +48,27 @@
   },
   "castle:dir-JMH-082121-0013": {
     "area": "茨城県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-082121-0013",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T14:56:52+00:00",
     "name": "馬坂城跡",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-13T14:56:52+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%A6%AC%E5%9D%82%E5%9F%8E%E8%B7%A1%22+%E8%8C%A8%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.hitachiota.ibaraki.jp/kyoiku-bunka-sports/kyoiku-iinkai/bunka-geijutsu/bunkazai/page003374.html",
+        "status": "directory_only",
+        "url": "https://www.city.hitachiota.ibaraki.jp/kyoiku-bunka-sports/kyoiku-iinkai/bunka-geijutsu/bunkazai/page003374.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-082210-0016": {
     "area": "茨城県",
@@ -116,28 +123,35 @@
   },
   "castle:dir-JMH-382019-0066": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382019-0066",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:56:04+00:00",
     "name": "梅の子本城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:56:04+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A2%85%E3%81%AE%E5%AD%90%E6%9C%AC%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/bunkazai.html",
+        "status": "directory_only",
+        "url": "https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/bunkazai.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-bunka-401-2837": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-bunka-401-2837",
-    "lastChecked": "2026-12-09T14:34:22+00:00",
+    "lastChecked": "2026-12-09T14:55:46+00:00",
     "name": "宇土城跡",
-    "nextCheck": "2026-12-10T14:34:22+00:00",
+    "nextCheck": "2026-12-13T14:55:46+00:00",
     "observations": [
       {
         "credit": "文化庁 国指定文化財等データベース（原文から抽出・未編集）",
@@ -176,6 +190,13 @@
         "requestedUrl": "https://www.city.uto.lg.jp/d?q=68bb5d3bd168605dcbfc1513b72e5d87.csv",
         "status": "non_html_manual",
         "url": "https://www.city.uto.lg.jp/d?q=68bb5d3bd168605dcbfc1513b72e5d87.csv"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%9C%9F%E5%9F%8E",
+        "status": "directory_only",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%9C%9F%E5%9F%8E"
       }
     ],
     "status": "licensed_candidate"
@@ -291,6 +312,31 @@
       }
     ],
     "status": "source_found"
+  },
+  "facility:hk-directory-20261209-070": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-070",
+    "lastChecked": "2026-12-09T14:55:17+00:00",
+    "name": "焼尻郷土館",
+    "nextCheck": "2026-12-11T14:55:17+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.haboro.lg.jp/",
+        "status": "access_restricted",
+        "url": "https://www.town.haboro.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "access_restricted"
   },
   "facility:municipal-JMH-212032-0232": {
     "area": "岐阜県",

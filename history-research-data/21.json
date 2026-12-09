@@ -111,20 +111,26 @@
   },
   "castle:dir-JMH-202011-0135": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-202011-0135",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:55:51+00:00",
     "name": "二条の城之内城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:55:51+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BA%8C%E6%9D%A1%E3%81%AE%E5%9F%8E%E4%B9%8B%E5%86%85%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.nagano.nagano.jp/documents/842/20260301_bunnkazaiichirann.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.nagano.nagano.jp/documents/842/20260301_bunnkazaiichirann.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-204510-0025": {
     "area": "長野県",
@@ -145,20 +151,27 @@
   },
   "castle:dir-JMH-232122-0091": {
     "area": "愛知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-232122-0091",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:56:44+00:00",
     "name": "藤井城址",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:56:44+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%97%A4%E4%BA%95%E5%9F%8E%E5%9D%80%22+%E6%84%9B%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/documents/r7-siteibunkazai.pdf",
+        "status": "access_restricted",
+        "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/documents/r7-siteibunkazai.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:dir-JMH-322041-0011": {
     "area": "島根県",
@@ -301,6 +314,52 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004360": {
+    "area": "沖縄県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004360",
+    "lastChecked": "2026-12-09T14:56:31+00:00",
+    "name": "津嘉山酒造所施設 麹屋",
+    "nextCheck": "2026-12-11T14:56:31+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "津嘉山酒造所は昭和二年から三年にかけて施設を現在地に建設し、泡盛の生産をはじめたとみられる。",
+          "主屋と麹屋は昭和三年頃の建築で、主屋は板札から設計者島袋純一、施工者金城徳三郎が判明する。"
+        ],
+        "digest": "d220937e904433730e82ab8d5e9d0053c0716a18a3e22b6fe000b4be047974d2",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "津嘉山酒造所施設 二棟 主屋、麹屋、土地 津嘉山酒造所施設は、名護市内の西南に位置する旧名護町の市街地に所在する。",
+          "津嘉山酒造所は昭和二年から三年にかけて施設を現在地に建設し、泡盛の生産をはじめたとみられる。",
+          "主屋と麹屋は昭和三年頃の建築で、主屋は板札から設計者島袋純一、施工者金城徳三郎が判明する。",
+          "【参考文献】 『沖縄県近代和風建築総合調査報告書』(沖縄県教育委員会 二〇〇二年) 『沖縄県近代化遺産(建造物)総合調査報告書』(沖縄県教育委員会 二〇〇四年)"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "津嘉山酒造所施設 二棟 主屋、麹屋、土地 津嘉山酒造所施設は、名護市内の西南に位置する旧名護町の市街地に所在する。",
+          "敷地はほぼ矩形で、通りに南面し、中央南寄りに主屋、その北に麹屋を配し、周囲に塀を廻らし、南辺中央に正門を構える。",
+          "主屋南面中央から南北に内塀と門を設け、主屋東方に庭園をつくる。",
+          "主屋と麹屋は昭和三年頃の建築で、主屋は板札から設計者島袋純一、施工者金城徳三郎が判明する。"
+        ],
+        "officialFields": {
+          "building": "麹屋",
+          "date": "昭和3",
+          "era": "昭和",
+          "structure": "木造、建築面積九五・五一平方メートル、寄棟造、本瓦葺",
+          "year": "1928"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004360",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004360"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-Q2970141-6349": {
     "area": "愛知県",
     "attempts": 1,
@@ -313,11 +372,11 @@
   },
   "facility:m81-odawara-kyodo": {
     "area": "神奈川県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m81-odawara-kyodo",
-    "lastChecked": "2026-12-09T14:49:02+00:00",
+    "lastChecked": "2026-12-09T14:55:49+00:00",
     "name": "小田原市郷土文化館",
-    "nextCheck": "2026-12-09T15:49:02+00:00",
+    "nextCheck": "2026-12-13T14:55:49+00:00",
     "observations": [
       {
         "digest": "f950d93bc97a8dae82955edf7c4e5bcd28f3a0f007aeabe00293d00afd03f469",
@@ -336,6 +395,16 @@
         "structuredEvents": [],
         "title": "小田原市 | 郷土文化館は、だれでも利用できるのですか。",
         "url": "https://www.city.odawara.kanagawa.jp/faq/p06692.html"
+      },
+      {
+        "digest": "91eea6661959a3839814e71f7e922635e375b2a7c0611f5eb9e562c4b0be781c",
+        "extractVersion": 2,
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%B8%82%E9%83%B7%E5%9C%9F%E6%96%87%E5%8C%96%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "小田原市郷土文化館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%B8%82%E9%83%B7%E5%9C%9F%E6%96%87%E5%8C%96%E9%A4%A8"
       }
     ],
     "status": "source_found"

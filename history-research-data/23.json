@@ -86,6 +86,56 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:hk-directory-20261209-058": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-058",
+    "lastChecked": "2026-12-09T14:55:19+00:00",
+    "name": "交流プラザつつじ館",
+    "nextCheck": "2026-12-11T14:55:19+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.higashikagura.lg.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.higashikagura.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:hk-directory-20261209-111": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-111",
+    "lastChecked": "2026-12-09T14:55:39+00:00",
+    "name": "弟子屈町屈斜路コタンアイヌ資料館",
+    "nextCheck": "2026-12-11T14:55:39+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.teshikaga.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.teshikaga.hokkaido.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:m84-kokurateien": {
     "area": "福岡県",
     "attempts": 1,
@@ -96,6 +146,31 @@
     "observations": [
       {
         "discovered": [],
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:m84-kumamoto-goko": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:m84-kumamoto-goko",
+    "lastChecked": "2026-12-09T14:55:07+00:00",
+    "name": "熊本大学五高記念館",
+    "nextCheck": "2026-12-11T14:55:07+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.goko.kumamoto-u.ac.jp/",
+        "status": "directory_only",
+        "url": "https://www.goko.kumamoto-u.ac.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
         "requestedUrl": "https://museum.bunka.go.jp/guide/",
         "status": "directory_only",
         "url": "https://museum.bunka.go.jp/guide/"
@@ -128,6 +203,31 @@
       }
     ],
     "status": "source_found"
+  },
+  "facility:m91-tate": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:m91-tate",
+    "lastChecked": "2026-12-09T14:55:14+00:00",
+    "name": "厚沢部町郷土資料館",
+    "nextCheck": "2026-12-09T15:55:14+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.assabu.lg.jp/site/kyoiku/1234.html",
+        "status": "access_restricted",
+        "url": "https://www.town.assabu.lg.jp/site/kyoiku/1234.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.assabu.lg.jp/site/kyoiku/11046.html",
+        "status": "access_restricted",
+        "url": "https://www.town.assabu.lg.jp/site/kyoiku/11046.html"
+      }
+    ],
+    "status": "access_restricted"
   },
   "facility:municipal-JMH-042056-0002": {
     "area": "宮城県",

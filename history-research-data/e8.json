@@ -103,13 +103,31 @@
   },
   "facility:guide-101-6140": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:guide-101-6140",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T14:56:55+00:00",
     "name": "市立函館博物館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T14:56:55+00:00",
+    "observations": [
+      {
+        "digest": "0925d257aa903d825908d513a9ca1c59cfd98cf64f6d95027c6eef11e30c9725",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.hakodate.hokkaido.jp/docs/2015121000080/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "市立函館博物館 | 函館市",
+        "url": "https://www.city.hakodate.hokkaido.jp/docs/2015121000080/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.hakodate.hokkaido.jp/docs/2018032900043/",
+        "status": "directory_only",
+        "url": "https://www.city.hakodate.hokkaido.jp/docs/2018032900043/"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:guide-Q11666959-6336": {
     "area": "群馬県",
@@ -271,6 +289,45 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-aogashima-return": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:reg-20261209-aogashima-return",
+    "lastChecked": "2026-12-09T14:55:12+00:00",
+    "name": "還住の碑",
+    "nextCheck": "2026-12-11T14:55:12+00:00",
+    "observations": [
+      {
+        "digest": "d6d9f1234a733f0c7d2a116b52eb003d501e59eb8ce945110c709683d50f95fe",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.t-treasureislands.metro.tokyo.lg.jp/spotlist/aogashima/453021-monument-to-kanjuhomecoming.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "還住の碑 - 東京宝島 11の島々の魅力を発信",
+        "url": "https://www.t-treasureislands.metro.tokyo.lg.jp/spotlist/aogashima/453021-monument-to-kanjuhomecoming.html"
+      }
+    ],
+    "status": "source_found"
+  },
+  "facility:reg-20261209-aogashima-sasaki": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:reg-20261209-aogashima-sasaki",
+    "lastChecked": "2026-12-09T14:55:43+00:00",
+    "name": "佐々木次郎太夫屋敷跡",
+    "nextCheck": "2026-12-11T14:55:43+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.vill.aogashima.tokyo.jp/tourism/spot.html",
+        "status": "directory_only",
+        "url": "https://www.vill.aogashima.tokyo.jp/tourism/spot.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:reg-20261209-ashimori-garden": {
     "area": "岡山県",

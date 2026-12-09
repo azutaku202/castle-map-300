@@ -64,20 +64,27 @@
   },
   "castle:dir-JMH-232122-0019": {
     "area": "愛知県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-232122-0019",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:55:53+00:00",
     "name": "東端城址",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:55:53+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9D%B1%E7%AB%AF%E5%9F%8E%E5%9D%80%22+%E6%84%9B%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/documents/r7-siteibunkazai.pdf",
+        "status": "access_restricted",
+        "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/documents/r7-siteibunkazai.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted"
   },
   "castle:site-isawa": {
     "area": "岩手県",
@@ -112,6 +119,45 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004316": {
+    "area": "宮崎県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004316",
+    "lastChecked": "2026-12-09T14:56:05+00:00",
+    "name": "旧吉松家住宅 外風呂",
+    "nextCheck": "2026-12-11T14:56:05+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "bf04995c38ff417aa6d8446810828313197e6ac593342b1be835948d0edfda5d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "吉松家は、近世に庄屋をつとめ、明治以降、山林経営により発展した家で、現存する主屋は大正8年の上棟である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "吉松家は、近世に庄屋をつとめ、明治以降、山林経営により発展した家で、現存する主屋は大正8年の上棟である。",
+          "旧吉松家住宅の主屋は、良材を用いた上質なつくりで、洗練された優れた意匠を有しており、高い価値が認められる。",
+          "また大規模な近代和風住宅で、主屋ほか、内蔵、物置、外風呂、外蔵など屋敷全体の構成を完存している点においても価値が高い。"
+        ],
+        "officialFields": {
+          "building": "外風呂",
+          "date": "大正8頃",
+          "era": "大正",
+          "structure": "木造、建築面積22.99m2、桟瓦葺",
+          "year": "1919頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004316",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004316"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-282-6309": {
     "area": "ブルガリア",
     "attempts": 1,
@@ -121,6 +167,56 @@
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:hk-directory-20261209-048": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-048",
+    "lastChecked": "2026-12-09T14:55:33+00:00",
+    "name": "乙部町公民館郷土資料室",
+    "nextCheck": "2026-12-11T14:55:33+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.otobe.lg.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.otobe.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:hk-directory-20261209-050": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-050",
+    "lastChecked": "2026-12-09T14:55:32+00:00",
+    "name": "稲穂ふれあい研修センター歴史民俗資料展示室",
+    "nextCheck": "2026-12-09T15:55:32+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.okushiri.lg.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.okushiri.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:municipal-JMH-212032-0098": {
     "area": "岐阜県",

@@ -1,4 +1,22 @@
 {
+  "castle:21": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "castle:21",
+    "lastChecked": "2026-12-09T14:55:03+00:00",
+    "name": "江戸城",
+    "nextCheck": "2026-12-11T14:55:03+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.env.go.jp/garden/kokyogaien/1_intro/his_01.html",
+        "status": "directory_only",
+        "url": "https://www.env.go.jp/garden/kokyogaien/1_intro/his_01.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:6": {
     "area": "岩手県",
     "attempts": 1,
@@ -15,6 +33,27 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:Q2969497": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "castle:Q2969497",
+    "lastChecked": "2026-12-09T14:55:06+00:00",
+    "name": "挙母城",
+    "nextCheck": "2026-12-11T14:55:06+00:00",
+    "observations": [
+      {
+        "digest": "079c142955122b3a121087308fb0c03fa6386302129ff9435f6d960f30faa225",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.mlit.go.jp/tagengo-db/R3-00712.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "七州城（挙母城）/ 概要｜検索詳細｜地域観光資源の多言語解説文データベース",
+        "url": "https://www.mlit.go.jp/tagengo-db/R3-00712.html"
+      }
+    ],
+    "status": "source_found"
   },
   "castle:Q994058": {
     "area": "青森県",
@@ -180,13 +219,23 @@
   },
   "facility:dir-JMH-422053-0001": {
     "area": "長崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:dir-JMH-422053-0001",
-    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "lastChecked": "2026-12-09T14:57:00+00:00",
     "name": "中岳古戦場の跡",
-    "nextCheck": "2026-12-11T14:42:24+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:57:00+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.omura.nagasaki.jp/bunka/kyoiku/bunka/bunkazai/siteiitiran/nakadake-kosenjou.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.omura.nagasaki.jp/bunka/kyoiku/bunka/bunkazai/siteiitiran.html",
+        "status": "directory_only",
+        "url": "https://www.city.omura.nagasaki.jp/bunka/kyoiku/bunka/bunkazai/siteiitiran.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:guide-127-6157": {
     "area": "山梨県",

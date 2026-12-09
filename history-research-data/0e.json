@@ -1,37 +1,51 @@
 {
   "castle:270": {
     "area": "フィンランド",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:270",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:19+00:00",
     "name": "スオメンリンナ",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:19+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%B9%E3%82%AA%E3%83%A1%E3%83%B3%E3%83%AA%E3%83%B3%E3%83%8A%22+%E3%83%95%E3%82%A3%E3%83%B3%E3%83%A9%E3%83%B3%E3%83%89&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/583/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/583/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-032042-0057": {
     "area": "岩手県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-032042-0057",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:56:29+00:00",
     "name": "新堀城址",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:56:29+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%96%B0%E5%A0%80%E5%9F%8E%E5%9D%80%22+%E5%B2%A9%E6%89%8B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019886/bunkazai/1002085.html",
+        "status": "directory_only",
+        "url": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019886/bunkazai/1002085.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-102083-0103": {
     "area": "群馬県",
@@ -54,54 +68,78 @@
   },
   "castle:dir-JMH-162108-0186": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-162108-0186",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:44+00:00",
     "name": "野尻城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:56:44+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%87%8E%E5%B0%BB%E5%9F%8E%E8%B7%A1%22+%E5%AF%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "531d9a56ca6fd45ca60bd33a1a31d9dac8732baf605efbdedbe5f24f33ea01cb",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://culture-archives.city.nanto.toyama.jp/culture/bunkazai/bunkazai0188/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "南砺市文化芸術アーカイブズ",
+        "url": "https://culture-archives.city.nanto.toyama.jp/culture/bunkazai/bunkazai0188/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-182052-0012": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-182052-0012",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:34+00:00",
     "name": "将監城址",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:56:34+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B0%86%E7%9B%A3%E5%9F%8E%E5%9D%80%22+%E7%A6%8F%E4%BA%95%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/shokai/bunkazai.html",
+        "status": "directory_only",
+        "url": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/shokai/bunkazai.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-202207-0037": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-202207-0037",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:55:50+00:00",
     "name": "吉野町館跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:55:50+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%90%89%E9%87%8E%E7%94%BA%E9%A4%A8%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.azumino.nagano.jp/site/kyoiku/10156.html",
+        "status": "directory_only",
+        "url": "https://www.city.azumino.nagano.jp/site/kyoiku/10156.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-221309-0003": {
     "area": "静岡県",
@@ -156,20 +194,27 @@
   },
   "castle:dir-JMH-442054-0155": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-442054-0155",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:56:35+00:00",
     "name": "蔵小野砦跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-09T15:56:35+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%94%B5%E5%B0%8F%E9%87%8E%E7%A0%A6%E8%B7%A1%22+%E5%A4%A7%E5%88%86%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 406: Not Acceptable",
+        "requestedUrl": "https://www.city.saiki.oita.jp/kiji0033505/3_3505_52505_up_m3jbbunk.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.saiki.oita.jp/kiji0033505/3_3505_52505_up_m3jbbunk.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "castle:dir-municipal-JMH-205419-0011": {
     "area": "長野県",
@@ -227,6 +272,52 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004161"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004265": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004265",
+    "lastChecked": "2026-12-09T14:55:28+00:00",
+    "name": "旧東京科学博物館本館",
+    "nextCheck": "2026-12-11T14:55:28+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "文部省博物館に起源をもつ東京博物館の震災復興施設として建設されたのが東京科学博物館本館であり、昭和三年四月に起工し、同六年九月に竣工し、同年一一月二日正式開館した。",
+          "糟谷謙三は、明治四一年名古屋高等工業学校建築科を卒業し、文部技手から大正八年文部技師となり、文部省大臣官房建築課松本出張所長などを務め、昭和三年三月上野出張所長に就いた。",
+          "東京科学博物館建築工事の目途が経った昭和六年四月営繕管財局技師に転任した。"
+        ],
+        "digest": "7553922338618b47e91a53413fda503ce7082bdf51e8ab1f3c894003fa828753",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "文部省博物館に起源をもつ東京博物館の震災復興施設として建設されたのが東京科学博物館本館であり、昭和三年四月に起工し、同六年九月に竣工し、同年一一月二日正式開館した。",
+          "設計は、文部省大臣官房建築課で、文部技師糟谷謙三が担当し、建築課上野出張所を設けて工事監督に当たった。",
+          "糟谷謙三は、明治四一年名古屋高等工業学校建築科を卒業し、文部技手から大正八年文部技師となり、文部省大臣官房建築課松本出張所長などを務め、昭和三年三月上野出張所長に就いた。",
+          "東京科学博物館建築工事の目途が経った昭和六年四月営繕管財局技師に転任した。",
+          "外装は、釉薬掛けスクラッチタイル張を基本とし、正面車寄及び、建物周囲の腰・蛇腹・笠石等に稲田産の花崗石を廻す。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "外装は、釉薬掛けスクラッチタイル張を基本とし、正面車寄及び、建物周囲の腰・蛇腹・笠石等に稲田産の花崗石を廻す。",
+          "中央広間上部の四面及び展示棟階段室天井には半円形のステインドグラスが設置されている。",
+          "旧東京科学博物館本館は、展示室はもとより、映写室付きの講堂や天体観測の赤道儀室を備えた博物館であり、我が国最初の本格的な社会教育施設としての博物館建築として、高い歴史的価値を有する。"
+        ],
+        "officialFields": {
+          "date": "昭和6",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造一部鉄骨鉄筋コンクリート造、建築面積1949.46m2、地上三階地下一階建、正面中央塔屋及び屋上赤道儀室付、正面車寄附属",
+          "year": "1931"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004265",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004265"
       }
     ],
     "status": "licensed_candidate"
@@ -300,6 +391,24 @@
         "requestedUrl": "https://www.city.hachioji.tokyo.jp/kankobunka/003/005/p005312.html",
         "status": "directory_only",
         "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/005/p005312.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:merged65-10": {
+    "area": "沖縄県",
+    "attempts": 1,
+    "id": "facility:merged65-10",
+    "lastChecked": "2026-12-09T14:54:48+00:00",
+    "name": "あまわりパーク歴史文化施設",
+    "nextCheck": "2026-12-11T14:54:48+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.uruma.lg.jp/bunka/2399.html",
+        "status": "directory_only",
+        "url": "https://www.city.uruma.lg.jp/bunka/2399.html"
       }
     ],
     "status": "no_usable_description"

@@ -52,20 +52,47 @@
   },
   "castle:dir-JMH-372013-0064": {
     "area": "香川県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-372013-0064",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:56:18+00:00",
     "name": "藤尾城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-09T15:56:18+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%97%A4%E5%B0%BE%E5%9F%8E%E8%B7%A1%22+%E9%A6%99%E5%B7%9D%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/shiteibunkazai/shiseki/fujiojoato.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/shiteibunkazai/shiseki/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/shiteibunkazai/shiseki/index.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
+  },
+  "castle:dir-JMH-435058-0022": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-435058-0022",
+    "lastChecked": "2026-12-09T14:55:44+00:00",
+    "name": "鍋城跡",
+    "nextCheck": "2026-12-09T15:55:44+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.town.taragi.lg.jp/material/files/group/3/bunkazai.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.taragi.lg.jp/material/files/group/3/bunkazai.pdf"
+      }
+    ],
+    "status": "retry"
   },
   "castle:dir-JMH-472131-0019": {
     "area": "沖縄県",
@@ -98,6 +125,107 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004205": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004205",
+    "lastChecked": "2026-12-09T14:54:54+00:00",
+    "name": "旧鍋島家住宅 隠居棟",
+    "nextCheck": "2026-12-11T14:54:54+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "bd511ec69ff9dae6d3c606adaae08b0cedc4b68aa9de3cf2cc58568e30e04012",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧鍋島家住宅は,神代城趾東側の旧武家地神代小路の北西端にある,もと神代鍋島家の住宅建築である。",
+          "主屋は,中庭を囲んで建つ玄関部,客間部,居間部,家政部で構成され,昭和5年に建てられた。",
+          "また,雲仙島原地方における代表的な近代和風住宅建築であるとともに,重要伝統的建造物群保存地区に選定された神代小路の特色である武家屋敷の構えを残し,保存地区の中核施設として,高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は,中庭を囲んで建つ玄関部,客間部,居間部,家政部で構成され,昭和5年に建てられた。",
+          "各建物は,和室を基本とし,要所に座敷飾りを備え,天井や板欄間など,各部の造作も丁寧なつくりとしている。"
+        ],
+        "officialFields": {
+          "building": "隠居棟",
+          "date": "江戸後期",
+          "era": "江戸後期",
+          "structure": "木造、建築面積50.39平方メートル、茅葺(鉄板仮葺)、北面庇付、東面浴室部附属、南面主屋に接続",
+          "year": "1751-1829"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004205",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004205"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004306": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004306",
+    "lastChecked": "2026-12-09T14:55:58+00:00",
+    "name": "石岡第一発電所施設 水槽余水路",
+    "nextCheck": "2026-12-11T14:55:58+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。"
+        ],
+        "digest": "83616da5fe095a23cb70f595ca9be0626b008da345f0865cb2bb0331698427b0",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。",
+          "とりわけ本館は、わが国に現存する最古級の鉄筋コンクリート造建築物として貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。"
+        ],
+        "officialFields": {
+          "building": "水槽余水路",
+          "date": "明治44",
+          "era": "明治",
+          "structure": "石造及び鉄筋コンクリート造、延長212.7m、水槽排砂路、水槽・調圧水槽間水抜路及び減勢池附属",
+          "year": "1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004306",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004306"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:guide-Q2968342-6371": {
+    "area": "沖縄県",
+    "attempts": 1,
+    "id": "facility:guide-Q2968342-6371",
+    "lastChecked": "2026-12-09T14:54:58+00:00",
+    "name": "浦添グスク・ようどれ館",
+    "nextCheck": "2026-12-11T14:54:58+00:00",
+    "observations": [
+      {
+        "digest": "f06b2348e75bd41e55d51d89c4d725d212087cb40dbf21f6224af4f51d0fa970",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.urasoe.lg.jp/doc/609e78e23d59ae2434bfe4c6/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "浦添グスク・ようどれ館ご利用案内 | 浦添市",
+        "url": "https://www.city.urasoe.lg.jp/doc/609e78e23d59ae2434bfe4c6/"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:hk-20261209-esashi-sekikawa": {
     "area": "北海道",

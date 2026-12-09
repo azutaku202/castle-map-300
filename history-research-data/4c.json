@@ -17,37 +17,54 @@
   },
   "castle:77": {
     "area": "香川県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:77",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:55:58+00:00",
     "name": "高松城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:55:58+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%AB%98%E6%9D%BE%E5%9F%8E%22+%E9%A6%99%E5%B7%9D%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "922074d18c39476ae7ba79a6d15c7ff2bcf76888dfd207e7b3c90b57f90f5c23",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/kosodate/bunka/bunkazai/shiteibunkazai/kenzo/siro.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "高松城｜高松市",
+        "url": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/kosodate/bunka/bunkazai/shiteibunkazai/kenzo/siro.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-JMH-102016-0042": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-102016-0042",
-    "lastChecked": "2026-12-09T14:39:13+00:00",
+    "lastChecked": "2026-12-09T14:56:15+00:00",
     "name": "深津坂田城跡（深津館）",
-    "nextCheck": "2026-12-11T14:39:13+00:00",
+    "nextCheck": "2026-12-13T14:56:15+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B7%B1%E6%B4%A5%E5%9D%82%E7%94%B0%E5%9F%8E%E8%B7%A1%EF%BC%88%E6%B7%B1%E6%B4%A5%E9%A4%A8%EF%BC%89%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/bunkazaihogo/gyomu/3/2/5106.html",
+        "status": "directory_only",
+        "url": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/bunkazaihogo/gyomu/3/2/5106.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:site-izumi-fumoto": {
     "area": "鹿児島県",
@@ -67,6 +84,49 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%87%BA%E6%B0%B4%E9%BA%93%22+%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:hk-directory-20261209-100": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-100",
+    "lastChecked": "2026-12-09T14:55:26+00:00",
+    "name": "幕別町ふるさと館",
+    "nextCheck": "2026-12-11T14:55:26+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.makubetsu.lg.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.makubetsu.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:m83-taku": {
+    "area": "佐賀県",
+    "attempts": 1,
+    "id": "facility:m83-taku",
+    "lastChecked": "2026-12-09T14:54:49+00:00",
+    "name": "多久市郷土資料館・先覚者資料館・歴史民俗資料館",
+    "nextCheck": "2026-12-11T14:54:49+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.taku.lg.jp/soshiki/20/2207.html",
+        "status": "directory_only",
+        "url": "https://www.city.taku.lg.jp/soshiki/20/2207.html"
       }
     ],
     "status": "no_usable_description"

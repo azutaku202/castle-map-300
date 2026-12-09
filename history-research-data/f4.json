@@ -1,20 +1,27 @@
 {
   "castle:dir-JMH-382019-0083": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382019-0083",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:56:56+00:00",
     "name": "泰山城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:56:56+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B3%B0%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/bunkazai.html",
+        "status": "directory_only",
+        "url": "https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/bunkazai.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "facility:bunka-102-00003845": {
     "area": "岩手県",
@@ -64,6 +71,48 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:bunka-102-00004347": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004347",
+    "lastChecked": "2026-12-09T14:56:22+00:00",
+    "name": "旧魚梁瀬森林鉄道施設 平瀬隧道",
+    "nextCheck": "2026-12-11T14:56:22+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。"
+        ],
+        "digest": "6957a22f8fafb425c63630fcd2f9aaa142dbec57b848662c407bcf679a9556ab",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。",
+          "わが国最初期の森林鉄道施設の一つであり,通常の鉄道構造物とは異なる構法や規模で建設された橋梁や隧道が,旧態を良好に保持しながらまとまって残り,林業技術史上,貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。",
+          "わが国最初期の森林鉄道施設の一つであり,通常の鉄道構造物とは異なる構法や規模で建設された橋梁や隧道が,旧態を良好に保持しながらまとまって残り,林業技術史上,貴重である。",
+          "また,二股橋と堀ヶ生橋はそれぞれ無筋コンクリート造及び充腹式鉄筋コンクリート造橋梁として,近代における最大級の径間を実現した構造物であり,コンクリート技術史上,高い価値がある。"
+        ],
+        "officialFields": {
+          "building": "平瀬隧道",
+          "date": "明治44",
+          "era": "明治",
+          "structure": "石造隧道、延長70.6m、西坑門翼壁附属",
+          "year": "1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004347",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004347"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:dir-JMH-192104-0001": {
     "area": "山梨県",
     "attempts": 1,
@@ -106,11 +155,11 @@
   },
   "facility:municipal-JMH-112321-0007": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-112321-0007",
-    "lastChecked": "2026-12-09T14:45:20+00:00",
+    "lastChecked": "2026-12-09T14:56:14+00:00",
     "name": "並木五郎平の墓",
-    "nextCheck": "2026-12-09T15:45:20+00:00",
+    "nextCheck": "2026-12-13T14:56:14+00:00",
     "observations": [
       {
         "discovered": [
@@ -119,6 +168,13 @@
         "requestedUrl": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/bunkazai/1006058.html",
         "status": "directory_only",
         "url": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/bunkazai/1006058.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/bunkazai/1002311/1006134.html",
+        "status": "directory_only",
+        "url": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/bunkazai/1002311/1006134.html"
       }
     ],
     "status": "source_found"

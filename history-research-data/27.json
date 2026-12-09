@@ -84,20 +84,27 @@
   },
   "castle:dir-JMH-202207-0132": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-202207-0132",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:47+00:00",
     "name": "長尾城址",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:56:47+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%95%B7%E5%B0%BE%E5%9F%8E%E5%9D%80%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.azumino.nagano.jp/site/kyoiku/10156.html",
+        "status": "directory_only",
+        "url": "https://www.city.azumino.nagano.jp/site/kyoiku/10156.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-222160-0035": {
     "area": "静岡県",
@@ -239,6 +246,136 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003895"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004309": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004309",
+    "lastChecked": "2026-12-09T14:56:01+00:00",
+    "name": "石岡第一発電所施設 本館旧変圧器室",
+    "nextCheck": "2026-12-11T14:56:01+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。"
+        ],
+        "digest": "c8380f96ff1ea93057bbdeaa224eab41030e1e7fae00f8d7430387ae36da59fc",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。",
+          "とりわけ本館は、わが国に現存する最古級の鉄筋コンクリート造建築物として貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。"
+        ],
+        "officialFields": {
+          "building": "本館旧変圧器室",
+          "date": "明治44",
+          "era": "明治",
+          "structure": "鉄筋コンクリート造、建築面積139.25m2、鉄板葺、東面発電機室に接続",
+          "year": "1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004309",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004309"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004352": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004352",
+    "lastChecked": "2026-12-09T14:56:27+00:00",
+    "name": "旧魚梁瀬森林鉄道施設 小島橋",
+    "nextCheck": "2026-12-11T14:56:27+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。"
+        ],
+        "digest": "6cfae79839cd69f4ee372e739d4138b55a4029eddb48292a2c80d329e543c108",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。",
+          "わが国最初期の森林鉄道施設の一つであり,通常の鉄道構造物とは異なる構法や規模で建設された橋梁や隧道が,旧態を良好に保持しながらまとまって残り,林業技術史上,貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。",
+          "わが国最初期の森林鉄道施設の一つであり,通常の鉄道構造物とは異なる構法や規模で建設された橋梁や隧道が,旧態を良好に保持しながらまとまって残り,林業技術史上,貴重である。",
+          "また,二股橋と堀ヶ生橋はそれぞれ無筋コンクリート造及び充腹式鉄筋コンクリート造橋梁として,近代における最大級の径間を実現した構造物であり,コンクリート技術史上,高い価値がある。"
+        ],
+        "officialFields": {
+          "building": "小島橋",
+          "date": "昭和7",
+          "era": "昭和",
+          "year": "1932"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004352",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004352"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004388": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004388",
+    "lastChecked": "2026-12-09T14:56:46+00:00",
+    "name": "石谷家住宅 主屋",
+    "nextCheck": "2026-12-11T14:56:46+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "石谷家住宅は、大正八年から昭和四年にかけて既存建物の一部を再利用しながら屋敷全体の造営が行われ、設計監督は鳥取市出身の田中力蔵が務めた。",
+          "三号・四号蔵は、大正一一年の建築で、明治一三年に建築された四号蔵を再利用し、その南側に三号蔵を新築して一体としたものである。",
+          "大工小屋は大正一一年の建築で、桁行二〇・一メートル、梁間五・八メートル、木造二階建、切妻造、桟瓦葺である。",
+          "この他、敷地東面の裏門は大正一五年建築で、一間薬医門、切妻造、桟瓦葺である。"
+        ],
+        "digest": "5ed78ddccd706e7216154d1bf21ae3024151b9c5433a99b2df3d604cfc12af1d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "石谷家住宅 八棟 主屋、座敷棟、家族棟、一号蔵、二号蔵、三号・四号蔵、五号・六号蔵、七号蔵、土地 石谷家は、鳥取と姫路を結ぶ智頭往来智頭宿のほぼ中央に所在する。",
+          "元禄年間(一六八八~一七〇四)に鳥取城下から移転したとされ、「塩屋」と号して米や醸造品を扱った商家で地主経営も行っていたが、明治以降林業経営を拡大した。",
+          "石谷家住宅は、大正八年から昭和四年にかけて既存建物の一部を再利用しながら屋敷全体の造営が行われ、設計監督は鳥取市出身の田中力蔵が務めた。",
+          "三号・四号蔵は、大正一一年の建築で、明治一三年に建築された四号蔵を再利用し、その南側に三号蔵を新築して一体としたものである。",
+          "大工小屋は大正一一年の建築で、桁行二〇・一メートル、梁間五・八メートル、木造二階建、切妻造、桟瓦葺である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "石谷家住宅 八棟 主屋、座敷棟、家族棟、一号蔵、二号蔵、三号・四号蔵、五号・六号蔵、七号蔵、土地 石谷家は、鳥取と姫路を結ぶ智頭往来智頭宿のほぼ中央に所在する。",
+          "石谷家住宅は、大正八年から昭和四年にかけて既存建物の一部を再利用しながら屋敷全体の造営が行われ、設計監督は鳥取市出身の田中力蔵が務めた。",
+          "山裾の広大な敷地の中央に主屋を南面して構え、座敷棟と家族棟を、主屋東側の和風庭園を臨むように配している。",
+          "また主屋後方や敷地西辺に土蔵が並び建ち、東辺では外塀や門などを廻らして敷地を区切る。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "昭和3",
+          "era": "昭和",
+          "structure": "木造、建築面積三五〇・七七平方メートル、二階建、入母屋造、桟瓦葺",
+          "year": "1928"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004388",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004388"
       }
     ],
     "status": "licensed_candidate"
@@ -461,5 +598,26 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-rebun-museum": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:reg-20261209-rebun-museum",
+    "lastChecked": "2026-12-09T14:55:34+00:00",
+    "name": "礼文町郷土資料館",
+    "nextCheck": "2026-12-11T14:55:34+00:00",
+    "observations": [
+      {
+        "digest": "cd11b4e5921863ebf23d93b87fe7a1adaf909f379eb2217835165ed2d55df3dd",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.rebun.hokkaido.jp/kyoiku/detail/00000523.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "礼文町郷土資料館 | 礼文町教育委員会",
+        "url": "https://www.town.rebun.hokkaido.jp/kyoiku/detail/00000523.html"
+      }
+    ],
+    "status": "source_found"
   }
 }

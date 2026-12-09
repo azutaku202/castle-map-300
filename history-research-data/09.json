@@ -125,20 +125,29 @@
   },
   "castle:dir-JMH-382078-0090": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382078-0090",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:55:56+00:00",
     "name": "橘城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-09T15:55:56+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A9%98%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.ozu.ehime.jp/site/bunkazai/32195.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ozu.ehime.jp/site/bunkazai/11560.html",
+        "status": "directory_only",
+        "url": "https://www.city.ozu.ehime.jp/site/bunkazai/11560.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "castle:dir-municipal-JMH-212032-0134": {
     "area": "岐阜県",
@@ -198,6 +207,100 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004223": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004223",
+    "lastChecked": "2026-12-09T14:55:02+00:00",
+    "name": "旧千葉家住宅（岩手県遠野市綾織町） 石蔵",
+    "nextCheck": "2026-12-11T14:55:02+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "0bc65b59fe33ccca4856efec501c4f907817c9c90b0adb14405d9ef869afe3ce",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "天保年間に主屋が建設され、大正末期頃までに現在のような屋敷構えが整った。",
+          "また主屋の周囲には、江戸末期から大正期にかけて建設された附属建物が残り、その特異な敷地構成とともに豪農の屋敷構えをよく保っている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "天保年間に主屋が建設され、大正末期頃までに現在のような屋敷構えが整った。",
+          "主屋は、馬屋を前面に張り出してL形平面とする、いわゆる南部の曲り屋形式の民家で、主屋の座敷では面皮材の棹縁を使用するなど、瀟洒な意匠を見せている。",
+          "また主屋の周囲には、江戸末期から大正期にかけて建設された附属建物が残り、その特異な敷地構成とともに豪農の屋敷構えをよく保っている。"
+        ],
+        "officialFields": {
+          "building": "石蔵",
+          "date": "大正末期",
+          "era": "大正",
+          "structure": "石造、桁行4.9m、梁間3.9m、二階建、切妻造、桟瓦葺、東面庇付、鉄板葺",
+          "year": "1912-1925"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004223",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004223"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004403": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004403",
+    "lastChecked": "2026-12-09T14:57:00+00:00",
+    "name": "草野家住宅 主屋",
+    "nextCheck": "2026-12-11T14:57:00+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "寛永一八年(一六四一)に豆田に居を構えたのを創始と伝え、元禄九年(一六九六)に、三丁目の通りに東面する現屋敷地の北半部に移り、享保年間(一七一六~一七三六)に分家が南隣の土地に屋敷を構え、降って一八世紀末期に北側の本家が途絶えたあと、南側の分家が北側の屋敷地を併合して草野本家となった。",
+          "一九世紀前期に新座敷部を、慶応二年(一八六六)に隠宅部を建て、さらに明治八年に客間部を増築して隠宅部や新座敷部と繋ぎ、またその間、屋敷地後方に北蔵と隠宅蔵が建てられ、現在の屋敷構えがほぼ整ったとみられる。",
+          "座敷蔵は、瓦銘により享保一六年(一七三一)の建築と判り、桁行一五・八メートル、梁間六・六メートル、土蔵造、一部二階建、切妻造、本瓦葺である。",
+          "日田市豆田町伝統的建造物群保存地区の中核となる住宅で、主屋とともに江戸時代後期に建築された座敷や土蔵が完存しており、宅地と併せて保存を図る。"
+        ],
+        "digest": "be1fac0cfa5f39b4c3f2a7c95fd8c7fe5741ff7c6dbdbb662f7b4f899de9b8a5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "草野家住宅 四棟 主屋、座敷蔵、北蔵、隠宅蔵、土地 草野家住宅は、居蔵造の町家が軒を連ねる日田市豆田町伝統的建造物群保存地区の南西部に所在する。",
+          "寛永一八年(一六四一)に豆田に居を構えたのを創始と伝え、元禄九年(一六九六)に、三丁目の通りに東面する現屋敷地の北半部に移り、享保年間(一七一六~一七三六)に分家が南隣の土地に屋敷を構え、降って一八世紀末期に北側の本家が途絶えたあと、南側の分家が北側の屋敷地を併合して草野本家となった。",
+          "元禄移転後に座敷蔵が建てられ、降って安永元年(一七七二)に豆田でおきた大火の後に両家とも敷地前面に主屋を再建したものとみられる。",
+          "一九世紀前期に新座敷部を、慶応二年(一八六六)に隠宅部を建て、さらに明治八年に客間部を増築して隠宅部や新座敷部と繋ぎ、またその間、屋敷地後方に北蔵と隠宅蔵が建てられ、現在の屋敷構えがほぼ整ったとみられる。",
+          "座敷蔵は、瓦銘により享保一六年(一七三一)の建築と判り、桁行一五・八メートル、梁間六・六メートル、土蔵造、一部二階建、切妻造、本瓦葺である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "草野家住宅 四棟 主屋、座敷蔵、北蔵、隠宅蔵、土地 草野家住宅は、居蔵造の町家が軒を連ねる日田市豆田町伝統的建造物群保存地区の南西部に所在する。",
+          "主屋は、店舗部、玄関部、仏間部、新座敷部、隠宅部、客間部からなり、南側に建つ家具蔵との間に門を開く。",
+          "元禄移転後に座敷蔵が建てられ、降って安永元年(一七七二)に豆田でおきた大火の後に両家とも敷地前面に主屋を再建したものとみられる。",
+          "その後の屋敷併合を経て、隣り合う居蔵造の主屋を一体化したのが現在の店舗部と玄関部である。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "江戸後期",
+          "era": "江戸後期",
+          "structure": "店舗部、玄関部、仏間部、新座敷部、隠宅部、客間部からなる 店舗部 桁行一三・七メートル、梁間一四・一メートル、一部二階建 、切妻造、南面門附属、桟瓦葺 玄関部 桁行一三・五メートル、梁間六・〇メートル、二階建、切妻 造、西面隠宅控附属、南面店舗部に接続、本瓦葺及び桟瓦葺 仏間部 桁行八・九メートル、梁間五・九メートル、切妻造、南面化 粧部屋附属、東面店舗部に接続、桟瓦葺 新座敷部 桁行八・八メートル、梁間六・三メートル、切妻造、西面 湯殿及び便所附属、東面客間部に接続、桟瓦葺 隠宅部 桁行六・七メートル、梁間五・七メートル、切妻造、西面湯 殿及び便所附属、東面玄関部に接続、桟瓦葺 客間部 桁行九・六メートル、梁間三・九メートル、二階建、寄棟造 及び切妻造、北面茶室附属、東面店舗部に接続、桟瓦葺",
+          "year": "1751-1829"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004403",
+        "schoolConnections": [
+          {
+            "evidence": "日田市豆田町伝統的建造物群保存地区の中核となる住宅で、主屋とともに江戸時代後期に建築された座敷や土蔵が完存しており、宅地と併せて保存を図る。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004403"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:hist-20261209-kikuya": {
     "area": "山口県",

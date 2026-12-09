@@ -1,20 +1,34 @@
 {
   "castle:223": {
     "area": "エストニア",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:223",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:55:55+00:00",
     "name": "トームペア城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:55:55+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%88%E3%83%BC%E3%83%A0%E3%83%9A%E3%82%A2%E5%9F%8E%22+%E3%82%A8%E3%82%B9%E3%83%88%E3%83%8B%E3%82%A2&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/822",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/822"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/822/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/822/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-104094-0007": {
     "area": "群馬県",
@@ -35,37 +49,70 @@
   },
   "castle:dir-JMH-142140-0004": {
     "area": "神奈川県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-142140-0004",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:55+00:00",
     "name": "上杉館跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-09T15:56:55+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%8A%E6%9D%89%E9%A4%A8%E8%B7%A1%22+%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.isehara.kanagawa.jp/bunkazai/docs/2013060300308/"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.isehara.kanagawa.jp/bunkazai/docs/2013121600057/",
+        "status": "directory_only",
+        "url": "https://www.city.isehara.kanagawa.jp/bunkazai/docs/2013121600057/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
+  },
+  "castle:dir-JMH-162019-0142": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-162019-0142",
+    "lastChecked": "2026-12-09T14:54:55+00:00",
+    "name": "尾畑城跡",
+    "nextCheck": "2026-12-11T14:54:55+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/007/457/bunkazaiichiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/007/457/bunkazaiichiran.pdf"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-342041-0036": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-342041-0036",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:56:15+00:00",
     "name": "堀越城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:56:15+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A0%80%E8%B6%8A%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.mihara.hiroshima.jp/site/kyouiku/si-sitei.html",
+        "status": "directory_only",
+        "url": "https://www.city.mihara.hiroshima.jp/site/kyouiku/si-sitei.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-bunka-401-00003994": {
     "area": "兵庫県",
@@ -186,6 +233,31 @@
       }
     ],
     "status": "source_found"
+  },
+  "facility:m84-fukuoka-kurate": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:m84-fukuoka-kurate",
+    "lastChecked": "2026-12-09T14:55:25+00:00",
+    "name": "鞍手町歴史民俗博物館",
+    "nextCheck": "2026-12-11T14:55:25+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kurate.lg.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.kurate.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://museum.bunka.go.jp/guide/",
+        "status": "directory_only",
+        "url": "https://museum.bunka.go.jp/guide/"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:municipal-JMH-212032-0189": {
     "area": "岐阜県",

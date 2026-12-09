@@ -1,20 +1,34 @@
 {
   "castle:240": {
     "area": "スイス",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:240",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:03+00:00",
     "name": "ベリンツォーナ3城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:03+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%99%E3%83%AA%E3%83%B3%E3%83%84%E3%82%A9%E3%83%BC%E3%83%8A3%E5%9F%8E%22+%E3%82%B9%E3%82%A4%E3%82%B9&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/884",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/884"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/884/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/884/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:54": {
     "area": "大阪府",
@@ -28,6 +42,24 @@
         "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1792",
         "status": "identity_mismatch",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1792"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "castle:dir-JMH-023027-0004": {
+    "area": "青森県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-023027-0004",
+    "lastChecked": "2026-12-09T14:55:21+00:00",
+    "name": "大開城跡",
+    "nextCheck": "2026-12-11T14:55:21+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.imabetsu.lg.jp/education/bunka/oobiraki.html",
+        "status": "directory_only",
+        "url": "https://www.town.imabetsu.lg.jp/education/bunka/oobiraki.html"
       }
     ],
     "status": "no_usable_description"
@@ -81,6 +113,44 @@
       }
     ],
     "status": "no_usable_description"
+  },
+  "facility:bunka-102-00004278": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004278",
+    "lastChecked": "2026-12-09T14:55:32+00:00",
+    "name": "舞鶴旧鎮守府倉庫施設 舞鶴海軍兵器廠弾丸庫並小銃庫",
+    "nextCheck": "2026-12-11T14:55:32+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "舞鶴鎮守府は明治34年に開庁され、魚形水雷庫、予備艦兵器庫、弾丸庫並小銃庫、雑器庫並預兵器庫の4棟は、舞鶴海軍兵器廠の武器倉庫として、需品庫3棟は、舞鶴海軍需品庫の需品倉庫として、開庁後明治36年までに建設された。"
+        ],
+        "digest": "c36e6869ac105801b2649a659eb84bbcb9f6ac3353586ecc1dd78e8793169c26",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "舞鶴鎮守府は明治34年に開庁され、魚形水雷庫、予備艦兵器庫、弾丸庫並小銃庫、雑器庫並預兵器庫の4棟は、舞鶴海軍兵器廠の武器倉庫として、需品庫3棟は、舞鶴海軍需品庫の需品倉庫として、開庁後明治36年までに建設された。",
+          "また舞鶴海軍兵器廠魚形水雷庫は、現存最古級の鉄骨造建築であり、建築技術史上の高い価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "舞鶴海軍兵器廠弾丸庫並小銃庫",
+          "date": "明治35",
+          "era": "明治",
+          "structure": "煉瓦造、建築面積七五六・○五平方メートル、二階建、桟瓦葺(内装を除く)",
+          "year": "1902"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004278",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004278"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:hk-directory-20261209-019": {
     "area": "北海道",
@@ -170,11 +240,11 @@
   },
   "facility:municipal-JMH-432067-0010": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:municipal-JMH-432067-0010",
-    "lastChecked": "2026-12-09T14:39:54+00:00",
+    "lastChecked": "2026-12-09T14:55:54+00:00",
     "name": "伝左山古墳",
-    "nextCheck": "2026-12-09T15:39:54+00:00",
+    "nextCheck": "2026-12-13T14:55:54+00:00",
     "observations": [
       {
         "discovered": [
@@ -189,6 +259,13 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BC%9D%E5%B7%A6%E5%B1%B1%E5%8F%A4%E5%A2%B3%22+%E7%86%8A%E6%9C%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.tamana.lg.jp/q/aview/344/517.html",
+        "status": "directory_only",
+        "url": "https://www.city.tamana.lg.jp/q/aview/344/517.html"
       }
     ],
     "status": "source_found"

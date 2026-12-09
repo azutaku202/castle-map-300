@@ -117,62 +117,101 @@
     ],
     "status": "access_restricted"
   },
+  "castle:dir-JMH-252123-0005": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-252123-0005",
+    "lastChecked": "2026-12-09T14:54:49+00:00",
+    "name": "大溝城跡",
+    "nextCheck": "2026-12-11T14:54:49+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.takashima.lg.jp/material/files/group/75/kouhan.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.takashima.lg.jp/material/files/group/75/kouhan.pdf"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "castle:dir-JMH-382078-0094": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382078-0094",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:57:01+00:00",
     "name": "八黒城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:57:01+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%85%AB%E9%BB%92%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ozu.ehime.jp/site/bunkazai/11560.html",
+        "status": "directory_only",
+        "url": "https://www.city.ozu.ehime.jp/site/bunkazai/11560.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-municipal-JMH-112186-0014": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-municipal-JMH-112186-0014",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T14:56:11+00:00",
     "name": "増田氏館跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T14:56:11+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A2%97%E7%94%B0%E6%B0%8F%E9%A4%A8%E8%B7%A1%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/fukayashishiteinobunkazai/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/fukayashishiteinobunkazai/index.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-nihonisan-1544": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-nihonisan-1544",
-    "lastChecked": "2026-12-09T14:35:03+00:00",
+    "lastChecked": "2026-12-09T14:56:25+00:00",
     "name": "怪島城跡",
-    "nextCheck": "2026-12-10T14:35:03+00:00",
+    "nextCheck": "2026-12-13T14:56:25+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2519/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2519/"
-      },
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%80%AA%E5%B3%B6%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2519/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2519/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.imabari.ehime.jp/bunka/bunkazai/bunkazai/onisi.html",
+        "status": "directory_only",
+        "url": "https://www.city.imabari.ehime.jp/bunka/bunkazai/bunkazai/onisi.html"
       }
     ],
-    "status": "retry"
+    "status": "access_restricted"
   },
   "castle:site-yanagawa-date": {
     "area": "福島県",
@@ -334,5 +373,23 @@
       }
     ],
     "status": "retry"
+  },
+  "facility:reg-20261209-shodo-stone": {
+    "area": "香川県",
+    "attempts": 1,
+    "id": "facility:reg-20261209-shodo-stone",
+    "lastChecked": "2026-12-09T14:55:39+00:00",
+    "name": "大坂城石垣石丁場跡（小豆島石丁場跡）",
+    "nextCheck": "2026-12-11T14:55:39+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.shodoshima.lg.jp/kanko/other_info/tradition/bunkazai/3488.html",
+        "status": "directory_only",
+        "url": "https://www.town.shodoshima.lg.jp/kanko/other_info/tradition/bunkazai/3488.html"
+      }
+    ],
+    "status": "no_usable_description"
   }
 }

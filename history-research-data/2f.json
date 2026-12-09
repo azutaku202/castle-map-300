@@ -33,6 +33,26 @@
     ],
     "status": "no_registered_individual_source"
   },
+  "castle:dir-JMH-072095-0029": {
+    "area": "福島県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-072095-0029",
+    "lastChecked": "2026-12-09T14:54:50+00:00",
+    "name": "常盤城跡",
+    "nextCheck": "2026-12-09T15:54:50+00:00",
+    "observations": [
+      {
+        "discovered": [
+          "https://www.city.tamura.lg.jp/soshiki/30/assets/051 常盤城跡.pdf"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.tamura.lg.jp/soshiki/30/bunkazai.html",
+        "status": "directory_only",
+        "url": "https://www.city.tamura.lg.jp/soshiki/30/bunkazai.html"
+      }
+    ],
+    "status": "source_found"
+  },
   "castle:dir-JMH-112151-0012": {
     "area": "埼玉県",
     "attempts": 1,
@@ -103,20 +123,26 @@
   },
   "castle:dir-JMH-342050-0067": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-342050-0067",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T14:55:54+00:00",
     "name": "一ノ城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T14:55:54+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%80%E3%83%8E%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/58347.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/58347.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "facility:bunka-102-00003889": {
     "area": "東京都",

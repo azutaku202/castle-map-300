@@ -51,20 +51,29 @@
   },
   "castle:dir-JMH-422053-0010": {
     "area": "長崎県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-422053-0010",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:56:33+00:00",
     "name": "大村純忠終焉の居館跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-09T15:56:33+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%A7%E6%9D%91%E7%B4%94%E5%BF%A0%E7%B5%82%E7%84%89%E3%81%AE%E5%B1%85%E9%A4%A8%E8%B7%A1%22+%E9%95%B7%E5%B4%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.city.omura.nagasaki.jp/kankou/kanko/spot/rekishi/shiseki/sumitadashisekikoen.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.omura.nagasaki.jp/bunka/kyoiku/bunka/bunkazai/siteiitiran.html",
+        "status": "directory_only",
+        "url": "https://www.city.omura.nagasaki.jp/bunka/kyoiku/bunka/bunkazai/siteiitiran.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found"
   },
   "facility:bunka-102-00004027": {
     "area": "群馬県",
@@ -94,6 +103,79 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004027"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004204": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004204",
+    "lastChecked": "2026-12-09T14:54:53+00:00",
+    "name": "旧鍋島家住宅 御座敷",
+    "nextCheck": "2026-12-11T14:54:53+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "c585904bb7f4aeed8fd74a9a95116bae4fb60f230984f05b840b4c90022ca08d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧鍋島家住宅は,神代城趾東側の旧武家地神代小路の北西端にある,もと神代鍋島家の住宅建築である。",
+          "主屋は,中庭を囲んで建つ玄関部,客間部,居間部,家政部で構成され,昭和5年に建てられた。",
+          "また,雲仙島原地方における代表的な近代和風住宅建築であるとともに,重要伝統的建造物群保存地区に選定された神代小路の特色である武家屋敷の構えを残し,保存地区の中核施設として,高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は,中庭を囲んで建つ玄関部,客間部,居間部,家政部で構成され,昭和5年に建てられた。",
+          "各建物は,和室を基本とし,要所に座敷飾りを備え,天井や板欄間など,各部の造作も丁寧なつくりとしている。"
+        ],
+        "officialFields": {
+          "building": "御座敷",
+          "date": "明治中期",
+          "era": "明治",
+          "structure": "木造、建築面積141.76平方メートル、桟瓦葺、西面雪隠附属、東面主屋に接続",
+          "year": "1868-1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004204",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004204"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004296": {
+    "area": "秋田県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004296",
+    "lastChecked": "2026-12-09T14:55:48+00:00",
+    "name": "金家住宅 和館",
+    "nextCheck": "2026-12-11T14:55:48+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "3d1de3d25f859e2ba763154953a17a0f044d072e97f1b8f5dadb3ef56329b179",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "和館",
+          "date": "昭和3頃",
+          "era": "昭和",
+          "structure": "木造、建築面積155.47m2、二階建、鉄板葺、西面廊下附属、南面洋館に接続",
+          "year": "1928頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004296",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004296"
       }
     ],
     "status": "licensed_candidate"

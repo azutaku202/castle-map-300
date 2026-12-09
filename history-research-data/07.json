@@ -85,20 +85,26 @@
   },
   "castle:dir-JMH-202037-0057": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-202037-0057",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:55:50+00:00",
     "name": "天白城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T14:55:50+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%A9%E7%99%BD%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.ueda.nagano.jp/uploaded/attachment/83335.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.ueda.nagano.jp/uploaded/attachment/83335.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-322075-0030": {
     "area": "島根県",
@@ -239,6 +245,53 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004181"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004287": {
+    "area": "秋田県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004287",
+    "lastChecked": "2026-12-09T14:55:39+00:00",
+    "name": "金家住宅 洋館",
+    "nextCheck": "2026-12-11T14:55:39+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "長岐禎三は、明治四五年に秋田県立秋田工業学校(現秋田県立秋田工業高校)建築科を卒業、仙台逓信局営繕部を経て、大正一一年から同一四年まで秋田県庁に勤務し、同一五年、秋田市内に長岐建築事務所を開所した。",
+          "このような外観構成の住宅は、「平和記念東京博覧会」(大正一一年)の出品作品や、旧徳川邸(軽井沢町)などの「あめりか屋」による住宅などが著名で、当時、郊外住宅や別荘建築として建てられた。"
+        ],
+        "digest": "d148981d858008f80fafac16d54b460f9b24e1a8a4ffb17c4311850cab062919",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "設計は秋田県の技手を務めた長岐禎三とされ、工事監督は小寺榮之助、大工棟梁は小寺茂吉である。",
+          "長岐禎三は、明治四五年に秋田県立秋田工業学校(現秋田県立秋田工業高校)建築科を卒業、仙台逓信局営繕部を経て、大正一一年から同一四年まで秋田県庁に勤務し、同一五年、秋田市内に長岐建築事務所を開所した。",
+          "このような外観構成の住宅は、「平和記念東京博覧会」(大正一一年)の出品作品や、旧徳川邸(軽井沢町)などの「あめりか屋」による住宅などが著名で、当時、郊外住宅や別荘建築として建てられた。",
+          "金家住宅洋館は、大正期の郊外住宅や別荘建築にみられた洋風住宅の瀟洒な意匠を志向しつつ、内部では畳敷を導入して床座の起居様式を積極的に取入れている。",
+          "【参考文献】 『秋田県近代和風建築総合調査報告書』(秋田県教育委員会 二○○四年)"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "設計は秋田県の技手を務めた長岐禎三とされ、工事監督は小寺榮之助、大工棟梁は小寺茂吉である。",
+          "洋館は、木造二階建、桁行一二・七メートル、梁間一四・六メートル、切妻造、銅板葺で、急勾配の大屋根の前後に切妻破風と屋根窓をつけ、小屋組は洋小屋とする。",
+          "瘤出し仕上の凝灰岩切石積基礎に建ち、外壁は、一階では基部に反りをもたせた下見板張とし、二階をドイツ壁、妻壁をハーフティンバーとする。",
+          "洋館の外壁は、窓枠を白色や水色、軒廻りや破風板を緑色のペンキで塗分け、内部の扉と階段廻りは水色やベージュのペンキ塗、またはワニス塗とする。"
+        ],
+        "officialFields": {
+          "building": "洋館",
+          "date": "大正14",
+          "era": "大正",
+          "structure": "木造、建築面積165.93m2、二階建、東面庇付、銅板葺",
+          "year": "1925"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004287",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004287"
       }
     ],
     "status": "licensed_candidate"

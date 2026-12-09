@@ -35,20 +35,27 @@
   },
   "castle:232": {
     "area": "ギリシャ",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:232",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:55:56+00:00",
     "name": "ミケーネのアクロポリス",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:55:56+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%9F%E3%82%B1%E3%83%BC%E3%83%8D%E3%81%AE%E3%82%A2%E3%82%AF%E3%83%AD%E3%83%9D%E3%83%AA%E3%82%B9%22+%E3%82%AE%E3%83%AA%E3%82%B7%E3%83%A3&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/941/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/941/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-112313-0007": {
     "area": "埼玉県",
@@ -146,13 +153,21 @@
   },
   "facility:dir-JMH-442054-0078": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:dir-JMH-442054-0078",
-    "lastChecked": "2026-12-09T14:42:24+00:00",
+    "lastChecked": "2026-12-09T14:57:01+00:00",
     "name": "西南の役津島畑古戦場",
-    "nextCheck": "2026-12-11T14:42:24+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T15:57:01+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 406: Not Acceptable",
+        "requestedUrl": "https://www.city.saiki.oita.jp/kiji0033505/3_3505_52505_up_m3jbbunk.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.saiki.oita.jp/kiji0033505/3_3505_52505_up_m3jbbunk.pdf"
+      }
+    ],
+    "status": "retry"
   },
   "facility:guide-274-6300": {
     "area": "フランス",

@@ -77,20 +77,27 @@
   },
   "castle:dir-JMH-152226-0295": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-152226-0295",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T14:56:53+00:00",
     "name": "顕法寺城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-09T15:56:53+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%A1%95%E6%B3%95%E5%AF%BA%E5%9F%8E%E8%B7%A1%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.joetsu.niigata.jp/uploaded/attachment/277869.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/277869.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry"
   },
   "castle:dir-JMH-182010-0015": {
     "area": "福井県",
@@ -111,20 +118,45 @@
   },
   "castle:dir-JMH-382027-0047": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382027-0047",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:55:49+00:00",
     "name": "丸山城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:55:49+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%B8%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.imabari.ehime.jp/bunka/bunkazai/bunkazai/tamagawa.html",
+        "status": "directory_only",
+        "url": "https://www.city.imabari.ehime.jp/bunka/bunkazai/bunkazai/tamagawa.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
+  },
+  "castle:dir-JMH-393878-0004": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-393878-0004",
+    "lastChecked": "2026-12-09T14:55:31+00:00",
+    "name": "加牟曽宇城跡",
+    "nextCheck": "2026-12-09T15:55:31+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.town.niyodogawa.lg.jp/download/?t=LD&id=2971&fid=20062",
+        "status": "unavailable",
+        "url": "https://www.town.niyodogawa.lg.jp/download/?t=LD&id=2971&fid=20062"
+      }
+    ],
+    "status": "retry"
   },
   "castle:dir-JMH-434477-0027": {
     "area": "熊本県",
@@ -167,6 +199,48 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004349": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004349",
+    "lastChecked": "2026-12-09T14:56:24+00:00",
+    "name": "旧魚梁瀬森林鉄道施設 河口隧道",
+    "nextCheck": "2026-12-11T14:56:24+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。"
+        ],
+        "digest": "f1784c33abe8af8f31c64420e4f903ebad60f6ca39c42fdcba7af5043112ac26",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。",
+          "わが国最初期の森林鉄道施設の一つであり,通常の鉄道構造物とは異なる構法や規模で建設された橋梁や隧道が,旧態を良好に保持しながらまとまって残り,林業技術史上,貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "魚梁瀬森林鉄道は,高知県東部の魚梁瀬地区からの伐採木搬出のため,明治44年から昭和17年にかけて農商務省の直轄事業により建設された森林鉄道施設である。",
+          "わが国最初期の森林鉄道施設の一つであり,通常の鉄道構造物とは異なる構法や規模で建設された橋梁や隧道が,旧態を良好に保持しながらまとまって残り,林業技術史上,貴重である。",
+          "また,二股橋と堀ヶ生橋はそれぞれ無筋コンクリート造及び充腹式鉄筋コンクリート造橋梁として,近代における最大級の径間を実現した構造物であり,コンクリート技術史上,高い価値がある。"
+        ],
+        "officialFields": {
+          "building": "河口隧道",
+          "date": "大正3",
+          "era": "大正",
+          "structure": "石造隧道、延長89.9m",
+          "year": "1913"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004349",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004349"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-103-6141": {
     "area": "青森県",
     "attempts": 1,
@@ -189,26 +263,37 @@
   },
   "facility:hist-20261209-hi-ito": {
     "area": "青森県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-hi-ito",
-    "lastChecked": "2026-12-09T14:45:33+00:00",
+    "lastChecked": "2026-12-09T14:56:27+00:00",
     "name": "旧伊東家住宅",
-    "nextCheck": "2026-12-09T15:45:33+00:00",
+    "nextCheck": "2026-12-13T14:56:27+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://souma.city.hirosaki.aomori.jp/gaiyou/shisetsu/bukejuutaku.html",
-        "status": "unavailable",
-        "url": "https://souma.city.hirosaki.aomori.jp/gaiyou/shisetsu/bukejuutaku.html"
-      },
       {
         "discovered": [],
         "requestedUrl": "https://www.city.hirosaki.aomori.jp/oshirase/jouhou/bunkazai300405.html",
         "status": "directory_only",
         "url": "https://www.city.hirosaki.aomori.jp/oshirase/jouhou/bunkazai300405.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://souma.city.hirosaki.aomori.jp/gaiyou/shisetsu/bukejuutaku.html",
+        "status": "access_restricted",
+        "url": "https://souma.city.hirosaki.aomori.jp/gaiyou/shisetsu/bukejuutaku.html"
+      },
+      {
+        "digest": "0f23015bf1f2a97e3094130979c8a90bf8917cb52e6e01a5128104b4c33549ce",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/juho_kenzoubutu_37.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧伊東家住宅｜青森県庁ウェブサイト Aomori Prefectural Government",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/juho_kenzoubutu_37.html"
       }
     ],
-    "status": "retry"
+    "status": "source_found"
   },
   "facility:hk-20261209-hijikata-monument": {
     "area": "北海道",
@@ -219,6 +304,37 @@
     "nextCheck": "2026-12-11T14:44:42+00:00",
     "observations": [],
     "status": "no_registered_individual_source"
+  },
+  "facility:m-20261209-tochigi": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:m-20261209-tochigi",
+    "lastChecked": "2026-12-09T14:55:09+00:00",
+    "name": "栃木県立博物館",
+    "nextCheck": "2026-12-09T15:55:09+00:00",
+    "observations": [
+      {
+        "digest": "058d114754495a8827b038b4f07db6401e0dede03c6d5c4476c84cc70832fd07",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.muse.pref.tochigi.lg.jp/info/open.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "栃木県立博物館 -Tochigi Prefectural Museum-",
+        "url": "https://www.muse.pref.tochigi.lg.jp/info/open.html"
+      },
+      {
+        "digest": "e3e109d7aefc3e5c8b35b6fb1f1fefceef880def67ead7da53d7c6a5cc91225a",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.muse.pref.tochigi.lg.jp/info/list.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "栃木県立博物館 -Tochigi Prefectural Museum-",
+        "url": "https://www.muse.pref.tochigi.lg.jp/info/list.html"
+      }
+    ],
+    "status": "source_found"
   },
   "facility:m30": {
     "area": "愛知県",

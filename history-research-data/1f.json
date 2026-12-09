@@ -1,20 +1,27 @@
 {
   "castle:299": {
     "area": "ロシア",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:299",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T14:56:46+00:00",
     "name": "ノヴゴロドのクレムリン",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T14:56:46+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%8E%E3%83%B4%E3%82%B4%E3%83%AD%E3%83%89%E3%81%AE%E3%82%AF%E3%83%AC%E3%83%A0%E3%83%AA%E3%83%B3%22+%E3%83%AD%E3%82%B7%E3%82%A2&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/604/",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/604/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:Q11242473": {
     "area": "兵庫県",
@@ -91,6 +98,62 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "facility:bunka-102-00004280": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004280",
+    "lastChecked": "2026-12-09T14:55:34+00:00",
+    "name": "舞鶴旧鎮守府倉庫施設 舞鶴海軍需品庫需品庫（１）",
+    "nextCheck": "2026-12-11T14:55:34+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "舞鶴鎮守府は明治34年に開庁され、魚形水雷庫、予備艦兵器庫、弾丸庫並小銃庫、雑器庫並預兵器庫の4棟は、舞鶴海軍兵器廠の武器倉庫として、需品庫3棟は、舞鶴海軍需品庫の需品倉庫として、開庁後明治36年までに建設された。"
+        ],
+        "digest": "ef059d82833eeb21c3bc8b75742220dbda65dbe06a89e200a5a2b111d2454c46",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "舞鶴鎮守府は明治34年に開庁され、魚形水雷庫、予備艦兵器庫、弾丸庫並小銃庫、雑器庫並預兵器庫の4棟は、舞鶴海軍兵器廠の武器倉庫として、需品庫3棟は、舞鶴海軍需品庫の需品倉庫として、開庁後明治36年までに建設された。",
+          "また舞鶴海軍兵器廠魚形水雷庫は、現存最古級の鉄骨造建築であり、建築技術史上の高い価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "舞鶴海軍需品庫需品庫(1)",
+          "date": "明治35",
+          "era": "明治",
+          "structure": "三棟よりなる 各煉瓦造、建築面積五五○・四八平方メートル、二階建、桟瓦葺",
+          "year": "1902"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004280",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004280"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:guide-151-6178": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:guide-151-6178",
+    "lastChecked": "2026-12-09T14:54:52+00:00",
+    "name": "吉田城鉄櫓",
+    "nextCheck": "2026-12-11T14:54:52+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.toyohashi.lg.jp/48101.htm",
+        "status": "access_restricted",
+        "url": "https://www.city.toyohashi.lg.jp/48101.htm"
+      }
+    ],
+    "status": "access_restricted"
   },
   "facility:guide-219-6237": {
     "area": "イタリア",

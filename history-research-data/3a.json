@@ -181,26 +181,37 @@
   },
   "facility:hist-20261209-hi-iwata": {
     "area": "青森県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:hist-20261209-hi-iwata",
-    "lastChecked": "2026-12-09T14:45:57+00:00",
+    "lastChecked": "2026-12-09T14:56:46+00:00",
     "name": "旧岩田家住宅",
-    "nextCheck": "2026-12-09T15:45:57+00:00",
+    "nextCheck": "2026-12-13T14:56:46+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://souma.city.hirosaki.aomori.jp/gaiyou/shisetsu/bukejuutaku.html",
-        "status": "unavailable",
-        "url": "https://souma.city.hirosaki.aomori.jp/gaiyou/shisetsu/bukejuutaku.html"
-      },
       {
         "discovered": [],
         "requestedUrl": "https://www.city.hirosaki.aomori.jp/oshirase/jouhou/bunkazai300405.html",
         "status": "directory_only",
         "url": "https://www.city.hirosaki.aomori.jp/oshirase/jouhou/bunkazai300405.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://souma.city.hirosaki.aomori.jp/gaiyou/shisetsu/bukejuutaku.html",
+        "status": "access_restricted",
+        "url": "https://souma.city.hirosaki.aomori.jp/gaiyou/shisetsu/bukejuutaku.html"
+      },
+      {
+        "digest": "9eb0d7c3fde5203c38738e7b54bec034e22d7a14470759661ee089e37967587c",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/juho_kenzoubutu_9.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧岩田家住宅｜青森県庁ウェブサイト Aomori Prefectural Government",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/juho_kenzoubutu_9.html"
       }
     ],
-    "status": "retry"
+    "status": "source_found"
   },
   "facility:municipal-JMH-112071-0001": {
     "area": "埼玉県",

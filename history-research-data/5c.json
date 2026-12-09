@@ -90,20 +90,27 @@
   },
   "castle:dir-JMH-382019-0082": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-382019-0082",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T14:56:32+00:00",
     "name": "梅の子島砦跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T14:56:32+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A2%85%E3%81%AE%E5%AD%90%E5%B3%B6%E7%A0%A6%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/bunkazai.html",
+        "status": "directory_only",
+        "url": "https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/bunkazai.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-432083-0114": {
     "area": "熊本県",
@@ -221,13 +228,38 @@
     ],
     "status": "no_usable_description"
   },
+  "facility:hk-directory-20261209-090": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:hk-directory-20261209-090",
+    "lastChecked": "2026-12-09T14:55:41+00:00",
+    "name": "湧別町郷土館",
+    "nextCheck": "2026-12-09T15:55:41+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.yubetsu.lg.jp/",
+        "status": "access_restricted",
+        "url": "https://www.town.yubetsu.lg.jp/"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
+        "status": "directory_only",
+        "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      }
+    ],
+    "status": "access_restricted"
+  },
   "facility:m20": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "facility:m20",
-    "lastChecked": "2026-12-09T14:45:36+00:00",
+    "lastChecked": "2026-12-09T14:56:30+00:00",
     "name": "行田市郷土博物館・忍城御三階櫓",
-    "nextCheck": "2026-12-09T15:45:36+00:00",
+    "nextCheck": "2026-12-13T14:56:30+00:00",
     "observations": [
       {
         "discovered": [],
@@ -240,6 +272,20 @@
         "requestedUrl": "https://www.city.gyoda.lg.jp/kanko_bunka_sports/shisetsu/kyodohakubutsukan.html",
         "status": "directory_only",
         "url": "https://www.city.gyoda.lg.jp/kanko_bunka_sports/shisetsu/kyodohakubutsukan.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/kyodohakubutsukan/oshirase/12883.html",
+        "status": "directory_only",
+        "url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/kyodohakubutsukan/oshirase/12883.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/kyodohakubutsukan/index.html",
+        "status": "directory_only",
+        "url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/kyodohakubutsukan/index.html"
       }
     ],
     "status": "no_usable_description"

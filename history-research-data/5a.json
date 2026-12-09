@@ -1,11 +1,11 @@
 {
   "castle:dir-JMH-193658-0086": {
     "area": "山梨県",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:dir-JMH-193658-0086",
-    "lastChecked": "2026-12-09T14:45:55+00:00",
+    "lastChecked": "2026-12-09T14:56:42+00:00",
     "name": "下山城跡",
-    "nextCheck": "2026-12-09T15:45:55+00:00",
+    "nextCheck": "2026-12-13T14:56:42+00:00",
     "observations": [
       {
         "discovered": [
@@ -14,6 +14,16 @@
         "requestedUrl": "https://www.town.minobu.lg.jp/page/1580.html",
         "status": "directory_only",
         "url": "https://www.town.minobu.lg.jp/page/1580.html"
+      },
+      {
+        "digest": "17fd2c09851d97ee1d42619ae3afdc38664739f4899b2f5e31ce163dd9c7d342",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.minobu.lg.jp/page/1755.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "【町指定史跡】下山城跡 - 身延町ホームページ（生涯学習課(金山博物館内)）",
+        "url": "https://www.town.minobu.lg.jp/page/1755.html"
       }
     ],
     "status": "source_found"
@@ -34,6 +44,24 @@
       }
     ],
     "status": "no_registered_individual_source"
+  },
+  "castle:dir-JMH-363685-0055": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "castle:dir-JMH-363685-0055",
+    "lastChecked": "2026-12-09T14:55:40+00:00",
+    "name": "延野城址",
+    "nextCheck": "2026-12-09T15:55:40+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.town.tokushima-naka.lg.jp/material/files/group/14/____2_________1_.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.tokushima-naka.lg.jp/material/files/group/14/____2_________1_.pdf"
+      }
+    ],
+    "status": "retry"
   },
   "castle:dir-JMH-392014-0007": {
     "area": "高知県",

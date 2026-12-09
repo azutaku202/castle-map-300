@@ -18,20 +18,27 @@
   },
   "castle:254": {
     "area": "チェコ",
-    "attempts": 1,
+    "attempts": 2,
     "id": "castle:254",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T14:56:12+00:00",
     "name": "城郭都市チェスキー・クルムロフ",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T14:56:12+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%9F%8E%E9%83%AD%E9%83%BD%E5%B8%82%E3%83%81%E3%82%A7%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%BB%E3%82%AF%E3%83%AB%E3%83%A0%E3%83%AD%E3%83%95%22+%E3%83%81%E3%82%A7%E3%82%B3&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://whc.unesco.org/en/list/617",
+        "status": "directory_only",
+        "url": "https://whc.unesco.org/en/list/617"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description"
   },
   "castle:dir-JMH-122386-0031": {
     "area": "千葉県",
@@ -168,6 +175,46 @@
       }
     ],
     "status": "source_found"
+  },
+  "facility:bunka-102-00004310": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004310",
+    "lastChecked": "2026-12-09T14:56:02+00:00",
+    "name": "石岡第一発電所施設 本館変電室",
+    "nextCheck": "2026-12-11T14:56:02+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。"
+        ],
+        "digest": "1e489ccfff92e05f8fe4d56e8e1680ce068a433dfd52444aca55f3ba38982b86",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。",
+          "とりわけ本館は、わが国に現存する最古級の鉄筋コンクリート造建築物として貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "石岡第一発電所施設は、日立鉱山の電力需要の増加に対応するために久原鉱業所日立鉱山工作課長小平浪平及び同課技士宮長平作を中心として建設が進められた水路式発電所施設で、明治44年10月に竣工した。"
+        ],
+        "officialFields": {
+          "building": "本館変電室",
+          "date": "大正5",
+          "era": "大正",
+          "structure": "鉄筋コンクリート造、建築面積149.06m2、二階建、鉄板葺、高圧線引入口付、東面旧変圧器室に接続",
+          "year": "1916"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004310",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004310"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:dir-JMH-092134-0028": {
     "area": "栃木県",
