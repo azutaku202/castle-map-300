@@ -933,6 +933,31 @@ function routeTextParts(value){
  if(index<s.length)parts.push({text:s.slice(index),mode:false});return parts;
 }
 
+
+// Presentation only: the complete nine-field data and its evidence stay available.
+function compactVisit(model){
+ const get=k=>model.fields.find(f=>f.key===k);
+ const known=k=>{const f=get(k);return f&&f.status!=='missing'&&f.status!=='not_applicable'?f:null};
+ const place=known('place'),duration=known('duration'),remains=known('remains'),stamp=known('stamp'),restricted=known('restricted');
+ const all=model.transit||[];
+ // Prefer a recorded public transport/walking option. Do not assert that it is fastest.
+ const preferred=all.find(x=>x.steps?.length&&!x.steps.some(s=>['car','taxi','bike'].includes(s.mode)))||all[0]||null;
+ const alternate=all.filter(x=>x!==preferred);
+ const compactTime=duration?.value.split('／')[0].trim()||'';
+ const terrainText=place?.value||'';
+ const noClimb=/登山(?:は|が)?(?:不要|必要ない)|山(?:を)?登る必要はない|山道(?:は|が)?(?:ない|ありません)|登山道(?:は|が)?(?:ない|ありません)/.test(terrainText);
+ let terrainLabel='';
+ if(place&&place.sources?.length&&/山道|登山|ハイキング|登城道/.test(terrainText)&&!noClimb)terrainLabel=/ロープウェ[ーイ]|リフト/.test(terrainText)?'ロープウェイ・登城道':'山道・登山';
+ else if(place&&place.sources?.length&&/坂|急階段|石段|階段|起伏/.test(terrainText))terrainLabel='坂・階段あり';
+ else if(place&&place.sources?.length&&/建物見学|屋内見学|御殿の見学|館内見学|資料を扱う施設/.test(terrainText))terrainLabel='建物・展示の見学';
+ else if(place&&place.sources?.length&&/市街地|平地|平坦|公園|街歩き/.test(terrainText))terrainLabel='街歩き・散策';
+ else if(place&&/^(?:山城|平城|平山城|城跡|館跡|古戦場|史跡|古代城柵)$/.test(terrainText))terrainLabel=terrainText;
+ const firstLine=f=>f?.value.split('\n')[0].trim()||'';
+ const shortRemains=firstLine(remains),shortStamp=firstLine(stamp);
+ const details=['equipment','stamp','school','place','duration','remains','restricted'].map(known).filter(Boolean);
+ return {preferred,alternate,terrainLabel,compactTime,remains:shortRemains.length<=100?shortRemains:'',stamp:shortStamp.length<=80?shortStamp:'',stampOther:!!stamp&&stamp.value.includes('\n'),urgent:restricted?.status==='sourced'?restricted:null,uncertainPublic:!restricted,details,station:known('station'),restricted};
+}
+
 function makeVisitGuide(input){
  const c=input.site||{},a=input.addition||{},d=input.research||{},b=input.audit||{},legacy=input.legacy||{},story=input.story||{},facility=!!input.facility,now=input.today||'';
  const fields=[],valid=v=>typeof v==='string'&&v.trim()&&!/^(未確認|未調査|未収録|不明|要確認|調査中)(?:$|[（(。・])/.test(v.trim()),src=v=>typeof v==='string'&&/^https:\/\/[^ \s]+$/.test(v),tidy=v=>String(v||'').trim(),unique=x=>[...new Set(x.filter(src))];
@@ -1016,5 +1041,5 @@ function makeVisitGuide(input){
 
  return {id:String(c.id??''),name:tidy(c.name),area:tidy(c.area),fields,transit,coverage:{sourced:fields.filter(f=>f.status==='sourced').length,reference:fields.filter(f=>f.status==='reference').length,guidance:fields.filter(f=>f.status==='guidance').length,missing:fields.filter(f=>f.status==='missing').length,notApplicable:fields.filter(f=>f.status==='not_applicable').length}};
 }
-if(typeof window!=='undefined')window.CASTLE_VISIT_GUIDE={build:makeVisitGuide,routeTextParts};
-if(typeof module!=='undefined'&&module.exports)module.exports={build:makeVisitGuide,routeTextParts};
+if(typeof window!=='undefined')window.CASTLE_VISIT_GUIDE={build:makeVisitGuide,routeTextParts,compactVisit};
+if(typeof module!=='undefined'&&module.exports)module.exports={build:makeVisitGuide,routeTextParts,compactVisit};
