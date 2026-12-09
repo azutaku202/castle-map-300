@@ -22,14 +22,14 @@ def from_draft(row,d,record,existing):
     # Reproduce from exact saved evidence, including factual field templates.
     expected=compose.draft(row,record,existing)
     if not expected:return None
-    comparable=("name","area","method","paragraphs","chronology","observations","school","sources")
+    comparable=("name","area","method","paragraphs","chronology","observations","school","sources","supplementalEvidence")
     if any(expected.get(k)!=d.get(k) for k in comparable):return None
     primary=d["sources"][0]
     strict=any(o.get("kind")=="national" and o.get("extractVersion",0)>=2 and o.get("status")=="licensed_candidate" and o.get("digest")==primary.get("evidenceDigest") and o.get("url")==primary.get("url") and not o.get("profileOnly") for o in record.get("observations",[]))
     all_fields=bool(d.get("paragraphs") and d.get("chronology") and d.get("observations") and d.get("school") and not d.get("gaps") and d.get("status")=="draft_ready")
     state="source_fidelity_pass" if strict and all_fields else "source_backed_draft"
     if d.get("status")=="reference_draft":state="reference_only"
-    return {"name":row["name"],"area":row.get("area",""),"state":state,"paragraphs":d.get("paragraphs",[]),"chronology":d.get("chronology",[]),"observations":d.get("observations",[]),"school":d.get("school",[]),"glossary":d.get("glossary",[]),"sources":d["sources"],"gaps":d.get("gaps",[]),"method":d.get("method"),"sourceReproduced":True,"editoriallyReviewed":False}
+    return {"name":row["name"],"area":row.get("area",""),"state":state,"paragraphs":d.get("paragraphs",[]),"chronology":d.get("chronology",[]),"observations":d.get("observations",[]),"school":d.get("school",[]),"glossary":d.get("glossary",[]),"sources":d["sources"],"gaps":d.get("gaps",[]),"method":d.get("method"),"supplementalEvidence":d.get("supplementalEvidence",[]),"sourceReproduced":True,"editoriallyReviewed":False}
 def from_existing(row,e):
     if not identity(row,e) or not url_ok(e.get("source")) or not isinstance(e.get("text"),str) or not e["text"].strip():return None
     sources=[{"url":e["source"],"credit":e.get("sourceLabel","既存解説の出典")}]
