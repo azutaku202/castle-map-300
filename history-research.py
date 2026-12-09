@@ -1,0 +1,210 @@
+#!/usr/bin/env python3
+"""Resumable, evidence-first research queue. No API key or paid model.
+Only the research branch receives machine candidates; structural checks are not editorial approval.
+"""
+import argparse, concurrent.futures, datetime as dt, hashlib, importlib.util, json, pathlib, re, subprocess, time, unicodedata, urllib.parse
+from collections import Counter
+from functools import lru_cache
+from bs4 import BeautifulSoup
+
+HERE=pathlib.Path(__file__).resolve().parent
+spec=importlib.util.spec_from_file_location("castle_source_check", HERE/"source-check.py")
+net=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(net)
+GOV="kunishitei.bunka.go.jp"
+JH="japan-heritage.bunka.go.jp"
+GOV_POLICY="https://kunishitei.bunka.go.jp/top/policy"
+JH_POLICY="https://japan-heritage.bunka.go.jp/ja/kiyaku/"
+HISTORY=re.compile(r"時代|世紀|[0-9０-９]{3,4}[）)]?年|築城|創建|建立|建築|建設|改修|居城|廃城|発掘|遺構|開設|創立|移転|出土|造営|藩主|戦国|鎌倉|室町|幕末|古墳|渡来|縄文|弥生")
+WHEN=re.compile(r"(?:(?:西暦)?[0-9０-９]{3,4}[）)]?年|[0-9０-９]{1,2}世紀|(?:旧石器|縄文|弥生|古墳|飛鳥|奈良|平安|鎌倉|南北朝|室町|戦国|安土桃山|江戸|明治|大正|昭和)時代|幕末|(?:慶長|天正|元和|寛永|享保|安政|嘉永|文久|慶応|明治|大正|昭和|平成)[元一二三四五六七八九十百0-9０-９]+年)")
+FEATURE=re.compile(r"石垣|土塁|堀切|空堀|水堀|曲輪|門跡|基壇|礎石|主屋|天守|櫓|梁|屋根|瓦|柱|外壁|出土|壁画|石室|墳丘|前方後円|井戸|街路|町並み|水路|庭園|展示|建物|遺構")
+DESIGNATION=re.compile(r"指定年月日|指定された|指定を受け|登録された|登録を受け|文化財に指定|史跡に指定")
+CHAPTERS=[
+ (r"縄文","縄文時代の暮らし"),(r"弥生","弥生時代の社会"),(r"古墳時代|前方後円墳","古墳時代の社会"),
+ (r"律令|国分寺|国府","律令国家と地方支配"),(r"平安時代","平安時代の社会"),
+ (r"鎌倉幕府|鎌倉時代","武士の政権と鎌倉時代"),(r"南北朝","南北朝の動乱"),
+ (r"室町時代","室町時代の社会"),(r"戦国時代|戦国大名","戦国大名と地域社会"),
+ (r"豊臣秀吉|小田原攻め|奥羽仕置","豊臣秀吉の全国統一"),(r"関ヶ原","関ヶ原の戦いと江戸幕府"),
+ (r"藩校","江戸時代の教育"),(r"江戸時代|藩主|参勤交代","江戸時代の幕藩体制"),
+ (r"開国|ペリー|幕末","幕末と開国"),(r"戊辰戦争|明治維新","明治維新"),
+ (r"明治時代|鉄道建設|産業革命","明治の近代化"),(r"沖縄戦|太平洋戦争","第二次世界大戦"),
+ (r"琉球王国","琉球王国と交流"),(r"アイヌ","アイヌ文化と北方の歴史")]
+def stamp(): return dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+def norm(s): return re.sub(r"[\W_]+","",unicodedata.normalize("NFKC",str(s or ""))).casefold()
+def read(p,default):
+    if not p.exists(): return default
+    return json.loads(p.read_text(encoding="utf-8"))
+def save(p,x):
+    p.parent.mkdir(parents=True,exist_ok=True)
+    tmp=p.with_suffix(".tmp")
+    tmp.write_text(json.dumps(x,ensure_ascii=False,sort_keys=True,indent=2)+"\n",encoding="utf-8")
+    tmp.replace(p)
+def safe_url(u):
+    try:
+        p=urllib.parse.urlsplit(u)
+        if p.scheme!="https" or not p.hostname or p.username or p.password or p.port not in (None,443): return None
+        if len(u)>1400 or re.search(r"/(?:login|logout|search|cart|admin)(?:/|$)",p.path,re.I): return None
+        return urllib.parse.urlunsplit((p.scheme,p.netloc,p.path,p.query,""))
+    except (ValueError,TypeError): return None
+def kind(u):
+    p=urllib.parse.urlsplit(u); h=p.hostname or ""
+    if h==GOV and re.fullmatch(r"/heritage/detail/\d+/\d+/?",p.path): return "national"
+    if h==JH and re.fullmatch(r"/ja/culturalproperties/result/\d+/?",p.path): return "japan_heritage"
+    if h.endswith(".lg.jp") or h.endswith(".go.jp") or h.endswith(".ac.jp"): return "official"
+    if re.fullmatch(r"[a-z-]+\.wikipedia\.org",h) and p.path.startswith("/wiki/"): return "reference"
+    return None
+def national_id(u):
+    m=re.fullmatch(r"/heritage/detail/(\d+)/(\d+)/?",urllib.parse.urlsplit(u).path)
+    return tuple(map(int,m.groups())) if m else None
+def direct_urls(row):
+    a=[]
+    m=re.search(r"(?:^|:)(?:dir-)?bunka-(\d+)-(\d+)$",row["id"])
+    if m: a.append("https://"+GOV+"/heritage/detail/"+"/".join(m.groups()))
+    for u in row.get("sourceUrls",[]):
+        v=safe_url(u)
+        if v and kind(v): a.append(v)
+    return sorted(dict.fromkeys(a),key=lambda u:{"national":0,"japan_heritage":1,"official":2,"reference":3}[kind(u)])
+def title_match(title,name):
+    t,n=norm(title),norm(name)
+    return len(n)>=3 and n in t
+def page_soup(raw,headers):
+    enc=headers.get_content_charset() if hasattr(headers,"get_content_charset") else None
+    soup=BeautifulSoup(raw,"html.parser",from_encoding=enc)
+    for x in soup(["script","style","noscript","iframe","nav","footer"]): x.decompose()
+    return soup
+def extract_section(soup,labels,stop):
+    lines=[re.sub(r"\s+"," ",x).strip() for x in soup.stripped_strings]
+    for i in reversed(range(len(lines))):
+        if lines[i].rstrip(":：").strip() not in labels: continue
+        parts=[]
+        for line in lines[i+1:i+100]:
+            if line.rstrip(":：").strip() in stop or re.match(r"Copyright|©|〖文責〗|【文責】",line,re.I): break
+            if re.fullmatch(r"Loading|Zoom Mode|Zeom Level|[▶▷]",line): continue
+            if len(line)>8: parts.append(line)
+            if sum(map(len,parts))>10000: break
+        body="\n".join(parts).strip()
+        if len(body)>=70 and HISTORY.search(body): return body
+    return ""
+def analyze(body):
+    sentences=[s.strip() for s in re.findall(r"[^。！？\n]+[。！？]?",body) if len(s.strip())>=18]
+    facts=[s for s in sentences if HISTORY.search(s) and not DESIGNATION.search(s)]
+    dates=[s for s in facts if WHEN.search(s)]
+    views=[s for s in sentences if FEATURE.search(s) and not DESIGNATION.search(s)]
+    school=[{"topic":t,"evidence":next(s for s in facts if re.search(p,s))} for p,t in CHAPTERS if any(re.search(p,s) for s in facts)]
+    # Preserve complete sentences and qualifiers. Never assemble invented dates/people.
+    selected=list(dict.fromkeys([*dates[:2],*facts[:3]]))
+    return {"historyEvidence":selected[:4],"dateEvidence":dates[:4],"observationEvidence":views[:3],"schoolConnections":school[:3]}
+def extract(row,url,raw,headers,final):
+    k=kind(url)
+    if not k or kind(final)!=k: return {"status":"redirect_identity_mismatch","url":url}
+    soup=page_soup(raw,headers)
+    title=soup.title.get_text(" ",strip=True) if soup.title else ""
+    name=row["name"]; area=row.get("area","")
+    page=soup.get_text("\n",strip=True)
+    if k=="national":
+        if national_id(url)!=national_id(final) or not title_match(page[:4500],name): return {"status":"identity_mismatch","url":url}
+        body=extract_section(soup,{"詳細解説","解説文"},{"関連情報","写真一覧","地図表示","サイトマップ","御意見・お問い合わせ","詳細解説"})
+    elif k=="japan_heritage":
+        # Both individual property URL and name must match; never use the regional story.
+        if urllib.parse.urlsplit(url).path.rstrip("/")!=urllib.parse.urlsplit(final).path.rstrip("/") or not title_match(title,name): return {"status":"identity_mismatch","url":url}
+        body=extract_section(soup,{"概要"},{"ストーリーの位置づけ","ストーリーを読む","同じストーリーの構成文化財をみる","関連情報"})
+    else:
+        # Other sites may be copyrighted or generic lists. Discover links and
+        # record their existence, not copies of their article bodies.
+        heading=" ".join(x.get_text(" ",strip=True) for x in soup.select("h1,h2,h3")[:15])
+        if title_match(title+" "+heading,name) and (not area or norm(area) in norm(page)):
+            return {"status":"reference_found","url":final,"kind":k,"title":title[:240],"digest":hashlib.sha256(raw).hexdigest()}
+        links=[]
+        for a in soup.find_all("a",href=True):
+            if not title_match(a.get_text(" ",strip=True),name): continue
+            v=safe_url(urllib.parse.urljoin(final,a["href"]))
+            if v and v!=final and urllib.parse.urlsplit(v).hostname==urllib.parse.urlsplit(final).hostname and kind(v)=="official": links.append(v)
+        return {"status":"directory_only","url":final,"discovered":list(dict.fromkeys(links))[:3]}
+    if not body: return {"status":"no_individual_description","url":final}
+    evidence=analyze(body)
+    if not evidence["historyEvidence"]: return {"status":"metadata_only","url":final}
+    if k=="national":
+        # Agency explicitly allows text reuse with credit. No photographs.
+        return {"status":"licensed_candidate","url":final,"kind":k,"credit":"文化庁 国指定文化財等データベース（原文から抽出・未編集）","policy":GOV_POLICY,"digest":hashlib.sha256(body.encode()).hexdigest(),**evidence}
+    # Portal has municipal authors and possible third-party text. Retain source
+    # location and factual keywords only until specific reuse rights are reviewed.
+    return {"status":"reference_found","url":final,"kind":k,"title":title[:240],"policy":JH_POLICY,"digest":hashlib.sha256(body.encode()).hexdigest(),"dateTokens":list(dict.fromkeys(WHEN.findall(body)))[:12],"topics":[x["topic"] for x in evidence["schoolConnections"]]}
+def fetch(row,url):
+    try:
+        status,raw,headers,final=net.retrieve(url,{"User-Agent":net.UA,"Accept":"text/html,application/xhtml+xml"})
+        if status!=200: return {"status":"http_"+str(status),"url":url}
+        if "html" not in headers.get("Content-Type","").lower(): return {"status":"non_html_manual","url":url}
+        return extract(row,url,raw,headers,final)
+    except Exception as e:
+        return {"status":"unavailable","url":url,"reason":type(e).__name__+": "+str(e)[:180]}
+def process(row,old):
+    existing=list(old.get("observations",[]))
+    checked={x["url"] for x in existing if x["status"] not in {"unavailable"}}
+    urls=direct_urls(row)+[u for o in existing for u in o.get("discovered",[])]
+    urls=list(dict.fromkeys(urls))
+    remaining=[u for u in urls if u not in checked]
+    attempt=old.get("attempts",0)+1
+    observations=existing[:]
+    for u in remaining[:2]:
+        o=fetch(row,u)
+        observations=[x for x in observations if x["url"]!=u and x["url"]!=o["url"]]+[o]
+    best=next((x for x in observations if x["status"]=="licensed_candidate"),None)
+    refs=[x for x in observations if x["status"]=="reference_found"]
+    if best: status="licensed_candidate"
+    elif refs: status="source_found"
+    elif not urls: status="no_registered_individual_source"
+    elif any(x["status"]=="unavailable" for x in observations): status="retry"
+    else: status="no_usable_description"
+    pending=any(u not in {x["url"] for x in observations if x["status"]!="unavailable"} for u in urls)
+    pending=pending or any(u not in {x["url"] for x in observations} for o in observations for u in o.get("discovered",[]))
+    # First pass over every ID before repeats. Network failures get backoff;
+    # exhausted cases are revisited in later rounds without pretending success.
+    wait=1 if pending and attempt<3 else min(30,2**min(attempt,5))
+    due=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(days=wait)).isoformat(timespec="seconds")
+    return {"id":row["id"],"name":row["name"],"area":row.get("area",""),"attempts":attempt,"lastChecked":stamp(),"nextCheck":due,"status":status,"observations":observations}
+def shard(id): return hashlib.sha256(id.encode()).hexdigest()[:2]
+def selftest():
+    h=BeautifulSoup("<html><title>国指定文化財</title><p>名称：試験城跡</p><div>指定年月日：2020年</div><h2>詳細解説</h2><p>戦国時代の城で、1550年に築城されたと伝えられる。山の曲輪と石垣が残る。江戸時代に廃城となった。</p><p>サイトマップ</p></html>","html.parser")
+    b=extract_section(h,{"詳細解説"},{"サイトマップ"})
+    assert "1550年" in b and "2020年" not in b and "サイトマップ" not in b
+    e=analyze(b); assert e["dateEvidence"] and e["observationEvidence"] and e["schoolConnections"]
+    assert not analyze("2020年に史跡に指定された。")["historyEvidence"]
+    assert kind("https://kunishitei.bunka.go.jp/heritage/detail/401/53")=="national"
+    assert kind("https://japan-heritage.bunka.go.jp/ja/stories/story001/") is None
+    assert direct_urls({"id":"castle:dir-bunka-401-00003540","sourceUrls":[]})==["https://kunishitei.bunka.go.jp/heritage/detail/401/00003540"]
+    assert not safe_url("https://user:pass@example.org/")
+    assert not title_match("同名の別施設","試験城跡")
+    print("Fixture tests passed")
+def main():
+    p=argparse.ArgumentParser();p.add_argument("--repo",type=pathlib.Path);p.add_argument("--limit",type=int,default=120);p.add_argument("--selftest",action="store_true");a=p.parse_args()
+    selftest()
+    if a.selftest: return
+    if not a.repo: p.error("--repo required")
+    root=a.repo.resolve(); work=root/"research-work"; work.mkdir(exist_ok=True)
+    subprocess.run(["node","story-audit.cjs",str(work)],cwd=root,check=True)
+    audit=read(work/"story-coverage.json",{});rows=audit["rows"]
+    assert len({r["id"] for r in rows})==len(rows)
+    base=root/"history-research-data"; base.mkdir(exist_ok=True)
+    shards={}
+    for f in base.glob("[0-9a-f][0-9a-f].json"): shards[f.stem]=read(f,{})
+    previous={k:v for d in shards.values() for k,v in d.items()}
+    now=stamp(); pending=[r for r in rows if r["gaps"] and (r["id"] not in previous or previous[r["id"]].get("nextCheck","")<=now)]
+    pending.sort(key=lambda r:(previous.get(r["id"],{}).get("attempts",0),not any(kind(u) in ("national","japan_heritage") for u in direct_urls(r)),r["id"]))
+    batch=pending[:max(1,min(a.limit,240))]
+    changed=set()
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+        futures={pool.submit(process,r,previous.get(r["id"],{})):r for r in batch}
+        for f in concurrent.futures.as_completed(futures):
+            row=futures[f]; result=f.result(); s=shard(row["id"])
+            shards.setdefault(s,{})[row["id"]]=result
+            save(base/(s+".json"),shards[s]);changed.add(s)
+    row_ids={r["id"] for r in rows}
+    records={k:v for d in shards.values() for k,v in d.items() if k in row_ids}
+    counts=Counter(x["status"] for x in records.values())
+    # Preview contains licensed evidence only, never marks an entry as reviewed.
+    preview={id:{"name":r["name"],"area":r["area"],"candidate":next(o for o in r["observations"] if o["status"]=="licensed_candidate")} for id,r in records.items() if r["status"]=="licensed_candidate"}
+    (root/"story-auto-data.js").write_text("'use strict';\n// Machine-extracted official evidence. NOT editorially reviewed.\nwindow.CASTLE_STORY_AUTO_EVIDENCE="+json.dumps(preview,ensure_ascii=False,separators=(",",":")).replace("\u2028","\\u2028").replace("\u2029","\\u2029")+";\n",encoding="utf-8")
+    report={"updated":stamp(),"scope":len(rows),"structuralPass":audit["summary"]["passesStructuralGate"],"structuralGaps":audit["summary"]["requiresFurtherWork"],"attempted":len(records),"unattemptedGaps":sum(bool(r["gaps"]) and r["id"] not in records for r in rows),"statusCounts":dict(counts),"batch":len(batch),"machineEvidenceCount":len(preview),"publicationEligible":False,"notice":"Machine evidence is not a completed or editorially verified story. Never publish automatically."}
+    save(root/"history-research-progress.json",report)
+    print(json.dumps(report,ensure_ascii=False))
+if __name__=="__main__": main()
