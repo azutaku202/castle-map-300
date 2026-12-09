@@ -30,6 +30,17 @@ jobs:
         with:
           ref: research/school-history-stories-20261209
           path: research
+      - name: Fetch pinned open municipal dataset (optional)
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: kazuki-netizen/jp-municipal-heritage
+          ref: 2303e533b4bf96d6e26d0fed7d68849e12c4be7d
+          path: municipal
+          persist-credentials: false
+          sparse-checkout: |
+            data/*.jsonl
+          sparse-checkout-cone-mode: false
       - name: Install HTML parser and run fixture tests
         run: |
           python3 -m pip install --disable-pip-version-check beautifulsoup4==4.13.4
@@ -40,7 +51,7 @@ jobs:
       - name: Collect next batch and regenerate individual evidence
         id: collect
         run: |
-          python3 automation/history-research.py --repo research --limit 120
+          python3 automation/history-research.py --repo research --municipal-data municipal/data --limit 120
           node --check research/story-auto-data.js
           cp research/research-work/story-coverage.json research/story-coverage.json
           cat research/history-research-progress.json >> "$GITHUB_STEP_SUMMARY"
