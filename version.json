@@ -1,5 +1,5 @@
 {
-  "version": "10.1.28",
+  "version": "10.1.29",
   "files": [
     "./",
     "./index.html",
@@ -30,6 +30,7 @@
     "./accuracy.js",
     "./accuracy.css",
     "./museum-data.js",
+    "./historic-spots.js",
     "./museums.js",
     "./museums.css",
     "./startup-update.js",
@@ -60,16 +61,16 @@
   ],
   "assets": {
     "index.html": {
-      "bytes": 56467,
-      "sha256": "a589fb8e01d0e02d9300d11acaa26b6f61d3477d358aa1d60324a4a965a798b8"
+      "bytes": 57036,
+      "sha256": "ae41914477b2a73e2b65fd44281cfd39b8ce1ad46b143254c30879e9f42597ad"
     },
     "style.css": {
       "bytes": 56641,
       "sha256": "985d860fcf41c41e6463648bdb81de269eb9f8eb491f4148ad2cc82cb5419cf8"
     },
     "app.js": {
-      "bytes": 137052,
-      "sha256": "1f4840a637e46f88a6231df7c5ffb0a08ec3b661aad9f1604a147e24747431f1"
+      "bytes": 137124,
+      "sha256": "b09c5b3a65f395d2e8b63bb0151a16df7ead2f6b26e534882972cb45226bf0c9"
     },
     "data.js": {
       "bytes": 221390,
@@ -168,12 +169,12 @@
       "sha256": "473198e7116d166259572fa3cb00f86fc03d2b518784fdf290d10d02296a076c"
     },
     "museum-data.js": {
-      "bytes": 660015,
-      "sha256": "bb75afdd98436fab0c00ae99a47b0355ab86dcbeb4c5d87f98cec14f7ae903ab"
+      "bytes": 707615,
+      "sha256": "974852b77a118c5550c9aa9884261e4b808f6efeb6c62fdebf51c06f08460537"
     },
     "museums.js": {
-      "bytes": 13417,
-      "sha256": "61f4779206e1a65fa2a9aebb6fec85f8e7eea2a9d2ce3abf7c8a1630e1266f60"
+      "bytes": 14728,
+      "sha256": "97f7af6bc6b19af35192500616bbc55af16134c7a34ba84aaa1da307783f6b24"
     },
     "museums.css": {
       "bytes": 6662,
@@ -274,6 +275,10 @@
     "castle-bgm.js": {
       "bytes": 20430,
       "sha256": "94b13ffe9d5d742126d046c19c5885712e21ae4ea68e04e7773310f03a80a548"
+    },
+    "historic-spots.js": {
+      "bytes": 1290841,
+      "sha256": "93a5bb075d15be551a272895585e1d1ea71f47ffbe73e3a6918ff430ad64abf4"
     }
   }
 }

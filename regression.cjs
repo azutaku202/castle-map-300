@@ -11,7 +11,7 @@ function fixture({active=false,corrupt='',offline=false}={}){const handlers={},s
 // Full museum catalogue regression (offline, no network required).
 {
  global.window=global;
- for(const f of ['data.js','premium-data.js','research.js','extras.js','accuracy-data.js','museum-data.js','guide-data.js','guide.js','people.js','museums.js'])require('./'+f);
+ for(const f of ['data.js','premium-data.js','research.js','extras.js','accuracy-data.js','museum-data.js','historic-spots.js','guide-data.js','guide.js','people.js','museums.js'])require('./'+f);
  const layer=CASTLE_MUSEUM_LAYER,all=layer.catalogue(),castles=[...CASTLES,...CASTLE_PREMIUM_DATA.map(c=>({...c,group:4}))];
  assert.equal(castles.length,435);assert.equal(new Set(all.map(m=>m.id)).size,all.length);
  assert(all.length>=600);assert(layer.filtered('','directory').length>=100);assert(layer.filtered('','detail').length+layer.filtered('','directory').length===all.length);assert(layer.activeClosure(layer.filtered('義烈館')[0],'2026-12-05'));assert(layer.activeClosure(layer.filtered('瀬戸内海歴史民俗資料館')[0],'2026-12-15'));assert(layer.filtered('','all','shikoku').length>=30);assert(layer.filtered('','all','kyushu').length>=50);
@@ -91,3 +91,5 @@ require('./performance-regression.cjs');
 assert.equal(CASTLE_GUIDE.collectAtlasEvents().length,913);
 
 {const l=CASTLE_MUSEUM_LAYER,all=l.catalogue();const added=CASTLE_MUSEUMS.filter(m=>m.id.startsWith('hk-directory-20261209-'));assert.equal(added.length,115);for(const m of added){assert(m.verification==='directory'&&m.area==='北海道'&&m.facilityType==='museum'&&m.sources.includes("https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"));assert(all.some(x=>x.id===m.id),m.id);assert(m.lat===null?!l.valid(m):l.valid(m),m.id);}console.log('PASS: Hokkaido underserved municipality directory expansion, 115 records');}
+
+{const rows=CASTLE_HISTORIC_SPOTS,l=CASTLE_MUSEUM_LAYER;assert(rows.length>=1800);assert.equal(new Set(rows.map(x=>x.area)).size,47);assert.equal(new Set(rows.map(x=>x.id)).size,rows.length);assert(rows.every(x=>l.valid(x)&&x.sources.length>=2));assert(l.filtered('','battle').some(x=>/関ヶ原|関ケ原/.test(x.name)));console.log('PASS: nationwide heritage records and battlefield filter');}
