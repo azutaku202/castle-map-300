@@ -76,12 +76,12 @@
   },
   "castle:dir-JMH-104540-0010": {
     "area": "群馬県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-104540-0010",
-    "lastChecked": "2026-12-09T15:00:45+00:00",
+    "lastChecked": "2026-12-09T15:23:23+00:00",
     "name": "阿岨城跡",
-    "nextCheck": "2026-12-09T16:00:45+00:00",
+    "nextCheck": "2026-12-17T15:23:23+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -97,6 +97,16 @@
         "requestedUrl": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/bunkazai/2017-0224-1912-29.html",
         "status": "directory_only",
         "url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/bunkazai/2017-0224-1912-29.html"
+      },
+      {
+        "digest": "d48a0781b42c740ea1e6aaa6ce5ebadbd44e3120e10fcd88cfc50e63fa03d6f4",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/bunkazai/2017-0309-0939-29.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "阿岨城跡｜教育・文化・スポーツ ｜群馬県昭和村公式ホームページ",
+        "url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/bunkazai/2017-0309-0939-29.html"
       }
     ],
     "status": "source_found",
@@ -491,6 +501,45 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005475"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3407": {
+    "area": "愛媛県",
+    "attempts": 1,
+    "id": "facility:bunka-102-3407",
+    "lastChecked": "2026-12-09T15:43:10+00:00",
+    "name": "本芳我家住宅(愛媛県喜多郡内子町) 炊事場",
+    "nextCheck": "2026-12-11T15:43:10+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "d1b3ad44a5ca2f0c2902e57290cdbff2c7371cd1f81da2598033f8f765356bb0",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "本芳我家は街道の西に面して主屋と土蔵が建ち、主屋の背後に炊事場、北に庭園がとられている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "本芳我家は街道の西に面して主屋と土蔵が建ち、主屋の背後に炊事場、北に庭園がとられている。",
+          "主屋と土蔵の道路に面する部分は漆喰彫刻などを用いて凝った意匠としている。",
+          "内部の座敷の造りもよく、上芳我家とともに内子の町並み(重要伝統的建造物群保存地区)のなかで、重要な位置をしめ、貴重な存在である。"
+        ],
+        "officialFields": {
+          "building": "炊事場",
+          "date": "明治17頃",
+          "era": "明治",
+          "structure": "桁行12.2m、梁間3.6m、一部二階建、切妻造段違、桟瓦葺、北面下屋附属",
+          "year": "1884頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3407",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3407"
       }
     ],
     "status": "licensed_candidate"

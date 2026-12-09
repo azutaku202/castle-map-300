@@ -1,39 +1,41 @@
 {
-  "attempted": 6130,
-  "batch": 0,
+  "attempted": 6817,
+  "batch": 740,
   "bulkWikiCheckedCount": 0,
-  "compiledContentCount": 3117,
+  "cachedRequests": 2,
+  "compiledContentCount": 3801,
   "compiledCounts": {
     "existing_partial": 278,
     "existing_structure_pass": 118,
-    "missing_individual_content": 5168,
-    "reference_only": 1264,
-    "source_backed_draft": 808,
-    "source_fidelity_pass": 649
+    "missing_individual_content": 4484,
+    "reference_only": 1245,
+    "source_backed_draft": 1365,
+    "source_fidelity_pass": 795
   },
-  "directAttempted": 5249,
+  "directAttempted": 5957,
   "draftCounts": {
-    "draft_ready": 704,
-    "partial_draft": 753,
-    "reference_draft": 1264
+    "draft_ready": 850,
+    "partial_draft": 1310,
+    "reference_draft": 1245
   },
   "draftSourcesByKind": {
     "existing_app": 380,
     "municipal_open": 8,
-    "national": 1069,
-    "wiki_ccby_sa": 1264
+    "national": 1772,
+    "wiki_ccby_sa": 1245
   },
-  "draftsTotal": 2721,
-  "dumpImportedThisRun": 1859,
+  "draftsTotal": 3405,
+  "dumpImportedThisRun": 0,
   "dumpMatched": 1884,
   "dumpScanComplete": true,
-  "individualSourceRequestsRecorded": 4647,
+  "individualSourceRequestsRecorded": 5355,
   "japanSearchCheckedTotal": 0,
   "japanSearchMatchedTotal": 0,
-  "machineEvidenceCount": 2824,
-  "matchedMunicipalNarratives": 0,
-  "missingCompiledContent": 5168,
-  "noDraftWithStructuralGaps": 5446,
+  "machineEvidenceCount": 3506,
+  "matchedMunicipalNarratives": 20,
+  "missingCompiledContent": 4484,
+  "networkRequests": 745,
+  "noDraftWithStructuralGaps": 4762,
   "notice": "Machine evidence is not a completed or editorially verified story. Never publish automatically.",
   "publicationBlockers": [
     "source_review_not_complete",
@@ -43,17 +45,17 @@
   "reproductionRejected": 0,
   "reusedExistingDrafts": 380,
   "scope": 8285,
-  "sourceFidelityPass": 649,
+  "sourceFidelityPass": 795,
   "statusCounts": {
     "access_restricted": 94,
-    "licensed_candidate": 2824,
+    "licensed_candidate": 3506,
     "no_registered_individual_source": 481,
-    "no_usable_description": 1093,
+    "no_usable_description": 1098,
     "retry": 1148,
     "source_found": 490
   },
   "structuralGaps": 8167,
   "structuralPass": 118,
-  "unattemptedGaps": 2067,
-  "updated": "2026-12-09T15:22:48+00:00"
+  "unattemptedGaps": 1380,
+  "updated": "2026-12-09T15:45:20+00:00"
 }

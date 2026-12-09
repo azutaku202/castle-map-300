@@ -1,12 +1,12 @@
 {
   "castle:184": {
     "area": "佐賀県・福岡県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:184",
-    "lastChecked": "2026-12-09T15:01:04+00:00",
+    "lastChecked": "2026-12-09T15:23:22+00:00",
     "name": "基肄城",
-    "nextCheck": "2026-12-09T16:01:04+00:00",
+    "nextCheck": "2026-12-09T16:23:22+00:00",
     "observations": [
       {
         "discovered": [
@@ -26,10 +26,10 @@
         "url": "https://www.town.kiyama.lg.jp/kiji0031236/3_1236_25466_up_36tdqede.pdf"
       },
       {
+        "discovered": [],
         "extractVersion": 2,
-        "reason": "TimeoutError: The read operation timed out",
         "requestedUrl": "https://www.town.kiyama.lg.jp/kiji0034521/index.html",
-        "status": "unavailable",
+        "status": "directory_only",
         "url": "https://www.town.kiyama.lg.jp/kiji0034521/index.html"
       }
     ],
@@ -272,6 +272,130 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004594"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-2969": {
+    "area": "島根県",
+    "attempts": 1,
+    "id": "facility:bunka-102-2969",
+    "lastChecked": "2026-12-09T15:37:01+00:00",
+    "name": "木幡家住宅(島根県松江市宍道町) 主屋",
+    "nextCheck": "2026-12-11T15:37:01+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "44716be3d5cd81e3c06386f63bd465359dfd212f3e75b4023cd41c38f477ccef",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "木幡家住宅(島根県八束郡宍道町) 一棟(主屋)※ 木幡家は山城国宇治郡木幡の出身で、大阪・石山本願寺の随身を務めていたが、本願寺破却により出雲に難を避け、以後この地に土着した旧家である。",
+          "近世は下郡役を務め、また酒造業も営んだが、歴代藩主の領内巡行の際には宿所となったため本陣とも称され、俗に「八雲本陣」と呼ばれる。",
+          "木幡家住宅は旧本陣遺構として主屋のみであるが、その保存は良好であり、また質もよい。",
+          "町家としても十八世紀前半の数少ないものの一つで貴重な遺構にあげられる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "木幡家住宅(島根県八束郡宍道町) 一棟(主屋)※ 木幡家は山城国宇治郡木幡の出身で、大阪・石山本願寺の随身を務めていたが、本願寺破却により出雲に難を避け、以後この地に土着した旧家である。",
+          "主屋は再建当初以来の姿をほぼ保つが、間取りは一部変更をうけ、正面庇回りは天保四年(一八三三)に改造、南面突出部もそのころに付加されている。",
+          "建物は桁行八間半、梁間五間半におよぶ一部二階建の大型の町家で、街道に面する平面外観は塗籠の白壁となる。",
+          "土間には湾曲した大梁が縦横に架けられ壮大である。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "享保18",
+          "era": "江戸中期",
+          "structure": "桁行16.9m、梁間11.7m、西面庇付、一部二階、 南面突出部 桁行4.0m、梁間5.0m、切妻造、桟瓦葺",
+          "year": "1733"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/2969",
+        "schoolConnections": [
+          {
+            "evidence": "近世は下郡役を務め、また酒造業も営んだが、歴代藩主の領内巡行の際には宿所となったため本陣とも称され、俗に「八雲本陣」と呼ばれる。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2969"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3258": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-3258",
+    "lastChecked": "2026-12-09T15:41:08+00:00",
+    "name": "田中家住宅(徳島県名西郡石井町) 宝庫",
+    "nextCheck": "2026-12-11T15:41:08+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "834741a3795c4ce51b631cf5aafd858688e71e26be59b75c55ed10d2d38c51ed",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "田中家は代々藍商を営み、南北約五十メートル、東西約四十メートルの広大な屋敷地に主屋をはじめ藍納屋、藍寢床、番屋などの藍製造の際使用される建物が並ぶ。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "田中家は代々藍商を営み、南北約五十メートル、東西約四十メートルの広大な屋敷地に主屋をはじめ藍納屋、藍寢床、番屋などの藍製造の際使用される建物が並ぶ。",
+          "この住宅は藍商の風格ある建物である。"
+        ],
+        "officialFields": {
+          "building": "宝庫",
+          "date": "安政6",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行8.9m、梁間5.0m、二階建、切妻造、本瓦葺",
+          "year": "1859"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3258",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3258"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3492": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:bunka-102-3492",
+    "lastChecked": "2026-12-09T15:44:09+00:00",
+    "name": "平川家住宅(福岡県浮羽郡浮羽町) 主屋",
+    "nextCheck": "2026-12-11T15:44:09+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "499db3fe82ed036bb4fa22d07a05c22a45a4b35ec775b44fc7cbc44974870c4f",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "福岡県筑後川流域から佐賀県にかけて、凹字形の屋根をもつ「くど造り」の民家が分布する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "福岡県筑後川流域から佐賀県にかけて、凹字形の屋根をもつ「くど造り」の民家が分布する。",
+          "主屋と並んで納屋も遺存し、正面に妻が三つならぶ外観は福岡県南部の地方色豊かな民家である。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "文政3以前",
+          "era": "江戸後期",
+          "structure": "正面14.9m、側面10.0m、コの字形寄棟造、茅葺、背面庇附属、竹葺",
+          "year": "1820以前"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3492",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3492"
       }
     ],
     "status": "licensed_candidate"

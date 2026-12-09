@@ -319,6 +319,79 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-2271": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-2271",
+    "lastChecked": "2026-12-09T15:33:52+00:00",
+    "name": "姫路城イ、ロ、ハ、ニの渡櫓 （ニの渡櫓）",
+    "nextCheck": "2026-12-11T15:33:52+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "d4da220f03a2cb542bed963e3615b69dee18f4d18332b395388b8080a61aa833",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "姫路城 八棟 姫路城は城郭建築最盛期の代表的な遺構で、意匠的に最も発達したものである。",
+          "わが国城郭建築の最盛期を代表する最も優秀な城郭であるばかりでなく、最も完全に遺存している城郭として貴重な遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "姫路城 八棟 姫路城は城郭建築最盛期の代表的な遺構で、意匠的に最も発達したものである。",
+          "池田氏が完成したもので、大天守は慶長十三年(一六〇八)から翌年にかけて建てられたことが墨書からわかる。",
+          "天守のほかに本丸、二ノ丸、三ノ丸などに分かれており、山上に拠った広い地域に櫓、渡櫓、櫓門、土塀を配置し、いわゆる平山城を成している。",
+          "天守の一郭は、五重六階の大天守が西、乾、東の小天守をしたがえて立つ複合天守の形態をしており、建物の高低、様々な屋根の形態は変化の極致をつくしている。"
+        ],
+        "officialFields": {
+          "building": "(ニの渡櫓)",
+          "date": "慶長14頃",
+          "era": "桃山",
+          "structure": "二重櫓門、本瓦葺",
+          "year": "1609頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/2271",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2271"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-263": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:bunka-102-263",
+    "lastChecked": "2026-12-09T15:35:26+00:00",
+    "name": "平井家住宅（茨城県稲敷郡新利根村）",
+    "nextCheck": "2026-12-11T15:35:26+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "c0a18175922a074e9b1d938ad89e9cad63f614a2ac954d3d58c34b9073d0b3c0",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "date": "元禄頃",
+          "era": "江戸中期",
+          "structure": "桁行20.2m、梁間10.7m、寄棟造、西面北端便所附属、茅葺",
+          "year": "1688-1703頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/263",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/263"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-00004143": {
     "area": "奈良県",
     "attempts": 0,
@@ -612,12 +685,12 @@
   },
   "facility:m58": {
     "area": "埼玉県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "facility:m58",
-    "lastChecked": "2026-12-09T15:01:41+00:00",
+    "lastChecked": "2026-12-09T15:23:24+00:00",
     "name": "川越市立博物館",
-    "nextCheck": "2026-12-09T16:01:41+00:00",
+    "nextCheck": "2026-12-25T15:23:24+00:00",
     "observations": [
       {
         "discovered": [
@@ -705,6 +778,23 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110943575"
+      },
+      {
+        "digest": "4ef317ddc14a2eefc247f88802562830474bebb477d6350eb747bcb8b6c63fab",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kawagoe.saitama.jp/museum/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "川越市立博物館｜川越市",
+        "url": "https://www.city.kawagoe.saitama.jp/museum/index.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.kawagoe.saitama.jp/cgi-crm/CRM030/CRM030_001/G290270020/1008073",
+        "status": "access_restricted",
+        "url": "https://www.city.kawagoe.saitama.jp/cgi-crm/CRM030/CRM030_001/G290270020/1008073"
       }
     ],
     "status": "licensed_candidate",
@@ -806,12 +896,12 @@
   },
   "facility:m87-kushiro-museum": {
     "area": "北海道",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "facility:m87-kushiro-museum",
-    "lastChecked": "2026-12-09T15:01:35+00:00",
+    "lastChecked": "2026-12-09T15:23:25+00:00",
     "name": "釧路市立博物館",
-    "nextCheck": "2026-12-09T16:01:35+00:00",
+    "nextCheck": "2026-12-25T15:23:25+00:00",
     "observations": [
       {
         "discovered": [
@@ -896,6 +986,16 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=108585456"
+      },
+      {
+        "digest": "f8ef963298721d56559b7e4c743afa610b011afa26f073611a84336429b307c0",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kushiro.lg.jp/museum/oshirase/1002266/1019960.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "釧路市立博物館条例及び釧路市立博物館条例施行規則の一部改正についての意見募集結果について｜釧路市ホームページ",
+        "url": "https://www.city.kushiro.lg.jp/museum/oshirase/1002266/1019960.html"
       }
     ],
     "status": "licensed_candidate",

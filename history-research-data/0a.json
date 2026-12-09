@@ -342,6 +342,76 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-1631": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-1631",
+    "lastChecked": "2026-12-09T15:28:15+00:00",
+    "name": "冷泉家住宅（京都府京都市上京区今出川通烏丸東入） 座敷及び台所",
+    "nextCheck": "2026-12-11T15:28:15+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "5eeb39cfe3256027e992e35b6e78252dc997641c0d27cd4b062d2cfecf76c8f1",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "座敷及び台所",
+          "date": "寛政2",
+          "era": "江戸後期",
+          "structure": "座敷部 桁行16.7m、梁間12.6m、一重、入母屋造、南面式台附属、 入母屋造、北面突出部 桁行6.0m、梁間7.1m、両下造、 こけら葺、東面庇付、銅板葺 台所部 桁行16.6m、梁間10.8m、一重、一部二階、切妻造、妻入、 桟瓦葺、南面、西面庇付、こけら及び桟瓦葺 取合部 桁行3.0m、梁間7.1m、一重、両下造、北面庇付、こけら葺",
+          "year": "1790"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/1631",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1631"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-1725": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-1725",
+    "lastChecked": "2026-12-09T15:28:56+00:00",
+    "name": "小川家住宅（京都府京都市中京区大宮通御池下る） 西土蔵",
+    "nextCheck": "2026-12-11T15:28:56+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "fb1c7d8d2b4fac0c28d143478aa5c791f966cf09ce23bf13e7b9ba19294b383b",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋と土蔵二棟が重文に指定されているが、屋敷内には防火用の泉水や井戸を多く配置して宅地としての特色が顕著。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋と土蔵二棟が重文に指定されているが、屋敷内には防火用の泉水や井戸を多く配置して宅地としての特色が顕著。"
+        ],
+        "officialFields": {
+          "building": "西土蔵",
+          "date": "江戸後期",
+          "era": "江戸後期",
+          "structure": "土蔵造、桁行7.0m、梁間3.5m、二階建、入母屋造、桟瓦葺",
+          "year": "1751-1829"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/1725",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1725"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-1770": {
     "area": "大阪府",
     "attempts": 0,
@@ -527,25 +597,18 @@
   },
   "facility:hk-directory-20261209-057": {
     "area": "北海道",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-057",
-    "lastChecked": "2026-12-09T15:01:04+00:00",
+    "lastChecked": "2026-12-09T15:23:28+00:00",
     "name": "鷹栖町郷土資料館",
-    "nextCheck": "2026-12-09T16:01:04+00:00",
+    "nextCheck": "2026-12-09T16:23:28+00:00",
     "observations": [
       {
         "discovered": [],
         "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
         "status": "directory_only",
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
-      },
-      {
-        "extractVersion": 2,
-        "reason": "ValueError: crawl delay exceeds checker limit",
-        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
-        "status": "unavailable",
-        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       },
       {
         "discovered": [
@@ -583,6 +646,23 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=107649108"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      },
+      {
+        "digest": "d786f22b715baec8300fb1b4eb313703be464982add46c5afb07b84ef6af3b3f",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.takasu.hokkaido.jp/adv/ba.php?id=12",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "鷹栖町郷土資料館 - 鷹栖町公式ホームページ（教育委員会社会教育課）",
+        "url": "https://www.town.takasu.hokkaido.jp/page/1216.html"
       }
     ],
     "status": "licensed_candidate",
