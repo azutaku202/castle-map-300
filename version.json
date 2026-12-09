@@ -1,5 +1,5 @@
 {
-  "version": "10.1.35",
+  "version": "10.1.36",
   "files": [
     "./",
     "./index.html",
@@ -58,12 +58,17 @@
     "./trophy-collection.js",
     "./trophy-collection.css",
     "./castle-bgm.js",
+    "./power-regions.js",
+    "./power-province-geometry.json",
+    "./power-sengoku-model.json",
+    "./POWER-DATA-SOURCES.md",
+    "./POWER-MODEL-LICENSE.txt",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 64437,
-      "sha256": "e92431095587211d51ef6132052fe346b5fbfac202ad92ea9d632d1f60517e3d"
+      "bytes": 67488,
+      "sha256": "d3847ee3e1918e1158cbe80125e6e7b6ac45cc29d65bbbdfb4db0205ac22d504"
     },
     "style.css": {
       "bytes": 64963,
@@ -71,7 +76,7 @@
     },
     "app.js": {
       "bytes": 143430,
-      "sha256": "849b7905ca326e64e09d03ccbd254caee704e4c425e19d8a953fb7c2dfd52403"
+      "sha256": "a89d503d71b1cf2bc51f075567a76e48766fa833edd9236a5f5b4f9dfe41d4c1"
     },
     "data.js": {
       "bytes": 221390,
@@ -190,12 +195,12 @@
       "sha256": "77fc3b52b3fa7531f6e10a693d8952f23e5bf6feadbfb0fc2ae5ccd15eb0e1d4"
     },
     "guide.js": {
-      "bytes": 105718,
-      "sha256": "8a7da231adfa2a547dace9c13dbcf62236cc8c649b18c2d7d2a7cbbbab0fea63"
+      "bytes": 105774,
+      "sha256": "b8b4e2189633d0fc6bc4fad16fb7291f103db3bbe2ed52ccaf1e456e9a925f08"
     },
     "guide.css": {
-      "bytes": 32538,
-      "sha256": "c0c63230ed4f973c57a32260200c82efcc3f996087d49527ce89a56aae4e31c0"
+      "bytes": 34061,
+      "sha256": "620ae0b36da955b8ce772bd9b3f5b86da4297b274c643bda791727499fe29ab2"
     },
     "wiki-live.js": {
       "bytes": 26017,
@@ -284,6 +289,26 @@
     "castle-directory-data.js": {
       "bytes": 393575,
       "sha256": "b44099fd67d909f21ee7e0118a1c1aba760a40a717f476f597e5ad145efd39f7"
+    },
+    "power-regions.js": {
+      "bytes": 10874,
+      "sha256": "923de4936bae09856e82c8be7ca62e694d1ce7b3abfa5fa305f93bf2536a25cd"
+    },
+    "power-province-geometry.json": {
+      "bytes": 298058,
+      "sha256": "3eda592cdf5c74fb271a3b7dc14a29a7ff6ca34b4b0961faca4a89290db80e43"
+    },
+    "power-sengoku-model.json": {
+      "bytes": 17759,
+      "sha256": "b625f03a7282ab534e7fd79f2b29b8da554d867dc3a91cfdb255de0d395185c3"
+    },
+    "POWER-DATA-SOURCES.md": {
+      "bytes": 3067,
+      "sha256": "bcb0957c42f588940d8659140903f8b1eb6c8886130dcac354ed4ebd994f1d0f"
+    },
+    "POWER-MODEL-LICENSE.txt": {
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
     }
   }
 }

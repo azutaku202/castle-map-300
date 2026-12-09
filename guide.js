@@ -451,6 +451,7 @@ function matchesAccess(c,value){const r=access(c);if(value==='walk')return r.kin
  function powerRows(year){const byId=new Map((window.CASTLES||[]).map(c=>[String(c.id),c]));return HISTORY_SITES.map(([id,source,periods])=>({id:String(id),c:byId.get(String(id)),source,period:periods.find(p=>year>=p[0]&&year<=p[1])})).filter(r=>r.c)}
  function powerStop(){clearInterval(powerState.timer);powerState.timer=0;const b=$('power-play');if(b){b.textContent='再生';b.setAttribute('aria-pressed','false')}}
  function powerRender(){
+  window.CASTLE_POWER_REGIONS?.update(powerState.year);
   const year=powerState.year,rows=powerRows(year),svg=$('power-map'),p=atlasProject('jp'),list=$('power-list'),legend=$('power-legend');
   $('power-year').value=year;$('power-number').value=year;$('power-year-label').textContent=year+'年';
   if(!svg.firstChild){svg.append(atlasSvg('rect',{width:560,height:300,class:'ha-water'}));const land=atlasLand('jp',p);if(land)svg.append(atlasSvg('path',{d:land,class:'ha-land','fill-rule':'evenodd','pointer-events':'none'}));}

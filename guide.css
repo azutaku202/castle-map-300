@@ -197,3 +197,18 @@
 .power-row{display:flex;align-items:center;gap:8px;padding:4px 0}.power-row button{flex:1;text-align:left}
 #power-selection:not(:empty),.guide-sights{border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0}.sight-list{padding-left:22px;line-height:1.7}
 @media(min-width:600px){:is(#detail,#premium-castle-detail).guide-ready>.guide-nav{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* Annual province visualization: keep labels and controls independent of the regular map. */
+.power-area-section{margin-top:15px;border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--surface)}
+#power-area-map{display:block;width:100%;height:auto;max-height:65dvh;background:var(--sea);border-radius:10px}
+.power-area-shape{stroke:#faf8ee;stroke-width:1.1;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:fill 260ms ease,opacity 180ms ease;cursor:pointer}
+.power-area-shape.power-area-selected,.power-area-shape:focus-visible{stroke:var(--text);stroke-width:2.5;outline:none}
+#power-area-legend{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}
+#history-atlas-dialog .power-area-legend-item{display:flex;align-items:center;gap:5px;padding:5px 8px;min-height:36px;font-size:12px}
+.power-area-legend-item i{display:inline-block;width:12px;height:12px;border-radius:2px;flex:none}
+#history-atlas-dialog .power-area-legend-item[aria-pressed=true]{border:2px solid var(--accent);font-weight:750}
+#power-area-detail:not(:empty),#power-area-references{border:1px solid var(--line);padding:10px;margin:10px 0;border-radius:10px}
+#power-edo-map img,#power-edo-map svg{display:block;width:100%;height:auto;max-height:70dvh;object-fit:contain}
+.power-point-details{margin-top:15px}.power-point-details summary{padding:12px;cursor:pointer;font-weight:700}
+#power-area-map:focus-visible{outline:2px solid var(--accent)}
+@media(prefers-reduced-motion:reduce){.power-area-shape{transition:none}}
