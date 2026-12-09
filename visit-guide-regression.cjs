@@ -29,3 +29,8 @@ m=build({site:{id:54,name:'大阪城',area:'大阪府',group:1},today:'2026-12-0
 m=build({site:{id:29,name:'松本城',area:'長野県',group:1},today:'2026-12-09'});assert.equal(m.transit[0].total,20);assert.equal(m.transit[1].total,null);assert.match(get(m,'duration').value,/45〜60分/);
 m=build({site:{id:84,name:'高知城',area:'高知県',group:1},route:{route:'高知城前停留所から徒歩',source:src},today:'2026-12-09'});assert.equal(m.transit.length,1);assert.match(get(m,'duration').value,/60分/);
 console.log('PASS: ranged walking time, partial bus routes and facts-only records');
+
+const {routeTextParts}=require('./visit-guide.js');
+const sample='高崎駅からバスで約30分、停留所から徒歩約15分。別の入口まで20分。';
+const parts=routeTextParts(sample);assert.equal(parts.map(x=>x.text).join(''),sample);assert.equal(parts.filter(x=>x.mode).map(x=>x.text).join('/'),'バスで約30分/徒歩約15分');assert.equal(routeTextParts('駅から約20分。').filter(x=>x.mode).length,0);
+console.log('PASS: legacy route highlighting preserves wording and never infers unnamed modes');

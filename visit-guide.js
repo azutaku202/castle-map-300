@@ -924,6 +924,15 @@ const VISIT_VERIFIED={
   }
  }
 };
+
+// Highlight explicitly named modes and durations without inferring mode for bare times.
+function routeTextParts(value){
+ const s=String(value||''),rx=/(?:徒歩|歩いて|ハイキング|登山道|登城道|路線バス|観光バス|シャトルバス|コミュニティバス|バス|市電|路面電車|ロープウェ[ーイ]|ケーブルカー|リフト|タクシー|自転車|自動車|フェリー|船|鉄道|電車)(?:で|にて|利用|乗車|経由|に乗って|の所要時間は)?\s*(?:約|およそ)?\s*(?:\d+(?:[〜～\-–]\d+)?\s*(?:時間(?:\s*\d+分)?|分)(?:程度|弱|強)?)?/g;
+ const parts=[];let index=0;
+ for(const m of s.matchAll(rx)){if(m.index>index)parts.push({text:s.slice(index,m.index),mode:false});parts.push({text:m[0],mode:true});index=m.index+m[0].length;}
+ if(index<s.length)parts.push({text:s.slice(index),mode:false});return parts;
+}
+
 function makeVisitGuide(input){
  const c=input.site||{},a=input.addition||{},d=input.research||{},b=input.audit||{},legacy=input.legacy||{},story=input.story||{},facility=!!input.facility,now=input.today||'';
  const fields=[],valid=v=>typeof v==='string'&&v.trim()&&!/^(未確認|未調査|未収録|不明|要確認|調査中)(?:$|[（(。・])/.test(v.trim()),src=v=>typeof v==='string'&&/^https:\/\/[^ \s]+$/.test(v),tidy=v=>String(v||'').trim(),unique=x=>[...new Set(x.filter(src))];
@@ -1007,5 +1016,5 @@ function makeVisitGuide(input){
 
  return {id:String(c.id??''),name:tidy(c.name),area:tidy(c.area),fields,transit,coverage:{sourced:fields.filter(f=>f.status==='sourced').length,reference:fields.filter(f=>f.status==='reference').length,guidance:fields.filter(f=>f.status==='guidance').length,missing:fields.filter(f=>f.status==='missing').length,notApplicable:fields.filter(f=>f.status==='not_applicable').length}};
 }
-if(typeof window!=='undefined')window.CASTLE_VISIT_GUIDE={build:makeVisitGuide};
-if(typeof module!=='undefined'&&module.exports)module.exports={build:makeVisitGuide};
+if(typeof window!=='undefined')window.CASTLE_VISIT_GUIDE={build:makeVisitGuide,routeTextParts};
+if(typeof module!=='undefined'&&module.exports)module.exports={build:makeVisitGuide,routeTextParts};
