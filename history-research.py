@@ -50,6 +50,7 @@ def kind(u):
     p=urllib.parse.urlsplit(u); h=p.hostname or ""
     if h==GOV and re.fullmatch(r"/heritage/detail/\d+/\d+/?",p.path): return "national"
     if h==JH and re.fullmatch(r"/ja/culturalproperties/result/\d+/?",p.path): return "japan_heritage"
+    if h in (GOV,JH): return None
     if h.endswith(".lg.jp") or h.endswith(".go.jp") or h.endswith(".ac.jp"): return "official"
     if re.fullmatch(r"[a-z-]+\.wikipedia\.org",h) and p.path.startswith("/wiki/"): return "reference"
     return None
@@ -137,26 +138,45 @@ def fetch(row,url):
         return extract(row,url,raw,headers,final)
     except Exception as e:
         return {"status":"unavailable","url":url,"reason":type(e).__name__+": "+str(e)[:180]}
+def discover(row):
+    """Search Wikipedia's public API only for possible individually named sources.
+    Search matches are not location verification and never count as a history."""
+    query='"'+row["name"].replace('"','')+'" '+row.get("area","")
+    endpoint="https://ja.wikipedia.org/w/api.php?"+urllib.parse.urlencode({"action":"query","list":"search","srsearch":query,"srlimit":5,"format":"json","utf8":1})
+    try:
+        status,raw,headers,final=net.retrieve(endpoint,{"User-Agent":net.UA,"Accept":"application/json"})
+        if status!=200: raise ValueError("HTTP "+str(status))
+        data=json.loads(raw)
+        links=[]
+        for item in data.get("query",{}).get("search",[]):
+            title=item.get("title","")
+            if title_match(title,row["name"]):
+                links.append("https://ja.wikipedia.org/wiki/"+urllib.parse.quote(title.replace(" ","_"),safe=""))
+        return {"status":"discovery_only","kind":"discovery","url":endpoint,"discovered":links[:3],"notice":"Search results; identity not confirmed"}
+    except Exception as e:
+        return {"status":"discovery_unavailable","kind":"discovery","url":endpoint,"reason":type(e).__name__+": "+str(e)[:180]}
 def process(row,old):
     existing=list(old.get("observations",[]))
-    checked={x["url"] for x in existing if x["status"] not in {"unavailable"}}
+    checked={x.get("requestedUrl",x["url"]) for x in existing if x["status"] not in {"unavailable"}}
     urls=direct_urls(row)+[u for o in existing for u in o.get("discovered",[])]
     urls=list(dict.fromkeys(urls))
     remaining=[u for u in urls if u not in checked]
     attempt=old.get("attempts",0)+1
     observations=existing[:]
     for u in remaining[:2]:
-        o=fetch(row,u)
-        observations=[x for x in observations if x["url"]!=u and x["url"]!=o["url"]]+[o]
+        o=fetch(row,u); o["requestedUrl"]=u
+        observations=[x for x in observations if x.get("requestedUrl",x["url"])!=u]+[o]
+    if not remaining and not any(x.get("kind")=="discovery" for x in observations):
+        observations.append(discover(row))
     best=next((x for x in observations if x["status"]=="licensed_candidate"),None)
     refs=[x for x in observations if x["status"]=="reference_found"]
     if best: status="licensed_candidate"
-    elif refs: status="source_found"
+    elif refs or any(x.get("discovered") for x in observations): status="source_found"
     elif not urls: status="no_registered_individual_source"
     elif any(x["status"]=="unavailable" for x in observations): status="retry"
     else: status="no_usable_description"
-    pending=any(u not in {x["url"] for x in observations if x["status"]!="unavailable"} for u in urls)
-    pending=pending or any(u not in {x["url"] for x in observations} for o in observations for u in o.get("discovered",[]))
+    pending=any(u not in {x.get("requestedUrl",x["url"]) for x in observations if x["status"]!="unavailable"} for u in urls)
+    pending=pending or any(u not in {x.get("requestedUrl",x["url"]) for x in observations} for o in observations for u in o.get("discovered",[]))
     # First pass over every ID before repeats. Network failures get backoff;
     # exhausted cases are revisited in later rounds without pretending success.
     wait=1 if pending and attempt<3 else min(30,2**min(attempt,5))
@@ -164,7 +184,7 @@ def process(row,old):
     return {"id":row["id"],"name":row["name"],"area":row.get("area",""),"attempts":attempt,"lastChecked":stamp(),"nextCheck":due,"status":status,"observations":observations}
 def shard(id): return hashlib.sha256(id.encode()).hexdigest()[:2]
 def selftest():
-    h=BeautifulSoup("<html><title>国指定文化財</title><p>名称：試験城跡</p><div>指定年月日：2020年</div><h2>詳細解説</h2><p>戦国時代の城で、1550年に築城されたと伝えられる。山の曲輪と石垣が残る。江戸時代に廃城となった。</p><p>サイトマップ</p></html>","html.parser")
+    h=BeautifulSoup("<html><title>国指定文化財</title><p>名称：試験城跡</p><div>指定年月日：2020年</div><h2>詳細解説</h2><p>戦国時代の城で、1550年に築城されたと伝えられる。山の曲輪と石垣が残る。発掘調査によって当時の建物跡が確認された。江戸時代に廃城となったと伝えられる。</p><p>サイトマップ</p></html>","html.parser")
     b=extract_section(h,{"詳細解説"},{"サイトマップ"})
     assert "1550年" in b and "2020年" not in b and "サイトマップ" not in b
     e=analyze(b); assert e["dateEvidence"] and e["observationEvidence"] and e["schoolConnections"]
