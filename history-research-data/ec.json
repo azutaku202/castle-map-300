@@ -1,11 +1,12 @@
 {
   "castle:dir-JMH-082228-0035": {
     "area": "茨城県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-082228-0035",
-    "lastChecked": "2026-12-09T14:57:56+00:00",
+    "lastChecked": "2026-12-09T15:01:22+00:00",
     "name": "林城跡",
-    "nextCheck": "2026-12-09T15:57:56+00:00",
+    "nextCheck": "2026-12-17T15:01:22+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -21,17 +22,29 @@
         "requestedUrl": "https://city.kashima.ibaraki.jp/site/bunkazai/50131.html",
         "status": "directory_only",
         "url": "https://city.kashima.ibaraki.jp/site/bunkazai/50131.html"
+      },
+      {
+        "digest": "a0bf666a2b122c47cee4d8a64dfcf58c53f8340a7264bea75ed33bb0f4d7236a",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://city.kashima.ibaraki.jp/site/bunkazai/50141.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "林城跡 - 鹿嶋市ホームページ",
+        "url": "https://city.kashima.ibaraki.jp/site/bunkazai/50141.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-102024-0067": {
     "area": "群馬県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-102024-0067",
-    "lastChecked": "2026-12-09T14:55:49+00:00",
+    "lastChecked": "2026-12-09T15:01:18+00:00",
     "name": "白川陣屋跡",
-    "nextCheck": "2026-12-09T15:55:49+00:00",
+    "nextCheck": "2026-12-17T15:01:18+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -47,13 +60,25 @@
         "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html",
         "status": "directory_only",
         "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html"
+      },
+      {
+        "digest": "017a0b5b51794329885a6e88ddf09d0df5ef1e3752fd23b6b4918ecaa0706a48",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/5912.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "白川陣屋跡 - 高崎市文化財情報 - 高崎市公式ホームページ",
+        "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/5912.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202011-0138": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202011-0138",
     "lastChecked": "2026-12-09T14:55:54+00:00",
     "name": "円光寺居館跡",
@@ -72,11 +97,13 @@
         "url": "https://www.city.nagano.nagano.jp/documents/842/20260301_bunnkazaiichirann.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-382027-0070": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-382027-0070",
     "lastChecked": "2026-12-09T14:55:50+00:00",
     "name": "鷹が森城跡",
@@ -96,11 +123,13 @@
         "url": "https://www.city.imabari.ehime.jp/bunka/bunkazai/bunkazai/tamagawa.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-382060-0023": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-382060-0023",
     "lastChecked": "2026-12-09T14:56:18+00:00",
     "name": "獅子ヶ鼻城跡",
@@ -119,15 +148,55 @@
         "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/62415.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-401-2069": {
+    "area": "和歌山県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2069",
+    "name": "鳴神貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E7%A5%9E%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「鳴神貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "縄文時代早期から晩期にいたるもので、1895年（明治28年）に鳥居龍蔵と直良信夫によって近畿地方の貝塚として初めて発見された。"
+        ],
+        "digest": "02f74b64be999bffca38c63ad78557c2c43f879b8d9d1e2655c088b0092d3f82",
+        "historyEvidence": [
+          "縄文時代早期から晩期にいたるもので、1895年（明治28年）に鳥居龍蔵と直良信夫によって近畿地方の貝塚として初めて発見された。",
+          "出土遺物として土器や石鏃、石錐や打製石斧、石刃などがあり、貝層からはカキ、ハイガイ、ハマグリ、サザエなどの貝類や、クロダイ、マダイなどの魚骨も発見されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "出土遺物として土器や石鏃、石錐や打製石斧、石刃などがあり、貝層からはカキ、ハイガイ、ハマグリ、サザエなどの貝類や、クロダイ、マダイなどの魚骨も発見されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106786364,
+        "schoolConnections": [
+          {
+            "evidence": "縄文時代早期から晩期にいたるもので、1895年（明治28年）に鳥居龍蔵と直良信夫によって近畿地方の貝塚として初めて発見された。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106786364"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-189-6212": {
     "area": "熊本県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:guide-189-6212",
-    "lastChecked": "2026-12-09T14:58:04+00:00",
+    "lastChecked": "2026-12-09T15:02:02+00:00",
     "name": "温故創生館",
-    "nextCheck": "2026-12-09T15:58:04+00:00",
+    "nextCheck": "2026-12-17T15:02:02+00:00",
     "observations": [
       {
         "digest": "f2332b3ad3b2bd3c0fa5e8021d51449081cbec2b395785abd07c62229d272faa",
@@ -147,13 +216,25 @@
         "requestedUrl": "https://www.pref.kumamoto.jp/soshiki/128/285033.html",
         "status": "directory_only",
         "url": "https://www.pref.kumamoto.jp/soshiki/128/285033.html"
+      },
+      {
+        "digest": "e3df24c0a361741f7d9238207e866c18a22af5405a1e023910a6fc2e9c59f1c0",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.pref.kumamoto.jp/soshiki/128/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "歴史公園鞠智城・温故創生館  - 熊本県ホームページ",
+        "url": "https://www.pref.kumamoto.jp/soshiki/128/"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-110": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-110",
     "lastChecked": "2026-12-09T14:55:33+00:00",
     "name": "標茶町博物館ニタイ・ト",
@@ -174,11 +255,13 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1116": {
     "area": "石川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1116",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "滝ヶ原石造多層塔",
@@ -191,11 +274,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1979/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1236": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1236",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "岡の谷1号墳",
@@ -208,11 +293,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2101/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1581": {
     "area": "佐賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1581",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "嬉野の磁器窯跡群",
@@ -225,11 +312,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2556/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-30": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-30",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "桐生市桐生新町伝統的建造物群保存地区",
@@ -242,11 +331,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/252/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-324": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-324",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "吉備姫王墓",
@@ -259,11 +350,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/986/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3562": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3562",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "三渡八幡宮（みわたりはちまんぐう）",
@@ -276,11 +369,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4543/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4448": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4448",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "笹畝坑道",
@@ -291,8 +386,41 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5409/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5409/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E7%95%9D%E5%9D%91%E9%81%93",
+        "credit": "日本語版Wikipedia「笹畝坑道」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "江戸時代は日本6大銅山の一つに数えられベンガラの産地として繁栄した吉岡鉱山の構成要素であった銅山の坑道と採掘現場の遺構である。",
+          "807年（大同2年）の発見と伝える歴史ある銅山の町「吹屋」が1977年に国の重要伝統的建造物群保存地区として選定されたのを受けて、吉岡鉱山の保全のための事業として1978年より、銅山坑口の一つで1972年の閉山まで黄銅鉱・磁硫鉄鉱を産出していた笹畝坑道の整備が開始され、1979年11月に一般公開された。"
+        ],
+        "digest": "16ad0dcbe63dfab3ee27ab749b77431e96df187d199d9a06285fd92de5303641",
+        "historyEvidence": [
+          "笹畝坑道（ささうねこうどう）は岡山県高梁市にある吉岡銅山の旧坑道の一つ。",
+          "江戸時代は日本6大銅山の一つに数えられベンガラの産地として繁栄した吉岡鉱山の構成要素であった銅山の坑道と採掘現場の遺構である。",
+          "807年（大同2年）の発見と伝える歴史ある銅山の町「吹屋」が1977年に国の重要伝統的建造物群保存地区として選定されたのを受けて、吉岡鉱山の保全のための事業として1978年より、銅山坑口の一つで1972年の閉山まで黄銅鉱・磁硫鉄鉱を産出していた笹畝坑道の整備が開始され、1979年11月に一般公開された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "笹畝坑道（ささうねこうどう）は岡山県高梁市にある吉岡銅山の旧坑道の一つ。",
+          "江戸時代は日本6大銅山の一つに数えられベンガラの産地として繁栄した吉岡鉱山の構成要素であった銅山の坑道と採掘現場の遺構である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106205014,
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代は日本6大銅山の一つに数えられベンガラの産地として繁栄した吉岡鉱山の構成要素であった銅山の坑道と採掘現場の遺構である。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106205014"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

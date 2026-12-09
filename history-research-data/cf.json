@@ -2,6 +2,7 @@
   "castle:dir-JMH-042161-0185": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-042161-0185",
     "lastChecked": "2026-12-09T14:39:11+00:00",
     "name": "菅原館跡",
@@ -14,28 +15,39 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%8F%85%E5%8E%9F%E9%A4%A8%E8%B7%A1%22+%E5%AE%AE%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-163236-0040": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-163236-0040",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T15:01:07+00:00",
     "name": "池田城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T15:01:07+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B1%A0%E7%94%B0%E5%9F%8E%E8%B7%A1%22+%E5%AF%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kyoikuka/bunkataiikugakari/2/3/841.html",
+        "status": "directory_only",
+        "url": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kyoikuka/bunkataiikugakari/2/3/841.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-442119-0016": {
     "area": "大分県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-442119-0016",
     "lastChecked": "2026-12-09T14:56:09+00:00",
     "name": "龍王城跡",
@@ -55,11 +67,13 @@
         "url": "https://www.city.usa.oita.jp/sougo/soshiki/18/shakaikyoiku/3/bunkazai/2149.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003891": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003891",
     "lastChecked": "2026-12-09T14:35:46+00:00",
     "name": "旧松坂御城番長屋 東棟",
@@ -92,11 +106,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003891"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004335": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004335",
     "lastChecked": "2026-12-09T14:56:14+00:00",
     "name": "旧遠江国報徳社公会堂（大日本報徳社大講堂） 旧遠江国報徳社公会堂（大日本報徳社大講堂）",
@@ -139,31 +155,158 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004335"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-401-00004027": {
+    "area": "島根県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00004027",
+    "name": "石見銀山街道",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E8%A6%8B%E9%8A%80%E5%B1%B1%E8%A1%97%E9%81%93",
+        "credit": "日本語版Wikipedia「石見銀山街道」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "鞆ヶ浦道 : 16世紀前半、博多へ運ぶため用いた。",
+          "温泉津沖泊道 : 16世紀後半、銀の積み出しと銀山への物資補給のため用いた。",
+          "尾道道 : 17世紀以降、銀座へ運ぶため用いた。"
+        ],
+        "digest": "de5bb2284d8350b82517e2472d4e393919f8cd289f6b56442354ab54422b5781",
+        "historyEvidence": [
+          "鞆ヶ浦道 : 16世紀前半、博多へ運ぶため用いた。",
+          "温泉津沖泊道 : 16世紀後半、銀の積み出しと銀山への物資補給のため用いた。",
+          "尾道道 : 17世紀以降、銀座へ運ぶため用いた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110014637,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110014637"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2279": {
+    "area": "岡山県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2279",
+    "name": "熊山遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%86%8A%E5%B1%B1%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「熊山遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代前期に建造されたと思われる仏教遺跡である。",
+          "この基壇の周囲には室町時代前期頃まで霊山寺という寺院があった。",
+          "弥生時代以前より原始信仰が行われていた磐座（いわくら）の上に、流紋岩を正方形に組み上げている。",
+          "容器内には三彩の小壷と皮革に文字が書かれた巻物が入っていたと伝えられているが、1937年（昭和12年）に盗掘にあい現在は行方不明である。"
+        ],
+        "digest": "d0987b6b694fbe01e587e9e979cb38be9839c6455d3bfccf9026870e1052d598",
+        "historyEvidence": [
+          "熊山遺跡は古来より信仰の対象となっていた熊山（508メートル）の山頂付近にある基底部と3段の基壇で構成された石積みの建造物である。",
+          "奈良時代前期に建造されたと思われる仏教遺跡である。",
+          "この基壇の周囲には室町時代前期頃まで霊山寺という寺院があった。",
+          "弥生時代以前より原始信仰が行われていた磐座（いわくら）の上に、流紋岩を正方形に組み上げている。",
+          "容器内には三彩の小壷と皮革に文字が書かれた巻物が入っていたと伝えられているが、1937年（昭和12年）に盗掘にあい現在は行方不明である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "熊山遺跡は古来より信仰の対象となっていた熊山（508メートル）の山頂付近にある基底部と3段の基壇で構成された石積みの建造物である。",
+          "この基壇の周囲には室町時代前期頃まで霊山寺という寺院があった。",
+          "一辺11.7メートルの方形基壇を造り、その上に一段目に一辺7.7メートル、高さ1メートル、2段目に一辺5.2メートル、高さ1.2メートル、3段目に一辺3.5メートル、高さ1.2メートルの方形に石積み築造している。",
+          "基壇の中央には竪穴石室があり、その中に高さ162センチメートルの陶製の五段重ねの筒型容器が納められていた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 105956392,
+        "schoolConnections": [
+          {
+            "evidence": "弥生時代以前より原始信仰が行われていた磐座（いわくら）の上に、流紋岩を正方形に組み上げている。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "この基壇の周囲には室町時代前期頃まで霊山寺という寺院があった。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=105956392"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3433": {
+    "area": "兵庫県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3433",
+    "name": "茶すり山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8C%B6%E3%81%99%E3%82%8A%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「茶すり山古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "16世紀に古墳上に城砦が築かれたため、もとあった葺石や埴輪は多くが失われた。"
+        ],
+        "digest": "626959dffee6e8cb79531212f070985b27c95cf0df36fbc8f59575807c46e5b0",
+        "historyEvidence": [
+          "茶すり山古墳（ちゃすりやまこふん）は、兵庫県朝来市和田山町筒江にある古墳（円墳）。",
+          "16世紀に古墳上に城砦が築かれたため、もとあった葺石や埴輪は多くが失われた。",
+          "葺石は墳丘北東部に一部残存するが、地山の角礫を並べたもので、一般的な古墳の葺石とは異なっている。",
+          "朝来市埋蔵文化財センター古代あさご館（朝来市山東町大月91番地2）-茶すり山古墳出土品を収蔵・展示する。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "葺石は墳丘北東部に一部残存するが、地山の角礫を並べたもので、一般的な古墳の葺石とは異なっている。",
+          "朝来市埋蔵文化財センター古代あさご館（朝来市山東町大月91番地2）-茶すり山古墳出土品を収蔵・展示する。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110416313,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110416313"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-232-6250": {
     "area": "ギリシャ",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-232-6250",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "ミケーネ遺跡考古学博物館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-239-6259": {
     "area": "スイス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-239-6259",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "シヨン城 歴史コレクション",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:m64": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m64",
     "lastChecked": "2026-12-09T14:44:59+00:00",
     "name": "真田宝物館",
@@ -177,13 +320,44 @@
         "structuredEvents": [],
         "title": "真田宝物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%94%B0%E5%AE%9D%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%94%B0%E5%AE%9D%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「真田宝物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1966年（昭和41年）に、真田家12代当主・真田幸治が同家に伝わる大名道具などを埴科郡松代町（当時）に寄贈した。",
+          "その年に同町を合併した長野市は、長野県松代高等学校の移転跡を活用し1969年（昭和44年）に真田宝物館として開館した。",
+          "1966年（昭和41年） - 真田家12代当主・真田幸治が同家の文化財を松代町に寄贈。",
+          "1968年（昭和43年）3月1日 - 長野県松代高等学校が松代町松代殿町から松代町西条に移転",
+          "1969年（昭和44年）6月12日 - 松代高校の旧校舎を利用して、真田宝物館開館。",
+          "1977年（昭和52年）10月2日 - 新館増築"
+        ],
+        "digest": "8b5a7a23aa1cff57a796bc1217aa649e171774dc0e085b455ec0667ff6d9ac3a",
+        "historyEvidence": [
+          "1966年（昭和41年）に、真田家12代当主・真田幸治が同家に伝わる大名道具などを埴科郡松代町（当時）に寄贈した。",
+          "その年に同町を合併した長野市は、長野県松代高等学校の移転跡を活用し1969年（昭和44年）に真田宝物館として開館した。",
+          "1966年（昭和41年） - 真田家12代当主・真田幸治が同家の文化財を松代町に寄贈。",
+          "1968年（昭和43年）3月1日 - 長野県松代高等学校が松代町松代殿町から松代町西条に移転"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 99793288,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=99793288"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m84-tokyo-chofu": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-tokyo-chofu",
     "lastChecked": "2026-12-09T14:48:26+00:00",
     "name": "調布市郷土博物館",
@@ -202,11 +376,13 @@
         "url": "https://museum.bunka.go.jp/guide/"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112038-0045": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112038-0045",
     "lastChecked": "2026-12-09T14:47:32+00:00",
     "name": "小谷三志の墓",
@@ -219,21 +395,25 @@
         "url": "https://www.city.kawaguchi.lg.jp/material/files/group/185/2026shiteibunnkazaiichirann2.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-232017-0020": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-232017-0020",
     "lastChecked": "2026-12-09T14:45:22+00:00",
     "name": "萬福寺古墳",
     "nextCheck": "2026-12-11T14:45:22+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:nihonisan-125": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-125",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "世界及日本図八曲屏風",
@@ -246,11 +426,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/603/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1600": {
     "area": "佐賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1600",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "肥前磁器窯跡",
@@ -263,11 +445,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2575/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-322": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-322",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "欽明天皇陵（檜隈坂合陵）",
@@ -280,11 +464,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/982/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4344": {
     "area": "和歌山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4344",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "観念窟",
@@ -297,11 +483,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5305/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-510": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-510",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "官道[水城西門ルート]",
@@ -314,11 +502,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1382/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-990": {
     "area": "神奈川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-990",
     "lastChecked": "2026-12-09T14:44:43+00:00",
     "name": "荏柄天神社",
@@ -329,8 +519,50 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1853/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1853/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8D%8F%E6%9F%84%E5%A4%A9%E7%A5%9E%E7%A4%BE",
+        "credit": "日本語版Wikipedia「荏柄天神社」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "鎌倉時代初期より鎌倉幕府との関わりが記録に見え。",
+          "以後、歴代の将軍家を始め、鎌倉幕府の崇敬社となり、鎌倉時代初期より幕府との関わりが記録に見え『吾妻鏡』にはしばしば当社の記事がみられる。",
+          "室町時代には鎌倉府の足利氏、その後も後北条氏、豊臣秀吉、徳川家康など時の権力者の庇護を得た。",
+          "天文17年（1548年）、小田原城主・北条氏康は、金沢街道に関所を設け通行の人馬から関銭を徴収して当社社殿造営のために充てた。"
+        ],
+        "digest": "a46484db22b32c5fd708c569f8bb9fe7a5da0cb16f6866a4c36b0169a48d6a5c",
+        "historyEvidence": [
+          "荏柄天神社（えがらてんじんしゃ）は、神奈川県鎌倉市二階堂にある菅原道真を祀る神社。",
+          "鶴岡八幡宮の東方に位置し、鎌倉と神奈川県横浜市金沢区六浦を結ぶ金沢街道に参道が接続し、参道入口から300メートルほど入った小台地にある。",
+          "鎌倉時代初期より鎌倉幕府との関わりが記録に見え。",
+          "以後、歴代の将軍家を始め、鎌倉幕府の崇敬社となり、鎌倉時代初期より幕府との関わりが記録に見え『吾妻鏡』にはしばしば当社の記事がみられる。",
+          "室町時代には鎌倉府の足利氏、その後も後北条氏、豊臣秀吉、徳川家康など時の権力者の庇護を得た。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111423186,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉時代初期より鎌倉幕府との関わりが記録に見え。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "室町時代には鎌倉府の足利氏、その後も後北条氏、豊臣秀吉、徳川家康など時の権力者の庇護を得た。",
+            "topic": "室町時代の社会"
+          },
+          {
+            "evidence": "室町時代には鎌倉府の足利氏、その後も後北条氏、豊臣秀吉、徳川家康など時の権力者の庇護を得た。",
+            "topic": "豊臣秀吉の全国統一"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111423186"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

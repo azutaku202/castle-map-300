@@ -2,6 +2,7 @@
   "castle:258": {
     "area": "ドイツ",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:258",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "コーブルク城",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%B3%E3%83%BC%E3%83%96%E3%83%AB%E3%82%AF%E5%9F%8E%22+%E3%83%89%E3%82%A4%E3%83%84&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:55": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:55",
     "lastChecked": "2026-12-09T14:28:40+00:00",
     "name": "千早城",
@@ -28,17 +31,63 @@
         "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1778",
         "status": "no_individual_description",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1778"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E6%97%A9%E5%9F%8E",
+        "credit": "日本語版Wikipedia「千早城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "鎌倉時代末期より南北朝時代に存在した楠木正成・築城の城である。",
+          "下赤坂城は急造の城であるため、長期戦は不可能と考えた楠木正成は、下赤坂城に1331年（元弘元年、元徳3年）10月21日夜、自ら火を放ち鎌倉幕府軍に奪わせた。",
+          "1332年（元弘2年、正慶元年）4月、楠木正成は下赤坂城を奪い返し、鎌倉幕府方の湯浅宗藤を帰順させることに成功した。",
+          "1333年（元弘3年、正慶2年）2月2日、まずは上赤坂城で戦いが始まり、善戦したが鎌倉幕府軍に水の手を切られ、平野将監が降伏の意を伝えた後も数日持ちこたえたが、楠木正季が千早城に退却すると、同年2月27日に落城、千早城への出軍を命じた。",
+          "金剛寺は千早城から西へ約10kmに位置し、楠木正成とのかかわりが深く南北朝時代には南朝方の勅願寺として重要な拠点となっていた。",
+          "しかし、南北朝時代末年となる1392年（明徳3年）正月楠木正勝の時に北朝方の畠山基国に攻められ千早城は落城し、61年に及ぶ歴史に幕を閉じた。"
+        ],
+        "digest": "facf0eb1c35922c813f01ba4a86eb66eaa94594c1ceffdeeff47de30478dfc29",
+        "historyEvidence": [
+          "鎌倉時代末期より南北朝時代に存在した楠木正成・築城の城である。",
+          "下赤坂城は急造の城であるため、長期戦は不可能と考えた楠木正成は、下赤坂城に1331年（元弘元年、元徳3年）10月21日夜、自ら火を放ち鎌倉幕府軍に奪わせた。",
+          "鎌倉幕府は下赤坂城の大穴に見分けのつかない焼死体を20-30体発見し、これを楠木正成とその一族と思い込んで同年11月に関東へ帰陣した。",
+          "1332年（元弘2年、正慶元年）4月、楠木正成は下赤坂城を奪い返し、鎌倉幕府方の湯浅宗藤を帰順させることに成功した。",
+          "千早城では櫓より大石を投げ落とし応戦し逃げ惑う兵に矢と飛礫が降りそそぎ、谷底に死体の山がうず高く重なった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "千早城では櫓より大石を投げ落とし応戦し逃げ惑う兵に矢と飛礫が降りそそぎ、谷底に死体の山がうず高く重なった。",
+          "千早川の渓谷を利用し、本丸、二の丸、三の丸、四の丸、出丸（いずれも俗称）の5つの曲輪に分かれ、空堀、堀切等が設けられている。",
+          "本丸は長さ約100m、幅約20mの平坦地で東方の最高所は約10mの四方の土段になって、望楼櫓跡の可能性も指摘されている。",
+          "現在は石垣の壇があるが、これは近代の楠権現の跡である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110561647,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉時代末期より南北朝時代に存在した楠木正成・築城の城である。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "鎌倉時代末期より南北朝時代に存在した楠木正成・築城の城である。",
+            "topic": "南北朝の動乱"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110561647"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-104540-0006": {
     "area": "群馬県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-104540-0006",
-    "lastChecked": "2026-12-09T14:58:48+00:00",
+    "lastChecked": "2026-12-09T15:02:03+00:00",
     "name": "森下城跡",
-    "nextCheck": "2026-12-09T15:58:48+00:00",
+    "nextCheck": "2026-12-17T15:02:03+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -54,13 +103,25 @@
         "requestedUrl": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/bunkazai/2017-0224-1912-29.html",
         "status": "directory_only",
         "url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/bunkazai/2017-0224-1912-29.html"
+      },
+      {
+        "digest": "91af308a6be008ad530ae9d1a42309c833cada7b3652930f83a6c68cea0cc406",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/bunkazai/2017-0309-0938-29.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "森下城跡｜教育・文化・スポーツ ｜群馬県昭和村公式ホームページ",
+        "url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/bunkazai/2017-0309-0938-29.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-221309-0048": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-221309-0048",
     "lastChecked": "2026-12-09T14:39:47+00:00",
     "name": "勝坂城跡",
@@ -73,11 +134,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%8B%9D%E5%9D%82%E5%9F%8E%E8%B7%A1%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-332046-0016": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332046-0016",
     "lastChecked": "2026-12-09T14:54:52+00:00",
     "name": "常山城跡",
@@ -88,13 +151,38 @@
         "requestedUrl": "https://www.city.tamano.lg.jp/uploaded/attachment/35166.pdf",
         "status": "non_html_manual",
         "url": "https://www.city.tamano.lg.jp/uploaded/attachment/35166.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E5%B1%B1%E5%9F%8E",
+        "credit": "日本語版Wikipedia「常山城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "上野氏は延徳2年（1490年）に備前国児島郡の熊野社領を奪い、この頃に築城されたとみられる。",
+          "2024年（令和6年）5月にも同様の被害があり、玉野警察署が関連を調べている。"
+        ],
+        "digest": "9d5fca90ac8c48777da614a5e0249ff5511572cdc66b35c307c00c5d418fa4fe",
+        "historyEvidence": [
+          "上野氏は延徳2年（1490年）に備前国児島郡の熊野社領を奪い、この頃に築城されたとみられる。",
+          "2024年（令和6年）5月にも同様の被害があり、玉野警察署が関連を調べている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107270277,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107270277"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-432105-0009": {
     "area": "熊本県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-432105-0009",
     "lastChecked": "2026-12-09T14:56:00+00:00",
     "name": "古池城跡",
@@ -121,11 +209,13 @@
         "url": "https://www.city.kikuchi.lg.jp/d?q=295cdbe030502225216ae88de3f2131e.pdf"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-472131-0045": {
     "area": "沖縄県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-472131-0045",
     "lastChecked": "2026-12-09T14:47:09+00:00",
     "name": "具志川グスク",
@@ -137,11 +227,13 @@
         "url": "https://www.city.uruma.lg.jp/documents/8297/siryou1.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-00003504": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-00003504",
     "lastChecked": "2026-12-09T14:33:00+00:00",
     "name": "徳島藩松帆台場跡",
@@ -174,13 +266,179 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003504"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E8%97%A9%E6%9D%BE%E5%B8%86%E5%8F%B0%E5%A0%B4%E8%B7%A1",
+        "credit": "日本語版Wikipedia「徳島藩松帆台場跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "幕末の安政5年（1858年）、徳川幕府将軍家茂の幕命を受けた徳島藩により着工、文久元年（1861年）竣工｡"
+        ],
+        "digest": "26b4155f1224cc77797adfec78006af0a6386e6e8358939b676abbdd49526cf3",
+        "historyEvidence": [
+          "幕末の安政5年（1858年）、徳川幕府将軍家茂の幕命を受けた徳島藩により着工、文久元年（1861年）竣工｡",
+          "建設の目的は、明石海峡対岸の明石藩舞子台場跡（国の史跡）と対になって両岸から黒船を挟撃することであったが、一度も使用されることはなく現在に至っている。",
+          "台場はM字状になった堡塁を石垣で補強、大砲13門が設置されていた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "台場はM字状になった堡塁を石垣で補強、大砲13門が設置されていた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109990909,
+        "schoolConnections": [
+          {
+            "evidence": "幕末の安政5年（1858年）、徳川幕府将軍家茂の幕命を受けた徳島藩により着工、文久元年（1861年）竣工｡",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109990909"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005356": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005356",
+    "lastChecked": "2026-12-09T15:16:28+00:00",
+    "name": "代々木競技場 第二体育館",
+    "nextCheck": "2026-12-11T15:16:28+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "昭和39年の東京オリンピックを機に建築された、建築家丹下健三(たんげけんぞう)の代表作。"
+        ],
+        "digest": "cf383912ac995bfa1fea1c9b3acf5bd0580f74cb1d8a2d82268d51998d2dc66c",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "昭和39年の東京オリンピックを機に建築された、建築家丹下健三(たんげけんぞう)の代表作。",
+          "吊り構造により、屋根及び観客席を支える象徴的な外観と、中央が伸び上がる壮大な内部空間を創出する。",
+          "当時一流の技術者を結集し、前例のない技法、構法を開発、駆使し、意匠、構造、機能を極めて高い水準で融合させて空前のダイナミックな建築を実現した。",
+          "意匠的にも技術的にも秀でた、戦後モダニズム建築として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "吊り構造により、屋根及び観客席を支える象徴的な外観と、中央が伸び上がる壮大な内部空間を創出する。"
+        ],
+        "officialFields": {
+          "building": "第二体育館",
+          "date": "昭和39年",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造一部鉄骨造、吊屋根構造、建築面積四、七〇八・○六平方メートル、平屋建、地下一階、鉄板葺、正面入口石敷附属",
+          "year": "1964"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005356",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005356"
       }
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00005366": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005366",
+    "lastChecked": "2026-12-09T15:16:42+00:00",
+    "name": "旧三井銀行小樽支店 本館",
+    "nextCheck": "2026-12-11T15:16:42+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "昭和2年建築の現建物は、鉄骨鉄筋コンクリート造の地方における早い例で、金庫室や保護預庫(貸金庫)に鋼板を貼った防火防犯対策や、暖房などの設備機器も充実させる。"
+        ],
+        "digest": "dc7bcef244d3bdc55aee38b692d57e2e35a6e8df0aef8023cd4121dd76489923",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "昭和2年建築の現建物は、鉄骨鉄筋コンクリート造の地方における早い例で、金庫室や保護預庫(貸金庫)に鋼板を貼った防火防犯対策や、暖房などの設備機器も充実させる。",
+          "実施図面などの建築設計図書がよく残っていることも貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "昭和2年建築の現建物は、鉄骨鉄筋コンクリート造の地方における早い例で、金庫室や保護預庫(貸金庫)に鋼板を貼った防火防犯対策や、暖房などの設備機器も充実させる。"
+        ],
+        "officialFields": {
+          "building": "本館",
+          "date": "昭和2年",
+          "era": "明治",
+          "structure": "鉄骨鉄筋コンクリート造、建築面積611.72 m2、地上三階建、地下一階",
+          "year": "1927年"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005366",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005366"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-823": {
+    "area": "神奈川県",
+    "attempts": 0,
+    "id": "facility:bunka-401-823",
+    "name": "大塚・歳勝土遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%9A%E3%83%BB%E6%AD%B3%E5%8B%9D%E5%9C%9F%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「大塚・歳勝土遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "大塚・歳勝土遺跡（おおつか・さいかちどいせき）は、神奈川県横浜市都筑区大棚西（港北ニュータウン内）にある弥生時代中期の遺跡。",
+          "1972年（昭和47年）に港北ニュータウンの開発に伴う事前の発掘調査で存在が明らかとなる。",
+          "大塚遺跡は高台に作られた弥生時代中期の環濠集落であることが確認された。",
+          "歳勝土遺跡では、大塚遺跡の環濠とその周囲に広がる土塁に近接した一帯から、弥生時代から古墳時代にかけての墓の一形態である方形周溝墓群が発見されて、年代的にも同時代であることが確かめられ、環濠集落（大塚遺跡）に住んだ人びとの墓地であることが明らかになった。",
+          "弥生時代の大規模な環濠集落が完全な形で発掘されたのは極めて稀有な例である。",
+          "大塚・歳勝土遺跡 - 1986年（昭和61年）1月31日指定。"
+        ],
+        "digest": "cf874aa946c43a1ce479560b982200004f0c77c3b255a5a914ff990b146a5b97",
+        "historyEvidence": [
+          "大塚・歳勝土遺跡（おおつか・さいかちどいせき）は、神奈川県横浜市都筑区大棚西（港北ニュータウン内）にある弥生時代中期の遺跡。",
+          "1972年（昭和47年）に港北ニュータウンの開発に伴う事前の発掘調査で存在が明らかとなる。",
+          "大塚遺跡は高台に作られた弥生時代中期の環濠集落であることが確認された。",
+          "歳勝土遺跡では、大塚遺跡の環濠とその周囲に広がる土塁に近接した一帯から、弥生時代から古墳時代にかけての墓の一形態である方形周溝墓群が発見されて、年代的にも同時代であることが確かめられ、環濠集落（大塚遺跡）に住んだ人びとの墓地であることが明らかになった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "歳勝土遺跡では、大塚遺跡の環濠とその周囲に広がる土塁に近接した一帯から、弥生時代から古墳時代にかけての墓の一形態である方形周溝墓群が発見されて、年代的にも同時代であることが確かめられ、環濠集落（大塚遺跡）に住んだ人びとの墓地であることが明らかになった。",
+          "大塚遺跡で発見された遺構のうち竪穴建物跡27軒を保存（うち7軒を復元）し、高床倉庫と考えられる掘立柱建物（高床建物）は検出された10棟のうち1棟を復元、また、環濠を長さ250メートルの範囲で復元し保存している。",
+          "歳勝土遺跡は、発見された遺構25基の方形周溝墓を保存し、うち5基を復元して保存している。",
+          "大塚遺跡では約90棟の竪穴建物跡と、10棟の高床建物跡が発見された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110464736,
+        "schoolConnections": [
+          {
+            "evidence": "大塚・歳勝土遺跡（おおつか・さいかちどいせき）は、神奈川県横浜市都筑区大棚西（港北ニュータウン内）にある弥生時代中期の遺跡。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "歳勝土遺跡では、大塚遺跡の環濠とその周囲に広がる土塁に近接した一帯から、弥生時代から古墳時代にかけての墓の一形態である方形周溝墓群が発見されて、年代的にも同時代であることが確かめられ、環濠集落（大塚遺跡）に住んだ人びとの墓地であることが明らかになった。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110464736"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
   "facility:dir-JMH-142140-0008": {
     "area": "神奈川県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:dir-JMH-142140-0008",
     "lastChecked": "2026-12-09T14:58:12+00:00",
     "name": "実蒔原古戦場",
@@ -206,11 +464,13 @@
         "url": "https://www.city.isehara.kanagawa.jp/bunkazai/docs/2013121600057/"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:guide-158-6185": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-158-6185",
     "lastChecked": "2026-12-09T14:48:28+00:00",
     "name": "福知山城天守閣（郷土資料館）",
@@ -223,11 +483,13 @@
         "url": "https://www.city.fukuchiyama.lg.jp/soshiki/25/1080.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:guide-Q1028562-6335": {
     "area": "長崎県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-Q1028562-6335",
     "lastChecked": "2026-12-09T14:57:38+00:00",
     "name": "大村市歴史資料館",
@@ -244,11 +506,13 @@
         "url": "https://www.city.omura.nagasaki.jp/rekishi/kyoiku/miraion/rekishishiryoukan.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-003": {
     "area": "北海道",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-003",
     "lastChecked": "2026-12-09T14:59:04+00:00",
     "name": "星の降る里百年記念館",
@@ -281,15 +545,17 @@
         "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-038": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-038",
-    "lastChecked": "2026-12-09T14:43:04+00:00",
+    "lastChecked": "2026-12-09T15:01:07+00:00",
     "name": "浦河町立郷土博物館",
-    "nextCheck": "2026-12-09T15:43:04+00:00",
+    "nextCheck": "2026-12-09T16:01:07+00:00",
     "observations": [
       {
         "discovered": [],
@@ -298,27 +564,39 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       },
       {
+        "extractVersion": 2,
         "reason": "ValueError: crawl delay exceeds checker limit",
         "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
         "status": "unavailable",
         "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.urakawa.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.urakawa.hokkaido.jp/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:m54": {
     "area": "福島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m54",
     "lastChecked": "2026-12-09T14:44:57+00:00",
     "name": "若松城天守閣郷土博物館",
     "nextCheck": "2026-12-11T14:44:57+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1178": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1178",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "光寿庵跡",
@@ -329,13 +607,51 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2041/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2041/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%89%E5%AF%BF%E5%BA%B5%E8%B7%A1",
+        "credit": "日本語版Wikipedia「光寿庵跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "寺の盛衰については資料に乏しくあまり多くわかっていないが長野県王滝村の歴史資料館が所蔵する鰐口の銘に、当寺の事を指すとみられる向上庵という文字がみられることから、永享8年（1436年）までは存続していたと考えられている。",
+          "また寺院跡には礎石がみられ、平成28年（2016年）に日本遺産『飛騨匠の技・こころ - 木とともに、今に引き継ぐ1300年 -』の構成文化財となっている。"
+        ],
+        "digest": "f8b0214356c35b6c6def4a288c87b71d6ff7f938c77afb30c9f6c40438f0e825",
+        "historyEvidence": [
+          "また日本遺産『飛騨匠の技・こころ / 国府盆地の中世社寺建築群』の構成遺産の一つとして認定されている",
+          "正確な創建は不詳であるが、出土遺物から白鳳期に遡る寺院であるとみられる。",
+          "また、麓に存在した石橋廃寺と同氾の瓦が発掘されており、上寺、下寺の関係にあったと推定されている。",
+          "寺の盛衰については資料に乏しくあまり多くわかっていないが長野県王滝村の歴史資料館が所蔵する鰐口の銘に、当寺の事を指すとみられる向上庵という文字がみられることから、永享8年（1436年）までは存続していたと考えられている。",
+          "また寺院跡には礎石がみられ、平成28年（2016年）に日本遺産『飛騨匠の技・こころ - 木とともに、今に引き継ぐ1300年 -』の構成文化財となっている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "正確な創建は不詳であるが、出土遺物から白鳳期に遡る寺院であるとみられる。",
+          "また、麓に存在した石橋廃寺と同氾の瓦が発掘されており、上寺、下寺の関係にあったと推定されている。",
+          "出土品には軒丸瓦、軒平瓦、平瓦がある。",
+          "また寺院跡には礎石がみられ、平成28年（2016年）に日本遺産『飛騨匠の技・こころ - 木とともに、今に引き継ぐ1300年 -』の構成文化財となっている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 97893439,
+        "schoolConnections": [
+          {
+            "evidence": "また日本遺産『飛騨匠の技・こころ / 国府盆地の中世社寺建築群』の構成遺産の一つとして認定されている",
+            "topic": "律令国家と地方支配"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=97893439"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-1366": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1366",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "萱ノ鉄穴場跡",
@@ -348,11 +664,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2221/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2322": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2322",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "楠戸家住宅",
@@ -365,11 +683,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3253/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2654": {
     "area": "山形県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2654",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "山寺",
@@ -382,11 +702,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3647/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2755": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2755",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "大田原市歴史民俗資料館収蔵資料",
@@ -399,11 +721,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3748/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2852": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2852",
     "lastChecked": "2026-12-09T14:43:06+00:00",
     "name": "千鹿頭社・十二ノ后遺跡",
@@ -416,11 +740,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3845/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3366": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3366",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "宝厳寺　観音堂",
@@ -433,11 +759,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4354/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3968": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3968",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "松苧神社本殿",
@@ -450,16 +778,41 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4935/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:reg-20261209-iya-kita": {
     "area": "徳島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:reg-20261209-iya-kita",
     "lastChecked": "2026-12-09T14:45:23+00:00",
     "name": "武家屋敷旧喜多家",
     "nextCheck": "2026-12-11T14:45:23+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E6%97%A7%E5%96%9C%E5%A4%9A%E5%AE%B6",
+        "credit": "日本語版Wikipedia「武家屋敷旧喜多家」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1763年（宝暦13年）に建てられた三好市祖谷地方でも最も大きな武家屋敷。"
+        ],
+        "digest": "0b7f6ee68188d9093336e93dd03db4f3d153efd213dd298ecb3a8a879ec0904f",
+        "historyEvidence": [
+          "1763年（宝暦13年）に建てられた三好市祖谷地方でも最も大きな武家屋敷。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98154592,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98154592"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

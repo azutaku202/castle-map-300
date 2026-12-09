@@ -2,6 +2,7 @@
   "castle:dir-JMH-235610-0038": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-235610-0038",
     "lastChecked": "2026-12-09T14:45:30+00:00",
     "name": "寺脇城址",
@@ -14,11 +15,13 @@
         "url": "https://www.town.shitara.lg.jp/soshiki/13/1253.html"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004029": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004029",
     "lastChecked": "2026-12-09T14:47:01+00:00",
     "name": "日本煉瓦製造株式会社旧煉瓦製造施設 旧事務所（日本煉瓦史料館）",
@@ -30,11 +33,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004029"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004144": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004144",
     "lastChecked": "2026-12-09T14:48:35+00:00",
     "name": "舞鶴旧鎮守府水道施設 旧岸谷川上流支流取水堰堤",
@@ -46,15 +51,165 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004144"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005321": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005321",
+    "lastChecked": "2026-12-09T15:16:16+00:00",
+    "name": "旧札幌控訴院庁舎",
+    "nextCheck": "2026-12-11T15:16:16+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "大正15年の建設で,札幌の近代を代表する建材である札幌軟石の建物として現存最大級で,多彩な石加工技術を見ることができる。"
+        ],
+        "digest": "c08df2f539c2e5b3deffb5808ab46041c114e97a9bc71fb39a0f8a05f4651cda",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "大正15年の建設で,札幌の近代を代表する建材である札幌軟石の建物として現存最大級で,多彩な石加工技術を見ることができる。",
+          "旧札幌控訴院庁舎は,司法省の盛期の設計を伝えるとともに,意匠と構造の両面で建築の近代化が進展した時代を具体に示しており,高い価値を有している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "大正15年の建設で,札幌の近代を代表する建材である札幌軟石の建物として現存最大級で,多彩な石加工技術を見ることができる。",
+          "壁体を石と煉瓦の組積造(そせきぞう)とする一方,二階床は鉄筋コンクリート造とし,新旧の構造技術を織り交ぜる。"
+        ],
+        "officialFields": {
+          "date": "大正15年",
+          "era": "大正",
+          "structure": "石造、煉瓦造及び鉄筋コンクリート造、建築面積八四九・八〇平方メートル、二階建一部三階建、鉄板葺",
+          "year": "1926"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005321",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005321"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1888": {
+    "area": "兵庫県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1888",
+    "name": "田能遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%94%B0%E8%83%BD%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「田能遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "田能遺跡（たのいせき）は、兵庫県尼崎市田能・伊丹市岩屋にある弥生時代の遺跡。",
+          "1965年（昭和40年）に、尼崎・伊丹・西宮三市共同による工業用水園田配水場の建設工事中に大量の弥生土器が発見されたことから、この場所に大規模な弥生時代の遺跡があることが判明、調査が開始された。",
+          "木は腐りやすいため、それまでは推測でしかなかった弥生時代の木棺埋葬の風習が、初めて具体的な形で証明された。",
+          "田能遺跡 - 1969年（昭和44年）6月30日指定。"
+        ],
+        "digest": "fb0e6476bfc68df34222b7de4d426efe24143ba2845be4b5752f4d65609c1d23",
+        "historyEvidence": [
+          "田能遺跡（たのいせき）は、兵庫県尼崎市田能・伊丹市岩屋にある弥生時代の遺跡。",
+          "1965年（昭和40年）に、尼崎・伊丹・西宮三市共同による工業用水園田配水場の建設工事中に大量の弥生土器が発見されたことから、この場所に大規模な弥生時代の遺跡があることが判明、調査が開始された。",
+          "木は腐りやすいため、それまでは推測でしかなかった弥生時代の木棺埋葬の風習が、初めて具体的な形で証明された。",
+          "高度経済成長期の当時、建設優先の風潮があった中で、このような文化財保護運動は珍しく、先進的な事例だったという。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108102332,
+        "schoolConnections": [
+          {
+            "evidence": "田能遺跡（たのいせき）は、兵庫県尼崎市田能・伊丹市岩屋にある弥生時代の遺跡。",
+            "topic": "弥生時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108102332"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1953": {
+    "area": "奈良県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1953",
+    "name": "毛原廃寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E5%8E%9F%E5%BB%83%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「毛原廃寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "毛原廃寺跡（けはらはいじあと）は、奈良県山辺郡山添村毛原にある奈良時代の寺院跡。"
+        ],
+        "digest": "130cb3cffe68eb15dd0db1e5c91d0415ad12140fd757f37a630c7db461e2df97",
+        "historyEvidence": [
+          "毛原廃寺跡（けはらはいじあと）は、奈良県山辺郡山添村毛原にある奈良時代の寺院跡。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110006380,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110006380"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-573": {
+    "area": "群馬県",
+    "attempts": 0,
+    "id": "facility:bunka-401-573",
+    "name": "日高遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%AB%98%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「日高遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "日高遺跡（ひだかいせき）は、群馬県高崎市日高町・中尾町にある弥生時代の集落の遺跡。",
+          "浅間山を噴出源とする火山灰層に覆われており、弥生時代の集落が良好な状態で保存されている。"
+        ],
+        "digest": "ba76599d83ecbc1d3c25e2c946e8f78ac2bb7dda272b52b5bd964ffd07a93434",
+        "historyEvidence": [
+          "日高遺跡（ひだかいせき）は、群馬県高崎市日高町・中尾町にある弥生時代の集落の遺跡。",
+          "浅間山を噴出源とする火山灰層に覆われており、弥生時代の集落が良好な状態で保存されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 99673768,
+        "schoolConnections": [
+          {
+            "evidence": "日高遺跡（ひだかいせき）は、群馬県高崎市日高町・中尾町にある弥生時代の集落の遺跡。",
+            "topic": "弥生時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=99673768"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-117-6151": {
     "area": "群馬県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:guide-117-6151",
-    "lastChecked": "2026-12-09T14:58:35+00:00",
+    "lastChecked": "2026-12-09T15:02:01+00:00",
     "name": "岩櫃山平沢登山口観光案内所",
-    "nextCheck": "2026-12-09T15:58:35+00:00",
+    "nextCheck": "2026-12-17T15:02:01+00:00",
     "observations": [
       {
         "discovered": [],
@@ -71,23 +226,37 @@
         "requestedUrl": "https://www.town.higashiagatsuma.gunma.jp/www/",
         "status": "directory_only",
         "url": "https://www.town.higashiagatsuma.gunma.jp/www/"
+      },
+      {
+        "digest": "88e52773d91b400b86acd0732191e1a929a51ae013cff7cb2e035f91fd44e4e0",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.higashiagatsuma.gunma.jp/www/contents/1638322723574/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "「岩櫃山平沢登山口観光案内所」冬季閉鎖のお知らせ12月1日より | 東吾妻町",
+        "url": "https://www.town.higashiagatsuma.gunma.jp/www/contents/1638322723574/index.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:hist-20261209-ito-bettei": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-ito-bettei",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "伊藤博文別邸",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hist-20261209-tokyo-kiyosumi": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-tokyo-kiyosumi",
     "lastChecked": "2026-12-09T14:43:07+00:00",
     "name": "清澄庭園",
@@ -101,23 +270,61 @@
         "structuredEvents": [],
         "title": "清澄庭園 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%BE%84%E5%BA%AD%E5%9C%92"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%BE%84%E5%BA%AD%E5%9C%92",
+        "credit": "日本語版Wikipedia「清澄庭園」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "天正18年（1590年）、徳川家康の江戸入府に伴い江戸市民が急速に増加し、隅田川の水運や木場の発展を背景にして、食料特に魚介類の需要に応えるため隅田川河口に深川猟師町が誕生した。",
+          "寛永13年（1636年）、一門から久世広之が出て大和守となり寛文3年（1662年）、下総国関宿城を賜わって居城した。",
+          "明治11年（1878年）深川清住町と伊勢崎町の土地約3万坪を、三菱財閥創業者の岩崎弥太郎が買い取り、以降、弟・弥之助、長男・久弥へと岩崎家3代にわたって清澄庭園は引き継がれた。",
+          "大正12年（1923年）9月1日、関東地方を襲った関東大震災は深川で全戸数49,037戸、被害率100％の大惨事で、清澄庭園は逃げ惑う人々の避難場所となった。",
+          "清澄庭園（東側）は、大正13年（1924年）に岩崎家から東京市へ寄贈されたが、追加（西側）敷地は震災時に被害を受けた所である - 一般150円、65歳以上70円（小学生以下及び都内在住・在学の中学生は無料）"
+        ],
+        "digest": "99c150c9ea058105d726ad520786edf0f376dac487a36f27babc25bfac9b2cbe",
+        "historyEvidence": [
+          "| 面積 = 庭園 37,434.32m2開放公園 43,656.95m2。",
+          "天正18年（1590年）、徳川家康の江戸入府に伴い江戸市民が急速に増加し、隅田川の水運や木場の発展を背景にして、食料特に魚介類の需要に応えるため隅田川河口に深川猟師町が誕生した。",
+          "寛永13年（1636年）、一門から久世広之が出て大和守となり寛文3年（1662年）、下総国関宿城を賜わって居城した。",
+          "明治11年（1878年）深川清住町と伊勢崎町の土地約3万坪を、三菱財閥創業者の岩崎弥太郎が買い取り、以降、弟・弥之助、長男・久弥へと岩崎家3代にわたって清澄庭園は引き継がれた。",
+          "大正12年（1923年）9月1日、関東地方を襲った関東大震災は深川で全戸数49,037戸、被害率100％の大惨事で、清澄庭園は逃げ惑う人々の避難場所となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "| 面積 = 庭園 37,434.32m2開放公園 43,656.95m2。",
+          "明治11年（1878年）深川清住町と伊勢崎町の土地約3万坪を、三菱財閥創業者の岩崎弥太郎が買い取り、以降、弟・弥之助、長男・久弥へと岩崎家3代にわたって清澄庭園は引き継がれた。",
+          "大正12年（1923年）9月1日、関東地方を襲った関東大震災は深川で全戸数49,037戸、被害率100％の大惨事で、清澄庭園は逃げ惑う人々の避難場所となった。",
+          "清澄庭園（東側）は、大正13年（1924年）に岩崎家から東京市へ寄贈されたが、追加（西側）敷地は震災時に被害を受けた所である - 一般150円、65歳以上70円（小学生以下及び都内在住・在学の中学生は無料）"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111898433,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111898433"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:hist-20261209-yukawa": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-yukawa",
     "lastChecked": "2026-12-09T14:44:34+00:00",
     "name": "旧湯川家屋敷",
     "nextCheck": "2026-12-11T14:44:34+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-089": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-089",
     "lastChecked": "2026-12-09T14:48:06+00:00",
     "name": "ふるさと館JRY",
@@ -136,11 +343,13 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:m42": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m42",
     "lastChecked": "2026-12-09T14:48:00+00:00",
     "name": "香川県立ミュージアム",
@@ -163,13 +372,36 @@
         "structuredEvents": [],
         "title": "文化と歴史 | 【公式】香川県立ミュージアム",
         "url": "https://www.kmuseum.pref.kagawa.lg.jp/guide/culture-history/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%A6%99%E5%B7%9D%E7%9C%8C%E7%AB%8B%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+        "credit": "日本語版Wikipedia「香川県立ミュージアム」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1999年（平成11年）11月、香川県歴史博物館として開館した。"
+        ],
+        "digest": "4ee79206e9debff2ec028b2281cd4e492ba2fa6448362ab071314b17e40d084c",
+        "historyEvidence": [
+          "1999年（平成11年）11月、香川県歴史博物館として開館した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110856556,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110856556"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m47": {
     "area": "岩手県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m47",
     "lastChecked": "2026-12-09T14:47:00+00:00",
     "name": "もりおか歴史文化館",
@@ -185,11 +417,13 @@
         "url": "https://www.city.morioka.iwate.jp/shisetsu/kosodate/dakko/1007318.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-212032-0233": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-212032-0233",
     "lastChecked": "2026-12-09T14:43:07+00:00",
     "name": "横山六兵衛の墓",
@@ -202,11 +436,13 @@
         "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1029": {
     "area": "神奈川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1029",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "長谷子ども会館（旧諸戸邸）",
@@ -219,11 +455,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1892/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3019": {
     "area": "大分県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3019",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "川中不動",
@@ -236,11 +474,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4012/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3618": {
     "area": "徳島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3618",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "田中家住宅",
@@ -253,11 +493,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4596/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4287": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4287",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "智識寺跡",
@@ -268,13 +510,54 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5248/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5248/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%99%BA%E8%AD%98%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「智識寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "7世紀後半に茨田宿禰を中心とした知識によって創建されたと伝えられ、河内国大県郡の一部に相当する柏原市の遺跡（太平寺廃寺）からは白鳳期の瓦や薬師寺式伽藍配置の痕跡などが発掘されており、同遺跡が知識寺の跡であるとする説の根拠とされている。",
+          "740年（天平12年）に聖武天皇が同寺に行幸して、廬舎那仏の姿と同寺を支える人々の姿に魅了され、後に東大寺盧舎那仏像を造像するきっかけになった。",
+          "聖武天皇の娘の孝謙天皇も749年（天平21年/天平感宝元年/天平勝宝元年）と756年（天平勝宝8歳）に同寺に行幸している。",
+          "こうした縁から、国家としても同寺の保護に乗り出し、765年（天平神護元年）には封戸50戸が寄進された。",
+          "863年（貞観5年）には修理料として新銭（饒益神宝）20貫文・鉄50挺が施入され、3年後には当時の河内守であった菅野豊持が「修理知識仏像別当」に任命されている。",
+          "1030年（長元3年）には関白・藤原頼通も同寺に参詣するなど、広く人々の信仰を集めていたがその後衰退した。"
+        ],
+        "digest": "20467b2f153547aa5071f6212b8e92d04207e7c85875789d3bbedc2e8ea9a9c2",
+        "historyEvidence": [
+          "古代日本において、「知識」と呼ばれた仏教信徒の財物及び労力の寄進によって建立された、つまり民間の力で建てられた寺院を「知識寺」「智識寺」と称したが、その中でも河内六寺のひとつ、河内国の知識寺は後に「日本三大仏」に数えられた廬舎那仏を安置するなど、その規模の大きさで知られていた。",
+          "7世紀後半に茨田宿禰を中心とした知識によって創建されたと伝えられ、河内国大県郡の一部に相当する柏原市の遺跡（太平寺廃寺）からは白鳳期の瓦や薬師寺式伽藍配置の痕跡などが発掘されており、同遺跡が知識寺の跡であるとする説の根拠とされている。",
+          "740年（天平12年）に聖武天皇が同寺に行幸して、廬舎那仏の姿と同寺を支える人々の姿に魅了され、後に東大寺盧舎那仏像を造像するきっかけになった。",
+          "聖武天皇の娘の孝謙天皇も749年（天平21年/天平感宝元年/天平勝宝元年）と756年（天平勝宝8歳）に同寺に行幸している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "7世紀後半に茨田宿禰を中心とした知識によって創建されたと伝えられ、河内国大県郡の一部に相当する柏原市の遺跡（太平寺廃寺）からは白鳳期の瓦や薬師寺式伽藍配置の痕跡などが発掘されており、同遺跡が知識寺の跡であるとする説の根拠とされている。",
+          "また、知識寺の東塔の塔心礎（礎石）と見られる石が現在でも石神社に残されている。",
+          "この礎石から推定される塔の高さは50m程であったとする説がある。",
+          "1086年（応徳3年）に落雷により建物が倒壊して6丈の観音像が破壊された（『扶桑略記』）。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 99375541,
+        "schoolConnections": [
+          {
+            "evidence": "以後、知識寺は荒廃し、鎌倉時代に源頼朝の命によって観音寺に統合されたと伝えられている。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=99375541"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-856": {
     "area": "福島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-856",
     "lastChecked": "2026-12-09T14:44:42+00:00",
     "name": "安積開拓発祥の地",
@@ -287,6 +570,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1719/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

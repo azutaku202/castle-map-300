@@ -1,11 +1,12 @@
 {
   "castle:dir-JMH-382141-0192": {
     "area": "愛媛県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-382141-0192",
-    "lastChecked": "2026-12-09T14:57:33+00:00",
+    "lastChecked": "2026-12-09T15:01:28+00:00",
     "name": "黄幡城跡",
-    "nextCheck": "2026-12-09T15:57:33+00:00",
+    "nextCheck": "2026-12-17T15:01:28+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -21,13 +22,25 @@
         "requestedUrl": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/skinenbutsu_shiseki/index.html",
         "status": "directory_only",
         "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/skinenbutsu_shiseki/index.html"
+      },
+      {
+        "digest": "ec71b48f40dde2e115ef24ae9ef1c4d68cbcec4ba0bfba37f59f00a802425165",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/skinenbutsu_shiseki/4732.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "市指定 黄幡城跡／西予市",
+        "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/skinenbutsu_shiseki/4732.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-432105-0022": {
     "area": "熊本県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-432105-0022",
     "lastChecked": "2026-12-09T14:56:20+00:00",
     "name": "止林城跡",
@@ -54,11 +67,13 @@
         "url": "https://www.city.kikuchi.lg.jp/d?q=f098416c2aea2f68197734e4d74ac515.pdf"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004125": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004125",
     "lastChecked": "2026-12-09T14:48:15+00:00",
     "name": "舞鶴旧鎮守府水道施設 旧接合井",
@@ -70,11 +85,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004125"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004460": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004460",
     "lastChecked": "2026-12-09T14:58:03+00:00",
     "name": "旧吉田家住宅（千葉県柏市花野井） 向蔵",
@@ -116,11 +133,148 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004460"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-401-1527": {
+    "area": "三重県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1527",
+    "name": "上野城跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%9F%8E",
+        "credit": "日本語版Wikipedia「上野城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "その後天正13年（1585年） に筒井定次によって改修を受け、慶長16年（1611年）に徳川家康の命を負って藤堂高虎が拡張したが、大坂の陣によって、当時高虎が従属する家康に対立していた豊臣氏が滅んだため築城が中止され、本丸・二ノ丸などの主要部分は城代屋敷を除いて未完成のまま江戸時代を過ごした。"
+        ],
+        "digest": "fee994d920a26d18728166f9853088361b8ffc46f30c397c65207bcb45278660",
+        "historyEvidence": [
+          "その後天正13年（1585年） に筒井定次によって改修を受け、慶長16年（1611年）に徳川家康の命を負って藤堂高虎が拡張したが、大坂の陣によって、当時高虎が従属する家康に対立していた豊臣氏が滅んだため築城が中止され、本丸・二ノ丸などの主要部分は城代屋敷を除いて未完成のまま江戸時代を過ごした。",
+          "長年日本一といわれてきた藤堂高虎の高さ約30mの石垣や三重県立上野高等学校敷地内に手当蔵（武器庫）が現存し、米倉は博物館の一部として上野公園敷地内に移築現存する。",
+          "川崎克の純和風への強い要望により、同時期にコンクリート建築で再建された大坂城復興天守とは異なり、木造で瓦葺き、白漆喰塗籠の層塔型3層3階、高さ23mの大天守と、2層2階の小天守が建てられた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "長年日本一といわれてきた藤堂高虎の高さ約30mの石垣や三重県立上野高等学校敷地内に手当蔵（武器庫）が現存し、米倉は博物館の一部として上野公園敷地内に移築現存する。",
+          "現在、天守台にある3層3階の天守は昭和初期築の模擬天守で、正式には伊賀文化産業城という。",
+          "川崎克の純和風への強い要望により、同時期にコンクリート建築で再建された大坂城復興天守とは異なり、木造で瓦葺き、白漆喰塗籠の層塔型3層3階、高さ23mの大天守と、2層2階の小天守が建てられた。",
+          "史的考証による設計はなされておらず、五層天守の天守台に三層天守を建てたために、天守台敷地の半分程度しか使用していない。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111257995,
+        "schoolConnections": [
+          {
+            "evidence": "その後天正13年（1585年） に筒井定次によって改修を受け、慶長16年（1611年）に徳川家康の命を負って藤堂高虎が拡張したが、大坂の陣によって、当時高虎が従属する家康に対立していた豊臣氏が滅んだため築城が中止され、本丸・二ノ丸などの主要部分は城代屋敷を除いて未完成のまま江戸時代を過ごした。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111257995"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-274": {
+    "area": "秋田県",
+    "attempts": 0,
+    "id": "facility:bunka-401-274",
+    "name": "杉沢台遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%89%E6%B2%A2%E5%8F%B0%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「杉沢台遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "杉沢台遺跡（すぎさわだいいせき）は、秋田県能代市磐字杉沢台にある縄文時代前期から平安時代にかけての複合遺跡である。",
+          "1980年（昭和55年）の秋田県教育委員会による4672平方メートルの範囲での発掘調査と、2003年（平成15年）からの能代市教育委員会による発掘調査が行われた結果、多数の遺構が確認され、この2度の調査により縄文時代、弥生時代、平安時代の遺構・遺物が検出された。",
+          "2018年（平成30年）にはこの地で出土した縄文前期の磨製石斧が、北海道日高地方の「アオトラ石」であると判明した。",
+          "能代市内では数少ない弥生時代の杉沢野遺跡が杉沢台遺跡の南に位置しており、周囲には金ヶ沢など製鉄を連想させる地名がある。"
+        ],
+        "digest": "59f703a8e3b1ecfecd69959d454b77fcbdeb01fe42b3febbcc2272509245abd3",
+        "historyEvidence": [
+          "杉沢台遺跡（すぎさわだいいせき）は、秋田県能代市磐字杉沢台にある縄文時代前期から平安時代にかけての複合遺跡である。",
+          "縄文前期を中心とする大規模な集落跡であり、範囲は35000平方メートルに及ぶ。",
+          "1980年（昭和55年）の秋田県教育委員会による4672平方メートルの範囲での発掘調査と、2003年（平成15年）からの能代市教育委員会による発掘調査が行われた結果、多数の遺構が確認され、この2度の調査により縄文時代、弥生時代、平安時代の遺構・遺物が検出された。",
+          "2018年（平成30年）にはこの地で出土した縄文前期の磨製石斧が、北海道日高地方の「アオトラ石」であると判明した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1980年（昭和55年）の秋田県教育委員会による4672平方メートルの範囲での発掘調査と、2003年（平成15年）からの能代市教育委員会による発掘調査が行われた結果、多数の遺構が確認され、この2度の調査により縄文時代、弥生時代、平安時代の遺構・遺物が検出された。",
+          "2018年（平成30年）にはこの地で出土した縄文前期の磨製石斧が、北海道日高地方の「アオトラ石」であると判明した。",
+          "長経31～16メートルの大型建物跡4棟をふくむ竪穴建物跡が44軒、食料を保存するフラスコ状土坑（貯蔵穴）が109基検出されている。",
+          "なかでも台地の最も高い場所にある、小判型で長径が31メートル、面積222平方メートルもある日本最大級の超大型建物が注目された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98114633,
+        "schoolConnections": [
+          {
+            "evidence": "杉沢台遺跡（すぎさわだいいせき）は、秋田県能代市磐字杉沢台にある縄文時代前期から平安時代にかけての複合遺跡である。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "1980年（昭和55年）の秋田県教育委員会による4672平方メートルの範囲での発掘調査と、2003年（平成15年）からの能代市教育委員会による発掘調査が行われた結果、多数の遺構が確認され、この2度の調査により縄文時代、弥生時代、平安時代の遺構・遺物が検出された。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "杉沢台遺跡（すぎさわだいいせき）は、秋田県能代市磐字杉沢台にある縄文時代前期から平安時代にかけての複合遺跡である。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98114633"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3373": {
+    "area": "福島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3373",
+    "name": "宮畑遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E7%95%91%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「宮畑遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "宮畑遺跡（みやはたいせき）は、福島県福島市岡島にある縄文時代の遺跡。",
+          "縄文時代中期（約4,500 - 4,000年前）、後期（約4,000 - 3,000年前)、晩期（約3,000 - 2,500年前）の3つのムラ（集落）の跡が複合している遺跡である。",
+          "また、都市公園（歴史公園）として整備され、2015年（平成27年）に開園した。"
+        ],
+        "digest": "ee6dd22881e17343c741d5d72d316d5bbccb0859ae4e9904356f165b098d7f8e",
+        "historyEvidence": [
+          "宮畑遺跡（みやはたいせき）は、福島県福島市岡島にある縄文時代の遺跡。",
+          "縄文時代中期（約4,500 - 4,000年前）、後期（約4,000 - 3,000年前)、晩期（約3,000 - 2,500年前）の3つのムラ（集落）の跡が複合している遺跡である。",
+          "また、都市公園（歴史公園）として整備され、2015年（平成27年）に開園した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 105044163,
+        "schoolConnections": [
+          {
+            "evidence": "宮畑遺跡（みやはたいせき）は、福島県福島市岡島にある縄文時代の遺跡。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=105044163"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hk-directory-20261209-069": {
     "area": "北海道",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-069",
     "lastChecked": "2026-12-09T14:57:31+00:00",
     "name": "羽幌町郷土資料館",
@@ -146,11 +300,13 @@
         "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:m81-kochi-johaku": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m81-kochi-johaku",
     "lastChecked": "2026-12-09T14:44:42+00:00",
     "name": "高知城歴史博物館",
@@ -166,11 +322,13 @@
         "url": "https://www.city.kochi.kochi.jp/site/kanko/kochi-johaku.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2147": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2147",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "ちりめん街道（与謝野町加悦伝統的建造物群保存地区）",
@@ -183,11 +341,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3078/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-223": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-223",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "五箇荘金堂",
@@ -200,11 +360,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/134/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3221": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3221",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "丹巌洞",
@@ -217,6 +379,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4209/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

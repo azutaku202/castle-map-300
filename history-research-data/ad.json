@@ -1,24 +1,36 @@
 {
   "castle:dir-JMH-046060-0027": {
     "area": "宮城県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-046060-0027",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T15:00:54+00:00",
     "name": "梶原館跡",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-09T16:00:54+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A2%B6%E5%8E%9F%E9%A4%A8%E8%B7%A1%22+%E5%AE%AE%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.town.minamisanriku.miyagi.jp/museum/future/4/2375.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.minamisanriku.miyagi.jp/bunka-sports/rekishi-bunkazai/1/6494.html",
+        "status": "directory_only",
+        "url": "https://www.town.minamisanriku.miyagi.jp/bunka-sports/rekishi-bunkazai/1/6494.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152081-0007": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152081-0007",
     "lastChecked": "2026-12-09T14:56:31+00:00",
     "name": "函山城跡",
@@ -38,11 +50,13 @@
         "url": "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/bunkazai.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-322041-0041": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-322041-0041",
     "lastChecked": "2026-12-09T14:46:50+00:00",
     "name": "板井川城跡",
@@ -55,11 +69,13 @@
         "url": "https://www.city.masuda.lg.jp/kanko_bunka_sports/rekishi_bunkazai/bunkazai/2/5212.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004124": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004124",
     "lastChecked": "2026-12-09T14:48:14+00:00",
     "name": "舞鶴旧鎮守府水道施設 岸谷川上流支流砂防堰堤",
@@ -71,11 +87,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004124"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004301": {
     "area": "秋田県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004301",
     "lastChecked": "2026-12-09T14:55:54+00:00",
     "name": "小玉家住宅 車庫",
@@ -109,11 +127,275 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004301"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005368": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005368",
+    "lastChecked": "2026-12-09T15:16:47+00:00",
+    "name": "ニッカウヰスキー余市蒸溜所施設 事務所棟",
+    "nextCheck": "2026-12-11T15:16:47+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "原材料の加工から仕込み、発酵、濾過、蒸溜、貯蔵まで、昭和10年代に建設された我が国最初期のウイスキー製造にかかわる施設が一連で残されている。"
+        ],
+        "digest": "c58747d5ceff86fb9e810d56163290d71813554b6d59a12b54ee96fee56dda13",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "原材料の加工から仕込み、発酵、濾過、蒸溜、貯蔵まで、昭和10年代に建設された我が国最初期のウイスキー製造にかかわる施設が一連で残されている。",
+          "ヨーロッパ中世の城砦をイメージさせる事務所棟の正門や、赤いとんがり屋根と石造の外壁が特徴的な乾燥塔や貯蔵庫、ドイツ壁仕上げの木造洋館など、敷地内に分散する施設群を、調和のとれた外観で整えることも特筆される。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "ヨーロッパ中世の城砦をイメージさせる事務所棟の正門や、赤いとんがり屋根と石造の外壁が特徴的な乾燥塔や貯蔵庫、ドイツ壁仕上げの木造洋館など、敷地内に分散する施設群を、調和のとれた外観で整えることも特筆される。"
+        ],
+        "officialFields": {
+          "building": "事務所棟",
+          "date": "昭和17年頃",
+          "era": "昭和",
+          "structure": "木骨石造、建築面積883.51 m2、一部二階、鉄板葺",
+          "year": "1942年頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005368",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005368"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1205": {
+    "area": "長野県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1205",
+    "name": "矢出川遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E5%87%BA%E5%B7%9D%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「矢出川遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "矢出川遺跡（やでがわいせき）、または矢出川遺跡群（やでがわいせきぐん）は、長野県南佐久郡南牧村にある旧石器時代の遺跡である。",
+          "1953年（昭和48年）に、由井茂也や芹沢長介らによって発見され、その後明治大学による発掘調査などが行われた。"
+        ],
+        "digest": "76f6deed222d2873e27cfb9eb0fcd1b060887b948a70fd9774ffb95603276bd8",
+        "historyEvidence": [
+          "矢出川遺跡（やでがわいせき）、または矢出川遺跡群（やでがわいせきぐん）は、長野県南佐久郡南牧村にある旧石器時代の遺跡である。",
+          "1953年（昭和48年）に、由井茂也や芹沢長介らによって発見され、その後明治大学による発掘調査などが行われた。",
+          "781点もの細石刃石核が出土しており、日本にある細石刃遺跡の中では最多の出土数である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "781点もの細石刃石核が出土しており、日本にある細石刃遺跡の中では最多の出土数である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108974233,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108974233"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1578": {
+    "area": "滋賀県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1578",
+    "name": "崇福寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B4%87%E7%A6%8F%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「崇福寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "崇福寺跡（すうふくじあと）は、滋賀県大津市にある飛鳥時代後期から室町時代にかけて存在した寺院の遺跡。",
+          "3つの尾根にまたがって建築群があり、崇福寺と奈良時代末期に建立された梵釈寺の複合遺跡とする説が有力である。",
+          "『扶桑略記』には「天智天皇6年（667年）2月に天智天皇の夢に法師が現れて、宮の北西の山中に霊窟があるので外に出て見るようにといって消えた。",
+          "前述のように崇福寺の創建は天智天皇7年（668年）であると一般に知られている。",
+          "肥後は『崇福寺綵錦寶幢記』の「辛未之年、勅旨詳矣」の記述により完成を天智天皇10年（671年）とするが、櫻井は3年足らずで完成するとは思えないとし、『公事根源』に「天智天皇の国忌は崇福寺にて行われる。",
+          "朱鳥2年（687年）より始まる」とあることから、この頃までに金堂などの建立が終わっていたと推測している。"
+        ],
+        "digest": "fa7965bfcb9ee0af7923359b1bdb3e781a8ab4c6a513b3f960c4cabab69cff3b",
+        "historyEvidence": [
+          "崇福寺跡（すうふくじあと）は、滋賀県大津市にある飛鳥時代後期から室町時代にかけて存在した寺院の遺跡。",
+          "3つの尾根にまたがって建築群があり、崇福寺と奈良時代末期に建立された梵釈寺の複合遺跡とする説が有力である。",
+          "また出土した崇福寺塔心礎納置品は国宝に指定されており、遺跡は国の史跡と歴史的風土特別保存地区に指定されている。",
+          "『扶桑略記』には「天智天皇6年（667年）2月に天智天皇の夢に法師が現れて、宮の北西の山中に霊窟があるので外に出て見るようにといって消えた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "また出土した崇福寺塔心礎納置品は国宝に指定されており、遺跡は国の史跡と歴史的風土特別保存地区に指定されている。",
+          "この頃の考古学会では大津宮はわずか5年で廃されたことや、当時の宮殿が礎石や瓦を用いないことから、その痕跡を求めることは困難であり、大津宮から北西の山中にあるとされる崇福寺や、その近隣にあるとされる梵釈寺から、間接的に位置を探ろうとする考えが主流であった。",
+          "この記述を最古の銅鐸出土記録とする説もあるが、瑞祥記事の一種で後の脚色とする説もある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111522805,
+        "schoolConnections": [
+          {
+            "evidence": "崇福寺跡（すうふくじあと）は、滋賀県大津市にある飛鳥時代後期から室町時代にかけて存在した寺院の遺跡。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111522805"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2768": {
+    "area": "長崎県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2768",
+    "name": "小菅修船場跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%8F%85%E4%BF%AE%E8%88%B9%E5%A0%B4%E8%B7%A1",
+        "credit": "日本語版Wikipedia「小菅修船場跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "慶応2年4月（西暦1866年5月頃）起工、明治元年12月（1869年1月）に落成した日本初の西洋式ドックで、薩摩藩の小松清廉や五代友厚、トーマス・グラバーらが計画して造られた。",
+          "明治2年3月（1869年4月）に明治政府が買収し、長崎製鉄所所管となる（所長は平野富二）。",
+          "明治4年（1871年）より工部省が管理した。",
+          "新暦1884年（明治17年）より郵便汽船三菱会社が政府から借り受け、1887年（明治20年）には三菱所有となり、現在の三菱重工業長崎造船所の礎となる。",
+          "1937年（昭和12年）より舟艇工場として復活し、1953年（昭和28年）まで活用された。"
+        ],
+        "digest": "4b8a68edf923620dcd19d3d8591f2145e11502bfe58e4fe3731ce18d314df3fa",
+        "historyEvidence": [
+          "250px|サムネイル|右|煉瓦造りの機械室",
+          "遺構の外見からソロバンドックの名で親しまれている。",
+          "慶応2年4月（西暦1866年5月頃）起工、明治元年12月（1869年1月）に落成した日本初の西洋式ドックで、薩摩藩の小松清廉や五代友厚、トーマス・グラバーらが計画して造られた。",
+          "明治2年3月（1869年4月）に明治政府が買収し、長崎製鉄所所管となる（所長は平野富二）。",
+          "明治4年（1871年）より工部省が管理した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "250px|サムネイル|右|煉瓦造りの機械室",
+          "船台式ドック、煉瓦造りの機械室、英国製巻上げ機などがらなる。",
+          "遺構の外見からソロバンドックの名で親しまれている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109570513,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109570513"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3026": {
+    "area": "沖縄県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3026",
+    "name": "円覚寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%86%86%E8%A6%9A%E5%AF%BA_%28%E9%82%A3%E8%A6%87%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「円覚寺 (那覇市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "弘治5年（1492年）、尚真王が父尚円王の追福のため建立し、弘治7年（1494年）、京都の臨済宗僧芥隠禅師（かいんぜんじ）が開山した。",
+          "第二尚氏の菩提寺として弘治7年（1494年）、第二尚氏王統の尚真王が亡父尚円王の冥福を祈って創建した。",
+          "1495年製作で「鍛冶大工大和相秀」と刻印されており、当時は周防を支配していた大内氏と交流があった。",
+          "跡地は戦後、昭和23年（1948年）に琉球大学の教員宿舎が、昭和40年（1965年）頃に同大学のグラウンドが建設され、基壇や石畳などの遺構は破壊もしくは地下に埋め込まれた。",
+          "昭和43年（1968年）に総門が復元され、放生池の修復が行われた。",
+          "昭和59年（1984年）に琉球大学の移転が完了し、遺構の全容解明と復元整備が進められている。"
+        ],
+        "digest": "d99b75b48ad8bc7d933f705a56657b922787b9e7c05ce0bd7d50ee23773a3b4f",
+        "historyEvidence": [
+          "弘治5年（1492年）、尚真王が父尚円王の追福のため建立し、弘治7年（1494年）、京都の臨済宗僧芥隠禅師（かいんぜんじ）が開山した。",
+          "鎌倉の円覚寺にならって禅宗七堂伽藍を備え、戦前には総門、三門、仏殿など9件が旧国宝に指定されていたが、沖縄戦ですべて失われた。",
+          "第二尚氏の菩提寺として弘治7年（1494年）、第二尚氏王統の尚真王が亡父尚円王の冥福を祈って創建した。",
+          "鎌倉の円覚寺を模して造られ、同時に宗廟「御照堂」を建立したといわれ、山門外に放生池と放生橋を築造、寺前には円鑑池と経堂（のちの弁財天堂）が造られた。",
+          "1495年製作で「鍛冶大工大和相秀」と刻印されており、当時は周防を支配していた大内氏と交流があった。",
+          "跡地は戦後、昭和23年（1948年）に琉球大学の教員宿舎が、昭和40年（1965年）頃に同大学のグラウンドが建設され、基壇や石畳などの遺構は破壊もしくは地下に埋め込まれた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "跡地は戦後、昭和23年（1948年）に琉球大学の教員宿舎が、昭和40年（1965年）頃に同大学のグラウンドが建設され、基壇や石畳などの遺構は破壊もしくは地下に埋め込まれた。",
+          "昭和59年（1984年）に琉球大学の移転が完了し、遺構の全容解明と復元整備が進められている。",
+          "戦前に鎌倉芳太郎によって撮影されたモノクロ写真によって画像は残っており、現在の首里城に展示されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111875643,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉の円覚寺にならって禅宗七堂伽藍を備え、戦前には総門、三門、仏殿など9件が旧国宝に指定されていたが、沖縄戦ですべて失われた。",
+            "topic": "第二次世界大戦"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111875643"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3220": {
+    "area": "奈良県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3220",
+    "name": "唐古・鍵遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%94%90%E5%8F%A4%E3%83%BB%E9%8D%B5%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「唐古・鍵遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "唐古・鍵遺跡（からこ・かぎいせき）は、奈良県磯城郡田原本町唐古および鍵にある弥生時代の環濠集落の遺跡。",
+          "1901年（明治34年）、高橋健自が『大和考古雑録』の中で「磯城郡川東村大字鍵の遺跡」として紹介した事を始め、全国からヒスイや土器などが集まる一方、銅鐸の主要な製造地でもあったと見られ、弥生時代の日本列島内でも重要な勢力の拠点があった集落ではないかと見られている。",
+          "2004年（平成16年）11月24日、田原本青垣生涯学習センター2階に「」を開設し、出土品などの展示を行っている。",
+          "2018年（平成30年）に周辺が唐古・鍵遺跡史跡公園として整備された。",
+          "遺跡は、高橋健自が1901年に発表した論文『大和考古雑録』に「磯城郡川東村大字鍵の遺跡」として初めて紹介され、唐古池から南側から石器などが出土することが記されている。",
+          "1917年には鳥居龍蔵・岩井武俊が小規模な発掘を行い「唐古遺跡」として紹介された。"
+        ],
+        "digest": "290763487dca39a998ddb2026ddda46ed2af3796e49128345f8f1ce8406d18a7",
+        "historyEvidence": [
+          "唐古・鍵遺跡（からこ・かぎいせき）は、奈良県磯城郡田原本町唐古および鍵にある弥生時代の環濠集落の遺跡。",
+          "規模の大きさのみならず、大型建物の跡地や青銅器鋳造炉など工房の跡地が発見され、話題となった。",
+          "1901年（明治34年）、高橋健自が『大和考古雑録』の中で「磯城郡川東村大字鍵の遺跡」として紹介した事を始め、全国からヒスイや土器などが集まる一方、銅鐸の主要な製造地でもあったと見られ、弥生時代の日本列島内でも重要な勢力の拠点があった集落ではないかと見られている。",
+          "2004年（平成16年）11月24日、田原本青垣生涯学習センター2階に「」を開設し、出土品などの展示を行っている。",
+          "2018年（平成30年）に周辺が唐古・鍵遺跡史跡公園として整備された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "規模の大きさのみならず、大型建物の跡地や青銅器鋳造炉など工房の跡地が発見され、話題となった。",
+          "2004年（平成16年）11月24日、田原本青垣生涯学習センター2階に「」を開設し、出土品などの展示を行っている。",
+          "遺跡は、高橋健自が1901年に発表した論文『大和考古雑録』に「磯城郡川東村大字鍵の遺跡」として初めて紹介され、唐古池から南側から石器などが出土することが記されている。",
+          "また第74次の調査では大型建物跡が検出され、重要な遺跡であるという認識がより強まった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 104324508,
+        "schoolConnections": [
+          {
+            "evidence": "唐古・鍵遺跡（からこ・かぎいせき）は、奈良県磯城郡田原本町唐古および鍵にある弥生時代の環濠集落の遺跡。",
+            "topic": "弥生時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=104324508"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:dir-JMH-162108-0027": {
     "area": "富山県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:dir-JMH-162108-0027",
     "lastChecked": "2026-12-09T14:57:58+00:00",
     "name": "八乙女山頂の古戦場及び大杉",
@@ -130,11 +412,13 @@
         "url": "https://culture-archives.city.nanto.toyama.jp/culture/bunkazai/bunkazai0181/"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:dir-JMH-203629-0047": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:dir-JMH-203629-0047",
     "lastChecked": "2026-12-09T14:48:00+00:00",
     "name": "瀬沢合戦跡と九ツ塚跡",
@@ -147,11 +431,13 @@
         "url": "https://www.town.fujimi.lg.jp/site/toukei/somu-kikaku-09-12.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:guide-164-6191": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-164-6191",
     "lastChecked": "2026-12-09T14:49:09+00:00",
     "name": "洲本市立淡路文化史料館",
@@ -162,33 +448,63 @@
         "requestedUrl": "https://www.city.sumoto.lg.jp/soshiki/34/34739.html",
         "status": "directory_only",
         "url": "https://www.city.sumoto.lg.jp/soshiki/34/34739.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B4%B2%E6%9C%AC%E5%B8%82%E7%AB%8B%E6%B7%A1%E8%B7%AF%E6%96%87%E5%8C%96%E5%8F%B2%E6%96%99%E9%A4%A8",
+        "credit": "日本語版Wikipedia「洲本市立淡路文化史料館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1982年（昭和57年）に開館した。"
+        ],
+        "digest": "72c4d443f407c440160783eca413480bf784df8e77e9488b87bdd2aa14a90243",
+        "historyEvidence": [
+          "1982年（昭和57年）に開館した。",
+          "「国生みの島」淡路島の上古から近現代までの歴史および淡路人形浄瑠璃や珉平焼など淡路島の芸術文化を展示テーマとしている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "「国生みの島」淡路島の上古から近現代までの歴史および淡路人形浄瑠璃や珉平焼など淡路島の芸術文化を展示テーマとしている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107552837,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107552837"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:hist-20261209-kubota": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-kubota",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "旧久保田家住宅",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hist-20261209-terashima": {
     "area": "石川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-terashima",
     "lastChecked": "2026-12-09T14:43:03+00:00",
     "name": "寺島蔵人邸",
     "nextCheck": "2026-12-11T14:43:03+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-202193-0021": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-202193-0021",
     "lastChecked": "2026-12-09T14:45:27+00:00",
     "name": "二子塚古墳",
@@ -198,13 +514,44 @@
         "requestedUrl": "https://www.city.tomi.nagano.jp/file/121886.pdf",
         "status": "non_html_manual",
         "url": "https://www.city.tomi.nagano.jp/file/121886.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%AD%90%E5%A1%9A%E5%8F%A4%E5%A2%B3_%28%E4%B8%8A%E7%94%B0%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「二子塚古墳 (上田市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1984年（昭和59年）に墳丘測量調査が実施されている。"
+        ],
+        "digest": "2f07269bdd6115cc8d48ec0d7d16e20ab9d0834e2d70fa55c45b6803907e27e9",
+        "historyEvidence": [
+          "二子塚古墳（ふたごづかこふん）は、長野県上田市上田にある古墳。",
+          "長野県東部、太郎山山麓の扇状地の扇央部において、千曲川北岸の河岸段丘面を一望する位置に築造された古墳である。",
+          "後円部に秋葉社が、前方部に二子明神が祀られ（現在はなし）、それらの石垣構築や病院建設などで墳丘は改変されている。",
+          "1984年（昭和59年）に墳丘測量調査が実施されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "後円部に秋葉社が、前方部に二子明神が祀られ（現在はなし）、それらの石垣構築や病院建設などで墳丘は改変されている。",
+          "1984年（昭和59年）に墳丘測量調査が実施されている。",
+          "墳形は前方部が発達した前方後円形で、前方部を北西方向に向ける。",
+          "墳丘長は49メートルを測り、上田市内では王子塚古墳（上田市新町、50.8メートル）に次ぐ規模になる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110659505,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110659505"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-3651": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3651",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "鹿児島城跡（城山）",
@@ -217,11 +564,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4628/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4192": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4192",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "琵琶湖疏水記念館所蔵資料",
@@ -234,11 +583,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5155/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-997": {
     "area": "神奈川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-997",
     "lastChecked": "2026-12-09T14:44:43+00:00",
     "name": "円覚寺",
@@ -249,8 +600,55 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1860/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1860/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%86%86%E8%A6%9A%E5%AF%BA",
+        "credit": "日本語版Wikipedia「円覚寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "鎌倉時代の弘安5年（1282年）に鎌倉幕府執権・北条時宗が元寇の戦没者追悼のため中国僧の無学祖元を招いて創建した。",
+          "北条得宗の祈祷寺となるなど、鎌倉時代を通じて北条氏に保護された。",
+          "鎌倉幕府8代執権北条時宗（1251年 - 1284年）は、仏法興隆とともに、元（蒙古）軍の襲来した文永、弘安の役の両軍戦没者の菩提を弔うため、円覚寺創建を発願した。",
+          "寺は弘安4年（1281年）から建立が始められ、翌弘安5年（1282年）に無学祖元（仏光国師）を開山（初代住持）に迎えて開堂供養が行われた。",
+          "時宗は当時鎌倉にいた中国出身の高僧蘭渓道隆（建長寺初代住職）を師として禅の修行に励んでいたが、その蘭渓が弘安元年（1278年）7月に没してしまったため、時宗は代わりとなる高僧を捜すべく、建長寺の僧2名を宋に派遣した。",
+          "これに応じて弘安2年（1279年）に来日したのが無学祖元である。"
+        ],
+        "digest": "59fae511e0d72b7cf78aa91fcaa53745e5d88fe65e6db94724bb10ff2b1252b9",
+        "historyEvidence": [
+          "円覚寺（えんがくじ）は、神奈川県鎌倉市山ノ内にある寺院。",
+          "臨済宗円覚寺派の大本山であり、鎌倉五山第二位に列せられる。",
+          "鎌倉時代の弘安5年（1282年）に鎌倉幕府執権・北条時宗が元寇の戦没者追悼のため中国僧の無学祖元を招いて創建した。",
+          "北条得宗の祈祷寺となるなど、鎌倉時代を通じて北条氏に保護された。",
+          "鎌倉幕府8代執権北条時宗（1251年 - 1284年）は、仏法興隆とともに、元（蒙古）軍の襲来した文永、弘安の役の両軍戦没者の菩提を弔うため、円覚寺創建を発願した。",
+          "建物は牛込（東京都新宿区）にあった柳生流の剣道場を、昭和3年（1928年）柳生徹心居士より寄進され移築したものである。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "建物は牛込（東京都新宿区）にあった柳生流の剣道場を、昭和3年（1928年）柳生徹心居士より寄進され移築したものである。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111422967,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉時代の弘安5年（1282年）に鎌倉幕府執権・北条時宗が元寇の戦没者追悼のため中国僧の無学祖元を招いて創建した。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "北条氏滅亡後は衰退したが、室町時代に鶴隠周音が再興して塔頭とした。",
+            "topic": "室町時代の社会"
+          },
+          {
+            "evidence": "古くは夢窓疎石の筆による額があったようだが、江戸時代の後期には失われている 。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111422967"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

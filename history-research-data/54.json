@@ -2,6 +2,7 @@
   "castle:dir-JMH-152102-0004": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152102-0004",
     "lastChecked": "2026-12-09T14:39:47+00:00",
     "name": "犬伏城跡",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%8A%AC%E4%BC%8F%E5%9F%8E%E8%B7%A1%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-312011-0061": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-312011-0061",
     "lastChecked": "2026-12-09T14:47:49+00:00",
     "name": "景石城跡",
@@ -29,13 +32,63 @@
         "requestedUrl": "https://www.city.tottori.lg.jp/page/6243.html",
         "status": "directory_only",
         "url": "https://www.city.tottori.lg.jp/page/6243.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%99%AF%E7%9F%B3%E5%9F%8E",
+        "credit": "日本語版Wikipedia「景石城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "南北朝時代頃、国人領主の用瀬氏が築城したといわれる。",
+          "『太平記』によれば延文5年（1360年）、赤松世貞らによって落城させられたという。",
+          "戦国時代には用瀬左衛門尉が居城した。",
+          "天正8年（1580年）、羽柴秀吉の攻撃により用瀬氏が退去すると山名康氏が入城したが、毛利方の山名豊国に攻撃されて退いた。",
+          "天正9年（1581年）、羽柴秀吉の因幡平定が完了すると再び磯部豊直（山名康氏）が入城し、智頭郡3000石が与えられた。",
+          "慶長5年（1600年）、関ヶ原の戦いで磯部氏が改易されると山崎家盛の持ち城になったが、山崎氏の転封により、元和3年（1617年）ごろ廃城された。"
+        ],
+        "digest": "eb1392a6e48d3d739787ea1e2424103e469c0cdec4833d536a6b762cf160e336",
+        "historyEvidence": [
+          "南北朝時代頃、国人領主の用瀬氏が築城したといわれる。",
+          "『太平記』によれば延文5年（1360年）、赤松世貞らによって落城させられたという。",
+          "戦国時代には用瀬左衛門尉が居城した。",
+          "天正8年（1580年）、羽柴秀吉の攻撃により用瀬氏が退去すると山名康氏が入城したが、毛利方の山名豊国に攻撃されて退いた。",
+          "用瀬集落の東、頭巾山（標高325メートル）の山頂部に位置し、用瀬氏の築いた中世の曲輪群と磯部氏の築いた石垣造りの曲輪群が存在し、山麓には磯部氏の居館跡が残っている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "用瀬集落の東、頭巾山（標高325メートル）の山頂部に位置し、用瀬氏の築いた中世の曲輪群と磯部氏の築いた石垣造りの曲輪群が存在し、山麓には磯部氏の居館跡が残っている。",
+          "山頂部の曲輪は磯部氏の造営とされ、主郭は東西35メートル、南北10メートルあり、北西隅に櫓台が残存している。",
+          "主郭下の曲輪は総石垣造りで、この時期の因幡国の城郭では珍しい造りになっており、周囲の小曲輪にも部分石垣が見られる。",
+          "主郭西方にも曲輪群や堀切、竪堀などが存在している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106346355,
+        "schoolConnections": [
+          {
+            "evidence": "南北朝時代頃、国人領主の用瀬氏が築城したといわれる。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "戦国時代には用瀬左衛門尉が居城した。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "慶長5年（1600年）、関ヶ原の戦いで磯部氏が改易されると山崎家盛の持ち城になったが、山崎氏の転封により、元和3年（1617年）ごろ廃城された。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106346355"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-00003458": {
     "area": "愛媛県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-00003458",
     "lastChecked": "2026-12-09T14:32:53+00:00",
     "name": "永納山城跡",
@@ -68,13 +121,45 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003458"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E7%B4%8D%E5%B1%B1%E5%9F%8E",
+        "credit": "日本語版Wikipedia「永納山城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1977年（昭和52年）、旧東予市の遺跡分布調査で列石の発見（記録上正式の発見。"
+        ],
+        "digest": "095e9225ccffcec1a5902d783f916732c90230823cec3eba7e5a0470d0444cbb",
+        "historyEvidence": [
+          "愛媛県中部、高縄半島の東付け根において燧灘含む瀬戸内海を望む、独立山塊の永納山（標高132.4メートル）・医王山（標高約130メートル）上に築城された古代山城である。",
+          "1977年（昭和52年）、旧東予市の遺跡分布調査で列石の発見（記録上正式の発見。",
+          "現地火災が発見のきっかけという）の土塁によるが、西部頂上付近などでは石積み、南-東部では自然の露出岩盤とする。",
+          "時期を決める遺物が出土していないため、築城時の遺構か修城時の遺構かは明らかでない。",
+          "そのほかに谷部（城域北側の予讃線線路付近）で水門の存在が推定され、その水門推定地の横では推定城門遺構が認められているが、いずれも遺存状況が悪く詳らかでない）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現地火災が発見のきっかけという）の土塁によるが、西部頂上付近などでは石積み、南-東部では自然の露出岩盤とする。",
+          "土塁は列石の上に版築によって構築される。",
+          "時期を決める遺物が出土していないため、築城時の遺構か修城時の遺構かは明らかでない。",
+          "そのほかに谷部（城域北側の予讃線線路付近）で水門の存在が推定され、その水門推定地の横では推定城門遺構が認められているが、いずれも遺存状況が悪く詳らかでない）。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108836174,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108836174"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:site-kikkawa-motoharu": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:site-kikkawa-motoharu",
     "lastChecked": "2026-12-09T14:45:55+00:00",
     "name": "吉川元春館",
@@ -88,13 +173,49 @@
         "structuredEvents": [],
         "title": "史跡 - 北広島町ホームページ",
         "url": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/1709.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%B7%9D%E5%85%83%E6%98%A5%E9%A4%A8",
+        "credit": "日本語版Wikipedia「吉川元春館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "320px|thumb|right|空堀（2007年10月撮影）",
+          "中国地方の雄、毛利元就の次男で吉川氏の当主であった吉川元春が天正10年（1582年）の備中高松城の戦いの後、嫡子の吉川元長に家督を譲り隠居した際に、自身の隠居館として天正11年（1583年）に建設を開始した。",
+          "この地は吉川氏一族である石経有の所領であったが、それを譲り受けての建設であった（元春の隠居時期については、天正11年9月以降のことで隠居直後から吉川元春館の建設が始まったとする木村信幸の論考がある）。",
+          "館そのものの細部は未完ではあったが元春は天正12年（1584年）6月以前にこの館に入り隠居生活を開始する、人形形代、聞香札、楔、土師質土器、北側埋桶からは部材片、楔、土師質土器が出土している。"
+        ],
+        "digest": "bfda6de7fe9d2386f50c75e81a518366373c7a5a5332c0e1b37e070c8bc2a764",
+        "historyEvidence": [
+          "320px|thumb|right|空堀（2007年10月撮影）",
+          "居城の日野山城の西南の山麓、志路原川の河岸段丘上に築かれ、その志路原川が堀としての役割を担っている。",
+          "多くの建物や廊下の他に庭園もあり、造園後に一度改装されたことが発掘調査の結果より判明している。",
+          "同様の石垣の建築手法は現在も宮島の厳島神社参道の海側の石垣でも見られ、吉川元春館を築いた石工集団が、この石垣の建設にも関与したことをうかがわせる。",
+          "中国地方の雄、毛利元就の次男で吉川氏の当主であった吉川元春が天正10年（1582年）の備中高松城の戦いの後、嫡子の吉川元長に家督を譲り隠居した際に、自身の隠居館として天正11年（1583年）に建設を開始した。",
+          "この地は吉川氏一族である石経有の所領であったが、それを譲り受けての建設であった（元春の隠居時期については、天正11年9月以降のことで隠居直後から吉川元春館の建設が始まったとする木村信幸の論考がある）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "320px|thumb|right|空堀（2007年10月撮影）",
+          "南側正面には高さ約3mの巨大な石垣が約80mに渡って続き、後方は山、両側には土塁を築き、その上に塀を巡らせた。",
+          "多くの建物や廊下の他に庭園もあり、造園後に一度改装されたことが発掘調査の結果より判明している。",
+          "同様の庭園は近隣の今田氏館にも現存している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 104939767,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=104939767"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004014": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004014",
     "lastChecked": "2026-12-09T14:46:45+00:00",
     "name": "旧碓氷峠鉄道施設 第三橋梁",
@@ -122,11 +243,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004014"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004481": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004481",
     "lastChecked": "2026-12-09T14:58:20+00:00",
     "name": "河本家住宅（鳥取県東伯郡琴浦町） 主屋",
@@ -169,11 +292,333 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004481"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004643": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004643",
+    "lastChecked": "2026-12-09T15:02:29+00:00",
+    "name": "旧鈴木家住宅（愛知県豊田市足助町） 井戸屋形及び釜屋",
+    "nextCheck": "2026-12-11T15:02:29+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。"
+        ],
+        "digest": "d5864d1a96260ebe5bbabc21f3e451164200acef03190f78b24597c5d2339ad8",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+          "旧鈴木家住宅は、足助において最大級の敷地をもち、主屋は地区内で最古の遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+          "旧鈴木家住宅は、足助において最大級の敷地をもち、主屋は地区内で最古の遺構である。",
+          "近世から近代にかけての建物が良好に残り、足助の大規模商家の発展過程を示すものとして価値が高く、重要伝統的建造物群保存地区の核として重要である。"
+        ],
+        "officialFields": {
+          "building": "井戸屋形及び釜屋",
+          "date": "19世紀前期",
+          "era": "江戸後期",
+          "structure": "井戸屋形 桁行9.1m、梁間3.7m、二階建、切妻造、北面風呂及び西面便所附属、切妻造、桟瓦葺 釜屋 桁行3.8m、梁間4.3m、切妻造、井戸屋形及び釜屋西面庇付、桟瓦葺",
+          "year": "1801-1900"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004643",
+        "schoolConnections": [
+          {
+            "evidence": "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004643"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005462": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005462",
+    "lastChecked": "2026-12-09T15:18:40+00:00",
+    "name": "外村家住宅 文庫蔵",
+    "nextCheck": "2026-12-11T15:18:40+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "新座敷は昭和9年の建築で、京都の三上吉兵衛の手になる続き間座敷と茶室からなり、良材を使用した上質な接客空間を持つ。",
+          "江戸時代末からの歴史を持つ宅地と附属屋をあわせて保存をはかる。"
+        ],
+        "digest": "4ca35033b8a195af07f2d70838b01734fdafeff259af27fe161ebebf0c2dd431",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は明治前期の建築で、堅実なつくりながら、2階に座数を配する等、近代的な展開をみせる。",
+          "新座敷は昭和9年の建築で、京都の三上吉兵衛の手になる続き間座敷と茶室からなり、良材を使用した上質な接客空間を持つ。",
+          "江戸時代末からの歴史を持つ宅地と附属屋をあわせて保存をはかる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は明治前期の建築で、堅実なつくりながら、2階に座数を配する等、近代的な展開をみせる。"
+        ],
+        "officialFields": {
+          "building": "文庫蔵",
+          "date": "明治前期",
+          "era": "明治",
+          "structure": "土蔵造、建築面積42.70m2、二階建、西面下屋附属、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005462",
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代末からの歴史を持つ宅地と附属屋をあわせて保存をはかる。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005462"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003448": {
+    "area": "福島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003448",
+    "name": "根岸官衙遺跡群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%B2%B8%E5%AE%98%E8%A1%99%E9%81%BA%E8%B7%A1%E7%BE%A4",
+        "credit": "日本語版Wikipedia「根岸官衙遺跡群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "遺跡群の所在する磐城郡は、718年（養老2年）には一時期陸奥国から分離し、周辺の6郡を統括する「石城国」となるが、724年（神亀元年）までに再び陸奥国に編入されて陸奥国磐城郡となった。",
+          "根岸遺跡は東に太平洋を望む比高約20ｍの丘陵地に立地し、南北600ｍ、東西300ｍの範囲にある7世紀後半から9世紀にかけての官衙遺跡である。",
+          "また丘陵南側では、7世紀から8世紀代の一辺10ｍ前後の大規模な竪穴建物や四面廂付掘立柱建物等を確認した。",
+          "創建年代は7世紀末から8世紀初頭と考えられ、10世紀前半に廃絶するまで3期の変遷がある。"
+        ],
+        "digest": "a47c4964253f4ae17df46738f95c51517a77135588ccf2070fc3a5ace6a875b9",
+        "historyEvidence": [
+          "周辺には、郡符木簡や漆紙文書を出土した荒田目条里遺跡等、多くの古代遺跡が点在する。",
+          "遺跡群の所在する磐城郡は、718年（養老2年）には一時期陸奥国から分離し、周辺の6郡を統括する「石城国」となるが、724年（神亀元年）までに再び陸奥国に編入されて陸奥国磐城郡となった。",
+          "根岸遺跡は東に太平洋を望む比高約20ｍの丘陵地に立地し、南北600ｍ、東西300ｍの範囲にある7世紀後半から9世紀にかけての官衙遺跡である。",
+          "いわき市教育委員会による確認のための発掘調査で、政庁、正倉院等を検出した。",
+          "また丘陵南側では、7世紀から8世紀代の一辺10ｍ前後の大規模な竪穴建物や四面廂付掘立柱建物等を確認した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "周辺には、郡符木簡や漆紙文書を出土した荒田目条里遺跡等、多くの古代遺跡が点在する。",
+          "政庁は丘陵北東部にあり、南辺は削平されているが、掘立柱塀による区画内に正殿と東西の脇殿を配することを確認し、大きく3期の変遷がある。",
+          "正倉院には掘立柱建物と礎石建物があり、北群と南群に大きく分けられ、北群では管理棟と見られる廂付の建物も確認している。",
+          "また丘陵南側では、7世紀から8世紀代の一辺10ｍ前後の大規模な竪穴建物や四面廂付掘立柱建物等を確認した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111813710,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111813710"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1680": {
+    "area": "京都府",
+    "attempts": 0,
+    "id": "facility:bunka-401-1680",
+    "name": "笠置山",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E7%BD%AE%E5%B1%B1_%28%E4%BA%AC%E9%83%BD%E5%BA%9C%29",
+        "credit": "日本語版Wikipedia「笠置山 (京都府)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "笠置山にある笠置寺の境内からは弥生時代の石剣が出土している。",
+          "寺が創建されたのは7世紀末とされる。"
+        ],
+        "digest": "98a71d29ec36223460279bc5436e2c11d28cb2babfe94608e62373c64ee480d2",
+        "historyEvidence": [
+          "笠置山にある笠置寺の境内からは弥生時代の石剣が出土している。",
+          "寺が創建されたのは7世紀末とされる。",
+          "笠置山が有名になったのが元弘の乱で、鎌倉幕府の倒幕計画が発覚した後醍醐天皇が笠置寺に行幸して御在所とし、鎌倉方の大軍が押し寄せて籠城戦となった（笠置山の戦い）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "笠置山にある笠置寺の境内からは弥生時代の石剣が出土している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108917234,
+        "schoolConnections": [
+          {
+            "evidence": "笠置山にある笠置寺の境内からは弥生時代の石剣が出土している。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "笠置山が有名になったのが元弘の乱で、鎌倉幕府の倒幕計画が発覚した後醍醐天皇が笠置寺に行幸して御在所とし、鎌倉方の大軍が押し寄せて籠城戦となった（笠置山の戦い）。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108917234"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2347": {
+    "area": "広島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2347",
+    "name": "三ツ城古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E3%83%84%E5%9F%8E%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「三ツ城古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1号墳は広島県では最大規模の古墳で、5世紀前半（古墳時代中期）頃の築造と推定される。",
+          "1954年（昭和26年）・1987-1991年度（昭和62-平成3年度）に発掘調査が実施されている。",
+          "1990-1993年度（平成2-5年度）、保存復元工事。",
+          "2001年（平成13年）1月29、史跡範囲の追加指定。"
+        ],
+        "digest": "56200d6d1d9431cdd0d21057b2335ce5916ef4bf10eec2df44d23f25ddf75cbe",
+        "historyEvidence": [
+          "三ツ城古墳（みつじょうこふん、三ッ城古墳）は、広島県東広島市西条中央にある古墳3基の総称。",
+          "1号墳は広島県では最大規模の古墳で、5世紀前半（古墳時代中期）頃の築造と推定される。",
+          "広島県中部、西条盆地南縁の八幡山から北に延びる丘陵先端部に築造された古墳群である。",
+          "1954年（昭和26年）・1987-1991年度（昭和62-平成3年度）に発掘調査が実施されている。",
+          "3基のうち特に1号墳は、墳丘長約92メートルを測る、広島県内では最大規模の大型前方後円墳である。",
+          "1990-1993年度（平成2-5年度）、保存復元工事。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "3基のうち特に1号墳は、墳丘長約92メートルを測る、広島県内では最大規模の大型前方後円墳である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110414278,
+        "schoolConnections": [
+          {
+            "evidence": "1号墳は広島県では最大規模の古墳で、5世紀前半（古墳時代中期）頃の築造と推定される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110414278"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2673": {
+    "area": "福岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2673",
+    "name": "日拝塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%8B%9D%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「日拝塚古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1929年（昭和4年）に盗掘に遭っているほか、1981年（昭和55年）以降に発掘調査が実施されている。",
+          "築造時期は、古墳時代後期の6世紀中葉頃と推定される（かつては6世紀前半頃と推定）。",
+          "なお、古墳周辺の日拝塚遺跡では古墳時代の掘立柱建物が確認されており、日拝塚古墳の前後に集落が存在した可能性がある。",
+          "日拝塚古墳 - 1976年（昭和51年）2月24日指定。"
+        ],
+        "digest": "6f150a0430f2bede688a293c7659b0453d658d1962d1038689a3301f03818d89",
+        "historyEvidence": [
+          "日拝塚古墳（ひはいづかこふん）は、福岡県春日市下白水南（しもしろうずみなみ）にある古墳。",
+          "福岡平野南部、那珂川東岸の河岸段丘上に築造された古墳である。",
+          "古墳名は、彼岸の時期に東方の大根地山から昇る太陽を拝むことができる「日を拝む塚」に由来する。",
+          "1929年（昭和4年）に盗掘に遭っているほか、1981年（昭和55年）以降に発掘調査が実施されている。",
+          "墳形は前方後円形で、墳丘主軸をほぼ東西方向として、前方部を西方向に向ける。",
+          "築造時期は、古墳時代後期の6世紀中葉頃と推定される（かつては6世紀前半頃と推定）。",
+          "なお、古墳周辺の日拝塚遺跡では古墳時代の掘立柱建物が確認されており、日拝塚古墳の前後に集落が存在した可能性がある。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳形は前方後円形で、墳丘主軸をほぼ東西方向として、前方部を西方向に向ける。",
+          "墳丘外表で葺石・埴輪は認められていない。",
+          "墳丘周囲には盾形の周溝が巡らされ、周溝を含めた古墳全長は62メートルにおよび、後円部南側（石室前面）の部分では周溝が途切れて陸橋を形成する。",
+          "埋葬施設は後円部における両袖式の横穴式石室で、南西方向に開口する。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110413918,
+        "schoolConnections": [
+          {
+            "evidence": "築造時期は、古墳時代後期の6世紀中葉頃と推定される（かつては6世紀前半頃と推定）。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110413918"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-647": {
+    "area": "千葉県",
+    "attempts": 0,
+    "id": "facility:bunka-401-647",
+    "name": "芝山古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8A%9D%E5%B1%B1%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「芝山古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1956年（昭和31年）に早稲田大学による殿塚および姫塚の発掘調査が行われ、全国的にも珍しい「葬列はにわ」がほぼ完全な形で出土し、それまで不明であった形象埴輪の配列の意味を知ることのできる最初の発見であった。",
+          "埴輪列がほとんど原位置を保ったまま完存していた稀有な例であり学術上の価値が高く、また6世紀後半の埴輪表現最盛期の例としても貴重なものである。",
+          "芝山古墳群 - 1958年（昭和33年）6月28日指定。"
+        ],
+        "digest": "1debf72b846d933dbdde1d011a0071bc693f5129c14aad862966331ffc40e01a",
+        "historyEvidence": [
+          "芝山古墳群（しばやまこふんぐん）は、千葉県山武郡横芝光町中台にある古墳群。",
+          "名称は芝山古墳群であるが芝山町ではなく横芝光町にあり、中台古墳群とも呼ばれる。",
+          "九十九里平野中央を流れる木戸川東岸の台地上にある古墳群で、殿塚および姫塚の2基の前方後円墳を中心として13基の円墳が群在している。",
+          "1956年（昭和31年）に早稲田大学による殿塚および姫塚の発掘調査が行われ、全国的にも珍しい「葬列はにわ」がほぼ完全な形で出土し、それまで不明であった形象埴輪の配列の意味を知ることのできる最初の発見であった。",
+          "埴輪列がほとんど原位置を保ったまま完存していた稀有な例であり学術上の価値が高く、また6世紀後半の埴輪表現最盛期の例としても貴重なものである。",
+          "芝山古墳群 - 1958年（昭和33年）6月28日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "九十九里平野中央を流れる木戸川東岸の台地上にある古墳群で、殿塚および姫塚の2基の前方後円墳を中心として13基の円墳が群在している。",
+          "1956年（昭和31年）に早稲田大学による殿塚および姫塚の発掘調査が行われ、全国的にも珍しい「葬列はにわ」がほぼ完全な形で出土し、それまで不明であった形象埴輪の配列の意味を知ることのできる最初の発見であった。",
+          "殿塚は前方部を西に向けた全長88メートル、前方部幅58メートル、高さ約10メートル、後円部径58メートル、高さ約10.4メートルの二段築成の前方後円墳で、堀と外堤の二重の長方形の周溝に囲まれている。",
+          "墳丘には埴輪が樹立されており、後円部上段には円筒埴輪が一周し中段あるいは下段にあったと思われる埴輪が堀に落下していた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110410810,
+        "schoolConnections": [
+          {
+            "evidence": "九十九里平野中央を流れる木戸川東岸の台地上にある古墳群で、殿塚および姫塚の2基の前方後円墳を中心として13基の円墳が群在している。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110410810"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hk-directory-20261209-103": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-103",
     "lastChecked": "2026-12-09T14:55:17+00:00",
     "name": "足寄町郷土資料館",
@@ -192,13 +637,46 @@
         "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
         "status": "directory_only",
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%AF%84%E7%94%BA%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8",
+        "credit": "日本語版Wikipedia「足寄町郷土資料館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "2004年（平成16年）まで旧足寄村役場の建物を資料館として利用していたが、2008年（平成20年）4月1日より現在の旧中足寄小学校に移転となった。",
+          "旧足寄村役場（昭和9年建築）の建物を資料館として利用していた頃は、一階は農具を中心とした展示・二階は生活関連用具と遺跡から出土した土器などを展示していた。",
+          "足寄町開拓農協の解散により2005年に本別町の運送会社に売却され、当初は活用し展示とされたが、その後管理されず廃墟化している。"
+        ],
+        "digest": "3cb3588bf59c5136a521352008c165c6ff758acc405631b4f0ba0504b2de0910",
+        "historyEvidence": [
+          "2004年（平成16年）まで旧足寄村役場の建物を資料館として利用していたが、2008年（平成20年）4月1日より現在の旧中足寄小学校に移転となった。",
+          "旧足寄村役場（昭和9年建築）の建物を資料館として利用していた頃は、一階は農具を中心とした展示・二階は生活関連用具と遺跡から出土した土器などを展示していた。",
+          "しかし、施設の老朽化や資料の増加による施設の狭小化のために、現在の旧中足寄小学校へ移転する運びとなった。",
+          "足寄町開拓農協の解散により2005年に本別町の運送会社に売却され、当初は活用し展示とされたが、その後管理されず廃墟化している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "2004年（平成16年）まで旧足寄村役場の建物を資料館として利用していたが、2008年（平成20年）4月1日より現在の旧中足寄小学校に移転となった。",
+          "旧足寄村役場（昭和9年建築）の建物を資料館として利用していた頃は、一階は農具を中心とした展示・二階は生活関連用具と遺跡から出土した土器などを展示していた。",
+          "現在は廃校になった町内の学校の資料や、開拓資料、日本国有鉄道の池北線～北海道ちほく高原鉄道ふるさと銀河線などの鉄道資料など各部門ごとに展示してある。",
+          "なお、足寄町茂喜登牛の茂喜登牛小学校跡に「戦後開拓記念館」と称する、北海道開拓に関する資料を展示した資料館があった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106454678,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106454678"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m46": {
     "area": "青森県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m46",
     "lastChecked": "2026-12-09T14:47:25+00:00",
     "name": "八戸市博物館",
@@ -221,13 +699,49 @@
         "structuredEvents": [],
         "title": "八戸市博物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「八戸市博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1980年5月 - 博物館基本構想策定委員会発足。",
+          "1994年6月 - 縄文学習館が開館し、組織に加わる。",
+          "1994年10月 - 史跡 根城の広場がオープン。",
+          "2001年7月 - 博物館前に南部師行騎馬像建立。",
+          "2005年3月 - 南郷村との合併により、南郷歴史民俗資料館が組織に加わる。",
+          "2011年3月 - 八戸市埋蔵文化財センター是川縄文館の開館に伴い、八戸市縄文学習館・八戸市歴史民俗資料館・是川考古館が組織から外れる。"
+        ],
+        "digest": "caafbc63a3e5b4114db1ba98e8cbe0a66d3ced731dd00b98132435d3fedafbdd",
+        "historyEvidence": [
+          "八戸市博物館が建設される以前は是川考古館・八戸市歴史民俗資料館に埋蔵文化財が収蔵されていたが、秋山皐二郎八戸市長（当時）より「八戸市市制50周年記念事業」の一つとして、博物館が建設された。",
+          "1980年5月 - 博物館基本構想策定委員会発足。",
+          "1994年6月 - 縄文学習館が開館し、組織に加わる。",
+          "1994年10月 - 史跡 根城の広場がオープン。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109956267,
+        "schoolConnections": [
+          {
+            "evidence": "1994年6月 - 縄文学習館が開館し、組織に加わる。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109956267"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m84-tokyo-suginami": {
     "area": "東京都",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m84-tokyo-suginami",
     "lastChecked": "2026-12-09T14:59:48+00:00",
     "name": "杉並区立郷土博物館",
@@ -256,13 +770,53 @@
         "structuredEvents": [],
         "title": "杉並区立郷土博物館｜杉並区公式ホームページ",
         "url": "https://www.city.suginami.tokyo.jp/histmus/index.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%89%E4%B8%A6%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「杉並区立郷土博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1989年（平成元年）3月に都立和田堀公園の中に開館した。",
+          "本館は、2016年（平成27年）3月28日に、リニューアルオープンしている。",
+          "他に、2007年（平成19年）に開館した分館がある。"
+        ],
+        "digest": "62e0d77a38f1522c2c107425aa3b3eb85a007803ad67806a63d6fc73d80155f6",
+        "historyEvidence": [
+          "1989年（平成元年）3月に都立和田堀公園の中に開館した。",
+          "本館は、2016年（平成27年）3月28日に、リニューアルオープンしている。",
+          "本館では、「杉並の歴史を知る」という常設展示を行っている。",
+          "原始・古代から近現代に至るまでの通史的な展示で、原始・古代では武蔵野の大地と水と人の暮らし、縄文土器など、中世では江戸と杉並、甲州街道沿いの上高井戸宿のミニチュアなどが展示されている。",
+          "開館から10周年の節目で、開設されたもので、昭和初期から現代まで杉並区に居住した作家たちを紹介するもので、作家たちの自筆原稿、書簡、愛用品などが展示されている。",
+          "他に、2007年（平成19年）に開館した分館がある。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "本館では、「杉並の歴史を知る」という常設展示を行っている。",
+          "原始・古代から近現代に至るまでの通史的な展示で、原始・古代では武蔵野の大地と水と人の暮らし、縄文土器など、中世では江戸と杉並、甲州街道沿いの上高井戸宿のミニチュアなどが展示されている。",
+          "他に、その一部にすぎなみコレクションと題して、杉並の歴史や文化に関係した所蔵資料を随時更新して展示紹介しているコーナーがある。",
+          "他に準常設展示ということで、特別展・企画展が開催されていないときに展示されるもので、「杉並文学館」という展示がある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111542835,
+        "schoolConnections": [
+          {
+            "evidence": "原始・古代から近現代に至るまでの通史的な展示で、原始・古代では武蔵野の大地と水と人の暮らし、縄文土器など、中世では江戸と杉並、甲州街道沿いの上高井戸宿のミニチュアなどが展示されている。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111542835"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:merged65-3": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:merged65-3",
     "lastChecked": "2026-12-09T14:45:24+00:00",
     "name": "松本市立博物館",
@@ -285,13 +839,42 @@
         "structuredEvents": [],
         "title": "松本市立博物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「松本市立博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "本館の前身は、1906年（明治39年）9月21日に松本尋常高等小学校男子部（旧開智学校）内に開設された「明治三十七、八年戦役紀念館」である（後に松本紀念館と改称）。",
+          "同館は1931年（昭和6年）6月1日に松本市の所管となった。",
+          "2021年（令和3年）4月1日に休館し、松本市大手3丁目2−21に2022年5月竣工した新しい博物館施設にて2023年（令和5年）10月7日に開館。",
+          "しかし、新しい博物館の土地は所有者との定期借地契約が2030年までとなっており、松本市は所有者と契約を延長する交渉をしている。"
+        ],
+        "digest": "6ac91d908e763e6fa6670629c8d0f30f3b8da9e4f20db41d4f2f4f7926832fdf",
+        "historyEvidence": [
+          "本館の前身は、1906年（明治39年）9月21日に松本尋常高等小学校男子部（旧開智学校）内に開設された「明治三十七、八年戦役紀念館」である（後に松本紀念館と改称）。",
+          "同館は1931年（昭和6年）6月1日に松本市の所管となった。",
+          "2021年（令和3年）4月1日に休館し、松本市大手3丁目2−21に2022年5月竣工した新しい博物館施設にて2023年（令和5年）10月7日に開館。",
+          "しかし、新しい博物館の土地は所有者との定期借地契約が2030年までとなっており、松本市は所有者と契約を延長する交渉をしている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111459808,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111459808"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-2398": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2398",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "備前焼熊山古窯群跡",
@@ -304,11 +887,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3329/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3297": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3297",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "石仏（潮仏）",
@@ -321,11 +906,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4285/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-523": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-523",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "牛頸須恵器窯跡",
@@ -336,8 +923,42 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5523/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5523/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%89%9B%E9%A0%B8%E9%A0%88%E6%81%B5%E5%99%A8%E7%AA%AF%E8%B7%A1",
+        "credit": "日本語版Wikipedia「牛頸須恵器窯跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "6世紀中頃〜9世紀中頃に操業された西日本で最大級の須恵器窯跡群である。",
+          "6世紀中頃から末にかけて大型化し、6世紀末〜7世紀前半には全長が10ｍを越すものが増えたが、それ以後は小型化した。",
+          "古墳時代から奈良時代前半の焼成器種は、坏・瓶類・甕など多様であったが、奈良時代中頃には坏・皿などの小型器種に特化したという。",
+          "学術的にその存在が認識されたのは大正時代。",
+          "中山平次郎が現地を訪れて調査を行ったのが最初で、その後1963年（昭和38年）に小田富士雄が上大利にあった水城の築堤崖面に露出した窯跡を調査して「牛頸窯跡群」の名称で報告を行なっている。"
+        ],
+        "digest": "aa162c093eff8b3d6628685ae69b1bc05d507910810c22d03b3e9bd8a6e4fc78",
+        "historyEvidence": [
+          "6世紀中頃〜9世紀中頃に操業された西日本で最大級の須恵器窯跡群である。",
+          "6世紀中頃から末にかけて大型化し、6世紀末〜7世紀前半には全長が10ｍを越すものが増えたが、それ以後は小型化した。",
+          "古墳時代から奈良時代前半の焼成器種は、坏・瓶類・甕など多様であったが、奈良時代中頃には坏・皿などの小型器種に特化したという。",
+          "学術的にその存在が認識されたのは大正時代。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98191498,
+        "schoolConnections": [
+          {
+            "evidence": "古墳時代から奈良時代前半の焼成器種は、坏・瓶類・甕など多様であったが、奈良時代中頃には坏・皿などの小型器種に特化したという。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98191498"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

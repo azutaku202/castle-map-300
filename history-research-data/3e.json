@@ -2,6 +2,7 @@
   "castle:dir-JMH-016624-0017": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-016624-0017",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "筑紫恋チャシ跡",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%AD%91%E7%B4%AB%E6%81%8B%E3%83%81%E3%83%A3%E3%82%B7%E8%B7%A1%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-042188-0006": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-042188-0006",
     "lastChecked": "2026-12-09T14:39:11+00:00",
     "name": "名生城跡",
@@ -29,17 +32,42 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%90%8D%E7%94%9F%E5%9F%8E%E8%B7%A1%22+%E5%AE%AE%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%90%8D%E7%94%9F%E5%9F%8E",
+        "credit": "日本語版Wikipedia「名生城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "同書によると、葛西大崎一揆の鎮定に出動した蒲生氏郷は、伊達政宗の意図を疑い、1590年（天正18年）に名生城を攻めて立てこもった。"
+        ],
+        "digest": "2d32044aba207f61acc7a1fb7e8ebfd2041d360c72990df5228b2aa04827db80",
+        "historyEvidence": [
+          "名生城（みょうじょう）は、現在の宮城県大崎市古川大崎にあった中世の城で、奥州探題大崎氏の居城の一つである。",
+          "『角川日本地名大辞典』は、『伊達治家記録』の記述を引き、戦国期に名生城が大崎氏の本城であったことを紹介している。",
+          "同書によると、葛西大崎一揆の鎮定に出動した蒲生氏郷は、伊達政宗の意図を疑い、1590年（天正18年）に名生城を攻めて立てこもった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111647757,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111647757"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202177-0028": {
     "area": "長野県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202177-0028",
-    "lastChecked": "2026-12-09T14:56:37+00:00",
+    "lastChecked": "2026-12-09T15:01:28+00:00",
     "name": "前山城跡",
-    "nextCheck": "2026-12-09T15:56:37+00:00",
+    "nextCheck": "2026-12-17T15:01:28+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -55,13 +83,49 @@
         "requestedUrl": "https://www.city.saku.nagano.jp/bunka/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.html",
         "status": "directory_only",
         "url": "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.html"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.files/c138.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.files/c138.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%89%8D%E5%B1%B1%E5%9F%8E_%28%E4%BF%A1%E6%BF%83%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「前山城 (信濃国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "天文9年（1540年）に前山伴野氏は武田信虎に臣従し、武田氏の居城の一つに属し、東信濃侵攻の拠点となった。",
+          "天正10年（1582年）の天正壬午の乱では、後北条氏に属していた前山伴野氏は徳川方の依田信蕃によって攻められ、落城した。"
+        ],
+        "digest": "8cf88b665f7ff63038feefdd85bcc847c972ba77366fecd337268df8d52cf94c",
+        "historyEvidence": [
+          "文明年間に伴野荘地頭の伴野光利（伴野氏）が要害の地を求めて同郡野沢の伴野氏館から移って築城した。",
+          "天文9年（1540年）に前山伴野氏は武田信虎に臣従し、武田氏の居城の一つに属し、東信濃侵攻の拠点となった。",
+          "天正10年（1582年）の天正壬午の乱では、後北条氏に属していた前山伴野氏は徳川方の依田信蕃によって攻められ、落城した。",
+          "蓼科山の支脈の突端を利用した堅固な山城で、本丸、二の丸、三の丸が一直線に連なり、北は断崖、東と南は急斜面で7箇所の曲輪が設けられ、西の尾根続きは堀切によって防禦線が造られている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "蓼科山の支脈の突端を利用した堅固な山城で、本丸、二の丸、三の丸が一直線に連なり、北は断崖、東と南は急斜面で7箇所の曲輪が設けられ、西の尾根続きは堀切によって防禦線が造られている。",
+          "城の北東には「物見塚（宿城）」と呼ばれる岩山があり、これより東方一体は湿地帯であったとされ、西の城山まで土居と空堀があった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98821599,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98821599"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202207-0139": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202207-0139",
     "lastChecked": "2026-12-09T14:59:02+00:00",
     "name": "鳥羽館跡",
@@ -81,11 +145,13 @@
         "url": "https://www.city.azumino.nagano.jp/site/kyoiku/10156.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-242012-0077": {
     "area": "三重県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-242012-0077",
     "lastChecked": "2026-12-09T14:56:23+00:00",
     "name": "戸木城跡",
@@ -103,13 +169,43 @@
         "requestedUrl": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1004679/1004682.html",
         "status": "directory_only",
         "url": "https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1004679/1004682.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%88%B8%E6%9C%A8%E5%9F%8E",
+        "credit": "日本語版Wikipedia「戸木城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "天文23年（1554年）木造城主の木造具政が家督をその子木造長政に譲り、隠居所として築き、ここを戸木御所と称したとされる。",
+          "その後、天正12年（1584年）に長政が増強・修復して完成した。",
+          "永禄12年（1569年）、具政・長政父子は、伊勢に侵入してきた織田信長から南伊勢の案内を頼まれて信長に属し、その後、北畠家を継いだ信雄に仕えた。",
+          "本能寺の変で信長が斃れた後の天正12年（1584年）、信雄と秀吉の対立により、小牧・長久手の戦いが発生し、秀吉の軍勢蒲生氏郷に攻められた。",
+          "昭和52年（1977年）、小学校建設に先立ち発掘調査が行われ、堀の跡などが発見された。"
+        ],
+        "digest": "b4f70ba71b7d33f1ada752ab6d26e49dbed1f673f627b608fc21e15f5c14e81d",
+        "historyEvidence": [
+          "天文23年（1554年）木造城主の木造具政が家督をその子木造長政に譲り、隠居所として築き、ここを戸木御所と称したとされる。",
+          "その後、天正12年（1584年）に長政が増強・修復して完成した。",
+          "永禄12年（1569年）、具政・長政父子は、伊勢に侵入してきた織田信長から南伊勢の案内を頼まれて信長に属し、その後、北畠家を継いだ信雄に仕えた。",
+          "本能寺の変で信長が斃れた後の天正12年（1584年）、信雄と秀吉の対立により、小牧・長久手の戦いが発生し、秀吉の軍勢蒲生氏郷に攻められた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 94169810,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=94169810"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-432024-0079": {
     "area": "熊本県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-432024-0079",
     "lastChecked": "2026-12-09T14:57:46+00:00",
     "name": "平山城跡",
@@ -134,11 +230,13 @@
         "url": "https://www.city.yatsushiro.lg.jp/kiji003975/index.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-442089-0006": {
     "area": "大分県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-442089-0006",
     "lastChecked": "2026-12-09T14:39:52+00:00",
     "name": "山野城跡",
@@ -151,11 +249,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B1%B1%E9%87%8E%E5%9F%8E%E8%B7%A1%22+%E5%A4%A7%E5%88%86%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-442143-0007": {
     "area": "大分県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-442143-0007",
     "lastChecked": "2026-12-09T14:55:58+00:00",
     "name": "富来城跡",
@@ -178,11 +278,13 @@
         "url": "https://www.city.kunisaki.oita.jp/soshiki/bunkazai/bunkazaitomikuura.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-462233-0029": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-462233-0029",
     "lastChecked": "2026-12-09T14:46:59+00:00",
     "name": "平山城跡",
@@ -192,13 +294,48 @@
         "requestedUrl": "https://www.city.minamikyushu.lg.jp/material/files/group/20/shiteibunkaitiran.pdf",
         "status": "non_html_manual",
         "url": "https://www.city.minamikyushu.lg.jp/material/files/group/20/shiteibunkaitiran.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%B1%B1%E5%9F%8E_%28%E5%A4%A7%E9%9A%85%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「平山城 (大隅国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1282年（弘安5年）頃、京都の石清水八幡宮から下向した善法寺法印了清が築城したといわれている。",
+          "大隅国の守護であった島津氏と平山氏は養子縁組を行っており、当初は行動を共にしていたが、次第に対立するようになり、享徳年間（1452年 - 1454年）に島津氏第9代島津忠国の弟、島津季久が、平山氏第9代平山武豊を討って帖佐郷を領有した。",
+          "1495年（明応4年）、島津氏は、川上忠直に帖佐郷邊川村を与え、忠直は邊川氏を称した。",
+          "1526年（大永6年）、出水領主、島津実久が島津氏に叛し、忠直はこれに組し、帖佐郷に新城を築くとともに、平山城にこもった。",
+          "1529年（享禄2年）、島津氏と対立する有力国人であった祁答院重武が、重辰を討ち、重武 – 祁答院良重と親子2代に渡り帖佐を領したが、1555年（弘治元年）、島津貴久は良重を攻めこれを祁答院へ敗走させ、鎌田政年を地頭とした。"
+        ],
+        "digest": "8b89739a06ca8aa778bc8cc230d1ad94f78b7b9264d10e94dda9c1304cefaf6a",
+        "historyEvidence": [
+          "1282年（弘安5年）頃、京都の石清水八幡宮から下向した善法寺法印了清が築城したといわれている。",
+          "更に別府川 を遡り、清泉が湧き出している折橋山山上を社地に定め、鍋倉八幡神社（帖佐八幡神社）を創建した。",
+          "了清は、八幡の脇に、平安山八流寺増長院を別当寺として建立した。",
+          "城内は、十四の郭（本丸、中丸、平安城、荒神城、鶴丸城、松尾城、小城、櫓城、賀茂城、東城、玄蕃城、南城、高尾城、引陣）からなっており、堅固な山城であった。",
+          "城中鎮護を祈念するため、八幡、伊勢、折橋、賀茂、春日、日吉、諏訪、天神、祇園、稲荷の諸神を城内に祭り、仏寺として、阿弥陀寺、観音寺、西福寺を建立した。",
+          "大隅国の守護であった島津氏と平山氏は養子縁組を行っており、当初は行動を共にしていたが、次第に対立するようになり、享徳年間（1452年 - 1454年）に島津氏第9代島津忠国の弟、島津季久が、平山氏第9代平山武豊を討って帖佐郷を領有した。",
+          "1495年（明応4年）、島津氏は、川上忠直に帖佐郷邊川村を与え、忠直は邊川氏を称した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "城内は、十四の郭（本丸、中丸、平安城、荒神城、鶴丸城、松尾城、小城、櫓城、賀茂城、東城、玄蕃城、南城、高尾城、引陣）からなっており、堅固な山城であった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108758869,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108758869"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-00003719": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-00003719",
     "lastChecked": "2026-12-09T14:33:21+00:00",
     "name": "阿志岐山城跡",
@@ -227,11 +364,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003719"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "castle:dir-nihonisan-1548": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-nihonisan-1548",
     "lastChecked": "2026-12-09T14:35:03+00:00",
     "name": "青陰城跡",
@@ -250,11 +389,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%9D%92%E9%99%B0%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004007": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004007",
     "lastChecked": "2026-12-09T14:45:55+00:00",
     "name": "旧富岡製糸場 西置繭所",
@@ -282,11 +423,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004007"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004129": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004129",
     "lastChecked": "2026-12-09T14:48:20+00:00",
     "name": "本庄水源地堰堤水道施設 第一量水井",
@@ -298,11 +441,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004129"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004368": {
     "area": "青森県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004368",
     "lastChecked": "2026-12-09T14:56:32+00:00",
     "name": "旧大湊水源地水道施設 第一引入口",
@@ -345,11 +490,129 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004368"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004990": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004990",
+    "lastChecked": "2026-12-09T15:09:57+00:00",
+    "name": "旧双葉幼稚園園舎",
+    "nextCheck": "2026-12-11T15:09:57+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "cc7b583e7de73ab309c5a3d3f1c456ac2d3a8310db8b5c2d8a0d9bd2ed79a63b",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "遊戯室は,周囲に高窓を設けた天井の高い吹き抜け空間とし,ドーム屋根をのせる。",
+          "またその外観は,球形,四角形,三角形などの基本図形を用いた明快かつ独創的な意匠でまとめており,わが国における幼稚園建築の発展を理解する上で,高い価値を有している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "遊戯室は,周囲に高窓を設けた天井の高い吹き抜け空間とし,ドーム屋根をのせる。"
+        ],
+        "officialFields": {
+          "date": "大正11",
+          "era": "大正",
+          "structure": "木造、建築面積302.16平方メートル、鉄板葺",
+          "year": "1922"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004990",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004990"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005376": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005376",
+    "lastChecked": "2026-12-09T15:17:05+00:00",
+    "name": "ニッカウヰスキー余市蒸溜所施設 第一貯蔵庫",
+    "nextCheck": "2026-12-11T15:17:05+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "原材料の加工から仕込み、発酵、濾過、蒸溜、貯蔵まで、昭和10年代に建設された我が国最初期のウイスキー製造にかかわる施設が一連で残されている。"
+        ],
+        "digest": "ebdf7d483ad8c95a42ea1a693c2381976a09e31393a204f02ca18f292dfaba32",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "原材料の加工から仕込み、発酵、濾過、蒸溜、貯蔵まで、昭和10年代に建設された我が国最初期のウイスキー製造にかかわる施設が一連で残されている。",
+          "ヨーロッパ中世の城砦をイメージさせる事務所棟の正門や、赤いとんがり屋根と石造の外壁が特徴的な乾燥塔や貯蔵庫、ドイツ壁仕上げの木造洋館など、敷地内に分散する施設群を、調和のとれた外観で整えることも特筆される。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "ヨーロッパ中世の城砦をイメージさせる事務所棟の正門や、赤いとんがり屋根と石造の外壁が特徴的な乾燥塔や貯蔵庫、ドイツ壁仕上げの木造洋館など、敷地内に分散する施設群を、調和のとれた外観で整えることも特筆される。"
+        ],
+        "officialFields": {
+          "building": "第一貯蔵庫",
+          "date": "昭和14年頃",
+          "era": "昭和",
+          "structure": "木骨石造、建築面積401.60 m2、鉄板葺",
+          "year": "1939年頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005376",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005376"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00004162": {
+    "area": "埼玉県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00004162",
+    "name": "鎌倉街道上道",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89%E8%A1%97%E9%81%93%E4%B8%8A%E9%81%93",
+        "credit": "日本語版Wikipedia「鎌倉街道上道」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "ce2c07909bd6ad743410ea46b046d8490d65ca99664c663b78b7b6dac787eff8",
+        "historyEvidence": [
+          "鎌倉街道上道（かまくらかいどう かみつみち）は、鎌倉街道のひとつ。",
+          "武蔵国鎌倉の化粧坂から瀬谷、本町田、府中、所沢、入間、奈良梨などを経て上野国高崎に至り、さらに信濃や越後へ続く旧街道。",
+          "元弘の乱では新田義貞が鎌倉へ向かう際に通った。",
+          "伝鎌倉街道（東京都国分寺市 市重要史跡）",
+          "埼玉県所沢市（分岐点等に標柱を設置）"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "埼玉県所沢市（分岐点等に標柱を設置）"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 100382603,
+        "schoolConnections": [
+          {
+            "evidence": "伝鎌倉街道（東京都国分寺市 市重要史跡）",
+            "topic": "律令国家と地方支配"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=100382603"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:dir-JMH-152081-0019": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:dir-JMH-152081-0019",
     "lastChecked": "2026-12-09T14:59:33+00:00",
     "name": "朝日山古戦場",
@@ -361,13 +624,41 @@
         "requestedUrl": "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/bunkazai.html",
         "status": "access_restricted",
         "url": "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/bunkazai.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%97%A5%E5%B1%B1%E5%8F%A4%E6%88%A6%E5%A0%B4",
+        "credit": "日本語版Wikipedia「朝日山古戦場」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "国道291号から朝日山への入口近くにある浦柄神社には、1953年（昭和28年）に小栗山村の人々が建立した北越戦争の東軍（越後長岡藩･会津藩）の戦死者の墓が21基ある。"
+        ],
+        "digest": "b970bacc86b9025244bec84e0327f9bc0ef4c7676f93155f0b2286e9ff33e9b1",
+        "historyEvidence": [
+          "現在山頂には野営場などの遺構、北越戦争関連の展示品がある。",
+          "国道291号から朝日山への入口近くにある浦柄神社には、1953年（昭和28年）に小栗山村の人々が建立した北越戦争の東軍（越後長岡藩･会津藩）の戦死者の墓が21基ある。",
+          "その中の白虎隊士新国英之助（当時16歳）の墓は、父が二十数年遺体を探して建立したもの。",
+          "また、西軍側として唯一時山直八の墓が１基、東軍側に混じって建立されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在山頂には野営場などの遺構、北越戦争関連の展示品がある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103522689,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103522689"
       }
     ],
-    "status": "access_restricted"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:guide-112-6149": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-112-6149",
     "lastChecked": "2026-12-09T14:47:33+00:00",
     "name": "かさま歴史交流館井筒屋",
@@ -389,21 +680,25 @@
         "url": "https://www.city.kasama.lg.jp/reiki/reiki_honbun/r358RG00001379.html?id=j9"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:guide-287-6313": {
     "area": "ポルトガル",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-287-6313",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "サン・ジョルジェ城博物館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hist-20261209-ak-iwahashi": {
     "area": "秋田県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-ak-iwahashi",
     "lastChecked": "2026-12-09T14:56:36+00:00",
     "name": "角館 岩橋家",
@@ -417,11 +712,13 @@
         "url": "https://www.city.semboku.akita.jp/sightseeing/travel/spot/01-01bukeyashiki.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112186-0058": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112186-0058",
     "lastChecked": "2026-12-09T14:44:44+00:00",
     "name": "人見氏累代墓",
@@ -434,11 +731,13 @@
         "url": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/fukayashishiteinobunkazai/index.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-232114-0271": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-232114-0271",
     "lastChecked": "2026-12-09T14:44:35+00:00",
     "name": "挙母藩内藤家墓所",
@@ -451,11 +750,13 @@
         "url": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1005361.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-103": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-103",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "天徳寺古墳群(十善の森古墳)",
@@ -468,11 +769,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/530/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1484": {
     "area": "長崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1484",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "東山公園（旧海軍墓地）",
@@ -485,11 +788,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2459/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3182": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3182",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "尾曳稲荷神社",
@@ -500,13 +805,42 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4170/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4170/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E6%9B%B3%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
+        "credit": "日本語版Wikipedia「尾曳稲荷神社」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "|創建   = 天文元年（1532年）",
+          "|例祭   = 11月3日稲荷神社、1910年（同43年）3月には裏宿の恵稲荷神社、同年11月14日には金山の稲荷神社、広済町の稲荷神社、外伴木の八坂神社、外加法師の八坂神社を合祀している。",
+          "1930年（昭和5年）1月氏子などの寄付により社務所を改築した。",
+          "1936年（同11年）には氏子・崇敬者らの寄付を元に社殿造営に取り掛かり、翌1937年9月に落成した。"
+        ],
+        "digest": "8d64265974406683fd5e4150f90eb846d4d7cf820f124c9654575257f16cf78c",
+        "historyEvidence": [
+          "|創建   = 天文元年（1532年）",
+          "|例祭   = 11月3日稲荷神社、1910年（同43年）3月には裏宿の恵稲荷神社、同年11月14日には金山の稲荷神社、広済町の稲荷神社、外伴木の八坂神社、外加法師の八坂神社を合祀している。",
+          "1930年（昭和5年）1月氏子などの寄付により社務所を改築した。",
+          "1936年（同11年）には氏子・崇敬者らの寄付を元に社殿造営に取り掛かり、翌1937年9月に落成した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108401439,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108401439"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-4247": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4247",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "魚崎郷・櫻正宗山邑家 酒造用具、酒造関連資料",
@@ -519,11 +853,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5208/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-57": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-57",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "戸出御旅屋の門",
@@ -536,6 +872,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/306/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

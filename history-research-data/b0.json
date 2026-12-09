@@ -2,6 +2,7 @@
   "castle:282": {
     "area": "ブルガリア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:282",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "ババ・ヴィダ城",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%90%E3%83%90%E3%83%BB%E3%83%B4%E3%82%A3%E3%83%80%E5%9F%8E%22+%E3%83%96%E3%83%AB%E3%82%AC%E3%83%AA%E3%82%A2&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202011-0191": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202011-0191",
     "lastChecked": "2026-12-09T14:56:02+00:00",
     "name": "手子塚城跡",
@@ -37,11 +40,13 @@
         "url": "https://www.city.nagano.nagano.jp/documents/842/20260301_bunnkazaiichirann.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202193-0009": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202193-0009",
     "lastChecked": "2026-12-09T14:58:30+00:00",
     "name": "鍋蓋砦跡",
@@ -60,11 +65,13 @@
         "url": "https://www.city.tomi.nagano.jp/file/121886.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-252026-0041": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-252026-0041",
     "lastChecked": "2026-12-09T14:47:26+00:00",
     "name": "山崎山城跡",
@@ -77,11 +84,13 @@
         "url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_2/4655.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-3329": {
     "area": "宮崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-3329",
     "lastChecked": "2026-12-09T14:34:35+00:00",
     "name": "穆佐城跡",
@@ -129,13 +138,49 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3329"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%A9%86%E4%BD%90%E5%9F%8E",
+        "credit": "日本語版Wikipedia「穆佐城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "穆佐城が初めて史料に現れるのは南北朝時代、建武3年（1336年）発給の『土持宣栄軍忠状』であり、この前年12月に南朝方であった伊東祐広が穆佐院政所に立て籠もったのを土持氏が攻略したとするものである。",
+          "15世紀初めには島津氏8代当主である島津久豊が入城し伊東氏と戦をするが敗北遁走し、文安2年（1445年）に城は伊東氏の支配に帰した。",
+          "天正5年（1577年）に伊東義祐が豊後国へ落ち延びると島津氏の城に帰するが、慶長20年（1615年）の一国一城令により廃城となった。"
+        ],
+        "digest": "81d68989679ce4d950a13a582b2e7f9d0447b41fa501371e487ba1237f950187",
+        "historyEvidence": [
+          "城域は東西に延びる比高50mの丘陵にあり、3つの堀切により区分され、4つの城郭群が形成されていた。",
+          "穆佐城が初めて史料に現れるのは南北朝時代、建武3年（1336年）発給の『土持宣栄軍忠状』であり、この前年12月に南朝方であった伊東祐広が穆佐院政所に立て籠もったのを土持氏が攻略したとするものである。",
+          "15世紀初めには島津氏8代当主である島津久豊が入城し伊東氏と戦をするが敗北遁走し、文安2年（1445年）に城は伊東氏の支配に帰した。",
+          "天正5年（1577年）に伊東義祐が豊後国へ落ち延びると島津氏の城に帰するが、慶長20年（1615年）の一国一城令により廃城となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "城域は東西に延びる比高50mの丘陵にあり、3つの堀切により区分され、4つの城郭群が形成されていた。",
+          "主郭は中央東側の一番高台に建てられ、その西側は高い土塁と堀切が設けられていた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110014839,
+        "schoolConnections": [
+          {
+            "evidence": "穆佐城が初めて史料に現れるのは南北朝時代、建武3年（1336年）発給の『土持宣栄軍忠状』であり、この前年12月に南朝方であった伊東祐広が穆佐院政所に立て籠もったのを土持氏が攻略したとするものである。",
+            "topic": "南北朝の動乱"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110014839"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004298": {
     "area": "秋田県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004298",
     "lastChecked": "2026-12-09T14:55:51+00:00",
     "name": "金家住宅 米蔵",
@@ -164,11 +209,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004298"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004342": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004342",
     "lastChecked": "2026-12-09T14:56:16+00:00",
     "name": "旧魚梁瀬森林鉄道施設 バンダ島隧道",
@@ -206,11 +253,345 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004342"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004706": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004706",
+    "lastChecked": "2026-12-09T15:03:57+00:00",
+    "name": "荻野家住宅(福井県三方上中郡若狭町) 主屋",
+    "nextCheck": "2026-12-11T15:03:57+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "荻野家は屋号を倉見屋と号し、代々八左衛門を名乗り、江戸時代初期より代々運送業において人馬継ぎ立てを行う熊川宿の主要な問屋の一つであった。",
+          "表荷蔵、裏荷蔵は江戸時代後期の建築とみられる。",
+          "文庫蔵は、棟札より明治六年の建築である。"
+        ],
+        "digest": "94ae605a9417e223e837d029f486ac82cb95bfc9e96e300203a1c06f15b40780",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "荻野家住宅(福井県三方上中郡若狭町) 四棟 主屋、表荷蔵、裏荷蔵、文庫蔵、土地 荻野家住宅は、若狭町熊川宿伝統的建造物群保存地区のほぼ中央、中ノ町に位置する。",
+          "荻野家は屋号を倉見屋と号し、代々八左衛門を名乗り、江戸時代初期より代々運送業において人馬継ぎ立てを行う熊川宿の主要な問屋の一つであった。",
+          "各建物の建築年代は、主屋が普請文書より文化八年(一八一一)の建築であることがわかる。",
+          "表荷蔵、裏荷蔵は江戸時代後期の建築とみられる。",
+          "文庫蔵は、棟札より明治六年の建築である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "荻野家住宅(福井県三方上中郡若狭町) 四棟 主屋、表荷蔵、裏荷蔵、文庫蔵、土地 荻野家住宅は、若狭町熊川宿伝統的建造物群保存地区のほぼ中央、中ノ町に位置する。",
+          "敷地は街道に南面する奥行の深い敷地で、街道に面して主屋が建つ。",
+          "主屋西には表荷蔵が建ち、表荷蔵北には裏荷蔵が接続する。",
+          "主屋と表荷蔵の間は付属屋で接続するが、付属屋から北にかけて石敷が残り敷地北へ抜ける通路となり、北端には石段がある。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "文化8年",
+          "era": "江戸後期",
+          "structure": "桁行9.3m、梁間12.9m、2階建、切妻造、南面庇付、北面井戸屋及び座敷便所附属、桟瓦葺",
+          "year": "1812"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004706",
+        "schoolConnections": [
+          {
+            "evidence": "荻野家は屋号を倉見屋と号し、代々八左衛門を名乗り、江戸時代初期より代々運送業において人馬継ぎ立てを行う熊川宿の主要な問屋の一つであった。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004706"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004751": {
+    "area": "和歌山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004751",
+    "lastChecked": "2026-12-09T15:04:50+00:00",
+    "name": "濱口家住宅 北米蔵",
+    "nextCheck": "2026-12-11T15:04:50+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "広大な屋敷地には江戸時代に遡る主屋,本座敷のほか,明治中期の敷地拡張とともに建てられた土蔵群,明治42年頃につくられた御風楼と庭園が残る。"
+        ],
+        "digest": "9588fd8652a5efb922afb01d3a9a87abe77b55041d4042180a48b74ae508ec75",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "広大な屋敷地には江戸時代に遡る主屋,本座敷のほか,明治中期の敷地拡張とともに建てられた土蔵群,明治42年頃につくられた御風楼と庭園が残る。",
+          "この御風楼は,明治末期の経済人の趣味を反映した大規模で上質な和風建築であり,平面構成,内部意匠,細部造作ともに独創性に富んでおり,価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "広大な屋敷地には江戸時代に遡る主屋,本座敷のほか,明治中期の敷地拡張とともに建てられた土蔵群,明治42年頃につくられた御風楼と庭園が残る。"
+        ],
+        "officialFields": {
+          "building": "北米蔵",
+          "date": "明治27",
+          "era": "明治",
+          "structure": "土蔵造、建築面積77.76m2、二階建、切妻造、本瓦及び桟瓦葺",
+          "year": "1894"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004751",
+        "schoolConnections": [
+          {
+            "evidence": "広大な屋敷地には江戸時代に遡る主屋,本座敷のほか,明治中期の敷地拡張とともに建てられた土蔵群,明治42年頃につくられた御風楼と庭園が残る。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004751"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005171": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005171",
+    "lastChecked": "2026-12-09T15:14:02+00:00",
+    "name": "武知家住宅（徳島県名西郡石井町） 倉廩",
+    "nextCheck": "2026-12-11T15:14:02+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "敷地には江戸時代末期から明治前期に整えられた藍の寝床や附属設備など,藍の生産に必要な建造物群を含む豪壮な屋敷構えがほぼ完存している。"
+        ],
+        "digest": "01e7fbf0c4af96db57bee4671d8e138fb590fcf8df85ed625106b5de39e6a728",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "広大な敷地の中央に主屋を建て,主屋の周囲を藍生産のための藍床などの附属施設で囲み,東側に通門を構える。",
+          "敷地には江戸時代末期から明治前期に整えられた藍の寝床や附属設備など,藍の生産に必要な建造物群を含む豪壮な屋敷構えがほぼ完存している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "広大な敷地の中央に主屋を建て,主屋の周囲を藍生産のための藍床などの附属施設で囲み,東側に通門を構える。",
+          "主屋は文久2年(1862)に建てられた大規模な建物で,当地の伝統的民家形式を基軸としつつ,二重の本瓦葺屋根や雄大な式台玄関,広く上質な座敷など,高い格式を備え,接客空間を充実させた発展形態を示している。"
+        ],
+        "officialFields": {
+          "building": "倉廩",
+          "date": "慶応4",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行11.8m、梁間5.0m、二階建、切妻造、東面下屋附属、桁行12.0m、梁間3.0m、南面土塀附属、本瓦葺",
+          "year": "1868"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005171",
+        "schoolConnections": [
+          {
+            "evidence": "敷地には江戸時代末期から明治前期に整えられた藍の寝床や附属設備など,藍の生産に必要な建造物群を含む豪壮な屋敷構えがほぼ完存している。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005171"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005380": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005380",
+    "lastChecked": "2026-12-09T15:17:14+00:00",
+    "name": "上野家住宅（山梨県山梨市東） 質蔵",
+    "nextCheck": "2026-12-11T15:17:14+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、側柱(がわばしら)より内側の柱を高くした「下屋造(げやづくり)」をはじめとして古い構造の形式を残し、建設は19世紀前期まで遡ると考えられる。",
+          "明治時代に改修された主屋の座敷や、再建の土蔵も質が良く、優れた近代和風住宅としても評価できる。"
+        ],
+        "digest": "f95916d150c47e1c6f8a52c8fe7956d15789c9656d32edae198d72c6d2912606",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "土塁や堀を廻らせた内囲(うちかこい)と外囲(そとかこい)からなる中世在郷(ざいごう)武家住宅の系譜を受け継ぐ屋敷構えが良好に残る。",
+          "主屋は、側柱(がわばしら)より内側の柱を高くした「下屋造(げやづくり)」をはじめとして古い構造の形式を残し、建設は19世紀前期まで遡ると考えられる。",
+          "明治時代に改修された主屋の座敷や、再建の土蔵も質が良く、優れた近代和風住宅としても評価できる。",
+          "近世から近代にかけての古絵図や、文献史料が豊富に残り、屋敷構えや、主屋の改修過程を把握できることも意義深い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "土塁や堀を廻らせた内囲(うちかこい)と外囲(そとかこい)からなる中世在郷(ざいごう)武家住宅の系譜を受け継ぐ屋敷構えが良好に残る。",
+          "主屋は、側柱(がわばしら)より内側の柱を高くした「下屋造(げやづくり)」をはじめとして古い構造の形式を残し、建設は19世紀前期まで遡ると考えられる。",
+          "明治時代に改修された主屋の座敷や、再建の土蔵も質が良く、優れた近代和風住宅としても評価できる。",
+          "近世から近代にかけての古絵図や、文献史料が豊富に残り、屋敷構えや、主屋の改修過程を把握できることも意義深い。"
+        ],
+        "officialFields": {
+          "building": "質蔵",
+          "date": "明治18年",
+          "era": "明治",
+          "structure": "土蔵造、桁行9.1 m、梁間3.6 m、二階建、切妻造、南面下屋造附属、桟瓦葺",
+          "year": "1885年"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005380",
+        "schoolConnections": [
+          {
+            "evidence": "明治時代に改修された主屋の座敷や、再建の土蔵も質が良く、優れた近代和風住宅としても評価できる。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005380"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00004085": {
+    "area": "徳島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00004085",
+    "name": "若杉山辰砂採掘遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9D%89%E5%B1%B1%E8%BE%B0%E7%A0%82%E6%8E%A1%E6%8E%98%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「若杉山辰砂採掘遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "若杉山辰砂採掘遺跡（わかすぎやましんしゃさいくついせき）、または若杉山遺跡（わかすぎやまいせき）は、徳島県阿南市水井町にある弥生時代後期～古墳時代前期にかけての辰砂採掘跡の遺跡である。",
+          "徳島県南部を東流する那賀川の支流である若杉谷川の西側に広がる山腹斜面に形成された、弥生時代後期から古墳時代前期にかけて、朱の原料である辰砂の採掘を行った遺跡。",
+          "弥生時代から古墳時代にかけて朱は銅鐸や土器、埋葬施設に塗布され、葬送儀礼で用いられる等重用されており、その原料である辰砂採掘の在り方を示す遺跡として重要である。"
+        ],
+        "digest": "cab67d0cced1309aefba585f82eb19c57054e883f93c9b4e6c4071fc039548b7",
+        "historyEvidence": [
+          "若杉山辰砂採掘遺跡（わかすぎやましんしゃさいくついせき）、または若杉山遺跡（わかすぎやまいせき）は、徳島県阿南市水井町にある弥生時代後期～古墳時代前期にかけての辰砂採掘跡の遺跡である。",
+          "徳島県南部を東流する那賀川の支流である若杉谷川の西側に広がる山腹斜面に形成された、弥生時代後期から古墳時代前期にかけて、朱の原料である辰砂の採掘を行った遺跡。",
+          "弥生時代から古墳時代にかけて朱は銅鐸や土器、埋葬施設に塗布され、葬送儀礼で用いられる等重用されており、その原料である辰砂採掘の在り方を示す遺跡として重要である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110162475,
+        "schoolConnections": [
+          {
+            "evidence": "若杉山辰砂採掘遺跡（わかすぎやましんしゃさいくついせき）、または若杉山遺跡（わかすぎやまいせき）は、徳島県阿南市水井町にある弥生時代後期～古墳時代前期にかけての辰砂採掘跡の遺跡である。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "若杉山辰砂採掘遺跡（わかすぎやましんしゃさいくついせき）、または若杉山遺跡（わかすぎやまいせき）は、徳島県阿南市水井町にある弥生時代後期～古墳時代前期にかけての辰砂採掘跡の遺跡である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110162475"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1032": {
+    "area": "福井県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1032",
+    "name": "燈明寺畷新田義貞戦歿伝説地",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%87%88%E6%98%8E%E5%AF%BA%E7%95%B7%E6%96%B0%E7%94%B0%E7%BE%A9%E8%B2%9E%E6%88%A6%E6%AD%BF%E4%BC%9D%E8%AA%AC%E5%9C%B0",
+        "credit": "日本語版Wikipedia「燈明寺畷新田義貞戦歿伝説地」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1338年（延元3年/建武5年）、義貞は勢いを盛り返し、足利方が籠もる藤島城 (越前国)を攻める味方を督戦するため、わずか50余騎の手勢を従えて藤島城へ向かうが、燈明寺畷（現・福井県福井市新田塚町）で足利方と遭遇し、乱戦の中で戦死した（藤島の戦い）。",
+          "江戸時代の1656年（明暦2年）、この地を耕作していた百姓の嘉兵衛が偶然に兜を掘り出し、芋桶に使っていたところ、福井藩の軍学者井原番右衛門がこれを目にし、象嵌や「元応元年八月相模国」の銘文から新田義貞着用のものと鑑定した。",
+          "その4年後の1660年（万治3年）には、福井藩主の松平光通が兜の発見された場所に「暦応元年閏七月二日 新田義貞戦死此所」と刻んだ石碑を建て、以後この地は「新田塚」と呼ばれるようになった。",
+          "明治維新後の1870年（明治3年）、新田塚の近くに新田義貞を祀る祠堂が建てられ、1876年（明治9年）には藤島神社と号した。"
+        ],
+        "digest": "952249e2d86457ddbc7013db08ab4d5c8b4b1e267267dd05bcd7695d62f228d1",
+        "historyEvidence": [
+          "鎌倉幕府を倒す大功を立てた新田義貞は後醍醐天皇に与し、建武政権と足利尊氏離反後の南朝で重きをなした。",
+          "1338年（延元3年/建武5年）、義貞は勢いを盛り返し、足利方が籠もる藤島城 (越前国)を攻める味方を督戦するため、わずか50余騎の手勢を従えて藤島城へ向かうが、燈明寺畷（現・福井県福井市新田塚町）で足利方と遭遇し、乱戦の中で戦死した（藤島の戦い）。",
+          "江戸時代の1656年（明暦2年）、この地を耕作していた百姓の嘉兵衛が偶然に兜を掘り出し、芋桶に使っていたところ、福井藩の軍学者井原番右衛門がこれを目にし、象嵌や「元応元年八月相模国」の銘文から新田義貞着用のものと鑑定した。",
+          "その4年後の1660年（万治3年）には、福井藩主の松平光通が兜の発見された場所に「暦応元年閏七月二日 新田義貞戦死此所」と刻んだ石碑を建て、以後この地は「新田塚」と呼ばれるようになった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 102163758,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉幕府を倒す大功を立てた新田義貞は後醍醐天皇に与し、建武政権と足利尊氏離反後の南朝で重きをなした。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "江戸時代の1656年（明暦2年）、この地を耕作していた百姓の嘉兵衛が偶然に兜を掘り出し、芋桶に使っていたところ、福井藩の軍学者井原番右衛門がこれを目にし、象嵌や「元応元年八月相模国」の銘文から新田義貞着用のものと鑑定した。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "明治維新後の1870年（明治3年）、新田塚の近くに新田義貞を祀る祠堂が建てられ、1876年（明治9年）には藤島神社と号した。",
+            "topic": "明治維新"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=102163758"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-423": {
+    "area": "茨城県",
+    "attempts": 0,
+    "id": "facility:bunka-401-423",
+    "name": "舟塚山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%88%9F%E5%A1%9A%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「舟塚山古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "茨城県では最大、関東地方では第2位の規模の古墳で、5世紀後半（古墳時代中期）頃の築造と推定される。",
+          "舟塚山古墳については1963年（昭和38年）に測量調査が、1972年（昭和47年）に周溝確認の発掘調査が実施されている。"
+        ],
+        "digest": "ccc5457a4573eb84d1a0892e5930f0afc290c5f1492c76a035182bbb190d206b",
+        "historyEvidence": [
+          "舟塚山古墳（ふなつかやまこふん）は、茨城県石岡市北根本にある古墳。",
+          "茨城県では最大、関東地方では第2位の規模の古墳で、5世紀後半（古墳時代中期）頃の築造と推定される。",
+          "茨城県中部、恋瀬川流域の台地縁辺部に築造された大型前方後円墳である。",
+          "北東約300メートルには府中愛宕山古墳があり、霞ヶ浦との位置関係から舟塚山古墳は「入舟（入船）」、愛宕山古墳は「出舟（出船）」と通称される。",
+          "舟塚山古墳については1963年（昭和38年）に測量調査が、1972年（昭和47年）に周溝確認の発掘調査が実施されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "茨城県中部、恋瀬川流域の台地縁辺部に築造された大型前方後円墳である。",
+          "墳形は前方後円形で、前方部を西方に向ける。",
+          "墳丘は3段築成で、神社の社殿造営や採土・墓地造営により若干の改変を受けている。",
+          "墳丘長は約186メートルを測るが、これは茨城県では最大規模、関東地方でも太田天神山古墳（群馬県太田市、210メートル）に次ぐ第2位の規模になる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110410174,
+        "schoolConnections": [
+          {
+            "evidence": "茨城県では最大、関東地方では第2位の規模の古墳で、5世紀後半（古墳時代中期）頃の築造と推定される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110410174"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:dir-JMH-132012-0061": {
     "area": "東京都",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:dir-JMH-132012-0061",
     "lastChecked": "2026-12-09T14:57:34+00:00",
     "name": "廿里（とどり）古戦場",
@@ -236,15 +617,17 @@
         "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/003/001/003/index.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m-hist-sengoku-niwa": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m-hist-sengoku-niwa",
-    "lastChecked": "2026-12-09T14:55:25+00:00",
+    "lastChecked": "2026-12-09T15:00:51+00:00",
     "name": "戦国の庭歴史館",
-    "nextCheck": "2026-12-09T15:55:25+00:00",
+    "nextCheck": "2026-12-13T15:00:51+00:00",
     "observations": [
       {
         "digest": "373b02e100aff8bc37c01b3295cd166375414cfe474ddc8820cee54ec8581626",
@@ -265,23 +648,34 @@
         "structuredEvents": [],
         "title": "戦国の庭歴史館・吉川元春館跡歴史公園 - 北広島町ホームページ",
         "url": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/1779.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kitahiroshima.lg.jp/site/sitei-bunkazai/3546.html",
+        "status": "directory_only",
+        "url": "https://www.town.kitahiroshima.lg.jp/site/sitei-bunkazai/3546.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m84-fuk-kawara": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-fuk-kawara",
     "lastChecked": "2026-12-09T14:45:18+00:00",
     "name": "香春町歴史資料館",
     "nextCheck": "2026-12-11T14:45:18+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112119-0043": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112119-0043",
     "lastChecked": "2026-12-09T14:45:02+00:00",
     "name": "小島山の神古墳",
@@ -297,11 +691,13 @@
         "url": "https://www.city.honjo.lg.jp/soshiki/kyoikuiinkai/bunkazai/tantoujouhou/bunkazai/1380503567132.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-142": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-142",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "若狭国分寺",
@@ -312,13 +708,62 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/660/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/660/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E7%8B%AD%E5%9B%BD%E5%88%86%E5%AF%BA",
+        "credit": "日本語版Wikipedia「若狭国分寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、若狭国国分僧寺の後継寺院にあたる。",
+          "2015年（平成27年）4月24日、「海と都をつなぐ若狭の往来文化遺産群 - 御食国（みけつくに）若狭と鯖街道 - 」の構成文化財として日本遺産に認定される。",
+          "近年の研究では、詔の当初は付近の地方豪族の氏寺が若狭国分寺に充てられたが、平安時代初期頃に至って現在地に新規寺院として建立されたと推測される。",
+          "江戸時代には金堂跡地に釈迦堂が再建されて法燈を伝承するとともに、現在までに薬師如来坐像（国の重要文化財）などの文化財を伝世する。",
+          "国分寺建立の詔は天平13年（741年）に出されたが、その時点では東方にあった地方豪族の氏寺の太興寺廃寺（跡地は小浜市太興寺）が転用されて若狭国分寺に充てられ、平安時代初期頃に至って現在地に寺院が建立されたと考えられている。",
+          "上記の根拠としては、当地からは8世紀代の瓦が出土しないこと、建物が小規模で平安期寺院にも類似すること、慶長8年（1603年）の『若狭国分寺釈迦堂再建勧進帳』に大同2年（807年）の建立と見えること等が指摘される。"
+        ],
+        "digest": "8eed8afe6d2521be74c5d731d26691068a1df78ddf81653906489df778922b16",
+        "historyEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、若狭国国分僧寺の後継寺院にあたる。",
+          "2015年（平成27年）4月24日、「海と都をつなぐ若狭の往来文化遺産群 - 御食国（みけつくに）若狭と鯖街道 - 」の構成文化財として日本遺産に認定される。",
+          "聖武天皇の詔で創建された国分寺の法燈を継ぐ寺院で、現在の境内は古代の国分寺跡と重複する。",
+          "近年の研究では、詔の当初は付近の地方豪族の氏寺が若狭国分寺に充てられたが、平安時代初期頃に至って現在地に新規寺院として建立されたと推測される。",
+          "通常の国分寺跡に比べて建物規模が小さい点、また寺域内に古墳が残る点で特徴を有する。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "通常の国分寺跡に比べて建物規模が小さい点、また寺域内に古墳が残る点で特徴を有する。",
+          "上記の根拠としては、当地からは8世紀代の瓦が出土しないこと、建物が小規模で平安期寺院にも類似すること、慶長8年（1603年）の『若狭国分寺釈迦堂再建勧進帳』に大同2年（807年）の建立と見えること等が指摘される。",
+          "瓦については、経済的理由で瓦葺でなかったとする説もあるが、前述の太興寺廃寺や若狭神宮寺では平城京系瓦の出土が知られる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107972509,
+        "schoolConnections": [
+          {
+            "evidence": "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、若狭国国分僧寺の後継寺院にあたる。",
+            "topic": "律令国家と地方支配"
+          },
+          {
+            "evidence": "近年の研究では、詔の当初は付近の地方豪族の氏寺が若狭国分寺に充てられたが、平安時代初期頃に至って現在地に新規寺院として建立されたと推測される。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "鎌倉時代中期の文永2年（1265年）成立の『若狭国惣田数帳案』には僧寺・尼寺の寺領が記載されており、同時期までは両寺院の存続が認められる。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107972509"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-2071": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2071",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "旧忍町信用組合店舗",
@@ -331,11 +776,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3002/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2983": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2983",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "朝鮮通信使遺跡鞆福禅寺境内",
@@ -348,6 +795,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3976/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

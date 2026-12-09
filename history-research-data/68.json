@@ -2,6 +2,7 @@
   "castle:149": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:149",
     "lastChecked": "2026-12-09T14:27:36+00:00",
     "name": "小牧山城",
@@ -13,11 +14,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1408"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:278": {
     "area": "フランス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:278",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "フジェール城",
@@ -28,13 +31,44 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%95%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%AB%E5%9F%8E%22+%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%AB%E5%9F%8E",
+        "credit": "日本語版Wikipedia「フジェール城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "10世紀ごろ、:en:House of Amboise（アンボワーズ家）が最初に城を建設した。",
+          "1166年イングランド王 ヘンリー2世によって攻撃され、燃やされる。",
+          "1253年、ブルターニュ公ピエール1世の孫でリュジニャン家のユーグ12世・ド・リュジニャンがフジェール城主の娘と結婚し、城主となる。",
+          "1449年、イングランドの傭兵たちに不意打ちされ、奪われた後、ブルターニュ公が占領した（:fr:Siège de Fougères (1449)）。",
+          "1488年、ブルターニュ公が防衛する城をフランス軍が占領した（:fr:Siège de Fougères (1488)）",
+          "1793年 フジェールの戦い（:fr:Bataille de Fougères）"
+        ],
+        "digest": "a6c57075485dee289bdce779fd2d2399283a1bdbf432054a4eb3eafefa0e6791",
+        "historyEvidence": [
+          "10世紀ごろ、:en:House of Amboise（アンボワーズ家）が最初に城を建設した。",
+          "1166年イングランド王 ヘンリー2世によって攻撃され、燃やされる。",
+          "1253年、ブルターニュ公ピエール1世の孫でリュジニャン家のユーグ12世・ド・リュジニャンがフジェール城主の娘と結婚し、城主となる。",
+          "1449年、イングランドの傭兵たちに不意打ちされ、奪われた後、ブルターニュ公が占領した（:fr:Siège de Fougères (1449)）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 82472775,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=82472775"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-082252-0084": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-082252-0084",
     "lastChecked": "2026-12-09T14:47:28+00:00",
     "name": "野口城跡",
@@ -45,34 +79,83 @@
         "requestedUrl": "https://www.city.hitachiomiya.lg.jp/data/doc/1400826658_doc_81_1.pdf",
         "status": "unavailable",
         "url": "https://www.city.hitachiomiya.lg.jp/data/doc/1400826658_doc_81_1.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%8F%A3%E5%9F%8E_%28%E5%B8%B8%E9%99%B8%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「野口城 (常陸国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "991年(正暦2年)に鎮守府将軍藤原秀郷の流れを汲む藤原通直後裔の川野辺通直により築城され、以来、野口城は通直の後裔川野辺氏が世襲にて領有した。",
+          "平安時代以降、常陸国北部は那珂で武門として名高い清和源氏の一家系河内源氏の流れを汲む佐竹氏と藤原秀郷の流れを汲む藤姓の両武士団が勢力を誇り、野口城は藤姓川野辺氏の拠点の役割を果たした。",
+          "南北朝時代に入り、川野辺資鎮は川野辺氏の庶家ながら有力な武士として台頭した瓜連城主の那珂通辰に従い、南朝方として活躍し佐竹氏に対抗したが、那珂通辰が敗死すると、川野辺氏も衰退し、穴技の地に退き、野口城は佐竹氏に明け渡された。",
+          "しかし、1540年（天文9年）、野口幹成が常陸守護佐竹義篤に背き敗北すると、幹成旧臣たる野口四天王らは佐竹氏に帰順、野口城は廃城となった。"
+        ],
+        "digest": "d3ff42db6f3b03d5085aae7b8cfe7ca91aede9ccd825af5dc463899a71384537",
+        "historyEvidence": [
+          "991年(正暦2年)に鎮守府将軍藤原秀郷の流れを汲む藤原通直後裔の川野辺通直により築城され、以来、野口城は通直の後裔川野辺氏が世襲にて領有した。",
+          "なお、通直の兄は太田城を築城して太田通延と名乗り、子孫は小野崎氏となっている。",
+          "平安時代以降、常陸国北部は那珂で武門として名高い清和源氏の一家系河内源氏の流れを汲む佐竹氏と藤原秀郷の流れを汲む藤姓の両武士団が勢力を誇り、野口城は藤姓川野辺氏の拠点の役割を果たした。",
+          "南北朝時代に入り、川野辺資鎮は川野辺氏の庶家ながら有力な武士として台頭した瓜連城主の那珂通辰に従い、南朝方として活躍し佐竹氏に対抗したが、那珂通辰が敗死すると、川野辺氏も衰退し、穴技の地に退き、野口城は佐竹氏に明け渡された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98651385,
+        "schoolConnections": [
+          {
+            "evidence": "平安時代以降、常陸国北部は那珂で武門として名高い清和源氏の一家系河内源氏の流れを汲む佐竹氏と藤原秀郷の流れを汲む藤姓の両武士団が勢力を誇り、野口城は藤姓川野辺氏の拠点の役割を果たした。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "南北朝時代に入り、川野辺資鎮は川野辺氏の庶家ながら有力な武士として台頭した瓜連城主の那珂通辰に従い、南朝方として活躍し佐竹氏に対抗したが、那珂通辰が敗死すると、川野辺氏も衰退し、穴技の地に退き、野口城は佐竹氏に明け渡された。",
+            "topic": "南北朝の動乱"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98651385"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-085642-0006": {
     "area": "茨城県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-085642-0006",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T15:01:07+00:00",
     "name": "布川城跡",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-09T16:01:07+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B8%83%E5%B7%9D%E5%9F%8E%E8%B7%A1%22+%E8%8C%A8%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.town.tone.ibaraki.jp/kanko-bunka/rekisibunka/shiseki-bunkazai/page000138.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.tone.ibaraki.jp/kanko-bunka/rekisibunka/shiseki-bunkazai/page000011.html",
+        "status": "directory_only",
+        "url": "https://www.town.tone.ibaraki.jp/kanko-bunka/rekisibunka/shiseki-bunkazai/page000011.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-102024-0175": {
     "area": "群馬県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-102024-0175",
-    "lastChecked": "2026-12-09T14:55:54+00:00",
+    "lastChecked": "2026-12-09T15:01:26+00:00",
     "name": "鑰掛城跡",
-    "nextCheck": "2026-12-09T15:55:54+00:00",
+    "nextCheck": "2026-12-17T15:01:26+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -88,13 +171,25 @@
         "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html",
         "status": "directory_only",
         "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html"
+      },
+      {
+        "digest": "7bacbca3ab8591bc0ee45b31942d2b5537281c4676699c850baac340ee8f14e0",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/6930.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "鑰掛城跡 - 高崎市文化財情報 - 高崎市公式ホームページ",
+        "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/6930.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-122360-0014": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-122360-0014",
     "lastChecked": "2026-12-09T14:46:54+00:00",
     "name": "大崎城跡",
@@ -106,11 +201,13 @@
         "url": "https://www.city.katori.lg.jp/culture_sport/bunkazai/ichiran.files/bunkazai-3.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-132276-0006": {
     "area": "東京都",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-132276-0006",
     "lastChecked": "2026-12-09T14:59:09+00:00",
     "name": "玉川上水羽村陣屋跡",
@@ -130,11 +227,13 @@
         "url": "https://www.city.hamura.tokyo.jp/0000001535.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-272302-0011": {
     "area": "大阪府",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-272302-0011",
     "lastChecked": "2026-12-09T14:59:19+00:00",
     "name": "私部城跡",
@@ -154,11 +253,13 @@
         "url": "https://www.city.katano.osaka.jp/docs/2013062800011/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-384844-0049": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-384844-0049",
     "lastChecked": "2026-12-09T14:58:42+00:00",
     "name": "龍ヶ森城跡",
@@ -178,11 +279,13 @@
         "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004002": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004002",
     "lastChecked": "2026-12-09T14:45:45+00:00",
     "name": "那須疏水旧取水施設 東水門",
@@ -194,11 +297,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004002"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004244": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004244",
     "lastChecked": "2026-12-09T14:55:19+00:00",
     "name": "竹村家住宅（高知県高岡郡佐川町） 土蔵",
@@ -231,31 +336,499 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004244"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004644": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004644",
+    "lastChecked": "2026-12-09T15:02:31+00:00",
+    "name": "旧鈴木家住宅（愛知県豊田市足助町） 旦過寮",
+    "nextCheck": "2026-12-11T15:02:31+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。"
+        ],
+        "digest": "2c85db362928d8bb473ea8387604547d930f4c76f894c6c8e1f577602a50cc82",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+          "旧鈴木家住宅は、足助において最大級の敷地をもち、主屋は地区内で最古の遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+          "旧鈴木家住宅は、足助において最大級の敷地をもち、主屋は地区内で最古の遺構である。",
+          "近世から近代にかけての建物が良好に残り、足助の大規模商家の発展過程を示すものとして価値が高く、重要伝統的建造物群保存地区の核として重要である。"
+        ],
+        "officialFields": {
+          "building": "旦過寮",
+          "date": "文政11年",
+          "era": "江戸後期",
+          "structure": "桁行9.3m、梁間5.0m、切妻造、東面下屋附属、南面塀附属、土塀、延長8.8m、北面塀附属、土塀、延長5.4m、桟瓦葺",
+          "year": "1828"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004644",
+        "schoolConnections": [
+          {
+            "evidence": "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004644"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004812": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004812",
+    "lastChecked": "2026-12-09T15:05:52+00:00",
+    "name": "中村家住宅 背戸蔵",
+    "nextCheck": "2026-12-11T15:05:52+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "新座敷は大正2年の建築で,望楼を持つ三階建とし,繊細な数寄屋意匠を駆使したつくりになる。"
+        ],
+        "digest": "3cf74f24d5314b7c4591ffa1f2f712985366a924989c1dc70c750a145773ef9a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "北前船主の大規模邸宅で,敷地は西に敦賀湾をのぞみ,村道を挟んで山側に主屋,新座敷等,海側に土蔵群が並んでいる。",
+          "新座敷は大正2年の建築で,望楼を持つ三階建とし,繊細な数寄屋意匠を駆使したつくりになる。",
+          "中村家住宅は,充実した質と規模を有する主屋,趣向を凝らした繊細な意匠になる三階建の新座敷など,近代的な形式や造形が導入された和風建築として価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "北前船主の大規模邸宅で,敷地は西に敦賀湾をのぞみ,村道を挟んで山側に主屋,新座敷等,海側に土蔵群が並んでいる。",
+          "中村家住宅は,充実した質と規模を有する主屋,趣向を凝らした繊細な意匠になる三階建の新座敷など,近代的な形式や造形が導入された和風建築として価値がある。"
+        ],
+        "officialFields": {
+          "building": "背戸蔵",
+          "date": "明治20",
+          "era": "明治",
+          "structure": "木造、建築面積53.54m、二階建、東面庇付、桟瓦葺",
+          "year": "1887"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004812",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004812"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003472": {
+    "area": "兵庫県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003472",
+    "name": "播州葡萄園跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%92%AD%E5%B7%9E%E8%91%A1%E8%90%84%E5%9C%92",
+        "credit": "日本語版Wikipedia「播州葡萄園」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "播州葡萄園（ばんしゅうぶどうえん）は、明治時代の1880年（明治13年）から1896年（明治29年）まで、兵庫県加古郡印南新村（現・加古郡稲美町印南）にあった国営のブドウ園およびワイナリー。",
+          "明治前期の殖産興業政策の国家プロジェクトの一つで、ヨーロッパブドウの栽培とワインの醸造などを目的に1880年（明治13年）開設された。",
+          "開設当初は、順調にブドウが生育していたが、1885年（明治18年）、フィロキセラによる虫害、さらに大雨と台風の被害を受け、甚大な損害を被った。",
+          "1888年（明治21年）に民間に払い下げられた後、1896年（明治29年）には廃園状態となった。",
+          "1996年（平成8年）、稲美町印南地区の圃場整備中に、多くのレンガなどが出土し、加古川市教育委員会などによる発掘調査により、醸造所であったと思われるレンガ積みやガラス瓶などが出土した。",
+          "1996年（平成8年）7月、印南地区の圃場整備事業用地の一角で、偶然にレンガ積みの遺構が発見され、同年10月から11月にかけて発掘調査を行ったところ、ここは1886年（明治19年）に完成した播州葡萄園の大きな醸造場であったことがわかった。"
+        ],
+        "digest": "361611a64e8fd815f343d49f821dc50cdad20b99bbdb1bf3743ecad37b25a1fb",
+        "historyEvidence": [
+          "播州葡萄園（ばんしゅうぶどうえん）は、明治時代の1880年（明治13年）から1896年（明治29年）まで、兵庫県加古郡印南新村（現・加古郡稲美町印南）にあった国営のブドウ園およびワイナリー。",
+          "明治前期の殖産興業政策の国家プロジェクトの一つで、ヨーロッパブドウの栽培とワインの醸造などを目的に1880年（明治13年）開設された。",
+          "開設当初は、順調にブドウが生育していたが、1885年（明治18年）、フィロキセラによる虫害、さらに大雨と台風の被害を受け、甚大な損害を被った。",
+          "1888年（明治21年）に民間に払い下げられた後、1896年（明治29年）には廃園状態となった。",
+          "1996年（平成8年）、稲美町印南地区の圃場整備中に、多くのレンガなどが出土し、加古川市教育委員会などによる発掘調査により、醸造所であったと思われるレンガ積みやガラス瓶などが出土した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1996年（平成8年）、稲美町印南地区の圃場整備中に、多くのレンガなどが出土し、加古川市教育委員会などによる発掘調査により、醸造所であったと思われるレンガ積みやガラス瓶などが出土した。",
+          "現在、「播州葡萄園歴史の館」が建設され、当時の関連施設の材木の一部や発掘調査で出土した遺物、写真パネルなどで「幻の」播州葡萄園を紹介している。",
+          "閉園後、播州葡萄園に関係した資料は、「農務顛末」という国がまとめた文献資料や、当時のものと考えられる古い井戸、移築した納屋などが残っていただけで、長い間「幻の葡萄園」であった。",
+          "1996年（平成8年）7月、印南地区の圃場整備事業用地の一角で、偶然にレンガ積みの遺構が発見され、同年10月から11月にかけて発掘調査を行ったところ、ここは1886年（明治19年）に完成した播州葡萄園の大きな醸造場であったことがわかった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109997397,
+        "schoolConnections": [
+          {
+            "evidence": "播州葡萄園（ばんしゅうぶどうえん）は、明治時代の1880年（明治13年）から1896年（明治29年）まで、兵庫県加古郡印南新村（現・加古郡稲美町印南）にあった国営のブドウ園およびワイナリー。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109997397"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1886": {
+    "area": "兵庫県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1886",
+    "name": "伊丹廃寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%B8%B9%E5%BB%83%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「伊丹廃寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "江戸時代から礎石の存在が知られ、1958年（昭和33年）に水煙・基壇が発見されたことで発掘調査が実施されている。",
+          "創建期は7世紀末-8世紀初頭頃と推定され。",
+          "1940年代、一帯が住宅地として開発。",
+          "1958年（昭和33年）、耕作中に水煙・基壇の一部の発見。",
+          "なお、金堂では基壇西面を掘り込んで平安時代後期の12世紀後半-13世紀頃の瓦窯3基が構築されており、堂宇再建時の瓦供給窯とみられる。",
+          "伊丹廃寺跡 - 1966年（昭和41年）3月22日指定。"
+        ],
+        "digest": "2a773f4c2fea82bc0d6b9c7f08900a5ef75540697100486c07b0af2db63957fa",
+        "historyEvidence": [
+          "江戸時代から礎石の存在が知られ、1958年（昭和33年）に水煙・基壇が発見されたことで発掘調査が実施されている。",
+          "特に、金堂基壇は瓦・石を交互に積んで前面に階段2ヶ所を設ける特殊な構造であり、出土品のうちでは金堂の塼仏や塔の相輪金具（銅製の水煙・九輪・風鐸など）が注目される。",
+          "創建期は7世紀末-8世紀初頭頃と推定され。",
+          "1940年代、一帯が住宅地として開発。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "江戸時代から礎石の存在が知られ、1958年（昭和33年）に水煙・基壇が発見されたことで発掘調査が実施されている。",
+          "特に、金堂基壇は瓦・石を交互に積んで前面に階段2ヶ所を設ける特殊な構造であり、出土品のうちでは金堂の塼仏や塔の相輪金具（銅製の水煙・九輪・風鐸など）が注目される。",
+          "1958年（昭和33年）、耕作中に水煙・基壇の一部の発見。",
+          "なお、金堂では基壇西面を掘り込んで平安時代後期の12世紀後半-13世紀頃の瓦窯3基が構築されており、堂宇再建時の瓦供給窯とみられる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110662032,
+        "schoolConnections": [
+          {
+            "evidence": "なお、金堂では基壇西面を掘り込んで平安時代後期の12世紀後半-13世紀頃の瓦窯3基が構築されており、堂宇再建時の瓦供給窯とみられる。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "江戸時代から礎石の存在が知られ、1958年（昭和33年）に水煙・基壇が発見されたことで発掘調査が実施されている。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110662032"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2779": {
+    "area": "長崎県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2779",
+    "name": "曲崎古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9B%B2%E5%B4%8E%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「曲崎古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "古墳群自体は1940年（昭和15年）に発見報告されていたが、1976年（昭和51年）の長崎市教育委員会による牧島の未指定文化財調査にてその性格が確認された。"
+        ],
+        "digest": "4a1442ba5efc71d7c415c04365220ab8f9c4ddf8c06ad0386ff342fbb6d1d5c7",
+        "historyEvidence": [
+          "曲崎古墳群（まがりざきこふんぐん）は、長崎県長崎市牧島町にある古墳群。",
+          "古墳群自体は1940年（昭和15年）に発見報告されていたが、1976年（昭和51年）の長崎市教育委員会による牧島の未指定文化財調査にてその性格が確認された。",
+          "発掘及び基数確認調査は翌年に同委員会が行い、99基の積石塚と性格不明の遺構約500か所が発見された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "発掘及び基数確認調査は翌年に同委員会が行い、99基の積石塚と性格不明の遺構約500か所が発見された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110413408,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110413408"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3374": {
+    "area": "栃木県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3374",
+    "name": "上神主・茂原官衙遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%A5%9E%E4%B8%BB%E3%83%BB%E8%8C%82%E5%8E%9F%E5%AE%98%E8%A1%99%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「上神主・茂原官衙遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "本遺跡は、奈良時代の人名文字瓦を出土することで古くから著名で、かつては長らく寺院跡とみなされ、「上神主廃寺」または「茂原廃寺」と呼ばれていた。",
+          "1907年、和田千吉が「考古学会」で本遺跡出土の人名瓦の紹介をしたのが、本遺跡が公にされた古い例である。",
+          "その後、20世紀末まで本遺跡の全体的な調査は実施されず、遺跡の性格は不明のままであったが、1995年に上三川町が本格的調査を開始した。",
+          "1997年からは遺跡の一部が所在する宇都宮市も調査に加わり、1市1町の共同調査となった。",
+          "調査は2002年まで14次にわたって実施されたが、その結果、遺跡の規模や性格が明確となった。",
+          "なお、発掘調査は2006年度から2013年度にかけて引き続き実施され、多くの新知見があったが、遺跡北端についてはなお未確認である。"
+        ],
+        "digest": "a489464cd1ef42378fee4d4ba4ca195037683ce6f18ee64c79bc070c40704920",
+        "historyEvidence": [
+          "本遺跡は、奈良時代の人名文字瓦を出土することで古くから著名で、かつては長らく寺院跡とみなされ、「上神主廃寺」または「茂原廃寺」と呼ばれていた。",
+          "1907年、和田千吉が「考古学会」で本遺跡出土の人名瓦の紹介をしたのが、本遺跡が公にされた古い例である。",
+          "その後、20世紀末まで本遺跡の全体的な調査は実施されず、遺跡の性格は不明のままであったが、1995年に上三川町が本格的調査を開始した。",
+          "1997年からは遺跡の一部が所在する宇都宮市も調査に加わり、1市1町の共同調査となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "本遺跡は、奈良時代の人名文字瓦を出土することで古くから著名で、かつては長らく寺院跡とみなされ、「上神主廃寺」または「茂原廃寺」と呼ばれていた。",
+          "1907年、和田千吉が「考古学会」で本遺跡出土の人名瓦の紹介をしたのが、本遺跡が公にされた古い例である。",
+          "遺跡地は農地であり、大規模開発がされていなかったため、遺構の残存状況は良好であった。",
+          "前述の人名瓦は、調査報告書で「SB01」と呼ばれている、遺跡内で唯一の瓦葺礎石建物跡の周囲から出土していた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 101631630,
+        "schoolConnections": [
+          {
+            "evidence": "遺跡の南東コーナーの南に浅間神社古墳という古墳時代の円墳があるが、道路跡はこの円墳の北西側を削って北東方向へ伸び、台地の東端を切通す形で、東側の低地へ下っている。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=101631630"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3376": {
+    "area": "石川県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3376",
+    "name": "万行遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%87%E8%A1%8C%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「万行遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "万行遺跡（まんぎょういせき）は、石川県七尾市万行町にある、古墳時代を中心とする複合遺跡である。",
+          "万行遺跡は能登半島の中ほどの東側、日本海が入り込む七尾湾を望む標高6-10メートルの台地上に所在し、縄文時代から近世へと続く複合遺跡として形成された。",
+          "この遺跡で特に重要な遺構群が形成された古墳時代には、この台地の近くまで海が入り込んでいたと推測される。",
+          "この台地に土地区画整理事業の計画がおこったことから、七尾市教育委員会は1998年（平成10年）度から発掘調査を進めてきた。",
+          "その結果、弥生時代中期以降の竪穴建物跡や古墳時代前期の大型掘立柱建物をはじめとする数多くの遺構、遺物を検出した。",
+          "注目されるのは、台地北端で、その東側に入り込んだ谷に面して確認された古墳時代前期の巨大な掘立柱建物跡である。"
+        ],
+        "digest": "efe7f035b289db81f5d468f03324c868db7cd2b0c084c2b0dd4142e723c5031c",
+        "historyEvidence": [
+          "万行遺跡（まんぎょういせき）は、石川県七尾市万行町にある、古墳時代を中心とする複合遺跡である。",
+          "万行遺跡は能登半島の中ほどの東側、日本海が入り込む七尾湾を望む標高6-10メートルの台地上に所在し、縄文時代から近世へと続く複合遺跡として形成された。",
+          "この遺跡で特に重要な遺構群が形成された古墳時代には、この台地の近くまで海が入り込んでいたと推測される。",
+          "この台地に土地区画整理事業の計画がおこったことから、七尾市教育委員会は1998年（平成10年）度から発掘調査を進めてきた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "この遺跡で特に重要な遺構群が形成された古墳時代には、この台地の近くまで海が入り込んでいたと推測される。",
+          "その結果、弥生時代中期以降の竪穴建物跡や古墳時代前期の大型掘立柱建物をはじめとする数多くの遺構、遺物を検出した。",
+          "注目されるのは、台地北端で、その東側に入り込んだ谷に面して確認された古墳時代前期の巨大な掘立柱建物跡である。",
+          "柱穴は平面が方形に近い形あるいは楕円形を呈しており、規模は長軸で1メートル、深さ1.5メートル前後、柱間隔は平均すると4.3メートルになる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 97831222,
+        "schoolConnections": [
+          {
+            "evidence": "万行遺跡は能登半島の中ほどの東側、日本海が入り込む七尾湾を望む標高6-10メートルの台地上に所在し、縄文時代から近世へと続く複合遺跡として形成された。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "その結果、弥生時代中期以降の竪穴建物跡や古墳時代前期の大型掘立柱建物をはじめとする数多くの遺構、遺物を検出した。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "万行遺跡（まんぎょういせき）は、石川県七尾市万行町にある、古墳時代を中心とする複合遺跡である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=97831222"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-491": {
+    "area": "栃木県",
+    "attempts": 0,
+    "id": "facility:bunka-401-491",
+    "name": "摩利支天塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%91%A9%E5%88%A9%E6%94%AF%E5%A4%A9%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「摩利支天塚古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "栃木県では第3位の規模の古墳で、5世紀末（古墳時代中期）の築造とされる。",
+          "築造時期については、古墳の形状や出土埴輪から5世紀末とされる。"
+        ],
+        "digest": "1e7c67bfc8fea797c79907d5526310a9fc48d1d0d71b989691e6155f3b381854",
+        "historyEvidence": [
+          "摩利支天塚古墳（まりしてんづかこふん）は、栃木県小山市飯塚にある古墳。",
+          "栃木県では第3位の規模の古墳で、5世紀末（古墳時代中期）の築造とされる。",
+          "栃木県南部、思川・姿川に挟まれた台地上に築かれた古墳である。",
+          "墳丘は自然の微高地を利用して築かれており、墳丘上には円筒埴輪が列をなして存在している。",
+          "築造時期については、古墳の形状や出土埴輪から5世紀末とされる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳丘は自然の微高地を利用して築かれており、墳丘上には円筒埴輪が列をなして存在している。",
+          "築造時期については、古墳の形状や出土埴輪から5世紀末とされる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111356700,
+        "schoolConnections": [
+          {
+            "evidence": "栃木県では第3位の規模の古墳で、5世紀末（古墳時代中期）の築造とされる。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111356700"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-615": {
+    "area": "埼玉県",
+    "attempts": 0,
+    "id": "facility:bunka-401-615",
+    "name": "真福寺貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%A6%8F%E5%AF%BA%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「真福寺貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|right|240px|真福寺貝塚（2011年12月）",
+          "真福寺貝塚（しんぷくじかいづか）は、埼玉県さいたま市岩槻区城南3丁目にある縄文時代後期から晩期の集落遺跡。",
+          "縄文時代後期から晩期にかけての集落遺跡で、径約150メートルの環状貝塚を中心に、周囲の泥炭層遺跡から構成される。",
+          "1926年（大正15年/昭和元年）の大山史前学研究所による発掘調査を初め、数回にわたり調査が行われ、結果、縄文時代晩期の竪穴建物跡及び土偶、勾玉、打製・磨製石斧、石鏃、石棒、砥石、独鈷（どっこ）石、磨石、凹石、曲石、X字形石製品、耳飾り、土版、骨角器等とともに多数の土器などの遺物が出土したほか、貝塚は・ヤマトシジミの主淡貝塚で、直径150メートルの馬蹄形、または円形に散在することが判明した。",
+          "また、この遺跡から出土した土器は、1934年（昭和9年）に山内清男により真福寺泥炭層式として提唱されたこともあり、関東地方における縄文時代晩期前半の標識的な土器であり、歴史的価値が高い。",
+          "1940年（昭和15年）東京大学が貝塚を発掘調査し、そこから検出した建物跡は一辺10メートルの大型建物跡であるとして注目された。"
+        ],
+        "digest": "a42c73dcbb691f03bae6bc8e5dfd8b661b332fd13d05820ffca09db019ba4b74",
+        "historyEvidence": [
+          "thumb|right|240px|真福寺貝塚（2011年12月）",
+          "真福寺貝塚（しんぷくじかいづか）は、埼玉県さいたま市岩槻区城南3丁目にある縄文時代後期から晩期の集落遺跡。",
+          "縄文時代後期から晩期にかけての集落遺跡で、径約150メートルの環状貝塚を中心に、周囲の泥炭層遺跡から構成される。",
+          "1926年（大正15年/昭和元年）の大山史前学研究所による発掘調査を初め、数回にわたり調査が行われ、結果、縄文時代晩期の竪穴建物跡及び土偶、勾玉、打製・磨製石斧、石鏃、石棒、砥石、独鈷（どっこ）石、磨石、凹石、曲石、X字形石製品、耳飾り、土版、骨角器等とともに多数の土器などの遺物が出土したほか、貝塚は・ヤマトシジミの主淡貝塚で、直径150メートルの馬蹄形、または円形に散在することが判明した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1926年（大正15年/昭和元年）の大山史前学研究所による発掘調査を初め、数回にわたり調査が行われ、結果、縄文時代晩期の竪穴建物跡及び土偶、勾玉、打製・磨製石斧、石鏃、石棒、砥石、独鈷（どっこ）石、磨石、凹石、曲石、X字形石製品、耳飾り、土版、骨角器等とともに多数の土器などの遺物が出土したほか、貝塚は・ヤマトシジミの主淡貝塚で、直径150メートルの馬蹄形、または円形に散在することが判明した。",
+          "泥炭層にあるためクリ、クルミ、トチ、ウリ、ソバなどの種子の遺存状態は良好で、その他、貝殻や貝層中の獣骨類など動物遺体も豊富に出土し、貴重な考古資料となっている。",
+          "また、この遺跡から出土した土器は、1934年（昭和9年）に山内清男により真福寺泥炭層式として提唱されたこともあり、関東地方における縄文時代晩期前半の標識的な土器であり、歴史的価値が高い。",
+          "1940年（昭和15年）東京大学が貝塚を発掘調査し、そこから検出した建物跡は一辺10メートルの大型建物跡であるとして注目された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106786240,
+        "schoolConnections": [
+          {
+            "evidence": "真福寺貝塚（しんぷくじかいづか）は、埼玉県さいたま市岩槻区城南3丁目にある縄文時代後期から晩期の集落遺跡。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106786240"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hist-20261209-shoka": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-shoka",
     "lastChecked": "2026-12-09T14:43:01+00:00",
     "name": "松下村塾",
     "nextCheck": "2026-12-11T14:43:01+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E4%B8%8B%E6%9D%91%E5%A1%BE",
+        "credit": "日本語版Wikipedia「松下村塾」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "松下村塾（しょうかそんじゅく）は、江戸時代末期（幕末）に、長州萩城下の松本村（現在の山口県萩市）に存在した私塾である。",
+          "吉田松陰が同塾で指導した短い時期の塾生の中から、幕末より明治期の日本を主導した人材を多く輩出したことで知られる。",
+          "1842年（天保13年）に松陰の叔父、玉木文之進が八畳一間の私塾を開き松下村塾と名付け、少年だった松陰も入門した。",
+          "1857年（安政4年）より、藩校明倫館の塾頭を務めていた吉田松陰が同塾を引き継いだ。",
+          "1858年（安政5年）、松陰が野山獄に再投獄され、また幕末動乱期に至って塾生の多くが地元を離れたため中絶した。",
+          "1866年（慶応2年）にいったん再開し、馬島甫仙、河合惣太等が教授にあたる。"
+        ],
+        "digest": "41259632323198e5f94c8c4eb0a9fa8be73416596266491cfe0aae5daf947230",
+        "historyEvidence": [
+          "松下村塾（しょうかそんじゅく）は、江戸時代末期（幕末）に、長州萩城下の松本村（現在の山口県萩市）に存在した私塾である。",
+          "吉田松陰が同塾で指導した短い時期の塾生の中から、幕末より明治期の日本を主導した人材を多く輩出したことで知られる。",
+          "1842年（天保13年）に松陰の叔父、玉木文之進が八畳一間の私塾を開き松下村塾と名付け、少年だった松陰も入門した。",
+          "1857年（安政4年）より、藩校明倫館の塾頭を務めていた吉田松陰が同塾を引き継いだ。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109338976,
+        "schoolConnections": [
+          {
+            "evidence": "1857年（安政4年）より、藩校明倫館の塾頭を務めていた吉田松陰が同塾を引き継いだ。",
+            "topic": "江戸時代の教育"
+          },
+          {
+            "evidence": "松下村塾（しょうかそんじゅく）は、江戸時代末期（幕末）に、長州萩城下の松本村（現在の山口県萩市）に存在した私塾である。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "松下村塾（しょうかそんじゅく）は、江戸時代末期（幕末）に、長州萩城下の松本村（現在の山口県萩市）に存在した私塾である。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109338976"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m84-konpira": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-konpira",
     "lastChecked": "2026-12-09T14:45:19+00:00",
     "name": "金刀比羅宮博物館（宝物館・表書院）",
     "nextCheck": "2026-12-11T14:45:19+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-232041-0003": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-232041-0003",
     "lastChecked": "2026-12-09T14:47:42+00:00",
     "name": "本地大塚古墳",
@@ -266,13 +839,41 @@
         "requestedUrl": "https://www.city.seto.aichi.jp/docs/2010/11/10/01189/",
         "status": "access_restricted",
         "url": "https://www.city.seto.aichi.jp/docs/2010/11/10/01189/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%9C%B0%E5%A4%A7%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「本地大塚古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "6f05cae80ad33d4d4aa1e6131f2b343701d376b9d326d95f47cf48108bfdd22c",
+        "historyEvidence": [
+          "本地大塚古墳 （ほんぢおおつかこふん） は愛知県瀬戸市にある古墳。",
+          "本地大塚古墳は、瀬戸市西本地町１丁目地内に所在している。",
+          "全長30.8ｍ、直径23mの前方後円墳で、主軸を東西方向へ向け、西側に前方部、東側に後円部が配され、後円部に対し前方部が短い「帆立貝式」と呼ばれる墳丘に分類されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "全長30.8ｍ、直径23mの前方後円墳で、主軸を東西方向へ向け、西側に前方部、東側に後円部が配され、後円部に対し前方部が短い「帆立貝式」と呼ばれる墳丘に分類されている。",
+          "現在は開墾によって墳丘上部は削られて低くなっている。",
+          "瀬戸市内では明らかとなっている唯一の前方後円墳である。",
+          "墳丘の周りにはかつては周濠もあったとされている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110412154,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110412154"
       }
     ],
-    "status": "access_restricted"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-1041": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1041",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "久保寺南遺跡出土品",
@@ -285,11 +886,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1904/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2902": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2902",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "笹原一里塚",
@@ -302,11 +905,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3895/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4181": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4181",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "蹴上インクライン",
@@ -319,11 +924,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5144/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4370": {
     "area": "和歌山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4370",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "堀越癪観音",
@@ -334,8 +941,32 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5331/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5331/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A0%80%E8%B6%8A%E7%99%AA%E8%A6%B3%E9%9F%B3",
+        "credit": "日本語版Wikipedia「堀越癪観音」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "671年、役行者が母の癪の病となった際に37日間、治癒祈願のために十一面観世音菩薩像を彫刻したところ、平癒したことを起源とする。",
+          "「紀伊続風土記」には、文治年間 (1185～90) に建立されたとあり、元禄14年 （1701年）の大日経箱が残っている。"
+        ],
+        "digest": "5f5376b28bec8b2eecc9891e918010c4e05f8d7be51ee260aadf75dab3bd49c4",
+        "historyEvidence": [
+          "671年、役行者が母の癪の病となった際に37日間、治癒祈願のために十一面観世音菩薩像を彫刻したところ、平癒したことを起源とする。",
+          "「紀伊続風土記」には、文治年間 (1185～90) に建立されたとあり、元禄14年 （1701年）の大日経箱が残っている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107780718,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107780718"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

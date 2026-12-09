@@ -2,6 +2,7 @@
   "castle:289": {
     "area": "ポルトガル",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:289",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "城郭都市オビドス",
@@ -14,15 +15,17 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%9F%8E%E9%83%AD%E9%83%BD%E5%B8%82%E3%82%AA%E3%83%93%E3%83%89%E3%82%B9%22+%E3%83%9D%E3%83%AB%E3%83%88%E3%82%AC%E3%83%AB&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:Q1037684": {
     "area": "岐阜県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:Q1037684",
-    "lastChecked": "2026-12-09T14:58:38+00:00",
+    "lastChecked": "2026-12-09T15:01:39+00:00",
     "name": "高山城",
-    "nextCheck": "2026-12-09T15:58:38+00:00",
+    "nextCheck": "2026-12-09T16:01:39+00:00",
     "observations": [
       {
         "discovered": [
@@ -52,13 +55,66 @@
         "requestedUrl": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/022/318/bichikeizu4500.pdf",
         "status": "non_html_manual",
         "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/022/318/bichikeizu4500.pdf"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/022/318/takayamajo1500.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/022/318/takayamajo1500.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E5%9F%8E_%28%E9%A3%9B%E9%A8%A8%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「高山城 (飛騨国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "高山城（たかやまじょう）は、飛騨国大野郡高山（岐阜県高山市）にあった戦国時代から江戸時代前期の日本の城。",
+          "越中の佐々成政と同盟し、豊臣秀吉に対抗したことから、1585年（天正13年）豊臣秀吉の命を受けた越前大野城主金森長近が三木氏を攻め、飛騨を制圧し、飛騨3万3千石の領主となる。",
+          "当初、長近は鍋山城を居城としたが、1588年（天正16年）天神山城跡を利用して高山城を築城。",
+          "1600年（慶長5年）までに本丸・二の丸を完成させ、その3年後までには三の丸が整備された。"
+        ],
+        "digest": "33fd55d15f5e8342a8ee00cb36cce19ba646efb7ebc4ffb793dedac64c4e985e",
+        "historyEvidence": [
+          "高山城（たかやまじょう）は、飛騨国大野郡高山（岐阜県高山市）にあった戦国時代から江戸時代前期の日本の城。",
+          "標高686.6mの城山（臥牛山、巴山ともいう）に築城された平山城で、曲輪、堀、石垣、土塁などの遺構が残る。",
+          "望楼型2重3階の非実戦的な天守を持つ御殿風の古い城郭形式は、織田信長が築城した安土城の影響を受けたものと見られている。",
+          "飛騨守護・京極氏の被官、多賀出雲守徳言が天神山城（多賀山城）を築城。",
+          "越中の佐々成政と同盟し、豊臣秀吉に対抗したことから、1585年（天正13年）豊臣秀吉の命を受けた越前大野城主金森長近が三木氏を攻め、飛騨を制圧し、飛騨3万3千石の領主となる。",
+          "当初、長近は鍋山城を居城としたが、1588年（天正16年）天神山城跡を利用して高山城を築城。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "標高686.6mの城山（臥牛山、巴山ともいう）に築城された平山城で、曲輪、堀、石垣、土塁などの遺構が残る。",
+          "望楼型2重3階の非実戦的な天守を持つ御殿風の古い城郭形式は、織田信長が築城した安土城の影響を受けたものと見られている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108696694,
+        "schoolConnections": [
+          {
+            "evidence": "高山城（たかやまじょう）は、飛騨国大野郡高山（岐阜県高山市）にあった戦国時代から江戸時代前期の日本の城。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "越中の佐々成政と同盟し、豊臣秀吉に対抗したことから、1585年（天正13年）豊臣秀吉の命を受けた越前大野城主金森長近が三木氏を攻め、飛騨を制圧し、飛騨3万3千石の領主となる。",
+            "topic": "豊臣秀吉の全国統一"
+          },
+          {
+            "evidence": "高山城（たかやまじょう）は、飛騨国大野郡高山（岐阜県高山市）にあった戦国時代から江戸時代前期の日本の城。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108696694"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-184047-0035": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-184047-0035",
     "lastChecked": "2026-12-09T14:45:31+00:00",
     "name": "燧ヶ城跡",
@@ -71,11 +127,13 @@
         "url": "https://www.town.minamiechizen.lg.jp/kurasi/103/128/p001083.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202193-0005": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202193-0005",
     "lastChecked": "2026-12-09T14:57:43+00:00",
     "name": "外山城跡",
@@ -94,11 +152,13 @@
         "url": "https://www.city.tomi.nagano.jp/file/121886.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-436": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-436",
     "lastChecked": "2026-12-09T14:34:55+00:00",
     "name": "大宝城跡",
@@ -122,11 +182,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/436"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "castle:site-komatsu": {
     "area": "石川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:site-komatsu",
     "lastChecked": "2026-12-09T14:47:15+00:00",
     "name": "小松城",
@@ -140,13 +202,58 @@
         "structuredEvents": [],
         "title": "42518-小松城跡",
         "url": "https://heritagemap.nabunken.go.jp/statistic/42518-%E5%B0%8F%E6%9D%BE%E5%9F%8E%E8%B7%A1.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%BE%E5%9F%8E",
+        "credit": "日本語版Wikipedia「小松城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|250px|江戸時代の小松城の俯瞰図",
+          "天正4年（1576年）に加賀一向一揆方の若林長門守によって築かれたといわれ、織田信長の武将柴田勝家により攻められ、村上氏、丹羽氏が城主となった。",
+          "江戸時代になると加賀藩領となるが、元和元年（1615年）に一国一城令で廃城となる。",
+          "寛永16年（1639年）、2代藩主前田利常の隠居城という名目で再築、しかし大規模な水堀を廻らし、築島を配するという新城建設に似た大規模なものとなった。",
+          "天正4年（1576年） - 加賀一向一揆方の若林長門守によって築城された。",
+          "天正7年（1579年） - 柴田勝家に攻められ落城、村上義明が城主となった。"
+        ],
+        "digest": "32f32cd2650739bfc147d41c88ee13b574ec2005e470c9d089cf30fa0e1e00f7",
+        "historyEvidence": [
+          "thumb|250px|江戸時代の小松城の俯瞰図",
+          "天正4年（1576年）に加賀一向一揆方の若林長門守によって築かれたといわれ、織田信長の武将柴田勝家により攻められ、村上氏、丹羽氏が城主となった。",
+          "江戸時代になると加賀藩領となるが、元和元年（1615年）に一国一城令で廃城となる。",
+          "寛永16年（1639年）、2代藩主前田利常の隠居城という名目で再築、しかし大規模な水堀を廻らし、築島を配するという新城建設に似た大規模なものとなった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "寛永16年（1639年）、2代藩主前田利常の隠居城という名目で再築、しかし大規模な水堀を廻らし、築島を配するという新城建設に似た大規模なものとなった。",
+          "本丸には天守台が築かれ、天守の代用として御三階櫓が築かれた。",
+          "広大な水堀に浮かぶ姿から浮き城の別名を持つ、難攻不落の実戦を想定した要塞であった。",
+          "現在、城域はそれぞれ隣接する小松市役所、芦城公園、石川県立小松高等学校として開発され、遺構の保存状態は良くないが、天守台及び内堀の石垣が残る。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108787468,
+        "schoolConnections": [
+          {
+            "evidence": "慶長5年（1600年） - 関ヶ原の戦いにおいて西軍に組した丹羽長重が除封され、前田利長の所領となり城代が置かれた。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          },
+          {
+            "evidence": "thumb|250px|江戸時代の小松城の俯瞰図",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108787468"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003956": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003956",
     "lastChecked": "2026-12-09T14:45:10+00:00",
     "name": "八ツ沢発電所施設 第三号水路橋",
@@ -158,11 +265,219 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003956"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004691": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004691",
+    "lastChecked": "2026-12-09T15:03:42+00:00",
+    "name": "尾﨑家住宅（鳥取県東伯郡湯梨浜町） 土蔵",
+    "nextCheck": "2026-12-11T15:03:42+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+          "尾﨑家住宅は、18世紀中期に遡る大規模な主屋をもち、仏間、土蔵群、門長屋は当地方の大規模農家の屋敷構えを伝えるものとして価値が高い。"
+        ],
+        "digest": "001ecada3eb1371e0b98dd7ee86f516c652ba434740a5c3f43a6bab81bf474d6",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+          "尾﨑家住宅は、18世紀中期に遡る大規模な主屋をもち、仏間、土蔵群、門長屋は当地方の大規模農家の屋敷構えを伝えるものとして価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+          "主屋と同時期に作庭された庭「松甫園」は名勝に指定されている。",
+          "主屋は、土間の独立柱など古い形式を残す一方、庭に面して数寄屋座敷を持つなど新しい要素も見られ、当地方の農家住宅の発展過程を示す。",
+          "尾﨑家住宅は、18世紀中期に遡る大規模な主屋をもち、仏間、土蔵群、門長屋は当地方の大規模農家の屋敷構えを伝えるものとして価値が高い。"
+        ],
+        "officialFields": {
+          "building": "土蔵",
+          "date": "18世紀中期",
+          "era": "江戸中期",
+          "structure": "土蔵造、桁行5.9m、梁間4.9m、二階建、切妻造、北面下屋附属、桟瓦葺",
+          "year": "1701-1800"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004691",
+        "schoolConnections": [
+          {
+            "evidence": "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004691"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005055": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005055",
+    "lastChecked": "2026-12-09T15:11:07+00:00",
+    "name": "松殿山荘 修礼講堂及び事務所",
+    "nextCheck": "2026-12-11T15:11:07+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "この地を取得した高谷恒太郎が,茶道の普及を目的に,大正8年から昭和9年にかけて茶室を中心とする様々な建築群を整えた。"
+        ],
+        "digest": "7c21329af235e33b06e843427d6146a53ec07bfd3d2a842b68c4042a846d67fe",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "この地を取得した高谷恒太郎が,茶道の普及を目的に,大正8年から昭和9年にかけて茶室を中心とする様々な建築群を整えた。",
+          "広大な敷地の中央に建つ本館は,庭園に面して大書院棟や中書院棟などを並べた大規模建築で,本館の周囲には大小の茶室群などを配置する。",
+          "松殿山荘は,極めて高い建築技術によって施主の思想が具現化され,独創的かつ優れた形式と意匠を実現した,類まれな近代和風建築である。",
+          "書院式茶道の広間の振興と,茶室の改良と近代化を目指した遺構として,近代茶道史上,高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "広大な敷地の中央に建つ本館は,庭園に面して大書院棟や中書院棟などを並べた大規模建築で,本館の周囲には大小の茶室群などを配置する。",
+          "いずれの建物も,高谷の説く方円思想における象徴的図形である方形と円形を用いた独創的な意匠でまとめており,独自の茶の湯の空間を創出している。",
+          "書院式茶道の広間の振興と,茶室の改良と近代化を目指した遺構として,近代茶道史上,高い価値が認められる。"
+        ],
+        "officialFields": {
+          "building": "修礼講堂及び事務所",
+          "date": "昭和6",
+          "era": "昭和",
+          "structure": "木造、建築面積391.12m2、桟瓦葺",
+          "year": "1931"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005055",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005055"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005086": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005086",
+    "lastChecked": "2026-12-09T15:11:38+00:00",
+    "name": "早川家住宅 裏座敷",
+    "nextCheck": "2026-12-11T15:11:38+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "6bad9254230fcd3ee316a8e3816353ad18fa4abd0fa4f4fa7cb3fe4139ddcd1c",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は木造平屋一部2階建で,重厚な式台を構えて高い格式を備え,内部は吟味された材料と優れた工芸技術により,室毎に趣向を変えた洗練された意匠とする。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は木造平屋一部2階建で,重厚な式台を構えて高い格式を備え,内部は吟味された材料と優れた工芸技術により,室毎に趣向を変えた洗練された意匠とする。",
+          "構造には独自の耐震対策を施し,水害対策として石垣で地盤をかさ上げし,さらに高い石垣上に飯米庫や西ノ庫を建てる。"
+        ],
+        "officialFields": {
+          "building": "裏座敷",
+          "date": "明治26",
+          "era": "明治",
+          "structure": "木造、建築面積九〇・三一平方メートル、桟瓦葺、南面渡廊下及び便所附属、銅板葺",
+          "year": "1893"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005086",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005086"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003535": {
+    "area": "沖縄県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003535",
+    "name": "先島諸島火番盛",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%88%E5%B3%B6%E8%AB%B8%E5%B3%B6%E7%81%AB%E7%95%AA%E7%9B%9B",
+        "credit": "日本語版Wikipedia「先島諸島火番盛」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "また、2014年（平成26年）3月18日に大神島（宮古島市）の大神島遠見台が追加指定され、対象は14の島（2市2町1村）の19箇所となった。",
+          "地理的に中国に最も近い位置にある先島諸島では、1644年頃に、琉球王国を付庸国としていた薩摩藩の要請によって遠見番所が設置された。"
+        ],
+        "digest": "178af6f6db7e56ee03aced80b36dd0fd5a744a00a2dc2f6bd61474a450a3640b",
+        "historyEvidence": [
+          "また、2014年（平成26年）3月18日に大神島（宮古島市）の大神島遠見台が追加指定され、対象は14の島（2市2町1村）の19箇所となった。",
+          "地理的に中国に最も近い位置にある先島諸島では、1644年頃に、琉球王国を付庸国としていた薩摩藩の要請によって遠見番所が設置された。",
+          "波照間島→新城下地島→新城上地島→黒島→竹富島→石垣島"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "波照間島→新城下地島→新城上地島→黒島→竹富島→石垣島"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111550759,
+        "schoolConnections": [
+          {
+            "evidence": "地理的に中国に最も近い位置にある先島諸島では、1644年頃に、琉球王国を付庸国としていた薩摩藩の要請によって遠見番所が設置された。",
+            "topic": "琉球王国と交流"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111550759"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00003839": {
+    "area": "滋賀県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003839",
+    "name": "雪野山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%9B%AA%E9%87%8E%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「雪野山古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1989年（平成元年）の夏に発見され、1992年（平成4年）まで4次にわたる発掘調査が行われた。",
+          "雪野山古墳 - 2014年（平成26年）3月18日指定。"
+        ],
+        "digest": "c73e8027ee1e60ae22d9949b18c0a64dea0efc18f88004b5be31d0ac3f9a9c03",
+        "historyEvidence": [
+          "雪野山古墳（ゆきのやまこふん）は、滋賀県近江八幡市新巻町・東近江市上羽田町・蒲生郡竜王町川守にある古墳。",
+          "本古墳と山麓との標高差は約200メートルである。",
+          "本古墳は後円部を主郭とする雪野山城の跡地でもある。",
+          "1989年（平成元年）の夏に発見され、1992年（平成4年）まで4次にわたる発掘調査が行われた。",
+          "雪野山古墳 - 2014年（平成26年）3月18日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110412736,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110412736"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:m-hist-mantoku": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m-hist-mantoku",
     "lastChecked": "2026-12-09T14:48:03+00:00",
     "name": "万徳院跡歴史公園・ガイダンス施設",
@@ -184,11 +499,13 @@
         "url": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/1709.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m29": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m29",
     "lastChecked": "2026-12-09T14:45:34+00:00",
     "name": "城とまちミュージアム（犬山市文化史料館）",
@@ -201,11 +518,13 @@
         "url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001553.html"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-042064-0019": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-042064-0019",
     "lastChecked": "2026-12-09T14:45:22+00:00",
     "name": "白石城（三階櫓・大手一ノ門・大手二ノ門・土塀・石垣）",
@@ -229,11 +548,13 @@
         "url": "https://miyagi.dataeye.jp/resources/1189"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4218": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4218",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "金剛寺の鎮守",
@@ -246,11 +567,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5181/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4243": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4243",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "西宮郷・白鹿辰馬本家酒造本蔵 釜場遺構",
@@ -263,11 +586,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5204/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-564": {
     "area": "長崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-564",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "遣唐使史跡（三日ノ浦）",
@@ -280,11 +605,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1427/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:reg-20261209-shodo-hosai-archive": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:reg-20261209-shodo-hosai-archive",
     "lastChecked": "2026-12-09T14:48:06+00:00",
     "name": "土庄町尾崎放哉資料館",
@@ -300,6 +627,7 @@
         "url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/shogai/4/361.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   }
 }

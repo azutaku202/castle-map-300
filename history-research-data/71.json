@@ -2,6 +2,7 @@
   "castle:Q11475219": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:Q11475219",
     "lastChecked": "2026-12-09T14:37:08+00:00",
     "name": "岩槻城",
@@ -21,13 +22,59 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B2%A9%E6%A7%BB%E5%9F%8E%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%A7%BB%E5%9F%8E",
+        "credit": "日本語版Wikipedia「岩槻城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "鎌倉時代以前に築かれ、大宮台地岩槻支台上に立地。",
+          "平成2年（1990年）に長塚孝は、岩付顕泰の父・正等が築城したとする明応6年（1497年）の史料があることを紹介し、「顕泰」を成田顕泰とみた。",
+          "平成17年（2005年）に小宮勝男は「黒田説への疑問ー岩付城の築城についてー」を発表し、黒田基樹が引用した「自耕斎詩軸并序」の翻刻が誤っていることなどを指摘した。",
+          "平成24年（2012年）に小宮勝男は、成田氏築城説の根拠となった史料で築城者「正等」の子とされている「顕泰」は成田顕泰ではなく、長尾忠景の三男であり太田道真の養子になった人物とし、「正等」は道真の法諱（仏法社会の本名）とみなすべきと主張した。",
+          "平成27年（2015年）に青木文彦は、渋江氏の岩槻城築城説を提起した。",
+          "令和3年（2021年）に柴田昌彦は、発端となった史料「自耕斎詩軸并序」を再検討し、作者玉隠が『詩経』「小雅」の「大田」を引用するなど、「正等」が太田氏であることの示唆が見られることを指摘した。"
+        ],
+        "digest": "925e57a00392a5d0bc4edeeb1fde57f2ca897e264e31154db9fc32a2db641abe",
+        "historyEvidence": [
+          "鎌倉時代以前に築かれ、大宮台地岩槻支台上に立地。",
+          "平成2年（1990年）に長塚孝は、岩付顕泰の父・正等が築城したとする明応6年（1497年）の史料があることを紹介し、「顕泰」を成田顕泰とみた。",
+          "平成17年（2005年）に小宮勝男は「黒田説への疑問ー岩付城の築城についてー」を発表し、黒田基樹が引用した「自耕斎詩軸并序」の翻刻が誤っていることなどを指摘した。",
+          "同年大村進も「例えば和睦後とは言え、扇谷上杉がかつて自領だった岩付の地に自らに刃を向ける岩付築城をやすやすと認めただろうか。",
+          "14.54ha（計画面積は17.9ha）の起伏の多い公園で、岩槻城址の土塁が今でも残っている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "14.54ha（計画面積は17.9ha）の起伏の多い公園で、岩槻城址の土塁が今でも残っている。",
+          "土塁と空堀跡が残る一部の場所は宗教施設になっている。",
+          "細淵家住宅長屋門（さいたま市南区）：「木造平屋建、瓦葺」である。",
+          "長谷川家住宅旧店蔵および主屋：「岩槻旧城下の町人地に位置」する。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111103978,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉時代以前に築かれ、大宮台地岩槻支台上に立地。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "岩槻城并侍屋敷城下町迄総絵図：江戸時代／18世紀中葉、「紙本着色。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111103978"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-172057-0079": {
     "area": "石川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-172057-0079",
     "lastChecked": "2026-12-09T14:49:11+00:00",
     "name": "正院川尻城跡",
@@ -39,11 +86,13 @@
         "url": "https://www.city.suzu.lg.jp/uploaded/attachment/8261.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202045-0009": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202045-0009",
     "lastChecked": "2026-12-09T14:44:53+00:00",
     "name": "高尾城跡",
@@ -56,28 +105,39 @@
         "url": "https://www.city.okaya.lg.jp/material/files/group/30/14376.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-204480-0063": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-204480-0063",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T15:01:16+00:00",
     "name": "日岐氏館跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T15:01:16+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%97%A5%E5%B2%90%E6%B0%8F%E9%A4%A8%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.village.ikusaka.nagano.jp/kyouiku/bunkazai.htm",
+        "status": "directory_only",
+        "url": "https://www.village.ikusaka.nagano.jp/kyouiku/bunkazai.htm"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-332097-0080": {
     "area": "岡山県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332097-0080",
     "lastChecked": "2026-12-09T14:59:44+00:00",
     "name": "成羽陣屋跡",
@@ -99,11 +159,13 @@
         "url": "https://www.city.takahashi.lg.jp/bunkazai/map/0148.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-876": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-876",
     "lastChecked": "2026-12-09T14:35:05+00:00",
     "name": "平林城跡",
@@ -151,13 +213,49 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/876"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%9E%97%E5%9F%8E",
+        "credit": "日本語版Wikipedia「平林城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "南北朝時代に南朝方に付いた平林氏の城であったが、北朝方で鎌倉時代以来の地頭だった色部氏が攻め滅ぼし居城にした。",
+          "永正5年（1508年）5月に為景方の鳥坂城主の中条氏や築地氏らに攻められ落城、降伏して長尾氏に帰属した。",
+          "その後に平林城の城主は憲長、勝長、長真と続き色部光長の代の慶長3年（1598年）、上杉景勝の会津移封により廃城となった。"
+        ],
+        "digest": "e7e009581f6c3def1a0819a2c3b0f1a104c225187f32cfc7af7b7798280f1eb5",
+        "historyEvidence": [
+          "南北朝時代に南朝方に付いた平林氏の城であったが、北朝方で鎌倉時代以来の地頭だった色部氏が攻め滅ぼし居城にした。",
+          "永正5年（1508年）5月に為景方の鳥坂城主の中条氏や築地氏らに攻められ落城、降伏して長尾氏に帰属した。",
+          "その後に平林城の城主は憲長、勝長、長真と続き色部光長の代の慶長3年（1598年）、上杉景勝の会津移封により廃城となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98262551,
+        "schoolConnections": [
+          {
+            "evidence": "南北朝時代に南朝方に付いた平林氏の城であったが、北朝方で鎌倉時代以来の地頭だった色部氏が攻め滅ぼし居城にした。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "南北朝時代に南朝方に付いた平林氏の城であったが、北朝方で鎌倉時代以来の地頭だった色部氏が攻め滅ぼし居城にした。",
+            "topic": "南北朝の動乱"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98262551"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003962": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003962",
     "lastChecked": "2026-12-09T14:45:22+00:00",
     "name": "八ツ沢発電所施設 大野調整池余水路",
@@ -169,11 +267,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003962"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004031": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004031",
     "lastChecked": "2026-12-09T14:47:03+00:00",
     "name": "日本煉瓦製造株式会社旧煉瓦製造施設 備前渠鉄橋",
@@ -201,11 +301,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004031"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004292": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004292",
     "lastChecked": "2026-12-09T14:55:43+00:00",
     "name": "大江橋及び淀屋橋 淀屋橋",
@@ -243,11 +345,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004292"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004456": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004456",
     "lastChecked": "2026-12-09T14:57:58+00:00",
     "name": "旧吉田家住宅（千葉県柏市花野井） 主屋",
@@ -299,21 +403,204 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004456"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005409": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005409",
+    "lastChecked": "2026-12-09T15:18:01+00:00",
+    "name": "小栗家住宅 辰巳蔵",
+    "nextCheck": "2026-12-11T15:18:01+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "近世から醸造業・肥料商で財を成した小栗三郎兵衛家が、幕末から明治にかけて整備した屋敷群。"
+        ],
+        "digest": "0fbd8fbacbef8d6a794811fe3c9585325f01fed430f8b19945b6dc78e1fff4dc",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "近世から醸造業・肥料商で財を成した小栗三郎兵衛家が、幕末から明治にかけて整備した屋敷群。",
+          "とくに隆盛を誇った明治前期に建てられた主屋は大規模で、豪壮かつ繊細な仕上げが為された梁組を持つ土間は見応えがある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "とくに隆盛を誇った明治前期に建てられた主屋は大規模で、豪壮かつ繊細な仕上げが為された梁組を持つ土間は見応えがある。",
+          "また、主屋や隠宅の座敷や茶室は、数寄屋風意匠と、煎茶文化の影響とみられる中国風意匠を巧みに取り入れ、意匠的に優れている。",
+          "広大な敷地には多数の付属建物が残り、 いずれも質が高い。"
+        ],
+        "officialFields": {
+          "building": "辰巳蔵",
+          "date": "江戸末期",
+          "era": "江戸末期",
+          "structure": "土蔵造、建築面積49.92m2、二階建、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005409",
+        "schoolConnections": [
+          {
+            "evidence": "近世から醸造業・肥料商で財を成した小栗三郎兵衛家が、幕末から明治にかけて整備した屋敷群。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005409"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00004168": {
+    "area": "熊本県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00004168",
+    "name": "轟貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%BD%9F%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「轟貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "轟貝塚（とどろきかいづか）は、熊本県宇土市宮庄町にある縄文時代の貝塚遺跡。",
+          "縄文時代前期に九州地方を中心に分布した、「轟式土器」の標式遺跡である。",
+          "この貝塚からは、縄文時代の埋葬人骨も発見されていることも、特筆に値する。"
+        ],
+        "digest": "ff725cf1aa374c54dc68fd5f2644d588c1adb88fc67bd50a410262ba63d9e45b",
+        "historyEvidence": [
+          "轟貝塚（とどろきかいづか）は、熊本県宇土市宮庄町にある縄文時代の貝塚遺跡。",
+          "縄文時代前期に九州地方を中心に分布した、「轟式土器」の標式遺跡である。",
+          "この貝塚からは、縄文時代の埋葬人骨も発見されていることも、特筆に値する。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 101725174,
+        "schoolConnections": [
+          {
+            "evidence": "轟貝塚（とどろきかいづか）は、熊本県宇土市宮庄町にある縄文時代の貝塚遺跡。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=101725174"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1193": {
+    "area": "長野県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1193",
+    "name": "弘法山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BC%98%E6%B3%95%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「弘法山古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "中山丘陵上では古墳時代を通して中山古墳群が築造されており、特に中山36号墳（仁能田山古墳、非現存）は弘法山古墳に続く前期古墳とされる。",
+          "1974年（昭和49年）・2020-2023年度（令和2-5年度）に発掘調査が実施されている。",
+          "築造時期は、古墳時代初頭の3世紀前半-中葉頃と推定される（近年の調査以前は3世紀末-4世紀初頭頃とされた）。",
+          "1973年（昭和48年）刊行の古墳分布図に「弘法山古墳」として記載（当時はすでに破壊されたと認識）。",
+          "弘法山古墳 - 1976年（昭和51年）2月20日指定。"
+        ],
+        "digest": "aeea62fd2fea368bbaae14911b871080b878e1c39b98bb2d9a87bb3b9dd0cfc5",
+        "historyEvidence": [
+          "弘法山古墳（こうぼうやまこふん）は、長野県松本市並柳（なみやなぎ）にある古墳。",
+          "長野県中部、松本盆地東縁の中山丘陵の北端頂部（俗称「弘法山」、標高652メートル・標高差約60メートル）上において、松本盆地を一望する位置に築造された古墳である。",
+          "中山丘陵上では古墳時代を通して中山古墳群が築造されており、特に中山36号墳（仁能田山古墳、非現存）は弘法山古墳に続く前期古墳とされる。",
+          "1974年（昭和49年）・2020-2023年度（令和2-5年度）に発掘調査が実施されている。",
+          "墳丘は地山削り出しのうえで盛土によって構築されており、後方部では特に厚く4メートル近く盛る。",
+          "築造時期は、古墳時代初頭の3世紀前半-中葉頃と推定される（近年の調査以前は3世紀末-4世紀初頭頃とされた）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳丘は地山削り出しのうえで盛土によって構築されており、後方部では特に厚く4メートル近く盛る。",
+          "墳丘外表ではくびれ部付近で山石（角石）・川原石（丸石）による葺石が認められるが、埴輪は認められていない。",
+          "埋葬施設は後方部中央における竪穴式石室状礫槨である。",
+          "調査では、礫槨上から多量の土師器（底部穿孔壺・高坏・手焙形土器など）が、礫槨内から銅鏡・玉類・武器・工具が出土している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110735872,
+        "schoolConnections": [
+          {
+            "evidence": "中山丘陵上では古墳時代を通して中山古墳群が築造されており、特に中山36号墳（仁能田山古墳、非現存）は弘法山古墳に続く前期古墳とされる。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110735872"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-528": {
+    "area": "群馬県",
+    "attempts": 0,
+    "id": "facility:bunka-401-528",
+    "name": "中二子古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%BA%8C%E5%AD%90%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「中二子古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1878年（明治11年）3月に前二子古墳と後二子古墳の石室が発見・開口された際、中二子古墳でも石室の探索が行われたが、発見には至らなかった。",
+          "中二子古墳 - 1927年（昭和2年）4月8日指定。"
+        ],
+        "digest": "52fe732b9e3a1fe84ece7eef017a44ea8f1a53ce02bb881c432d7905123652dc",
+        "historyEvidence": [
+          "中二子古墳（なかふたごこふん）は、群馬県前橋市東大室町・西大室町にある古墳。",
+          "墳丘長111メートルを測る大室古墳群最大の前方後円墳で、主軸を北東89°に向けている。",
+          "前二子古墳のすぐ南側に前二子古墳が隣接している。",
+          "1878年（明治11年）3月に前二子古墳と後二子古墳の石室が発見・開口された際、中二子古墳でも石室の探索が行われたが、発見には至らなかった。",
+          "中二子古墳 - 1927年（昭和2年）4月8日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳丘長111メートルを測る大室古墳群最大の前方後円墳で、主軸を北東89°に向けている。",
+          "墳丘の一部は地山を削り出して造成され、また墳丘全面と北側の中堤内側と南側の中堤外側に葺石が施されている。",
+          "墳丘の周囲は盾型で二重の周溝（堀）が巡らされ、北側と西側の内堀・外堀には渡りが設けられている。",
+          "墳丘北側からは墳丘の盛り土を採取したくぼみが発見された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110410500,
+        "schoolConnections": [
+          {
+            "evidence": "墳丘長111メートルを測る大室古墳群最大の前方後円墳で、主軸を北東89°に向けている。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110410500"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-98-6137": {
     "area": "沖縄県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-98-6137",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "今帰仁村歴史文化センター",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-002": {
     "area": "北海道",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-002",
     "lastChecked": "2026-12-09T14:59:02+00:00",
     "name": "美唄市郷土史料館",
@@ -339,11 +626,13 @@
         "url": "https://www.city.bibai.hokkaido.jp/"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-074": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-074",
     "lastChecked": "2026-12-09T14:44:40+00:00",
     "name": "オホーツクミュージアムえさし",
@@ -362,21 +651,25 @@
         "url": "https://ainu-upopoy.go.jp/museum/networks/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m81-yuzuki": {
     "area": "愛媛県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m81-yuzuki",
     "lastChecked": "2026-12-09T14:45:12+00:00",
     "name": "湯築城資料館",
     "nextCheck": "2026-12-11T14:45:12+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2045": {
     "area": "山形県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2045",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "旧渋谷家住宅",
@@ -389,11 +682,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2976/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3024": {
     "area": "大分県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3024",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "応暦寺",
@@ -404,13 +699,44 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4017/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4017/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BF%9C%E6%9A%A6%E5%AF%BA",
+        "credit": "日本語版Wikipedia「応暦寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "養老2年（718年）に仁聞によって開かれたと伝えられる。",
+          "戦国時代以降の兵乱で衰退していたが、両子寺の順慶法印の弟子の登慶により中興されたといい、中興の年は寛永2年（1625年）とする記録と元禄8年（1695年）とする記録がある。"
+        ],
+        "digest": "9451dce19bb1d41797fc6afca4c0ffb2bfc305f45c3a9fb79036eb9e30fafb7c",
+        "historyEvidence": [
+          "養老2年（718年）に仁聞によって開かれたと伝えられる。",
+          "戦国時代以降の兵乱で衰退していたが、両子寺の順慶法印の弟子の登慶により中興されたといい、中興の年は寛永2年（1625年）とする記録と元禄8年（1695年）とする記録がある。",
+          "本尊は千手観音で元は奥の院に安置してあったが、明治初年の神仏分離で本堂内に移転した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 102859531,
+        "schoolConnections": [
+          {
+            "evidence": "戦国時代以降の兵乱で衰退していたが、両子寺の順慶法印の弟子の登慶により中興されたといい、中興の年は寛永2年（1625年）とする記録と元禄8年（1695年）とする記録がある。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=102859531"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-4164": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4164",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "第１竪坑",
@@ -423,11 +749,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5127/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:reg-20261209-kochi-terada": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:reg-20261209-kochi-terada",
     "lastChecked": "2026-12-09T14:46:55+00:00",
     "name": "寺田寅彦記念館",
@@ -443,6 +771,7 @@
         "url": "https://www.city.kochi.kochi.jp/soshiki/90/kochicitybunkazaisisetukenngaku.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   }
 }

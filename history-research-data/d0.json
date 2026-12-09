@@ -2,6 +2,7 @@
   "castle:219": {
     "area": "イタリア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:219",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "フランチェスコ城",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%82%A7%E3%82%B9%E3%82%B3%E5%9F%8E%22+%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:69": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:69",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "鬼ノ城",
@@ -29,13 +32,51 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%AC%BC%E3%83%8E%E5%9F%8E%22+%E5%B2%A1%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AC%BC%E3%83%8E%E5%9F%8E",
+        "credit": "日本語版Wikipedia「鬼ノ城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "2006年4月6日に日本城郭協会が選定した、日本100名城（69番）に選定されている。",
+          "鬼ノ城は史書に記載が無く、築城年は不明であるが、発掘調査では7世紀後半に築かれたとされている。",
+          "斉明天皇6年（660年）：百済が唐・新羅連合軍によって滅ぼされる。",
+          "斉明天皇7年（661年）：中大兄皇子らが百済復国のための軍を将軍・安曇比羅夫、朴市秦田来津、百済王太子・扶余豊璋らとともに派遣。",
+          "天智天皇2年（663年）：白村江の戦いが勃発。",
+          "天智天皇3年（664年）：対馬島、壱岐島、筑紫国などに防人と烽（とぶひ）を配備し、筑紫国に水城を築く。"
+        ],
+        "digest": "893ba098a4ae9650623cf4739cd20733e94216af54d48d50bac2d8ffa5eadeaf",
+        "historyEvidence": [
+          "thumb|鬼ノ城遠望（水城状遺構より）",
+          "thumb|水城状遺構を望む（城内より）",
+          "廃城であるが、城壁や西門などが復元されている。",
+          "2006年4月6日に日本城郭協会が選定した、日本100名城（69番）に選定されている。",
+          "鬼ノ城は史書に記載が無く、築城年は不明であるが、発掘調査では7世紀後半に築かれたとされている。",
+          "斉明天皇6年（660年）：百済が唐・新羅連合軍によって滅ぼされる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|鬼ノ城遠望（水城状遺構より）",
+          "thumb|水城状遺構を望む（城内より）",
+          "すり鉢を伏せた形の山容の7〜9合目の外周を、石塁・土塁による城壁が鉢巻状に2.8キロメートルにわたって巡る。",
+          "城壁は土塁が主体で、城門4か所・角楼・水門6か所などで構成される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109537507,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109537507"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:Q11545747": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:Q11545747",
     "lastChecked": "2026-12-09T14:32:45+00:00",
     "name": "此隅山城",
@@ -77,11 +118,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1906"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-074039-0007": {
     "area": "福島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-074039-0007",
     "lastChecked": "2026-12-09T15:00:05+00:00",
     "name": "陸奥代官塙陣屋跡",
@@ -101,11 +144,13 @@
         "url": "https://www.town.hanawa.fukushima.jp/page/page001025.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-074470-0062": {
     "area": "福島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-074470-0062",
     "lastChecked": "2026-12-09T14:47:13+00:00",
     "name": "河原崎城跡",
@@ -117,11 +162,13 @@
         "url": "https://www.town.minamiaizu.lg.jp/material/files/group/15/bunnkazaijyouhou.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-104558-0026": {
     "area": "群馬県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-104558-0026",
     "lastChecked": "2026-12-09T14:58:42+00:00",
     "name": "後閑館址",
@@ -140,11 +187,13 @@
         "url": "https://www.town.minakami.gunma.jp/life/10bunka_sports/bunkazai/files/r080401_shiteibunnkazaiichiran.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-132055-0020": {
     "area": "東京都",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-132055-0020",
     "lastChecked": "2026-12-09T14:58:21+00:00",
     "name": "辛垣城跡",
@@ -162,13 +211,43 @@
         "requestedUrl": "https://www.city.ome.tokyo.jp/site/provincial-history-museum/3143.html",
         "status": "directory_only",
         "url": "https://www.city.ome.tokyo.jp/site/provincial-history-museum/3143.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%BE%9B%E5%9E%A3%E5%9F%8E",
+        "credit": "日本語版Wikipedia「辛垣城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "永禄3年（1560年）の上杉謙信関東出兵後、城主の綱秀は後北条氏を離れ上杉方に付いた。",
+          "永禄4年（1561年）の上杉氏撤兵後、後北条氏と対立した綱秀が勝沼城から居を移した。",
+          "永禄4年（1561年）〜永禄6年（1563年）頃、北条氏照に攻められ落城した（辛垣の戦い）。"
+        ],
+        "digest": "958de4a44e5a9fa5cee0e4037b6094aa9fa88f0b33e07484dc603874a6b9e9d0",
+        "historyEvidence": [
+          "永禄3年（1560年）の上杉謙信関東出兵後、城主の綱秀は後北条氏を離れ上杉方に付いた。",
+          "永禄4年（1561年）の上杉氏撤兵後、後北条氏と対立した綱秀が勝沼城から居を移した。",
+          "永禄4年（1561年）〜永禄6年（1563年）頃、北条氏照に攻められ落城した（辛垣の戦い）。",
+          "山頂付近に郭、空堀、土塁、縦堀等の遺構が残るが、江戸期以降採石場として利用されたため、一部遺構は旧態を失っている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "山頂付近に郭、空堀、土塁、縦堀等の遺構が残るが、江戸期以降採石場として利用されたため、一部遺構は旧態を失っている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 93877869,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=93877869"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152251-0028": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152251-0028",
     "lastChecked": "2026-12-09T14:56:06+00:00",
     "name": "小平尾城跡",
@@ -193,11 +272,13 @@
         "url": "https://www.city.uonuma.lg.jp/site/bunkazai/1037829.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-153427-0001": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-153427-0001",
     "lastChecked": "2026-12-09T14:58:48+00:00",
     "name": "桔梗城跡",
@@ -220,11 +301,13 @@
         "url": "https://www.vill.yahiko.niigata.jp/culture/?content=575"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-172103-0151": {
     "area": "石川県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-172103-0151",
     "lastChecked": "2026-12-09T14:59:09+00:00",
     "name": "舟岡山城跡（ふなおかやまじょうあと）",
@@ -246,15 +329,17 @@
         "url": "https://www.city.hakusan.lg.jp/bunka/bunkazai/1006458/1006455/1002427.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202029-0023": {
     "area": "長野県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202029-0023",
-    "lastChecked": "2026-12-09T14:56:31+00:00",
+    "lastChecked": "2026-12-09T15:01:18+00:00",
     "name": "伊深城跡",
-    "nextCheck": "2026-12-09T15:56:31+00:00",
+    "nextCheck": "2026-12-17T15:01:18+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -270,13 +355,25 @@
         "requestedUrl": "https://www.city.matsumoto.nagano.jp/soshiki/134/51911.html",
         "status": "directory_only",
         "url": "https://www.city.matsumoto.nagano.jp/soshiki/134/51911.html"
+      },
+      {
+        "digest": "f56202c0b9707de0aa73cab8a7844553e60a60047597f143932d8ba9dc383e30",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.matsumoto.nagano.jp/soshiki/134/4009.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "伊深城跡 - 松本市公式サイト",
+        "url": "https://www.city.matsumoto.nagano.jp/soshiki/134/4009.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-214043-0005": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-214043-0005",
     "lastChecked": "2026-12-09T14:55:18+00:00",
     "name": "本郷城跡",
@@ -293,11 +390,13 @@
         "url": "https://www.town.gifu-ikeda.lg.jp/kankou/0000000525.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232211-0146": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232211-0146",
     "lastChecked": "2026-12-09T14:45:26+00:00",
     "name": "柿本城跡",
@@ -310,28 +409,39 @@
         "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shi-shiseki.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-313718-0018": {
     "area": "鳥取県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-313718-0018",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T15:00:45+00:00",
     "name": "箆津城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T15:00:45+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%AE%86%E6%B4%A5%E5%9F%8E%E8%B7%A1%22+%E9%B3%A5%E5%8F%96%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kotoura.tottori.jp/docs/2016030700061/",
+        "status": "directory_only",
+        "url": "https://www.town.kotoura.tottori.jp/docs/2016030700061/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-452092-0014": {
     "area": "宮崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-452092-0014",
     "lastChecked": "2026-12-09T14:48:27+00:00",
     "name": "飯野城跡",
@@ -342,13 +452,44 @@
         "requestedUrl": "https://www.city.ebino.lg.jp/kanko/rekishi_bunka/3188.html",
         "status": "directory_only",
         "url": "https://www.city.ebino.lg.jp/kanko/rekishi_bunka/3188.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E9%87%8E%E5%9F%8E",
+        "credit": "日本語版Wikipedia「飯野城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "永暦元年（1160年）に日下部重貞が真幸院司に就任し、真幸院守護の目的で築き居城としたが、その日下部氏が没落すると、康永4年（1345年）に北原兼幸が真幸院司に就任し居城とした。",
+          "永禄7年（1564年）、その北原氏も滅ぶと今度は島津氏の所有となり、島津貴久の次男・島津義弘の居城となった。",
+          "天正15年（1587年）に義弘の嫡男・島津久保の居城となるが、久保は文禄の役に参加中の文禄2年（1593年）に病死する。",
+          "元和元年（1615年）の一国一城令により廃城。"
+        ],
+        "digest": "c3509fc65cc3a781fcfa3ec08a9f23687a151fe9175ec50bc62de79c8b699a91",
+        "historyEvidence": [
+          "また、10メートルほどであるが石垣が遺構として残されている。",
+          "永暦元年（1160年）に日下部重貞が真幸院司に就任し、真幸院守護の目的で築き居城としたが、その日下部氏が没落すると、康永4年（1345年）に北原兼幸が真幸院司に就任し居城とした。",
+          "永禄7年（1564年）、その北原氏も滅ぶと今度は島津氏の所有となり、島津貴久の次男・島津義弘の居城となった。",
+          "天正15年（1587年）に義弘の嫡男・島津久保の居城となるが、久保は文禄の役に参加中の文禄2年（1593年）に病死する。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "また、10メートルほどであるが石垣が遺構として残されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111414907,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111414907"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-tourist-178": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-tourist-178",
     "lastChecked": "2026-12-09T14:55:23+00:00",
     "name": "道の駅かもがわ円城",
@@ -375,11 +516,13 @@
         "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E3%81%8B%E3%82%82%E3%81%8C%E3%82%8F%E5%86%86%E5%9F%8E"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004003": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004003",
     "lastChecked": "2026-12-09T14:45:47+00:00",
     "name": "那須疏水旧取水施設 西水門",
@@ -391,11 +534,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004003"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004040": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004040",
     "lastChecked": "2026-12-09T14:47:13+00:00",
     "name": "旧堀田家住宅 座敷棟",
@@ -407,11 +552,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004040"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004065": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004065",
     "lastChecked": "2026-12-09T14:47:31+00:00",
     "name": "松城家住宅 文庫蔵",
@@ -423,11 +570,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004065"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004092": {
     "area": "秋田県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004092",
     "lastChecked": "2026-12-09T14:47:51+00:00",
     "name": "三浦家住宅（秋田県秋田市金足黒川） 鎮守社",
@@ -470,11 +619,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004092"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004137": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004137",
     "lastChecked": "2026-12-09T14:48:28+00:00",
     "name": "三角旧港（三角西港）施設 西排水路",
@@ -486,11 +637,321 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004137"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005318": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005318",
+    "lastChecked": "2026-12-09T15:16:09+00:00",
+    "name": "西海橋",
+    "nextCheck": "2026-12-11T15:16:09+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "西海橋は,大村湾と佐世保湾を結ぶ,伊ノ浦瀬戸(針尾瀬戸)にかかる道路橋で,建設省の設計により,昭和30年に竣工した。"
+        ],
+        "digest": "23f33d5fc7a726a818d56c859034a43c9734dfc4ef0939e7c49dd47e463fa9a6",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "西海橋は,大村湾と佐世保湾を結ぶ,伊ノ浦瀬戸(針尾瀬戸)にかかる道路橋で,建設省の設計により,昭和30年に竣工した。",
+          "中央の鋼製アーチは,建設当時我が国最大の支間(スパン)216mで,戦後の物資不足の中,力学的合理性に基づく繊細な部材構成を実現している。",
+          "なお本件は,紅葉谷川庭園砂防施設とならび,戦後土木施設として初めての重要文化財指定である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "なお本件は,紅葉谷川庭園砂防施設とならび,戦後土木施設として初めての重要文化財指定である。"
+        ],
+        "officialFields": {
+          "date": "昭和30年",
+          "era": "昭和",
+          "structure": "鋼製単アーチ及び鉄筋コンクリート造四連ラーメン橋、橋長三一六・二メートル、幅員八・二メートル、高欄付、袖高欄附属",
+          "year": "1955"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005318",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005318"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%B5%B7%E6%A9%8B",
+        "credit": "日本語版Wikipedia「西海橋」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1951年に着工し、1955年10月に竣工。",
+          "その後、1965年（昭和40年）頃より、地元住民および橋の利用を増加させ、観光客を誘致したい佐世保市が橋の無料化を要求し、1970年（昭和45年）に無料化された。",
+          "1935年（昭和10年）：長崎県議会にて、大串村出身の大串盛多議員が針尾瀬戸への架橋を提案。",
+          "1940年（昭和15年）：伊ノ浦橋架橋の建設予算が県議会で議決。",
+          "1941年（昭和16年）：太平洋戦争勃発により計画が凍結。",
+          "1956年（昭和31年）4月16日：建設省から管理を日本道路公団に移管。"
+        ],
+        "digest": "6a17f8cebc928c4ae54072f8566b5d06514aa883f295957e6e469a87c3fdc839",
+        "historyEvidence": [
+          "潮の流れが速く工事が困難な海峡での設計と使われた鋼橋製作・架設技術が卓越していたことから、戦後日本の長大橋建設の原点・日本の橋梁技術発展の起点と言われる。",
+          "1951年に着工し、1955年10月に竣工。",
+          "その後、1965年（昭和40年）頃より、地元住民および橋の利用を増加させ、観光客を誘致したい佐世保市が橋の無料化を要求し、1970年（昭和45年）に無料化された。",
+          "また、西彼杵半島では橋の建設を契機として半島全体の総合開発の機運が高まり、主要道路の舗装・改良工事が進展した。",
+          "1935年（昭和10年）：長崎県議会にて、大串村出身の大串盛多議員が針尾瀬戸への架橋を提案。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "潮の流れが速く工事が困難な海峡での設計と使われた鋼橋製作・架設技術が卓越していたことから、戦後日本の長大橋建設の原点・日本の橋梁技術発展の起点と言われる。",
+          "東京大学工学部入学後に結核罹患による長期休学がきっかけで応用化学志望から土木科に転じた彼は、橋梁技術よりも鉄道に関心があり、実際に卒業前から私鉄会社への就職が内定していた。",
+          "担当教授に勧められて、卒業論文の課題に「大村湾口の架橋設計」を選び、無橋脚構造のアーチ橋梁の高度な応力計算をまとめ上げた。",
+          "更に実際の架橋工事に際しては、工事を受注した横河橋梁に施工管理を丸投げするようなことはせず、架設計画も材料検査も自ら手掛ける徹底ぶりを見せた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109893268,
+        "schoolConnections": [
+          {
+            "evidence": "1941年（昭和16年）：太平洋戦争勃発により計画が凍結。",
+            "topic": "第二次世界大戦"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109893268"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-102-00005464": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005464",
+    "lastChecked": "2026-12-09T15:18:44+00:00",
+    "name": "外村家住宅 道具蔵",
+    "nextCheck": "2026-12-11T15:18:44+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "新座敷は昭和9年の建築で、京都の三上吉兵衛の手になる続き間座敷と茶室からなり、良材を使用した上質な接客空間を持つ。",
+          "江戸時代末からの歴史を持つ宅地と附属屋をあわせて保存をはかる。"
+        ],
+        "digest": "08a91712b337a997e03df130e5534e55508b04aa25065fba189c04844e5feb4e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は明治前期の建築で、堅実なつくりながら、2階に座数を配する等、近代的な展開をみせる。",
+          "新座敷は昭和9年の建築で、京都の三上吉兵衛の手になる続き間座敷と茶室からなり、良材を使用した上質な接客空間を持つ。",
+          "江戸時代末からの歴史を持つ宅地と附属屋をあわせて保存をはかる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は明治前期の建築で、堅実なつくりながら、2階に座数を配する等、近代的な展開をみせる。"
+        ],
+        "officialFields": {
+          "building": "道具蔵",
+          "date": "19世紀中期",
+          "era": "江戸末期",
+          "structure": "土蔵造、建築面積47.58m2、二階建、北西隅敷地境間及び南西隅庭蔵間土塀附属、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005464",
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代末からの歴史を持つ宅地と附属屋をあわせて保存をはかる。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005464"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005592": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005592",
+    "lastChecked": "2026-12-09T15:21:21+00:00",
+    "name": "旧大浜埼通航潮流信号所施設 検潮器浪除塔",
+    "nextCheck": "2026-12-11T15:21:21+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治43年の設置時に、通航信号塔及び昼間潮流信号機、検潮器浪除塔を新築し、同27年建設の灯台を転用して夜間潮流信号塔とした。"
+        ],
+        "digest": "fdbed858c28dca6d8eeeb577fb3e38622a8d4bad7b5b45042b37ce79c375dabc",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治43年の設置時に、通航信号塔及び昼間潮流信号機、検潮器浪除塔を新築し、同27年建設の灯台を転用して夜間潮流信号塔とした。",
+          "通航信号塔は屋根上に3つの角塔を並べ、木板で○△□の記号を表示して対向船舶の位置を知らせた。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "通航信号塔は屋根上に3つの角塔を並べ、木板で○△□の記号を表示して対向船舶の位置を知らせた。"
+        ],
+        "officialFields": {
+          "building": "検潮器浪除塔",
+          "date": "明治43",
+          "era": "明治",
+          "structure": "コンクリート造及び鉄造、建築面積1.65m2、桟橋附属",
+          "year": "1910"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005592",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005592"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1359": {
+    "area": "静岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1359",
+    "name": "銚子塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%8A%9A%E5%AD%90%E5%A1%9A%E5%8F%A4%E5%A2%B3_%28%E7%A3%90%E7%94%B0%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「銚子塚古墳 (磐田市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "静岡県内では第3位の規模の古墳で、4世紀後半（古墳時代前期）頃の築造と推定される。",
+          "銚子塚古墳 附 小銚子塚古墳 - 1956年（昭和31年）11月7日指定、1979年（昭和54年）4月21日に史跡範囲の追加指定。"
+        ],
+        "digest": "a45b7f82a1f6a59e1159754667f296bd1c7ff8f3176f4788005a9e2b7756278f",
+        "historyEvidence": [
+          "銚子塚古墳（ちょうしづかこふん、寺谷銚子塚古墳）は、静岡県磐田市寺谷（てらだに）にある古墳。",
+          "静岡県内では第3位の規模の古墳で、4世紀後半（古墳時代前期）頃の築造と推定される。",
+          "本項目では銚子塚古墳の北西にある小銚子塚古墳についても解説する。",
+          "静岡県西部、天竜川東岸の磐田原台地西縁に築造された大型前方後円墳である。",
+          "周辺には古墳10基が点在しており、銚子塚古墳群を形成する。",
+          "銚子塚古墳 附 小銚子塚古墳 - 1956年（昭和31年）11月7日指定、1979年（昭和54年）4月21日に史跡範囲の追加指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "静岡県西部、天竜川東岸の磐田原台地西縁に築造された大型前方後円墳である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110412026,
+        "schoolConnections": [
+          {
+            "evidence": "静岡県内では第3位の規模の古墳で、4世紀後半（古墳時代前期）頃の築造と推定される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110412026"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1855": {
+    "area": "兵庫県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1855",
+    "name": "播磨国分寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%92%AD%E7%A3%A8%E5%9B%BD%E5%88%86%E5%AF%BA",
+        "credit": "日本語版Wikipedia「播磨国分寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、播磨国国分僧寺の後継寺院にあたる。",
+          "以上の出土遺物などにより、13世紀初頭頃までの存続が推測される。",
+          "なお徳証寺（徳證寺、姫路市御国野町御着）の寺伝によれば、同寺は国分尼寺の後継寺院であり、初めは真言宗であったが明応5年（1496年）に浄土真宗に転じ、天文年間（1532-1555年）初年に御着城主小寺氏の帰依で御着城内に移転したという。",
+          "播磨国分寺跡 - 1921年（大正10年）3月3日指定、1971年（昭和46年）8月5日・1985年（昭和60年）12月12日に史跡範囲の追加指定。"
+        ],
+        "digest": "9b0e0cdd29ad831e3b38e74f9d10ef224575039c9bb67ff523599685d5aca1d6",
+        "historyEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、播磨国国分僧寺の後継寺院にあたる。",
+          "聖武天皇の詔で創建された国分僧寺の後継寺院に相当し、現境内と重複して旧国分僧寺跡、北方約600メートルに国分尼寺跡、南に古代山陽道が通ったと推定されるほか、西約4キロメートルには播磨国府推定地（姫路市本町）が所在する。",
+          "この国分寺付近は、大型前方後円墳の壇場山古墳に見られるように古くから一帯の中心地であった。",
+          "また寺域からは、土師器・須恵器をはじめ、国産施釉陶器、貿易陶磁器、黒色土器、瓦器、製塩土器、転用硯、吸子羽口、砥石、磨石、漆椀、曲物、櫛などが出土している。",
+          "以上の出土遺物などにより、13世紀初頭頃までの存続が推測される。",
+          "なお徳証寺（徳證寺、姫路市御国野町御着）の寺伝によれば、同寺は国分尼寺の後継寺院であり、初めは真言宗であったが明応5年（1496年）に浄土真宗に転じ、天文年間（1532-1555年）初年に御着城主小寺氏の帰依で御着城内に移転したという。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "この国分寺付近は、大型前方後円墳の壇場山古墳に見られるように古くから一帯の中心地であった。",
+          "基壇の一部と見られる盛土が検出されている。",
+          "推定雨落溝により基壇規模は東西23.3メートル以上・南北16.2メートルと推定されるが、基壇自体は検出されていない。",
+          "以上のほか、井戸2基・掘立柱建物2棟なども検出されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111638358,
+        "schoolConnections": [
+          {
+            "evidence": "この国分寺付近は、大型前方後円墳の壇場山古墳に見られるように古くから一帯の中心地であった。",
+            "topic": "古墳時代の社会"
+          },
+          {
+            "evidence": "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、播磨国国分僧寺の後継寺院にあたる。",
+            "topic": "律令国家と地方支配"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111638358"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2220": {
+    "area": "島根県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2220",
+    "name": "仲仙寺古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BB%B2%E4%BB%99%E5%AF%BA%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「仲仙寺古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "仲仙寺古墳群（ちゅうせんじこふんぐん）は、島根県安来市西赤江町にある弥生時代後期から古墳時代後期にかけての墳丘墓群および古墳群。"
+        ],
+        "digest": "c455e62759e2a8aa64bfac9c2736b67e390c9611128133dea9f4d20d576cb768",
+        "historyEvidence": [
+          "仲仙寺古墳群（ちゅうせんじこふんぐん）は、島根県安来市西赤江町にある弥生時代後期から古墳時代後期にかけての墳丘墓群および古墳群。",
+          "本古墳群では仲仙寺支群の8・9・10号墳と宮山支群のIV号墳が四隅突出型墳丘墓であるが、このうち仲仙寺支群の10号墳は消滅している。",
+          "8号墳は未発掘のため主体部については未詳である。",
+          "この土壙からは碧玉製管玉が出土した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "仲仙寺古墳群（ちゅうせんじこふんぐん）は、島根県安来市西赤江町にある弥生時代後期から古墳時代後期にかけての墳丘墓群および古墳群。",
+          "出雲地方の首長墓は四隅突出型墳丘墓→大型方墳→前方後方墳→出雲型石棺式石室と変遷していったことが知られる。",
+          "本古墳群では仲仙寺支群の8・9・10号墳と宮山支群のIV号墳が四隅突出型墳丘墓であるが、このうち仲仙寺支群の10号墳は消滅している。",
+          "他に墳丘裾部に3基の箱式石棺があった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109295770,
+        "schoolConnections": [
+          {
+            "evidence": "仲仙寺古墳群（ちゅうせんじこふんぐん）は、島根県安来市西赤江町にある弥生時代後期から古墳時代後期にかけての墳丘墓群および古墳群。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "仲仙寺古墳群（ちゅうせんじこふんぐん）は、島根県安来市西赤江町にある弥生時代後期から古墳時代後期にかけての墳丘墓群および古墳群。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109295770"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:m19": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m19",
     "lastChecked": "2026-12-09T14:45:27+00:00",
     "name": "沼田市歴史資料館",
@@ -515,15 +976,17 @@
         "url": "https://www.city.numata.gunma.jp/kanko/bunka/1012075.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m44": {
     "area": "北海道",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:m44",
-    "lastChecked": "2026-12-09T14:57:48+00:00",
+    "lastChecked": "2026-12-09T15:01:59+00:00",
     "name": "根室市歴史と自然の資料館",
-    "nextCheck": "2026-12-09T15:57:48+00:00",
+    "nextCheck": "2026-12-09T16:01:59+00:00",
     "observations": [
       {
         "discovered": [
@@ -551,13 +1014,50 @@
         "structuredEvents": [],
         "title": "根室市歴史と自然の資料館公式SNS／朝日にいちばん近い街",
         "url": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/kyoikuiinkai/kyoikushiryokan/oshirase/6744.html"
+      },
+      {
+        "digest": "6a284dd0b45ced2b24b3f3635440a383a6afc73860a18d65f1021945aea3cc1f",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/kyoikuiinkai/kyoikushiryokan/oshirase/6800.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "根室市歴史と自然の資料館インスタグラム／朝日にいちばん近い街",
+        "url": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/kyoikuiinkai/kyoikushiryokan/oshirase/6800.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%AE%A4%E5%B8%82%E6%AD%B4%E5%8F%B2%E3%81%A8%E8%87%AA%E7%84%B6%E3%81%AE%E8%B3%87%E6%96%99%E9%A4%A8",
+        "credit": "日本語版Wikipedia「根室市歴史と自然の資料館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "建物は、レンガ造りで1942年に大湊海軍通信隊根室分遣所として建設されたものである。"
+        ],
+        "digest": "f3e5c4d9a9a655c0164f97a209958f02f9916b5057f2e7a282f214284c0e806f",
+        "historyEvidence": [
+          "根室市とその周辺の歴史、自然資料の収集、保管、展示を行っている。",
+          "建物は、レンガ造りで1942年に大湊海軍通信隊根室分遣所として建設されたものである。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "根室市とその周辺の歴史、自然資料の収集、保管、展示を行っている。",
+          "建物は、レンガ造りで1942年に大湊海軍通信隊根室分遣所として建設されたものである。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 102130734,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=102130734"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-3762": {
     "area": "沖縄県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3762",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "天使館跡",
@@ -570,11 +1070,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4739/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-46": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-46",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "筏井家住宅",
@@ -587,6 +1089,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/284/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

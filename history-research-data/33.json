@@ -2,6 +2,7 @@
   "castle:Q2968200": {
     "area": "宮崎県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:Q2968200",
     "lastChecked": "2026-12-09T14:56:23+00:00",
     "name": "綾城",
@@ -19,17 +20,46 @@
         "requestedUrl": "https://www.town.aya.miyazaki.jp/site/tour-guide/1187.html",
         "status": "directory_only",
         "url": "https://www.town.aya.miyazaki.jp/site/tour-guide/1187.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%B6%BE%E5%9F%8E",
+        "credit": "日本語版Wikipedia「綾城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "永正7年（1510年）には、長倉若狭守祐正と垂水但馬守祐元らが城に身を隠すも、謀反の疑いで主君の伊東尹祐の攻撃を受けて落城、両名は自害している。",
+          "天正5年（1577年）に伊東氏が家臣の裏切りと島津氏の侵略を受け一時的に衰退した際は最後まで伊東氏の拠点となったが、最終的には落城した。",
+          "伊東氏衰退後は島津氏の支城となったが、慶長20年（1615年）の江戸幕府による一国一城令により、綾城は廃城となった。",
+          "現在の綾城は、日本城郭協会に依頼した中世山城の築城についての数次にわたる調査に基づいて考察され、昭和60年春に戦国初期城楼建造物として構築されたもので、当時の綾城がこのような建築物であったとしても不都合な点はないが、かつての綾城がこのような建築物であったというわけではない。"
+        ],
+        "digest": "bcd05a0793df26e030c08df31833cea2253438f023412f31030f3996b217e3e7",
+        "historyEvidence": [
+          "永正7年（1510年）には、長倉若狭守祐正と垂水但馬守祐元らが城に身を隠すも、謀反の疑いで主君の伊東尹祐の攻撃を受けて落城、両名は自害している。",
+          "天正5年（1577年）に伊東氏が家臣の裏切りと島津氏の侵略を受け一時的に衰退した際は最後まで伊東氏の拠点となったが、最終的には落城した。",
+          "伊東氏衰退後は島津氏の支城となったが、慶長20年（1615年）の江戸幕府による一国一城令により、綾城は廃城となった。",
+          "現在の綾城は、日本城郭協会に依頼した中世山城の築城についての数次にわたる調査に基づいて考察され、昭和60年春に戦国初期城楼建造物として構築されたもので、当時の綾城がこのような建築物であったとしても不都合な点はないが、かつての綾城がこのような建築物であったというわけではない。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111302834,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111302834"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-204854-0020": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-204854-0020",
-    "lastChecked": "2026-12-09T14:55:44+00:00",
+    "lastChecked": "2026-12-09T15:01:10+00:00",
     "name": "大宮城址",
-    "nextCheck": "2026-12-09T15:55:44+00:00",
+    "nextCheck": "2026-12-13T15:01:10+00:00",
     "observations": [
       {
         "discovered": [
@@ -39,13 +69,25 @@
         "requestedUrl": "https://www.vill.hakuba.lg.jp/gyosei/kosodate_kyoiku_sports_bunka/bunka/bunkazai/8120.html",
         "status": "directory_only",
         "url": "https://www.vill.hakuba.lg.jp/gyosei/kosodate_kyoiku_sports_bunka/bunka/bunkazai/8120.html"
+      },
+      {
+        "digest": "226e2a2d58edd375ae331013d0a1feab5a0f4a6a7dd6fc16f244aebd61aac9d3",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.vill.hakuba.lg.jp/gyosei/soshikikarasagasu/shogaigakushusportska/hakubamurakominkan/3/bunkazai/8043.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "大宮城址／白馬村",
+        "url": "https://www.vill.hakuba.lg.jp/gyosei/soshikikarasagasu/shogaigakushusportska/hakubamurakominkan/3/bunkazai/8043.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-392111-0036": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-392111-0036",
     "lastChecked": "2026-12-09T14:45:06+00:00",
     "name": "延蒲城跡",
@@ -57,11 +99,13 @@
         "url": "https://www.city.kochi-konan.lg.jp/material/images/group/21/shishiteiichirann060403.png"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-442119-0115": {
     "area": "大分県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-442119-0115",
     "lastChecked": "2026-12-09T14:56:40+00:00",
     "name": "飯田城跡",
@@ -81,11 +125,13 @@
         "url": "https://www.city.usa.oita.jp/sougo/soshiki/18/shakaikyoiku/3/bunkazai/2149.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-465330-0013": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-465330-0013",
     "lastChecked": "2026-12-09T14:55:42+00:00",
     "name": "後蘭孫八の城跡",
@@ -99,11 +145,13 @@
         "url": "https://www.town.wadomari.lg.jp/kyouiku/kurashi/shakaikyoiku/gejutsu/bunkazai.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004013": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004013",
     "lastChecked": "2026-12-09T14:46:44+00:00",
     "name": "旧富岡製糸場 検査人館",
@@ -131,41 +179,312 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004013"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004678": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004678",
+    "lastChecked": "2026-12-09T15:03:17+00:00",
+    "name": "堀家住宅（兵庫県たつの市龍野町） 六番蔵及び七番蔵",
+    "nextCheck": "2026-12-11T15:03:17+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。"
+        ],
+        "digest": "b60ddce64ea43175ccbfec2d4df6b3955c43a0eb5b955fa0697fe32398bbca0f",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は敷地の中心に建ち、主屋の周囲を長屋門や座敷、多数の土蔵がとり囲むように建つ。",
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は敷地の中心に建ち、主屋の周囲を長屋門や座敷、多数の土蔵がとり囲むように建つ。",
+          "主屋の東には農作業用のコナシ部屋や牛小屋も残る。",
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。",
+          "堀家住宅は、年代が明らかなものとして播磨地方で最古の主屋をもち、近世に成立した屋敷構えが、破格の規模で維持されており貴重である。"
+        ],
+        "officialFields": {
+          "building": "六番蔵及び七番蔵",
+          "date": "文政10年",
+          "era": "江戸中期",
+          "structure": "土蔵造、桁行11.4m、梁間4.0m、二階建、切妻造、本瓦葺",
+          "year": "1827"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004678",
+        "schoolConnections": [
+          {
+            "evidence": "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004678"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005503": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005503",
+    "lastChecked": "2026-12-09T15:19:37+00:00",
+    "name": "旧坂野家住宅（茨城県水海道市大生郷町） 書院",
+    "nextCheck": "2026-12-11T15:19:37+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "c389f44b09e08da390ea936f31833ac789f78c585f0795ad651c97a5e2c5b934",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "既指定の主屋等に追加し、文庫蔵とあわせて保存する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "既指定の主屋等に追加し、文庫蔵とあわせて保存する。"
+        ],
+        "officialFields": {
+          "building": "書院",
+          "date": "大正9",
+          "era": "大正",
+          "structure": "建築面積115.95m2、寄棟造、2階建、桟瓦葺、東渡廊下2所附属",
+          "year": "1920"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005503",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005503"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-2932": {
+    "area": "鳥取県",
+    "attempts": 0,
+    "id": "facility:bunka-102-2932",
+    "name": "仁風閣",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BB%81%E9%A2%A8%E9%96%A3",
+        "credit": "日本語版Wikipedia「仁風閣」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1906年、鳥取城の扇御殿跡に、片山東熊の設計、橋本平蔵の監督によって起工し、翌1907年に竣工した。",
+          "工事は2024年に着工され、2029年頃の開館が予定されている。"
+        ],
+        "digest": "66bf4a400db8240eaefe8a5212596f70011f5b1c35774b3212f30151535c3813",
+        "historyEvidence": [
+          "1906年、鳥取城の扇御殿跡に、片山東熊の設計、橋本平蔵の監督によって起工し、翌1907年に竣工した。",
+          "建築費は当時の金額で4万3335円。",
+          "木造2階建て白亜塗りのフレンチルネッサンス様式で、1・2階共にベランダが設けられており、ガラス張りの2階バルコニーからは、市指定名勝である池泉回遊式日本庭園の宝隆院庭園を一望できる。",
+          "工事は2024年に着工され、2029年頃の開館が予定されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "木造2階建て白亜塗りのフレンチルネッサンス様式で、1・2階共にベランダが設けられており、ガラス張りの2階バルコニーからは、市指定名勝である池泉回遊式日本庭園の宝隆院庭園を一望できる。",
+          "館正面右の螺旋階段は支柱を用いない、ケヤキの厚板で支えられた独特の構造をしており、外にあるのはこれの角尖塔である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111960044,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111960044"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1073": {
+    "area": "福井県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1073",
+    "name": "六呂瀬山古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%AD%E5%91%82%E7%80%AC%E5%B1%B1%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「六呂瀬山古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "六呂瀬山古墳群は、その立地・規模・内容などから、対岸に位置する手繰ヶ城山古墳とともに、4世紀後葉から5世紀前葉にかけての福井平野における、広域首長墓であったとみられる。",
+          "これらの古墳は、北陸地方の古墳時代の解明に欠くことのできぬものであり、古代における越国の形成とその発展を知る上で、極めて貴重な資料となるものと考えられる。"
+        ],
+        "digest": "0c2feb92c80dfc5f3fccf1b03beefc27aeee85861d821ac2f6c4a9431629b2e2",
+        "historyEvidence": [
+          "300px|サムネイル|六呂瀬山古墳群",
+          "300px|サムネイル|六呂瀬山古墳群 1号墳",
+          "六呂瀬山古墳群（ろくろせやまこふんぐん）は、福井県坂井市にある古墳群である。",
+          "上久米田地区から野中山王地区にかけての標高50～200ｍの丘陵斜面には総数130基に及ぶ前方後円墳・円墳・方墳が分布しており、「丸岡古墳群」と呼ばれている。",
+          "六呂瀬山古墳群は、その立地・規模・内容などから、対岸に位置する手繰ヶ城山古墳とともに、4世紀後葉から5世紀前葉にかけての福井平野における、広域首長墓であったとみられる。",
+          "これらの古墳は、北陸地方の古墳時代の解明に欠くことのできぬものであり、古代における越国の形成とその発展を知る上で、極めて貴重な資料となるものと考えられる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "上久米田地区から野中山王地区にかけての標高50～200ｍの丘陵斜面には総数130基に及ぶ前方後円墳・円墳・方墳が分布しており、「丸岡古墳群」と呼ばれている。",
+          "六呂瀬山古墳群は丸岡古墳群の一支群で、丸岡古墳群の東南端に位置し、標高200mの高所にあって、前方後円墳2基（1・3号墳）と方墳2基（2・4号墳）から成る。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 84114676,
+        "schoolConnections": [
+          {
+            "evidence": "上久米田地区から野中山王地区にかけての標高50～200ｍの丘陵斜面には総数130基に及ぶ前方後円墳・円墳・方墳が分布しており、「丸岡古墳群」と呼ばれている。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=84114676"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2897": {
+    "area": "大分県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2897",
+    "name": "安国寺集落遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%9B%BD%E5%AF%BA%E9%9B%86%E8%90%BD%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「安国寺集落遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "安国寺集落遺跡（あんこくじしゅうらくいせき）、または安国寺遺跡は、大分県国東市国東地区にある弥生時代から古墳時代初頭にかけての貝塚・集落からなる複合遺跡である。",
+          "1949年（昭和24年）から1952年（昭和27年）に行われた初めての発掘調査では、炭化米が出土したことで東九州における稲作を裏付ける遺跡として脚光を浴びた。"
+        ],
+        "digest": "894fd6d2d7479a5514894a8f3b35afbcbff0c95fa1f893f1d163b2c162b36356",
+        "historyEvidence": [
+          "thumb|250px|公園内の復元竪穴建物。",
+          "安国寺集落遺跡（あんこくじしゅうらくいせき）、または安国寺遺跡は、大分県国東市国東地区にある弥生時代から古墳時代初頭にかけての貝塚・集落からなる複合遺跡である。",
+          "低湿地遺跡のため有機質遺物の保存状態がよく、鍬、田下駄等の木製農具や建築部材、柱穴等の遺構、植物の種子等が多数出土したことから、「西の登呂」とも呼ばれた。",
+          "1949年（昭和24年）から1952年（昭和27年）に行われた初めての発掘調査では、炭化米が出土したことで東九州における稲作を裏付ける遺跡として脚光を浴びた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|250px|公園内の復元竪穴建物。",
+          "thumb|250px|公園内の復元高床建物。",
+          "低湿地遺跡のため有機質遺物の保存状態がよく、鍬、田下駄等の木製農具や建築部材、柱穴等の遺構、植物の種子等が多数出土したことから、「西の登呂」とも呼ばれた。",
+          "1949年（昭和24年）から1952年（昭和27年）に行われた初めての発掘調査では、炭化米が出土したことで東九州における稲作を裏付ける遺跡として脚光を浴びた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 97997643,
+        "schoolConnections": [
+          {
+            "evidence": "安国寺集落遺跡（あんこくじしゅうらくいせき）、または安国寺遺跡は、大分県国東市国東地区にある弥生時代から古墳時代初頭にかけての貝塚・集落からなる複合遺跡である。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "安国寺集落遺跡（あんこくじしゅうらくいせき）、または安国寺遺跡は、大分県国東市国東地区にある弥生時代から古墳時代初頭にかけての貝塚・集落からなる複合遺跡である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=97997643"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3388": {
+    "area": "大分県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3388",
+    "name": "緒方宮迫東石仏",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%B7%92%E6%96%B9%E5%AE%AE%E8%BF%AB%E6%9D%B1%E7%9F%B3%E4%BB%8F",
+        "credit": "日本語版Wikipedia「緒方宮迫東石仏」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "緒方宮迫東石仏（おがたみやさこひがしせきぶつ）は、大分県豊後大野市緒方町久土知にある平安時代後期の磨崖仏である（磨崖宝塔については室町時代初期）。",
+          "如来像については、1839年（天保10年）の初薬師の日付が刻まれた石灯籠が寄進されていることから、当時は薬師如来として信仰されていたと考えられている。"
+        ],
+        "digest": "fe875a75134f45626c9ddd2217de846168011eba9b0c20414371111c9774dc4c",
+        "historyEvidence": [
+          "緒方宮迫東石仏（おがたみやさこひがしせきぶつ）は、大分県豊後大野市緒方町久土知にある平安時代後期の磨崖仏である（磨崖宝塔については室町時代初期）。",
+          "如来像については、1839年（天保10年）の初薬師の日付が刻まれた石灯籠が寄進されていることから、当時は薬師如来として信仰されていたと考えられている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 90023864,
+        "schoolConnections": [
+          {
+            "evidence": "緒方宮迫東石仏（おがたみやさこひがしせきぶつ）は、大分県豊後大野市緒方町久土知にある平安時代後期の磨崖仏である（磨崖宝塔については室町時代初期）。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "緒方宮迫東石仏（おがたみやさこひがしせきぶつ）は、大分県豊後大野市緒方町久土知にある平安時代後期の磨崖仏である（磨崖宝塔については室町時代初期）。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=90023864"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-298-6326": {
     "area": "ロシア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-298-6326",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "大砲工廠博物館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-86-6128": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-86-6128",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "大野城心のふるさと館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-99-6138": {
     "area": "沖縄県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-99-6138",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T15:01:14+00:00",
     "name": "中城村護佐丸歴史資料図書館（中城歴史展示室）",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T15:01:14+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.vill.nakagusuku.okinawa.jp/library/shisetsuannai/",
+        "status": "directory_only",
+        "url": "https://www.vill.nakagusuku.okinawa.jp/library/shisetsuannai/"
+      }
+    ],
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-114": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-114",
     "lastChecked": "2026-12-09T14:47:56+00:00",
     "name": "ポー川史跡自然公園ビジターセンター",
@@ -178,11 +497,13 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m82-sakura-buke": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m82-sakura-buke",
     "lastChecked": "2026-12-09T14:47:45+00:00",
     "name": "佐倉武家屋敷",
@@ -207,11 +528,13 @@
         "url": "https://www.city.sakura.lg.jp/soshiki/bunkaka/bunkazai/sisetsu/5828.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m84-miyazaki-shiiba": {
     "area": "宮崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-miyazaki-shiiba",
     "lastChecked": "2026-12-09T14:44:36+00:00",
     "name": "椎葉民俗芸能博物館",
@@ -224,11 +547,13 @@
         "url": "https://museum.bunka.go.jp/guide/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-113620-0036": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-113620-0036",
     "lastChecked": "2026-12-09T14:47:13+00:00",
     "name": "駒形遺跡",
@@ -241,11 +566,13 @@
         "url": "https://www.town.minano.saitama.jp/bunkazai/machishitei/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2337": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2337",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "磯崎眠亀記念館",
@@ -258,11 +585,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3268/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3136": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3136",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "黄金山産金遺跡出土古瓦",
@@ -275,11 +604,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4127/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3579": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3579",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "八幡神社石鳥居",
@@ -292,11 +623,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4560/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4233": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4233",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "近衞家会所関係資料",
@@ -309,6 +642,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5194/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

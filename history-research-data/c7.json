@@ -2,6 +2,7 @@
   "castle:293": {
     "area": "リヒテンシュタイン",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:293",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "ファドゥーツ城",
@@ -12,13 +13,43 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%95%E3%82%A1%E3%83%89%E3%82%A5%E3%83%BC%E3%83%84%E5%9F%8E%22+%E3%83%AA%E3%83%92%E3%83%86%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%89%E3%82%A5%E3%83%BC%E3%83%84%E5%9F%8E",
+        "credit": "日本語版Wikipedia「ファドゥーツ城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "西暦12世紀頃の創建と伝えられるが、詳細な記録は残っていない。",
+          "ウルリッヒ・フォン・マッシュ代官に対する城の売却証書の記載が城に関する最古の言及であり、1322年に彼は銀400マルクでファドゥーツの領地・城そして領民を取得したとされる。",
+          "主郭と東側の部分が最も古く、12世紀頃の建設とみられる。",
+          "1499年のシュヴァーベン戦争で、城はスイス原初同盟に放火された。",
+          "リヒテンシュタイン家はファドゥーツの伯爵の地位を購入した1712年に城を取得した。"
+        ],
+        "digest": "12d67f025db29b621000bb8031ccccbd5af220a7c8ca1737f19e9a00ba67c669",
+        "historyEvidence": [
+          "西暦12世紀頃の創建と伝えられるが、詳細な記録は残っていない。",
+          "ウルリッヒ・フォン・マッシュ代官に対する城の売却証書の記載が城に関する最古の言及であり、1322年に彼は銀400マルクでファドゥーツの領地・城そして領民を取得したとされる。",
+          "かつての所有者でおそらく建設者はを治めた伯爵であると考えられている。",
+          "主郭と東側の部分が最も古く、12世紀頃の建設とみられる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109567447,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109567447"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-113620-0029": {
     "area": "埼玉県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-113620-0029",
     "lastChecked": "2026-12-09T14:58:42+00:00",
     "name": "阿佐見氏館跡",
@@ -38,11 +69,13 @@
         "url": "https://www.town.minano.saitama.jp/bunkazai/machishitei/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212181-0056": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212181-0056",
     "lastChecked": "2026-12-09T14:45:27+00:00",
     "name": "神所城跡",
@@ -54,15 +87,17 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/4c11fccb-aa32-4999-a1d2-c809e6e4fb3a/resource/a340f20f-28ce-4fdc-93cb-6b4a3cde214f/download/8_5_212181_cultural_property_municipality-specify_202504.xlsx"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-332089-0026": {
     "area": "岡山県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332089-0026",
-    "lastChecked": "2026-12-09T14:56:19+00:00",
+    "lastChecked": "2026-12-09T15:01:22+00:00",
     "name": "幸山城跡",
-    "nextCheck": "2026-12-09T15:56:19+00:00",
+    "nextCheck": "2026-12-17T15:01:22+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -78,13 +113,63 @@
         "requestedUrl": "https://www.city.soja.okayama.jp/soshiki/26/2877.html",
         "status": "directory_only",
         "url": "https://www.city.soja.okayama.jp/soshiki/26/2877.html"
+      },
+      {
+        "digest": "3f4c11500bfc21117c69b099e72e36158c170032c4bb8ce0d0a44249531f9b17",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.soja.okayama.jp/soshiki/26/2936.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "市指定_幸山城跡 - 総社市ホームページ（文化財課）",
+        "url": "https://www.city.soja.okayama.jp/soshiki/26/2936.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B9%B8%E5%B1%B1%E5%9F%8E",
+        "credit": "日本語版Wikipedia「幸山城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "延慶年間（1308年-1311年）前後に、庄資房によって築城されたらしい。",
+          "資房は、元弘の変では北条仲時に従うも、安藤元理らと共に元弘3年（1334年）に近江の番場宿で討ち死にしたとある（『近江番場宿蓮華寺過去帳』）。",
+          "庄資氏が継いで在城したが、庄資政以降、応永年間（1394年-1428年）には、石川氏へと城主が替わった。",
+          "戦国時代には備中の覇権は毛利氏と結んだ三村氏のものとなり、石川氏も三村氏の縁戚となってその一翼を担うようになる。",
+          "永禄10年（1567年）の明善寺合戦（三村氏と備前宇喜多氏との合戦）では、幸山城の石川久智は5000の兵を率いて三村氏一万余軍に参加するも、備中勢は総崩れとなり久智は戦傷が元で死去する。",
+          "元亀2年（1571年）、尼子氏が備中に南下し幸山城にも攻め寄せた。"
+        ],
+        "digest": "d9de901493aaca65c0a4705fb17c78601dec41a6bd9587d200f75349c96d449a",
+        "historyEvidence": [
+          "延慶年間（1308年-1311年）前後に、庄資房によって築城されたらしい。",
+          "資房は、元弘の変では北条仲時に従うも、安藤元理らと共に元弘3年（1334年）に近江の番場宿で討ち死にしたとある（『近江番場宿蓮華寺過去帳』）。",
+          "庄資氏が継いで在城したが、庄資政以降、応永年間（1394年-1428年）には、石川氏へと城主が替わった。",
+          "戦国時代には備中の覇権は毛利氏と結んだ三村氏のものとなり、石川氏も三村氏の縁戚となってその一翼を担うようになる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106250789,
+        "schoolConnections": [
+          {
+            "evidence": "戦国時代には備中の覇権は毛利氏と結んだ三村氏のものとなり、石川氏も三村氏の縁戚となってその一翼を担うようになる。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "さらにその後は小早川隆景の持城となったが江戸時代初期には廃城となった。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106250789"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-1348": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-1348",
     "lastChecked": "2026-12-09T14:33:51+00:00",
     "name": "三岳城跡",
@@ -106,13 +191,44 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1348"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B2%B3%E5%9F%8E",
+        "credit": "日本語版Wikipedia「三岳城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "その後、戦国時代に井伊氏により再び利用されており、駿河の守護大名・今川氏との抗争の地となったが、1513年（永正10年）に落城した。"
+        ],
+        "digest": "3889bcf15697289764ea367b46aa3139d8c359694fa65be09eceea493db321df",
+        "historyEvidence": [
+          "その後、戦国時代に井伊氏により再び利用されており、駿河の守護大名・今川氏との抗争の地となったが、1513年（永正10年）に落城した。",
+          "現在城跡に残る土塁や空堀、石積などの遺構は戦国期に造られたものと考えられている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在城跡に残る土塁や空堀、石積などの遺構は戦国期に造られたものと考えられている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109569639,
+        "schoolConnections": [
+          {
+            "evidence": "その後、戦国時代に井伊氏により再び利用されており、駿河の守護大名・今川氏との抗争の地となったが、1513年（永正10年）に落城した。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109569639"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004072": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004072",
     "lastChecked": "2026-12-09T14:47:38+00:00",
     "name": "四日市旧港港湾施設 顕彰碑",
@@ -124,11 +240,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004072"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004116": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004116",
     "lastChecked": "2026-12-09T14:48:06+00:00",
     "name": "旧手宮鉄道施設 転車台",
@@ -140,11 +258,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004116"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004462": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004462",
     "lastChecked": "2026-12-09T14:58:05+00:00",
     "name": "旧吉田家住宅（千葉県柏市花野井） 道具蔵",
@@ -186,11 +306,276 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004462"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004858": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004858",
+    "lastChecked": "2026-12-09T15:07:00+00:00",
+    "name": "竹林寺書院",
+    "nextCheck": "2026-12-11T15:07:00+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "江戸時代には土佐藩主山内家の祈願寺として興隆した古刹であり、現在も四国霊場の札所として知られる。"
+        ],
+        "digest": "434dc54d7e0180f27b9c6480581127d7920ac93beca063bbcff53116168b21e4",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "江戸時代には土佐藩主山内家の祈願寺として興隆した古刹であり、現在も四国霊場の札所として知られる。",
+          "また書院の南面から西、北面にかけて池泉庭園が展開している。",
+          "裏座敷の組子欄間の意匠には、藩主山内家の紋に因む柏葉を引用する。",
+          "竹林寺書院は、建立年代が明らかで、四国地方で希少な近世の書院建築として貴重である。",
+          "土佐地方に特徴的な細部意匠をもつ上段の間を構え、庭園鑑賞を意図した開放的な裏座敷をもつなど、藩主祈願寺としての特質や地方的特色もよく備え、高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "また書院の南面から西、北面にかけて池泉庭園が展開している。",
+          "桁行二〇・二メートル、梁間一四・三メートル、入母屋造とし、東側面に桁行一二・八メートル、梁間七・九メートルの玄関を附属し、ともに銅板葺とする。",
+          "また後列中室では床を西面に構え、北面の入側柱を省いて庭園への開放性を確保し、眺望を得る構成とする。",
+          "軸部は、主体部は面取角柱を貫で固めて内法長押と蟻壁長押を廻らし、周囲は、広縁外側の柱に舟肘木を載せて入側桁を受け、その他は柱天で直接桁を受ける。"
+        ],
+        "officialFields": {
+          "date": "文化13",
+          "era": "江戸後期",
+          "structure": "桁行20.2m、梁間14.3m、一重、入母屋造、玄関附属、桁行12.8m、梁間7.9m、切妻造、南面車寄付 向唐破風造、銅板葺",
+          "year": "1816"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004858",
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代には土佐藩主山内家の祈願寺として興隆した古刹であり、現在も四国霊場の札所として知られる。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004858"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005168": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005168",
+    "lastChecked": "2026-12-09T15:13:56+00:00",
+    "name": "武知家住宅（徳島県名西郡石井町） 東藍床",
+    "nextCheck": "2026-12-11T15:13:56+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "敷地には江戸時代末期から明治前期に整えられた藍の寝床や附属設備など,藍の生産に必要な建造物群を含む豪壮な屋敷構えがほぼ完存している。"
+        ],
+        "digest": "dc766f1377496a3c7d3286afadcb8e0efc78785a8dcf0337207aa2d75d539f4d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "広大な敷地の中央に主屋を建て,主屋の周囲を藍生産のための藍床などの附属施設で囲み,東側に通門を構える。",
+          "敷地には江戸時代末期から明治前期に整えられた藍の寝床や附属設備など,藍の生産に必要な建造物群を含む豪壮な屋敷構えがほぼ完存している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "広大な敷地の中央に主屋を建て,主屋の周囲を藍生産のための藍床などの附属施設で囲み,東側に通門を構える。",
+          "主屋は文久2年(1862)に建てられた大規模な建物で,当地の伝統的民家形式を基軸としつつ,二重の本瓦葺屋根や雄大な式台玄関,広く上質な座敷など,高い格式を備え,接客空間を充実させた発展形態を示している。"
+        ],
+        "officialFields": {
+          "building": "東藍床",
+          "date": "万延元頃",
+          "era": "江戸末期",
+          "structure": "桁行12.7m、梁間7.9m、二階建、切妻造、北面下屋付、本瓦葺",
+          "year": "1860頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005168",
+        "schoolConnections": [
+          {
+            "evidence": "敷地には江戸時代末期から明治前期に整えられた藍の寝床や附属設備など,藍の生産に必要な建造物群を含む豪壮な屋敷構えがほぼ完存している。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005168"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005188": {
+    "area": "神奈川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005188",
+    "lastChecked": "2026-12-09T15:14:27+00:00",
+    "name": "神奈川県庁舎",
+    "nextCheck": "2026-12-11T15:14:27+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "設計競技の一等となった小尾嘉郎案をもとに,県庁舎建築事務所が実施設計を行い,昭和3年に竣工した。"
+        ],
+        "digest": "20e56125e80aba992c2642ad1c307d5d104b9230824e70f780fa5f0ad512a802",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "設計競技の一等となった小尾嘉郎案をもとに,県庁舎建築事務所が実施設計を行い,昭和3年に竣工した。",
+          "「横浜三塔」のうち,キングの塔として知られ,相輪や宝形屋根を模すなど,象徴的な塔をもつ庁舎建築の先駆である。",
+          "地方官公庁舎建築の発展において構造と意匠の画期を示す建物として重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "「横浜三塔」のうち,キングの塔として知られ,相輪や宝形屋根を模すなど,象徴的な塔をもつ庁舎建築の先駆である。",
+          "地方官公庁舎建築の発展において構造と意匠の画期を示す建物として重要である。"
+        ],
+        "officialFields": {
+          "date": "昭和3",
+          "era": "昭和",
+          "structure": "鉄骨鉄筋コンクリート造、建築面積3,144.00平方メートル、五階建、地下1階、塔屋根付",
+          "year": "1928"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005188",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005188"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%BA%81%E8%88%8E",
+        "credit": "日本語版Wikipedia「神奈川県庁舎」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "8bb0255c937902da19ea26cbe4d5f0b2cd1ba34f102b5a730b15de95448e8430",
+        "historyEvidence": [
+          "神奈川県庁舎（かながわけんちょうしゃ）は、神奈川県横浜市中区日本大通に位置する神奈川県の行政機関（神奈川県庁）が入居する建物である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "神奈川県庁舎（かながわけんちょうしゃ）は、神奈川県横浜市中区日本大通に位置する神奈川県の行政機関（神奈川県庁）が入居する建物である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 100188351,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=100188351"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-102-00005384": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005384",
+    "lastChecked": "2026-12-09T15:17:20+00:00",
+    "name": "江埼灯台",
+    "nextCheck": "2026-12-11T15:17:20+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "兵庫開港に備え、英国との取り決めに基づき、英国人技師R.ヘンリー・ブラントンの指導により、明治4年に建設された、我が国最初期の洋式灯台である。"
+        ],
+        "digest": "9e0950bdcd54ac00434a6f1a37fef6db8847c5fa4dbac45affac2053130bb95b",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "兵庫開港に備え、英国との取り決めに基づき、英国人技師R.ヘンリー・ブラントンの指導により、明治4年に建設された、我が国最初期の洋式灯台である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "date": "明治4年",
+          "era": "明治",
+          "structure": "金属製、石造、建築面積69.31 m2",
+          "year": "1871年"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005384",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005384"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%9F%BC%E7%81%AF%E5%8F%B0",
+        "credit": "日本語版Wikipedia「江埼灯台」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1867年（慶応3年）4月、幕府と英国公使は兵庫開港（同年12月）に備えて大坂約定（別名「大坂条約」）を結んだが、その時に5つの灯台（江埼、六連島、部埼、友ヶ島、和田岬）の建設を約束し、その最初に建設されたのがこの灯台。",
+          "1871年6月14日（明治4年4月27日）に初点灯した。",
+          "1933年（昭和8年）に電化される。",
+          "1981年（昭和56年）4月 無人化される。",
+          "1995年（平成7年）1月17日の阪神・淡路大震災で大きな被害を受ける。",
+          "1996年（平成8年）、旧退息所（灯台職員宿舎）が「四国村（四国民家博物館）」に移築復元される。"
+        ],
+        "digest": "ebb636754bff75c344d0062fa0a52facdcb70d383fd0dba1cd86c348fb194c1e",
+        "historyEvidence": [
+          "淡路島北端の松帆崎の西にあるこの灯台は明治初期の大坂条約によって建設された5基の洋式灯台の最初の一つで、歴史的文化財的価値が高いAランクの保存灯台および近代化産業遺産である。",
+          "1867年（慶応3年）4月、幕府と英国公使は兵庫開港（同年12月）に備えて大坂約定（別名「大坂条約」）を結んだが、その時に5つの灯台（江埼、六連島、部埼、友ヶ島、和田岬）の建設を約束し、その最初に建設されたのがこの灯台。",
+          "1871年6月14日（明治4年4月27日）に初点灯した。",
+          "1933年（昭和8年）に電化される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108448196,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108448196"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-102-00005605": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005605",
+    "lastChecked": "2026-12-09T15:21:23+00:00",
+    "name": "菅野家住宅 離れ座敷及び台所",
+    "nextCheck": "2026-12-11T15:21:23+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "2c390fd244d69c46e649c71ae5b9f6823ae1d233acf47eccdac7329b33af0243",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治33年の大火後、主屋の再建とともに屋敷構えを整えた。",
+          "土蔵群は江戸期に遡る地区において希少な建物で、主屋建築の際に2棟ごとに大屋根をかける改修を施し、主屋に合わせて意匠を整えた。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治33年の大火後、主屋の再建とともに屋敷構えを整えた。",
+          "主屋は土蔵造とし、両側面に煉瓦造の防火側壁を建てる。",
+          "黒漆喰塗仕上げの重厚な外観に、大棟や庇周り、鋳物の庇柱等に細やかな装飾を施し、内部の座敷も瀟洒な意匠とする。",
+          "離れ座敷及び台所は、隣接する主屋と一体に整備され、開口に防火戸を用いる等、防火に配慮する。"
+        ],
+        "officialFields": {
+          "building": "離れ座敷及び台所",
+          "date": "明治35頃",
+          "era": "明治",
+          "structure": "木造、建築面積110.97m2、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005605",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005605"
+      }
+    ],
     "status": "licensed_candidate"
   },
   "facility:hk-directory-20261209-084": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-084",
     "lastChecked": "2026-12-09T14:55:25+00:00",
     "name": "清里町郷土資料館",
@@ -211,11 +596,13 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1076": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1076",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "長野遺跡",
@@ -228,11 +615,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1939/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2453": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2453",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "竹﨑家住宅（高田屋）　主屋 離れ 蔵",
@@ -245,11 +634,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3446/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4383": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4383",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "多聞寺跡",
@@ -262,6 +653,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5344/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

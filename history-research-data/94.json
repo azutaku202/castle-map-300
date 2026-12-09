@@ -2,6 +2,7 @@
   "castle:260": {
     "area": "ドイツ",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:260",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "プファルツ城",
@@ -12,13 +13,36 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%97%E3%83%95%E3%82%A1%E3%83%AB%E3%83%84%E5%9F%8E%22+%E3%83%89%E3%82%A4%E3%83%84&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%95%E3%82%A1%E3%83%AB%E3%83%84%E5%9F%8E",
+        "credit": "日本語版Wikipedia「プファルツ城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1327年、神聖ローマ皇帝ルートヴィヒ4世がライン川の通行税徴収のため、税関施設として中州に建設した。"
+        ],
+        "digest": "09382c86385a1c26590414f17bae7517e50130b1ea4cec2cb2bf21dbca50bbd0",
+        "historyEvidence": [
+          "1327年、神聖ローマ皇帝ルートヴィヒ4世がライン川の通行税徴収のため、税関施設として中州に建設した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106026419,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106026419"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:263": {
     "area": "ドイツ",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:263",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "ライヒスブルク城",
@@ -31,11 +55,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%A9%E3%82%A4%E3%83%92%E3%82%B9%E3%83%96%E3%83%AB%E3%82%AF%E5%9F%8E%22+%E3%83%89%E3%82%A4%E3%83%84&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-184047-0070": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-184047-0070",
     "lastChecked": "2026-12-09T14:55:29+00:00",
     "name": "鉢伏城跡",
@@ -49,11 +75,13 @@
         "url": "https://www.town.minamiechizen.lg.jp/kurasi/103/128/p001083.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232211-0119": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232211-0119",
     "lastChecked": "2026-12-09T14:43:07+00:00",
     "name": "島田氏陣屋跡",
@@ -66,11 +94,13 @@
         "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shi-shiseki.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-332038-0108": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332038-0108",
     "lastChecked": "2026-12-09T14:47:11+00:00",
     "name": "医王山城跡",
@@ -83,11 +113,13 @@
         "url": "https://www.city.tsuyama.lg.jp/common/photo/free/files/13462/202007311642500301418.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-352012-0029": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-352012-0029",
     "lastChecked": "2026-12-09T14:47:04+00:00",
     "name": "涌田青井の台場",
@@ -100,15 +132,17 @@
         "url": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/71585.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-382078-0096": {
     "area": "愛媛県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-382078-0096",
-    "lastChecked": "2026-12-09T14:57:33+00:00",
+    "lastChecked": "2026-12-09T15:01:50+00:00",
     "name": "笹の森城跡",
-    "nextCheck": "2026-12-09T15:57:33+00:00",
+    "nextCheck": "2026-12-17T15:01:50+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -124,13 +158,25 @@
         "requestedUrl": "https://www.city.ozu.ehime.jp/site/bunkazai/11560.html",
         "status": "directory_only",
         "url": "https://www.city.ozu.ehime.jp/site/bunkazai/11560.html"
+      },
+      {
+        "digest": "1f4fbfbaa8649a8c22b81de9d7254e0b4e9863086108b5227cc0456272cab597",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.ozu.ehime.jp/site/bunkazai/48337.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "笹の森城跡 - わがまちの文化財 - 大洲市ホームページ",
+        "url": "https://www.city.ozu.ehime.jp/site/bunkazai/48337.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-879": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-879",
     "lastChecked": "2026-12-09T14:35:06+00:00",
     "name": "坂戸城跡",
@@ -171,13 +217,56 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/879"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%9D%82%E6%88%B8%E5%9F%8E",
+        "credit": "日本語版Wikipedia「坂戸城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "中世越後の魚沼郡南部（南魚沼郡）には上田荘があり、鎌倉時代頃には清和源氏流新田氏一族の勢力下にあって、当時、荘の中心を扼する坂戸山に城郭が築かれていたものとも推定されるが、本格的な造営は南北朝時代にはいって以降のことと考えられている。",
+          "南北朝動乱において、北朝方に立った上杉氏は、越後国南部から南朝方に属した新田氏らを放逐し、上杉憲顕のときに越後の守護に任じられたが、その家臣長尾高景の一族の者が、文和年間（1352年-1355年）に上田荘を領し、上田長尾氏を称して、坂戸山を居城にしたと伝承される。",
+          "守護代長尾為景は、永正4年（1507年）、越後の国人衆を糾合して守護上杉房能を排斥し、永正7年（1510年）には関東管領上杉顕定をも長森原の戦いにおいて敗死させて越後一国に覇を唱えた。",
+          "上田長尾氏は守護代長尾氏に対して一定の独立性を保持したものの、為景の死後、長尾景虎（上杉謙信）が越後国主となるにおよび、天文20年（1551年）には上田長尾氏の長尾政景が上杉謙信に坂戸城を包囲され、謙信に誓詞を提出して、その軍門に降ったとされる。",
+          "なお、その後、政景は立身するものの、永禄7年（1564年）、付近の野尻池にて琵琶嶋城主宇佐美定満（下平吉長とも）との舟遊び中に定満とともに死去している。",
+          "景勝は、天正10年（1582年）に越中方面で織田信長の軍勢と交戦しており、その際、上野国厩橋城（群馬県前橋市）から越後に侵入した滝川一益の軍勢とも戦っているが坂戸城は持ちこたえている。"
+        ],
+        "digest": "6a38a0954d6f29140bb73761288ac6681cba88a79023a496570ee599f1606047",
+        "historyEvidence": [
+          "坂戸山山頂（標高634メートル）に本丸、麓に平時の居館跡の遺構が見られ、魚野川をはさんで、三国街道を見下ろす交通上の要地に位置する。",
+          "上田長尾氏の城として知られており、長尾政景や上杉景勝の居城でもある。",
+          "中世越後の魚沼郡南部（南魚沼郡）には上田荘があり、鎌倉時代頃には清和源氏流新田氏一族の勢力下にあって、当時、荘の中心を扼する坂戸山に城郭が築かれていたものとも推定されるが、本格的な造営は南北朝時代にはいって以降のことと考えられている。",
+          "南北朝動乱において、北朝方に立った上杉氏は、越後国南部から南朝方に属した新田氏らを放逐し、上杉憲顕のときに越後の守護に任じられたが、その家臣長尾高景の一族の者が、文和年間（1352年-1355年）に上田荘を領し、上田長尾氏を称して、坂戸山を居城にしたと伝承される。",
+          "守護代長尾為景は、永正4年（1507年）、越後の国人衆を糾合して守護上杉房能を排斥し、永正7年（1510年）には関東管領上杉顕定をも長森原の戦いにおいて敗死させて越後一国に覇を唱えた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "坂戸山山頂（標高634メートル）に本丸、麓に平時の居館跡の遺構が見られ、魚野川をはさんで、三国街道を見下ろす交通上の要地に位置する。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110830090,
+        "schoolConnections": [
+          {
+            "evidence": "中世越後の魚沼郡南部（南魚沼郡）には上田荘があり、鎌倉時代頃には清和源氏流新田氏一族の勢力下にあって、当時、荘の中心を扼する坂戸山に城郭が築かれていたものとも推定されるが、本格的な造営は南北朝時代にはいって以降のことと考えられている。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "中世越後の魚沼郡南部（南魚沼郡）には上田荘があり、鎌倉時代頃には清和源氏流新田氏一族の勢力下にあって、当時、荘の中心を扼する坂戸山に城郭が築かれていたものとも推定されるが、本格的な造営は南北朝時代にはいって以降のことと考えられている。",
+            "topic": "南北朝の動乱"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110830090"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003950": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003950",
     "lastChecked": "2026-12-09T14:44:58+00:00",
     "name": "八ツ沢発電所施設 第一号開渠",
@@ -189,11 +278,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003950"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004290": {
     "area": "宮崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004290",
     "lastChecked": "2026-12-09T14:55:41+00:00",
     "name": "旧吉松家住宅 主屋",
@@ -234,21 +325,373 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004290"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004619": {
+    "area": "愛媛県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004619",
+    "lastChecked": "2026-12-09T15:01:51+00:00",
+    "name": "日土小学校 中校舎",
+    "nextCheck": "2026-12-11T15:01:51+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治八年に啓蒙学校として創立、同四十二年に日土尋常小学校と改称し、翌年、現在地に校舎を新築、移転した。",
+          "武蔵高等工科学校(現東京都市大学)で蔵田周忠に師事し、昭和十年に土浦亀城建築設計事務所に入所、同二十二年十月に八幡浜市役所土木課建築係に採用、図書館、学校、病院などの公共建築を設計した。",
+          "昭和三十五年に松山市に建築設計事務所を開設し、以後は民間の建築家として活躍した。"
+        ],
+        "digest": "cc1a26f300f76d612981272239ae9dc2aa11dbbf8d10344629d129468ff93fd7",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治八年に啓蒙学校として創立、同四十二年に日土尋常小学校と改称し、翌年、現在地に校舎を新築、移転した。",
+          "改築設計は八幡浜市土木課建築係の松村正恒である。",
+          "武蔵高等工科学校(現東京都市大学)で蔵田周忠に師事し、昭和十年に土浦亀城建築設計事務所に入所、同二十二年十月に八幡浜市役所土木課建築係に採用、図書館、学校、病院などの公共建築を設計した。",
+          "昭和三十五年に松山市に建築設計事務所を開設し、以後は民間の建築家として活躍した。",
+          "屋根は緩勾配の切妻造スレート瓦葺で、北側廊下は一段低く鉄板葺とするが、西端部では棟を高めて廊下幅まで一体の屋根とする。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "屋根は緩勾配の切妻造スレート瓦葺で、北側廊下は一段低く鉄板葺とするが、西端部では棟を高めて廊下幅まで一体の屋根とする。",
+          "構造は、木造軸組の要所に鉄骨を用いた混構造で、二階床梁に鉄骨トラスを用いて天井高を確保し、柱間には丸鋼材を中央の円環で引いた筋交いを入れて剛性を高める。",
+          "二階廊下では廊下屋根と本屋屋根の間も窓とする。",
+          "屋根は切妻造スレート瓦葺で、北側中庭上部を切り明ける。"
+        ],
+        "officialFields": {
+          "building": "中校舎",
+          "date": "昭和31年",
+          "era": "昭和",
+          "structure": "木造、建築面積375.80m2、二階建、切妻造、スレート葺一部鉄板葺、南面鉄骨階段附属",
+          "year": "1956"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004619",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004619"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005131": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005131",
+    "lastChecked": "2026-12-09T15:12:46+00:00",
+    "name": "松榮家住宅 オモ蔵",
+    "nextCheck": "2026-12-11T15:12:46+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "c63bbc98c236a9ed333891c7d5c02bc8b53286d7122890deda38c82b5431f567",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋と,後方に並ぶオモ蔵,新蔵は明治44年に上棟され,2棟の蔵は大きな鞘で一体的に覆われている。",
+          "平面計画や優れた空間構成に,近代佐渡における町家建築の発展形態を示す,雄大かつ上質な住宅として,高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋と,後方に並ぶオモ蔵,新蔵は明治44年に上棟され,2棟の蔵は大きな鞘で一体的に覆われている。",
+          "主屋の平面構成は佐渡の町家の基本形式にならいながら,重厚な軸部やオエと土間の広壮な吹抜など,雄大な内部空間を実現している。"
+        ],
+        "officialFields": {
+          "building": "オモ蔵",
+          "date": "明治44",
+          "era": "明治",
+          "structure": "土蔵造、建築面積39.13m2、二階建",
+          "year": "1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005131",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005131"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005300": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005300",
+    "lastChecked": "2026-12-09T15:15:31+00:00",
+    "name": "犬伏家住宅 乾蔵",
+    "nextCheck": "2026-12-11T15:15:31+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "藍の取引により財を築き,江戸時代後期から薬の製造・販売を営んだ。",
+          "吉野川の改修工事で敷地の一部が堤防用地となったため敷地を造成し,昭和6年から16年までに全体を建て替えた。"
+        ],
+        "digest": "ac3637b9c77eb711a971767ddf3c72169ce017a665bb31401cafa61769e2b041",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "藍の取引により財を築き,江戸時代後期から薬の製造・販売を営んだ。",
+          "吉野川の改修工事で敷地の一部が堤防用地となったため敷地を造成し,昭和6年から16年までに全体を建て替えた。",
+          "主屋の二階を積極的に居室化し,平面計画や構造技術においても近代的特徴を示す。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋の二階を積極的に居室化し,平面計画や構造技術においても近代的特徴を示す。",
+          "周囲より一段高く宅地を造成し,主屋を中心に土蔵群で囲む屋敷構えや,本瓦葺の多用など当地域の伝統を継承している。",
+          "宅地内の井戸等のほか,土地を併せて指定して保存を図る。"
+        ],
+        "officialFields": {
+          "building": "乾蔵",
+          "date": "昭和7年",
+          "era": "昭和",
+          "structure": "土蔵造、建築面積五七・九二平方メートル、二階建、本瓦葺、 北西隅五番蔵間土塀附属、本瓦葺",
+          "year": "1932"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005300",
+        "schoolConnections": [
+          {
+            "evidence": "藍の取引により財を築き,江戸時代後期から薬の製造・販売を営んだ。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005300"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005455": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005455",
+    "lastChecked": "2026-12-09T15:18:26+00:00",
+    "name": "富岡家住宅 主屋",
+    "nextCheck": "2026-12-11T15:18:26+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、明治8年頃の建築で、2階正面をベランダとし、アーチ付のガラス戸を建て、饅頭形の柱頭飾りの円柱を立てる等、典型的な擬洋風の意匠を持つ。",
+          "明治26年頃建築の書院は書院造の構えで、高い天井高等に近代和風の特質が認められる。"
+        ],
+        "digest": "5fe14c00cc93219636ee072baa7b6190f7e4fc3a127efdda2638976f613954a1",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は、明治8年頃の建築で、2階正面をベランダとし、アーチ付のガラス戸を建て、饅頭形の柱頭飾りの円柱を立てる等、典型的な擬洋風の意匠を持つ。",
+          "国内最古級の擬洋風住宅であり、藤村治世における洋風建築推進の住宅版と考えられ、歴史的に重要である。",
+          "明治26年頃建築の書院は書院造の構えで、高い天井高等に近代和風の特質が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、明治8年頃の建築で、2階正面をベランダとし、アーチ付のガラス戸を建て、饅頭形の柱頭飾りの円柱を立てる等、典型的な擬洋風の意匠を持つ。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "明治8頃",
+          "era": "明治",
+          "structure": "木造、建築面積111.55m2、二階建、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005455",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005455"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-1062": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:bunka-102-1062",
+    "lastChecked": "2026-12-09T15:22:35+00:00",
+    "name": "旧太田脇本陣林家住宅（岐阜県美濃加茂市太田町） 表門",
+    "nextCheck": "2026-12-11T15:22:35+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "770b9cec9ddf5757a90f97a7b6691e8efd07acf696a393d17c7eb52ed585ff0f",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧中山道の脇本陣で主屋に脇本陣座敷が付設される。",
+          "主屋は両妻に卯建をあげる切妻造二階建の大型住居で、脇本陣として年代も古く貴重な遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧中山道の脇本陣で主屋に脇本陣座敷が付設される。",
+          "主屋は両妻に卯建をあげる切妻造二階建の大型住居で、脇本陣として年代も古く貴重な遺構である。"
+        ],
+        "officialFields": {
+          "building": "表門",
+          "date": "天保2",
+          "era": "江戸末期",
+          "structure": "棟門、桟瓦葺",
+          "year": "1831"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/1062",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1062"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3574": {
+    "area": "熊本県",
+    "attempts": 0,
+    "id": "facility:bunka-102-3574",
+    "name": "八千代座",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%8D%83%E4%BB%A3%E5%BA%A7",
+        "credit": "日本語版Wikipedia「八千代座」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1910年（明治43年）に建設された。"
+        ],
+        "digest": "d40e4e1f129470db12b7835d093f2dcd46ba455830a90124f7bd8b9c56978c88",
+        "historyEvidence": [
+          "1910年（明治43年）に建設された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 105780561,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=105780561"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2118": {
+    "area": "鳥取県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2118",
+    "name": "斎尾廃寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%96%8E%E5%B0%BE%E5%BB%83%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「斎尾廃寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "斎尾廃寺跡（さいのおはいじあと）は、鳥取県東伯郡琴浦町槻下にある飛鳥時代後期から奈良時代の寺院跡。"
+        ],
+        "digest": "853d0cfcacbf9b92bf5618721c81f607ec403d3e5a9a232bbccb28017a700863",
+        "historyEvidence": [
+          "斎尾廃寺跡（さいのおはいじあと）は、鳥取県東伯郡琴浦町槻下にある飛鳥時代後期から奈良時代の寺院跡。",
+          "金堂と塔については土壇と礎石が残り、講堂の礎石と中門の土壇も遺存している。",
+          "白鳳時代創建の山陰を代表する寺跡である。",
+          "遺構の残存状況が良好であることなどから、山陰地方で唯一の国指定の特別史跡となっている。",
+          "遺跡からは瓦や土器類が多数出土しており、琴浦町生涯学習センター「まなびタウンとうはく」や現地近くの「白鳳館」に寺院の再現模型や出土品の一部が展示されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "金堂と塔については土壇と礎石が残り、講堂の礎石と中門の土壇も遺存している。",
+          "遺構の残存状況が良好であることなどから、山陰地方で唯一の国指定の特別史跡となっている。",
+          "遺跡からは瓦や土器類が多数出土しており、琴浦町生涯学習センター「まなびタウンとうはく」や現地近くの「白鳳館」に寺院の再現模型や出土品の一部が展示されている。",
+          "軒丸瓦は紀寺跡、軒平瓦は法隆寺の瓦と文様が共通している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111868088,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111868088"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3267": {
+    "area": "山形県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3267",
+    "name": "下小松古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%B0%8F%E6%9D%BE%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「下小松古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "下小松古墳群の築造は、4世紀前半以来散発的に継続し、5世紀後半から6世紀にかけて広がりを見せ最盛期を迎える。",
+          "その密度において置賜盆地に点在する古墳群の中核をなし、古墳時代を通じて東北経営のあり方を示す重要な古墳群である。"
+        ],
+        "digest": "f0be38101d2d441e2315d65327b26657d6c573bae4d1fe6727eef4853d8abb78",
+        "historyEvidence": [
+          "下小松古墳群（しもこまつこふんぐん）は、山形県東置賜郡川西町にある古墳群。",
+          "北から陣が峰・永松寺・薬師沢・鷹待場・小森山・尼が沢の6支群に分けられ、古墳の総数は202基に及ぶ。",
+          "この中には21基の前方後円（方）墳が含まれており、山形県内の半数以上の前方後円墳が集中している。",
+          "下小松古墳群の築造は、4世紀前半以来散発的に継続し、5世紀後半から6世紀にかけて広がりを見せ最盛期を迎える。",
+          "その密度において置賜盆地に点在する古墳群の中核をなし、古墳時代を通じて東北経営のあり方を示す重要な古墳群である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "この中には21基の前方後円（方）墳が含まれており、山形県内の半数以上の前方後円墳が集中している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 89116627,
+        "schoolConnections": [
+          {
+            "evidence": "その密度において置賜盆地に点在する古墳群の中核をなし、古墳時代を通じて東北経営のあり方を示す重要な古墳群である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=89116627"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-192-6215": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-192-6215",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T15:00:54+00:00",
     "name": "豊後森藩資料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-09T16:00:54+00:00",
+    "observations": [
+      {
+        "digest": "19719943a105ad04ad84092eba3c06633f74d2612f578e987e9bca88cd8f89d4",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.kusu.oita.jp/choseijoho/machinoshisetsuichiran/6/1729.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "豊後森藩資料館／玖珠町",
+        "url": "https://www.town.kusu.oita.jp/choseijoho/machinoshisetsuichiran/6/1729.html"
+      },
+      {
+        "digest": "c3fc9bb248a98e880e877f58adcaf534e057e5979f41f35c2adab673c4f2d270",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.kusu.oita.jp/soshiki/shakaikyoikuka/2/3/4/3462.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "御城印／玖珠町",
+        "url": "https://www.town.kusu.oita.jp/soshiki/shakaikyoikuka/2/3/4/3462.html"
+      }
+    ],
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:guide-56-6107": {
     "area": "兵庫県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-56-6107",
     "lastChecked": "2026-12-09T14:58:02+00:00",
     "name": "情報館 天空の城",
@@ -265,15 +708,17 @@
         "url": "https://www.city.asago.hyogo.jp/soshiki/24/1578.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-029": {
     "area": "北海道",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-029",
-    "lastChecked": "2026-12-09T14:58:30+00:00",
+    "lastChecked": "2026-12-09T15:01:56+00:00",
     "name": "苫小牧市美術博物館",
-    "nextCheck": "2026-12-09T15:58:30+00:00",
+    "nextCheck": "2026-12-17T15:01:56+00:00",
     "observations": [
       {
         "discovered": [],
@@ -299,13 +744,66 @@
         "requestedUrl": "https://www.city.tomakomai.hokkaido.jp/",
         "status": "directory_only",
         "url": "https://www.city.tomakomai.hokkaido.jp/"
+      },
+      {
+        "digest": "5ad8fa4c14944bf9a2f0629cd35c6775d80213f8ce4acb5d6a4580594a29639d",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tomakomai.hokkaido.jp/hakubutsukan/tenrankai/tanoshimi.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "苫小牧市美術博物館",
+        "url": "https://www.city.tomakomai.hokkaido.jp/hakubutsukan/tenrankai/tanoshimi.html"
+      },
+      {
+        "digest": "0d900c9f2f8b0fdb134bd434a6c8d5192d2c822a29770ef23fe08869450e50e8",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.tomakomai.hokkaido.jp/hakubutsukan/tenrankai/tudurue.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "苫小牧市美術博物館",
+        "url": "https://www.city.tomakomai.hokkaido.jp/hakubutsukan/tenrankai/tudurue.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8B%AB%E5%B0%8F%E7%89%A7%E5%B8%82%E7%BE%8E%E8%A1%93%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「苫小牧市美術博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "前身の苫小牧博物館に美術館を併設し2013年にリニューアルオープンした。",
+          "1960年 - 市立苫小牧図書館に郷土博物館室を設置。",
+          "1970年 - 苫小牧市青少年センターに博物・科学展示を設置。",
+          "1973年 - 苫小牧創建百年を記念し郷土博物館計画を決定。",
+          "1983年 - 苫小牧市博物館の建設基本計画を決定。",
+          "1985年11月9日 - 苫小牧市博物館開館。"
+        ],
+        "digest": "6c37648c138ee142a131900e469803a5a88aafe5f055cba9b2a05340da4cf54a",
+        "historyEvidence": [
+          "前身の苫小牧博物館に美術館を併設し2013年にリニューアルオープンした。",
+          "1960年 - 市立苫小牧図書館に郷土博物館室を設置。",
+          "1970年 - 苫小牧市青少年センターに博物・科学展示を設置。",
+          "1973年 - 苫小牧創建百年を記念し郷土博物館計画を決定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1970年 - 苫小牧市青少年センターに博物・科学展示を設置。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 105995469,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=105995469"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-032": {
     "area": "北海道",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-032",
     "lastChecked": "2026-12-09T14:58:02+00:00",
     "name": "伊達市北黄金貝塚情報センター",
@@ -325,11 +823,13 @@
         "url": "https://www.city.date.hokkaido.jp/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m84-kagawa-stone": {
     "area": "香川県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m84-kagawa-stone",
     "lastChecked": "2026-12-09T14:57:35+00:00",
     "name": "高松市石の民俗資料館",
@@ -349,11 +849,13 @@
         "url": "https://www.city.takamatsu.kagawa.jp/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m84-kyuhaku": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-kyuhaku",
     "lastChecked": "2026-12-09T14:45:20+00:00",
     "name": "九州国立博物館",
@@ -367,23 +869,62 @@
         "structuredEvents": [],
         "title": "九州国立博物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%B7%9E%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%B7%9E%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「九州国立博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "独立行政法人国立文化財機構が運営する博物館の1つで、2005年10月16日に開館。",
+          "2020年3月31日時点で、国宝4件、重要文化財42件を含む収蔵品の総数は1,279件。",
+          "1893年7月 - 江藤正澄・西高辻信厳（太宰府天満宮宮司）・吉嗣拝山が菅公千年祭記念の「鎮西博物館」設置を計画。",
+          "1896年 - 『鎮西博物館歴史参考之備品』が発表される。",
+          "1899年2月 - 岡倉覚三（天心）が、古来からの外交の要としての九州に注目し、歴史討究のための九州博物館の必要性を主張。",
+          "1899年9月29日 - 『福岡日日新聞』（現在の『西日本新聞』）紙上に森鷗外の「我をして九州の富人たらしめば」が掲載される。"
+        ],
+        "digest": "6bc659e486a3764b15ee0737eb4f99bff5133b53d063f6dd7cebd003d7758a0b",
+        "historyEvidence": [
+          "独立行政法人国立文化財機構が運営する博物館の1つで、2005年10月16日に開館。",
+          "太宰府天満宮裏で、同宮所有の丘陵地に建設された。",
+          "2020年3月31日時点で、国宝4件、重要文化財42件を含む収蔵品の総数は1,279件。",
+          "1893年7月 - 江藤正澄・西高辻信厳（太宰府天満宮宮司）・吉嗣拝山が菅公千年祭記念の「鎮西博物館」設置を計画。",
+          "展示品として須恵器器台や石包丁・狛犬などが図示されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "展示品として須恵器器台や石包丁・狛犬などが図示されている。",
+          "2007年10月31日　天皇・皇后が常設展示を視察",
+          "2010年7月9日　国宝「奈良県藤ノ木古墳出土品」のうち、馬具「鉄地金銅張鐘形杏葉」1箇が、特別展に係る輸送中に毀損。",
+          "その他−屋根：チタン製(三晃金属工業施工・新日鐵住金製チタンTranTixxii）ブルー発色"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111493223,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111493223"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-041009-0002": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-041009-0002",
     "lastChecked": "2026-12-09T14:45:22+00:00",
     "name": "善応寺横穴古墳群",
     "nextCheck": "2026-12-11T14:45:22+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2222": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2222",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "橘寺",
@@ -394,13 +935,50 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3153/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3153/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A9%98%E5%AF%BA",
+        "credit": "日本語版Wikipedia「橘寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "当寺がある地には欽明天皇の別宮・橘の宮があって、聖徳太子はここで敏達天皇元年（572年）に用明天皇の子として生まれたとされている。",
+          "その後、推古天皇14年（606年）7月に天皇の命によって聖徳太子が橘の宮を寺に改めたといい、これが当寺の始まりであるとされている。",
+          "『日本書紀』天武天皇9年（680年）4月条に、「橘寺尼房失火、以焚十房」（橘寺の尼房で火災があり、十房を焼いた）とあるのが文献上の初見である。",
+          "考古学的には、当寺出土の古瓦のうち創建瓦とみられる複弁蓮華文軒丸瓦は7世紀第1四半期に位置付けられ、当寺の創建はこの頃とみられる。",
+          "ただし、この時期の瓦の出土は少なく、本格的な造営が行われたのは7世紀半ば以降とみられる。"
+        ],
+        "digest": "bef3a75791e0cb87d6760af32f906dca6bf8a2be105a6064e00d6200513981b5",
+        "historyEvidence": [
+          "当寺がある地には欽明天皇の別宮・橘の宮があって、聖徳太子はここで敏達天皇元年（572年）に用明天皇の子として生まれたとされている。",
+          "その後、推古天皇14年（606年）7月に天皇の命によって聖徳太子が橘の宮を寺に改めたといい、これが当寺の始まりであるとされている。",
+          "また、当寺は聖徳太子建立七大寺の1つとされている。",
+          "しかし、史実としては当寺の創建年代は不明である。",
+          "『日本書紀』天武天皇9年（680年）4月条に、「橘寺尼房失火、以焚十房」（橘寺の尼房で火災があり、十房を焼いた）とあるのが文献上の初見である。",
+          "考古学的には、当寺出土の古瓦のうち創建瓦とみられる複弁蓮華文軒丸瓦は7世紀第1四半期に位置付けられ、当寺の創建はこの頃とみられる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "考古学的には、当寺出土の古瓦のうち創建瓦とみられる複弁蓮華文軒丸瓦は7世紀第1四半期に位置付けられ、当寺の創建はこの頃とみられる。",
+          "ただし、この時期の瓦の出土は少なく、本格的な造営が行われたのは7世紀半ば以降とみられる。",
+          "当寺の北側には官寺の川原寺が位置するが、当寺出土瓦に川原寺創建瓦との同笵品がみられること、川原寺の伽藍中軸線が当寺北門の中軸線と一致することなどから、僧寺（男僧の寺）である川原寺に対する尼寺として当寺が建立されたとする説もある（前述の『書紀』の「尼房」という記載から、当時の橘寺は尼寺であったことがわかる）。",
+          "発掘調査の結果、当初の建物は東を正面として中門、塔、金堂、講堂が東西に一直線に並ぶ、四天王寺式。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111566547,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111566547"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-2350": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2350",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "劔神社本殿",
@@ -413,6 +991,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3281/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

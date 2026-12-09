@@ -2,6 +2,7 @@
   "castle:270": {
     "area": "フィンランド",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:270",
     "lastChecked": "2026-12-09T14:56:19+00:00",
     "name": "スオメンリンナ",
@@ -21,11 +22,13 @@
         "url": "https://whc.unesco.org/en/list/583/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-032042-0057": {
     "area": "岩手県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-032042-0057",
     "lastChecked": "2026-12-09T14:56:29+00:00",
     "name": "新堀城址",
@@ -43,17 +46,57 @@
         "requestedUrl": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019886/bunkazai/1002085.html",
         "status": "directory_only",
         "url": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019886/bunkazai/1002085.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%A0%80%E5%9F%8E_%28%E9%99%B8%E5%A5%A5%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「新堀城 (陸奥国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "築城年代は不明だが、陸奥国稗貫郡新堀村に所在した室町時代〜戦国時代の武将・新堀氏の本拠地とされる。",
+          "天正18年（1590年）に豊臣秀吉の奥州仕置によって稗貫氏が滅亡し、新堀氏一族は離散したが、新堀作兵義広は南部氏に降り200石を給された。",
+          "天正20年（1592年）の『諸城破却書上』では「新堀 山城　江刺 兵庫 持分」と記載されており、郡東の抑えとして江刺氏に任されていたことが窺える。"
+        ],
+        "digest": "e18e68438c4835170b116ab7ed3e96086a263f0075aa7633b3592af0adabe8e8",
+        "historyEvidence": [
+          "築城年代は不明だが、陸奥国稗貫郡新堀村に所在した室町時代〜戦国時代の武将・新堀氏の本拠地とされる。",
+          "天正18年（1590年）に豊臣秀吉の奥州仕置によって稗貫氏が滅亡し、新堀氏一族は離散したが、新堀作兵義広は南部氏に降り200石を給された。",
+          "天正20年（1592年）の『諸城破却書上』では「新堀 山城　江刺 兵庫 持分」と記載されており、郡東の抑えとして江刺氏に任されていたことが窺える。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111364129,
+        "schoolConnections": [
+          {
+            "evidence": "築城年代は不明だが、陸奥国稗貫郡新堀村に所在した室町時代〜戦国時代の武将・新堀氏の本拠地とされる。",
+            "topic": "室町時代の社会"
+          },
+          {
+            "evidence": "築城年代は不明だが、陸奥国稗貫郡新堀村に所在した室町時代〜戦国時代の武将・新堀氏の本拠地とされる。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "天正18年（1590年）に豊臣秀吉の奥州仕置によって稗貫氏が滅亡し、新堀氏一族は離散したが、新堀作兵義広は南部氏に降り200石を給された。",
+            "topic": "豊臣秀吉の全国統一"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111364129"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-102083-0103": {
     "area": "群馬県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-102083-0103",
-    "lastChecked": "2026-12-09T14:59:40+00:00",
+    "lastChecked": "2026-12-09T15:01:54+00:00",
     "name": "白井城址",
-    "nextCheck": "2026-12-09T15:59:40+00:00",
+    "nextCheck": "2026-12-17T15:01:54+00:00",
     "observations": [
       {
         "discovered": [
@@ -71,13 +114,67 @@
         "requestedUrl": "https://www.city.shibukawa.lg.jp/kankou/000373/000375/p000291.html",
         "status": "directory_only",
         "url": "https://www.city.shibukawa.lg.jp/kankou/000373/000375/p000291.html"
+      },
+      {
+        "digest": "752b1efc3c7cd6cd8dbea23f8cda23952918562d0af63ba4dbd624f06f6d48ba",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.shibukawa.lg.jp/faq/000825/000844/p003552.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "（Q＆A）「白井城址」の行き方を教えてください | 渋川市公式ホームページ",
+        "url": "https://www.city.shibukawa.lg.jp/faq/000825/000844/p003552.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%99%BD%E4%BA%95%E5%9F%8E",
+        "credit": "日本語版Wikipedia「白井城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "白井城（しろいじょう）は、群馬県渋川市白井にあった室町時代から江戸時代初期の崖端城（日本の城）。",
+          "しかし、景春の孫景誠が大永7年（1527年）に家臣に暗殺され、城主は総社長尾氏から長尾憲景が入り白井長尾氏を継いだものの勢力が減退、長野氏などに圧迫されるようになった。",
+          "吾妻郡の攻略を担当した武田家臣の真田幸綱（幸隆）・信綱により、永禄3年（1567年）3月に白井城は落城した。",
+          "その後、白井長尾氏が白井城を奪回するが、天正6年（1578年）3月に越後で上杉謙信没後に、上杉景勝・上杉景虎間で家督を巡る御館の乱が発生する。",
+          "御館の乱において、相模国の後北条氏・上州武士の支持する上杉景虎が天正7年（1579年）3月24日に敗死し、上杉景勝は武田氏と甲越同盟を結んだ。",
+          "天正10年（1582年）3月、武田氏は織田・徳川連合軍の侵攻により滅亡すると、上杉憲景は後北条氏に属し、憲景死後に子の政景が城主となった。"
+        ],
+        "digest": "b8441e5dc43b05d2c6856c468a82ba2505bf776e237c9e4c5c8c8487fd7b127c",
+        "historyEvidence": [
+          "白井城（しろいじょう）は、群馬県渋川市白井にあった室町時代から江戸時代初期の崖端城（日本の城）。",
+          "しかし、景春の孫景誠が大永7年（1527年）に家臣に暗殺され、城主は総社長尾氏から長尾憲景が入り白井長尾氏を継いだものの勢力が減退、長野氏などに圧迫されるようになった。",
+          "吾妻郡の攻略を担当した武田家臣の真田幸綱（幸隆）・信綱により、永禄3年（1567年）3月に白井城は落城した。",
+          "その後、白井長尾氏が白井城を奪回するが、天正6年（1578年）3月に越後で上杉謙信没後に、上杉景勝・上杉景虎間で家督を巡る御館の乱が発生する。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108704839,
+        "schoolConnections": [
+          {
+            "evidence": "白井城（しろいじょう）は、群馬県渋川市白井にあった室町時代から江戸時代初期の崖端城（日本の城）。",
+            "topic": "室町時代の社会"
+          },
+          {
+            "evidence": "関ヶ原の戦いののち慶長6年（1601年）に武蔵国から松平康長が入り、慶長7年（1602年）には井伊直孝が1万石で藩主になり、元和2年（1616年）直孝が本家を継ぐため転出すると西尾忠永が2万石で入り、元和4年（1618年）、本多康重の次男の本多紀貞が1万石で取り立てられた。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          },
+          {
+            "evidence": "白井城（しろいじょう）は、群馬県渋川市白井にあった室町時代から江戸時代初期の崖端城（日本の城）。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108704839"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-162108-0186": {
     "area": "富山県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-162108-0186",
     "lastChecked": "2026-12-09T14:56:44+00:00",
     "name": "野尻城跡",
@@ -98,13 +195,57 @@
         "structuredEvents": [],
         "title": "南砺市文化芸術アーカイブズ",
         "url": "https://culture-archives.city.nanto.toyama.jp/culture/bunkazai/bunkazai0188/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%B0%BB%E5%9F%8E_%28%E8%B6%8A%E4%B8%AD%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「野尻城 (越中国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|300px|応安2年（1369年）の砺波郡侵攻図。",
+          "鎌倉時代以前は、『平家物語』等で木曾義仲と共に平家と戦ったとの記録がある豪族野尻氏が拠っていたと云う。",
+          "しかし、1221年（承久3年）に起きた承久の乱で京方についた石黒一族は弱体化し、津軽方面に移住した石黒浄覚の一族に代わってこの地方に入ったのが波多野時光であった。",
+          "鎌倉時代、小矢部川水運を通じて経済的に繁栄した波多野系野尻氏は北条氏に忠実で、南北朝期初頭には越中国守護名越時有の子名越時兼と共に中先代の乱に参加している。",
+          "正平年間（1346年 - 1370年）に入ると足利政権内部で足利直義一派と高師直一派の対立が深刻となり（観応の擾乱）、1349年8月に起こった高師直による御所巻の際には、「波多野下野守」なる人物が足利直義の下に参上したとされる。",
+          "これに関連して文和3年（1354年）付けの将軍家御判御教書には「越中野尻荘波多野下野守の地頭職を加賀国守護富樫氏春に与える」旨の記録が残っており、この頃野尻氏（＝越中波多野氏）は直義派の有力な武将であったこと、それ故に地頭職を師直派の富樫家に与える措置がなされたことが分かる。"
+        ],
+        "digest": "df13eb82d4ad5de6efd7bd355aa3345ca1df58a8abf8f08c4dcf776f62edb0cb",
+        "historyEvidence": [
+          "thumb|300px|応安2年（1369年）の砺波郡侵攻図。",
+          "鎌倉時代以前は、『平家物語』等で木曾義仲と共に平家と戦ったとの記録がある豪族野尻氏が拠っていたと云う。",
+          "しかし、1221年（承久3年）に起きた承久の乱で京方についた石黒一族は弱体化し、津軽方面に移住した石黒浄覚の一族に代わってこの地方に入ったのが波多野時光であった。",
+          "野尻地方は小矢部川上流域の諸支流が合流する越中西部の水運の要衝であり、鎌倉幕府に反抗的な石黒一族に対する抑えとして波多野氏が送り込まれたものとみられる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109534079,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉時代以前は、『平家物語』等で木曾義仲と共に平家と戦ったとの記録がある豪族野尻氏が拠っていたと云う。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "鎌倉時代、小矢部川水運を通じて経済的に繁栄した波多野系野尻氏は北条氏に忠実で、南北朝期初頭には越中国守護名越時有の子名越時兼と共に中先代の乱に参加している。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "その後は一向一揆勢力下にあった様で、廃城年代は戦国時代後期まで下ると思われる。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109534079"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-182052-0012": {
     "area": "福井県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-182052-0012",
     "lastChecked": "2026-12-09T14:56:34+00:00",
     "name": "将監城址",
@@ -124,11 +265,13 @@
         "url": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/shokai/bunkazai.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202207-0037": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202207-0037",
     "lastChecked": "2026-12-09T14:55:50+00:00",
     "name": "吉野町館跡",
@@ -148,11 +291,13 @@
         "url": "https://www.city.azumino.nagano.jp/site/kyoiku/10156.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-221309-0003": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-221309-0003",
     "lastChecked": "2026-12-09T14:39:47+00:00",
     "name": "米津台場",
@@ -165,28 +310,39 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%B1%B3%E6%B4%A5%E5%8F%B0%E5%A0%B4%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-224618-0034": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-224618-0034",
-    "lastChecked": "2026-12-09T14:39:48+00:00",
+    "lastChecked": "2026-12-09T15:00:56+00:00",
     "name": "飯田城跡",
-    "nextCheck": "2026-12-11T14:39:48+00:00",
+    "nextCheck": "2026-12-09T16:00:56+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%A3%AF%E7%94%B0%E5%9F%8E%E8%B7%A1%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.town.morimachi.shizuoka.jp/material/files/group/15/keikakuann.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.morimachi.shizuoka.jp/material/files/group/15/keikakuann.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-392120-0006": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-392120-0006",
     "lastChecked": "2026-12-09T14:47:31+00:00",
     "name": "楠目城跡",
@@ -197,13 +353,47 @@
         "requestedUrl": "https://www.city.kami.lg.jp/soshiki/81/bunkazai1.html",
         "status": "directory_only",
         "url": "https://www.city.kami.lg.jp/soshiki/81/bunkazai1.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A5%A0%E7%9B%AE%E5%9F%8E",
+        "credit": "日本語版Wikipedia「楠目城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "鎌倉時代に中原氏による築城ともいわれているが、定かではない。",
+          "土佐山田氏は鎌倉時代、宗我・深淵郷の地頭職であった、中原氏の子孫といわれている。",
+          "永正5年（1508年）、城主の山田元義は本山養明らとともに岡豊城の長宗我部兼序を討つ。",
+          "天文18年（1549年）、長宗我部国親は山田城攻略を行う。"
+        ],
+        "digest": "86659011eae399b366f9e7b86f43dbee824e5c4a727a42b01ea633a53e9f95f7",
+        "historyEvidence": [
+          "土佐山田氏の居城として知られるが、築城者も築城年も不明である。",
+          "鎌倉時代に中原氏による築城ともいわれているが、定かではない。",
+          "土佐山田氏は鎌倉時代、宗我・深淵郷の地頭職であった、中原氏の子孫といわれている。",
+          "永正5年（1508年）、城主の山田元義は本山養明らとともに岡豊城の長宗我部兼序を討つ。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98221799,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉時代に中原氏による築城ともいわれているが、定かではない。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98221799"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-442054-0155": {
     "area": "大分県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-442054-0155",
     "lastChecked": "2026-12-09T14:56:35+00:00",
     "name": "蔵小野砦跡",
@@ -223,28 +413,39 @@
         "url": "https://www.city.saiki.oita.jp/kiji0033505/3_3505_52505_up_m3jbbunk.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-municipal-JMH-205419-0011": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-municipal-JMH-205419-0011",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T15:00:59+00:00",
     "name": "椎谷藩六川陣屋跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T15:00:59+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A4%8E%E8%B0%B7%E8%97%A9%E5%85%AD%E5%B7%9D%E9%99%A3%E5%B1%8B%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.obuse.nagano.jp/docs/2739.html",
+        "status": "directory_only",
+        "url": "https://www.town.obuse.nagano.jp/docs/2739.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004161": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004161",
     "lastChecked": "2026-12-09T14:48:52+00:00",
     "name": "旧片山家住宅(岡山県高梁市成羽町） 米蔵",
@@ -283,11 +484,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004161"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004265": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004265",
     "lastChecked": "2026-12-09T14:55:28+00:00",
     "name": "旧東京科学博物館本館",
@@ -329,21 +532,167 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004265"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004679": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004679",
+    "lastChecked": "2026-12-09T15:03:19+00:00",
+    "name": "堀家住宅（兵庫県たつの市龍野町） 東蔵",
+    "nextCheck": "2026-12-11T15:03:19+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。"
+        ],
+        "digest": "0c40d6dddc2e79ecda1985825d95483098ff8574fbfe73b6b9d0b0e3ce278f80",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は敷地の中心に建ち、主屋の周囲を長屋門や座敷、多数の土蔵がとり囲むように建つ。",
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は敷地の中心に建ち、主屋の周囲を長屋門や座敷、多数の土蔵がとり囲むように建つ。",
+          "主屋の東には農作業用のコナシ部屋や牛小屋も残る。",
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。",
+          "堀家住宅は、年代が明らかなものとして播磨地方で最古の主屋をもち、近世に成立した屋敷構えが、破格の規模で維持されており貴重である。"
+        ],
+        "officialFields": {
+          "building": "東蔵",
+          "date": "寛永3年",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行5.9m、梁間3.9m、二階建、切妻造、南面庇付、西面土塀附属、本瓦葺",
+          "year": "1850"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004679",
+        "schoolConnections": [
+          {
+            "evidence": "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004679"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005354": {
+    "area": "青森県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005354",
+    "lastChecked": "2026-12-09T15:16:24+00:00",
+    "name": "木村産業研究所",
+    "nextCheck": "2026-12-11T15:16:24+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "木村産業研究所は、地域の産業振興を目的として弘前市街に昭和7年に建築された。"
+        ],
+        "digest": "dd0f676865515a575907a45caf2d0917598f51cc4f00986cf78a543121e89d62",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "木村産業研究所は、地域の産業振興を目的として弘前市街に昭和7年に建築された。",
+          "設計は、世界的に著名な建築家ル・コルビュジエのアトリエに勤めた前川國男(まえかわくにお)である。",
+          "白い壁と水平に連続する窓で均整のとれた外観をつくり、バルコニーやピロティ、曲面に張り出した外壁等で変化をつける。",
+          "ル・コルビュジエが示したモダニズム建築の概念を体現する、我が国最初期の建物として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "白い壁と水平に連続する窓で均整のとれた外観をつくり、バルコニーやピロティ、曲面に張り出した外壁等で変化をつける。",
+          "ル・コルビュジエが示したモダニズム建築の概念を体現する、我が国最初期の建物として価値が高い。"
+        ],
+        "officialFields": {
+          "date": "昭和7年",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造、建築面積二九〇・八七平方メートル、二階建、鉄板葺",
+          "year": "1932"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005354",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005354"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-446": {
+    "area": "茨城県",
+    "attempts": 0,
+    "id": "facility:bunka-401-446",
+    "name": "上高津貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%AB%98%E6%B4%A5%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「上高津貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "上高津貝塚（かみたかつかいづか）は、茨城県土浦市宍塚・上高津・中高津にある縄文時代の貝塚を伴う集落遺跡。",
+          "上高津貝塚についてはすでに明治時代から調査が開始されていた。",
+          "1900年に島田増次郎が行った調査を嚆矢とし、1906年には大衆小説家の江見水蔭、1930年には考古学者の大山柏が調査を行っている。",
+          "昭和戦後期になると1953年に慶應義塾高等学校考古学会、1968・1969年に慶應義塾大学考古学研究会と東京大学総合研究資料館がそれぞれ調査を実施している。",
+          "上高津貝塚 - 1977年（昭和52年）10月4日指定。"
+        ],
+        "digest": "9f3e7ff66e154b2a6f4082386e26fdf4773c6d8c25cd97ac30c7d6222d81cfa8",
+        "historyEvidence": [
+          "サムネイル|250px|復元された上高津貝塚の竪穴建物",
+          "上高津貝塚（かみたかつかいづか）は、茨城県土浦市宍塚・上高津・中高津にある縄文時代の貝塚を伴う集落遺跡。",
+          "霞ヶ浦に流入する桜川の河口から4キロほどさかのぼった右岸、標高20メートルほどの位置にある、縄文後・晩期の集落遺跡である。",
+          "上高津貝塚についてはすでに明治時代から調査が開始されていた。",
+          "1900年に島田増次郎が行った調査を嚆矢とし、1906年には大衆小説家の江見水蔭、1930年には考古学者の大山柏が調査を行っている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "サムネイル|250px|復元された上高津貝塚の竪穴建物",
+          "上高津貝塚では、縄文早期および前期の土器も出土しているが、この時期にはまだ集落は形成されていない。",
+          "竪穴建物の遺構がみられ、土器がまとまった量で出土するのは、縄文中期後半の加曽利E式期以降である。",
+          "晩期中葉になると遺物の出土が激減し、貝層の形成はみられなくなる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106786363,
+        "schoolConnections": [
+          {
+            "evidence": "上高津貝塚（かみたかつかいづか）は、茨城県土浦市宍塚・上高津・中高津にある縄文時代の貝塚を伴う集落遺跡。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "上高津貝塚についてはすでに明治時代から調査が開始されていた。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106786363"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-269-6291": {
     "area": "ハンガリー",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-269-6291",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "ブダペスト歴史博物館・城博物館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-20261209-kaitaku-village": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-20261209-kaitaku-village",
     "lastChecked": "2026-12-09T14:39:56+00:00",
     "name": "野外博物館 北海道開拓の村",
@@ -362,11 +711,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%87%8E%E5%A4%96%E5%8D%9A%E7%89%A9%E9%A4%A8+%E5%8C%97%E6%B5%B7%E9%81%93%E9%96%8B%E6%8B%93%E3%81%AE%E6%9D%91%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-079": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-079",
     "lastChecked": "2026-12-09T14:47:35+00:00",
     "name": "北網圏北見文化センター",
@@ -383,13 +734,42 @@
         "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
         "status": "directory_only",
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E7%B6%B2%E5%9C%8F%E5%8C%97%E8%A6%8B%E6%96%87%E5%8C%96%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+        "credit": "日本語版Wikipedia「北網圏北見文化センター」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1981年（昭和56年） - 調査設計",
+          "1982年（昭和57年）8月〜1984年（昭和59年）9月 - 工事",
+          "1984年（昭和59年）11月1日 - 開館",
+          "2005年（平成17年）4月1日 - 指定管理者制度導入"
+        ],
+        "digest": "1519d835bb453bfbc981bdcd635d955629af77d8f7a94ebf235fe632f968f32f",
+        "historyEvidence": [
+          "1981年（昭和56年） - 調査設計",
+          "1982年（昭和57年）8月〜1984年（昭和59年）9月 - 工事",
+          "1984年（昭和59年）11月1日 - 開館",
+          "2005年（平成17年）4月1日 - 指定管理者制度導入"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108597268,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108597268"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m91-katakura": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m91-katakura",
     "lastChecked": "2026-12-09T14:45:00+00:00",
     "name": "八王子歴史・郷土ミュージアム",
@@ -402,11 +782,13 @@
         "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/005/p005312.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:merged65-10": {
     "area": "沖縄県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:merged65-10",
     "lastChecked": "2026-12-09T14:54:48+00:00",
     "name": "あまわりパーク歴史文化施設",
@@ -420,11 +802,13 @@
         "url": "https://www.city.uruma.lg.jp/bunka/2399.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112186-0199": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112186-0199",
     "lastChecked": "2026-12-09T14:44:44+00:00",
     "name": "寅稲荷塚古墳",
@@ -437,11 +821,13 @@
         "url": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/fukayashishiteinobunkazai/index.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-202177-0041": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-202177-0041",
     "lastChecked": "2026-12-09T14:57:39+00:00",
     "name": "塩名田本陣跡",
@@ -462,11 +848,13 @@
         "url": "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.files/c142.pdf"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1237": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1237",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "畑田遺跡の棒状石製品",
@@ -479,11 +867,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2102/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4315": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4315",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "流谷金剛童子　如来寿量品",
@@ -496,11 +886,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5276/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-48": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-48",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "金屋町重要伝統的建造物群保存地区",
@@ -513,11 +905,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/288/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-55": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-55",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "旧南部鋳造所キュポラ及び煙突",
@@ -530,11 +924,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/302/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-590": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-590",
     "lastChecked": "2026-12-09T14:44:37+00:00",
     "name": "青蓮寺阿弥陀堂",
@@ -547,6 +943,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1453/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

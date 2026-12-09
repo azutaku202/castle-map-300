@@ -2,6 +2,7 @@
   "castle:191": {
     "area": "大分県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:191",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "中津城",
@@ -12,13 +13,63 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%AD%E6%B4%A5%E5%9F%8E%22+%E5%A4%A7%E5%88%86%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%B4%A5%E5%9F%8E",
+        "credit": "日本語版Wikipedia「中津城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "享保2年（1717年）からは、奥平家が居城としていた（中津藩も参照）。",
+          "天正15年（1587年） - 黒田孝高（如水）が、豊臣秀吉より豊前国6郡12万3千石（一説には16万石・その後の検地で18万石となる）を与えられる。",
+          "天正16年（1588年） - 黒田孝高（如水）は、領地の中心である山国川河口に中津城の築城を始めた。",
+          "慶長5年（1600年） - 黒田家は関ヶ原の戦いで東軍（徳川方）につき、中津城から西軍の所領を攻めた。",
+          "慶長6年（1601年） - 忠興は小倉城主であった弟の細川興元を追放する。",
+          "慶長7年（1602年） - 忠興は小倉城に居城を移し、二男の細川興秋が修築中の中津城の城主になる。"
+        ],
+        "digest": "ca4a42c8d3527ce97e368b19c4129e143ee549c061c59586e3672080f2337c2c",
+        "historyEvidence": [
+          "黒田孝高（如水）が築城し、細川忠興が完成させた。",
+          "享保2年（1717年）からは、奥平家が居城としていた（中津藩も参照）。",
+          "天正15年（1587年） - 黒田孝高（如水）が、豊臣秀吉より豊前国6郡12万3千石（一説には16万石・その後の検地で18万石となる）を与えられる。",
+          "天正16年（1588年） - 黒田孝高（如水）は、領地の中心である山国川河口に中津城の築城を始めた。",
+          "1964年（昭和39年） - 旧藩主奥平家当主奥平昌信が中心となり、市民らの寄付を合わせて模擬天守が建造される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1964年（昭和39年） - 旧藩主奥平家当主奥平昌信が中心となり、市民らの寄付を合わせて模擬天守が建造される。",
+          "2007年（平成19年） - 模擬天守等の建築物を所有する中津勧業が、土地、建物を、中津市や民間企業に売却する方針を示す。",
+          "2010年（平成22年）10月4日 - 中津勧業が模擬天守等の建物を埼玉県の企業千雅に売却することを決定。",
+          "2024年（令和6年）には一万円紙幣の肖像が福澤諭吉から渋沢栄一に交代するため、中津市などが行っている「不滅の福澤プロジェクト」の一貫として、長年使用されて廃棄処分となった一万円札紙幣6億円相当分を用いた1/20スケールの中津城の模型を作成し、天守閣3階にて公開した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111351541,
+        "schoolConnections": [
+          {
+            "evidence": "天正15年（1587年） - 黒田孝高（如水）が、豊臣秀吉より豊前国6郡12万3千石（一説には16万石・その後の検地で18万石となる）を与えられる。",
+            "topic": "豊臣秀吉の全国統一"
+          },
+          {
+            "evidence": "慶長5年（1600年） - 黒田家は関ヶ原の戦いで東軍（徳川方）につき、中津城から西軍の所領を攻めた。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          },
+          {
+            "evidence": "以後、中津城は中津藩藩主家の居城となる。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111351541"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:220": {
     "area": "イタリア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:220",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "城郭都市アッシジ",
@@ -31,11 +82,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%9F%8E%E9%83%AD%E9%83%BD%E5%B8%82%E3%82%A2%E3%83%83%E3%82%B7%E3%82%B8%22+%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:246": {
     "area": "スペイン",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:246",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "ベルモンテ城",
@@ -48,11 +101,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%99%E3%83%AB%E3%83%A2%E3%83%B3%E3%83%86%E5%9F%8E%22+%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212024-0007": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212024-0007",
     "lastChecked": "2026-12-09T14:43:04+00:00",
     "name": "一夜城址",
@@ -65,11 +120,13 @@
         "url": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000012/12659/shiteibunnkazai20250226.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-432105-0005": {
     "area": "熊本県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-432105-0005",
     "lastChecked": "2026-12-09T14:55:50+00:00",
     "name": "五社尾城跡",
@@ -96,11 +153,13 @@
         "url": "https://www.city.kikuchi.lg.jp/d?q=16dfdaff1933804e2857e5ace1cdf88d.pdf"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-442119-0092": {
     "area": "大分県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-442119-0092",
     "lastChecked": "2026-12-09T14:56:21+00:00",
     "name": "佐田城跡",
@@ -120,21 +179,25 @@
         "url": "https://www.city.usa.oita.jp/sougo/soshiki/18/shakaikyoiku/3/bunkazai/2149.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:site-oyama-totomi": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:site-oyama-totomi",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "小山城（遠江）",
     "nextCheck": "2026-12-11T14:42:22+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003922": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003922",
     "lastChecked": "2026-12-09T14:43:04+00:00",
     "name": "旧澤原家住宅（広島県呉市長ノ木町） 元蔵",
@@ -146,11 +209,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003922"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004140": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004140",
     "lastChecked": "2026-12-09T14:48:31+00:00",
     "name": "三角旧港（三角西港）施設 二之橋",
@@ -162,21 +227,67 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004140"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004738": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004738",
+    "lastChecked": "2026-12-09T15:04:23+00:00",
+    "name": "神戸女学院 体育館",
+    "nextCheck": "2026-12-11T15:04:23+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "神戸女学院は,明治初期にアメリカ婦人宣教師により開かれた私塾に始まるが,昭和8年に現在地に移転し,校舎を新築した。"
+        ],
+        "digest": "9ab2a406b5e2d5c7e4f8d51dfb4496e9c921e343bb21bd07c601334b5cf4e235",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "神戸女学院は,明治初期にアメリカ婦人宣教師により開かれた私塾に始まるが,昭和8年に現在地に移転し,校舎を新築した。",
+          "各建物は,スクラッチ・タイルやS字瓦などで外観をスパニッシュ・ミッション風に統一しながらも,機能的に求められた空間の独創的な構成や,微妙に変化に富む細部の造形で個性を持たせるなど,美的均整の追求と実用への配慮が十全に達成されており,意匠的に優れている。",
+          "神戸女学院は,女子高等教育の理念の具現を目指して,台地の地勢や豊かな自然との調和をふまえた合理的なキャンパス計画に基づき,平面計画も含めて完成度の高い統一感のある建物群で構成されており,昭和初期の学校建築として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "各建物は,スクラッチ・タイルやS字瓦などで外観をスパニッシュ・ミッション風に統一しながらも,機能的に求められた空間の独創的な構成や,微妙に変化に富む細部の造形で個性を持たせるなど,美的均整の追求と実用への配慮が十全に達成されており,意匠的に優れている。",
+          "神戸女学院は,女子高等教育の理念の具現を目指して,台地の地勢や豊かな自然との調和をふまえた合理的なキャンパス計画に基づき,平面計画も含めて完成度の高い統一感のある建物群で構成されており,昭和初期の学校建築として価値が高い。"
+        ],
+        "officialFields": {
+          "building": "体育館",
+          "date": "昭和8",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造、建築面積508.66m2、二階建、地下一階、桟瓦葺、二階入口橋附属、鉄筋コンクリート造、煙突附属、鉄筋コンクリート造",
+          "year": "1933"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004738",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004738"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-221-6239": {
     "area": "イタリア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-221-6239",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "ドーリア城（Castello Doria）公開・展示スペース",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-33-6095": {
     "area": "富山県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-33-6095",
     "lastChecked": "2026-12-09T14:59:44+00:00",
     "name": "高岡市立博物館",
@@ -191,13 +302,47 @@
         "structuredEvents": [],
         "title": "高岡市立博物館／高岡市公式ホームページ",
         "url": "https://www.city.takaoka.toyama.jp/gyosei/kanko_bunka_sports/bunka_geijutsu/4/7595.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「高岡市立博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "収蔵資料は、2007年（平成19年）3月末現在で、2,272件、13,651点を数える。",
+          "1969年（昭和44年）、高岡市制施行80周年および開町360周年記念事業として、高岡市立美術館（現 高岡市美術館）に隣接して建設が決定され、1970年（昭和45年）6月1日に開館（現 新館）。",
+          "1971年（昭和46年）2月に、博物館法（1951年（昭和26年）、法律第285号第10条）の規定に基づく、公立博物館として文部省（現文部科学省）および富山県教育委員会に登録。",
+          "1994年（平成6年）、高岡市立美術館（現 高岡市美術館）の移転、分離により旧美術館棟（現 本館）を博物館棟として登録。",
+          "なお、この本館の前身は、1951年（昭和26年）、高岡古城公園を会場に開かれた「高岡産業博覧会」の美術館パビリオン（設計は木村得三郎）として建設されたものである。",
+          "1996年（平成8年）4月、財団法人高岡市民文化振興事業団（現在は公益財団法人）へ業務が委託された。"
+        ],
+        "digest": "bc5f3a372905884bd8564acb17a4f2cae3e30c7f4adc93c6a4622b0584798678",
+        "historyEvidence": [
+          "主に高岡市の歴史、民俗や銅器、漆器などの伝統産業に関する調査、研究、展示、資料収集、保存、教育普及などの様々な事業を実施し、多様な市民の学習ニーズに応えるべく、生涯学習機関としての充実振興に努めている。",
+          "収蔵資料は、2007年（平成19年）3月末現在で、2,272件、13,651点を数える。",
+          "1969年（昭和44年）、高岡市制施行80周年および開町360周年記念事業として、高岡市立美術館（現 高岡市美術館）に隣接して建設が決定され、1970年（昭和45年）6月1日に開館（現 新館）。",
+          "1971年（昭和46年）2月に、博物館法（1951年（昭和26年）、法律第285号第10条）の規定に基づく、公立博物館として文部省（現文部科学省）および富山県教育委員会に登録。",
+          "1994年（平成6年）、高岡市立美術館（現 高岡市美術館）の移転、分離により旧美術館棟（現 本館）を博物館棟として登録。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "主に高岡市の歴史、民俗や銅器、漆器などの伝統産業に関する調査、研究、展示、資料収集、保存、教育普及などの様々な事業を実施し、多様な市民の学習ニーズに応えるべく、生涯学習機関としての充実振興に努めている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107958019,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107958019"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m81-tokushima-pref": {
     "area": "徳島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m81-tokushima-pref",
     "lastChecked": "2026-12-09T14:45:12+00:00",
     "name": "徳島県立博物館",
@@ -211,13 +356,39 @@
         "structuredEvents": [],
         "title": "徳島県立博物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「徳島県立博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "前身の徳島県博物館は1959年（昭和34年）12月10日、現在の阿波おどり会館の場所で開館し、1990年（平成2年）3月31日現在地へ移転のため閉館した。"
+        ],
+        "digest": "52a48db980160ff23adb2b2d2d369f5d2c38cbcca06ff69bdabc3f584dff6b7f",
+        "historyEvidence": [
+          "徳島及び関連諸地域に関する自然史・人文系資料を展示。",
+          "前身の徳島県博物館は1959年（昭和34年）12月10日、現在の阿波おどり会館の場所で開館し、1990年（平成2年）3月31日現在地へ移転のため閉館した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "徳島及び関連諸地域に関する自然史・人文系資料を展示。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109658751,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109658751"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-232114-0266": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-232114-0266",
     "lastChecked": "2026-12-09T14:44:35+00:00",
     "name": "鈴木正三遺跡",
@@ -230,11 +401,13 @@
         "url": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1005361.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3030": {
     "area": "大分県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3030",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "大不動岩屋",
@@ -247,11 +420,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4023/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3172": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3172",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "多々良沼遺跡(カナクソ)",
@@ -264,11 +439,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4160/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-614": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-614",
     "lastChecked": "2026-12-09T14:44:39+00:00",
     "name": "仙台城及び江戸上屋敷主要建物絵姿図",
@@ -281,11 +458,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1477/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-71": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-71",
     "lastChecked": "2026-12-09T14:44:42+00:00",
     "name": "吉久重要伝統的建造物群保存地区",
@@ -298,6 +477,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6500/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

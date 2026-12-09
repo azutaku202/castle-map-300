@@ -2,6 +2,7 @@
   "castle:dir-JMH-152137-0010": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152137-0010",
     "lastChecked": "2026-12-09T14:59:50+00:00",
     "name": "渡部城址",
@@ -21,11 +22,13 @@
         "url": "https://www.city.tsubame.niigata.jp/soshiki/kyoiku/3/10564/15/966.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-182052-0049": {
     "area": "福井県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-182052-0049",
     "lastChecked": "2026-12-09T14:57:42+00:00",
     "name": "戌山城址",
@@ -45,11 +48,13 @@
         "url": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/shokai/bunkazai.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-282235-0007": {
     "area": "兵庫県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-282235-0007",
     "lastChecked": "2026-12-09T14:57:44+00:00",
     "name": "高見城跡",
@@ -74,11 +79,13 @@
         "url": "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/2556.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-384844-0045": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-384844-0045",
     "lastChecked": "2026-12-09T14:57:53+00:00",
     "name": "親行ヶ森城跡",
@@ -98,28 +105,39 @@
         "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-393649-0024": {
     "area": "高知県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-393649-0024",
-    "lastChecked": "2026-12-09T14:39:51+00:00",
+    "lastChecked": "2026-12-09T15:01:13+00:00",
     "name": "鏡の城跡",
-    "nextCheck": "2026-12-11T14:39:51+00:00",
+    "nextCheck": "2026-12-13T15:01:13+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%8F%A1%E3%81%AE%E5%9F%8E%E8%B7%A1%22+%E9%AB%98%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.vill.okawa.kochi.jp/life/dtl.php?hdnKey=1189",
+        "status": "directory_only",
+        "url": "https://www.vill.okawa.kochi.jp/life/dtl.php?hdnKey=1189"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-1256": {
     "area": "岐阜県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-1256",
     "lastChecked": "2026-12-09T14:56:11+00:00",
     "name": "高山陣屋跡",
@@ -169,13 +187,50 @@
         "requestedUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B",
         "status": "directory_only",
         "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B",
+        "credit": "日本語版Wikipedia「高山陣屋」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "敷地と建物内は有料で一般公開され、内部には江戸時代の歴史資料などが展示されている。",
+          "元来は飛騨高山藩主であった金森氏の所有する下屋敷だったが、1692年（元禄5年）に幕府が飛騨を直轄領として以降、伊奈忠篤らによって整備され、代官所として用いられるようになった。",
+          "1777年（安永6年）以降は郡代役所となった。",
+          "戦後も県事務所として利用されていたが、1969年（昭和44年）に県事務所が移転した後、現存する唯一の陣屋であることから文化財として保存する方針が示された。",
+          "1996年（平成8年）3月に、1830年（天保元年）の絵図を基に約20億円を掛けて蔵番長屋、郡代役宅、奥座敷などが、ほぼ江戸時代の状態にまで復元された。"
+        ],
+        "digest": "4e64e1194754338799e6edf8a1edd87c28d0af61058dfde26707a031695bb7f7",
+        "historyEvidence": [
+          "敷地と建物内は有料で一般公開され、内部には江戸時代の歴史資料などが展示されている。",
+          "元来は飛騨高山藩主であった金森氏の所有する下屋敷だったが、1692年（元禄5年）に幕府が飛騨を直轄領として以降、伊奈忠篤らによって整備され、代官所として用いられるようになった。",
+          "1777年（安永6年）以降は郡代役所となった。",
+          "戦後も県事務所として利用されていたが、1969年（昭和44年）に県事務所が移転した後、現存する唯一の陣屋であることから文化財として保存する方針が示された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "敷地と建物内は有料で一般公開され、内部には江戸時代の歴史資料などが展示されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111207779,
+        "schoolConnections": [
+          {
+            "evidence": "敷地と建物内は有料で一般公開され、内部には江戸時代の歴史資料などが展示されている。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111207779"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004044": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004044",
     "lastChecked": "2026-12-09T14:47:17+00:00",
     "name": "旧堀田家住宅 湯殿",
@@ -187,11 +242,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004044"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004304": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004304",
     "lastChecked": "2026-12-09T14:55:57+00:00",
     "name": "石岡第一発電所施設 第二号水路橋",
@@ -227,11 +284,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004304"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004412": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004412",
     "lastChecked": "2026-12-09T14:57:37+00:00",
     "name": "木幡家住宅（島根県松江市宍道町） 新奥座敷棟",
@@ -272,11 +331,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004412"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004527": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004527",
     "lastChecked": "2026-12-09T14:59:21+00:00",
     "name": "旧村山家住宅 玄関棟",
@@ -312,21 +373,108 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004527"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-401-00003858": {
+    "area": "埼玉県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003858",
+    "name": "下里・青山板碑製作遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%87%8C%E3%83%BB%E9%9D%92%E5%B1%B1%E6%9D%BF%E7%A2%91%E8%A3%BD%E4%BD%9C%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「下里・青山板碑製作遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "下里・青山板碑製作遺跡（しもざと・あおやまいたびせいさくいせき）は、埼玉県比企郡小川町にある、鎌倉時代から室町時代にかけての板碑製作遺跡。"
+        ],
+        "digest": "ca6d8e3fe7901ac695d9b654277b9cab7be07d3a45ff5010ce49bc25bd9f73b6",
+        "historyEvidence": [
+          "下里・青山板碑製作遺跡（しもざと・あおやまいたびせいさくいせき）は、埼玉県比企郡小川町にある、鎌倉時代から室町時代にかけての板碑製作遺跡。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 92556217,
+        "schoolConnections": [
+          {
+            "evidence": "下里・青山板碑製作遺跡（しもざと・あおやまいたびせいさくいせき）は、埼玉県比企郡小川町にある、鎌倉時代から室町時代にかけての板碑製作遺跡。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "下里・青山板碑製作遺跡（しもざと・あおやまいたびせいさくいせき）は、埼玉県比企郡小川町にある、鎌倉時代から室町時代にかけての板碑製作遺跡。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=92556217"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3236": {
+    "area": "群馬県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3236",
+    "name": "茅野遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8C%85%E9%87%8E%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「茅野遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "茅野遺跡（かやのいせき）は、群馬県北群馬郡榛東村長岡にある縄文時代後期・晩期の遺跡。",
+          "1989年（平成元年）に圃場整備事業のための調査中に遺跡が確認されたことをきっかけに、同年7月～12月と、1990年（平成2年）9月～12月に発掘調査が行われた。"
+        ],
+        "digest": "b24c31fbd825bc76dcaef4c7539e0b3b3725b4fd646488814822f76e26013888",
+        "historyEvidence": [
+          "茅野遺跡（かやのいせき）は、群馬県北群馬郡榛東村長岡にある縄文時代後期・晩期の遺跡。",
+          "1989年（平成元年）に圃場整備事業のための調査中に遺跡が確認されたことをきっかけに、同年7月～12月と、1990年（平成2年）9月～12月に発掘調査が行われた。",
+          "傾斜面上にあり土地利用がしにくかった場所であったために、遺構・遺物ともに良好な状態にて検出された。",
+          "遺跡は水場状の遺構を取り囲むように竪穴建物や墓、土坑等の遺構が確認されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "傾斜面上にあり土地利用がしにくかった場所であったために、遺構・遺物ともに良好な状態にて検出された。",
+          "遺跡は水場状の遺構を取り囲むように竪穴建物や墓、土坑等の遺構が確認されている。",
+          "遺物は石器・土器などをはじめ、祭祀用に用いられたとみられている土製耳飾り、岩版などが出土した。",
+          "土製耳飾りは577点が確認されており、この時期に多く製作された栓状耳飾りと呼ばれるもので、滑車形や円盤内に透彫装飾を施したものなど多彩な形態が出土した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110018554,
+        "schoolConnections": [
+          {
+            "evidence": "茅野遺跡（かやのいせき）は、群馬県北群馬郡榛東村長岡にある縄文時代後期・晩期の遺跡。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110018554"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:m81-sasayama": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m81-sasayama",
     "lastChecked": "2026-12-09T14:45:09+00:00",
     "name": "篠山城大書院",
     "nextCheck": "2026-12-11T14:45:09+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:m84-kumamoto-tamana": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-kumamoto-tamana",
     "lastChecked": "2026-12-09T14:38:44+00:00",
     "name": "玉名市立歴史博物館こころピア",
@@ -351,11 +499,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%8E%89%E5%90%8D%E5%B8%82%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%81%93%E3%81%93%E3%82%8D%E3%83%94%E3%82%A2%22+%E7%86%8A%E6%9C%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1075": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1075",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "吉野屋遺跡",
@@ -368,11 +518,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1938/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-288": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-288",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "丸山集落",
@@ -385,11 +537,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/911/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-547": {
     "area": "長崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-547",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "壱岐古墳群（兵瀬古墳）",
@@ -402,6 +556,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1410/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

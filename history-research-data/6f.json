@@ -2,6 +2,7 @@
   "castle:dir-JMH-032026-0044": {
     "area": "岩手県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-032026-0044",
     "lastChecked": "2026-12-09T14:59:26+00:00",
     "name": "大梵天館跡",
@@ -20,15 +21,17 @@
         "url": "https://www.city.miyako.iwate.jp/material/files/group/39/niisatokawai.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-092029-0166": {
     "area": "栃木県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-092029-0166",
-    "lastChecked": "2026-12-09T14:56:46+00:00",
+    "lastChecked": "2026-12-09T15:01:22+00:00",
     "name": "多田木砦跡",
-    "nextCheck": "2026-12-09T15:56:46+00:00",
+    "nextCheck": "2026-12-17T15:01:22+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -44,13 +47,25 @@
         "requestedUrl": "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p001321.html",
         "status": "directory_only",
         "url": "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p001321.html"
+      },
+      {
+        "digest": "aafa11eb012ce666b6dbe7f45a03344b8374c98dc42771417ead2265de71487e",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p000819.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "多田木砦跡（ただきとりであと） | 足利市 公式ホームページ",
+        "url": "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p000819.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-104043-0020": {
     "area": "群馬県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-104043-0020",
     "lastChecked": "2026-12-09T14:56:23+00:00",
     "name": "城峯城址",
@@ -70,11 +85,13 @@
         "url": "https://www.town.nakanojo.gunma.jp/soshiki/15/1345.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-282090-0231": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-282090-0231",
     "lastChecked": "2026-12-09T14:45:50+00:00",
     "name": "三開山城址",
@@ -84,13 +101,42 @@
         "requestedUrl": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/001/409/20231026shitei.xlsx",
         "status": "non_html_manual",
         "url": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/001/409/20231026shitei.xlsx"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E9%96%8B%E5%B1%B1%E5%9F%8E",
+        "credit": "日本語版Wikipedia「三開山城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1333年、千種忠顕の軍に静尊法親王と太田守延が加わり、静尊法親王を大将として京都に攻め入り、六波羅を攻撃し、同年4月8日に太田守延は戦死し、但馬国は守護を失った。",
+          "1344年1月、山名時氏が三開山城を攻め落として移り住み、自らを但馬守護を称する。",
+          "1363年春、南朝方の山名時氏は足利義詮が将軍である時に、幕府に帰参する。",
+          "1580年(天正8年)、織田信長の命を受けた羽柴秀吉が、但馬征伐の際に、三開山城に兵糧攻めを行い落城した。"
+        ],
+        "digest": "6f914c9d5ccea47158fdd71dc562b737806d3fa2bd72225fb17b5eb2dfd7a523",
+        "historyEvidence": [
+          "1333年、千種忠顕の軍に静尊法親王と太田守延が加わり、静尊法親王を大将として京都に攻め入り、六波羅を攻撃し、同年4月8日に太田守延は戦死し、但馬国は守護を失った。",
+          "1344年1月、山名時氏が三開山城を攻め落として移り住み、自らを但馬守護を称する。",
+          "1363年春、南朝方の山名時氏は足利義詮が将軍である時に、幕府に帰参する。",
+          "1580年(天正8年)、織田信長の命を受けた羽柴秀吉が、但馬征伐の際に、三開山城に兵糧攻めを行い落城した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111548613,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111548613"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-1380": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-1380",
     "lastChecked": "2026-12-09T14:33:54+00:00",
     "name": "横須賀城跡",
@@ -123,13 +169,61 @@
         "requestedUrl": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E9%A0%88%E8%B3%80%E5%9F%8E",
         "status": "directory_only",
         "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E9%A0%88%E8%B3%80%E5%9F%8E"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E9%A0%88%E8%B3%80%E5%9F%8E",
+        "credit": "日本語版Wikipedia「横須賀城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "横須賀城（よこすかじょう）は、遠江国城東郡西大淵村（静岡県掛川市西大渕）に戦国時代から江戸時代にあった日本の城（平城）。",
+          "天正6年（1578年）、武田家の高天神城を締め付ける付城群の中核として、徳川家康が大須賀康高に命じて築いた城郭である。",
+          "thumb|200px|横須賀城跡公園の航空写真（1988年）。"
+        ],
+        "digest": "87c2be624b758298dc9386c3ae4951cc54fb77a8b6b38692088c78d30fabd040",
+        "historyEvidence": [
+          "横須賀城（よこすかじょう）は、遠江国城東郡西大淵村（静岡県掛川市西大渕）に戦国時代から江戸時代にあった日本の城（平城）。",
+          "天正6年（1578年）、武田家の高天神城を締め付ける付城群の中核として、徳川家康が大須賀康高に命じて築いた城郭である。",
+          "大須賀家2代の後、渡瀬家1代、有馬家1代、その後、再び大須賀家2代となるが除封され、能見（松平）家2代、井上家2代、本多家1代とめまぐるしく藩主が代わり、西尾忠成が2万5千石で入封し、以後7代をもって明治維新を迎える。",
+          "西尾家歴代の藩主のなかで忠尚は名君の誉れ高く、若年寄を務め5千石加増され、都合3万5千石になり、老中も務めている。",
+          "横須賀城の特徴は他に類を見ない、天竜川より運ばれた玉石垣を用いた築城法である。",
+          "thumb|200px|横須賀城跡公園の航空写真（1988年）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "横須賀城の特徴は他に類を見ない、天竜川より運ばれた玉石垣を用いた築城法である。",
+          "天守閣は三層四階、または四層四階であった。",
+          "宝永地震のため湊が隆起してしまい、用水路を作ってしのいだ。",
+          "石垣、堀、土塁などが残り、現在公園として整備されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111501209,
+        "schoolConnections": [
+          {
+            "evidence": "横須賀城（よこすかじょう）は、遠江国城東郡西大淵村（静岡県掛川市西大渕）に戦国時代から江戸時代にあった日本の城（平城）。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "横須賀城（よこすかじょう）は、遠江国城東郡西大淵村（静岡県掛川市西大渕）に戦国時代から江戸時代にあった日本の城（平城）。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "大須賀家2代の後、渡瀬家1代、有馬家1代、その後、再び大須賀家2代となるが除封され、能見（松平）家2代、井上家2代、本多家1代とめまぐるしく藩主が代わり、西尾忠成が2万5千石で入封し、以後7代をもって明治維新を迎える。",
+            "topic": "明治維新"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111501209"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004500": {
     "area": "岩手県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004500",
     "lastChecked": "2026-12-09T14:58:27+00:00",
     "name": "旧高橋家住宅 蔵座敷",
@@ -165,21 +259,196 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004500"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005139": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005139",
+    "lastChecked": "2026-12-09T15:13:05+00:00",
+    "name": "中村家住宅（滋賀県長浜市八木浜町） 表門",
+    "nextCheck": "2026-12-11T15:13:05+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は18世紀中期の建築とみられ,入母屋造,茅葺の主体部の周囲に下屋などを設ける大規模な農家建築である。"
+        ],
+        "digest": "88c358b49cb42988c3f87adffe0375d473a451ae767d1e180dd7ca32f51fe162",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "近世に代官などを務めた上層農家の住宅で,外周の一部に堀をとどめる広大な敷地の北寄りに主屋を構え,周囲に表門や土蔵などを建てる。",
+          "主屋は18世紀中期の建築とみられ,入母屋造,茅葺の主体部の周囲に下屋などを設ける大規模な農家建築である。",
+          "中村家住宅の主屋は建築年代が概ね明らかで,余呉型民家として最大級の規模と典型的な軸部構成をもちつつ,土間の拡張や堅固な扠首構造に,家格に応じた特色を備えている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "近世に代官などを務めた上層農家の住宅で,外周の一部に堀をとどめる広大な敷地の北寄りに主屋を構え,周囲に表門や土蔵などを建てる。",
+          "主屋は18世紀中期の建築とみられ,入母屋造,茅葺の主体部の周囲に下屋などを設ける大規模な農家建築である。",
+          "広い土間と,ニウジと呼ばれる居室の上部に梁を十字形に架けて一体的空間をつくる,当地に広く分布する余呉型(よごがた)と呼ばれる民家形式の特徴をもつ。",
+          "中村家住宅の主屋は建築年代が概ね明らかで,余呉型民家として最大級の規模と典型的な軸部構成をもちつつ,土間の拡張や堅固な扠首構造に,家格に応じた特色を備えている。"
+        ],
+        "officialFields": {
+          "building": "表門",
+          "date": "江戸末期",
+          "era": "江戸末期",
+          "structure": "三間薬医門、切妻造、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005139",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005139"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-10": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:bunka-102-10",
+    "lastChecked": "2026-12-09T15:21:34+00:00",
+    "name": "北海道大学農学部（旧東北帝国大学農科大学）第二農場 種牛舎",
+    "nextCheck": "2026-12-11T15:21:34+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "これら農場建築のうち、産室・追込所及び耕馬舎、種牛舎や穀物庫は、明治十年建設の札幌農学校模範家畜房(モデルバーン)および玉蜀黍庫(コーンバーン)を移築したもので、改造されたがクラークの計画によって米人教師が設計した当初のおもかげをなお残しており、札幌農学校の由緒を伝えるものとして貴重なものである。"
+        ],
+        "digest": "eb0fc88bc67e01795af87574dc0e9dbb82d4e03fc2b7602927777de911627a4e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "第二農場を構成する木造、石造、煉瓦造の諸建築は、明治末期の建築として評価されるだけでなく、そのたたずまいは景観的にも著名である。",
+          "これら農場建築のうち、産室・追込所及び耕馬舎、種牛舎や穀物庫は、明治十年建設の札幌農学校模範家畜房(モデルバーン)および玉蜀黍庫(コーンバーン)を移築したもので、改造されたがクラークの計画によって米人教師が設計した当初のおもかげをなお残しており、札幌農学校の由緒を伝えるものとして貴重なものである。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "第二農場を構成する木造、石造、煉瓦造の諸建築は、明治末期の建築として評価されるだけでなく、そのたたずまいは景観的にも著名である。"
+        ],
+        "officialFields": {
+          "building": "種牛舎",
+          "date": "明治10",
+          "era": "明治",
+          "structure": "木造、建築面積223.1m2、一階建、鉄板葺",
+          "year": "1877"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/10",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/10"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-2091": {
+    "area": "和歌山県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2091",
+    "name": "下里古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%87%8C%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「下里古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "本州では最南端に位置する前方後円墳で、4世紀末-5世紀初頭（古墳時代中期）頃の築造と推定される。",
+          "かつて平安時代末期-明治期には前方部墳丘上に神社が所在したため、前方部上面は削平されている。",
+          "前方後円墳としては本州最南端に位置するとともに、紀伊半島南部では唯一の前方後円墳であるが、周辺に古墳時代の遺跡がほとんどないという点に謎を残しており、文献に見える熊野国造と考え合わせて当時の紀伊半島南部の様相を明らかにするうえで重要視される。"
+        ],
+        "digest": "653f5887480f3546fcc32ffe17635a39fb6688dee2e3e497ab93657c229c92f6",
+        "historyEvidence": [
+          "下里古墳（しもさとこふん）は、和歌山県東牟婁郡那智勝浦町下里にある古墳。",
+          "本州では最南端に位置する前方後円墳で、4世紀末-5世紀初頭（古墳時代中期）頃の築造と推定される。",
+          "和歌山県南部、太田川河口付近の左岸平地（築造当時は砂丘）に築造された古墳である。",
+          "かつて平安時代末期-明治期には前方部墳丘上に神社が所在したため、前方部上面は削平されている。",
+          "前方後円墳としては本州最南端に位置するとともに、紀伊半島南部では唯一の前方後円墳であるが、周辺に古墳時代の遺跡がほとんどないという点に謎を残しており、文献に見える熊野国造と考え合わせて当時の紀伊半島南部の様相を明らかにするうえで重要視される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "本州では最南端に位置する前方後円墳で、4世紀末-5世紀初頭（古墳時代中期）頃の築造と推定される。",
+          "かつて平安時代末期-明治期には前方部墳丘上に神社が所在したため、前方部上面は削平されている。",
+          "前方後円墳としては本州最南端に位置するとともに、紀伊半島南部では唯一の前方後円墳であるが、周辺に古墳時代の遺跡がほとんどないという点に謎を残しており、文献に見える熊野国造と考え合わせて当時の紀伊半島南部の様相を明らかにするうえで重要視される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110971288,
+        "schoolConnections": [
+          {
+            "evidence": "本州では最南端に位置する前方後円墳で、4世紀末-5世紀初頭（古墳時代中期）頃の築造と推定される。",
+            "topic": "古墳時代の社会"
+          },
+          {
+            "evidence": "かつて平安時代末期-明治期には前方部墳丘上に神社が所在したため、前方部上面は削平されている。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110971288"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2672": {
+    "area": "福岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2672",
+    "name": "石神山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「石神山古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "明治44年(1911年)に地元民が付近を開墾中、直葬された大・中・小3基の阿蘇凝結凝灰岩製刳抜式舟形石棺と武装石人が掘り出された。"
+        ],
+        "digest": "ae667af9a8ed07bca23a740affbc24221a21179dc67a57b287477382a33f4ed9",
+        "historyEvidence": [
+          "石神山古墳（せきじんさんこふん）は、福岡県みやま市に所在する前方後円墳である。",
+          "明治44年(1911年)に地元民が付近を開墾中、直葬された大・中・小3基の阿蘇凝結凝灰岩製刳抜式舟形石棺と武装石人が掘り出された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "石神山古墳（せきじんさんこふん）は、福岡県みやま市に所在する前方後円墳である。",
+          "墳丘は3段築成で全長58.5mを測り。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 88409162,
+        "schoolConnections": [
+          {
+            "evidence": "石神山古墳（せきじんさんこふん）は、福岡県みやま市に所在する前方後円墳である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=88409162"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-203-6224": {
     "area": "イギリス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-203-6224",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "ウォリック城 歴史展示・城内公開",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:m83-nagaya": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m83-nagaya",
     "lastChecked": "2026-12-09T14:45:05+00:00",
     "name": "旧山内家下屋敷長屋展示館",
@@ -204,11 +473,13 @@
         "url": "https://www.city.kochi.kochi.jp/soshiki/90/kochicitybunkazaisisetukenngaku.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1070": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1070",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "八反田遺跡",
@@ -221,11 +492,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1933/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1219": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1219",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "木地師の集団墓地",
@@ -238,11 +511,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2084/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-123": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-123",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "空印寺",
@@ -253,13 +528,57 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/599/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/599/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E5%8D%B0%E5%AF%BA",
+        "credit": "日本語版Wikipedia「空印寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "若狭守護武田元光が大永2年（1522年）後瀬山城を築き守護館も当時長源寺のあった後瀬山城の山麓に移した。",
+          "水堀を廻らせた堅固な若狭守護館は、戦国時代以降も麓の城として利用され織田信長の重臣である丹羽長秀や豊臣秀吉の親族である浅野長政、木下勝俊なども平時はこの地に住した。",
+          "高次没後、息子の京極忠高が旧地を京極高次の牌所とし泰雲寺を建立したが、京極家は寛永11年（1634年）松江へ転封となる。",
+          "その後小浜藩主酒井家の菩提寺として、酒井忠勝により父酒井忠利の霊骨を移して建康寺と称され、2代藩主酒井忠直が酒井忠勝の七回忌法要を執り行うに当たり寛文8年（1688年）伽藍を増築し、空印寺となった。"
+        ],
+        "digest": "20262a6f8e1c45acc3c5eb72ea0f18597ce19601499c860559ede9744bbef255",
+        "historyEvidence": [
+          "若狭守護武田元光が大永2年（1522年）後瀬山城を築き守護館も当時長源寺のあった後瀬山城の山麓に移した。",
+          "水堀を廻らせた堅固な若狭守護館は、戦国時代以降も麓の城として利用され織田信長の重臣である丹羽長秀や豊臣秀吉の親族である浅野長政、木下勝俊なども平時はこの地に住した。",
+          "高次没後、息子の京極忠高が旧地を京極高次の牌所とし泰雲寺を建立したが、京極家は寛永11年（1634年）松江へ転封となる。",
+          "その後小浜藩主酒井家の菩提寺として、酒井忠勝により父酒井忠利の霊骨を移して建康寺と称され、2代藩主酒井忠直が酒井忠勝の七回忌法要を執り行うに当たり寛文8年（1688年）伽藍を増築し、空印寺となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "水堀を廻らせた堅固な若狭守護館は、戦国時代以降も麓の城として利用され織田信長の重臣である丹羽長秀や豊臣秀吉の親族である浅野長政、木下勝俊なども平時はこの地に住した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111446294,
+        "schoolConnections": [
+          {
+            "evidence": "水堀を廻らせた堅固な若狭守護館は、戦国時代以降も麓の城として利用され織田信長の重臣である丹羽長秀や豊臣秀吉の親族である浅野長政、木下勝俊なども平時はこの地に住した。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "水堀を廻らせた堅固な若狭守護館は、戦国時代以降も麓の城として利用され織田信長の重臣である丹羽長秀や豊臣秀吉の親族である浅野長政、木下勝俊なども平時はこの地に住した。",
+            "topic": "豊臣秀吉の全国統一"
+          },
+          {
+            "evidence": "その後小浜藩主酒井家の菩提寺として、酒井忠勝により父酒井忠利の霊骨を移して建康寺と称され、2代藩主酒井忠直が酒井忠勝の七回忌法要を執り行うに当たり寛文8年（1688年）伽藍を増築し、空印寺となった。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111446294"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-2400": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2400",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "小幡山長法寺",
@@ -272,11 +591,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3331/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3035": {
     "area": "大分県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3035",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "五辻不動",
@@ -289,11 +610,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4028/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3224": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3224",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "七里壁",
@@ -306,11 +629,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4212/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-356": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-356",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "旧津和野藩家老多胡家表門、藩校養老館",
@@ -323,11 +648,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1228/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4237": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4237",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "有岡城跡・伊丹郷町遺跡",
@@ -340,11 +667,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5198/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4280": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4280",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "第四大和川橋梁",
@@ -355,13 +684,45 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5241/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5241/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%AC%AC%E5%9B%9B%E5%A4%A7%E5%92%8C%E5%B7%9D%E6%A9%8B%E6%A2%81",
+        "credit": "日本語版Wikipedia「第四大和川橋梁」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "本橋梁は昭和6年（1931年）から翌年にかけて起こった亀の瀬地すべりの影響で崩壊した亀ノ瀬トンネルの代替ルートの一部として昭和7年（1932年）7月に着工し、突貫工事で建設され、12月31日に開通している。",
+          "2019年に第三大和川橋梁と共に「関西本線三郷～河内堅上間橋梁群」として、土木学会選奨土木遺産に選ばれる。"
+        ],
+        "digest": "6f3f731bf1236c224df18516977dc52b998ed46f7e4fd187ae545a12361e993d",
+        "historyEvidence": [
+          "第四大和川橋梁（だいよんやまとがわきょうりょう）は、大阪府柏原市の大和川に架かる西日本旅客鉄道（JR西日本）関西本線（大和路線）の鉄道橋。",
+          "カーブしながら架かるため、橋脚が細かいピッチで配置され、かつ、建設の難しい北岸の川岸に近い岩場を避け、川の流れと南岸の国道に支障しないよう橋脚が配置されている。",
+          "本橋梁は昭和6年（1931年）から翌年にかけて起こった亀の瀬地すべりの影響で崩壊した亀ノ瀬トンネルの代替ルートの一部として昭和7年（1932年）7月に着工し、突貫工事で建設され、12月31日に開通している。",
+          "2019年に第三大和川橋梁と共に「関西本線三郷～河内堅上間橋梁群」として、土木学会選奨土木遺産に選ばれる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "第四大和川橋梁（だいよんやまとがわきょうりょう）は、大阪府柏原市の大和川に架かる西日本旅客鉄道（JR西日本）関西本線（大和路線）の鉄道橋。",
+          "第四大和川橋梁は、河内堅上駅の少し東、奈良県との境に近い亀の瀬渓谷を縫うように、川の流れ方向に対して30度斜めに、半径400mでカーブしながら架かっている。",
+          "本橋梁は昭和6年（1931年）から翌年にかけて起こった亀の瀬地すべりの影響で崩壊した亀ノ瀬トンネルの代替ルートの一部として昭和7年（1932年）7月に着工し、突貫工事で建設され、12月31日に開通している。",
+          "2019年に第三大和川橋梁と共に「関西本線三郷～河内堅上間橋梁群」として、土木学会選奨土木遺産に選ばれる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107264549,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107264549"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-705": {
     "area": "福島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-705",
     "lastChecked": "2026-12-09T14:44:42+00:00",
     "name": "円満寺観音堂",
@@ -374,6 +735,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1568/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

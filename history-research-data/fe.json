@@ -2,6 +2,7 @@
   "castle:dir-JMH-094072-0007": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-094072-0007",
     "lastChecked": "2026-12-09T14:45:30+00:00",
     "name": "芦野氏陣屋跡",
@@ -14,11 +15,13 @@
         "url": "https://www.town.nasu.lg.jp/0000/info-0000003962-1.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152251-0034": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152251-0034",
     "lastChecked": "2026-12-09T14:56:38+00:00",
     "name": "琴平山城跡",
@@ -43,11 +46,13 @@
         "url": "https://www.city.uonuma.lg.jp/site/bunkazai/1037828.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-162086-0021": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-162086-0021",
     "lastChecked": "2026-12-09T14:45:52+00:00",
     "name": "壇城跡",
@@ -59,28 +64,38 @@
         "url": "https://www.city.tonami.lg.jp/wp-content/uploads/doc_1-12-1.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-174076-0066": {
     "area": "石川県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-174076-0066",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T15:01:00+00:00",
     "name": "荒山城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T15:01:00+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%8D%92%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E7%9F%B3%E5%B7%9D%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.nakanoto.ishikawa.jp/material/files/group/22/r1bunkazaiichiran.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.town.nakanoto.ishikawa.jp/material/files/group/22/r1bunkazaiichiran.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-242161-0170": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-242161-0170",
     "lastChecked": "2026-12-09T14:39:50+00:00",
     "name": "竹島城跡",
@@ -93,11 +108,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%AB%B9%E5%B3%B6%E5%9F%8E%E8%B7%A1%22+%E4%B8%89%E9%87%8D%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-432024-0130": {
     "area": "熊本県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-432024-0130",
     "lastChecked": "2026-12-09T14:58:35+00:00",
     "name": "田河内関と田河内城跡",
@@ -119,21 +136,173 @@
         "url": "https://www.city.yatsushiro.lg.jp/kiji003741/index.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004743": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004743",
+    "lastChecked": "2026-12-09T15:04:32+00:00",
+    "name": "神戸女学院 汽罐室",
+    "nextCheck": "2026-12-11T15:04:32+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "神戸女学院は,明治初期にアメリカ婦人宣教師により開かれた私塾に始まるが,昭和8年に現在地に移転し,校舎を新築した。"
+        ],
+        "digest": "a9ce40532cb8b41b923baefcf82c63655a7803a8b404cd031a96666644346fce",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "神戸女学院は,明治初期にアメリカ婦人宣教師により開かれた私塾に始まるが,昭和8年に現在地に移転し,校舎を新築した。",
+          "各建物は,スクラッチ・タイルやS字瓦などで外観をスパニッシュ・ミッション風に統一しながらも,機能的に求められた空間の独創的な構成や,微妙に変化に富む細部の造形で個性を持たせるなど,美的均整の追求と実用への配慮が十全に達成されており,意匠的に優れている。",
+          "神戸女学院は,女子高等教育の理念の具現を目指して,台地の地勢や豊かな自然との調和をふまえた合理的なキャンパス計画に基づき,平面計画も含めて完成度の高い統一感のある建物群で構成されており,昭和初期の学校建築として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "各建物は,スクラッチ・タイルやS字瓦などで外観をスパニッシュ・ミッション風に統一しながらも,機能的に求められた空間の独創的な構成や,微妙に変化に富む細部の造形で個性を持たせるなど,美的均整の追求と実用への配慮が十全に達成されており,意匠的に優れている。",
+          "神戸女学院は,女子高等教育の理念の具現を目指して,台地の地勢や豊かな自然との調和をふまえた合理的なキャンパス計画に基づき,平面計画も含めて完成度の高い統一感のある建物群で構成されており,昭和初期の学校建築として価値が高い。"
+        ],
+        "officialFields": {
+          "building": "汽罐室",
+          "date": "昭和8",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造、建築面積118.91m2、平屋建、地下一階、桟瓦葺、煙突附属、鉄筋コンクリート造",
+          "year": "1933"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004743",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004743"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005351": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005351",
+    "lastChecked": "2026-12-09T15:16:17+00:00",
+    "name": "遠山家住宅（京都府亀岡市河原林町） 米蔵",
+    "nextCheck": "2026-12-11T15:16:17+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "米蔵は天保9年(1838),借物蔵は主屋と同じ寛政2年の建設で,長屋門は主屋より古く18世紀後期の建設とみられる。"
+        ],
+        "digest": "c0d320a5fa84f743dac28f4403d560b57e5e1e009cfeaccd8e24f9e6ba4bc55c",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "米蔵は天保9年(1838),借物蔵は主屋と同じ寛政2年の建設で,長屋門は主屋より古く18世紀後期の建設とみられる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "米蔵は天保9年(1838),借物蔵は主屋と同じ寛政2年の建設で,長屋門は主屋より古く18世紀後期の建設とみられる。",
+          "長屋門から西へ延びる高塀や敷地内の露地門,井戸などが屋敷構えを構成している。"
+        ],
+        "officialFields": {
+          "building": "米蔵",
+          "date": "天保9年",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行四・一メートル、梁間三・九メートル、二階建、切妻造、南面庇付、桟瓦葺",
+          "year": "1838"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005351",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005351"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-2345": {
+    "area": "広島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2345",
+    "name": "横見廃寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E8%A6%8B%E5%BB%83%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「横見廃寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1971-1973年度（昭和46-48年度）に広島県教育委員会による発掘調査が実施されている。",
+          "発掘調査の結果から白鳳期創建の広島県内最古級の寺院とされ、奈良時代後半頃には廃絶したと見られる。",
+          "横見廃寺跡 - 1978年（昭和53年）5月22日指定。"
+        ],
+        "digest": "7556cebde11a726f81a4d1468296375431a0b87b2098269f1b86f0333292d2a1",
+        "historyEvidence": [
+          "1971-1973年度（昭和46-48年度）に広島県教育委員会による発掘調査が実施されている。",
+          "発掘調査の結果から白鳳期創建の広島県内最古級の寺院とされ、奈良時代後半頃には廃絶したと見られる。",
+          "周辺には梅木平古墳・御年代古墳が所在し、横見廃寺跡と併せて畿内ヤマト王権と当地の豪族との交流が示唆されており、一説には寺を営んだ豪族は沼田佐伯部を管掌する佐伯直に比定される。",
+          "横見廃寺跡 - 1978年（昭和53年）5月22日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 105379063,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=105379063"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2620": {
+    "area": "福岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2620",
+    "name": "御塚・権現塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%A1%9A%E3%83%BB%E6%A8%A9%E7%8F%BE%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「御塚・権現塚古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1931年10月21日に国の史跡となった。"
+        ],
+        "digest": "08ef9962cf4607bc2914044c77c03496aed6a89cc1f9c30552467a9174d69eaa",
+        "historyEvidence": [
+          "御塚・権現塚古墳（おんつか・ごんげんづかこふん）とは、福岡県久留米市大善寺に隣接して所在している二つの古墳を合わせた併称である。",
+          "1931年10月21日に国の史跡となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 90023484,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=90023484"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-223-6241": {
     "area": "エストニア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-223-6241",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "トームペア城・エストニア国会ガイド見学",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-20261209-yoichi-unjoya": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-20261209-yoichi-unjoya",
     "lastChecked": "2026-12-09T14:55:42+00:00",
     "name": "旧下ヨイチ運上家",
@@ -148,13 +317,36 @@
         "structuredEvents": [],
         "title": "旧下ヨイチ運上家｜まちの紹介 ｜北海道余市町ホームページ",
         "url": "https://www.town.yoichi.hokkaido.jp/machi/syoukai/yoichiunzyouya.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%97%A7%E4%B8%8B%E3%83%A8%E3%82%A4%E3%83%81%E9%81%8B%E4%B8%8A%E5%AE%B6",
+        "credit": "日本語版Wikipedia「旧下ヨイチ運上家」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "3744ad1ac73b9b190243fd129d1d9b19fee4e5d7ac97b67734454093cb1eb943",
+        "historyEvidence": [
+          "旧下ヨイチ運上家（きゅうしもよいちうんじょうや）は、現在の北海道余市町にある民家で、松前藩が設置した運上屋の遺構である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "旧下ヨイチ運上家（きゅうしもよいちうんじょうや）は、現在の北海道余市町にある民家で、松前藩が設置した運上屋の遺構である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106119425,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106119425"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-088": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-088",
     "lastChecked": "2026-12-09T14:44:40+00:00",
     "name": "遠軽町郷土館",
@@ -167,11 +359,13 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m84-zentsuji": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-zentsuji",
     "lastChecked": "2026-12-09T14:55:03+00:00",
     "name": "善通寺市郷土館",
@@ -188,11 +382,13 @@
         "url": "https://www.city.zentsuji.kagawa.jp/site/kyoudokan/list121.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112071-0044": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112071-0044",
     "lastChecked": "2026-12-09T14:45:58+00:00",
     "name": "岩蔭の遺跡(彦久保岩陰遺跡)",
@@ -205,11 +401,13 @@
         "url": "https://www.city.chichibu.lg.jp/secure/6008/R5%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-212032-0251": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-212032-0251",
     "lastChecked": "2026-12-09T14:45:27+00:00",
     "name": "渡辺伊兵衛の墓",
@@ -222,11 +420,13 @@
         "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1229": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1229",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "五斗長垣内遺跡 出土品",
@@ -239,11 +439,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2094/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2169": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2169",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "四天王寺",
@@ -254,13 +456,50 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3100/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3100/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%A4%A9%E7%8E%8B%E5%AF%BA",
+        "credit": "日本語版Wikipedia「四天王寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "『日本書紀』によれば推古天皇元年（593年）に造立が開始されたという。",
+          "日本仏教の祖とされる「聖徳太子建立の寺」であり、既存の仏教の諸宗派にはこだわらない全仏教的な立場から、1946年（昭和21年）に「和宗」の総本山として独立している。",
+          "用明天皇2年（587年）、かねてより対立していた崇仏派の蘇我氏と排仏派の物部氏の間に武力闘争が発生した。",
+          "その6年後、推古天皇元年（593年）に聖徳太子は摂津難波の荒陵（あらはか）で四天王寺の建立に取りかかった。",
+          "したがって、孝徳天皇が前期難波宮に遷った7世紀半ば以前の推古朝にすでに四天王寺がこの地に存在したことが分かる。",
+          "また、東高津宮は、仁徳天皇の皇居であるとする1898年（明治31年）の大阪府の調査報告などがあることから、歴代天皇のいずれかの皇居であったのではないかという説もある。"
+        ],
+        "digest": "f461107ca0f9086219425881d9f1085fa426580eaec453e5420e0a60d059509d",
+        "historyEvidence": [
+          "また、聖徳太子建立七大寺の一つとされている。",
+          "『日本書紀』によれば推古天皇元年（593年）に造立が開始されたという。",
+          "日本仏教の祖とされる「聖徳太子建立の寺」であり、既存の仏教の諸宗派にはこだわらない全仏教的な立場から、1946年（昭和21年）に「和宗」の総本山として独立している。",
+          "200px|thumb|左|創建時の四天王寺伽藍模型（大阪府立近つ飛鳥博物館展示）。",
+          "用明天皇2年（587年）、かねてより対立していた崇仏派の蘇我氏と排仏派の物部氏の間に武力闘争が発生した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "200px|thumb|左|創建時の四天王寺伽藍模型（大阪府立近つ飛鳥博物館展示）。",
+          "前期難波宮（難波長柄豊碕宮、現・大阪市中央区法円坂）の下層遺構から瓦が出土するが、この時代の日本において瓦葺きの建物は仏教寺院のみであり、これらの瓦は四天王寺の創建瓦と見なされている。",
+          "四天王寺の創建瓦の中には、斑鳩寺（法隆寺）のいわゆる若草伽藍（現存する法隆寺西院伽藍の建立以前に存在した創建法隆寺の伽藍）の出土瓦と同笵の軒丸瓦がある。",
+          "若草伽藍と四天王寺の同笵瓦を比較すると、前者の文様がシャープであるのに対し、後者は瓦当笵に傷が見られる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111966544,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111966544"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-2744": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2744",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "平田東助の墓",
@@ -273,11 +512,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3737/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3839": {
     "area": "岩手県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3839",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "齋藤家文書・三ツ椀受取証文",
@@ -290,11 +531,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4808/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:reg-20261209-kozushima-museum": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:reg-20261209-kozushima-museum",
     "lastChecked": "2026-12-09T14:55:47+00:00",
     "name": "神津島村郷土資料館",
@@ -308,6 +551,7 @@
         "url": "https://www.vill.kouzushima.tokyo.jp/kankou/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   }
 }

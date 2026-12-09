@@ -2,6 +2,7 @@
   "castle:223": {
     "area": "エストニア",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:223",
     "lastChecked": "2026-12-09T14:55:55+00:00",
     "name": "トームペア城",
@@ -26,34 +27,73 @@
         "requestedUrl": "https://whc.unesco.org/en/list/822/",
         "status": "directory_only",
         "url": "https://whc.unesco.org/en/list/822/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%BC%E3%83%A0%E3%83%9A%E3%82%A2%E5%9F%8E",
+        "credit": "日本語版Wikipedia「トームペア城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "11世紀までにエストニア人は木造の城を建設した。",
+          "1227年にリヴォニア帯剣騎士団、続いてドイツ騎士団が占領して本格的な要塞建設を行った。",
+          "1561年にスウェーデン領となりエストニア全域を管轄する拠点に選ばれたことはタリンが首都として発展する契機となった。",
+          "1710年、大北方戦争の過程でロシア帝国の支配下に入り、総督の住居となるバロック建築の宮殿が東側に増築された。",
+          "1918年にエストニアがロシアから独立して後は議事堂として使用されている。",
+          "議場部分は修道院を取り壊して1922年に建設されたもので、外観は古典主義建築だが、内装は表現主義 (建築)である。"
+        ],
+        "digest": "90b4fb5becb20afeaf855b54cffd2eecfbc0bdbf35cf71febe62e6c1ec5aa067",
+        "historyEvidence": [
+          "11世紀までにエストニア人は木造の城を建設した。",
+          "1227年にリヴォニア帯剣騎士団、続いてドイツ騎士団が占領して本格的な要塞建設を行った。",
+          "1561年にスウェーデン領となりエストニア全域を管轄する拠点に選ばれたことはタリンが首都として発展する契機となった。",
+          "1710年、大北方戦争の過程でロシア帝国の支配下に入り、総督の住居となるバロック建築の宮殿が東側に増築された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110800659,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110800659"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-104094-0007": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-104094-0007",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T15:01:16+00:00",
     "name": "鎌原城址",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-13T15:01:16+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%8E%8C%E5%8E%9F%E5%9F%8E%E5%9D%80%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.vill.tsumagoi.gunma.jp/www/contents/1663119048894/simple/tsumagoibunkazai_itiranhyou0301.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.vill.tsumagoi.gunma.jp/www/contents/1663119048894/simple/tsumagoibunkazai_itiranhyou0301.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-142140-0004": {
     "area": "神奈川県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-142140-0004",
-    "lastChecked": "2026-12-09T14:56:55+00:00",
+    "lastChecked": "2026-12-09T15:01:44+00:00",
     "name": "上杉館跡",
-    "nextCheck": "2026-12-09T15:56:55+00:00",
+    "nextCheck": "2026-12-17T15:01:44+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -69,13 +109,25 @@
         "requestedUrl": "https://www.city.isehara.kanagawa.jp/bunkazai/docs/2013121600057/",
         "status": "directory_only",
         "url": "https://www.city.isehara.kanagawa.jp/bunkazai/docs/2013121600057/"
+      },
+      {
+        "digest": "994c32002e286e8f1ff2c7f88a1a6aca243f357295abf8e31a91422f92ec4ac3",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.isehara.kanagawa.jp/bunkazai/docs/2013060300308/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "上杉館跡 | 伊勢原市",
+        "url": "https://www.city.isehara.kanagawa.jp/bunkazai/docs/2013060300308/"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-162019-0142": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-162019-0142",
     "lastChecked": "2026-12-09T14:54:55+00:00",
     "name": "尾畑城跡",
@@ -88,11 +140,13 @@
         "url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/007/457/bunkazaiichiran.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-342041-0036": {
     "area": "広島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-342041-0036",
     "lastChecked": "2026-12-09T14:56:15+00:00",
     "name": "堀越城跡",
@@ -112,11 +166,13 @@
         "url": "https://www.city.mihara.hiroshima.jp/site/kyouiku/si-sitei.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-00003994": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-00003994",
     "lastChecked": "2026-12-09T14:33:30+00:00",
     "name": "利神城跡",
@@ -165,13 +221,587 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003994"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%88%A9%E7%A5%9E%E5%9F%8E",
+        "credit": "日本語版Wikipedia「利神城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "平福は朝霧の名所であり、江戸時代初期には天守がありその姿が霧の上に浮かんだ偉容から雲突城とも呼ばれた。",
+          "南北朝時代の1349年（貞和5年、正平4年）に赤松氏一族の別所敦範によって築城された。",
+          "1441年（嘉吉元年）に起こった嘉吉の乱によって赤松氏と共に別所氏も一旦は滅亡した。",
+          "その後、1466年（文正元年）別所氏後裔の別所治定が城を奪回した。",
+          "戦国時代に入り織田信長家臣の羽柴秀吉が中国攻めに進攻すると時の城主別所定道は羽柴氏に恭順の意を示した。",
+          "このため、 1578年（天正6年）織田方に属していた上月城主尼子勝久と家臣の山中幸盛に攻められ落城した。"
+        ],
+        "digest": "f7e96110c18fd53c038e85e48cae4fc20b336a1655e5fe0be9b8f1c493aecf94",
+        "historyEvidence": [
+          "平福は朝霧の名所であり、江戸時代初期には天守がありその姿が霧の上に浮かんだ偉容から雲突城とも呼ばれた。",
+          "南北朝時代の1349年（貞和5年、正平4年）に赤松氏一族の別所敦範によって築城された。",
+          "赤松氏の居城であった白旗城の北の守りとしての役割を成していた。",
+          "1441年（嘉吉元年）に起こった嘉吉の乱によって赤松氏と共に別所氏も一旦は滅亡した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "平福は朝霧の名所であり、江戸時代初期には天守がありその姿が霧の上に浮かんだ偉容から雲突城とも呼ばれた。",
+          "三重の天守を構え、曲輪を全て石垣で築き回廊で結んだ。",
+          "また、山麓に城主屋敷、武家町、街道沿いに町人地を設け城下町を整備した。",
+          "城を見た輝政はその豪壮さに驚き、江戸幕府の警戒を恐れて天守の破却を命じたとされる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106921215,
+        "schoolConnections": [
+          {
+            "evidence": "南北朝時代の1349年（貞和5年、正平4年）に赤松氏一族の別所敦範によって築城された。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "戦国時代に入り織田信長家臣の羽柴秀吉が中国攻めに進攻すると時の城主別所定道は羽柴氏に恭順の意を示した。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "宇喜多氏はその後、羽柴氏に従ったため1600年（慶長5年）の関ヶ原の戦いまで宇喜多氏の所有であった。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106921215"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004669": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004669",
+    "lastChecked": "2026-12-09T15:02:59+00:00",
+    "name": "堀家住宅（兵庫県たつの市龍野町） 内蔵",
+    "nextCheck": "2026-12-11T15:02:59+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。"
+        ],
+        "digest": "be19837daecb622e35f21459337f8beaa2ad35ef5f67b1aa536cd0f0ba4672cf",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は敷地の中心に建ち、主屋の周囲を長屋門や座敷、多数の土蔵がとり囲むように建つ。",
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は敷地の中心に建ち、主屋の周囲を長屋門や座敷、多数の土蔵がとり囲むように建つ。",
+          "主屋の東には農作業用のコナシ部屋や牛小屋も残る。",
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。",
+          "堀家住宅は、年代が明らかなものとして播磨地方で最古の主屋をもち、近世に成立した屋敷構えが、破格の規模で維持されており貴重である。"
+        ],
+        "officialFields": {
+          "building": "内蔵",
+          "date": "19世紀前期",
+          "era": "江戸後期",
+          "structure": "土蔵造、桁行8.0m、梁間6.0m、二階建、切妻造、本瓦葺",
+          "year": "1801-1900"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004669",
+        "schoolConnections": [
+          {
+            "evidence": "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004669"
       }
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-00004814": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004814",
+    "lastChecked": "2026-12-09T15:05:56+00:00",
+    "name": "中村家住宅 西蔵",
+    "nextCheck": "2026-12-11T15:05:56+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "新座敷は大正2年の建築で,望楼を持つ三階建とし,繊細な数寄屋意匠を駆使したつくりになる。"
+        ],
+        "digest": "0a5b1ed3a33e8f1936155ebfcfd1e0e777d5554e8f2a23fd90b2f801076caf7e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "北前船主の大規模邸宅で,敷地は西に敦賀湾をのぞみ,村道を挟んで山側に主屋,新座敷等,海側に土蔵群が並んでいる。",
+          "新座敷は大正2年の建築で,望楼を持つ三階建とし,繊細な数寄屋意匠を駆使したつくりになる。",
+          "中村家住宅は,充実した質と規模を有する主屋,趣向を凝らした繊細な意匠になる三階建の新座敷など,近代的な形式や造形が導入された和風建築として価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "北前船主の大規模邸宅で,敷地は西に敦賀湾をのぞみ,村道を挟んで山側に主屋,新座敷等,海側に土蔵群が並んでいる。",
+          "中村家住宅は,充実した質と規模を有する主屋,趣向を凝らした繊細な意匠になる三階建の新座敷など,近代的な形式や造形が導入された和風建築として価値がある。"
+        ],
+        "officialFields": {
+          "building": "西蔵",
+          "date": "明治中期",
+          "era": "明治",
+          "structure": "木造、建築面積49.40m2、二階建、東面庇付、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004814",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004814"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004880": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004880",
+    "lastChecked": "2026-12-09T15:07:15+00:00",
+    "name": "旧角海家住宅 家財蔵",
+    "nextCheck": "2026-12-11T15:07:15+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "840b021ab7646d5bb6cbbe0b99cbe77263494e43de5ff5b2bbeb687c139afc8b",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は明治前期の建築と考えられ,中庭を囲むように居室を配置するミツボガコイと呼ばれる平面形式などに当地区の船主住宅の典型を良く示しており,また当地区最古級の遺構でもある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は明治前期の建築と考えられ,中庭を囲むように居室を配置するミツボガコイと呼ばれる平面形式などに当地区の船主住宅の典型を良く示しており,また当地区最古級の遺構でもある。"
+        ],
+        "officialFields": {
+          "building": "家財蔵",
+          "date": "明治中期",
+          "era": "明治",
+          "structure": "土蔵造、建築面積90.54m2、三階建、南面及び東面下屋附属、桟瓦葺",
+          "year": "1883-1897"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004880",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004880"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004969": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004969",
+    "lastChecked": "2026-12-09T15:09:29+00:00",
+    "name": "旧奈良監獄 拘置監",
+    "nextCheck": "2026-12-11T15:09:29+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "21f963583b66678a3846a8d29eadf149b6fe781923644fbe3ff961638c13ccb6",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "中核となる建物群は,ロマネスクを基調とした煉瓦壁の外観で統一され,左右対称の整然とした計画で配置されており,意匠的にも優れている。",
+          "明治政府が刑事施設の国際標準化を目指して計画した監獄の希少な遺構として歴史的価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "中核となる建物群は,ロマネスクを基調とした煉瓦壁の外観で統一され,左右対称の整然とした計画で配置されており,意匠的にも優れている。",
+          "明治政府が刑事施設の国際標準化を目指して計画した監獄の希少な遺構として歴史的価値が高い。"
+        ],
+        "officialFields": {
+          "building": "拘置監",
+          "date": "明治41",
+          "era": "明治",
+          "structure": "煉瓦造、建築面積722.28m2、中央塔屋付、桟瓦葺",
+          "year": "1908"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004969",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004969"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005056": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005056",
+    "lastChecked": "2026-12-09T15:11:09+00:00",
+    "name": "松殿山荘 宝庫",
+    "nextCheck": "2026-12-11T15:11:09+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "この地を取得した高谷恒太郎が,茶道の普及を目的に,大正8年から昭和9年にかけて茶室を中心とする様々な建築群を整えた。"
+        ],
+        "digest": "3ffc496e58d2da54bf7e332b0678fbbbdffc0737eece041d1850ac531c183372",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "この地を取得した高谷恒太郎が,茶道の普及を目的に,大正8年から昭和9年にかけて茶室を中心とする様々な建築群を整えた。",
+          "広大な敷地の中央に建つ本館は,庭園に面して大書院棟や中書院棟などを並べた大規模建築で,本館の周囲には大小の茶室群などを配置する。",
+          "松殿山荘は,極めて高い建築技術によって施主の思想が具現化され,独創的かつ優れた形式と意匠を実現した,類まれな近代和風建築である。",
+          "書院式茶道の広間の振興と,茶室の改良と近代化を目指した遺構として,近代茶道史上,高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "広大な敷地の中央に建つ本館は,庭園に面して大書院棟や中書院棟などを並べた大規模建築で,本館の周囲には大小の茶室群などを配置する。",
+          "いずれの建物も,高谷の説く方円思想における象徴的図形である方形と円形を用いた独創的な意匠でまとめており,独自の茶の湯の空間を創出している。",
+          "書院式茶道の広間の振興と,茶室の改良と近代化を目指した遺構として,近代茶道史上,高い価値が認められる。"
+        ],
+        "officialFields": {
+          "building": "宝庫",
+          "date": "昭和9",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造、建築面積259.32m2、本瓦葺",
+          "year": "1934"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005056",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005056"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005136": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005136",
+    "lastChecked": "2026-12-09T15:12:58+00:00",
+    "name": "中村家住宅（滋賀県長浜市八木浜町） 主屋",
+    "nextCheck": "2026-12-11T15:12:58+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は18世紀中期の建築とみられ,入母屋造,茅葺の主体部の周囲に下屋などを設ける大規模な農家建築である。"
+        ],
+        "digest": "a4adff0275824325bf105046cfb42bf38c20fee52cb3ee9c8f6925b55544f1dc",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "近世に代官などを務めた上層農家の住宅で,外周の一部に堀をとどめる広大な敷地の北寄りに主屋を構え,周囲に表門や土蔵などを建てる。",
+          "主屋は18世紀中期の建築とみられ,入母屋造,茅葺の主体部の周囲に下屋などを設ける大規模な農家建築である。",
+          "中村家住宅の主屋は建築年代が概ね明らかで,余呉型民家として最大級の規模と典型的な軸部構成をもちつつ,土間の拡張や堅固な扠首構造に,家格に応じた特色を備えている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "近世に代官などを務めた上層農家の住宅で,外周の一部に堀をとどめる広大な敷地の北寄りに主屋を構え,周囲に表門や土蔵などを建てる。",
+          "主屋は18世紀中期の建築とみられ,入母屋造,茅葺の主体部の周囲に下屋などを設ける大規模な農家建築である。",
+          "広い土間と,ニウジと呼ばれる居室の上部に梁を十字形に架けて一体的空間をつくる,当地に広く分布する余呉型(よごがた)と呼ばれる民家形式の特徴をもつ。",
+          "中村家住宅の主屋は建築年代が概ね明らかで,余呉型民家として最大級の規模と典型的な軸部構成をもちつつ,土間の拡張や堅固な扠首構造に,家格に応じた特色を備えている。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "18世紀中頃",
+          "era": "江戸中期",
+          "structure": "桁行22.8m、梁間7.7m、入母屋造、茅葺、四面下屋附属、桟瓦葺一部板葺、東面張出附属、入母屋造、桟瓦葺、背面張出附属、切妻造、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005136",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005136"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005523": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005523",
+    "lastChecked": "2026-12-09T15:19:46+00:00",
+    "name": "旧尾藤家住宅（京都府与謝郡与謝野町字加悦） 内蔵",
+    "nextCheck": "2026-12-11T15:19:46+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "幕末に但馬地域から移築された主屋は地区内最古級で、但馬と丹後双方の民家の特徴を巧妙に採り入れ、その後建築された加悦地区の主屋に影響を及ぼした。"
+        ],
+        "digest": "b54ca49ff27569f9be9444bd1a0686b5d184ce0056a10c5f50789928278ebd86",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "幕末に但馬地域から移築された主屋は地区内最古級で、但馬と丹後双方の民家の特徴を巧妙に採り入れ、その後建築された加悦地区の主屋に影響を及ぼした。",
+          "新築や増改築、移築や曳家など建築の経緯が明らかで、洋風の応接間や書斎、煎茶趣味の新座敷など、近代化に伴い新味を加えて形成された屋敷は、近世末期から近代にかけて繁栄した加悦の変容をうつしている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "幕末に但馬地域から移築された主屋は地区内最古級で、但馬と丹後双方の民家の特徴を巧妙に採り入れ、その後建築された加悦地区の主屋に影響を及ぼした。",
+          "敷地は、正面に前庭付の主屋が建ち、背後の中庭周囲に奥座敷、新座敷、奥蔵などを整える独特の屋敷構え。"
+        ],
+        "officialFields": {
+          "building": "内蔵",
+          "date": "慶応元",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行5.9m、梁間4.1m、二階建、切妻造、南面縁附属、桟瓦葺",
+          "year": "1865"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005523",
+        "schoolConnections": [
+          {
+            "evidence": "幕末に但馬地域から移築された主屋は地区内最古級で、但馬と丹後双方の民家の特徴を巧妙に採り入れ、その後建築された加悦地区の主屋に影響を及ぼした。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005523"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003857": {
+    "area": "群馬県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003857",
+    "name": "上野国佐位郡正倉跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%9B%BD%E4%BD%90%E4%BD%8D%E9%83%A1%E6%AD%A3%E5%80%89%E8%B7%A1",
+        "credit": "日本語版Wikipedia「上野国佐位郡正倉跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "上野国佐位郡正倉跡（こうずけのくにさいぐんしょうそうあと）は、群馬県伊勢崎市上植木本町にある、古代佐位郡の正倉跡からなる、奈良時代から平安時代にかけての官衙遺跡。",
+          "本遺跡は2002年度から2011年度にかけて、伊勢崎市により18次にわたる発掘調査が実施され、7世紀前半から10世紀前半まで存続した、上野国佐位郡の正倉（税としての稲を収納した倉庫）の跡であることが確認されている。"
+        ],
+        "digest": "28230b641d5edde81f61d2b0b8c590f9d792e4ee6125ed9da7f718f93375b5f4",
+        "historyEvidence": [
+          "上野国佐位郡正倉跡（こうずけのくにさいぐんしょうそうあと）は、群馬県伊勢崎市上植木本町にある、古代佐位郡の正倉跡からなる、奈良時代から平安時代にかけての官衙遺跡。",
+          "本遺跡は2002年度から2011年度にかけて、伊勢崎市により18次にわたる発掘調査が実施され、7世紀前半から10世紀前半まで存続した、上野国佐位郡の正倉（税としての稲を収納した倉庫）の跡であることが確認されている。",
+          "約6万平方メートルの土地に、礎石建ちの建物跡15棟。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "約6万平方メートルの土地に、礎石建ちの建物跡15棟。",
+          "掘立柱建物跡40棟以上が確認されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 97852261,
+        "schoolConnections": [
+          {
+            "evidence": "上野国佐位郡正倉跡（こうずけのくにさいぐんしょうそうあと）は、群馬県伊勢崎市上植木本町にある、古代佐位郡の正倉跡からなる、奈良時代から平安時代にかけての官衙遺跡。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=97852261"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00004185": {
+    "area": "茨城県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00004185",
+    "name": "十五郎穴横穴群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8D%81%E4%BA%94%E9%83%8E%E7%A9%B4%E6%A8%AA%E7%A9%B4%E7%BE%A4",
+        "credit": "日本語版Wikipedia「十五郎穴横穴群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "十五郎穴は古墳時代終末期から奈良時代にかけて作られたと見られる横穴墓群で、虎塚古墳が存在する指渋（さしぶ）地区、虎塚古墳群2号墳が存在する館出（たてだし）地区、笠谷古墳群が存在する笠谷（かさや）地区にそれぞれ存在する3つの支群から構成される。",
+          "2014年度（平成26年度）までの調査で計272基の横穴墓が確認されており、総数は300基を超えると推測されているが、正確な数はわかっていない。",
+          "十五郎穴横穴群 - 2024年（令和6年）2月21日指定。"
+        ],
+        "digest": "c4b27a814f5772506ce70033afb136de130e35f89ae67eb43a51ccf61ba36384",
+        "historyEvidence": [
+          "十五郎穴は古墳時代終末期から奈良時代にかけて作られたと見られる横穴墓群で、虎塚古墳が存在する指渋（さしぶ）地区、虎塚古墳群2号墳が存在する館出（たてだし）地区、笠谷古墳群が存在する笠谷（かさや）地区にそれぞれ存在する3つの支群から構成される。",
+          "2014年度（平成26年度）までの調査で計272基の横穴墓が確認されており、総数は300基を超えると推測されているが、正確な数はわかっていない。",
+          "十五郎穴横穴群 - 2024年（令和6年）2月21日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110410152,
+        "schoolConnections": [
+          {
+            "evidence": "十五郎穴は古墳時代終末期から奈良時代にかけて作られたと見られる横穴墓群で、虎塚古墳が存在する指渋（さしぶ）地区、虎塚古墳群2号墳が存在する館出（たてだし）地区、笠谷古墳群が存在する笠谷（かさや）地区にそれぞれ存在する3つの支群から構成される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110410152"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2024": {
+    "area": "奈良県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2024",
+    "name": "艸墓古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%89%B8%E5%A2%93%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「艸墓古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "墳頂部には平坦面が整形され截頭錐形を呈するの刳抜式家形石棺を据える（または7世紀前半）頃と推定される。"
+        ],
+        "digest": "ec818a6394bec604c4e6824325e3f8cd16682999137c8b4871cd750df13c63b7",
+        "historyEvidence": [
+          "艸墓古墳（くさはかこふん/くさばかこふん、カラト古墳）は、奈良県桜井市谷にある古墳。",
+          "奈良盆地南部、寺川左岸の阿部丘陵東縁に築造された古墳である。",
+          "墳頂部には平坦面が整形され截頭錐形を呈するの刳抜式家形石棺を据える（または7世紀前半）頃と推定される。",
+          "阿部丘陵では巨石墳として本古墳のほかにも谷首古墳・文殊院西古墳などが知られるほか、周辺の遺跡では大型建物跡も検出されており、古代氏族の阿倍氏との関係性が指摘される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "阿部丘陵では巨石墳として本古墳のほかにも谷首古墳・文殊院西古墳などが知られるほか、周辺の遺跡では大型建物跡も検出されており、古代氏族の阿倍氏との関係性が指摘される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110417377,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110417377"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3415": {
+    "area": "岩手県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3415",
+    "name": "骨寺村荘園遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AA%A8%E5%AF%BA%E6%9D%91%E8%8D%98%E5%9C%92%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「骨寺村荘園遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "また、史跡指定区域を包括する伝統的な村落景観が一関本寺の農村景観（いちのせきほんでらののうそんけいかん）として、2006年（平成18年）に重要文化的景観に選定された。",
+          "骨寺村荘園遺跡は、『陸奥国骨寺村絵図』（むつのくにほんでらむらえず）の｢骨寺村在家絵図｣と｢骨寺村差図｣に描かれた景観が鎌倉時代当時のまま現存する遺跡として知られる。"
+        ],
+        "digest": "148d5e8f51c83cc63126755e6a4a2101b1a13dda6583ca8ea5ab5e7406ff1da1",
+        "historyEvidence": [
+          "また、史跡指定区域を包括する伝統的な村落景観が一関本寺の農村景観（いちのせきほんでらののうそんけいかん）として、2006年（平成18年）に重要文化的景観に選定された。",
+          "骨寺村荘園遺跡は、『陸奥国骨寺村絵図』（むつのくにほんでらむらえず）の｢骨寺村在家絵図｣と｢骨寺村差図｣に描かれた景観が鎌倉時代当時のまま現存する遺跡として知られる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111191383,
+        "schoolConnections": [
+          {
+            "evidence": "骨寺村荘園遺跡は、『陸奥国骨寺村絵図』（むつのくにほんでらむらえず）の｢骨寺村在家絵図｣と｢骨寺村差図｣に描かれた景観が鎌倉時代当時のまま現存する遺跡として知られる。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111191383"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-721": {
+    "area": "東京都",
+    "attempts": 0,
+    "id": "facility:bunka-401-721",
+    "name": "大森貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「大森貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "大森貝塚（おおもりかいづか）は、東京都品川区・大田区にある縄文時代後期から末期の貝塚である。",
+          "1877年（明治10年）6月17日に横浜に上陸したアメリカ人の動物学者・エドワード・S・モースが、6月19日に横浜から新橋へ向かう途中、大森駅を過ぎてから直ぐの崖に貝殻が積み重なっているのを列車の窓から発見し、政府の許可を得た上9月16日に発掘調査を行った。",
+          "大森貝塚 - 1955年（昭和30年）3月24日指定、1986年（昭和61年）8月16日に史跡範囲の追加指定。"
+        ],
+        "digest": "8fa3dab54672f49b34dfaf818665e67ad6157628755153cbd4ddd6b7bd48e259",
+        "historyEvidence": [
+          "大森貝塚（おおもりかいづか）は、東京都品川区・大田区にある縄文時代後期から末期の貝塚である。",
+          "1877年（明治10年）6月17日に横浜に上陸したアメリカ人の動物学者・エドワード・S・モースが、6月19日に横浜から新橋へ向かう途中、大森駅を過ぎてから直ぐの崖に貝殻が積み重なっているのを列車の窓から発見し、政府の許可を得た上9月16日に発掘調査を行った。",
+          "土器、骨器、獣骨を発見し、9月29日にも訪れ、10月9日から本格的な発掘を行った。",
+          "大森貝塚 - 1955年（昭和30年）3月24日指定、1986年（昭和61年）8月16日に史跡範囲の追加指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109993338,
+        "schoolConnections": [
+          {
+            "evidence": "大森貝塚（おおもりかいづか）は、東京都品川区・大田区にある縄文時代後期から末期の貝塚である。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109993338"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-870": {
+    "area": "新潟県",
+    "attempts": 0,
+    "id": "facility:bunka-401-870",
+    "name": "水科古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E7%A7%91%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「水科古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "水科古墳群 - 1976年（昭和51年）5月6日指定。"
+        ],
+        "digest": "81fced9056d872a817c7d9a638864adc13501d14bbbf591688e3bd4726741a35",
+        "historyEvidence": [
+          "水科古墳群（みずしなこふんぐん）は、新潟県上越市三和区水科にある古墳群（群集墳）。",
+          "本古墳群は、高田平野の東端にあり、飯田川の形成する扇状地に位置している。",
+          "現在は史跡公園になっており、石室内部を観察できるようになっている。",
+          "水科古墳群 - 1976年（昭和51年）5月6日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在は史跡公園になっており、石室内部を観察できるようになっている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 90156361,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=90156361"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
   "facility:guide-196-6219": {
     "area": "宮崎県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-196-6219",
     "lastChecked": "2026-12-09T14:59:27+00:00",
     "name": "佐土原歴史資料館 鶴松館",
@@ -185,11 +815,13 @@
         "url": "https://www.city.miyazaki.miyazaki.jp/culture/facilities/12633.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m-20261209-gunma": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m-20261209-gunma",
     "lastChecked": "2026-12-09T14:48:15+00:00",
     "name": "群馬県立歴史博物館",
@@ -212,13 +844,48 @@
         "structuredEvents": [],
         "title": "常設展示 | 群馬県立歴史博物館",
         "url": "https://grekisi.pref.gunma.jp/exhibition/permanent/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%BE%A4%E9%A6%AC%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「群馬県立歴史博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "|開館 = 1979年10月21日。",
+          "1979年に群馬の森内に開館した県立の歴史博物館。",
+          "1975年（昭和50年）8月 - 博物館建設基本計画の作成。",
+          "1977年（昭和52年）9月 - 博物館の建設工事着工。",
+          "1979年（昭和54年）10月 - 開館。",
+          "1983年（昭和58年）10月15日 - 昭和天皇が行幸（群馬県で開催された国民体育大会に出席のため来県）。"
+        ],
+        "digest": "b0628a36619c6789798f5665b467901108f7d0aa23ed27bf7f7fff84ff6afc50",
+        "historyEvidence": [
+          "|開館 = 1979年10月21日。",
+          "1979年に群馬の森内に開館した県立の歴史博物館。",
+          "展示活動は、常設展のほか年数回の企画展を開催する。",
+          "1975年（昭和50年）8月 - 博物館建設基本計画の作成。",
+          "1977年（昭和52年）9月 - 博物館の建設工事着工。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "展示活動は、常設展のほか年数回の企画展を開催する。",
+          "2011年（平成23年） - 展示中の重要文化財に水滴が落ちる事故が発生、公開承認施設指定を取り消される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111368723,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111368723"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m81-uwajima-date": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m81-uwajima-date",
     "lastChecked": "2026-12-09T14:59:54+00:00",
     "name": "宇和島市立伊達博物館",
@@ -248,13 +915,51 @@
         "structuredEvents": [],
         "title": "宇和島市立伊達博物館 　展示・イベントスケジュール - 宇和島市立伊達博物館 | ダテハク - 宇和島市ホームページ　｜　四国・愛媛　伊達十万石の城下町（伊達博物館）",
         "url": "https://www.city.uwajima.ehime.jp/site/datehaku-top/datehaku-schedule.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82%E7%AB%8B%E4%BC%8A%E9%81%94%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「宇和島市立伊達博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "昭和47年（1972年）の市制50周年記念事業の一環で、伊達家屋敷跡に建設。",
+          "慶長19年（1614年）、伊達政宗の子である伊達秀宗が初代宇和島藩藩主となり、以降9代藩主伊達宗徳に至るまで当地を治めた伊達家伝来の貴重な史料や、宇和島に関する文化遺産を展示する。",
+          "2021年9月10日に建設設計業務の受託候補者を東京の隈研吾都市設計事務所に決めたと公表。",
+          "天赦公園内に移転し、2026年度の予定。",
+          "しかし、2022年に天赦公園への移転を巡って、反対する市民グループが5月11日まで移転改築の是非を問う住民投票条例制定の直接請求に向けて署名活動を実施している。"
+        ],
+        "digest": "fcfb6abf4d225c2694148612d3e9bfe5a91c6629528b91519b9f74dbf3d60116",
+        "historyEvidence": [
+          "昭和47年（1972年）の市制50周年記念事業の一環で、伊達家屋敷跡に建設。",
+          "慶長19年（1614年）、伊達政宗の子である伊達秀宗が初代宇和島藩藩主となり、以降9代藩主伊達宗徳に至るまで当地を治めた伊達家伝来の貴重な史料や、宇和島に関する文化遺産を展示する。",
+          "構内には芝不器男および松根東洋城の句碑、8代藩主伊達宗城像などがある。",
+          "開館から40年以上に経って劣化となり、近い将来起こるとされている南海トラフ地震・津波などの対策の耐震性が満たさないため、市が設けた「建替委員会」の会合で、天赦公園内に移転することが決まった。",
+          "2021年9月10日に建設設計業務の受託候補者を東京の隈研吾都市設計事務所に決めたと公表。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "慶長19年（1614年）、伊達政宗の子である伊達秀宗が初代宇和島藩藩主となり、以降9代藩主伊達宗徳に至るまで当地を治めた伊達家伝来の貴重な史料や、宇和島に関する文化遺産を展示する。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111844785,
+        "schoolConnections": [
+          {
+            "evidence": "慶長19年（1614年）、伊達政宗の子である伊達秀宗が初代宇和島藩藩主となり、以降9代藩主伊達宗徳に至るまで当地を治めた伊達家伝来の貴重な史料や、宇和島に関する文化遺産を展示する。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111844785"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m84-fukuoka-kurate": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-fukuoka-kurate",
     "lastChecked": "2026-12-09T14:55:25+00:00",
     "name": "鞍手町歴史民俗博物館",
@@ -275,11 +980,13 @@
         "url": "https://museum.bunka.go.jp/guide/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-212032-0189": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-212032-0189",
     "lastChecked": "2026-12-09T14:43:07+00:00",
     "name": "旧高山町役場附棟札及び新築関係書類",
@@ -292,21 +999,25 @@
         "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000848/1004122.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-231002-0120": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-231002-0120",
     "lastChecked": "2026-12-09T14:45:22+00:00",
     "name": "桜神明社古墳",
     "nextCheck": "2026-12-11T14:45:22+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1074": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1074",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "八木鼻第１号岩陰遺跡・第２号岩陰遺跡同 出土品",
@@ -319,11 +1030,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1937/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1579": {
     "area": "佐賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1579",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "旧犬塚家住宅・伊万里津",
@@ -336,11 +1049,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2554/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4442": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4442",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "旧片山家住宅",
@@ -351,8 +1066,37 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5403/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5403/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%97%A7%E7%89%87%E5%B1%B1%E5%AE%B6%E4%BD%8F%E5%AE%85",
+        "credit": "日本語版Wikipedia「旧片山家住宅」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "本格的に弁柄製造を創業した1795年（宝暦9年）から二百余年弁柄製造に携わり弁柄株仲間を組織し企業の統制を取るとともに優良品質で市場を拡大し特産品としての吹屋弁柄の地位を守り続けた豪商である。",
+          "伝統的建造物群の核とするべきだと考え、2003年（平成15年）から保存修理が行われ、2005年（平成17年）8月から建物の内部も一般公開されている。"
+        ],
+        "digest": "d7b3ac60e2529d47cfba648b4af4fcf06e6c2f40f215c0245ee0d17aac58a98c",
+        "historyEvidence": [
+          "旧片山家住宅（きゅうかたやまけじゅうたく）は、岡山県高梁市成羽町吹屋にあるベンガラ製造で栄えた片山家の本家邸宅である。",
+          "本格的に弁柄製造を創業した1795年（宝暦9年）から二百余年弁柄製造に携わり弁柄株仲間を組織し企業の統制を取るとともに優良品質で市場を拡大し特産品としての吹屋弁柄の地位を守り続けた豪商である。",
+          "伝統的建造物群の核とするべきだと考え、2003年（平成15年）から保存修理が行われ、2005年（平成17年）8月から建物の内部も一般公開されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "旧片山家住宅（きゅうかたやまけじゅうたく）は、岡山県高梁市成羽町吹屋にあるベンガラ製造で栄えた片山家の本家邸宅である。",
+          "旧片山家住宅は、岡山県高梁市成羽町吹屋に所在する。",
+          "伝統的建造物群の核とするべきだと考え、2003年（平成15年）から保存修理が行われ、2005年（平成17年）8月から建物の内部も一般公開されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98095238,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98095238"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

@@ -2,6 +2,7 @@
   "castle:dir-JMH-192121-0003": {
     "area": "山梨県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-192121-0003",
     "lastChecked": "2026-12-09T14:57:46+00:00",
     "name": "内城館跡",
@@ -24,28 +25,38 @@
         "url": "https://www.city.uenohara.yamanashi.jp/site/kyoiku/1564.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-205630-0012": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-205630-0012",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T15:01:13+00:00",
     "name": "西浦城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-13T15:01:13+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%A5%BF%E6%B5%A6%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.vill.nozawaonsen.nagano.jp/www/contents/1050000000278/files/2020bunkazaibunpuzu.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.vill.nozawaonsen.nagano.jp/www/contents/1050000000278/files/2020bunkazaibunpuzu.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004099": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004099",
     "lastChecked": "2026-12-09T14:47:58+00:00",
     "name": "布引水源地水道施設 雌滝取水堰堤",
@@ -57,11 +68,249 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004099"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004733": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004733",
+    "lastChecked": "2026-12-09T15:04:14+00:00",
+    "name": "神戸女学院 総務館、講堂及び礼拝堂",
+    "nextCheck": "2026-12-11T15:04:14+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "校地の狭隘化のため、学院同窓会と米国の神戸女学院財団の募金により、昭和五年三月に西宮岡田山に校地を取得、同六年十月十二日に定礎式が行われ、同八年四月に移転した。",
+          "平成七年の阪神・淡路大震災による被害も復旧され、移転当時の建物群が良好に維持されている。"
+        ],
+        "digest": "3c4baf81b66a6f863076592f8aea14300851599b3919c9d16b881a678ead0459",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "校地の狭隘化のため、学院同窓会と米国の神戸女学院財団の募金により、昭和五年三月に西宮岡田山に校地を取得、同六年十月十二日に定礎式が行われ、同八年四月に移転した。",
+          "設計はヴォーリズ建築事務所、施工は竹中工務店である。",
+          "平成七年の阪神・淡路大震災による被害も復旧され、移転当時の建物群が良好に維持されている。",
+          "総務館、講堂及び礼拝堂は、建築面積一一五九・〇五平方メートルである。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "平成七年の阪神・淡路大震災による被害も復旧され、移転当時の建物群が良好に維持されている。",
+          "敷地中央の平坦地では、南北に総務館と図書館という全学生が使う建物を配し、東西に文学館と理学館が相対するよう南北軸と東西軸を想定している。",
+          "各建物は、外壁を淡黄色のモルタル塗、施釉スクラッチ・タイル(泰山タイル)と擬石仕上げ、屋根材をS字瓦とする。",
+          "南の総務館が二階建、陸屋根でパラペット上にもS字瓦を葺き、屋上に宝形屋根の塔屋を設ける。"
+        ],
+        "officialFields": {
+          "building": "総務館、講堂及び礼拝堂",
+          "date": "昭和8",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造、建築面積1,159.05m2、二階建、地下一階、塔屋付、桟瓦葺、文学館間渡廊下附属、木造、建築面積48.38m2、桟瓦葺、通用門付、理学館、体育館及び社交館間渡廊下附属、木造及び鉄骨造、建築面積246.10m2、桟瓦葺",
+          "year": "1933"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004733",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004733"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004941": {
+    "area": "秋田県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004941",
+    "lastChecked": "2026-12-09T15:08:51+00:00",
+    "name": "旧松浦家住宅 主屋",
+    "nextCheck": "2026-12-11T15:08:51+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は明治22年,後方の座敷蔵は明治36年の建築で,主屋から後方にのばすサヤと呼ばれる覆屋で座敷蔵を覆い,主屋と一体的な構成とする。"
+        ],
+        "digest": "56d4c5c298bcee21732afdc27e73fe46e2cd9486ca0659503ff416f9dbcde69c",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は明治22年,後方の座敷蔵は明治36年の建築で,主屋から後方にのばすサヤと呼ばれる覆屋で座敷蔵を覆い,主屋と一体的な構成とする。",
+          "旧松浦家住宅は,主屋のほか,座敷蔵,米蔵ともに建築年代が明らかであり,伝建地区内で明治期に遡るこれら3棟が完存する唯一の遺例として貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は明治22年,後方の座敷蔵は明治36年の建築で,主屋から後方にのばすサヤと呼ばれる覆屋で座敷蔵を覆い,主屋と一体的な構成とする。",
+          "旧松浦家住宅は,主屋のほか,座敷蔵,米蔵ともに建築年代が明らかであり,伝建地区内で明治期に遡るこれら3棟が完存する唯一の遺例として貴重である。",
+          "また主屋が当地方の伝統的な住宅形式をよく伝えるとともに,座敷蔵の装飾化や洋風の小屋組の採用などに,増田における住宅の近代的変容の端緒をよく示しており,価値が高い。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "明治22",
+          "era": "明治",
+          "structure": "木造、建築面積224.41m2、二階建、鉄板葺",
+          "year": "1889"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004941",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004941"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005007": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005007",
+    "lastChecked": "2026-12-09T15:10:13+00:00",
+    "name": "旧内田家住宅 味噌部屋・漬物部屋・焚物部屋",
+    "nextCheck": "2026-12-11T15:10:13+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治2年建築の主屋の周囲に多数の附属屋が建ち並び,豪壮な屋敷構えを構成している。"
+        ],
+        "digest": "ee91ece3ed01de0c22b0c240d338a4aaa007b019a5982e659392f8253b676c98",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治2年建築の主屋の周囲に多数の附属屋が建ち並び,豪壮な屋敷構えを構成している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治2年建築の主屋の周囲に多数の附属屋が建ち並び,豪壮な屋敷構えを構成している。",
+          "主屋は,広い土間に重厚な梁を架け,居室部には「仏間」と「神屋」と呼ばれる部屋を並べる。",
+          "主屋に接続する座敷は上質なつくりで,廻船主たちが「戎構」という寄合を開いていたと伝える。",
+          "旧内田家住宅は,主屋の平面形式や附属建物の構成などに廻船主の住宅としての特徴をよく備え,明治初期に成立した屋敷構えをほぼ完全に留めており,太平洋側で希少な廻船主の住宅として高い価値を有している。"
+        ],
+        "officialFields": {
+          "building": "味噌部屋・漬物部屋・焚物部屋",
+          "date": "明治5頃",
+          "era": "明治",
+          "structure": "木造、建築面積130.42平方メートル、二階建、桟瓦葺",
+          "year": "1872頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005007",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005007"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1196": {
+    "area": "長野県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1196",
+    "name": "鳥羽山洞窟",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E7%BE%BD%E5%B1%B1%E6%B4%9E%E7%AA%9F",
+        "credit": "日本語版Wikipedia「鳥羽山洞窟」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "縄文時代から近世の複合遺跡であり、特に古墳時代の風葬墓的な遺構・遺物群で知られる。",
+          "当時、長野県丸子実業高等学校（現在の長野県丸子修学館高等学校）に勤務し、依田川流域の遺跡調査を行っていた関孝一および同校生徒らが、1966年（昭和41年）4月に洞窟を調査した際、多量の遺物（土器類）が散布しているのを発見した。",
+          "この遺跡の重要性を認識した関の呼び掛けにより、当時の丸子町教育委員会を調査主体として、関および永峯光一（國學院大学教授）を主任とし、同高校や國學院大学・日本大学が参加して調査団が組織され、1966年（昭和41年）7月25日から31日、1967年（昭和42年）7月25日から8月3日、1968年（昭和43年）7月28日から8月3日にかけて計3回の発掘調査が行われた。",
+          "これにより縄文時代・古墳時代・近世と、幅広い年代にわたる遺構と多数の遺物が出土した。",
+          "特筆されるのは、古墳時代中期の葬送に関わる敷石遺構である。",
+          "このほか、最下段のテラス面北端から、古墳時代以前の遺構として、縄文時代晩期の敷石建物と縄文土器が検出された。"
+        ],
+        "digest": "c01d38d57f510344fa6895b5368ca4cad355214e31180a48f032430d630b9f9c",
+        "historyEvidence": [
+          "縄文時代から近世の複合遺跡であり、特に古墳時代の風葬墓的な遺構・遺物群で知られる。",
+          "当時、長野県丸子実業高等学校（現在の長野県丸子修学館高等学校）に勤務し、依田川流域の遺跡調査を行っていた関孝一および同校生徒らが、1966年（昭和41年）4月に洞窟を調査した際、多量の遺物（土器類）が散布しているのを発見した。",
+          "この遺跡の重要性を認識した関の呼び掛けにより、当時の丸子町教育委員会を調査主体として、関および永峯光一（國學院大学教授）を主任とし、同高校や國學院大学・日本大学が参加して調査団が組織され、1966年（昭和41年）7月25日から31日、1967年（昭和42年）7月25日から8月3日、1968年（昭和43年）7月28日から8月3日にかけて計3回の発掘調査が行われた。",
+          "これにより縄文時代・古墳時代・近世と、幅広い年代にわたる遺構と多数の遺物が出土した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "縄文時代から近世の複合遺跡であり、特に古墳時代の風葬墓的な遺構・遺物群で知られる。",
+          "これにより縄文時代・古墳時代・近世と、幅広い年代にわたる遺構と多数の遺物が出土した。",
+          "特筆されるのは、古墳時代中期の葬送に関わる敷石遺構である。",
+          "この遺構は、洞窟奥から入口に向けて洞窟床面の土を階段状に整地して4段5面のテラス面を構築し、その表面に依田川の河原石を平面扇形にぎっしりと敷き詰めたもので、敷石の上には大量の人骨や供献された土器などの遺物が散在しており、遺体を埋めずに洞窟内に安置する曝葬（風葬）を行っていた状況が判明した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110094386,
+        "schoolConnections": [
+          {
+            "evidence": "縄文時代から近世の複合遺跡であり、特に古墳時代の風葬墓的な遺構・遺物群で知られる。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "縄文時代から近世の複合遺跡であり、特に古墳時代の風葬墓的な遺構・遺物群で知られる。",
+            "topic": "古墳時代の社会"
+          },
+          {
+            "evidence": "また、近世（江戸時代）にも人間が立ち入った形跡が見られ、古墳時代の敷石が一部動かされた箇所に寛永通宝や杮経（こけらきょう）とともに人骨が見つかった。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110094386"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2729": {
+    "area": "佐賀県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2729",
+    "name": "菜畑遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8F%9C%E7%95%91%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「菜畑遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|right|250px|出土した紀元前5 - 4世紀の炭化米（佐賀県立博物館）",
+          "菜畑遺跡（なばたけいせき）は、佐賀県唐津市にある縄文時代末期 - 弥生時代の遺跡である。",
+          "縄文時代の水田跡が発見されており、日本最古の水稲耕作遺跡とされる。",
+          "本遺跡は1979年（昭和54年）に発見され、1980年（昭和55年）12月から1981年（昭和56年）8月にかけて発掘調査が実施された。",
+          "縄文時代晩期後半、谷底平野には湿原が広がっており、背後の丘陵には照葉樹林が育っていた。",
+          "縄文時代晩期後半に入ると谷底平野の斜面下部や低地の縁辺で、陸稲的な状況でイネの栽培が始まった。"
+        ],
+        "digest": "7e7d34ddfe466672c7c89b40a598e8a76a4061babc8a1b0f7fccf71ed8c84375",
+        "historyEvidence": [
+          "thumb|right|250px|出土した紀元前5 - 4世紀の炭化米（佐賀県立博物館）",
+          "菜畑遺跡（なばたけいせき）は、佐賀県唐津市にある縄文時代末期 - 弥生時代の遺跡である。",
+          "縄文時代の水田跡が発見されており、日本最古の水稲耕作遺跡とされる。",
+          "本遺跡は1979年（昭和54年）に発見され、1980年（昭和55年）12月から1981年（昭和56年）8月にかけて発掘調査が実施された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|right|250px|出土した紀元前5 - 4世紀の炭化米（佐賀県立博物館）",
+          "魏志倭人伝に出てくる末盧国に因んだ末盧館という資料館が建てられ、この遺跡から出土した炭化米や石包丁、鍬、鎌などの農業用具ほか発掘に関連した資料が展示され、竪穴建物や水田跡も復元されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108661843,
+        "schoolConnections": [
+          {
+            "evidence": "菜畑遺跡（なばたけいせき）は、佐賀県唐津市にある縄文時代末期 - 弥生時代の遺跡である。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "菜畑遺跡（なばたけいせき）は、佐賀県唐津市にある縄文時代末期 - 弥生時代の遺跡である。",
+            "topic": "弥生時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108661843"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:dir-JMH-234427-0010": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:dir-JMH-234427-0010",
     "lastChecked": "2026-12-09T14:55:10+00:00",
     "name": "村木砦古戦場",
@@ -75,11 +324,13 @@
         "url": "https://www.town.aichi-higashiura.lg.jp/kanko_bunka/bunkazai/shiteibunnkazai/1474604215376.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:g65-12": {
     "area": "京都府",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:g65-12",
     "lastChecked": "2026-12-09T14:59:28+00:00",
     "name": "勝竜寺城公園 管理棟展示室",
@@ -105,25 +356,29 @@
         "url": "https://www.city.nagaokakyo.lg.jp/0000011496.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:guide-71-6118": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-71-6118",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "福山城博物館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-010": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-010",
-    "lastChecked": "2026-12-09T14:39:57+00:00",
+    "lastChecked": "2026-12-09T15:00:48+00:00",
     "name": "栗山町開拓記念館",
-    "nextCheck": "2026-12-09T15:39:57+00:00",
+    "nextCheck": "2026-12-09T16:00:48+00:00",
     "observations": [
       {
         "discovered": [],
@@ -132,6 +387,7 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       },
       {
+        "extractVersion": 2,
         "reason": "ValueError: crawl delay exceeds checker limit",
         "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
         "status": "unavailable",
@@ -142,13 +398,22 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A0%97%E5%B1%B1%E7%94%BA%E9%96%8B%E6%8B%93%E8%A8%98%E5%BF%B5%E9%A4%A8%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.kuriyama.hokkaido.jp/",
+        "status": "access_restricted",
+        "url": "https://www.town.kuriyama.hokkaido.jp/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:m81-takamatsu-maibun": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m81-takamatsu-maibun",
     "lastChecked": "2026-12-09T14:44:50+00:00",
     "name": "高松市埋蔵文化財センター",
@@ -173,11 +438,13 @@
         "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/maizobunkazai/bunzai_up20250328.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m83-kameyama": {
     "area": "長崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m83-kameyama",
     "lastChecked": "2026-12-09T14:47:39+00:00",
     "name": "長崎市亀山社中記念館",
@@ -193,21 +460,25 @@
         "url": "https://www.city.nagasaki.lg.jp/page/3845.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m84-fuk-sasaguri": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-fuk-sasaguri",
     "lastChecked": "2026-12-09T14:45:19+00:00",
     "name": "篠栗町立歴史民俗資料館",
     "nextCheck": "2026-12-11T14:45:19+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-111007-0206": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-111007-0206",
     "lastChecked": "2026-12-09T14:45:44+00:00",
     "name": "太田氏資藏印朝廃祝祀遺跡",
@@ -219,21 +490,25 @@
         "url": "https://www.city.saitama.lg.jp/004/005/006/003/p001267_d/fil/bunkazaiitiran.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112020-0027": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112020-0027",
     "lastChecked": "2026-12-09T14:45:22+00:00",
     "name": "奈良三郎の墓",
     "nextCheck": "2026-12-11T14:45:22+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-432067-0023": {
     "area": "熊本県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-432067-0023",
     "lastChecked": "2026-12-09T14:55:56+00:00",
     "name": "大野伊勢守紀光隆の墓",
@@ -258,11 +533,13 @@
         "url": "https://www.city.tamana.lg.jp/q/aview/341/18484.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1534": {
     "area": "愛媛県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1534",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "来島城跡",
@@ -273,13 +550,45 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2509/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2509/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%A5%E5%B3%B6%E5%9F%8E",
+        "credit": "日本語版Wikipedia「来島城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "2016年（平成28年）4月、日本遺産「日本最大の海賊の本拠地」の構成文化財に認定された。",
+          "吉房子孫の来島村上氏（のち来島氏・久留島氏）は、6代約160年にわたって来島城を本拠地とした（戦時の防衛拠点としての居城であり、平時の居館は対岸の波方浦に存在した）。",
+          "天正10年（1582年）、来島氏は因島氏とともに河野氏を裏切り織田信長側についたため、毛利氏、河野氏や能島氏による攻撃を受け、村上（来島）通総は備中国にあった羽柴秀吉の下に逃走した。",
+          "来島氏の来島復帰は本能寺の変後の天正12年（1584年）で、秀吉と毛利氏の和睦の結果である。"
+        ],
+        "digest": "95e354bc94b708c3d4f5f457b16e124872769cdf45a6a08a4622cd534fd20f76",
+        "historyEvidence": [
+          "2016年（平成28年）4月、日本遺産「日本最大の海賊の本拠地」の構成文化財に認定された。",
+          "また島の東南には出城が存在し、島周囲の岩礁にはかつての桟橋柱跡が多く残っている。",
+          "吉房子孫の来島村上氏（のち来島氏・久留島氏）は、6代約160年にわたって来島城を本拠地とした（戦時の防衛拠点としての居城であり、平時の居館は対岸の波方浦に存在した）。",
+          "天正10年（1582年）、来島氏は因島氏とともに河野氏を裏切り織田信長側についたため、毛利氏、河野氏や能島氏による攻撃を受け、村上（来島）通総は備中国にあった羽柴秀吉の下に逃走した。",
+          "来島氏の来島復帰は本能寺の変後の天正12年（1584年）で、秀吉と毛利氏の和睦の結果である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "また島の東南には出城が存在し、島周囲の岩礁にはかつての桟橋柱跡が多く残っている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98220811,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98220811"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-4259": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4259",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "史蹟當舎屋金兵衛港湾修築碑(西宮港)",
@@ -292,11 +601,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5220/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4387": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4387",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "當麻寺竹之坊",
@@ -309,6 +620,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5348/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

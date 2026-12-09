@@ -2,6 +2,7 @@
   "castle:dir-JMH-012149-0004": {
     "area": "北海道",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-012149-0004",
     "lastChecked": "2026-12-09T14:58:39+00:00",
     "name": "ピリカタイチャシ",
@@ -21,15 +22,17 @@
         "url": "https://www.city.wakkanai.hokkaido.jp/kyoiku/supotsushogaigakushu/bunkarekishi/bunkakenzo.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-082333-0036": {
     "area": "茨城県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-082333-0036",
-    "lastChecked": "2026-12-09T14:59:31+00:00",
+    "lastChecked": "2026-12-09T15:01:49+00:00",
     "name": "木崎城跡",
-    "nextCheck": "2026-12-09T15:59:31+00:00",
+    "nextCheck": "2026-12-17T15:01:49+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -45,13 +48,25 @@
         "requestedUrl": "https://www.city.namegata.ibaraki.jp/kyouiku/syouiku-syougai/kyouikku-bunka-shinkou/kyouiku-bukazai/page001625.html",
         "status": "directory_only",
         "url": "https://www.city.namegata.ibaraki.jp/kyouiku/syouiku-syougai/kyouikku-bunka-shinkou/kyouiku-bukazai/page001625.html"
+      },
+      {
+        "digest": "c1629af13d80fae663b13696ed52a62f21d5b8f22fc9499f3e7e24f8387339f7",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.namegata.ibaraki.jp/kyouiku/syouiku-syougai/kyouikku-bunka-shinkou/kyouiku-bukazai/kyouiku-shi-bunkazai/page008562.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "木崎城跡（市指定史跡） | 行方市教育委員会 | 行方市公式ホームページ",
+        "url": "https://www.city.namegata.ibaraki.jp/kyouiku/syouiku-syougai/kyouikku-bunka-shinkou/kyouiku-bukazai/kyouiku-shi-bunkazai/page008562.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-205621-0010": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-205621-0010",
     "lastChecked": "2026-12-09T14:56:44+00:00",
     "name": "平沢城跡",
@@ -73,11 +88,13 @@
         "url": "https://www.vill.kijimadaira.lg.jp/docs/2013030100167/"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-214035-0047": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-214035-0047",
     "lastChecked": "2026-12-09T14:47:27+00:00",
     "name": "牛洞陣屋跡",
@@ -89,11 +106,13 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/a18d7704-a1ba-4f2c-b031-16776d3e30d8/resource/4d07da31-f49e-4db4-92a8-9e08e1963547/download/214035_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-332097-0032": {
     "area": "岡山県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332097-0032",
     "lastChecked": "2026-12-09T14:56:37+00:00",
     "name": "国吉城跡",
@@ -115,11 +134,13 @@
         "url": "https://www.city.takahashi.lg.jp/bunkazai/map/0176.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-342149-0038": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-342149-0038",
     "lastChecked": "2026-12-09T14:39:51+00:00",
     "name": "吹屋(矢)城跡",
@@ -132,11 +153,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%90%B9%E5%B1%8B%28%E7%9F%A2%29%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-462233-0001": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-462233-0001",
     "lastChecked": "2026-12-09T14:45:08+00:00",
     "name": "勝目城跡",
@@ -148,11 +171,355 @@
         "url": "https://www.city.minamikyushu.lg.jp/material/files/group/20/shiteibunkaitiran.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004598": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004598",
+    "lastChecked": "2026-12-09T15:01:14+00:00",
+    "name": "旧常田館製糸場施設 三階繭倉庫",
+    "nextCheck": "2026-12-11T15:01:14+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治四十一年に事務所兼住宅と文庫蔵、同四十五年に四階繭倉庫を新築するなど明治時代を通じて施設の拡充が図られ、明治末年には県内屈指の製糸工場に成長した。",
+          "繭倉庫から取出す繭を選別するための施設で、五階鉄筋繭倉庫の建設とあわせて大正十五年に新築された。"
+        ],
+        "digest": "a9ba1e2e9011f7020af1a32b2e86f8dd62fc1510b5e7b144aa153edf45426220",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治四十一年に事務所兼住宅と文庫蔵、同四十五年に四階繭倉庫を新築するなど明治時代を通じて施設の拡充が図られ、明治末年には県内屈指の製糸工場に成長した。",
+          "このうち三階繭倉庫、四階繭倉庫、五階繭倉庫の三棟は、大規模な多層の木造建築で、外壁を漆喰塗の大壁とし、各階の境に庇をまわすなど、長野県を中心に広く普及した繭倉庫の特徴をもつ。",
+          "このほか製糸場時代の建物には、社長室、倉庫、風呂場、食堂、繰糸工場、守衛所の六棟が残るが、繰糸工場と守衛所の二棟は笠原工業の事務所として内部が大きく改修されている。",
+          "繭倉庫から取出す繭を選別するための施設で、五階鉄筋繭倉庫の建設とあわせて大正十五年に新築された。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "このうち三階繭倉庫、四階繭倉庫、五階繭倉庫の三棟は、大規模な多層の木造建築で、外壁を漆喰塗の大壁とし、各階の境に庇をまわすなど、長野県を中心に広く普及した繭倉庫の特徴をもつ。",
+          "このほか製糸場時代の建物には、社長室、倉庫、風呂場、食堂、繰糸工場、守衛所の六棟が残るが、繰糸工場と守衛所の二棟は笠原工業の事務所として内部が大きく改修されている。",
+          "旧常田館製糸場施設の各建物は、平成二十二年二月十七日付けで上田市指定有形文化財となっている。",
+          "木造、桁行二三・六メートル、梁間七・二メートル、三階建、東面切妻造、西面寄棟造、桟瓦葺で、南面に鉄板葺の下屋をつける。"
+        ],
+        "officialFields": {
+          "building": "三階繭倉庫",
+          "date": "明治36年",
+          "era": "明治",
+          "structure": "木造、建築面積170.81m2、三階建、東面切妻造、西面寄棟造、桟瓦葺、南面下屋附属、鉄板葺",
+          "year": "1903"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004598",
+        "schoolConnections": [
+          {
+            "evidence": "明治四十一年に事務所兼住宅と文庫蔵、同四十五年に四階繭倉庫を新築するなど明治時代を通じて施設の拡充が図られ、明治末年には県内屈指の製糸工場に成長した。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004598"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004647": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004647",
+    "lastChecked": "2026-12-09T15:02:37+00:00",
+    "name": "旧鈴木家住宅（愛知県豊田市足助町） 米置場",
+    "nextCheck": "2026-12-11T15:02:37+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。"
+        ],
+        "digest": "ac6554a1b8de97490a35589210298719a030907ab3e327e3ce00fdb0189e5366",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+          "旧鈴木家住宅は、足助において最大級の敷地をもち、主屋は地区内で最古の遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+          "旧鈴木家住宅は、足助において最大級の敷地をもち、主屋は地区内で最古の遺構である。",
+          "近世から近代にかけての建物が良好に残り、足助の大規模商家の発展過程を示すものとして価値が高く、重要伝統的建造物群保存地区の核として重要である。"
+        ],
+        "officialFields": {
+          "building": "米置場",
+          "date": "寛永元年",
+          "era": "江戸末期",
+          "structure": "桁行5.7m、梁間4.7m、二階建、切妻造、西面庇付、桟瓦葺",
+          "year": "1848"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004647",
+        "schoolConnections": [
+          {
+            "evidence": "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004647"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004776": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004776",
+    "lastChecked": "2026-12-09T15:05:10+00:00",
+    "name": "愛知県庁舎",
+    "nextCheck": "2026-12-11T15:05:10+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "大正十五年に県内の郡役所が廃止され、昭和三年に三之丸を使用していた陸軍騎兵第三連隊等が郊外へ移転することとなり、現在地に県庁舎を建設する運びとなった。",
+          "昭和八年三月、愛知県は翌九年から同十一年までに県庁舎を建設することを決定し、基本設計を渡辺仁と西村好時に依頼し、佐野利器と土屋純一が建築顧問に就任した。"
+        ],
+        "digest": "91c1d8739776b0be2fcea6f94f66abd72639169cb2500e60e5d861c3f3215ade",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "大正十五年に県内の郡役所が廃止され、昭和三年に三之丸を使用していた陸軍騎兵第三連隊等が郊外へ移転することとなり、現在地に県庁舎を建設する運びとなった。",
+          "また同じくして名古屋離宮の廃止に伴い、名古屋市に下賜された本丸などの公開が始まり、天守などの国宝指定と相俟って、市民の間では名古屋城に対する関心が高まっていた。",
+          "昭和八年三月、愛知県は翌九年から同十一年までに県庁舎を建設することを決定し、基本設計を渡辺仁と西村好時に依頼し、佐野利器と土屋純一が建築顧問に就任した。",
+          "鉄骨鉄筋コンクリート造の地上六階一部七階、地下一階建、建築面積四六六五・九九平方メートルで、日の字型平面の東辺中央に議事堂を配して、西正面中央に車寄せ玄関、南北面中央に玄関を開く。",
+          "各執務室の配置では、繋がりの深い部局を上下に重ねて垂直動線を意識し、階段やエレベーターを配置しており、通観すると、事務所建築としての効率に基づき機能性と合理性を重視して設計されたことがわかる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "また同じくして名古屋離宮の廃止に伴い、名古屋市に下賜された本丸などの公開が始まり、天守などの国宝指定と相俟って、市民の間では名古屋城に対する関心が高まっていた。",
+          "両翼部の突出をなくして中央部分のみを突出させる凹凸を抑えた単純な箱型の形態に、名古屋城大天守から意匠を引用した入母屋造を多用する屋上階と、前面車寄せ廻りに本瓦型銅板葺の勾配屋根を置き、陸屋根のパラペットに瓦葺屋根を形づくって日本趣味をみせる。",
+          "県会議事堂は、地階を石張、一階から三階を黄褐色テラコッタ張とし、東西棟の切妻屋根を架けて、南東隅には煙突を立てる。",
+          "外観の意匠は「金鯱燦然として聳ゆる天下の名城に対照し更に隣接する名古屋市庁舎の威容、天然の環境」に配慮して、西洋的な形態に名古屋城大天守を題材とした屋根を掲げるという、郷土性の強い発露によって演出するとともに、「日本趣味を基調としたる近世式」を達成したと考えられる。"
+        ],
+        "officialFields": {
+          "date": "昭和13",
+          "era": "昭和",
+          "structure": "鉄骨鉄筋コンクリート造、建築面積4,665.99m2、地上六階地下一階建、一部七階",
+          "year": "1938"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004776",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004776"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%BA%81%E8%88%8E",
+        "credit": "日本語版Wikipedia「愛知県庁舎」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|right|200px|1877年竣工の愛知県庁舎",
+          "1869年7月20日（明治2年6月12日） - 尾張藩が名古屋城三の丸の元尾張藩附家老・竹腰家上屋敷に「政事堂」を設置",
+          "1869年7月28日（明治2年6月20日） - 尾張藩が名古屋藩と改称",
+          "1870年10月（明治3年10月） - 政事堂を「名古屋藩庁」と改称",
+          "1871年8月29日（明治4年7月14日） - 廃藩置県により、名古屋藩が廃止されて名古屋県（第1次）を設置。",
+          "1871年12月26日（明治4年11月15日） - 第1次府県統合により、額田県を設置。"
+        ],
+        "digest": "53c2fd2cfe3ab7404cc53ffd55af1933d6e40e8c5621fed966b66e504448f0de",
+        "historyEvidence": [
+          "thumb|right|200px|1877年竣工の愛知県庁舎",
+          "1869年7月20日（明治2年6月12日） - 尾張藩が名古屋城三の丸の元尾張藩附家老・竹腰家上屋敷に「政事堂」を設置",
+          "1869年7月28日（明治2年6月20日） - 尾張藩が名古屋藩と改称",
+          "1870年10月（明治3年10月） - 政事堂を「名古屋藩庁」と改称"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111489308,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111489308"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-102-00004922": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004922",
+    "lastChecked": "2026-12-09T15:08:13+00:00",
+    "name": "小岩井農場施設 本部第一号倉庫",
+    "nextCheck": "2026-12-11T15:08:13+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "岩井農場は,明治24年に本格的な洋式農場を目指して井上勝により開設され,共同創設者の小野義眞,岩崎彌之助を含めた各々の頭文字から小岩井農場と命名された。"
+        ],
+        "digest": "4a27e31ab676a9c1ac1682042c1983871a30aa847a943bd496c1b1bf17e35772",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "岩井農場は,明治24年に本格的な洋式農場を目指して井上勝により開設され,共同創設者の小野義眞,岩崎彌之助を含めた各々の頭文字から小岩井農場と命名された。",
+          "小岩井農場施設は,洋式農場を目指して設立された農場の基幹施設で,本部事務所や牛舎群,サイロや四階建倉庫など,時代毎の最新技術を積極的に導入し,改良を重ねた農場システムを示す一連の建物群が良好な状態で保存されており,我が国における近代農場の発展過程を知る上で重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "小岩井農場施設は,洋式農場を目指して設立された農場の基幹施設で,本部事務所や牛舎群,サイロや四階建倉庫など,時代毎の最新技術を積極的に導入し,改良を重ねた農場システムを示す一連の建物群が良好な状態で保存されており,我が国における近代農場の発展過程を知る上で重要である。"
+        ],
+        "officialFields": {
+          "building": "本部第一号倉庫",
+          "date": "明治41",
+          "era": "明治",
+          "structure": "木造、建築面積118.16m2、鉄板葺",
+          "year": "1908"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004922",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004922"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005467": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005467",
+    "lastChecked": "2026-12-09T15:18:50+00:00",
+    "name": "外村家住宅 前蔵",
+    "nextCheck": "2026-12-11T15:18:50+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "新座敷は昭和9年の建築で、京都の三上吉兵衛の手になる続き間座敷と茶室からなり、良材を使用した上質な接客空間を持つ。",
+          "江戸時代末からの歴史を持つ宅地と附属屋をあわせて保存をはかる。"
+        ],
+        "digest": "303e6f15c463ab4d3da19ce1e60bf1d404001c6e9a9c57400c413b32605fbe14",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は明治前期の建築で、堅実なつくりながら、2階に座数を配する等、近代的な展開をみせる。",
+          "新座敷は昭和9年の建築で、京都の三上吉兵衛の手になる続き間座敷と茶室からなり、良材を使用した上質な接客空間を持つ。",
+          "江戸時代末からの歴史を持つ宅地と附属屋をあわせて保存をはかる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は明治前期の建築で、堅実なつくりながら、2階に座数を配する等、近代的な展開をみせる。"
+        ],
+        "officialFields": {
+          "building": "前蔵",
+          "date": "昭和前期",
+          "era": "昭和",
+          "structure": "土蔵造、建築面積22.88m2、二階建、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005467",
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代末からの歴史を持つ宅地と附属屋をあわせて保存をはかる。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005467"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-2007": {
+    "area": "奈良県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2007",
+    "name": "定林寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%9A%E6%9E%97%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「定林寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1952年（昭和27年）の発掘調査で塔心礎を確認し、塑像菩薩残欠や素弁蓮華文瓦片なども出土し、飛鳥時代の創建と確認した。",
+          "1953年（昭和28年）に再び行われた塔跡と廻廊跡の発掘調査で塔跡地下約2mに東西約2.8m、南北約2.7mの花崗岩製石材に直径約82cm、深さ約9cmの円形柱座を掘った心礎が確認した。"
+        ],
+        "digest": "e3d8ff345976f23cd8ea5cc2ea0a14e73016967a7761e9dbbe708581386c63c9",
+        "historyEvidence": [
+          "寺伝などによると聖徳太子建立四十六ヶ寺（または七ヶ寺）の一つとされるが、その詳細は判明していない。",
+          "小堂の西側の春日神社境内に塔跡をはじめ基壇、礎石等の遺構が残る。",
+          "1952年（昭和27年）の発掘調査で塔心礎を確認し、塑像菩薩残欠や素弁蓮華文瓦片なども出土し、飛鳥時代の創建と確認した。",
+          "1953年（昭和28年）に再び行われた塔跡と廻廊跡の発掘調査で塔跡地下約2mに東西約2.8m、南北約2.7mの花崗岩製石材に直径約82cm、深さ約9cmの円形柱座を掘った心礎が確認した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "小堂の西側の春日神社境内に塔跡をはじめ基壇、礎石等の遺構が残る。",
+          "1952年（昭和27年）の発掘調査で塔心礎を確認し、塑像菩薩残欠や素弁蓮華文瓦片なども出土し、飛鳥時代の創建と確認した。",
+          "1953年（昭和28年）に再び行われた塔跡と廻廊跡の発掘調査で塔跡地下約2mに東西約2.8m、南北約2.7mの花崗岩製石材に直径約82cm、深さ約9cmの円形柱座を掘った心礎が確認した。",
+          "地表から心礎までに塑像片、古瓦片などが残存した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98807404,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98807404"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-260": {
+    "area": "秋田県",
+    "attempts": 0,
+    "id": "facility:bunka-401-260",
+    "name": "払田柵跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%89%95%E7%94%B0%E6%9F%B5%E8%B7%A1",
+        "credit": "日本語版Wikipedia「払田柵跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "長森の中央には、板塀で囲われた平安時代の政庁と考えられる建築物の跡が残されている。"
+        ],
+        "digest": "35d8b8f5a96b52ac4e2998467d68dc401500fe8ef236ab21fa8a6d4be9a4d0db",
+        "historyEvidence": [
+          "内外郭の東西南北にはそれぞれ掘立柱による門が築かれていた。",
+          "長森の中央には、板塀で囲われた平安時代の政庁と考えられる建築物の跡が残されている。",
+          "その配置と造営技術は律令制官衙様式に則っている。",
+          "建設当時は外郭の中に川が流れていたことが判明している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "内外郭の東西南北にはそれぞれ掘立柱による門が築かれていた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 102221189,
+        "schoolConnections": [
+          {
+            "evidence": "その配置と造営技術は律令制官衙様式に則っている。",
+            "topic": "律令国家と地方支配"
+          },
+          {
+            "evidence": "長森の中央には、板塀で囲われた平安時代の政庁と考えられる建築物の跡が残されている。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=102221189"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hk-directory-20261209-054": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-054",
     "lastChecked": "2026-12-09T14:43:04+00:00",
     "name": "富良野市博物館",
@@ -171,11 +538,13 @@
         "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-111007-0036": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-111007-0036",
     "lastChecked": "2026-12-09T14:44:47+00:00",
     "name": "坊主南柿の墓",
@@ -187,11 +556,13 @@
         "url": "https://www.city.saitama.lg.jp/004/005/006/003/p001267_d/fil/bunkazaiitiran.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2440": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2440",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "旧魚梁瀬森林鉄道施設　立岡二号桟道",
@@ -204,11 +575,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3433/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3723": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3723",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "旧高城邸と高城庵",
@@ -221,11 +594,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4700/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-859": {
     "area": "福島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-859",
     "lastChecked": "2026-12-09T14:44:42+00:00",
     "name": "金透記念館",
@@ -238,11 +613,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1722/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-896": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-896",
     "lastChecked": "2026-12-09T14:44:43+00:00",
     "name": "佐倉の武家屋敷群（旧武居家住宅）",
@@ -255,6 +632,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1759/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

@@ -2,6 +2,7 @@
   "castle:228": {
     "area": "オーストリア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:228",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "ホッホオスターヴィッツ城",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%9B%E3%83%83%E3%83%9B%E3%82%AA%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%B4%E3%82%A3%E3%83%83%E3%83%84%E5%9F%8E%22+%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A2&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-033049-0051": {
     "area": "岩手県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-033049-0051",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "長岡城跡",
@@ -31,15 +34,17 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%95%B7%E5%B2%A1%E5%9F%8E%E8%B7%A1%22+%E5%B2%A9%E6%89%8B%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-102024-0146": {
     "area": "群馬県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-102024-0146",
-    "lastChecked": "2026-12-09T14:55:49+00:00",
+    "lastChecked": "2026-12-09T15:01:22+00:00",
     "name": "天狗山の古城跡",
-    "nextCheck": "2026-12-09T15:55:49+00:00",
+    "nextCheck": "2026-12-17T15:01:22+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -55,13 +60,25 @@
         "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html",
         "status": "directory_only",
         "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html"
+      },
+      {
+        "digest": "56dcd33bdf11714d3fc86634797bb3c0682bb8e9200b163af228ebce81fdbd89",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/5548.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "天狗山の古城跡 - 高崎市文化財情報 - 高崎市公式ホームページ",
+        "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/5548.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-242161-0168": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-242161-0168",
     "lastChecked": "2026-12-09T14:39:50+00:00",
     "name": "柏野城跡",
@@ -74,11 +91,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9F%8F%E9%87%8E%E5%9F%8E%E8%B7%A1%22+%E4%B8%89%E9%87%8D%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-462187-0051": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-462187-0051",
     "lastChecked": "2026-12-09T14:39:52+00:00",
     "name": "横川城跡",
@@ -91,11 +110,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A8%AA%E5%B7%9D%E5%9F%8E%E8%B7%A1%22+%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003892": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003892",
     "lastChecked": "2026-12-09T14:35:47+00:00",
     "name": "旧松坂御城番長屋 西棟",
@@ -121,11 +142,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003892"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004187": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004187",
     "lastChecked": "2026-12-09T14:49:03+00:00",
     "name": "鈴木家住宅（静岡県浜松市北区引佐町） 釜屋",
@@ -137,11 +160,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004187"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004221": {
     "area": "岩手県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004221",
     "lastChecked": "2026-12-09T14:54:59+00:00",
     "name": "旧千葉家住宅（岩手県遠野市綾織町） 主屋",
@@ -179,11 +204,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004221"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004520": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004520",
     "lastChecked": "2026-12-09T14:59:08+00:00",
     "name": "片倉館 会館",
@@ -220,11 +247,344 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004520"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004640": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004640",
+    "lastChecked": "2026-12-09T15:02:24+00:00",
+    "name": "旧鈴木家住宅（愛知県豊田市足助町） 仏間座敷",
+    "nextCheck": "2026-12-11T15:02:24+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。"
+        ],
+        "digest": "8f88609ae95dd8b41efe36e57f227c84026d7ed76e52e4e3794d31ebf39ba20b",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+          "旧鈴木家住宅は、足助において最大級の敷地をもち、主屋は地区内で最古の遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+          "旧鈴木家住宅は、足助において最大級の敷地をもち、主屋は地区内で最古の遺構である。",
+          "近世から近代にかけての建物が良好に残り、足助の大規模商家の発展過程を示すものとして価値が高く、重要伝統的建造物群保存地区の核として重要である。"
+        ],
+        "officialFields": {
+          "building": "仏間座敷",
+          "date": "18世紀後期",
+          "era": "江戸後期",
+          "structure": "桁行9.2m、梁間4.6m、切妻造、桟瓦葺",
+          "year": "1701-1800"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004640",
+        "schoolConnections": [
+          {
+            "evidence": "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004640"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3788": {
+    "area": "埼玉県",
+    "attempts": 0,
+    "id": "facility:bunka-102-3788",
+    "name": "誠之堂",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%AA%A0%E4%B9%8B%E5%A0%82",
+        "credit": "日本語版Wikipedia「誠之堂」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "渋沢栄一の喜寿を記念して、第一銀行行員用の運動施設である東京世田谷の清和園内に建てられ、1916年（大正5年）に竣工した。",
+          "2017年（平成29年）9月21日、当時の天皇皇后が私的な行幸啓で来訪し、渋沢栄一記念館や渋沢栄一生家である中の家とともに視察した。"
+        ],
+        "digest": "5040ebd399b8af481affd365220552aafaa86519af91f272fe573b01e7cc89bd",
+        "historyEvidence": [
+          "誠之堂（せいしどう）は、埼玉県深谷市にある建築物。",
+          "渋沢栄一の喜寿を記念して、第一銀行行員用の運動施設である東京世田谷の清和園内に建てられ、1916年（大正5年）に竣工した。",
+          "2017年（平成29年）9月21日、当時の天皇皇后が私的な行幸啓で来訪し、渋沢栄一記念館や渋沢栄一生家である中の家とともに視察した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103805367,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103805367"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00003751": {
+    "area": "大阪府",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003751",
+    "name": "鳥坂寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%9D%82%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「鳥坂寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "現在は寺跡を近鉄大阪線が縦断するほか、1929年（昭和4年）には鴟尾が出土して注目され、1961年（昭和36年）以降には発掘調査が実施されている。",
+          "発掘調査によれば白鳳期の7世紀後半頃に創建され、平安時代の10世紀代に廃絶したと推測される。",
+          "『続日本紀』では天平勝宝8歳（756年）に孝謙天皇が鳥坂寺含む河内六寺を巡拝した旨が見えることから、古代文献資料と発掘調査によって明らかとなった遺構・遺物とが一致する例として重要視される。",
+          "瓦の様相などによれば、7世紀中葉頃に先行して金堂が建立され、7世紀後半代に主要伽藍が整ったのち、8世紀代には寺院付属の雑舎群が建てられたとみられるほか、主要伽藍も幾度かの改修を受けた可能性が指摘される。",
+          "また寺域東側の雑舎域では10世紀初頭頃の「鳥坂寺」銘墨書土器が出土しており、この頃までの存続が認められるが、10世紀代には廃絶したと推測される。",
+          "なお、金堂南側の整地土には古墳時代前期の埴輪片・板状石材・白色礫などが認められており、寺院造成以前には前期古墳が存在した可能性が高いとされる。"
+        ],
+        "digest": "28397aeca8c2bf8e7802f20d42590cd4f48339e8880ec483af73fe30b06e6d7c",
+        "historyEvidence": [
+          "智識寺・山下寺・大里寺・三宅寺・家原寺とともに「河内六寺」と総称された鳥坂寺の遺構に比定される。",
+          "現在は寺跡を近鉄大阪線が縦断するほか、1929年（昭和4年）には鴟尾が出土して注目され、1961年（昭和36年）以降には発掘調査が実施されている。",
+          "主要伽藍として金堂・塔・講堂・僧房・食堂の遺構が確認されており、金堂を中央、三重塔を南西、講堂を北に配し、回廊が金堂を囲んで講堂左右に取り付く。",
+          "発掘調査によれば白鳳期の7世紀後半頃に創建され、平安時代の10世紀代に廃絶したと推測される。",
+          "『続日本紀』では天平勝宝8歳（756年）に孝謙天皇が鳥坂寺含む河内六寺を巡拝した旨が見えることから、古代文献資料と発掘調査によって明らかとなった遺構・遺物とが一致する例として重要視される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "智識寺・山下寺・大里寺・三宅寺・家原寺とともに「河内六寺」と総称された鳥坂寺の遺構に比定される。",
+          "現在は寺跡を近鉄大阪線が縦断するほか、1929年（昭和4年）には鴟尾が出土して注目され、1961年（昭和36年）以降には発掘調査が実施されている。",
+          "主要伽藍として金堂・塔・講堂・僧房・食堂の遺構が確認されており、金堂を中央、三重塔を南西、講堂を北に配し、回廊が金堂を囲んで講堂左右に取り付く。",
+          "出土土器に「鳥坂寺」銘があり、当時の寺院名は「鳥坂寺」であったことが確実視される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106419094,
+        "schoolConnections": [
+          {
+            "evidence": "なお、金堂南側の整地土には古墳時代前期の埴輪片・板状石材・白色礫などが認められており、寺院造成以前には前期古墳が存在した可能性が高いとされる。",
+            "topic": "古墳時代の社会"
+          },
+          {
+            "evidence": "発掘調査によれば白鳳期の7世紀後半頃に創建され、平安時代の10世紀代に廃絶したと推測される。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106419094"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1369": {
+    "area": "静岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1369",
+    "name": "願成就院跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%A1%98%E6%88%90%E5%B0%B1%E9%99%A2",
+        "credit": "日本語版Wikipedia「願成就院」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "『吾妻鏡』によると、文治5年（1189年）に北条政子の父親で鎌倉幕府初代執権であった北条時政が、娘婿の源頼朝の奥州平泉討伐の戦勝祈願のため建立したという。",
+          "ただし、寺に残る運慶作の諸仏はその3年前の文治2年（1186年）から造り始められており、奥州征伐の戦勝祈願のためというよりは、北条氏の氏寺として創建されたものと考えられている。",
+          "『吾妻鏡』には、嘉禎2年（1236年）までの間、願成就院の仏堂、塔などの伽藍造営に関する記事が散見され、北条時政とその子義時、孫の泰時の代にかけて次々に伽藍は拡大したことがわかる。",
+          "だが、明応2年（1493年）に北条早雲 （伊勢宗瑞）による動乱（伊豆討ち入り）により、願成就院はほぼ全焼した。",
+          "しかし、江戸時代に後北条氏の末裔、北条氏貞が再建し、現在の遺構はほぼその当時のものである。",
+          "現存する茅葺の本堂は、棟札から寛政元年（1789年）の建立とわかる。"
+        ],
+        "digest": "7a2d38dc9545be1c09498242ca6f8506c2375f87332b1d6e899f13dfa185cf55",
+        "historyEvidence": [
+          "『吾妻鏡』によると、文治5年（1189年）に北条政子の父親で鎌倉幕府初代執権であった北条時政が、娘婿の源頼朝の奥州平泉討伐の戦勝祈願のため建立したという。",
+          "ただし、寺に残る運慶作の諸仏はその3年前の文治2年（1186年）から造り始められており、奥州征伐の戦勝祈願のためというよりは、北条氏の氏寺として創建されたものと考えられている。",
+          "『吾妻鏡』には、嘉禎2年（1236年）までの間、願成就院の仏堂、塔などの伽藍造営に関する記事が散見され、北条時政とその子義時、孫の泰時の代にかけて次々に伽藍は拡大したことがわかる。",
+          "現境内の北方、住宅地を挟んで500メートルほど離れた位置に礎石などの遺構が確認されており、同遺構と現境内の間には苑池の跡も見出された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現境内の北方、住宅地を挟んで500メートルほど離れた位置に礎石などの遺構が確認されており、同遺構と現境内の間には苑池の跡も見出された。",
+          "しかし、江戸時代に後北条氏の末裔、北条氏貞が再建し、現在の遺構はほぼその当時のものである。",
+          "実測調査で北側が池跡と確認され、1970年（昭和45年）の発掘調査で、『吾妻鏡』記載の南塔跡、南新御堂跡、その他を確認、また出土品などから、この地が北条時政・義時・泰時3代で完成した浄土系伽藍の願成就院跡であることを確定されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110031562,
+        "schoolConnections": [
+          {
+            "evidence": "『吾妻鏡』によると、文治5年（1189年）に北条政子の父親で鎌倉幕府初代執権であった北条時政が、娘婿の源頼朝の奥州平泉討伐の戦勝祈願のため建立したという。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "しかし、江戸時代に後北条氏の末裔、北条氏貞が再建し、現在の遺構はほぼその当時のものである。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110031562"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-277": {
+    "area": "秋田県",
+    "attempts": 0,
+    "id": "facility:bunka-401-277",
+    "name": "由利海岸波除石垣",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%88%A9%E6%B5%B7%E5%B2%B8%E6%B3%A2%E9%99%A4%E7%9F%B3%E5%9E%A3",
+        "credit": "日本語版Wikipedia「由利海岸波除石垣」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "由利海岸波除石垣（ゆりかいがんなみよけいしがき）は、秋田県にかほ市芹田、飛に所在する近世の石塁遺跡で、江戸時代、波浪や強風による塩害から海岸の農地および北国街道を守るために築かれた石垣である。",
+          "現存する最も古い文献資料は、天明2年（1782年）のもので、飛地区の蟹坪、石崎、鷲森などの波除石垣の修理のために藩の助成米の支給を求めた文書である。",
+          "文化元年（1804年）の象潟地震では石垣や水抜きが大破している。",
+          "築造後は、本荘藩から毎年助成米を受けて維持管理をしており、芹田に関しては、文化5年（1808年）、嘉永6年（1853年）、安政5年（1858年）の修理のための願書が現存している。",
+          "また、飛に関しては、文化7（1810年、嘉永2年（1849年）、嘉永6年の修理願の文書がのこる。",
+          "19世紀前半の絵図「由利南部海岸図」（大竹地区年番所蔵、秋田県指定有形文化財）にも、これらの石垣が描かれている。"
+        ],
+        "digest": "68e2d54adc5d95fc495166fae82c7ee98b16cb0a4d302c94d5192cbd22c1fb93",
+        "historyEvidence": [
+          "thumb|250px|由利海岸波除石垣",
+          "由利海岸波除石垣（ゆりかいがんなみよけいしがき）は、秋田県にかほ市芹田、飛に所在する近世の石塁遺跡で、江戸時代、波浪や強風による塩害から海岸の農地および北国街道を守るために築かれた石垣である。",
+          "現存する最も古い文献資料は、天明2年（1782年）のもので、飛地区の蟹坪、石崎、鷲森などの波除石垣の修理のために藩の助成米の支給を求めた文書である。",
+          "文化元年（1804年）の象潟地震では石垣や水抜きが大破している。",
+          "築造後は、本荘藩から毎年助成米を受けて維持管理をしており、芹田に関しては、文化5年（1808年）、嘉永6年（1853年）、安政5年（1858年）の修理のための願書が現存している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|250px|由利海岸波除石垣",
+          "由利海岸波除石垣（ゆりかいがんなみよけいしがき）は、秋田県にかほ市芹田、飛に所在する近世の石塁遺跡で、江戸時代、波浪や強風による塩害から海岸の農地および北国街道を守るために築かれた石垣である。",
+          "現存する最も古い文献資料は、天明2年（1782年）のもので、飛地区の蟹坪、石崎、鷲森などの波除石垣の修理のために藩の助成米の支給を求めた文書である。",
+          "文化元年（1804年）の象潟地震では石垣や水抜きが大破している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111439642,
+        "schoolConnections": [
+          {
+            "evidence": "由利海岸波除石垣（ゆりかいがんなみよけいしがき）は、秋田県にかほ市芹田、飛に所在する近世の石塁遺跡で、江戸時代、波浪や強風による塩害から海岸の農地および北国街道を守るために築かれた石垣である。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111439642"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2994": {
+    "area": "鹿児島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2994",
+    "name": "薩摩国分寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%96%A9%E6%91%A9%E5%9B%BD%E5%88%86%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「薩摩国分寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "早くに衰微したものの、室町時代までは「国府天満宮」の神宮寺として存在していた。",
+          "その後、江戸時代になって島津光久により再建され泰平寺の末寺として細々と存続していた。",
+          "塔跡だけは早くから見つかっており、明治21年（1888年）礎石が市内の寺に運ばれていたが昭和19年（1944年）に発見地に戻されて国の史跡となった。",
+          "1976年に全区域1.5ヘクタールが史跡に追加指定、1985年に「薩摩国分寺跡公園」として整備された。",
+          "戦後、1968年から発掘が進められて伽藍の概要が判明した。"
+        ],
+        "digest": "21ece9c7c9d6fd6165b34be340ab89f03ee95942cbce507c3c5c23cd9fe20403",
+        "historyEvidence": [
+          "早くに衰微したものの、室町時代までは「国府天満宮」の神宮寺として存在していた。",
+          "その後、江戸時代になって島津光久により再建され泰平寺の末寺として細々と存続していた。",
+          "塔跡だけは早くから見つかっており、明治21年（1888年）礎石が市内の寺に運ばれていたが昭和19年（1944年）に発見地に戻されて国の史跡となった。",
+          "1976年に全区域1.5ヘクタールが史跡に追加指定、1985年に「薩摩国分寺跡公園」として整備された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "塔跡だけは早くから見つかっており、明治21年（1888年）礎石が市内の寺に運ばれていたが昭和19年（1944年）に発見地に戻されて国の史跡となった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98953715,
+        "schoolConnections": [
+          {
+            "evidence": "早くに衰微したものの、室町時代までは「国府天満宮」の神宮寺として存在していた。",
+            "topic": "律令国家と地方支配"
+          },
+          {
+            "evidence": "早くに衰微したものの、室町時代までは「国府天満宮」の神宮寺として存在していた。",
+            "topic": "室町時代の社会"
+          },
+          {
+            "evidence": "その後、江戸時代になって島津光久により再建され泰平寺の末寺として細々と存続していた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98953715"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3410": {
+    "area": "宮崎県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3410",
+    "name": "本野原遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E9%87%8E%E5%8E%9F%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「本野原遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "本野原遺跡（もとのばるいせき）は、宮崎県宮崎市田野町甲に位置する旧石器時代から縄文時代にかけての複合遺跡。",
+          "竪穴建物が100軒以上発掘されており、横峯遺跡と並ぶ、特に縄文時代後期における西日本最大規模の定住集落遺跡（環状集落）とされる。",
+          "2000年度（平成12年度）より県営農地保全整備事業に伴い、田野町教育委員会が発掘調査を行ったところ、旧石器時代から縄文時代にかけての複合遺跡であることが判明し、特に縄文時代後期には九州地方ないし愛知県以西の西日本では極めて類例の少ない大規模な集落を形成していたことが明らかとなった。",
+          "この遺跡は集落構造及び出土遺物から見て、南九州を代表する縄文時代後期の拠点的集落と考えられ、この地域の縄文社会・文化を考える上で極めて重要な遺跡である。"
+        ],
+        "digest": "89cbdcd878461bc294958f92ecc8eafaa84dfb3c89735c5161cb0aaeb9fcb163",
+        "historyEvidence": [
+          "本野原遺跡（もとのばるいせき）は、宮崎県宮崎市田野町甲に位置する旧石器時代から縄文時代にかけての複合遺跡。",
+          "竪穴建物が100軒以上発掘されており、横峯遺跡と並ぶ、特に縄文時代後期における西日本最大規模の定住集落遺跡（環状集落）とされる。",
+          "2000年度（平成12年度）より県営農地保全整備事業に伴い、田野町教育委員会が発掘調査を行ったところ、旧石器時代から縄文時代にかけての複合遺跡であることが判明し、特に縄文時代後期には九州地方ないし愛知県以西の西日本では極めて類例の少ない大規模な集落を形成していたことが明らかとなった。",
+          "土坑は空閑地に接して外側に分布し、中から炭化した堅果類が出土したものがある。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "竪穴建物が100軒以上発掘されており、横峯遺跡と並ぶ、特に縄文時代後期における西日本最大規模の定住集落遺跡（環状集落）とされる。",
+          "集落は径80 mから100 mの範囲をすり鉢状にアカホヤ火山灰を大規模に削平、除去した後に、広場と考えられる空閑地を中心に土坑、掘立柱建物、竪穴建物が径100 mほどの環状に配置される構造である。",
+          "竪穴建物は環状の北側及び東側に集中し、重複が激しい。",
+          "土坑は空閑地に接して外側に分布し、中から炭化した堅果類が出土したものがある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103818629,
+        "schoolConnections": [
+          {
+            "evidence": "本野原遺跡（もとのばるいせき）は、宮崎県宮崎市田野町甲に位置する旧石器時代から縄文時代にかけての複合遺跡。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103818629"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hk-directory-20261209-028": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-028",
     "lastChecked": "2026-12-09T14:48:55+00:00",
     "name": "室蘭市民俗資料館（とんてん館）",
@@ -243,11 +603,13 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m84-oita-reki": {
     "area": "大分県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m84-oita-reki",
     "lastChecked": "2026-12-09T14:55:56+00:00",
     "name": "大分県立歴史博物館（宇佐風土記の丘）",
@@ -273,11 +635,13 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1438": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1438",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "呉軍港全図（呉市入船山記念館所蔵）",
@@ -290,11 +654,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2413/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2696": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2696",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "大谷寺洞穴遺跡",
@@ -307,11 +673,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3689/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2848": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2848",
     "lastChecked": "2026-12-09T14:43:06+00:00",
     "name": "ジャコッパラ遺跡群",
@@ -324,11 +692,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3841/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4505": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4505",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "内野宿",
@@ -341,11 +711,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5466/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-546": {
     "area": "長崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-546",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "壱岐古墳群（笹塚古墳）",
@@ -358,6 +730,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1409/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

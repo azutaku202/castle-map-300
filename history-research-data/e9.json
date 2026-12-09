@@ -2,6 +2,7 @@
   "castle:dir-JMH-023230-0022": {
     "area": "青森県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-023230-0022",
     "lastChecked": "2026-12-09T14:55:16+00:00",
     "name": "森山城跡",
@@ -14,11 +15,13 @@
         "url": "https://www.town.fukaura.lg.jp/doc/2022120100031/file_contents/2022120100031_fixed_docs_2022120100031_file_contents_2022.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-092100-0041": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-092100-0041",
     "lastChecked": "2026-12-09T14:39:12+00:00",
     "name": "片府田館跡",
@@ -31,11 +34,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%89%87%E5%BA%9C%E7%94%B0%E9%A4%A8%E8%B7%A1%22+%E6%A0%83%E6%9C%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-215031-0020": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-215031-0020",
     "lastChecked": "2026-12-09T14:47:59+00:00",
     "name": "米田城址",
@@ -47,11 +52,13 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/54717cd5-4b19-4946-b016-d0430c31bb0f/resource/ec6a3718-4613-44c8-ac08-90ccc278a969/download/215031_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-322059-0074": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-322059-0074",
     "lastChecked": "2026-12-09T14:49:04+00:00",
     "name": "富山要害山城跡",
@@ -63,11 +70,13 @@
         "url": "https://www.city.oda.lg.jp/files/original/20220922094031448c6dea0d9.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-332151-0135": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332151-0135",
     "lastChecked": "2026-12-09T14:48:51+00:00",
     "name": "竹山城跡",
@@ -79,11 +88,13 @@
         "url": "https://www.city.mimasaka.lg.jp/material/files/group/48/SHISITEI.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-432105-0070": {
     "area": "熊本県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-432105-0070",
     "lastChecked": "2026-12-09T14:56:53+00:00",
     "name": "打越城跡",
@@ -104,11 +115,13 @@
         "url": "https://www.city.kikuchi.lg.jp/d?q=787e996e797acf4f240f3bbeec7d0049.pdf"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-442143-0023": {
     "area": "大分県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-442143-0023",
     "lastChecked": "2026-12-09T14:56:13+00:00",
     "name": "飯塚城跡",
@@ -131,11 +144,13 @@
         "url": "https://www.city.kunisaki.oita.jp/soshiki/bunkazai/bukazaiankokuji.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-2997": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-2997",
     "lastChecked": "2026-12-09T14:34:19+00:00",
     "name": "高山城跡",
@@ -157,13 +172,59 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2997"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E5%9F%8E_%28%E5%A4%A7%E9%9A%85%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「高山城 (大隅国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "平安時代末期、島津荘の弁財使（荘園監督官）に任じられた平兼貞の子孫が土着しこの地に定住したことが始まりと伝える。",
+          "現在に残るような壮大な城郭が調えられた時期ははっきりしないが、南北朝時代、戦国時代の争乱に備えるため城郭が形成されたと考えられる。",
+          "肝付氏は12世紀から約400年間、ここを拠点として大隅国の最大領主であった。",
+          "肝付兼続の時に薩摩国の最大領主であった島津氏と日向国の最大領主であった伊東氏の間で巧みにバランスよく立ち回り肝付氏の絶頂期を築くが、やがて島津氏と対立して天正元年（1573年）に高山城は落城。",
+          "その後も領地を大幅に縮小したものの引き続き肝付氏はこの地の領主を務めたが、天正8年（1580年）に肝付氏は阿多（現南さつま市金峰町）に移封され、高山城は廃城となった。"
+        ],
+        "digest": "d2a00de507e4a3faa484d56f7aac5341334a6ecdfd44683e68c9e94ee3be7c80",
+        "historyEvidence": [
+          "平安時代末期、島津荘の弁財使（荘園監督官）に任じられた平兼貞の子孫が土着しこの地に定住したことが始まりと伝える。",
+          "現在に残るような壮大な城郭が調えられた時期ははっきりしないが、南北朝時代、戦国時代の争乱に備えるため城郭が形成されたと考えられる。",
+          "肝付氏は12世紀から約400年間、ここを拠点として大隅国の最大領主であった。",
+          "肝付兼続の時に薩摩国の最大領主であった島津氏と日向国の最大領主であった伊東氏の間で巧みにバランスよく立ち回り肝付氏の絶頂期を築くが、やがて島津氏と対立して天正元年（1573年）に高山城は落城。",
+          "更に山地から南西方向に伸びる丘陵地を横切って空堀を作り曲輪を形成した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "更に山地から南西方向に伸びる丘陵地を横切って空堀を作り曲輪を形成した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111301289,
+        "schoolConnections": [
+          {
+            "evidence": "平安時代末期、島津荘の弁財使（荘園監督官）に任じられた平兼貞の子孫が土着しこの地に定住したことが始まりと伝える。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "現在に残るような壮大な城郭が調えられた時期ははっきりしないが、南北朝時代、戦国時代の争乱に備えるため城郭が形成されたと考えられる。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "現在に残るような壮大な城郭が調えられた時期ははっきりしないが、南北朝時代、戦国時代の争乱に備えるため城郭が形成されたと考えられる。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111301289"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004431": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004431",
     "lastChecked": "2026-12-09T14:57:43+00:00",
     "name": "杉本家住宅 主屋",
@@ -205,11 +266,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004431"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004432": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004432",
     "lastChecked": "2026-12-09T14:57:45+00:00",
     "name": "杉本家住宅 大蔵",
@@ -244,11 +307,289 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004432"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004817": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004817",
+    "lastChecked": "2026-12-09T15:06:02+00:00",
+    "name": "中村家住宅 米蔵",
+    "nextCheck": "2026-12-11T15:06:02+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "新座敷は大正2年の建築で,望楼を持つ三階建とし,繊細な数寄屋意匠を駆使したつくりになる。"
+        ],
+        "digest": "55b1f44a7453b409ecd54105bef9311cf9c7fcb40d1873e84d2ce3bc9fc4f9e9",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "北前船主の大規模邸宅で,敷地は西に敦賀湾をのぞみ,村道を挟んで山側に主屋,新座敷等,海側に土蔵群が並んでいる。",
+          "新座敷は大正2年の建築で,望楼を持つ三階建とし,繊細な数寄屋意匠を駆使したつくりになる。",
+          "中村家住宅は,充実した質と規模を有する主屋,趣向を凝らした繊細な意匠になる三階建の新座敷など,近代的な形式や造形が導入された和風建築として価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "北前船主の大規模邸宅で,敷地は西に敦賀湾をのぞみ,村道を挟んで山側に主屋,新座敷等,海側に土蔵群が並んでいる。",
+          "中村家住宅は,充実した質と規模を有する主屋,趣向を凝らした繊細な意匠になる三階建の新座敷など,近代的な形式や造形が導入された和風建築として価値がある。"
+        ],
+        "officialFields": {
+          "building": "米蔵",
+          "date": "明治中期",
+          "era": "明治",
+          "structure": "木造、建築面積37.41m2、二階建、東面庇付、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004817",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004817"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004851": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004851",
+    "lastChecked": "2026-12-09T15:06:46+00:00",
+    "name": "戸田家住宅 東座敷",
+    "nextCheck": "2026-12-11T15:06:46+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "戸田家は近世以来当地で藍作を営んできたが,明治19年頃に敷地を拡張し,主屋を建て替えるなど屋敷地の更新を行い,その後昭和12年に東座敷を建築した。"
+        ],
+        "digest": "ccb163cf0aab1e620ec8c1fd9c05ade4f8ae925455aa0ffef7b48c66d0ab1f9b",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "戸田家は近世以来当地で藍作を営んできたが,明治19年頃に敷地を拡張し,主屋を建て替えるなど屋敷地の更新を行い,その後昭和12年に東座敷を建築した。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "戸田家は近世以来当地で藍作を営んできたが,明治19年頃に敷地を拡張し,主屋を建て替えるなど屋敷地の更新を行い,その後昭和12年に東座敷を建築した。",
+          "石垣で高めた屋敷地と中心に建つ主屋,周囲を取り囲む土蔵群,広い前庭や藍寝床,撥釣瓶井戸など,当地域の近世以来の伝統的な藍屋敷の全体構成を踏襲しながら,二階を居室化して高さを高めた主屋や,別棟の接客空間として上質なしつらえを見せる東座敷などに近代的な特徴を示している。"
+        ],
+        "officialFields": {
+          "building": "東座敷",
+          "date": "昭和12",
+          "era": "昭和",
+          "structure": "木造、建築面積83.37m2、本瓦葺及び桟瓦葺、渡廊下附属、銅板葺",
+          "year": "1937"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004851",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004851"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004855": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004855",
+    "lastChecked": "2026-12-09T15:06:54+00:00",
+    "name": "戸田家住宅 西蔵",
+    "nextCheck": "2026-12-11T15:06:54+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "戸田家は近世以来当地で藍作を営んできたが,明治19年頃に敷地を拡張し,主屋を建て替えるなど屋敷地の更新を行い,その後昭和12年に東座敷を建築した。"
+        ],
+        "digest": "994f9966023eafa3d8336e3787b9b76cdfefe2973ccbd4fd229525f2a7c4ca41",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "戸田家は近世以来当地で藍作を営んできたが,明治19年頃に敷地を拡張し,主屋を建て替えるなど屋敷地の更新を行い,その後昭和12年に東座敷を建築した。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "戸田家は近世以来当地で藍作を営んできたが,明治19年頃に敷地を拡張し,主屋を建て替えるなど屋敷地の更新を行い,その後昭和12年に東座敷を建築した。",
+          "石垣で高めた屋敷地と中心に建つ主屋,周囲を取り囲む土蔵群,広い前庭や藍寝床,撥釣瓶井戸など,当地域の近世以来の伝統的な藍屋敷の全体構成を踏襲しながら,二階を居室化して高さを高めた主屋や,別棟の接客空間として上質なしつらえを見せる東座敷などに近代的な特徴を示している。"
+        ],
+        "officialFields": {
+          "building": "西蔵",
+          "date": "江戸末期",
+          "era": "江戸末期",
+          "structure": "土蔵造及び木造、建築面積88.78m2、東面庇付、南面西門附属、本瓦葺",
+          "year": "1830~1868"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004855",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004855"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005585": {
+    "area": "和歌山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005585",
+    "lastChecked": "2026-12-09T15:21:06+00:00",
+    "name": "郭家住宅 南土蔵",
+    "nextCheck": "2026-12-11T15:21:06+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治10年築の洋館は、大工が洋風建築の意匠や技法をとりいれて建設した擬洋風建築で、現存する擬洋風の住宅として最古級。"
+        ],
+        "digest": "71ed54ac209799b95ec10b26a247ac274763a62887f0509370e24b53da87f40a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治10年築の洋館は、大工が洋風建築の意匠や技法をとりいれて建設した擬洋風建築で、現存する擬洋風の住宅として最古級。",
+          "2階建寄棟造の洋館は正面1、2階のベランダに円柱を立て、アーチとその上部に小壁のスパンドレルを飾る擬洋風の典型的な意匠。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "2階建寄棟造の洋館は正面1、2階のベランダに円柱を立て、アーチとその上部に小壁のスパンドレルを飾る擬洋風の典型的な意匠。",
+          "敷地とあわせ、附属建物とともに保存を図る。"
+        ],
+        "officialFields": {
+          "building": "南土蔵",
+          "date": "明治40",
+          "era": "明治",
+          "structure": "土蔵造、建築面積26.35m2、二階建、桟瓦葺",
+          "year": "1907"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005585",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005585"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-2857": {
+    "area": "大分県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2857",
+    "name": "咸宜園跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%92%B8%E5%AE%9C%E5%9C%92",
+        "credit": "日本語版Wikipedia「咸宜園」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "咸宜園（かんぎえん）は、江戸時代の先哲・広瀬淡窓により、幕府領であった豊後国日田郡堀田村（現大分県日田市）に文化2年（1805年）に創立された全寮制の私塾である。",
+          "咸宜園は、江戸時代の中でも日本最大級の私塾となり、80年間で、ここに学んだ入門者は約4,800人におよんだ。",
+          "咸宜園の前身である桂林荘は、文化2年（1805年）に豊後国日田に創立された。",
+          "当時は照雲山長福寺（豆田町）の学寮を借りて開いていたが、文化4年（1807年）に桂林荘塾舎（桂林園・現在の桂林荘公園）を設置した。",
+          "この後、淡窓は、文化14年（1817年）には堀田村（現在の大分県日田市淡窓町）に塾を移し、咸宜園とした。",
+          "咸宜園は、淡窓の死後も、慶応2年（1866年）12月から4か月ほど一時閉鎖されたものの、明治30年（1897年）まで存続した。"
+        ],
+        "digest": "fcff6683a0c3bbaf414d3f099a3cc6d8dc15f994a514ccc0a926927f454ace6a",
+        "historyEvidence": [
+          "咸宜園（かんぎえん）は、江戸時代の先哲・広瀬淡窓により、幕府領であった豊後国日田郡堀田村（現大分県日田市）に文化2年（1805年）に創立された全寮制の私塾である。",
+          "咸宜園は、江戸時代の中でも日本最大級の私塾となり、80年間で、ここに学んだ入門者は約4,800人におよんだ。",
+          "咸宜園の前身である桂林荘は、文化2年（1805年）に豊後国日田に創立された。",
+          "当時は照雲山長福寺（豆田町）の学寮を借りて開いていたが、文化4年（1807年）に桂林荘塾舎（桂林園・現在の桂林荘公園）を設置した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111453626,
+        "schoolConnections": [
+          {
+            "evidence": "咸宜園（かんぎえん）は、江戸時代の先哲・広瀬淡窓により、幕府領であった豊後国日田郡堀田村（現大分県日田市）に文化2年（1805年）に創立された全寮制の私塾である。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111453626"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-797": {
+    "area": "神奈川県",
+    "attempts": 0,
+    "id": "facility:bunka-401-797",
+    "name": "元箱根石仏群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%AE%B1%E6%A0%B9%E7%9F%B3%E4%BB%8F%E7%BE%A4",
+        "credit": "日本語版Wikipedia「元箱根石仏群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "現存する石仏は鎌倉時代後期の1293年（永仁元年）から1311年（応長元年）の間に造られたもので、当時の箱根峠沿いの街道筋に設置された。",
+          "元箱根石仏群 附:永仁三年在銘石造五輪塔・石造五輪塔・永仁四年在銘石造宝篋印塔（1941年10月3日指定）"
+        ],
+        "digest": "74cd5fb3ee1a0fbaba9aaf843bcebe76139fb127494dcb49e036c68dd2f9e1f4",
+        "historyEvidence": [
+          "現存する石仏は鎌倉時代後期の1293年（永仁元年）から1311年（応長元年）の間に造られたもので、当時の箱根峠沿いの街道筋に設置された。",
+          "元箱根石仏群 附:永仁三年在銘石造五輪塔・石造五輪塔・永仁四年在銘石造宝篋印塔（1941年10月3日指定）"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107336356,
+        "schoolConnections": [
+          {
+            "evidence": "現存する石仏は鎌倉時代後期の1293年（永仁元年）から1311年（応長元年）の間に造られたもので、当時の箱根峠沿いの街道筋に設置された。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107336356"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-813": {
+    "area": "神奈川県",
+    "attempts": 0,
+    "id": "facility:bunka-401-813",
+    "name": "巨福呂坂",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B7%A8%E7%A6%8F%E5%91%82%E5%9D%82",
+        "credit": "日本語版Wikipedia「巨福呂坂」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|250px|巨福呂坂（旧道）を南側（鎌倉方面）から望む（2004年11月9日撮影） - このすぐ奥は、私有地のため通行できなくなっている",
+          "thumb|250px|巨福呂坂洞門（新道）を南側（鎌倉方面）から望む（2004年11月9日撮影） - 1993年5月に竣工した落石防護施設。"
+        ],
+        "digest": "0c1cdd5ed614cdcb9ed5ab38a02a6d129d9c91db4dcf2a6898934581f873be3d",
+        "historyEvidence": [
+          "thumb|250px|巨福呂坂（旧道）を南側（鎌倉方面）から望む（2004年11月9日撮影） - このすぐ奥は、私有地のため通行できなくなっている",
+          "thumb|250px|巨福呂坂洞門（新道）を南側（鎌倉方面）から望む（2004年11月9日撮影） - 1993年5月に竣工した落石防護施設。",
+          "巨福呂坂（こぶくろざか）は、神奈川県鎌倉市に存在する切通しで鎌倉七口のひとつ。",
+          "鶴岡八幡宮裏手の雪ノ下から山之内（現在のJR北鎌倉駅付近）を結ぶ道。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109990333,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109990333"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hk-directory-20261209-030": {
     "area": "北海道",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-030",
     "lastChecked": "2026-12-09T14:59:48+00:00",
     "name": "勇武津資料館",
@@ -275,11 +616,13 @@
         "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:m62": {
     "area": "イギリス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m62",
     "lastChecked": "2026-12-09T14:44:59+00:00",
     "name": "カーフィリー城内展示",
@@ -292,31 +635,37 @@
         "url": "https://cadw.gov.wales/visit/places-to-visit/caerphilly-castle"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m83-chiran": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m83-chiran",
     "lastChecked": "2026-12-09T14:45:14+00:00",
     "name": "知覧武家屋敷庭園群",
     "nextCheck": "2026-12-11T14:45:14+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112020-0055": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112020-0055",
     "lastChecked": "2026-12-09T14:45:22+00:00",
     "name": "行人塚古墳",
     "nextCheck": "2026-12-11T14:45:22+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-252107-0027": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-252107-0027",
     "lastChecked": "2026-12-09T14:47:53+00:00",
     "name": "越前塚古墳",
@@ -327,13 +676,56 @@
         "requestedUrl": "https://www.city.yasu.lg.jp/soshiki/rekishiminzoku/bunkazai/1450766178742.html",
         "status": "directory_only",
         "url": "https://www.city.yasu.lg.jp/soshiki/rekishiminzoku/bunkazai/1450766178742.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E5%89%8D%E5%A1%9A%E5%8F%A4%E5%A2%B3_%28%E9%87%8E%E6%B4%B2%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「越前塚古墳 (野洲市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "この越前塚古墳は、古墳時代中期-後期の5世紀末葉-6世紀前葉頃の築造と推定される。",
+          "滋賀県内では最古級の横穴式石室を有する点で注目されるとともに、北方の弥生時代以来の伝統的首長層（大岩山古墳群）とは性格を異にした新興の首長層の勃興を示唆する点で重要視される古墳になる。"
+        ],
+        "digest": "6378b2191d6d2e1054276b32a7257d620c5e78755ed5066a3aeaf78ca9b6bb05",
+        "historyEvidence": [
+          "越前塚古墳（こしまえづかこふん）は、滋賀県野洲市小篠原（こしのはら）にある古墳。",
+          "滋賀県南部、野洲川右岸の妙光寺山山麓から派生した丘陵先端部に築造された古墳である。",
+          "これまでに発掘調査は実施されていない。",
+          "墳形は前方後円形で、前方部を北東方向に向ける。",
+          "この越前塚古墳は、古墳時代中期-後期の5世紀末葉-6世紀前葉頃の築造と推定される。",
+          "滋賀県内では最古級の横穴式石室を有する点で注目されるとともに、北方の弥生時代以来の伝統的首長層（大岩山古墳群）とは性格を異にした新興の首長層の勃興を示唆する点で重要視される古墳になる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳形は前方後円形で、前方部を北東方向に向ける。",
+          "墳丘表面では葺石・埴輪が検出されている。",
+          "また墳丘周囲にはテラス状の平坦面が認められる。",
+          "埋葬施設は後円部における左片袖式の横穴式石室で、西北西方向に開口する。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110412688,
+        "schoolConnections": [
+          {
+            "evidence": "滋賀県内では最古級の横穴式石室を有する点で注目されるとともに、北方の弥生時代以来の伝統的首長層（大岩山古墳群）とは性格を異にした新興の首長層の勃興を示唆する点で重要視される古墳になる。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "この越前塚古墳は、古墳時代中期-後期の5世紀末葉-6世紀前葉頃の築造と推定される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110412688"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-2154": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2154",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "旧加悦町役場庁舎",
@@ -344,13 +736,49 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3085/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3085/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8A%A0%E6%82%A6%E7%94%BA%E5%BD%B9%E5%A0%B4%E5%BA%81%E8%88%8E",
+        "credit": "日本語版Wikipedia「旧加悦町役場庁舎」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1927年（昭和2年）3月に発生した北丹後地震により倒壊した加悦町役場庁舎が、1929年（昭和4年）に建て替えられたものである。",
+          "老朽化により、2002年（平成14年）以降は1階部分しか使えない状況。",
+          "1928年(昭和3年）12月1日起工。",
+          "工期8カ月を経て、1929年（昭和4年）7月20日に竣工された。",
+          "なお、役場庁舎の建築は当時の加悦町長であった尾藤庄蔵の指示によって行われており、尾藤と深い信頼関係であったとみられる田邊は他にも大正4年に竣工した加悦小学校や大正15年に竣工した加悦鉄道加悦駅舎など複数の公共事業に携わっている。",
+          "旧加悦町役場庁舎の建設にあたっては、西山工場の杉本米治による寄付金1万円、役場建設積立金3千円、昭和元年度決算余剰金8千5百円が投じられた。"
+        ],
+        "digest": "27f08f3f9d524b6ee57b72fe3ebeaf7cb90d1dcc6ad5f2762262858b2a66eb41",
+        "historyEvidence": [
+          "1927年（昭和2年）3月に発生した北丹後地震により倒壊した加悦町役場庁舎が、1929年（昭和4年）に建て替えられたものである。",
+          "震災からの復興の記念碑的建築とされ、当時の最新の技法を用いた近代建築史上貴重な遺構といわれている。",
+          "老朽化により、2002年（平成14年）以降は1階部分しか使えない状況。",
+          "木造総2階建で寄棟造桟瓦葺となっており、建築面積は256.8平方メートルである。",
+          "1928年(昭和3年）12月1日起工。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "震災からの復興の記念碑的建築とされ、当時の最新の技法を用いた近代建築史上貴重な遺構といわれている。",
+          "木造総2階建で寄棟造桟瓦葺となっており、建築面積は256.8平方メートルである。",
+          "建築設計者には、宮津出身の建築家であり大林組の初代建設部長の今林彦太郎、工事請負人に田邊藤七のほか、大工棟梁には亀飼亀吉、工事監督は山崎萬壽が携わって行われた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111641288,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111641288"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-2967": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2967",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "白山神社の首塚",
@@ -363,11 +791,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3960/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3296": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3296",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "爪切不動尊",
@@ -380,11 +810,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4284/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-635": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-635",
     "lastChecked": "2026-12-09T14:44:40+00:00",
     "name": "多賀城跡附寺跡",
@@ -397,6 +829,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1498/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

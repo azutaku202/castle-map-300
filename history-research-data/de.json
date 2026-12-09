@@ -2,6 +2,7 @@
   "castle:245": {
     "area": "スペイン",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:245",
     "lastChecked": "2026-12-09T14:56:05+00:00",
     "name": "セゴビアのアルカサル",
@@ -21,11 +22,13 @@
         "url": "https://whc.unesco.org/en/list/311"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-042161-0100": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-042161-0100",
     "lastChecked": "2026-12-09T14:39:11+00:00",
     "name": "斐ノ城跡",
@@ -38,11 +41,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%96%90%E3%83%8E%E5%9F%8E%E8%B7%A1%22+%E5%AE%AE%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-093866-0011": {
     "area": "栃木県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-093866-0011",
     "lastChecked": "2026-12-09T14:58:45+00:00",
     "name": "阿久津城跡",
@@ -62,11 +67,13 @@
         "url": "https://www.town.takanezawa.tochigi.jp/learning/rekishi/bunkazai/kodomomuke.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-102041-0015": {
     "area": "群馬県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-102041-0015",
     "lastChecked": "2026-12-09T14:56:13+00:00",
     "name": "西今井中世館跡",
@@ -88,11 +95,13 @@
         "url": "https://www.city.isesaki.lg.jp/soshiki/kyoikubu/hogo/bunkazaihogo/shitei/shiseki/2539.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152021-0001": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152021-0001",
     "lastChecked": "2026-12-09T14:56:39+00:00",
     "name": "あら城",
@@ -112,11 +121,13 @@
         "url": "https://www.museum.city.nagaoka.niigata.jp/know_more/bunkazai_sitei/"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-162043-0036": {
     "area": "富山県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-162043-0036",
     "lastChecked": "2026-12-09T14:59:52+00:00",
     "name": "魚津城跡",
@@ -134,13 +145,55 @@
         "requestedUrl": "https://www.city.uozu.toyama.jp/attach/EDIT/074/074140.pdf",
         "status": "unavailable",
         "url": "https://www.city.uozu.toyama.jp/attach/EDIT/074/074140.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AD%9A%E6%B4%A5%E5%9F%8E",
+        "credit": "日本語版Wikipedia「魚津城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "天正10年（1582年）6月の本能寺の変直前の魚津城の戦いの際、柴田勝家率いる織田軍が攻囲していた城として有名。",
+          "伝承では、建武2年（1335年）椎名孫八入道によって築城されたとされる。",
+          "戦国時代に椎名康胤が上杉氏から離反すると、椎名氏を追討に出た上杉軍の手に落ちた。",
+          "天正10年（1582年）の魚津城の戦いでは織田軍と凄まじい攻防戦が繰り広げられた。",
+          "その後、天正11年（1583年）3月に態勢を整えた佐々成政により再び攻囲され、城将須田満親は開城し信濃の海津城に転出した、その成政も富山の役で前田・上杉軍に挟撃されたうえ秀吉の大軍の前に降伏、天正15年（1587年）に肥後移封されたが一揆が発生し没落した。",
+          "文禄4年（1595年）には前田利長に新川郡が加増され、上杉家の越中衆（土肥氏・柿崎氏・舟見氏など）から郡内の諸城を受け取る。"
+        ],
+        "digest": "860a69e8678a795756d5ebce5efc511185beb46fc01fa47a2845e55833fc76d8",
+        "historyEvidence": [
+          "天正10年（1582年）6月の本能寺の変直前の魚津城の戦いの際、柴田勝家率いる織田軍が攻囲していた城として有名。",
+          "伝承では、建武2年（1335年）椎名孫八入道によって築城されたとされる。",
+          "城の周囲は鴨川（神明川）、角川、富山湾、友道の沼に囲まれた場所に立地し、本城は二重の堀と石垣に守られ、天守閣も備えられていたと伝えられている。",
+          "戦国時代に椎名康胤が上杉氏から離反すると、椎名氏を追討に出た上杉軍の手に落ちた。",
+          "天正10年（1582年）の魚津城の戦いでは織田軍と凄まじい攻防戦が繰り広げられた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "城の周囲は鴨川（神明川）、角川、富山湾、友道の沼に囲まれた場所に立地し、本城は二重の堀と石垣に守られ、天守閣も備えられていたと伝えられている。",
+          "）、二の丸跡は魚津簡易裁判所などの敷地となっており、遺構はほとんど残っていない。",
+          "明治初期には、堀や土塁などが残されていたが破却されている。",
+          "グラウンドの築山は魚津城の櫓台だった可能性が残る。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111472976,
+        "schoolConnections": [
+          {
+            "evidence": "戦国時代に椎名康胤が上杉氏から離反すると、椎名氏を追討に出た上杉軍の手に落ちた。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111472976"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-342041-0180": {
     "area": "広島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-342041-0180",
     "lastChecked": "2026-12-09T14:57:35+00:00",
     "name": "藤城跡",
@@ -160,11 +213,13 @@
         "url": "https://www.city.mihara.hiroshima.jp/site/kyouiku/si-sitei.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-393061-0033": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-393061-0033",
     "lastChecked": "2026-12-09T14:48:21+00:00",
     "name": "馬路城跡",
@@ -177,11 +232,13 @@
         "url": "https://vill.umaji.lg.jp/wp/wp-content/uploads/2024/05/b9f607772c7c6a61829b384c63aa8a15.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-442054-0024": {
     "area": "大分県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-442054-0024",
     "lastChecked": "2026-12-09T14:55:56+00:00",
     "name": "栂牟礼城跡",
@@ -199,27 +256,211 @@
         "requestedUrl": "https://www.city.saiki.oita.jp/kiji0033505/3_3505_52505_up_m3jbbunk.pdf",
         "status": "unavailable",
         "url": "https://www.city.saiki.oita.jp/kiji0033505/3_3505_52505_up_m3jbbunk.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A0%82%E7%89%9F%E7%A4%BC%E5%9F%8E",
+        "credit": "日本語版Wikipedia「栂牟礼城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "大永年間（1521年-1528年）に佐伯惟治によって栂牟礼山に築かれたとされる。",
+          "栂牟礼山は標高223.6m、比高差210mで、大友氏配下の佐伯惟治が大永元年（1521年）に築城。",
+          "その後、大永7年（1527年）に大友義鑑が謀反の企てありとして臼杵長景に命じ、2万余の軍勢を引き連れて攻囲、攻めるが天然の堅固な要害で容易に落城させることができなかった。"
+        ],
+        "digest": "f54eb9bafaf42847e7bed13eb1125f3d8b8255e1a24e8047f8268559e7092a79",
+        "historyEvidence": [
+          "栂牟礼城（とがむれじょう）は、大分県佐伯市弥生（旧南海部郡弥生町）大字井崎上小倉にあった日本の城（山城）。",
+          "大永年間（1521年-1528年）に佐伯惟治によって栂牟礼山に築かれたとされる。",
+          "栂牟礼山は標高223.6m、比高差210mで、大友氏配下の佐伯惟治が大永元年（1521年）に築城。",
+          "その後、大永7年（1527年）に大友義鑑が謀反の企てありとして臼杵長景に命じ、2万余の軍勢を引き連れて攻囲、攻めるが天然の堅固な要害で容易に落城させることができなかった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98652756,
+        "schoolConnections": [
+          {
+            "evidence": "栂牟礼城（とがむれじょう）は、大分県佐伯市弥生（旧南海部郡弥生町）大字井崎上小倉にあった日本の城（山城）。",
+            "topic": "弥生時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98652756"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005275": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005275",
+    "lastChecked": "2026-12-09T15:14:56+00:00",
+    "name": "旧山岸家住宅（石川県白山市白峰） 浜蔵",
+    "nextCheck": "2026-12-11T15:14:56+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "17世紀後半から白山麓十八箇村の取次元(大庄屋)を勤めた豪農である。",
+          "雪深い山間の集落にあり,主屋は天保11年(1840)建設の土蔵造,三階建で,明治29年に移築,付座敷を接続した。"
+        ],
+        "digest": "73aedb2c5776bd0a02e4ffacd1141bb58e7f3da7bf3379545d1c5cc6f4fea0f0",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "17世紀後半から白山麓十八箇村の取次元(大庄屋)を勤めた豪農である。",
+          "雪深い山間の集落にあり,主屋は天保11年(1840)建設の土蔵造,三階建で,明治29年に移築,付座敷を接続した。",
+          "保存地区内で建設年代が判明する最古の民家で,手取川上流域に分布する土蔵造,切妻屋根の農家住宅を代表する主屋として貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "雪深い山間の集落にあり,主屋は天保11年(1840)建設の土蔵造,三階建で,明治29年に移築,付座敷を接続した。",
+          "保存地区内で建設年代が判明する最古の民家で,手取川上流域に分布する土蔵造,切妻屋根の農家住宅を代表する主屋として貴重である。",
+          "敷地内の土蔵群や,水路なども併せて保存を図る。"
+        ],
+        "officialFields": {
+          "building": "浜蔵",
+          "date": "慶應2年",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行7.3m、梁間5.5m、三階建、切妻造、桟瓦葺",
+          "year": "1866"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005275",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005275"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3573": {
+    "area": "熊本県",
+    "attempts": 0,
+    "id": "facility:bunka-102-3573",
+    "name": "祇園橋",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%A5%87%E5%9C%92%E6%A9%8B",
+        "credit": "日本語版Wikipedia「祇園橋」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "同じ町山口川には1885年（明治15年）架橋の施無畏橋などの石橋もある。"
+        ],
+        "digest": "6ef4b8623e78ab1b154cba6c902a9ff70df30e127546b6423b70decc79677942",
+        "historyEvidence": [
+          "同じ町山口川には1885年（明治15年）架橋の施無畏橋などの石橋もある。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106523479,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106523479"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1374": {
+    "area": "静岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1374",
+    "name": "柏谷横穴群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E8%B0%B7%E6%A8%AA%E7%A9%B4%E7%BE%A4",
+        "credit": "日本語版Wikipedia「柏谷横穴群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "この横穴墓群は6世紀終わりから8世紀末頃にかけて作られたとみられ、後期の横穴墓からは火葬された人骨も発見されている。",
+          "1965年以降（昭和40年代）になると、高度経済成長に伴う土地開発が柏谷横穴群周辺でも進んだ。"
+        ],
+        "digest": "bda0f7b216ef6f6d486e6f95ac9b3291443b474ac4a6b91e3da6add190932156",
+        "historyEvidence": [
+          "この横穴墓群は6世紀終わりから8世紀末頃にかけて作られたとみられ、後期の横穴墓からは火葬された人骨も発見されている。",
+          "1965年以降（昭和40年代）になると、高度経済成長に伴う土地開発が柏谷横穴群周辺でも進んだ。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110411982,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110411982"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2892": {
+    "area": "大分県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2892",
+    "name": "法鏡寺廃寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B3%95%E9%8F%A1%E5%AF%BA%E5%BB%83%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「法鏡寺廃寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "飛鳥時代後期（白鳳期）に創建された寺院で、2022年度（平成34年度）の完成を目途に緑地公園として整備される計画である。",
+          "また、出土する瓦の年代が、平安時代初頭までのものに限られることから、創建時の大規模な伽藍が存続したのは平安時代初期頃までの比較的短い期間であったと考えられている。"
+        ],
+        "digest": "fcbf61163eb6066a5978b0eea52596dd276126a5946f85338586309d5a90c18a",
+        "historyEvidence": [
+          "飛鳥時代後期（白鳳期）に創建された寺院で、2022年度（平成34年度）の完成を目途に緑地公園として整備される計画である。",
+          "これまでに、中門、金堂、講堂の遺構が発見されており、これらの遺跡から法鏡寺は法隆寺式の伽藍配置を有していたものと推定されている。",
+          "また、出土する瓦の年代が、平安時代初頭までのものに限られることから、創建時の大規模な伽藍が存続したのは平安時代初期頃までの比較的短い期間であったと考えられている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "これまでに、中門、金堂、講堂の遺構が発見されており、これらの遺跡から法鏡寺は法隆寺式の伽藍配置を有していたものと推定されている。",
+          "また、出土する瓦の年代が、平安時代初頭までのものに限られることから、創建時の大規模な伽藍が存続したのは平安時代初期頃までの比較的短い期間であったと考えられている。",
+          "金堂は、基壇土の広がりから、東西の間口約14.6m、南北の奥行11mと推定されており、比較的小規模であったと考えられている。",
+          "中門の位置からは基壇の一部が検出されているが、塔や廻廊は十分に確認されていない。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111865945,
+        "schoolConnections": [
+          {
+            "evidence": "また、出土する瓦の年代が、平安時代初頭までのものに限られることから、創建時の大規模な伽藍が存続したのは平安時代初期頃までの比較的短い期間であったと考えられている。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111865945"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-281-6308": {
     "area": "フランス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-281-6308",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "カルカソンヌ城内石造物博物館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-Q7496432-6381": {
     "area": "奈良県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:guide-Q7496432-6381",
-    "lastChecked": "2026-12-09T15:00:04+00:00",
+    "lastChecked": "2026-12-09T15:02:04+00:00",
     "name": "奈良県立図書情報館",
-    "nextCheck": "2026-12-09T16:00:04+00:00",
+    "nextCheck": "2026-12-17T15:02:04+00:00",
     "observations": [
       {
         "digest": "27bed6edbd756584603f5b4aef420b231537f5618f41a58baea0af282fcdb395",
@@ -257,33 +498,87 @@
         "structuredEvents": [],
         "title": "資料利用のご案内 | 奈良県立図書情報館",
         "url": "https://www.library.pref.nara.jp/guide/info"
+      },
+      {
+        "digest": "02c5eea4b4ef012523543373ff8fbf8a5dfb78f485c628343545a67c9555a34f",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.library.pref.nara.jp/guide/order",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "資料や複写物（コピー）の取り寄せ | 奈良県立図書情報館",
+        "url": "https://www.library.pref.nara.jp/guide/order"
+      },
+      {
+        "digest": "bee630db227122e150bcb18adaec2e6437f44c4d079ac22ec8b20521b9634270",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.library.pref.nara.jp/links/01",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "奈良県内公共図書館・公民館図書室等一覧 | 奈良県立図書情報館",
+        "url": "https://www.library.pref.nara.jp/links/01"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E7%9C%8C%E7%AB%8B%E5%9B%B3%E6%9B%B8%E6%83%85%E5%A0%B1%E9%A4%A8",
+        "credit": "日本語版Wikipedia「奈良県立図書情報館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良県立図書情報館（ならけんりつとしょじょうほうかん）は2005年11月3日に奈良県奈良市に開館した公立図書館である。",
+          "着工は2003年（平成15年）3月18日で、竣工は2005年（平成17年）3月31日。"
+        ],
+        "digest": "854782b761d2778d8dcc4376df9e3e02cadb4999d2734187555f7d53430b234b",
+        "historyEvidence": [
+          "奈良県立図書情報館（ならけんりつとしょじょうほうかん）は2005年11月3日に奈良県奈良市に開館した公立図書館である。",
+          "風景の記憶を残しながら、周辺環境との調和を図る計画とするために、あえて周囲の堰堤を残して、大池の池底のレベルに近いレベルをグランドレベルとし、メインアプローチは建物の2階レベルととしている。",
+          "着工は2003年（平成15年）3月18日で、竣工は2005年（平成17年）3月31日。",
+          "施工は、株式会社奥村組、株式会社淺沼組、村本建設株式会社、株式会社浅川組、中村建設株式会社、株式会社尾田組の共同企業体による。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "風景の記憶を残しながら、周辺環境との調和を図る計画とするために、あえて周囲の堰堤を残して、大池の池底のレベルに近いレベルをグランドレベルとし、メインアプローチは建物の2階レベルととしている。",
+          "建物1階の北側と西側に駐車場スペース（普通車311台、障害者用6台、バス5台）が整備されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 105950835,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=105950835"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m81-manjiro-house": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m81-manjiro-house",
     "lastChecked": "2026-12-09T14:45:07+00:00",
     "name": "ジョン万次郎復元生家",
     "nextCheck": "2026-12-11T14:45:07+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:m82-gennai": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m82-gennai",
     "lastChecked": "2026-12-09T14:45:12+00:00",
     "name": "平賀源内記念館",
     "nextCheck": "2026-12-11T14:45:12+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1387": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1387",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "陰地たたら跡",
@@ -296,11 +591,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2242/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-269": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-269",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "鷲峰山　金胎寺",
@@ -313,11 +610,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/499/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3805": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3805",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "旧別海村村営軌道風蓮線奥行臼停留所",
@@ -330,11 +629,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4775/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-974": {
     "area": "神奈川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-974",
     "lastChecked": "2026-12-09T14:44:43+00:00",
     "name": "高部屋神社",
@@ -345,8 +646,50 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1837/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1837/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%83%A8%E5%B1%8B%E7%A5%9E%E7%A4%BE",
+        "credit": "日本語版Wikipedia「高部屋神社」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "延長5年（927年）の『延喜式神名帳』に記載されている相模国の延喜式内社十三社の内の一社（小社）とされるが、後述のように論社も存在する。",
+          "鎌倉時代に、糟屋庄の地頭であった源頼朝の家人糟屋藤太左兵衛尉有季が、高部屋神社を守護神として新たな社殿を造営した。",
+          "天文20年（1551年）に地頭の渡辺石見守が社殿を再興した。",
+          "天正19年（1591年）11月に徳川家康より社領10石の御朱印を賜る。",
+          "江戸時代中期頃まで別名「糟屋八幡宮」と呼ばれた。",
+          "また、正保4年（1647年）に本殿を再建されるが、関東大震災で倒壊し、昭和4年（1929年）に柱・彫刻・正面扉等をそのまま使用し再建される。"
+        ],
+        "digest": "4e9c29c48d480e851525e86d2a334dd4767b80ecf0ff6cd47da8ca24fc114749",
+        "historyEvidence": [
+          "延長5年（927年）の『延喜式神名帳』に記載されている相模国の延喜式内社十三社の内の一社（小社）とされるが、後述のように論社も存在する。",
+          "鎌倉時代に、糟屋庄の地頭であった源頼朝の家人糟屋藤太左兵衛尉有季が、高部屋神社を守護神として新たな社殿を造営した。",
+          "天文20年（1551年）に地頭の渡辺石見守が社殿を再興した。",
+          "天正19年（1591年）11月に徳川家康より社領10石の御朱印を賜る。",
+          "また、正保4年（1647年）に本殿を再建されるが、関東大震災で倒壊し、昭和4年（1929年）に柱・彫刻・正面扉等をそのまま使用し再建される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "また、正保4年（1647年）に本殿を再建されるが、関東大震災で倒壊し、昭和4年（1929年）に柱・彫刻・正面扉等をそのまま使用し再建される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109823157,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉時代に、糟屋庄の地頭であった源頼朝の家人糟屋藤太左兵衛尉有季が、高部屋神社を守護神として新たな社殿を造営した。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "江戸時代中期頃まで別名「糟屋八幡宮」と呼ばれた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109823157"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

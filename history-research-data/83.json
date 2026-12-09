@@ -2,6 +2,7 @@
   "castle:105": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:105",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "白石城",
@@ -12,13 +13,45 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%99%BD%E7%9F%B3%E5%9F%8E%22+%E5%AE%AE%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%9F%8E",
+        "credit": "日本語版Wikipedia「白石城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "戦国時代末期に城主が何度か変遷し、江戸時代には仙台藩家臣の片倉氏の城となった。"
+        ],
+        "digest": "94a08a6e91552992bd4b2efd04a73becb385e160543bf0783acc1fe57632c9a8",
+        "historyEvidence": [
+          "戦国時代末期に城主が何度か変遷し、江戸時代には仙台藩家臣の片倉氏の城となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110816495,
+        "schoolConnections": [
+          {
+            "evidence": "戦国時代末期に城主が何度か変遷し、江戸時代には仙台藩家臣の片倉氏の城となった。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "戦国時代末期に城主が何度か変遷し、江戸時代には仙台藩家臣の片倉氏の城となった。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110816495"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:Q11502191": {
     "area": "山形県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:Q11502191",
     "lastChecked": "2026-12-09T14:58:26+00:00",
     "name": "新庄城",
@@ -39,17 +72,61 @@
         "structuredEvents": [],
         "title": "新庄城址（最上公園）（市指定史跡） - 新庄市",
         "url": "https://www.city.shinjo.yamagata.jp/k001/020/010/020/2571.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%BA%84%E5%9F%8E",
+        "credit": "日本語版Wikipedia「新庄城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "新庄城は、新庄藩6万石（のちに6万8200石）の本拠として寛永2年（1625年）、戸沢政盛により現在の山形県新庄市堀端町に築城された平城。",
+          "1636年（寛永13年）に、火災によって三層天守が焼失したが再建されなかった。",
+          "慶応4年（1868年）の戊辰戦争では戦闘の舞台となった。",
+          "このうち、天満神社は城を創建した戸沢氏の氏神で、藩政時代から現存している唯一の建造物であり、県指定文化財（昭和63年（1987年）8月25日指定）になっている。"
+        ],
+        "digest": "b7a00cd05e3cd2b6cc6950f7c63cb0de4efea0ee66c27169ffd2d809f7f5299d",
+        "historyEvidence": [
+          "thumb|230px|武器櫓の土塁",
+          "新庄城は、新庄藩6万石（のちに6万8200石）の本拠として寛永2年（1625年）、戸沢政盛により現在の山形県新庄市堀端町に築城された平城。",
+          "最上氏改易後に入封した戸沢政盛は当初真室城（鮭延城）に入城したが、手狭であることと、山城のための不便さから幕府に願い出て、当地に築城した。",
+          "1636年（寛永13年）に、火災によって三層天守が焼失したが再建されなかった。",
+          "慶応4年（1868年）の戊辰戦争では戦闘の舞台となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|230px|武器櫓の土塁",
+          "1636年（寛永13年）に、火災によって三層天守が焼失したが再建されなかった。",
+          "現在は、新庄城の建物のほとんどが失われ、本丸址に戸澤神社、護国神社、稲荷神社、天満神社がある。",
+          "本丸には御殿（三層天守は落雷で焼失）、三の丸には藩の政庁が置かれた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111402785,
+        "schoolConnections": [
+          {
+            "evidence": "当時の藩主、戸沢正実は久保田藩へ落ち延びた。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "慶応4年（1868年）の戊辰戦争では戦闘の舞台となった。",
+            "topic": "明治維新"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111402785"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202029-0095": {
     "area": "長野県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202029-0095",
-    "lastChecked": "2026-12-09T14:56:55+00:00",
+    "lastChecked": "2026-12-09T15:01:19+00:00",
     "name": "平瀬城跡",
-    "nextCheck": "2026-12-09T15:56:55+00:00",
+    "nextCheck": "2026-12-17T15:01:19+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -65,13 +142,51 @@
         "requestedUrl": "https://www.city.matsumoto.nagano.jp/soshiki/134/51911.html",
         "status": "directory_only",
         "url": "https://www.city.matsumoto.nagano.jp/soshiki/134/51911.html"
+      },
+      {
+        "digest": "5a0cabf22b4fad4077af40ffdd640484f166ece5c374c2062d4b0dc1d799bcc6",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.matsumoto.nagano.jp/soshiki/134/4008.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "平瀬城跡 - 松本市公式サイト",
+        "url": "https://www.city.matsumoto.nagano.jp/soshiki/134/4008.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%80%AC%E5%9F%8E",
+        "credit": "日本語版Wikipedia「平瀬城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "小笠原長時は天文19年（1550年）、武田晴信に攻められて本城である林城を捨ててこの平瀬城に撤退し、その後、村上義清を頼り葛尾城に落ちていった。",
+          "天文20年（1552年）平瀬城は武田晴信により落城し、城主の平瀬義兼は自刃した。",
+          "天文22年（1553年）、筑摩郡は武田氏がほぼ平定したため、平瀬城は廃城となった。"
+        ],
+        "digest": "97eb7a611dce27831fdafaaa2edad5c8c00dfc928e99237051ca2494bd368a7d",
+        "historyEvidence": [
+          "小笠原長時は天文19年（1550年）、武田晴信に攻められて本城である林城を捨ててこの平瀬城に撤退し、その後、村上義清を頼り葛尾城に落ちていった。",
+          "天文20年（1552年）平瀬城は武田晴信により落城し、城主の平瀬義兼は自刃した。",
+          "晴信は平瀬城を改修し原虎胤に守らせた。",
+          "天文22年（1553年）、筑摩郡は武田氏がほぼ平定したため、平瀬城は廃城となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 101504161,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=101504161"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202185-0004": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202185-0004",
     "lastChecked": "2026-12-09T14:56:47+00:00",
     "name": "屋代城跡",
@@ -90,17 +205,54 @@
         "requestedUrl": "https://www.city.chikuma.lg.jp/material/files/group/35/city47.pdf",
         "status": "non_html_manual",
         "url": "https://www.city.chikuma.lg.jp/material/files/group/35/city47.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E4%BB%A3%E5%9F%8E",
+        "credit": "日本語版Wikipedia「屋代城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "天文22年（ 1553年）、屋代正国（政国）は近隣の塩崎氏や雨宮氏などと共に真田幸隆らの調略に応じて武田氏に臣従した。",
+          "その後、屋代氏は武田氏の命により永禄2年（1559年）に荒砥城に領地替えとなって移る。",
+          "これは弘治元年（1555年）の第2次川中島の戦いの後、越後上杉氏との前線が村上氏の旧領埴科郡から川中島まで北上したことや、永禄3年（1560年）に海津城が築城されている事、さらには長沼城が北信の本拠地として整備されるなど状況の変化によって屋代城の相対的な価値が下がり、この時期に廃城になったと思われる。",
+          "同じ有明山の尾根上部には古墳時代の前方後円墳の有明山将軍塚古墳があり、隣の尾根には県内最大級の森将軍塚古墳がある。"
+        ],
+        "digest": "aff06f3ad1926b54cb1ab71135f6521d4d8b4274c9dc9030d5f9f651eb6dee41",
+        "historyEvidence": [
+          "永正～天文年間に築城されたといわれている。",
+          "天文22年（ 1553年）、屋代正国（政国）は近隣の塩崎氏や雨宮氏などと共に真田幸隆らの調略に応じて武田氏に臣従した。",
+          "その後、屋代氏は武田氏の命により永禄2年（1559年）に荒砥城に領地替えとなって移る。",
+          "これは弘治元年（1555年）の第2次川中島の戦いの後、越後上杉氏との前線が村上氏の旧領埴科郡から川中島まで北上したことや、永禄3年（1560年）に海津城が築城されている事、さらには長沼城が北信の本拠地として整備されるなど状況の変化によって屋代城の相対的な価値が下がり、この時期に廃城になったと思われる。",
+          "同じ有明山の尾根上部には古墳時代の前方後円墳の有明山将軍塚古墳があり、隣の尾根には県内最大級の森将軍塚古墳がある。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "同じ有明山の尾根上部には古墳時代の前方後円墳の有明山将軍塚古墳があり、隣の尾根には県内最大級の森将軍塚古墳がある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 99580957,
+        "schoolConnections": [
+          {
+            "evidence": "同じ有明山の尾根上部には古墳時代の前方後円墳の有明山将軍塚古墳があり、隣の尾根には県内最大級の森将軍塚古墳がある。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=99580957"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-342092-0037": {
     "area": "広島県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-342092-0037",
-    "lastChecked": "2026-12-09T14:55:57+00:00",
+    "lastChecked": "2026-12-09T15:01:46+00:00",
     "name": "南天山城跡",
-    "nextCheck": "2026-12-09T15:55:57+00:00",
+    "nextCheck": "2026-12-17T15:01:46+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -116,13 +268,25 @@
         "requestedUrl": "https://www.city.miyoshi.hiroshima.jp/soshiki/49/3527.html",
         "status": "directory_only",
         "url": "https://www.city.miyoshi.hiroshima.jp/soshiki/49/3527.html"
+      },
+      {
+        "digest": "6903df6b94a590ca783928c0353f7203bebc50a12af02fb820d80367e220c1b6",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.miyoshi.hiroshima.jp/soshiki/49/25793.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "南天山城跡 - 三次市ホームページ",
+        "url": "https://www.city.miyoshi.hiroshima.jp/soshiki/49/25793.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-382027-0107": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-382027-0107",
     "lastChecked": "2026-12-09T14:56:01+00:00",
     "name": "弓杖城跡",
@@ -142,11 +306,13 @@
         "url": "https://www.city.imabari.ehime.jp/bunka/bunkazai/bunkazai/onisi.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-452025-0026": {
     "area": "宮崎県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-452025-0026",
     "lastChecked": "2026-12-09T14:56:15+00:00",
     "name": "梅北城跡(うめきたじょうあと)",
@@ -169,11 +335,164 @@
         "url": "https://www.city.miyakonojo.miyazaki.jp/site/bunkazai/4293.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005291": {
+    "area": "山口県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005291",
+    "lastChecked": "2026-12-09T15:15:12+00:00",
+    "name": "角島灯台 旧官舎",
+    "nextCheck": "2026-12-11T15:15:12+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "0c34cf4ec32e5d1a71ed0fda46dbb6dc9b1bf564092ca4208668e801d205eb40",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧官舎と旧倉庫も同時期の建設である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "旧官舎",
+          "date": "明治8年",
+          "era": "明治",
+          "structure": "煉瓦造、建築面積一六一・四六平方メートル、桟瓦葺",
+          "year": "1875"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005291",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005291"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-1002": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-1002",
+    "lastChecked": "2026-12-09T15:21:42+00:00",
+    "name": "読書発電所施設 発電所",
+    "nextCheck": "2026-12-11T15:21:42+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "6e1ab7cd8c6c57d350a860af62beab7c9b703084dcafa1f14b2f0bc6a10d728b",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "発電所",
+          "date": "大正12(読書発電所)、大正12(水路橋)、大正11(桃介橋)",
+          "era": "大正",
+          "structure": "本館及び貯水槽よりなる 本館 鉄筋コンクリート造、建築面積970.6平方メートル、水圧鉄管1組附属 貯水槽 コンクリート造",
+          "year": "1923(読書発電所)、1923(水路橋)、1922(桃介橋)"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/1002",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1002"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-1035": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:bunka-102-1035",
+    "lastChecked": "2026-12-09T15:22:04+00:00",
+    "name": "日下部家住宅（岐阜県高山市大新町） 新倉",
+    "nextCheck": "2026-12-11T15:22:04+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治十二年(一八七九)の建築で吉島家住宅と二軒ならんで、美しい町並を作っている。",
+          "この住宅も江戸時代建築技術の集大成された結果であり、意匠は華やかであって、全国でも第一級の町屋である。"
+        ],
+        "digest": "a499ee24d32580b5f44a3193b3f537c76b5d2fc551703678d8b8d9312d18c6ac",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治十二年(一八七九)の建築で吉島家住宅と二軒ならんで、美しい町並を作っている。",
+          "この住宅も江戸時代建築技術の集大成された結果であり、意匠は華やかであって、全国でも第一級の町屋である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "新倉",
+          "date": "明治12頃",
+          "era": "明治",
+          "structure": "土蔵造、桁行9.5m、梁間7.6m、二階建、切妻造、桟瓦葺、東面庇付、 鉄板葺",
+          "year": "1879頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/1035",
+        "schoolConnections": [
+          {
+            "evidence": "この住宅も江戸時代建築技術の集大成された結果であり、意匠は華やかであって、全国でも第一級の町屋である。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1035"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1352": {
+    "area": "静岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1352",
+    "name": "玉泉寺",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%8E%89%E6%B3%89%E5%AF%BA_%28%E4%B8%8B%E7%94%B0%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「玉泉寺 (下田市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "もとは真言宗の寺院であったが、天正年間（1573年 - 1592年）に曹洞宗に改宗された。",
+          "さらに1856年（安政3年）8月から1859年（安政6年）5月までアメリカ総領事館が置かれ、タウンゼント・ハリスが総領事をつとめた。",
+          "境内には1927年（昭和2年）に渋沢栄一が建立した「ハリス顕彰記念碑」や、ハリスの関連資料等を展示したハリス記念館が建てられている。",
+          "1854年の黒船来航時に病死したアメリカ人乗組員の埋葬をきっかけに、1850年代に計5人のアメリカ人乗組員がここに葬られ、毎年5月中旬に下田市中心街で開催される「黒船祭」に合わせ、米海軍主催により「黒船将兵墓前祭」が墓所前で執り行われている。",
+          "また、アメリカ人墓所とは別の箇所に、いずれもプチャーチン提督に率いられて下田に入港したロシアの軍艦ディアナ号（1854年）の乗組員3人とアスコルド号（1858年）の乗組員1名の、計4人が埋葬されているロシア人墓所がある。"
+        ],
+        "digest": "19fc7169c5642cf6ffc1d65f593be732ceecdc53ba35fa62dea0b0e70458cd5b",
+        "historyEvidence": [
+          "もとは真言宗の寺院であったが、天正年間（1573年 - 1592年）に曹洞宗に改宗された。",
+          "さらに1856年（安政3年）8月から1859年（安政6年）5月までアメリカ総領事館が置かれ、タウンゼント・ハリスが総領事をつとめた。",
+          "境内には1927年（昭和2年）に渋沢栄一が建立した「ハリス顕彰記念碑」や、ハリスの関連資料等を展示したハリス記念館が建てられている。",
+          "1854年の黒船来航時に病死したアメリカ人乗組員の埋葬をきっかけに、1850年代に計5人のアメリカ人乗組員がここに葬られ、毎年5月中旬に下田市中心街で開催される「黒船祭」に合わせ、米海軍主催により「黒船将兵墓前祭」が墓所前で執り行われている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "境内には1927年（昭和2年）に渋沢栄一が建立した「ハリス顕彰記念碑」や、ハリスの関連資料等を展示したハリス記念館が建てられている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110347749,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110347749"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:dir-JMH-052108-0122": {
     "area": "秋田県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:dir-JMH-052108-0122",
     "lastChecked": "2026-12-09T14:55:02+00:00",
     "name": "山田合戦の跡",
@@ -186,25 +505,29 @@
         "url": "https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/003/593/1003593_001.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:guide-157-6184": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-157-6184",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "近江八幡市立資料館（郷土資料館）",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-Q1037684-6345": {
     "area": "岐阜県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:guide-Q1037684-6345",
-    "lastChecked": "2026-12-09T14:59:47+00:00",
+    "lastChecked": "2026-12-09T15:01:55+00:00",
     "name": "飛騨高山まちの博物館",
-    "nextCheck": "2026-12-09T15:59:47+00:00",
+    "nextCheck": "2026-12-17T15:01:55+00:00",
     "observations": [
       {
         "discovered": [],
@@ -233,13 +556,25 @@
         "requestedUrl": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1018465/1022777.html",
         "status": "directory_only",
         "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1018465/1022777.html"
+      },
+      {
+        "digest": "8d542dcacd708654141bed3f6a7e85cd01cd983ef4e0fccdd1f14e6b00d8880d",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.takayama.lg.jp/machihaku/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "飛騨高山まちの博物館｜高山市",
+        "url": "https://www.city.takayama.lg.jp/machihaku/index.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-068": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-068",
     "lastChecked": "2026-12-09T14:55:37+00:00",
     "name": "苫前町考古資料館",
@@ -260,11 +595,13 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-202100-0011": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-202100-0011",
     "lastChecked": "2026-12-09T14:46:55+00:00",
     "name": "旧駒ヶ根市役所庁舎",
@@ -276,11 +613,13 @@
         "url": "https://www.city.komagane.nagano.jp/material/files/group/19/shiteibunkazai-6-7.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2856": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2856",
     "lastChecked": "2026-12-09T14:43:06+00:00",
     "name": "大ダッショ遺跡出土 特殊型土器",
@@ -293,11 +632,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3849/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3073": {
     "area": "宮崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3073",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "新田原古墳群第 58 号墳（百足塚古墳）出土埴輪",
@@ -310,11 +651,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4066/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3222": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3222",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "大安禅寺",
@@ -327,11 +670,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4210/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3722": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3722",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "亀甲城跡",
@@ -344,11 +689,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4699/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4394": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4394",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "福王寺、福王寺石造十三重塔、石造物群",
@@ -361,6 +708,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5355/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

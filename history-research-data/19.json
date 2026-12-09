@@ -2,6 +2,7 @@
   "castle:212": {
     "area": "イタリア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:212",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "エステ城",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%A8%E3%82%B9%E3%83%86%E5%9F%8E%22+%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-112160-0031": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-112160-0031",
     "lastChecked": "2026-12-09T14:47:25+00:00",
     "name": "羽生城跡",
@@ -29,13 +32,42 @@
         "requestedUrl": "https://www.city.hanyu.lg.jp/docs/2018052100034/",
         "status": "directory_only",
         "url": "https://www.city.hanyu.lg.jp/docs/2018052100034/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E7%94%9F%E5%9F%8E",
+        "credit": "日本語版Wikipedia「羽生城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "16世紀初頭の築城とされ、永禄3年（1560年）の長尾景虎（後の上杉謙信）による関東出兵以降、上杉方の関東攻略の拠点となったが、後北条氏の度重なる攻撃を受け天正2年（1574年）閏11月に自落した。",
+          "その後、城は後北条氏から成田氏に与えられ、天正18年（1590年）の徳川家康の関東入封後は大久保氏に与えられ、慶長19年（1614年）1月に廃城となった。",
+          "築城時期や築城者について、江戸後期に編纂された『新編武蔵風土記稿』では弘治2年（1556年）、木戸忠朝によるものと記している。",
+          "と記されていることから、天文5年（1536年）の時点で直繁が城主を務めていたと推測されている。"
+        ],
+        "digest": "a899bf5a3228cd3b436b1b1a03f82075c0683cf4f1c741e5a1d42a2fc0cc597e",
+        "historyEvidence": [
+          "16世紀初頭の築城とされ、永禄3年（1560年）の長尾景虎（後の上杉謙信）による関東出兵以降、上杉方の関東攻略の拠点となったが、後北条氏の度重なる攻撃を受け天正2年（1574年）閏11月に自落した。",
+          "その後、城は後北条氏から成田氏に与えられ、天正18年（1590年）の徳川家康の関東入封後は大久保氏に与えられ、慶長19年（1614年）1月に廃城となった。",
+          "築城時期や築城者について、江戸後期に編纂された『新編武蔵風土記稿』では弘治2年（1556年）、木戸忠朝によるものと記している。",
+          "と記されていることから、天文5年（1536年）の時点で直繁が城主を務めていたと推測されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110603224,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110603224"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-112313-0012": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-112313-0012",
     "lastChecked": "2026-12-09T14:49:00+00:00",
     "name": "加納城跡",
@@ -48,11 +80,13 @@
         "url": "https://www.city.okegawa.lg.jp/shisei/shinoshokaikanko/bunkazai/3495.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152226-0068": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152226-0068",
     "lastChecked": "2026-12-09T14:56:00+00:00",
     "name": "大間城跡",
@@ -72,11 +106,13 @@
         "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/277869.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-342149-0152": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-342149-0152",
     "lastChecked": "2026-12-09T14:39:51+00:00",
     "name": "釜ヶ城跡",
@@ -89,11 +125,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%87%9C%E3%83%B6%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004012": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004012",
     "lastChecked": "2026-12-09T14:46:05+00:00",
     "name": "旧富岡製糸場 女工館",
@@ -121,11 +159,200 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004012"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004670": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004670",
+    "lastChecked": "2026-12-09T15:03:02+00:00",
+    "name": "堀家住宅（兵庫県たつの市龍野町） 乾蔵",
+    "nextCheck": "2026-12-11T15:03:02+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。"
+        ],
+        "digest": "3da4c5db863e831f15d54d67d16181f015b4e06c816805cf2acbd963924b9cec",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は敷地の中心に建ち、主屋の周囲を長屋門や座敷、多数の土蔵がとり囲むように建つ。",
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は敷地の中心に建ち、主屋の周囲を長屋門や座敷、多数の土蔵がとり囲むように建つ。",
+          "主屋の東には農作業用のコナシ部屋や牛小屋も残る。",
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。",
+          "堀家住宅は、年代が明らかなものとして播磨地方で最古の主屋をもち、近世に成立した屋敷構えが、破格の規模で維持されており貴重である。"
+        ],
+        "officialFields": {
+          "building": "乾蔵",
+          "date": "文化6年",
+          "era": "江戸後期",
+          "structure": "土蔵造、桁行4.8m、梁間3.9m、二階建、切妻造、本瓦葺",
+          "year": "1809"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004670",
+        "schoolConnections": [
+          {
+            "evidence": "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004670"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004736": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004736",
+    "lastChecked": "2026-12-09T15:04:19+00:00",
+    "name": "神戸女学院 理学館",
+    "nextCheck": "2026-12-11T15:04:19+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "神戸女学院は,明治初期にアメリカ婦人宣教師により開かれた私塾に始まるが,昭和8年に現在地に移転し,校舎を新築した。"
+        ],
+        "digest": "96dbc827bdc01b2ad743f80e81af928a17e604b18d0eef4333ddc90a2ab92722",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "神戸女学院は,明治初期にアメリカ婦人宣教師により開かれた私塾に始まるが,昭和8年に現在地に移転し,校舎を新築した。",
+          "各建物は,スクラッチ・タイルやS字瓦などで外観をスパニッシュ・ミッション風に統一しながらも,機能的に求められた空間の独創的な構成や,微妙に変化に富む細部の造形で個性を持たせるなど,美的均整の追求と実用への配慮が十全に達成されており,意匠的に優れている。",
+          "神戸女学院は,女子高等教育の理念の具現を目指して,台地の地勢や豊かな自然との調和をふまえた合理的なキャンパス計画に基づき,平面計画も含めて完成度の高い統一感のある建物群で構成されており,昭和初期の学校建築として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "各建物は,スクラッチ・タイルやS字瓦などで外観をスパニッシュ・ミッション風に統一しながらも,機能的に求められた空間の独創的な構成や,微妙に変化に富む細部の造形で個性を持たせるなど,美的均整の追求と実用への配慮が十全に達成されており,意匠的に優れている。",
+          "神戸女学院は,女子高等教育の理念の具現を目指して,台地の地勢や豊かな自然との調和をふまえた合理的なキャンパス計画に基づき,平面計画も含めて完成度の高い統一感のある建物群で構成されており,昭和初期の学校建築として価値が高い。"
+        ],
+        "officialFields": {
+          "building": "理学館",
+          "date": "昭和8",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造、建築面積1,255.18m2、二階建、桟瓦葺",
+          "year": "1933"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004736",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004736"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1093": {
+    "area": "山梨県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1093",
+    "name": "甲斐国分寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%94%B2%E6%96%90%E5%9B%BD%E5%88%86%E5%AF%BA",
+        "credit": "日本語版Wikipedia「甲斐国分寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、甲斐国国分寺の後継寺院にあたる。",
+          "旧国分寺は10世紀末から11世紀頃に宅地化され衰退したと考えられている。",
+          "一宮町国分・東原を含むこの一帯には国衙・郡衙に関わる遺跡や奈良・平安時代の遺跡、春日居町寺本の寺本廃寺など古代寺院跡が分布する。",
+          "寺伝では、その後建長7年（1255年）に諸堂宇が焼失、14世紀頃に一時復興したが衰退、戦国時代に武田信玄により再興されたとする。"
+        ],
+        "digest": "fc78c326cc0bd27390b9dbb5022cde47c6e60ba193aacb244d524555619184a8",
+        "historyEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、甲斐国国分寺の後継寺院にあたる。",
+          "本項では現寺院とともに、創建当時の史跡である甲斐国分寺跡・甲斐国分尼寺跡（ともに国の史跡）についても解説する。",
+          "旧国分寺は10世紀末から11世紀頃に宅地化され衰退したと考えられている。",
+          "一宮町国分・東原を含むこの一帯には国衙・郡衙に関わる遺跡や奈良・平安時代の遺跡、春日居町寺本の寺本廃寺など古代寺院跡が分布する。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110710430,
+        "schoolConnections": [
+          {
+            "evidence": "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、甲斐国国分寺の後継寺院にあたる。",
+            "topic": "律令国家と地方支配"
+          },
+          {
+            "evidence": "一宮町国分・東原を含むこの一帯には国衙・郡衙に関わる遺跡や奈良・平安時代の遺跡、春日居町寺本の寺本廃寺など古代寺院跡が分布する。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "寺伝では、その後建長7年（1255年）に諸堂宇が焼失、14世紀頃に一時復興したが衰退、戦国時代に武田信玄により再興されたとする。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110710430"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1999": {
+    "area": "奈良県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1999",
+    "name": "牧野古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%89%A7%E9%87%8E%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「牧野古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1983年度（昭和58年度）に発掘調査が実施されている。",
+          "築造時期は、古墳時代後期の6世紀末頃と推定される。",
+          "牧野古墳 - 1957年（昭和32年）6月19日指定。"
+        ],
+        "digest": "42727e025e32fdc2e51d024c58d8430fb275f2d816617d0f5404385af800c4d9",
+        "historyEvidence": [
+          "牧野古墳（ばくやこふん）は、奈良県北葛城郡広陵町馬見北にある古墳。",
+          "馬見古墳群（うち中央群）を構成する古墳の1つ。",
+          "1983年度（昭和58年度）に発掘調査が実施されている。",
+          "墳丘は3段築成であるが、山寄せのため最上段（3段目）のみが完全な円形をなす。",
+          "墳丘外表では埴輪片が認められるが、原位置を保つものはなく、墳丘外表の化粧のため他古墳から取られたと推測される。",
+          "築造時期は、古墳時代後期の6世紀末頃と推定される。",
+          "牧野古墳 - 1957年（昭和32年）6月19日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳丘は3段築成であるが、山寄せのため最上段（3段目）のみが完全な円形をなす。",
+          "墳丘外表では埴輪片が認められるが、原位置を保つものはなく、墳丘外表の化粧のため他古墳から取られたと推測される。",
+          "埋葬施設は両袖式の横穴式石室で、南方向に開口する。",
+          "石室全長17.1メートルを測る、奈良県下では最大級の大型石室である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110417565,
+        "schoolConnections": [
+          {
+            "evidence": "築造時期は、古墳時代後期の6世紀末頃と推定される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110417565"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-144-6172": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-144-6172",
     "lastChecked": "2026-12-09T14:45:27+00:00",
     "name": "大垣城天守 展示室",
@@ -144,25 +371,29 @@
         "url": "https://www.city.ogaki.lg.jp/0000019556.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:guide-297-6323": {
     "area": "ルクセンブルク",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-297-6323",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "ドライ・エーシェレン博物館（Musée Dräi Eechelen）",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:m82-shimazu": {
     "area": "宮崎県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:m82-shimazu",
-    "lastChecked": "2026-12-09T14:59:27+00:00",
+    "lastChecked": "2026-12-09T15:01:45+00:00",
     "name": "都城島津伝承館",
-    "nextCheck": "2026-12-09T15:59:27+00:00",
+    "nextCheck": "2026-12-17T15:01:45+00:00",
     "observations": [
       {
         "discovered": [],
@@ -187,17 +418,29 @@
         "requestedUrl": "https://www.city.miyakonojo.miyazaki.jp/site/shimazu/index.html",
         "status": "directory_only",
         "url": "https://www.city.miyakonojo.miyazaki.jp/site/shimazu/index.html"
+      },
+      {
+        "digest": "4c241d3d91253fee1e4f9d261070140a43289e1f9c8d128d6bc1ac3a69bf3bee",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.miyakonojo.miyazaki.jp/site/shimazu/91217.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "都城島津伝承館休館のお知らせ（令和8年11月25日から12月27日まで／本宅および庭園は見学可能） - 宮崎県都城市ホームページ",
+        "url": "https://www.city.miyakonojo.miyazaki.jp/site/shimazu/91217.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m91-katsunuma": {
     "area": "山梨県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:m91-katsunuma",
-    "lastChecked": "2026-12-09T14:59:04+00:00",
+    "lastChecked": "2026-12-09T15:02:03+00:00",
     "name": "山梨県立博物館",
-    "nextCheck": "2026-12-09T15:59:04+00:00",
+    "nextCheck": "2026-12-17T15:02:03+00:00",
     "observations": [
       {
         "discovered": [
@@ -233,13 +476,67 @@
         "structuredEvents": [],
         "title": "山梨県立博物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "digest": "9007e2890bfc6da7d5c0555f3bc757a0ba5b3c4c6a4b91139924a336af862759",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.pref.yamanashi.jp/kenhaku/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "山梨県／山梨県立博物館",
+        "url": "https://www.pref.yamanashi.jp/kenhaku/index.html"
+      },
+      {
+        "digest": "da4ba2e6682d83873ba82b5832d18d592ea89687c4b351e5b4f5bde66441400b",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.pref.yamanashi.jp/kenhaku/documents/raikanshaquestionnaire.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "山梨県／山梨県立博物館来館者アンケート",
+        "url": "https://www.pref.yamanashi.jp/kenhaku/documents/raikanshaquestionnaire.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「山梨県立博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "2005年（平成17年）10月15日に開館した。",
+          "2018年現在、館長は守屋正彦である。",
+          "山梨県は公共文化施設が未整備で「文化不毛の地」と評されていたが、戦後には郷土研究が活発化し、1961年（昭和36年）には山梨郷土研究会が発足した。",
+          "県立博物館創設の運動が具体化したのは1962年（昭和37年）で、老朽化していた旧睦沢小学校校舎の移転問題において起こった。"
+        ],
+        "digest": "794cad4253fcb32529e474a37b19d8c0ea2d9f7d8feb1d307686d7713bb91775",
+        "historyEvidence": [
+          "2005年（平成17年）10月15日に開館した。",
+          "2018年現在、館長は守屋正彦である。",
+          "基本テーマは「山梨の自然と人」であり、自然系展示と歴史系展示を分けずに展示や資料の収集、調査研究活動、社会教育活動を行っている。",
+          "常設展示は原始時代から現代という時系列に沿った展示であるが、観覧順序は自由動線であり、「水に取り組む」「信仰の足跡」といったテーマを設定した展示になっている。",
+          "山梨県は公共文化施設が未整備で「文化不毛の地」と評されていたが、戦後には郷土研究が活発化し、1961年（昭和36年）には山梨郷土研究会が発足した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "基本テーマは「山梨の自然と人」であり、自然系展示と歴史系展示を分けずに展示や資料の収集、調査研究活動、社会教育活動を行っている。",
+          "常設展示は原始時代から現代という時系列に沿った展示であるが、観覧順序は自由動線であり、「水に取り組む」「信仰の足跡」といったテーマを設定した展示になっている。",
+          "元知事の天野建がバリアフリーへの強い意向を持っていたことや、計画段階から保存科学担当の学芸員が参加していたことから文化財の保存状態が考慮され、建物は平屋となっている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109994355,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109994355"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m91-yanagawa-date": {
     "area": "福島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m91-yanagawa-date",
     "lastChecked": "2026-12-09T14:59:05+00:00",
     "name": "伊達市保原歴史文化資料館",
@@ -265,11 +562,13 @@
         "url": "https://www.city.fukushima-date.lg.jp/soshiki/87/17882.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-232114-0130": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-232114-0130",
     "lastChecked": "2026-12-09T14:44:35+00:00",
     "name": "車塚古墳",
@@ -282,11 +581,13 @@
         "url": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1005361.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1031": {
     "area": "神奈川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1031",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "石川邸（旧里見弴邸）",
@@ -299,11 +600,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1894/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1057": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1057",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "沖ノ原遺跡出土品",
@@ -316,11 +619,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1920/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1069": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1069",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "上野スサキ遺跡",
@@ -333,11 +638,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1932/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2300": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2300",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "出雲大社本殿ほか",
@@ -350,11 +657,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3231/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2868": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2868",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "大深山遺跡出土品",
@@ -367,11 +676,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3861/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4455": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4455",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "旧吹屋小学校校舎",
@@ -384,11 +695,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5416/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-68": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-68",
     "lastChecked": "2026-12-09T14:44:42+00:00",
     "name": "清都酒造場",
@@ -401,6 +714,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/328/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

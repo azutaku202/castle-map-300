@@ -2,6 +2,7 @@
   "castle:135": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:135",
     "lastChecked": "2026-12-09T14:27:30+00:00",
     "name": "増山城",
@@ -28,13 +29,63 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003642"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A2%97%E5%B1%B1%E5%9F%8E",
+        "credit": "日本語版Wikipedia「増山城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "南北朝時代の貞治2年（1363年）、『二宮円阿軍忠状』に「和田城」として史料に見えており、はじめ桃井直常方の勢力が守備していたが、後に幕府軍により攻略されたとみられる。",
+          "戦国時代には神保氏の重要拠点として知られ、永禄3年（1560年）に神保長職が上杉謙信により富山城を攻略された後、増山城に立て籠もった。",
+          "永禄5年（1562年）に長職が上杉氏に降伏した後は、増山城が神保氏の本拠地となるが、神保家の反上杉派が一向一揆と結んで抵抗したため、天正4年（1576年）、上杉謙信により攻略された。",
+          "天正6年（1578年）の御館の乱では、上杉景勝方の吉江宗信が増山城を守る。",
+          "その後、天正9年（1581年）に織田軍の攻撃により落城し、佐々成政が重臣・佐々平左衛門や佐々源六（勝之）、直属の馬廻り衆を入れて守っていた。",
+          "1976年（昭和51年）11月7日、城跡一帯（5.0ha）が増山城跡公園として開設された。"
+        ],
+        "digest": "94e030431623b3f88a97b8813ec85eb156d7bc4b4dd55b37aef485f782e08ff3",
+        "historyEvidence": [
+          "南北朝時代の貞治2年（1363年）、『二宮円阿軍忠状』に「和田城」として史料に見えており、はじめ桃井直常方の勢力が守備していたが、後に幕府軍により攻略されたとみられる。",
+          "戦国時代には神保氏の重要拠点として知られ、永禄3年（1560年）に神保長職が上杉謙信により富山城を攻略された後、増山城に立て籠もった。",
+          "永禄5年（1562年）に長職が上杉氏に降伏した後は、増山城が神保氏の本拠地となるが、神保家の反上杉派が一向一揆と結んで抵抗したため、天正4年（1576年）、上杉謙信により攻略された。",
+          "天正6年（1578年）の御館の乱では、上杉景勝方の吉江宗信が増山城を守る。",
+          "増山城の南には赤坂山屋敷と団子地山屋敷があり、それぞれの尾根には巨大な堀切が造成されており、東側からの敵の進入を遮断している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "増山城の南には赤坂山屋敷と団子地山屋敷があり、それぞれの尾根には巨大な堀切が造成されており、東側からの敵の進入を遮断している。",
+          "城郭の遺構は、和田川東岸一帯の広い範囲に分布するが、もっとも城の修築が進んだ佐々時代には、城郭群すべてが一体となって整備されたと考えられる。",
+          "和田川を挟んで対岸には、中世末期から近世初頭にかけて城下町が形成されていたと考えられ、現在は砺波市指定史跡となっている土塁が残っている。",
+          "構造的には長大な堀切によって囲まれており、もっとも防御されている郭であるため、主郭と位置付けられている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111604411,
+        "schoolConnections": [
+          {
+            "evidence": "中世遺構の下層に奈良・平安時代の竪穴建物が3棟検出された。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "南北朝時代の貞治2年（1363年）、『二宮円阿軍忠状』に「和田城」として史料に見えており、はじめ桃井直常方の勢力が守備していたが、後に幕府軍により攻略されたとみられる。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "戦国時代には神保氏の重要拠点として知られ、永禄3年（1560年）に神保長職が上杉謙信により富山城を攻略された後、増山城に立て籠もった。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111604411"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:241": {
     "area": "スウェーデン",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:241",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "グリプスホルム城",
@@ -45,13 +96,46 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%B0%E3%83%AA%E3%83%97%E3%82%B9%E3%83%9B%E3%83%AB%E3%83%A0%E5%9F%8E%22+%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%87%E3%83%B3&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%83%97%E3%82%B9%E3%83%9B%E3%83%AB%E3%83%A0%E5%9F%8E",
+        "credit": "日本語版Wikipedia「グリプスホルム城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "16世紀の調度品がオリジナルのままで保存され、一般公開している。",
+          "1380年頃、要塞としてにより建てられ、彼の一族が代々所有した。",
+          "1526年、グスタフ1世がヨンソン一族の建物・城を没収して自分のものにした。",
+          "グスタフ1世時代から、グリプスホルム城はスウェーデン王室のものとなり、1713年まで住居として使用された。",
+          "1563年から1567年まで、エリク14世は、異母弟ヨハンとその妻カタジナを幽閉した。",
+          "のちにスウェーデン・ポーランド王となった2人の息子シギスムンド3世は、1566年6月20日にこの城で生まれた。"
+        ],
+        "digest": "046348f14073c8d28df706e2b7cd4f26e82641b052660375d0485fe3747cb478",
+        "historyEvidence": [
+          "16世紀の調度品がオリジナルのままで保存され、一般公開している。",
+          "1380年頃、要塞としてにより建てられ、彼の一族が代々所有した。",
+          "1526年、グスタフ1世がヨンソン一族の建物・城を没収して自分のものにした。",
+          "グスタフ1世時代から、グリプスホルム城はスウェーデン王室のものとなり、1713年まで住居として使用された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1526年、グスタフ1世がヨンソン一族の建物・城を没収して自分のものにした。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109785949,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109785949"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:Q10928494": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:Q10928494",
     "lastChecked": "2026-12-09T14:29:12+00:00",
     "name": "坂本城",
@@ -80,13 +164,50 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004232"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%9D%82%E6%9C%AC%E5%9F%8E",
+        "credit": "日本語版Wikipedia「坂本城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1571年（元亀2年）、比叡山焼き討ちのあと、光秀に近江国滋賀郡が与えられ、織田信長の命によって京と比叡山の抑えとして築城された。",
+          "元亀2年（1571年）9月比叡山焼き討ちの後、宇佐山城の城主であった光秀に対して信長は滋賀郡の支配を命じ坂本城を築城させた。",
+          "山領というのは延暦寺のことで、比叡山焼き討ち後、1571年（元亀2年）中に築城が開始されたと思われている。",
+          "また元亀3年（1572年）12月24日の吉田兼見の記述によると、「明智見廻の為、坂本に下向、杉原十帖、包丁刀一、持参了、城中天守作事以下悉く披見也、驚目了」（『兼見卿記』）とされていることから坂本城には天守があり、作事が行われ翌12月ごろには天守がかなり進捗していたと考えられる。",
+          "1572年（元亀3年）-1573年（天正元年）にかけて木戸城、田中城を落城させ、また湖面より囲船にて湖北の浅井勢に襲撃し打撃を与えた。",
+          "黒井城の戦いでほぼ丹波国を手中に収めると、1580年（天正8年）亀山城の城主となったが、坂本城もそのまま城主となっていたようである。"
+        ],
+        "digest": "4e156eb0bd0c850226ec81255fbbdba70399dedf6f90e53e72fe87ac0f4ac9cf",
+        "historyEvidence": [
+          "明智光秀の居城として築かれ、琵琶湖に面する平城。",
+          "1571年（元亀2年）、比叡山焼き討ちのあと、光秀に近江国滋賀郡が与えられ、織田信長の命によって京と比叡山の抑えとして築城された。",
+          "現在城郭跡地の大半は市街地化され、遺構はほぼ消滅している。",
+          "元亀2年（1571年）9月比叡山焼き討ちの後、宇佐山城の城主であった光秀に対して信長は滋賀郡の支配を命じ坂本城を築城させた。",
+          "山領というのは延暦寺のことで、比叡山焼き討ち後、1571年（元亀2年）中に築城が開始されたと思われている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在城郭跡地の大半は市街地化され、遺構はほぼ消滅している。",
+          "また元亀3年（1572年）12月24日の吉田兼見の記述によると、「明智見廻の為、坂本に下向、杉原十帖、包丁刀一、持参了、城中天守作事以下悉く披見也、驚目了」（『兼見卿記』）とされていることから坂本城には天守があり、作事が行われ翌12月ごろには天守がかなり進捗していたと考えられる。",
+          "短文ながら天守の壮大さに驚いている様子が窺い知れる。",
+          "この記述はルイス・フロイスの感想ではあるが、名城安土城と並び称される建物として意識されていた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109493896,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109493896"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152056-0011": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152056-0011",
     "lastChecked": "2026-12-09T14:45:17+00:00",
     "name": "大崎城跡",
@@ -98,11 +219,13 @@
         "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/50/bunkazaiitiranhyou_20260401.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232149-0033": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232149-0033",
     "lastChecked": "2026-12-09T14:47:22+00:00",
     "name": "形原城跡",
@@ -113,13 +236,59 @@
         "requestedUrl": "https://www.city.gamagori.lg.jp/uploaded/attachment/103593.pdf",
         "status": "access_restricted",
         "url": "https://www.city.gamagori.lg.jp/uploaded/attachment/103593.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BD%A2%E5%8E%9F%E5%9F%8E",
+        "credit": "日本語版Wikipedia「形原城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "形原松平家の居城で、江戸時代初期のごく短い時期に形原藩が置かれた。",
+          "伝説的に平安時代後期の方原師光の築城とされるが、根拠はない。",
+          "現在に残る城の遺構は、長享年間（1487年 - 1489年）、松平氏第3代信光の四男である与副が築城したと伝えられる。",
+          "与副の子孫は代々この地に拠って750貫ほどを領し形原松平家となるが、16世紀中頃には松平氏の宗家筋である安祥松平氏とは距離を置き、東から勢力を伸ばした今川氏に服属した。",
+          "ところが永禄3年（1560年）5月、今川義元が桶狭間の戦いで敗死し、岡崎で松平宗家の元康（まもなく徳川家康と名乗る）が今川氏から独立すると、西三河のみならず東三河でも多くの豪族が今川氏から松平宗家に寝返った。",
+          "その後の形原松平氏は、家広の娘が家康の重臣石川数正に嫁ぐなど徳川氏の傘下で東三河の国人領主のひとりとして一定の地位を守り、天正18年（1590年）、城主松平家信は家康の関東移封にしたがって形原を離れることになった。"
+        ],
+        "digest": "29acbf370faada4b82055bcddfd58360719fba405380f1369e4877eaada5440f",
+        "historyEvidence": [
+          "形原松平家の居城で、江戸時代初期のごく短い時期に形原藩が置かれた。",
+          "伝説的に平安時代後期の方原師光の築城とされるが、根拠はない。",
+          "現在に残る城の遺構は、長享年間（1487年 - 1489年）、松平氏第3代信光の四男である与副が築城したと伝えられる。",
+          "与副の子孫は代々この地に拠って750貫ほどを領し形原松平家となるが、16世紀中頃には松平氏の宗家筋である安祥松平氏とは距離を置き、東から勢力を伸ばした今川氏に服属した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在に残る城の遺構は、長享年間（1487年 - 1489年）、松平氏第3代信光の四男である与副が築城したと伝えられる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109635170,
+        "schoolConnections": [
+          {
+            "evidence": "伝説的に平安時代後期の方原師光の築城とされるが、根拠はない。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "関東で上総国五井（現在の千葉県市原市）に5千石を領していた家信は、関ヶ原の戦い後の1601年に居城を形原に戻し、旗本となった。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          },
+          {
+            "evidence": "形原松平家の居城で、江戸時代初期のごく短い時期に形原藩が置かれた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109635170"
       }
     ],
-    "status": "access_restricted"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-252123-0005": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-252123-0005",
     "lastChecked": "2026-12-09T14:54:49+00:00",
     "name": "大溝城跡",
@@ -130,13 +299,52 @@
         "requestedUrl": "https://www.city.takashima.lg.jp/material/files/group/75/kouhan.pdf",
         "status": "non_html_manual",
         "url": "https://www.city.takashima.lg.jp/material/files/group/75/kouhan.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%BA%9D%E5%9F%8E",
+        "credit": "日本語版Wikipedia「大溝城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "そのほか2015年（平成27年）に、国の重要文化的景観に選定された「大溝の水辺景観」の重要な構成要素として、大溝城跡や旧城下地区などが含まれる。",
+          "織田信長により天正4年（1576年）に安土城（近江八幡市安土町）が築かれると、天正6年（1578年）（天正9年〈1581年〉とも）、新庄城（高島市新旭町新庄）に居城し、高島郡を与えた信長の甥（弟・織田信行〈信勝〉の長男）織田（津田）信澄に、対岸約18キロメートルの大溝に築城させた。",
+          "大溝城の築城により、信長の安土城のほか、明智光秀による坂本城（元亀2年〈1571年〉）羽柴秀吉による長浜城（天正2年〈1574年〉）とともに琵琶湖の四方に城を配置することで、近江の水運、琵琶湖の制海権を掌握した。",
+          "天正10年（1582年）6月2日、明智光秀の謀反（本能寺の変）により、光秀の娘を妻とする大溝城主の信澄に嫌疑がかかり、6月5日、大坂城で自害に追い込まれるに至った。",
+          "戦国時代、信長の侵攻まで、高島郡の拠点は応仁年間（1467-1469年）に創建され、高島氏（佐々木越中氏〉）の居城であったといわれる清水山城（高島市新旭町）であった。",
+          "信長が元亀年間（1570-1573年）に高島郡を攻略した際、林与次左衛門〉員清）であり。"
+        ],
+        "digest": "e569cc2cbdfeba7ee0341a3048a54d1a22f559413b0847c328f529a426c3cf83",
+        "historyEvidence": [
+          "そのほか2015年（平成27年）に、国の重要文化的景観に選定された「大溝の水辺景観」の重要な構成要素として、大溝城跡や旧城下地区などが含まれる。",
+          "織田信長により天正4年（1576年）に安土城（近江八幡市安土町）が築かれると、天正6年（1578年）（天正9年〈1581年〉とも）、新庄城（高島市新旭町新庄）に居城し、高島郡を与えた信長の甥（弟・織田信行〈信勝〉の長男）織田（津田）信澄に、対岸約18キロメートルの大溝に築城させた。",
+          "大溝城の築城により、信長の安土城のほか、明智光秀による坂本城（元亀2年〈1571年〉）羽柴秀吉による長浜城（天正2年〈1574年〉）とともに琵琶湖の四方に城を配置することで、近江の水運、琵琶湖の制海権を掌握した。",
+          "天正10年（1582年）6月2日、明智光秀の謀反（本能寺の変）により、光秀の娘を妻とする大溝城主の信澄に嫌疑がかかり、6月5日、大坂城で自害に追い込まれるに至った。",
+          "今日、本丸天守台の石垣を除いて、周囲の堀や二ノ丸、三ノ丸一帯は埋め立てられているが、史料として「織田城郭絵図面」（滋賀県立安土城考古博物館寄託）、寛文4年（1664年）の「大溝城下古図」（高島歴史民俗資料館寄託）に当時の様相が描かれ、「大溝古城郭之絵図」（磯野家蔵）などが知られる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "今日、本丸天守台の石垣を除いて、周囲の堀や二ノ丸、三ノ丸一帯は埋め立てられているが、史料として「織田城郭絵図面」（滋賀県立安土城考古博物館寄託）、寛文4年（1664年）の「大溝城下古図」（高島歴史民俗資料館寄託）に当時の様相が描かれ、「大溝古城郭之絵図」（磯野家蔵）などが知られる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110808647,
+        "schoolConnections": [
+          {
+            "evidence": "戦国時代、信長の侵攻まで、高島郡の拠点は応仁年間（1467-1469年）に創建され、高島氏（佐々木越中氏〉）の居城であったといわれる清水山城（高島市新旭町）であった。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110808647"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-382078-0094": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-382078-0094",
     "lastChecked": "2026-12-09T14:57:01+00:00",
     "name": "八黒城跡",
@@ -156,11 +364,13 @@
         "url": "https://www.city.ozu.ehime.jp/site/bunkazai/11560.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-municipal-JMH-112186-0014": {
     "area": "埼玉県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-municipal-JMH-112186-0014",
     "lastChecked": "2026-12-09T14:56:11+00:00",
     "name": "増田氏館跡",
@@ -180,11 +390,13 @@
         "url": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/fukayashishiteinobunkazai/index.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-nihonisan-1544": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-nihonisan-1544",
     "lastChecked": "2026-12-09T14:56:25+00:00",
     "name": "怪島城跡",
@@ -211,11 +423,13 @@
         "url": "https://www.city.imabari.ehime.jp/bunka/bunkazai/bunkazai/onisi.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "castle:site-yanagawa-date": {
     "area": "福島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:site-yanagawa-date",
     "lastChecked": "2026-12-09T14:47:22+00:00",
     "name": "梁川城",
@@ -226,13 +440,345 @@
         "requestedUrl": "https://www.city.fukushima-date.lg.jp/soshiki/87/816.html",
         "status": "access_restricted",
         "url": "https://www.city.fukushima-date.lg.jp/soshiki/87/816.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A2%81%E5%B7%9D%E5%9F%8E",
+        "credit": "日本語版Wikipedia「梁川城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "c9f8f790910fa43f291620665b1b48f7f555a2e374004f1d2b17f27f7e356027",
+        "historyEvidence": [
+          "梁川城（やながわじょう）は、福島県伊達市梁川町鶴ヶ岡にあった日本の城（平山城）。",
+          "本丸跡（本丸の物見櫓跡の石垣や北三の丸の高い土塁など、上杉（もしくは蒲生）統治時代の遺構が残る）"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "梁川城（やながわじょう）は、福島県伊達市梁川町鶴ヶ岡にあった日本の城（平山城）。",
+          "梁川中心市街地の東側にある茶臼山から西北西方向に張り出した高台の上に築かれており、城下町である平地との標高差は10数メートルになる。",
+          "梁川城の北側には曲輪や堀が築かれ（中井戸）、西側は段丘の急斜面、南側は広瀬川と広瀬川の浸食によって作られた断崖、そして東には金沢堀と茶臼山という天然の要害となっている。",
+          "本丸跡（本丸の物見櫓跡の石垣や北三の丸の高い土塁など、上杉（もしくは蒲生）統治時代の遺構が残る）"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103247041,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103247041"
       }
     ],
-    "status": "access_restricted"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004960": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004960",
+    "lastChecked": "2026-12-09T15:09:11+00:00",
+    "name": "旧奈良監獄 第三分房監（第三寮）",
+    "nextCheck": "2026-12-11T15:09:11+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "cefd2fa086f88587f4c2c84f8f9119f52feb88cfc876b63dd49ebe5df69246a1",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "中核となる建物群は,ロマネスクを基調とした煉瓦壁の外観で統一され,左右対称の整然とした計画で配置されており,意匠的にも優れている。",
+          "明治政府が刑事施設の国際標準化を目指して計画した監獄の希少な遺構として歴史的価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "中核となる建物群は,ロマネスクを基調とした煉瓦壁の外観で統一され,左右対称の整然とした計画で配置されており,意匠的にも優れている。",
+          "明治政府が刑事施設の国際標準化を目指して計画した監獄の希少な遺構として歴史的価値が高い。"
+        ],
+        "officialFields": {
+          "building": "第三分房監(第三寮)",
+          "date": "明治41",
+          "era": "明治",
+          "structure": "煉瓦造、建築面積646.32m2、二階建、東面渡廊下附属、煉瓦造、建築面積34.88m2、二階建、地下一階、桟瓦葺",
+          "year": "1908"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004960",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004960"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005527": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005527",
+    "lastChecked": "2026-12-09T15:19:54+00:00",
+    "name": "旧尾藤家住宅（京都府与謝郡与謝野町字加悦） 奥蔵",
+    "nextCheck": "2026-12-11T15:19:54+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "幕末に但馬地域から移築された主屋は地区内最古級で、但馬と丹後双方の民家の特徴を巧妙に採り入れ、その後建築された加悦地区の主屋に影響を及ぼした。"
+        ],
+        "digest": "738d406dc7ba830ca25f816558ebf9688a3b2711b39e33bd89de9976c91ea661",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "幕末に但馬地域から移築された主屋は地区内最古級で、但馬と丹後双方の民家の特徴を巧妙に採り入れ、その後建築された加悦地区の主屋に影響を及ぼした。",
+          "新築や増改築、移築や曳家など建築の経緯が明らかで、洋風の応接間や書斎、煎茶趣味の新座敷など、近代化に伴い新味を加えて形成された屋敷は、近世末期から近代にかけて繁栄した加悦の変容をうつしている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "幕末に但馬地域から移築された主屋は地区内最古級で、但馬と丹後双方の民家の特徴を巧妙に採り入れ、その後建築された加悦地区の主屋に影響を及ぼした。",
+          "敷地は、正面に前庭付の主屋が建ち、背後の中庭周囲に奥座敷、新座敷、奥蔵などを整える独特の屋敷構え。"
+        ],
+        "officialFields": {
+          "building": "奥蔵",
+          "date": "明治21",
+          "era": "明治",
+          "structure": "土蔵造、桁行10.8m、梁間7.6m、二階建、切妻造、桟瓦葺",
+          "year": "1888"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005527",
+        "schoolConnections": [
+          {
+            "evidence": "幕末に但馬地域から移築された主屋は地区内最古級で、但馬と丹後双方の民家の特徴を巧妙に採り入れ、その後建築された加悦地区の主屋に影響を及ぼした。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005527"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-508": {
+    "area": "東京都",
+    "attempts": 0,
+    "id": "facility:bunka-102-508",
+    "name": "法務省旧本館",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%8B%99%E7%9C%81%E6%97%A7%E6%9C%AC%E9%A4%A8",
+        "credit": "日本語版Wikipedia「法務省旧本館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "旧司法省庁舎として1895年に竣工したドイツ・ネオバロック様式の歴史主義建築である。",
+          "1923年の関東大震災では煉瓦外壁が鉄材補強されていたことでほぼ無傷で乗り切ったものの、1945年の空襲により内装の大部分と屋根を焼失した。",
+          "1950年に法務府庁舎（1952年からは法務省本館）として再利用されることになるが、それにあたっての改修工事では屋根材（雄勝石のスレートから瓦）等に変更が加えられた。",
+          "しかし1994年の改修工事では文化財としての観点から創建時の外観に戻され、法務総合研究所及び法務図書館として利用されるようになった。",
+          "この敷地は江戸時代に米沢藩上杉家藩邸（上屋敷）として使われており、その記念碑も建立されている。"
+        ],
+        "digest": "264636b3874ae61bd0336ed300ef652f1853c87f1abb8f0cf4a9b61a34015b35",
+        "historyEvidence": [
+          "旧司法省庁舎として1895年に竣工したドイツ・ネオバロック様式の歴史主義建築である。",
+          "基本設計は建築顧問官を務めていたお雇い外国人のドイツ人建築家ヘルマン・エンデ(Hermann Gustav Louis Ende)とヴィルヘルム・ベックマン(Wilhelm Böckmann)で、実施設計と工事監理は河合浩蔵が行った。",
+          "官庁集中計画は頓挫したが、旧大審院（最高裁判所）庁舎とともに明治の近代公共建築を象徴する建物となった。",
+          "1923年の関東大震災では煉瓦外壁が鉄材補強されていたことでほぼ無傷で乗り切ったものの、1945年の空襲により内装の大部分と屋根を焼失した。",
+          "1950年に法務府庁舎（1952年からは法務省本館）として再利用されることになるが、それにあたっての改修工事では屋根材（雄勝石のスレートから瓦）等に変更が加えられた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "官庁集中計画は頓挫したが、旧大審院（最高裁判所）庁舎とともに明治の近代公共建築を象徴する建物となった。",
+          "1923年の関東大震災では煉瓦外壁が鉄材補強されていたことでほぼ無傷で乗り切ったものの、1945年の空襲により内装の大部分と屋根を焼失した。",
+          "1950年に法務府庁舎（1952年からは法務省本館）として再利用されることになるが、それにあたっての改修工事では屋根材（雄勝石のスレートから瓦）等に変更が加えられた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111354005,
+        "schoolConnections": [
+          {
+            "evidence": "この敷地は江戸時代に米沢藩上杉家藩邸（上屋敷）として使われており、その記念碑も建立されている。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111354005"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00003680": {
+    "area": "茨城県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003680",
+    "name": "常陸国府跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E9%99%B8%E5%9B%BD%E5%BA%9C%E8%B7%A1",
+        "credit": "日本語版Wikipedia「常陸国府跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "記録の上では、平安時代中期の『和名抄』において「常陸国国府在茨城郡、行程上三十日、下十五日」と記されている。",
+          "天慶2年（939年）には平将門によって焼かれている。",
+          "また、延応元年（1239年）の常陸国留守所下文では「古国府西殿本畠」の記載が、正安2年（1300年）の常陸国庁宣（総社文書）には「留守所御館跡南半分」の記載が見えることから、中世の国府は古代とは別の位置・形態であったとされる。",
+          "同地が国衙跡と認識されるに至ったのは、1970年（昭和45年）の石岡小学校の建て替えに伴う発掘調査で大型建物が発見された時になる。"
+        ],
+        "digest": "7486b04248d8c9af743bef6f9dd6c913f67dd175116510f9bbfa60a2c65a20ba",
+        "historyEvidence": [
+          "thumb|250px|right|常陸国衙の遺構が発掘された石岡市立石岡小学校の校庭",
+          "常陸国の地方行政機関の中枢にあたる国府の遺構である。",
+          "記録の上では、平安時代中期の『和名抄』において「常陸国国府在茨城郡、行程上三十日、下十五日」と記されている。",
+          "天慶2年（939年）には平将門によって焼かれている。",
+          "また、延応元年（1239年）の常陸国留守所下文では「古国府西殿本畠」の記載が、正安2年（1300年）の常陸国庁宣（総社文書）には「留守所御館跡南半分」の記載が見えることから、中世の国府は古代とは別の位置・形態であったとされる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|250px|right|常陸国衙の遺構が発掘された石岡市立石岡小学校の校庭",
+          "常陸国の地方行政機関の中枢にあたる国府の遺構である。",
+          "国衙は方2町で内部に国庁を置き、周囲には土塁と堀が巡らされ、東西南北には門が設けられたとされる。",
+          "また国府の周囲は北を国分寺境界、南をビンズル谷津、東を山王川低地、西を恋瀬川低地で限ったと推測され、周囲に土塁が、東西南北には門が設けられたとされる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 96303847,
+        "schoolConnections": [
+          {
+            "evidence": "常陸国の地方行政機関の中枢にあたる国府の遺構である。",
+            "topic": "律令国家と地方支配"
+          },
+          {
+            "evidence": "記録の上では、平安時代中期の『和名抄』において「常陸国国府在茨城郡、行程上三十日、下十五日」と記されている。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=96303847"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00003898": {
+    "area": "大阪府",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003898",
+    "name": "狭山池",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%8B%AD%E5%B1%B1%E6%B1%A0_%28%E5%A4%A7%E9%98%AA%E5%BA%9C%29",
+        "credit": "日本語版Wikipedia「狭山池 (大阪府)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "731年（天平3年） - 行基による改修。",
+          "762年（天平宝字6年） - 朝廷による改修。",
+          "1202年（建仁元年） - 重源による改修。",
+          "1608年（慶長13年） - 豊臣秀頼の命を受けた片桐且元による改修（慶長の大改修）。",
+          "1986年（昭和61年）～2002年（平成13年） - 1982年（昭和57年）台風第10号での氾濫被害をうけて、ダム化工事（平成の大改修）。"
+        ],
+        "digest": "3a22bc19dc53cc53be6b30925091ccd617d05be0199fb595be818401e28652b2",
+        "historyEvidence": [
+          "731年（天平3年） - 行基による改修。",
+          "762年（天平宝字6年） - 朝廷による改修。",
+          "1202年（建仁元年） - 重源による改修。",
+          "「重源狭山池改修碑」が造立され現存する。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110685047,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110685047"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2441": {
+    "area": "山口県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2441",
+    "name": "朝田墳墓群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E7%94%B0%E5%A2%B3%E5%A2%93%E7%BE%A4",
+        "credit": "日本語版Wikipedia「朝田墳墓群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "本墳墓群は、山口盆地南西部の丘陵先端部に位置し、弥生時代から古墳時代にかけての朝田墳墓群と総称される墓域が存在する。"
+        ],
+        "digest": "dd8802eb65fb42bb45436ff6fa04f5e08d9b1084b1cb6545d544da8348822543",
+        "historyEvidence": [
+          "朝田墳墓群（あさだふんぼぐん）は、山口県山口市朝田・吉敷に所在する弥生の墳墓から古墳への過渡期の墓制の変遷がたどれる遺跡である。",
+          "本墳墓群は、山口盆地南西部の丘陵先端部に位置し、弥生時代から古墳時代にかけての朝田墳墓群と総称される墓域が存在する。",
+          "他地区は道路建設のために調査後に取り除かれ、消滅した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 90064978,
+        "schoolConnections": [
+          {
+            "evidence": "朝田墳墓群（あさだふんぼぐん）は、山口県山口市朝田・吉敷に所在する弥生の墳墓から古墳への過渡期の墓制の変遷がたどれる遺跡である。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "本墳墓群は、山口盆地南西部の丘陵先端部に位置し、弥生時代から古墳時代にかけての朝田墳墓群と総称される墓域が存在する。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=90064978"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3059": {
+    "area": "沖縄県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3059",
+    "name": "フルスト原遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AB%E3%82%B9%E3%83%88%E5%8E%9F%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「フルスト原遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "オヤケアカハチは、15世紀に八重山列島に割拠した豪族のひとりで、大浜を本拠としたが、1500年にオヤケアカハチの乱を起こして琉球王国の尚真王に討伐され、以後、八重山列島は琉球王国の支配下に入った。"
+        ],
+        "digest": "0bd3dad5a8802775ecff109567e0f3bdad3499af1d63f13f8dc737b9f191b7b4",
+        "historyEvidence": [
+          "フルスト原遺跡（フルストばるいせき）は、沖縄県石垣市大浜にある遺跡。",
+          "周囲に珊瑚性石灰岩（琉球石灰岩）を野積みした石壁を巡らし、敷地内には15基の郭状の石塁遺構、古墓、御嶽跡などが確認されている。",
+          "敷地からは、中国製陶磁器や八重山焼の破片が出土している。",
+          "オヤケアカハチは、15世紀に八重山列島に割拠した豪族のひとりで、大浜を本拠としたが、1500年にオヤケアカハチの乱を起こして琉球王国の尚真王に討伐され、以後、八重山列島は琉球王国の支配下に入った。",
+          "フルスト原遺跡をオヤケアカハチの居城とする史料はないが、オヤケアカハチが住んだとされる大浜地区には他に城跡が発見されておらず、琉球王国の歴史書である『球陽』においてオヤケアカハチが「嶮岨を負い、大海に面して」陣を構えたとする描写がフルスト原遺跡に当てはまることから、その可能性は充分にあると考えられている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "フルスト原遺跡（フルストばるいせき）は、沖縄県石垣市大浜にある遺跡。",
+          "フルスト原遺跡は、石垣島南部の大浜地区に位置する。",
+          "周囲に珊瑚性石灰岩（琉球石灰岩）を野積みした石壁を巡らし、敷地内には15基の郭状の石塁遺構、古墓、御嶽跡などが確認されている。",
+          "敷地からは、中国製陶磁器や八重山焼の破片が出土している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 105958012,
+        "schoolConnections": [
+          {
+            "evidence": "オヤケアカハチは、15世紀に八重山列島に割拠した豪族のひとりで、大浜を本拠としたが、1500年にオヤケアカハチの乱を起こして琉球王国の尚真王に討伐され、以後、八重山列島は琉球王国の支配下に入った。",
+            "topic": "琉球王国と交流"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=105958012"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:m38": {
     "area": "青森県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m38",
     "lastChecked": "2026-12-09T14:48:35+00:00",
     "name": "弘前城情報館",
@@ -253,11 +799,13 @@
         "url": "https://www.city.hirosaki.aomori.jp/gaiyou/shisetsu/20180420_jouhoukan.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112186-0168": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112186-0168",
     "lastChecked": "2026-12-09T14:44:44+00:00",
     "name": "1.庁鼻和城跡北西隅外廓土塁",
@@ -270,11 +818,13 @@
         "url": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/fukayashishiteinobunkazai/index.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112186-0203": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112186-0203",
     "lastChecked": "2026-12-09T14:44:44+00:00",
     "name": "旧地頭花井家歴代の墓",
@@ -287,11 +837,13 @@
         "url": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/fukayashishiteinobunkazai/index.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2441": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2441",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "旧魚梁瀬森林鉄道施設　八幡山跨線橋",
@@ -304,11 +856,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3434/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2805": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2805",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "清白寺",
@@ -319,13 +873,52 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3798/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3798/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B8%85%E7%99%BD%E5%AF%BA",
+        "credit": "日本語版Wikipedia「清白寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "甲斐国では元徳2年（1330年）に夢窓疎石により開創された恵林寺や長禅寺（古長禅寺）をはじめ夢窓派による禅宗寺院が創建されているが、清白寺は正慶2年（1333年）あるいは観応2年（1351年）の創建とされる。",
+          "また、貞和5年（1349年）に浄居寺住職の友山が当寺を訪れた際に詠んだ漢詩や絶海中津の漢詩からも夢窓との関係が窺える。",
+          "嘉慶元年（1387年）には鎌倉円覚寺の勧進に奉加している。",
+          "室町時代には関東夢窓派の中心寺院となった鎌倉建長寺末だったが、江戸時代初期ごろに妙心寺末となった。",
+          "しかし、天和2年（1682年）の火災で仏殿を除きほとんどの堂宇が焼失したため、貞享年間から再建工事が開始され、享保16年（1731年）の惣門完成をもって寺観が完成した。"
+        ],
+        "digest": "ad02ec2a679381121a31e4630e9038918679d9548ddfe78afbe19c6fc4472193",
+        "historyEvidence": [
+          "甲斐国では元徳2年（1330年）に夢窓疎石により開創された恵林寺や長禅寺（古長禅寺）をはじめ夢窓派による禅宗寺院が創建されているが、清白寺は正慶2年（1333年）あるいは観応2年（1351年）の創建とされる。",
+          "『甲斐国志』によれば開基は足利尊氏で、国家安泰戦勝祈願所として創立し、二世住職で夢窓疎石の高弟清渓通徹により開創され、清渓が師の夢窓を開山と位置づけている。",
+          "また、貞和5年（1349年）に浄居寺住職の友山が当寺を訪れた際に詠んだ漢詩や絶海中津の漢詩からも夢窓との関係が窺える。",
+          "嘉慶元年（1387年）には鎌倉円覚寺の勧進に奉加している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108943827,
+        "schoolConnections": [
+          {
+            "evidence": "室町時代には関東夢窓派の中心寺院となった鎌倉建長寺末だったが、江戸時代初期ごろに妙心寺末となった。",
+            "topic": "室町時代の社会"
+          },
+          {
+            "evidence": "室町時代には関東夢窓派の中心寺院となった鎌倉建長寺末だったが、江戸時代初期ごろに妙心寺末となった。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108943827"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-334": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-334",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "三仏寺文殊堂",
@@ -338,11 +931,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1007/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "日新塾跡",
@@ -355,11 +950,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/11/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4342": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4342",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "當麻寺中之坊",
@@ -372,11 +969,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5303/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:reg-20261209-shodo-stone": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:reg-20261209-shodo-stone",
     "lastChecked": "2026-12-09T14:55:39+00:00",
     "name": "大坂城石垣石丁場跡（小豆島石丁場跡）",
@@ -390,6 +989,7 @@
         "url": "https://www.town.shodoshima.lg.jp/kanko/other_info/tradition/bunkazai/3488.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   }
 }

@@ -2,6 +2,7 @@
   "castle:dir-JMH-032069-0050": {
     "area": "岩手県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-032069-0050",
     "lastChecked": "2026-12-09T14:48:47+00:00",
     "name": "麦生砲台場跡",
@@ -13,11 +14,13 @@
         "url": "https://www.city.kuji.lg.jp/material/files/group/46/kujicityculturalpropertieslist_1.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-082031-0003": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-082031-0003",
     "lastChecked": "2026-12-09T14:45:51+00:00",
     "name": "今泉城跡",
@@ -29,11 +32,13 @@
         "url": "https://www.city.tsuchiura.lg.jp/data/doc/1745282869_doc_216_0.doc"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-082341-0003": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-082341-0003",
     "lastChecked": "2026-12-09T14:46:07+00:00",
     "name": "三階城跡",
@@ -46,28 +51,39 @@
         "url": "https://www.city.hokota.lg.jp/page/page000658.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-093866-0012": {
     "area": "栃木県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-093866-0012",
-    "lastChecked": "2026-12-09T14:39:13+00:00",
+    "lastChecked": "2026-12-09T15:01:03+00:00",
     "name": "高根沢城跡",
-    "nextCheck": "2026-12-11T14:39:13+00:00",
+    "nextCheck": "2026-12-13T15:01:03+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%AB%98%E6%A0%B9%E6%B2%A2%E5%9F%8E%E8%B7%A1%22+%E6%A0%83%E6%9C%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.takanezawa.tochigi.jp/learning/rekishi/bunkazai/kodomomuke.html",
+        "status": "directory_only",
+        "url": "https://www.town.takanezawa.tochigi.jp/learning/rekishi/bunkazai/kodomomuke.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232211-0117": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232211-0117",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "五葉城跡",
@@ -80,11 +96,13 @@
         "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shi-shiseki.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-252140-0072": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-252140-0072",
     "lastChecked": "2026-12-09T14:47:37+00:00",
     "name": "太尾山城跡",
@@ -97,11 +115,13 @@
         "url": "https://www.city.maibara.lg.jp/soshiki/kyoiku/rekishi/shokai/shishitei/shiseki/2917.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-382027-0089": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-382027-0089",
     "lastChecked": "2026-12-09T14:55:55+00:00",
     "name": "重茂城跡",
@@ -121,11 +141,13 @@
         "url": "https://www.city.imabari.ehime.jp/bunka/bunkazai/bunkazai/onisi.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-municipal-JMH-113654-0019": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-municipal-JMH-113654-0019",
     "lastChecked": "2026-12-09T14:55:30+00:00",
     "name": "奈倉館跡",
@@ -139,11 +161,13 @@
         "url": "https://www.town.ogano.lg.jp/cms/wp-content/uploads/2018/03/2007bunkazai.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003873": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003873",
     "lastChecked": "2026-12-09T14:35:23+00:00",
     "name": "旧大國家住宅（岡山県和気郡和気町尺所） 乾蔵",
@@ -161,11 +185,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%97%A7%E5%A4%A7%E5%9C%8B%E5%AE%B6%E4%BD%8F%E5%AE%85%EF%BC%88%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%92%8C%E6%B0%97%E9%83%A1%E5%92%8C%E6%B0%97%E7%94%BA%E5%B0%BA%E6%89%80%EF%BC%89+%E4%B9%BE%E8%94%B5%22+%E5%B2%A1%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004064": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004064",
     "lastChecked": "2026-12-09T14:47:30+00:00",
     "name": "松城家住宅 ミセ",
@@ -177,11 +203,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004064"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004461": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004461",
     "lastChecked": "2026-12-09T14:58:04+00:00",
     "name": "旧吉田家住宅（千葉県柏市花野井） 新蔵",
@@ -223,21 +251,177 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004461"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005001": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005001",
+    "lastChecked": "2026-12-09T15:10:01+00:00",
+    "name": "旧内田家住宅 座敷",
+    "nextCheck": "2026-12-11T15:10:01+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治2年建築の主屋の周囲に多数の附属屋が建ち並び,豪壮な屋敷構えを構成している。"
+        ],
+        "digest": "5d58d1a9136f13356e02af5336778549f2ee74abd6fdec681bb085606af93480",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治2年建築の主屋の周囲に多数の附属屋が建ち並び,豪壮な屋敷構えを構成している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治2年建築の主屋の周囲に多数の附属屋が建ち並び,豪壮な屋敷構えを構成している。",
+          "主屋は,広い土間に重厚な梁を架け,居室部には「仏間」と「神屋」と呼ばれる部屋を並べる。",
+          "主屋に接続する座敷は上質なつくりで,廻船主たちが「戎構」という寄合を開いていたと伝える。",
+          "旧内田家住宅は,主屋の平面形式や附属建物の構成などに廻船主の住宅としての特徴をよく備え,明治初期に成立した屋敷構えをほぼ完全に留めており,太平洋側で希少な廻船主の住宅として高い価値を有している。"
+        ],
+        "officialFields": {
+          "building": "座敷",
+          "date": "明治5頃",
+          "era": "明治",
+          "structure": "木造、建築面積99.89平方メートル、桟瓦葺",
+          "year": "1872頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005001",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005001"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00004074": {
+    "area": "神奈川県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00004074",
+    "name": "二ヶ領用水",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E3%83%B6%E9%A0%98%E7%94%A8%E6%B0%B4",
+        "credit": "日本語版Wikipedia「二ヶ領用水」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "関ヶ原の戦いの3年前にあたる1597年（慶長2年）に測量が始まり、14年の歳月をかけて完成。",
+          "二ヶ領用水の名は、江戸時代の川崎領と稲毛領にまたがって流れていたことに由来する。",
+          "1597年（慶長2年）：二ヶ領用水の建設に着手。",
+          "1590年（天正18年）に関東六ヶ国に転封となった徳川家康は、江戸近郊の治水と新田開発に取り組み、用水奉行・小泉次大夫に命じて、稲毛から川崎領六郷に至る本用水路を造らせた。",
+          "1611年（慶長16年）：二ヶ領用水完成。",
+          "1629年（寛永6年）：宿河原取水口および宿河原用水が完成。"
+        ],
+        "digest": "bbf1ec5d165beadab828dbd29e13c4b63bacedee61fb61deebfab7ba63baa221",
+        "historyEvidence": [
+          "二ヶ領用水（にかりょうようすい）は、多摩川などを水源とし、神奈川県川崎市多摩区（上河原堰・宿河原堰）から川崎市幸区までを流れる、全長約32km（宿河原の支流を含む）の神奈川県下で最も古い人工用水路である。",
+          "関ヶ原の戦いの3年前にあたる1597年（慶長2年）に測量が始まり、14年の歳月をかけて完成。",
+          "二ヶ領用水の名は、江戸時代の川崎領と稲毛領にまたがって流れていたことに由来する。",
+          "1597年（慶長2年）：二ヶ領用水の建設に着手。",
+          "1590年（天正18年）に関東六ヶ国に転封となった徳川家康は、江戸近郊の治水と新田開発に取り組み、用水奉行・小泉次大夫に命じて、稲毛から川崎領六郷に至る本用水路を造らせた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "二ヶ領用水（にかりょうようすい）は、多摩川などを水源とし、神奈川県川崎市多摩区（上河原堰・宿河原堰）から川崎市幸区までを流れる、全長約32km（宿河原の支流を含む）の神奈川県下で最も古い人工用水路である。",
+          "1590年（天正18年）に関東六ヶ国に転封となった徳川家康は、江戸近郊の治水と新田開発に取り組み、用水奉行・小泉次大夫に命じて、稲毛から川崎領六郷に至る本用水路を造らせた。",
+          "小泉次大夫は、多摩川対岸（左岸）地域でも六郷用水などの用水路建設を手掛けている。",
+          "橘樹郡北部（稲毛領37ヶ村・川崎領23ヶ村、約二千町歩）の広範にわたって水路が巡らされ、この地域では二ヶ領用水により潤されて新田開発が進み、「稲毛米」と呼ばれる上質な米を産した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110341039,
+        "schoolConnections": [
+          {
+            "evidence": "関ヶ原の戦いの3年前にあたる1597年（慶長2年）に測量が始まり、14年の歳月をかけて完成。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          },
+          {
+            "evidence": "二ヶ領用水の名は、江戸時代の川崎領と稲毛領にまたがって流れていたことに由来する。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110341039"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1793": {
+    "area": "大阪府",
+    "attempts": 0,
+    "id": "facility:bunka-401-1793",
+    "name": "土塔",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E5%A1%94",
+        "credit": "日本語版Wikipedia「土塔」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代に行基が建立した大野寺の境内に建立されたもので、大野寺土塔（おおのでらどとう）とも呼ばれる。",
+          "土塔は、奈良時代初期の和泉監大鳥郡土師郷にあった行基建立四十九院のひとつに数えられている大野寺境内に築造された仏塔である。",
+          "平安時代末期の安元元年（1175年）に成立した『行基年譜』によると、神亀4年（727年）行基によって大野寺、大野尼院が創建され、その際に起工したと記されている。",
+          "その他にも、鎌倉時代の『行基菩薩行状絵伝』（家原寺蔵：重要文化財）に、大野寺本堂、門とともに土塔が描かれ、塔の頂部に露盤と宝珠が表現され、「大野寺 御年六十歳神亀4年 十三重土塔在之」と記されている。",
+          "また江戸時代末期の・弘化4年（1748年）の『土師村絵図』に、大野寺の諸堂宇とともに十三重土塔が描かれている。",
+          "大野寺は室町時代に火災で消失し中絶したが、江戸時代になり土塔前に再興され、現存する大野寺は真言宗に属し、山号は土塔山。"
+        ],
+        "digest": "b5ea632001443938cf3e84cb1d4c899ac5b8b035709314c23f458987775fb825",
+        "historyEvidence": [
+          "奈良時代に行基が建立した大野寺の境内に建立されたもので、大野寺土塔（おおのでらどとう）とも呼ばれる。",
+          "土塔は、奈良時代初期の和泉監大鳥郡土師郷にあった行基建立四十九院のひとつに数えられている大野寺境内に築造された仏塔である。",
+          "平安時代末期の安元元年（1175年）に成立した『行基年譜』によると、神亀4年（727年）行基によって大野寺、大野尼院が創建され、その際に起工したと記されている。",
+          "その他にも、鎌倉時代の『行基菩薩行状絵伝』（家原寺蔵：重要文化財）に、大野寺本堂、門とともに土塔が描かれ、塔の頂部に露盤と宝珠が表現され、「大野寺 御年六十歳神亀4年 十三重土塔在之」と記されている。",
+          "現在の寺域は門、本堂、庫裏のみで、かなり狭くなっているが、境内に今も残る礎石、かつての寺域に接して築造されている大門池などの規模から創建当時は大寺院だったと考えられている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在の寺域は門、本堂、庫裏のみで、かなり狭くなっているが、境内に今も残る礎石、かつての寺域に接して築造されている大門池などの規模から創建当時は大寺院だったと考えられている。",
+          "大正時代初期ごろから文字瓦の出土が知られ、1914年（大正3年）に木崎愛吉が『摂河泉金石文』で文字瓦を紹介したのが学史上の出発点とされ、大正年間に研究者らが数度文字瓦について紹介しているが、土塔については方墳などの古墳の可能性があるとしてきた。",
+          "日本国内で形態に類似性が認められる遺構として、奈良市高畑町の「頭塔」がある。",
+          "1997年（平成9年）から2003年（平成15年）に公園、街路整備、および史跡整備に伴う発掘調査が行われた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111145939,
+        "schoolConnections": [
+          {
+            "evidence": "平安時代末期の安元元年（1175年）に成立した『行基年譜』によると、神亀4年（727年）行基によって大野寺、大野尼院が創建され、その際に起工したと記されている。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "その他にも、鎌倉時代の『行基菩薩行状絵伝』（家原寺蔵：重要文化財）に、大野寺本堂、門とともに土塔が描かれ、塔の頂部に露盤と宝珠が表現され、「大野寺 御年六十歳神亀4年 十三重土塔在之」と記されている。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "大野寺は室町時代に火災で消失し中絶したが、江戸時代になり土塔前に再興され、現存する大野寺は真言宗に属し、山号は土塔山。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111145939"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-295-6321": {
     "area": "ルーマニア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-295-6321",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "ブラン城 王室・歴史展示",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-006": {
     "area": "北海道",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-006",
     "lastChecked": "2026-12-09T14:59:43+00:00",
     "name": "砂川市郷土資料室",
@@ -263,11 +447,13 @@
         "url": "https://www.city.sunagawa.hokkaido.jp/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m81-uozu": {
     "area": "富山県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m81-uozu",
     "lastChecked": "2026-12-09T14:59:59+00:00",
     "name": "魚津歴史民俗博物館（吉田記念郷土館）",
@@ -293,11 +479,13 @@
         "url": "https://www.lib.pref.toyama.jp/ruien/0203.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m82-nakaoka": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m82-nakaoka",
     "lastChecked": "2026-12-09T14:45:14+00:00",
     "name": "中岡慎太郎館",
@@ -311,13 +499,52 @@
         "structuredEvents": [],
         "title": "中岡慎太郎館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B2%A1%E6%85%8E%E5%A4%AA%E9%83%8E%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B2%A1%E6%85%8E%E5%A4%AA%E9%83%8E%E9%A4%A8",
+        "credit": "日本語版Wikipedia「中岡慎太郎館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "中岡慎太郎館（なかおかしんたろうかん）は、幕末の志士、中岡慎太郎に関する資料等について開示すべく、高知県安芸郡北川村が建設し、運営する公営施設である。",
+          "1988年に中岡慎太郎生誕150周年記念を迎え盛り上がる中、「ふるさと創生資金」1億円の使い方について住民のアンケートを行った結果、一番意見の多かった中岡慎太郎の歴史記念館の建設に決定した。",
+          "土佐勤王党盟主　武市半平太の手紙　ー拝啓　おとみ殿ー　編集発行:中岡慎太郎館・高知県立民俗資料館　2010年4月発行",
+          "平成１７年度中岡慎太郎館特別展　中岡慎太郎と陸援隊　編集発行:中岡慎太郎館　2005年8月初版発行　2011年3月第2版発行",
+          "天誅　ー攘夷派たちの＜正義＞ー　編集発行:中岡慎太郎館　2012年4月発行",
+          "中岡慎太郎館秋期企画展　幕末の情報　〜激動の時代を駆け抜けた情報をめぐって〜　編集発行:中岡慎太郎館　2012年11月発行"
+        ],
+        "digest": "896f7cbe1da60f33ae723728605f4ff838316f19d951d689105ba154e849dba3",
+        "historyEvidence": [
+          "中岡慎太郎館（なかおかしんたろうかん）は、幕末の志士、中岡慎太郎に関する資料等について開示すべく、高知県安芸郡北川村が建設し、運営する公営施設である。",
+          "1988年に中岡慎太郎生誕150周年記念を迎え盛り上がる中、「ふるさと創生資金」1億円の使い方について住民のアンケートを行った結果、一番意見の多かった中岡慎太郎の歴史記念館の建設に決定した。",
+          "また、館内では以下のような中岡慎太郎館による独自解説書が展示販売されている。",
+          "土佐勤王党盟主　武市半平太の手紙　ー拝啓　おとみ殿ー　編集発行:中岡慎太郎館・高知県立民俗資料館　2010年4月発行",
+          "平成１７年度中岡慎太郎館特別展　中岡慎太郎と陸援隊　編集発行:中岡慎太郎館　2005年8月初版発行　2011年3月第2版発行"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "また、館内では以下のような中岡慎太郎館による独自解説書が展示販売されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 104185177,
+        "schoolConnections": [
+          {
+            "evidence": "中岡慎太郎館（なかおかしんたろうかん）は、幕末の志士、中岡慎太郎に関する資料等について開示すべく、高知県安芸郡北川村が建設し、運営する公営施設である。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=104185177"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m84-kumamoto-jinpu": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-kumamoto-jinpu",
     "lastChecked": "2026-12-09T14:43:06+00:00",
     "name": "神風連資料館",
@@ -330,11 +557,13 @@
         "url": "https://museum.bunka.go.jp/guide/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m84-tokushima-washi": {
     "area": "徳島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-tokushima-washi",
     "lastChecked": "2026-12-09T14:44:58+00:00",
     "name": "阿波和紙伝統産業会館",
@@ -345,13 +574,36 @@
         "requestedUrl": "https://museum.bunka.go.jp/guide/",
         "status": "directory_only",
         "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%B3%A2%E5%92%8C%E7%B4%99%E4%BC%9D%E7%B5%B1%E7%94%A3%E6%A5%AD%E4%BC%9A%E9%A4%A8",
+        "credit": "日本語版Wikipedia「阿波和紙伝統産業会館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1989年（平成元年）5月 - 阿波和紙の伝統を継承する旧麻植郡山川町にオープン。"
+        ],
+        "digest": "ae4746ab81dd63eac93900abbfa36ed00032031e48afd04508f8aa23b10bef24",
+        "historyEvidence": [
+          "1989年（平成元年）5月 - 阿波和紙の伝統を継承する旧麻植郡山川町にオープン。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106022243,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106022243"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-134": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-134",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "鯖街道(針畑越え)",
@@ -364,11 +616,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/644/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4092": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4092",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "北向観音堂",
@@ -381,6 +635,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5059/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

@@ -2,6 +2,7 @@
   "castle:dir-JMH-163228-0018": {
     "area": "富山県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-163228-0018",
     "lastChecked": "2026-12-09T14:58:40+00:00",
     "name": "弓庄舘城跡",
@@ -21,11 +22,13 @@
         "url": "https://www.town.kamiichi.toyama.jp/page/2018.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-372081-0032": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-372081-0032",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "神田城跡",
@@ -38,11 +41,13 @@
         "url": "https://www.city.mitoyo.lg.jp/kakuka/kyouikuiinkai/shogai/3_1/history_bunnkazai/13936.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-412066-0005": {
     "area": "佐賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-412066-0005",
     "lastChecked": "2026-12-09T14:54:48+00:00",
     "name": "住吉城趾",
@@ -56,11 +61,13 @@
         "url": "https://www.city.takeo.lg.jp/kyouiku/bunkazai/pages/bunkazai/bunkazai-413.htm"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:site-takanashi-yakata": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:site-takanashi-yakata",
     "lastChecked": "2026-12-09T14:58:19+00:00",
     "name": "高梨氏館",
@@ -75,13 +82,43 @@
         "structuredEvents": [],
         "title": "中野市指定文化財【史跡】 | 長野県中野市",
         "url": "https://www.city.nakano.nagano.jp/docs/2014011602427"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A2%A8%E6%B0%8F%E9%A4%A8",
+        "credit": "日本語版Wikipedia「高梨氏館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "戦国時代、武田信玄の勢力が北信地方に及ぶと、高梨政頼は上杉謙信を頼った。"
+        ],
+        "digest": "71e45319ce6f1b98467fd6a8cdbcafa5340b21c85efa3ce24a6731c13c4fa244",
+        "historyEvidence": [
+          "戦国初期に、高梨政盛が建て始め、政頼の代に完成したといわれる。",
+          "戦国時代、武田信玄の勢力が北信地方に及ぶと、高梨政頼は上杉謙信を頼った。",
+          "武田氏滅亡後、本領の一部を回復したが、上杉景勝の会津移封に同行したため、城は廃城となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111121194,
+        "schoolConnections": [
+          {
+            "evidence": "戦国時代、武田信玄の勢力が北信地方に及ぶと、高梨政頼は上杉謙信を頼った。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111121194"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004440": {
     "area": "和歌山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004440",
     "lastChecked": "2026-12-09T14:57:48+00:00",
     "name": "旧西村家住宅 主屋",
@@ -121,11 +158,200 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004440"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-401-1381": {
+    "area": "静岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1381",
+    "name": "伝堀越御所跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BC%9D%E5%A0%80%E8%B6%8A%E5%BE%A1%E6%89%80%E8%B7%A1",
+        "credit": "日本語版Wikipedia「伝堀越御所跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "室町時代、鎌倉公方として関東に下向した足利政知が、1454年（享徳3年）に勃発した享徳の乱により鎌倉に入ることができず、ここに御所を構えたとされる。",
+          "しかし、1493年（明応2年）に後北条氏の伊勢盛時（北条早雲）に滅ぼされた。",
+          "近くには北条氏邸・円成寺跡が所在し、室町時代には円成寺が近接していたことになる。",
+          "発掘調査後は埋め戻されて、2007年（平成19年）時点では更地に説明看板が立つのみの状態となっていたが、2008年（平成20年）3月に説明板が伊豆の国市によって新しく設置された。"
+        ],
+        "digest": "9a68b0789b2292e127b698c2ab459d633c777c040072d3009d51a470ed0cd0b6",
+        "historyEvidence": [
+          "室町時代、鎌倉公方として関東に下向した足利政知が、1454年（享徳3年）に勃発した享徳の乱により鎌倉に入ることができず、ここに御所を構えたとされる。",
+          "鎌倉を追われた足利成氏が古河で公方（古河公方）を称したのに対し、こちらは堀越公方と呼ばれた。",
+          "しかし、1493年（明応2年）に後北条氏の伊勢盛時（北条早雲）に滅ぼされた。",
+          "過去に発掘調査が実施され、御所に関連すると考えられる池の跡が検出されているが、建物跡などは不明である。",
+          "近くには北条氏邸・円成寺跡が所在し、室町時代には円成寺が近接していたことになる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "過去に発掘調査が実施され、御所に関連すると考えられる池の跡が検出されているが、建物跡などは不明である。",
+          "ごく一部でしか調査が行われていないため、堀越御所の直接的な遺構は見つかっておらず、地元自治体では「伝堀越御所」と案内している。",
+          "発掘調査時の遺構写真を示して、その状況を説明している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109948988,
+        "schoolConnections": [
+          {
+            "evidence": "室町時代、鎌倉公方として関東に下向した足利政知が、1454年（享徳3年）に勃発した享徳の乱により鎌倉に入ることができず、ここに御所を構えたとされる。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109948988"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1602": {
+    "area": "滋賀県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1602",
+    "name": "春日山古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E5%B1%B1%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「春日山古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "前方後円墳2基は4世紀後半、他の多くの古墳は6世紀中頃から7世紀前半にかけての築造とみられる。",
+          "1968年に滋賀県教育委員会が調査した際、本古墳群は5つの支群（A支群 - E支群）に分けられ、計171基の古墳が確認された。",
+          "その他の古墳の大部分は古墳時代末期（6世紀後半以降）に築造された群集墳で、横穴式石室を主体部とする小円墳である。"
+        ],
+        "digest": "1a35793734d9cae24a718bb3d3b60c856f77b576d5e89baec7a2f7fc6f3fd14f",
+        "historyEvidence": [
+          "春日山古墳群（かすがやまこふんぐん）は、滋賀県大津市真野谷口町にある古墳群。",
+          "JR堅田駅の西方約1キロ、標高160メートルほどの通称春日山丘陵上に分布する、前方後円墳2基を含む200基以上からなる古墳群である。",
+          "前方後円墳2基は4世紀後半、他の多くの古墳は6世紀中頃から7世紀前半にかけての築造とみられる。",
+          "本古墳群のある堅田・真野地区は、大津市の平野部の最北部に位置し、古代には滋賀郡の真野郷に属した。",
+          "1968年に滋賀県教育委員会が調査した際、本古墳群は5つの支群（A支群 - E支群）に分けられ、計171基の古墳が確認された。",
+          "その他の古墳の大部分は古墳時代末期（6世紀後半以降）に築造された群集墳で、横穴式石室を主体部とする小円墳である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "JR堅田駅の西方約1キロ、標高160メートルほどの通称春日山丘陵上に分布する、前方後円墳2基を含む200基以上からなる古墳群である。",
+          "前方後円墳2基は4世紀後半、他の多くの古墳は6世紀中頃から7世紀前半にかけての築造とみられる。",
+          "11ある支群のうちＥ支群には前述の前方後円墳2基が含まれる。",
+          "その他の古墳の大部分は古墳時代末期（6世紀後半以降）に築造された群集墳で、横穴式石室を主体部とする小円墳である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110412674,
+        "schoolConnections": [
+          {
+            "evidence": "JR堅田駅の西方約1キロ、標高160メートルほどの通称春日山丘陵上に分布する、前方後円墳2基を含む200基以上からなる古墳群である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110412674"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1611": {
+    "area": "滋賀県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1611",
+    "name": "穴太廃寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%A9%B4%E5%A4%AA%E5%BB%83%E5%AF%BA",
+        "credit": "日本語版Wikipedia「穴太廃寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "穴太廃寺（あのうはいじ）は、現在の滋賀県大津市の穴太・唐崎にまたがる飛鳥時代のものと推定される仏教遺跡。",
+          "穴太は大津宮に近く、古くから古代の瓦が出土することが知られていたが、1973年（昭和48年）に寺院遺構の一部が見つかったのをきっかけに注目され、1984年（昭和59年）に大規模調査が実施された。",
+          "出土した瓦に刻まれた干支「庚寅」「壬辰」をそれぞれ630年・632年と解して、舒明天皇の時代（630年代）に建立され、大津宮造営に伴って新しい都の地割に一致させるために改築されたという説が唱えられている。",
+          "また、遺構の状況から平安時代までは存続していたと考えられている。"
+        ],
+        "digest": "c23ce8219ef06f9d8eefba92f329d78b4da56da38b37571f8a5c165ba1046762",
+        "historyEvidence": [
+          "穴太廃寺（あのうはいじ）は、現在の滋賀県大津市の穴太・唐崎にまたがる飛鳥時代のものと推定される仏教遺跡。",
+          "穴太は大津宮に近く、古くから古代の瓦が出土することが知られていたが、1973年（昭和48年）に寺院遺構の一部が見つかったのをきっかけに注目され、1984年（昭和59年）に大規模調査が実施された。",
+          "その結果、建立時期と伽藍配置がやや異なる新旧2つの伽藍跡が重なって検出された。",
+          "両方の伽藍遺構の状況から、創建伽藍が火災等で失われて再建されたのではなく、何らかの事情で移築・改装されたものとみられている。",
+          "出土した瓦に刻まれた干支「庚寅」「壬辰」をそれぞれ630年・632年と解して、舒明天皇の時代（630年代）に建立され、大津宮造営に伴って新しい都の地割に一致させるために改築されたという説が唱えられている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "穴太は大津宮に近く、古くから古代の瓦が出土することが知られていたが、1973年（昭和48年）に寺院遺構の一部が見つかったのをきっかけに注目され、1984年（昭和59年）に大規模調査が実施された。",
+          "両方の伽藍遺構の状況から、創建伽藍が火災等で失われて再建されたのではなく、何らかの事情で移築・改装されたものとみられている。",
+          "出土した瓦に刻まれた干支「庚寅」「壬辰」をそれぞれ630年・632年と解して、舒明天皇の時代（630年代）に建立され、大津宮造営に伴って新しい都の地割に一致させるために改築されたという説が唱えられている。",
+          "また、遺構の状況から平安時代までは存続していたと考えられている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111487879,
+        "schoolConnections": [
+          {
+            "evidence": "また、遺構の状況から平安時代までは存続していたと考えられている。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111487879"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2258": {
+    "area": "岡山県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2258",
+    "name": "箭田大塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%AE%AD%E7%94%B0%E5%A4%A7%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「箭田大塚古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1901年（明治34年）に発掘されて副葬品が出土しているほか、1981年（昭和56年）に石室実測調査が、1983年（昭和58年）に墳丘測量・範囲確認調査が実施されている。",
+          "築造時期は、古墳時代後期の6世紀後半頃と推定され、7世紀初頭頃までの追葬が想定される。",
+          "箭田大塚古墳 - 1929年（昭和4年）12月17日指定、1992年（平成4年）12月18日に史跡範囲の追加指定。"
+        ],
+        "digest": "c851914c593f9e65a78157671912bc5c91092168bfefbf86eeeb4107dd784a17",
+        "historyEvidence": [
+          "箭田大塚古墳（やたおおつかこふん）は、岡山県倉敷市真備町箭田にある古墳。",
+          "牟佐大塚古墳・こうもり塚古墳（いずれも岡山市）と合わせて岡山県三大巨石墳と総称される。",
+          "1901年（明治34年）に発掘されて副葬品が出土しているほか、1981年（昭和56年）に石室実測調査が、1983年（昭和58年）に墳丘測量・範囲確認調査が実施されている。",
+          "墳丘外表では円筒埴輪列・形象埴輪（人物埴輪など）が出土しているが、葺石は認められない。",
+          "築造時期は、古墳時代後期の6世紀後半頃と推定され、7世紀初頭頃までの追葬が想定される。",
+          "箭田大塚古墳 - 1929年（昭和4年）12月17日指定、1992年（平成4年）12月18日に史跡範囲の追加指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1901年（明治34年）に発掘されて副葬品が出土しているほか、1981年（昭和56年）に石室実測調査が、1983年（昭和58年）に墳丘測量・範囲確認調査が実施されている。",
+          "墳形は円形で、直径約46メートルを測る（墳丘の範囲確認調査以前は前方後円墳説もあった）。",
+          "墳丘外表では円筒埴輪列・形象埴輪（人物埴輪など）が出土しているが、葺石は認められない。",
+          "墳丘西側には長さ5-6メートル・幅10-15メートルの造出（張り出し）を付す。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110414629,
+        "schoolConnections": [
+          {
+            "evidence": "築造時期は、古墳時代後期の6世紀後半頃と推定され、7世紀初頭頃までの追葬が想定される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110414629"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-197-6220": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-197-6220",
     "lastChecked": "2026-12-09T14:47:47+00:00",
     "name": "志布志市埋蔵文化財センター",
@@ -144,21 +370,25 @@
         "url": "https://www.city.shibushi.lg.jp/soshiki/22/1573.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m-hist-ashimori-buke": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m-hist-ashimori-buke",
     "lastChecked": "2026-12-09T14:44:48+00:00",
     "name": "旧足守藩侍屋敷遺構",
     "nextCheck": "2026-12-11T14:44:48+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:m81-innoshima": {
     "area": "広島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m81-innoshima",
     "lastChecked": "2026-12-09T14:59:35+00:00",
     "name": "因島水軍城 本丸資料館",
@@ -184,15 +414,17 @@
         "url": "https://www.city.onomichi.hiroshima.jp/soshiki/7/4050.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m81-reimeikan": {
     "area": "鹿児島県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:m81-reimeikan",
-    "lastChecked": "2026-12-09T15:00:00+00:00",
+    "lastChecked": "2026-12-09T15:01:59+00:00",
     "name": "鹿児島県歴史・美術センター黎明館",
-    "nextCheck": "2026-12-09T16:00:00+00:00",
+    "nextCheck": "2026-12-17T15:01:59+00:00",
     "observations": [
       {
         "discovered": [
@@ -229,13 +461,57 @@
         "structuredEvents": [],
         "title": "鹿児島県歴史・美術センター黎明館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E6%AD%B4%E5%8F%B2%E3%83%BB%E7%BE%8E%E8%A1%93%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E9%BB%8E%E6%98%8E%E9%A4%A8"
+      },
+      {
+        "digest": "be965266359fddc60e7805b7dd8658ec87f84f1a3425a7d89df6c00494d9992f",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.pref.kagoshima.jp/reimeikan/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "鹿児島県／鹿児島県歴史・美術センター黎明館",
+        "url": "https://www.pref.kagoshima.jp/reimeikan/index.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E6%AD%B4%E5%8F%B2%E3%83%BB%E7%BE%8E%E8%A1%93%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E9%BB%8E%E6%98%8E%E9%A4%A8",
+        "credit": "日本語版Wikipedia「鹿児島県歴史・美術センター黎明館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1983年（昭和58年）10月開館。",
+          "1990年（平成2年） - 常設展入館者100万人達成。",
+          "1996年（平成8年）10月 - 常設展示を全面リニューアル。",
+          "2003年（平成15年） - 常設展入館者200万人達成。",
+          "2013年（平成25年） - 常設展入館者250万人達成。",
+          "2019年（令和元年）7月 - 展示などをリニューアル。"
+        ],
+        "digest": "7e5ddfac21f65a8f730ec5b4725fee8dc6cfb5b10cfdffea90e07193d2d5b92d",
+        "historyEvidence": [
+          "1983年（昭和58年）10月開館。",
+          "島津氏の居城であった鶴丸城跡に建っている。",
+          "1990年（平成2年） - 常設展入館者100万人達成。",
+          "1996年（平成8年）10月 - 常設展示を全面リニューアル。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1996年（平成8年）10月 - 常設展示を全面リニューアル。",
+          "2019年（令和元年）7月 - 展示などをリニューアル。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111304090,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111304090"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-232041-0012": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-232041-0012",
     "lastChecked": "2026-12-09T14:49:04+00:00",
     "name": "宮地古墳群",
@@ -248,11 +524,13 @@
         "url": "https://www.city.seto.aichi.jp/docs/2010/11/10/01189/"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1026": {
     "area": "神奈川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1026",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "旧華頂宮邸",
@@ -263,13 +541,45 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1889/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1889/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%97%A7%E8%8F%AF%E9%A0%82%E5%AE%AE%E9%82%B8",
+        "credit": "日本語版Wikipedia「旧華頂宮邸」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "2016年4月25日、日本遺産構成文化財に認定。"
+        ],
+        "digest": "d48b50c09fdc689b4473fc745b8bcc3164559d00a5d6f4fd566e04da320e7e44",
+        "historyEvidence": [
+          "旧華頂宮邸（きゅうかちょうのみやてい）は、神奈川県鎌倉市浄明寺2丁目にあるハーフティンバー様式の洋風建築物。",
+          "鎌倉市の景観重要建造物及び歴史的風致形成建造物で、国の登録有形文化財（建造物）。",
+          "2016年4月25日、日本遺産構成文化財に認定。",
+          "主屋は木造三階建てで、洋小屋組み、外壁は木骨モルタル塗り（一部タイル貼り）、屋根は銅板一文字葺き切妻である。",
+          "旧篠田邸と並ぶ鎌倉のハーフティンバー様式を代表する洋風建築物である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "主屋は木造三階建てで、洋小屋組み、外壁は木骨モルタル塗り（一部タイル貼り）、屋根は銅板一文字葺き切妻である。",
+          "この構法は、木材で骨組みをした後、土や石や煉瓦を固めて壁にするものである。",
+          "敷地は4500平方メートルで、南側には左右対称の幾何学模様のフランス式庭園が広がる。",
+          "華頂侯爵が住んでいたころの資料が現存しておらず、建物内の各部屋が何に使われていたかは必ずしも明確ではないが、南側庭園に面する1階の3部屋のうち、1階南西角の部屋は恐らく食堂だったと思われる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111423197,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111423197"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-1073": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1073",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "正面ヶ原Ａ遺跡",
@@ -282,11 +592,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1936/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2210": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2210",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "今井町",
@@ -297,13 +609,50 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3141/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3141/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E4%BA%95%E7%94%BA",
+        "credit": "日本語版Wikipedia「今井町」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "戦国時代の寺内町が原型となり、全建物数約1500棟弱のうち、約500棟の伝統的建造物があり、全国で最も多い地区となっており、国の重要伝統的建造物群保存地区として選定されている。",
+          "また、国の重要文化財が9件、県指定文化財が3件、市指定文化財が5件あり、2017年（平成29年）4月28日に日本遺産に認定された。"
+        ],
+        "digest": "5da6bdbbb3084eb7249fdbfb51509e1985c9185d38c1ec33860fec2d96c8ea0d",
+        "historyEvidence": [
+          "戦国時代の寺内町が原型となり、全建物数約1500棟弱のうち、約500棟の伝統的建造物があり、全国で最も多い地区となっており、国の重要伝統的建造物群保存地区として選定されている。",
+          "また、国の重要文化財が9件、県指定文化財が3件、市指定文化財が5件あり、2017年（平成29年）4月28日に日本遺産に認定された。",
+          "中世末期に一向宗本願寺が道場を建設したことにより、寺内町としての今井が成立した。",
+          "このとき今井郷の形態は、外敵から郷民の安全を守るために、自衛上武力を養い、郷の周辺に堀を巡らし、土塁を設けた環濠集落で、現在もその濠跡が今井の周辺にその遺構を残している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "戦国時代の寺内町が原型となり、全建物数約1500棟弱のうち、約500棟の伝統的建造物があり、全国で最も多い地区となっており、国の重要伝統的建造物群保存地区として選定されている。",
+          "条里制の基幹線である中街道 (下ツ道) は八木町の札の辻、井戸の辻、醍醐辻を南北に走り、醍醐辻を西に延長していくと、今井町の本町筋に合致し、今井町を形成計画していく上での中心線となっていて、ほぼ長方形の区域の中に東西南北方向に方眼状に道路を配し、町並みや街路の形状は町造りの始められた頃の区画が今も残っている。",
+          "街路は町の端から端まで通り抜けのものではなく、入口において道幅だけ屈曲しているか、途中で丁字型に突き当たっていて、見通しのできないように配備されている。",
+          "今西家住宅北側の道路の本町筋では、住宅建物だけが北側の道路に突出していて、東西両端で道が大きく南に屈曲していて、前方の見通しが悪く、今西家の前を通る道路は、この角で折れ曲がって小さい枡形を形成し、二階の窓は町内の道を真っ直ぐに見通す位置につくられている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111764298,
+        "schoolConnections": [
+          {
+            "evidence": "戦国時代の寺内町が原型となり、全建物数約1500棟弱のうち、約500棟の伝統的建造物があり、全国で最も多い地区となっており、国の重要伝統的建造物群保存地区として選定されている。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111764298"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-3896": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3896",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "三所神社",
@@ -316,11 +665,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4864/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4276": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4276",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "甲南漬資料館(旧高嶋家住宅主屋)",
@@ -333,6 +684,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5237/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

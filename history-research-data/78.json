@@ -2,6 +2,7 @@
   "castle:251": {
     "area": "スロベニア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:251",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "リュブリャナ城",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%AA%E3%83%A5%E3%83%96%E3%83%AA%E3%83%A3%E3%83%8A%E5%9F%8E%22+%E3%82%B9%E3%83%AD%E3%83%99%E3%83%8B%E3%82%A2&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-083101-0018": {
     "area": "茨城県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-083101-0018",
     "lastChecked": "2026-12-09T14:56:42+00:00",
     "name": "大山城跡",
@@ -41,13 +44,39 @@
         "structuredEvents": [],
         "title": "大山城跡 | 城里町教育委員会 | 城里町公式ホームページ",
         "url": "https://www.town.shirosato.lg.jp/kyouikuiinkai/bunkazai-shiryoukan/machishitei-bukazai/shiseki/page000048.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E5%9F%8E_%28%E5%B8%B8%E9%99%B8%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「大山城 (常陸国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "大山城は長承元年（1132年）、大掾氏家臣・鈴木高郷によって築かれたのが始まりとされる。",
+          "康安2年（1362年）、佐竹氏第9代当主の佐竹義篤により、義篤の子の佐竹義孝が大山城主となった。"
+        ],
+        "digest": "318bca561793d7dbe7bfaaf34eaa6b3b982d1c8edd876b24630d68115c78f1da",
+        "historyEvidence": [
+          "大山城は長承元年（1132年）、大掾氏家臣・鈴木高郷によって築かれたのが始まりとされる。",
+          "康安2年（1362年）、佐竹氏第9代当主の佐竹義篤により、義篤の子の佐竹義孝が大山城主となった。",
+          "義孝は城を改修し、地名をとって大山義孝と名乗った。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109982300,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109982300"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212199-0494": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212199-0494",
     "lastChecked": "2026-12-09T14:45:38+00:00",
     "name": "畑佐城跡",
@@ -59,11 +88,13 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-235610-0050": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-235610-0050",
     "lastChecked": "2026-12-09T14:48:03+00:00",
     "name": "田峯城址",
@@ -74,13 +105,42 @@
         "requestedUrl": "https://www.town.shitara.lg.jp/soshiki/13/1253.html",
         "status": "access_restricted",
         "url": "https://www.town.shitara.lg.jp/soshiki/13/1253.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B3%AF%E5%9F%8E",
+        "credit": "日本語版Wikipedia「田峯城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "文明2年（1470年） - 菅沼定信が田峯城を築城して本城にする。",
+          "天正3年（1575年）5月21日（1575年7月9日） - 長篠の戦いで大敗した武田勝頼を伴い、田峯城での慰労を予定していた城主・菅沼定忠（刑部少輔）であったが、留守居の親族・菅沼定直や家老・今泉道善が入城を拒絶。",
+          "天正4年（1576年）7月14日（1576年8月18日） - 前年の入城拒絶という辱めを怨んでいた菅沼定忠は、田峯城を早朝に急襲。",
+          "天正10年（1582年） - 甲州征伐で武田勝頼が滅ぼされ、後ろ盾を失った菅沼定忠も討たれた。"
+        ],
+        "digest": "c7487a0b72023ecf40695777417e02434895d85cc1feeca899839109b319eeaa",
+        "historyEvidence": [
+          "文明2年（1470年） - 菅沼定信が田峯城を築城して本城にする。",
+          "天正3年（1575年）5月21日（1575年7月9日） - 長篠の戦いで大敗した武田勝頼を伴い、田峯城での慰労を予定していた城主・菅沼定忠（刑部少輔）であったが、留守居の親族・菅沼定直や家老・今泉道善が入城を拒絶。",
+          "天正4年（1576年）7月14日（1576年8月18日） - 前年の入城拒絶という辱めを怨んでいた菅沼定忠は、田峯城を早朝に急襲。",
+          "天正10年（1582年） - 甲州征伐で武田勝頼が滅ぼされ、後ろ盾を失った菅沼定忠も討たれた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106297696,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106297696"
       }
     ],
-    "status": "access_restricted"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-342092-0094": {
     "area": "広島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-342092-0094",
     "lastChecked": "2026-12-09T14:56:16+00:00",
     "name": "本亀城跡",
@@ -100,11 +160,13 @@
         "url": "https://www.city.miyoshi.hiroshima.jp/soshiki/49/3527.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-345458-0051": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-345458-0051",
     "lastChecked": "2026-12-09T14:39:51+00:00",
     "name": "新庄城跡",
@@ -117,11 +179,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%96%B0%E5%BA%84%E5%9F%8E%E8%B7%A1%22+%E5%BA%83%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004227": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004227",
     "lastChecked": "2026-12-09T14:55:06+00:00",
     "name": "旧三河島汚水処分場喞筒場施設 沈砂池及び濾格室（東）",
@@ -156,11 +220,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004227"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004504": {
     "area": "岩手県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004504",
     "lastChecked": "2026-12-09T14:58:35+00:00",
     "name": "旧高橋家住宅 金庫蔵",
@@ -196,31 +262,193 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004504"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005144": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005144",
+    "lastChecked": "2026-12-09T15:13:10+00:00",
+    "name": "旧碓氷峠鉄道施設 第十七隧道",
+    "nextCheck": "2026-12-11T15:13:10+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "橋梁・隧道は明治26年鉄道開通時(橋梁は明治29年に補強)、変電所は大正元年電化時及び昭和12年の建設。"
+        ],
+        "digest": "4a03faf7e2bb5dd39e73dd171d19db3cc9cb1b6ca0a4c1bca319d60cb6a71bc4",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "煉瓦造の橋梁7基、隧道11基、変電所3棟等からなる。",
+          "橋梁・隧道は明治26年鉄道開通時(橋梁は明治29年に補強)、変電所は大正元年電化時及び昭和12年の建設。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "煉瓦造の橋梁7基、隧道11基、変電所3棟等からなる。",
+          "橋梁・隧道は明治26年鉄道開通時(橋梁は明治29年に補強)、変電所は大正元年電化時及び昭和12年の建設。"
+        ],
+        "officialFields": {
+          "building": "第十七隧道",
+          "date": "明治26",
+          "era": "明治",
+          "structure": "煉瓦造隧道、延長175.0m",
+          "year": "1893"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005144",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005144"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005388": {
+    "area": "島根県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005388",
+    "lastChecked": "2026-12-09T15:17:29+00:00",
+    "name": "出雲日御碕灯台",
+    "nextCheck": "2026-12-11T15:17:29+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治後期になって灯台建設が進捗した日本海沿岸に、明治36年に建設された洋式灯台で、高さ44mと、当時最も高い塔高を誇った。"
+        ],
+        "digest": "6aac9deed0952bc9d3464e26e28da74800622d4c8ee849a0bacbc475a05b958a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治後期になって灯台建設が進捗した日本海沿岸に、明治36年に建設された洋式灯台で、高さ44mと、当時最も高い塔高を誇った。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "date": "明治36年",
+          "era": "明治",
+          "structure": "金属製、石造及び煉瓦造、建築面積97.46 m2",
+          "year": "1903年"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005388",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005388"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E6%97%A5%E5%BE%A1%E7%A2%95%E7%81%AF%E5%8F%B0",
+        "credit": "日本語版Wikipedia「出雲日御碕灯台」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1900年（明治33年）に着工される。",
+          "1903年（明治36年）4月1日に初点灯したが、建設当初から日本一の灯塔の高さを誇る大型の石造洋式灯台である。",
+          "1918年（大正7年）2月4日、1,500W白熱電灯が使用される。",
+          "1993年（平成5年）から翌年にかけて、耐震補強にあわせた保全が行われた。",
+          "1998年（平成10年）、世界灯台100選に選ばれる。"
+        ],
+        "digest": "bec82c15f7c742d6fd46b8b3ea5cfbcdacd0c9a81f9e89513a2fcc51f6ff9803",
+        "historyEvidence": [
+          "内側に煉瓦を積み、その外側に石を積んだ二重壁構造。",
+          "1900年（明治33年）に着工される。",
+          "1903年（明治36年）4月1日に初点灯したが、建設当初から日本一の灯塔の高さを誇る大型の石造洋式灯台である。",
+          "1918年（大正7年）2月4日、1,500W白熱電灯が使用される。",
+          "1993年（平成5年）から翌年にかけて、耐震補強にあわせた保全が行われた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "内側に煉瓦を積み、その外側に石を積んだ二重壁構造。",
+          "日本人の設計・施工によるもので、同県八束郡森山産の凝灰質砂岩を用い、柱状節理石英角斑岩の基盤の上に建ち、100余年の風雪に耐えてきた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106006072,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106006072"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-102-00005407": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005407",
+    "lastChecked": "2026-12-09T15:17:56+00:00",
+    "name": "小栗家住宅 隠宅及び竹の間（隠宅）",
+    "nextCheck": "2026-12-11T15:17:56+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "近世から醸造業・肥料商で財を成した小栗三郎兵衛家が、幕末から明治にかけて整備した屋敷群。"
+        ],
+        "digest": "ed7a4009c4a59f0f9aeb80412d6cd7db5795fe59cd5b2ec5d0599991abdea4be",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "近世から醸造業・肥料商で財を成した小栗三郎兵衛家が、幕末から明治にかけて整備した屋敷群。",
+          "とくに隆盛を誇った明治前期に建てられた主屋は大規模で、豪壮かつ繊細な仕上げが為された梁組を持つ土間は見応えがある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "とくに隆盛を誇った明治前期に建てられた主屋は大規模で、豪壮かつ繊細な仕上げが為された梁組を持つ土間は見応えがある。",
+          "また、主屋や隠宅の座敷や茶室は、数寄屋風意匠と、煎茶文化の影響とみられる中国風意匠を巧みに取り入れ、意匠的に優れている。",
+          "広大な敷地には多数の付属建物が残り、 いずれも質が高い。"
+        ],
+        "officialFields": {
+          "building": "隠宅及び竹の間(隠宅)",
+          "date": "明治19",
+          "era": "明治",
+          "structure": "木造、建築面積103.92m2、桟瓦葺",
+          "year": "1886"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005407",
+        "schoolConnections": [
+          {
+            "evidence": "近世から醸造業・肥料商で財を成した小栗三郎兵衛家が、幕末から明治にかけて整備した屋敷群。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005407"
+      }
+    ],
     "status": "licensed_candidate"
   },
   "facility:guide-237-6256": {
     "area": "クロアチア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-237-6256",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "海洋博物館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hist-20261209-kido": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-kido",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "木戸孝允旧宅",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hist-20261209-tokyo-kyu-furukawa": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-tokyo-kyu-furukawa",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "旧古河庭園",
@@ -236,11 +464,13 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:hk-20261209-hanada": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-20261209-hanada",
     "lastChecked": "2026-12-09T14:48:04+00:00",
     "name": "旧花田家番屋",
@@ -256,11 +486,13 @@
         "url": "https://www.town.obira.hokkaido.jp/kanko/detail_sp/00002502.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1136": {
     "area": "石川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1136",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "那谷寺（本堂ほか５棟）",
@@ -273,11 +505,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1999/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1592": {
     "area": "長崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1592",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "福重家住宅主屋・旧福幸製陶所",
@@ -290,11 +524,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2567/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2184": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2184",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "岡遺跡・丹南遺跡",
@@ -307,11 +543,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3115/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2419": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2419",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "金林寺薬師堂",
@@ -324,11 +562,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3412/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3067": {
     "area": "宮崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3067",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "古墳への小径（記紀の道）",
@@ -341,11 +581,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4060/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3726": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3726",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "知覧武家屋敷の茶生垣",
@@ -358,11 +600,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4703/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-514": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-514",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "般若寺跡",
@@ -373,8 +617,37 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1386/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1386/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%88%AC%E8%8B%A5%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「般若寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "般若寺は筑紫大宰帥蘇我日向が、「甲寅年」（白雉5年・654年）に、孝徳天皇の病気平癒に祈願し建立したのが始まりと言われている。",
+          "現在、般若寺跡には塔跡と、ここから東100mの所に鎌倉時代に建立されたと考えられる石造の七重塔（国の重要文化財）が建っている。"
+        ],
+        "digest": "841c416df4a7faa2fb4c612fef6c59322fb26e07fa3e8b14b435d99ec43e4699",
+        "historyEvidence": [
+          "般若寺は筑紫大宰帥蘇我日向が、「甲寅年」（白雉5年・654年）に、孝徳天皇の病気平癒に祈願し建立したのが始まりと言われている。",
+          "現在、般若寺跡には塔跡と、ここから東100mの所に鎌倉時代に建立されたと考えられる石造の七重塔（国の重要文化財）が建っている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98886174,
+        "schoolConnections": [
+          {
+            "evidence": "現在、般若寺跡には塔跡と、ここから東100mの所に鎌倉時代に建立されたと考えられる石造の七重塔（国の重要文化財）が建っている。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98886174"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

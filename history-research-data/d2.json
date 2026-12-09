@@ -2,6 +2,7 @@
   "castle:dir-JMH-052167-0148": {
     "area": "秋田県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-052167-0148",
     "lastChecked": "2026-12-09T14:55:54+00:00",
     "name": "白岩城跡",
@@ -21,15 +22,17 @@
         "url": "https://www.city.semboku.akita.jp/citizens/12_07shi.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-072052-0103": {
     "area": "福島県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-072052-0103",
-    "lastChecked": "2026-12-09T14:59:43+00:00",
+    "lastChecked": "2026-12-09T15:01:53+00:00",
     "name": "関川寺館跡",
-    "nextCheck": "2026-12-09T15:59:43+00:00",
+    "nextCheck": "2026-12-17T15:01:53+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -45,13 +48,25 @@
         "requestedUrl": "https://www.city.shirakawa.fukushima.jp/sp/page/page001393.html",
         "status": "directory_only",
         "url": "https://www.city.shirakawa.fukushima.jp/page/page001393.html"
+      },
+      {
+        "digest": "01b44eb5aa8feea91897e16646d0d6961343f3172a5fd7daaa0f777651902fd5",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.shirakawa.fukushima.jp/page/page001775.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "関川寺館跡【かんせんじたてあと】 | 白河市公式ホームページ",
+        "url": "https://www.city.shirakawa.fukushima.jp/page/page001775.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202126-0061": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202126-0061",
     "lastChecked": "2026-12-09T14:59:35+00:00",
     "name": "大塩山城跡",
@@ -71,11 +86,13 @@
         "url": "https://www.city.omachi.nagano.jp/shiminkatsudo/manabu/bunkazaicenter/fq6l7ap9cdwbakz5e4nxvvaa"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202207-0109": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202207-0109",
     "lastChecked": "2026-12-09T14:56:26+00:00",
     "name": "真々部氏館跡",
@@ -93,13 +110,38 @@
         "requestedUrl": "https://www.city.azumino.nagano.jp/site/kyoiku/10156.html",
         "status": "directory_only",
         "url": "https://www.city.azumino.nagano.jp/site/kyoiku/10156.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E3%80%85%E9%83%A8%E6%B0%8F%E9%A4%A8",
+        "credit": "日本語版Wikipedia「真々部氏館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "16世紀中盤に武田氏の支配下に入ると、同郡南部の要衝にあることから重要視されるようになった。",
+          "天正8年（1580年）の仁科盛信書状からは、城下町で馬市が開催されていたことが記録されている。"
+        ],
+        "digest": "ab0793fe62236051150f2c315b894f95e6e54c09d3d3cc92ba075c86505daa67",
+        "historyEvidence": [
+          "16世紀中盤に武田氏の支配下に入ると、同郡南部の要衝にあることから重要視されるようになった。",
+          "天正8年（1580年）の仁科盛信書状からは、城下町で馬市が開催されていたことが記録されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103336160,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103336160"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-344621-0095": {
     "area": "広島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-344621-0095",
     "lastChecked": "2026-12-09T14:58:45+00:00",
     "name": "茶臼山城",
@@ -119,11 +161,13 @@
         "url": "https://www.town.sera.hiroshima.jp/uploaded/attachment/2718.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004121": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004121",
     "lastChecked": "2026-12-09T14:48:11+00:00",
     "name": "舞鶴旧鎮守府水道施設 旧岸谷川上流本流取水堰堤",
@@ -135,11 +179,342 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004121"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004885": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004885",
+    "lastChecked": "2026-12-09T15:07:25+00:00",
+    "name": "旧長谷川家住宅（三重県松阪市魚町） 大正座敷",
+    "nextCheck": "2026-12-11T15:07:25+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋の中心部と大蔵が江戸時代中期に建てられ,その後,両側の敷地を順次取得して拡張するとともに,座敷の増築や,土蔵群の建築が行われ,明治期には背面側の広大な敷地を購入し,庭園が築かれた。",
+          "旧長谷川家住宅は,江戸時代中期に遡る主屋の主体部を中核として,家業の隆盛とともに拡張と充実を遂げた大型の町家建築で,豪壮な屋敷構え全体が良好に保存されている。"
+        ],
+        "digest": "713dcc4b00120fd0658467054a339c1951b7e447e41c7d826de67733578dd855",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋の中心部と大蔵が江戸時代中期に建てられ,その後,両側の敷地を順次取得して拡張するとともに,座敷の増築や,土蔵群の建築が行われ,明治期には背面側の広大な敷地を購入し,庭園が築かれた。",
+          "旧長谷川家住宅は,江戸時代中期に遡る主屋の主体部を中核として,家業の隆盛とともに拡張と充実を遂げた大型の町家建築で,豪壮な屋敷構え全体が良好に保存されている。",
+          "伊勢における江戸店持ち商人の住宅の発展過程が明瞭に理解される遺構として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋の中心部と大蔵が江戸時代中期に建てられ,その後,両側の敷地を順次取得して拡張するとともに,座敷の増築や,土蔵群の建築が行われ,明治期には背面側の広大な敷地を購入し,庭園が築かれた。",
+          "旧長谷川家住宅は,江戸時代中期に遡る主屋の主体部を中核として,家業の隆盛とともに拡張と充実を遂げた大型の町家建築で,豪壮な屋敷構え全体が良好に保存されている。",
+          "伊勢における江戸店持ち商人の住宅の発展過程が明瞭に理解される遺構として価値が高い。"
+        ],
+        "officialFields": {
+          "building": "大正座敷",
+          "date": "大正3",
+          "era": "大正",
+          "structure": "桁行15.3m、梁間11.7m、二階建、寄棟造、桟瓦及び銅板葺、東面玄関附属、銅板葺",
+          "year": "1914"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004885",
+        "schoolConnections": [
+          {
+            "evidence": "主屋の中心部と大蔵が江戸時代中期に建てられ,その後,両側の敷地を順次取得して拡張するとともに,座敷の増築や,土蔵群の建築が行われ,明治期には背面側の広大な敷地を購入し,庭園が築かれた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004885"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3576": {
+    "area": "熊本県",
+    "attempts": 0,
+    "id": "facility:bunka-102-3576",
+    "name": "霊台橋",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%9C%8A%E5%8F%B0%E6%A9%8B",
+        "credit": "日本語版Wikipedia「霊台橋」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "霊台橋（れいだいきょう）は、熊本県下益城郡美里町を流れる緑川に架かる江戸時代末期の石橋。",
+          "国指定（昭和42年（1967年）6月15日）の重要文化財。",
+          "明治以前に竣工した石橋として日本最大のアーチ径間を誇り、大正、昭和時代の石橋を含めても日本で三番目に大きい。",
+          "卯助は兄弟の宇市、丈八さらに地元の大工・伴七とともに弘化3年（1846年）工事を開始し、翌年の弘化4年（1847年）当時としては前例の無い大きさの石橋を完成させた。",
+          "明治33年（1900年）県道の一部とされた際、石橋の上にさらに石垣を積んで石橋上の道を平らにし、バスやトラックなど大型車を含む車が通れるようにした。",
+          "昭和27年（1952年）に県道の国道昇格に伴い国道橋となる。"
+        ],
+        "digest": "e37769f8e5d6706eedf361339811efadc54fe5c22687ffd75f182eda112e61fc",
+        "historyEvidence": [
+          "霊台橋（れいだいきょう）は、熊本県下益城郡美里町を流れる緑川に架かる江戸時代末期の石橋。",
+          "国指定（昭和42年（1967年）6月15日）の重要文化財。",
+          "明治以前に竣工した石橋として日本最大のアーチ径間を誇り、大正、昭和時代の石橋を含めても日本で三番目に大きい。",
+          "卯助は兄弟の宇市、丈八さらに地元の大工・伴七とともに弘化3年（1846年）工事を開始し、翌年の弘化4年（1847年）当時としては前例の無い大きさの石橋を完成させた。",
+          "明治33年（1900年）県道の一部とされた際、石橋の上にさらに石垣を積んで石橋上の道を平らにし、バスやトラックなど大型車を含む車が通れるようにした。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "明治33年（1900年）県道の一部とされた際、石橋の上にさらに石垣を積んで石橋上の道を平らにし、バスやトラックなど大型車を含む車が通れるようにした。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109047498,
+        "schoolConnections": [
+          {
+            "evidence": "霊台橋（れいだいきょう）は、熊本県下益城郡美里町を流れる緑川に架かる江戸時代末期の石橋。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109047498"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00003659": {
+    "area": "東京都",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003659",
+    "name": "東禅寺",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E7%A6%85%E5%AF%BA_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%29",
+        "credit": "日本語版Wikipedia「東禅寺 (東京都港区)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "250px|right|thumb|1860年代の東禅寺フェリーチェ・ベアト撮影",
+          "幕末に日本最初のイギリス公使館が置かれていた。",
+          "慶長14年（1609年）、伊東祐慶が嶺南崇六を招聘して、現在の東京都港区赤坂に嶺南庵を創建した。",
+          "寛永13年（1636年）、現在地に移転。",
+          "幕末の安政年間（1855年 - 1860年）以降、当寺は西洋人用の宿舎に割り当てられた。",
+          "安政6年（1859年）には日本最初のイギリス公使館が当寺に置かれ、公使ラザフォード・オールコックが駐在した。"
+        ],
+        "digest": "b29f69bcde4f4275abf8f07af6300dc3f8b3e8f9d6f4e20c4d906744f4bd77dd",
+        "historyEvidence": [
+          "250px|right|thumb|1860年代の東禅寺フェリーチェ・ベアト撮影",
+          "寺名は開基の日向飫肥藩主伊東祐慶の法名（東禅寺殿前匠征泰雲玄興大居士）に由来する。",
+          "幕末に日本最初のイギリス公使館が置かれていた。",
+          "慶長14年（1609年）、伊東祐慶が嶺南崇六を招聘して、現在の東京都港区赤坂に嶺南庵を創建した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110914703,
+        "schoolConnections": [
+          {
+            "evidence": "寺名は開基の日向飫肥藩主伊東祐慶の法名（東禅寺殿前匠征泰雲玄興大居士）に由来する。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "幕末に日本最初のイギリス公使館が置かれていた。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110914703"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00003784": {
+    "area": "島根県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003784",
+    "name": "国富中村古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%AF%8C%E4%B8%AD%E6%9D%91%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「国富中村古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "中村古墳群に所属する古墳時代後期の円墳で、未盗掘の横穴式石室として注目される。",
+          "古墳時代後期の6世紀末から7世紀初頭に造られた。",
+          "1925年（大正14年）にはすでに知られていたが、2002年（平成14年）から始まった全3次の発掘調査によってその全容が判明した。",
+          "国富中村古墳 - 2013年（平成25年）3月27日指定"
+        ],
+        "digest": "741a874ee00419a81d4a4ab03c01d7826c4653d44eb8a952b74de91cfd816c27",
+        "historyEvidence": [
+          "国富中村古墳（くにどみなかむらこふん）は島根県出雲市に所在する古墳。",
+          "中村古墳群に所属する古墳時代後期の円墳で、未盗掘の横穴式石室として注目される。",
+          "国富中村古墳は島根県出雲市に所在する直径約30メートルの円墳である。",
+          "古墳時代後期の6世紀末から7世紀初頭に造られた。",
+          "1925年（大正14年）にはすでに知られていたが、2002年（平成14年）から始まった全3次の発掘調査によってその全容が判明した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "中村古墳群に所属する古墳時代後期の円墳で、未盗掘の横穴式石室として注目される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111218232,
+        "schoolConnections": [
+          {
+            "evidence": "中村古墳群に所属する古墳時代後期の円墳で、未盗掘の横穴式石室として注目される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111218232"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-225": {
+    "area": "宮城県",
+    "attempts": 0,
+    "id": "facility:bunka-401-225",
+    "name": "宮沢遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%B2%A2%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「宮沢遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代もしくは平安時代に用いられた官衙もしくは城柵の跡とされている。",
+          "東北自動車道の建設に伴い、1969年（昭和44年）からの分布調査で川熊遺跡などが、1972年（昭和47年）の調査で愛宕山遺跡などがそれぞれ確認された。",
+          "当初は別々の小規模な遺跡と考えられていたが、1974年（昭和49年）からの発掘調査と踏査により遺構の広がりが判明した。",
+          "1975年（昭和50年）には、城柵・官衙に類する遺跡と推定され、全体を「宮沢遺跡」と呼ぶこととなった。",
+          "1984年（昭和59年）には、化女沼ダムの工事用道路建設に伴い遺跡北東部が発掘調査された。",
+          "1992年（平成4年）の調査では、遺跡のほぼ中央部で築地に囲まれた一郭が発見された。"
+        ],
+        "digest": "c87b3487d0caeb6d7ae3154cd84efda9e1e856b69b671fd3dbe7dfa910741144",
+        "historyEvidence": [
+          "奈良時代もしくは平安時代に用いられた官衙もしくは城柵の跡とされている。",
+          "東北自動車道の建設に伴い、1969年（昭和44年）からの分布調査で川熊遺跡などが、1972年（昭和47年）の調査で愛宕山遺跡などがそれぞれ確認された。",
+          "当初は別々の小規模な遺跡と考えられていたが、1974年（昭和49年）からの発掘調査と踏査により遺構の広がりが判明した。",
+          "1975年（昭和50年）には、城柵・官衙に類する遺跡と推定され、全体を「宮沢遺跡」と呼ぶこととなった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "当初は別々の小規模な遺跡と考えられていたが、1974年（昭和49年）からの発掘調査と踏査により遺構の広がりが判明した。",
+          "周囲は築地・土塁・溝などで囲まれており、その内側には掘立柱建物や竪穴建物跡などが確認されている他、土師器・須恵器や鉄鏃を含む鉄製の道具、砥石などが出土している。",
+          "文化庁の解説によると、外郭北辺には築地状・土塁状の遺構が2〜3条以上残り、内側の隅に当たる高所には方形の壇のような盛土がある。",
+          "低地では竪穴建物跡や掘立柱建物群が確認され、土塁をまたぐ掘立柱建物も見つかっている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111721451,
+        "schoolConnections": [
+          {
+            "evidence": "奈良時代もしくは平安時代に用いられた官衙もしくは城柵の跡とされている。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111721451"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3000": {
+    "area": "鹿児島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3000",
+    "name": "鹿児島紡績所跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E7%B4%A1%E7%B8%BE%E6%89%80",
+        "credit": "日本語版Wikipedia「鹿児島紡績所」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|300px|集成館事業に関連する建物が多く見える1872年頃の磯地区",
+          "慶応3年（1867年）に薩摩藩によって創設された、日本初の西洋式紡績工場である。",
+          "西洋建築の輸入当初に日本各地に建設された同様の建築物のうち、現存する2階建て住居としては最初期のもので、幕末における洋風化建築の進展を示す貴重な遺産として保存されている。"
+        ],
+        "digest": "78aa094ba493fc7f46d41bde25b9fb4078a983a2f9e9421a0bc41bfe9ce5ae0a",
+        "historyEvidence": [
+          "thumb|300px|集成館事業に関連する建物が多く見える1872年頃の磯地区",
+          "慶応3年（1867年）に薩摩藩によって創設された、日本初の西洋式紡績工場である。",
+          "また、館内のドアノブは和風建築と同様の低い位置にある。",
+          "西洋建築の輸入当初に日本各地に建設された同様の建築物のうち、現存する2階建て住居としては最初期のもので、幕末における洋風化建築の進展を示す貴重な遺産として保存されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|300px|集成館事業に関連する建物が多く見える1872年頃の磯地区",
+          "屋根は方形造、桟瓦葺（一部瓦棒鉄板葺）。",
+          "柱間寸法は尺貫法で設計され、屋根構造はトラス構造の洋小屋組みではなく和小屋組みである。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111902510,
+        "schoolConnections": [
+          {
+            "evidence": "西洋建築の輸入当初に日本各地に建設された同様の建築物のうち、現存する2階建て住居としては最初期のもので、幕末における洋風化建築の進展を示す貴重な遺産として保存されている。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111902510"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-729": {
+    "area": "東京都",
+    "attempts": 0,
+    "id": "facility:bunka-401-729",
+    "name": "椚田遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A4%9A%E7%94%B0%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「椚田遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1975年に区画整理事業に伴い発掘された縄文時代中期の典型的な集落の遺跡である。",
+          "椚田遺跡（くぬぎだいせき）は、東京都八王子市椚田町にある縄文時代から古墳時代にかけての複合遺跡。",
+          "1975年（昭和50年）、発掘調査が実施され、遺跡の全面に3枚の遺構面が確認された。",
+          "最上位面は古墳時代の集落であり、中位面は縄文時代中期末葉、最下位面は縄文時代中期中葉に属する集落である。",
+          "古墳時代の遺構は竪穴建物跡の数や遺物の発見量も少なく、小規模なものと考えられるが、縄文時代中期の集落跡は本遺跡の中心的な内容をもつ重要なものとして注目される。"
+        ],
+        "digest": "9c1b8b6532aa74f8a11893443c616ff47741ae46ff8a0fe1acb9a9e08249e930",
+        "historyEvidence": [
+          "thumb|300px|right|縄文式土器発掘ゆかりの地碑。",
+          "1975年に区画整理事業に伴い発掘された縄文時代中期の典型的な集落の遺跡である。",
+          "出土した遺物の一部は郷土資料館で常設展示されている。",
+          "椚田遺跡（くぬぎだいせき）は、東京都八王子市椚田町にある縄文時代から古墳時代にかけての複合遺跡。",
+          "1975年（昭和50年）、発掘調査が実施され、遺跡の全面に3枚の遺構面が確認された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "出土した遺物の一部は郷土資料館で常設展示されている。",
+          "1975年（昭和50年）、発掘調査が実施され、遺跡の全面に3枚の遺構面が確認された。",
+          "古墳時代の遺構は竪穴建物跡の数や遺物の発見量も少なく、小規模なものと考えられるが、縄文時代中期の集落跡は本遺跡の中心的な内容をもつ重要なものとして注目される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110478337,
+        "schoolConnections": [
+          {
+            "evidence": "thumb|300px|right|縄文式土器発掘ゆかりの地碑。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "椚田遺跡（くぬぎだいせき）は、東京都八王子市椚田町にある縄文時代から古墳時代にかけての複合遺跡。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110478337"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hist-20261209-takada": {
     "area": "石川県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-takada",
     "lastChecked": "2026-12-09T14:59:17+00:00",
     "name": "旧加賀藩士高田家跡",
@@ -153,11 +528,13 @@
         "url": "https://www.city.kanazawa.ishikawa.jp/reiki/reiki_honbun/a400RG00000454.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-018": {
     "area": "北海道",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-018",
     "lastChecked": "2026-12-09T14:59:20+00:00",
     "name": "エコミュージアムセンター知新の駅",
@@ -183,11 +560,13 @@
         "url": "https://www.city.kitahiroshima.hokkaido.jp/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-065": {
     "area": "北海道",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-065",
     "lastChecked": "2026-12-09T15:00:04+00:00",
     "name": "美深町伝承遊学館",
@@ -207,11 +586,13 @@
         "url": "https://www.town.bifuka.hokkaido.jp/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m35": {
     "area": "徳島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m35",
     "lastChecked": "2026-12-09T14:46:07+00:00",
     "name": "勝瑞城館跡現場事務所 展示室",
@@ -224,11 +605,13 @@
         "url": "https://online.bunka.go.jp/heritages/detail/140094"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m83-ibaraki": {
     "area": "茨城県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m83-ibaraki",
     "lastChecked": "2026-12-09T14:59:01+00:00",
     "name": "茨城県立歴史館（一橋徳川家記念室）",
@@ -255,11 +638,13 @@
         "url": "https://ja.wikipedia.org/wiki/%E8%8C%A8%E5%9F%8E%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E9%A4%A8"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1440": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1440",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "呉市海事歴史科学館（大和ミュージアム）の所蔵資料",
@@ -272,11 +657,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2415/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2880": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2880",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "井戸尻遺跡",
@@ -287,13 +674,55 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3873/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3873/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%88%B8%E5%B0%BB%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「井戸尻遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "縄文時代中期を中心とする集落遺跡である。",
+          "長野県のほぼ中央に位置する八ヶ岳山麓地域は湧水が沸くため縄文時代の遺跡が多く、井戸尻遺跡は八ヶ岳南麓、海抜800メートル～1000メートルの尾根や台地上に立地する。",
+          "戦後、境村は林野の開拓が行われ、農作業中に多くの土器や、石器が見つかり、1953年（昭和28年）茅野市出身の考古学者宮坂英弌（茅野市尖石縄文考古館 初代館長）の指導で藤内遺跡の発掘が行われた。",
+          "1958年（昭和33年）井戸尻遺跡の発掘調査が行われ、諏訪市出身の考古学者藤森栄一や、宮坂英弌の指導のもと、地元の住民でつくる「境史学会」や、高校生が作業を行った。",
+          "また1975年（昭和50年）、曽利遺跡の第4号建物跡から出土した7点の一括土器が、縄文時代の遺物として、県宝に指定されている。",
+          "中でも「水煙渦巻文深鉢」は1963年（昭和38年）にパリのプティ・パレで開催された「日本古美術展」に出陳されており、1972年（昭和47年）には、郵便はがきの料額印面の意匠に採用された。"
+        ],
+        "digest": "6cd6891d159b60a227cba14f3f7eb98bcbea41ddb311b3ddf1ca421bf615ba97",
+        "historyEvidence": [
+          "thumb|right|250px|井戸尻遺跡の現状。",
+          "縄文時代中期を中心とする集落遺跡である。",
+          "長野県のほぼ中央に位置する八ヶ岳山麓地域は湧水が沸くため縄文時代の遺跡が多く、井戸尻遺跡は八ヶ岳南麓、海抜800メートル～1000メートルの尾根や台地上に立地する。",
+          "八ヶ岳南麓の縄文遺跡は、早期や前期にかけては少ないが、縄文中期中葉を中心とし、立場川から東へ二つ目の母沢から東の鹿ノ沢周辺に、井戸尻・曽利・藤内（とうない）・九兵衛尾根・居平（いだいら）・唐渡宮（とうどのみや）・向原（むこうっぱら）などの遺跡が集中し、「井戸尻遺跡群」を形成している。",
+          "戦後、境村は林野の開拓が行われ、農作業中に多くの土器や、石器が見つかり、1953年（昭和28年）茅野市出身の考古学者宮坂英弌（茅野市尖石縄文考古館 初代館長）の指導で藤内遺跡の発掘が行われた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|right|250px|井戸尻遺跡の現状。",
+          "井戸尻遺跡（いどじりいせき）は、長野県諏訪郡富士見町にある遺跡。",
+          "長野県のほぼ中央に位置する八ヶ岳山麓地域は湧水が沸くため縄文時代の遺跡が多く、井戸尻遺跡は八ヶ岳南麓、海抜800メートル～1000メートルの尾根や台地上に立地する。",
+          "八ヶ岳南麓の縄文遺跡は、早期や前期にかけては少ないが、縄文中期中葉を中心とし、立場川から東へ二つ目の母沢から東の鹿ノ沢周辺に、井戸尻・曽利・藤内（とうない）・九兵衛尾根・居平（いだいら）・唐渡宮（とうどのみや）・向原（むこうっぱら）などの遺跡が集中し、「井戸尻遺跡群」を形成している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111054088,
+        "schoolConnections": [
+          {
+            "evidence": "縄文時代中期を中心とする集落遺跡である。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111054088"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-4320": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4320",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "金剛山　如来神力品",
@@ -306,11 +735,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5281/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-595": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-595",
     "lastChecked": "2026-12-09T14:44:39+00:00",
     "name": "城泉寺・八勝寺阿弥陀堂",
@@ -323,6 +754,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1458/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

@@ -2,6 +2,7 @@
   "castle:Q11288338": {
     "area": "岡山県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:Q11288338",
     "lastChecked": "2026-12-09T14:56:09+00:00",
     "name": "福山城（総社）",
@@ -28,11 +29,13 @@
         "url": "https://www.city.soja.okayama.jp/site/kanko/3606.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-033049-0041": {
     "area": "岩手県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-033049-0041",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "片寄城跡",
@@ -45,28 +48,39 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%89%87%E5%AF%84%E5%9F%8E%E8%B7%A1%22+%E5%B2%A9%E6%89%8B%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-203092-0039": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-203092-0039",
-    "lastChecked": "2026-12-09T14:39:47+00:00",
+    "lastChecked": "2026-12-09T15:01:02+00:00",
     "name": "馬越城跡",
-    "nextCheck": "2026-12-11T14:39:47+00:00",
+    "nextCheck": "2026-12-09T16:01:02+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%A6%AC%E8%B6%8A%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.town.sakuho.nagano.jp/2016/11/28/bunnkazai.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.sakuho.nagano.jp/2016/11/28/bunnkazai.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-213811-0064": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-213811-0064",
     "lastChecked": "2026-12-09T14:46:54+00:00",
     "name": "西保北方城跡",
@@ -78,11 +92,13 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/2817bc48-978d-4646-8ceb-d4841b796327/resource/2d27cd97-9f43-4013-b272-38ba87b2aa6c/download/213811_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232149-0007": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232149-0007",
     "lastChecked": "2026-12-09T14:45:59+00:00",
     "name": "丹野城跡",
@@ -93,13 +109,43 @@
         "requestedUrl": "https://www.city.gamagori.lg.jp/uploaded/attachment/103593.pdf",
         "status": "unavailable",
         "url": "https://www.city.gamagori.lg.jp/uploaded/attachment/103593.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E9%87%8E%E5%9F%8E",
+        "credit": "日本語版Wikipedia「丹野城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "その後、文明2年（1470年）7月6日の御堂山合戦にて、芳信は寺の僧侶に甲冑を着せ戦争をかり立てた。",
+          "四郎の子、今泉助右衛門が大永2年（1522年）に芳信を萩原大明神として祀ったのが萩原神社だという。",
+          "なおこの神社は大永2年（1522年）以前より存在したという説もある。"
+        ],
+        "digest": "fa560cf2dbe89ccf7813d70a7f2a48f0ad9bcfa00b3ca10bd10c1ad6f71d4bd0",
+        "historyEvidence": [
+          "その後、文明2年（1470年）7月6日の御堂山合戦にて、芳信は寺の僧侶に甲冑を着せ戦争をかり立てた。",
+          "四郎の子、今泉助右衛門が大永2年（1522年）に芳信を萩原大明神として祀ったのが萩原神社だという。",
+          "なおこの神社は大永2年（1522年）以前より存在したという説もある。",
+          "現在、御堂山丹野城跡には石碑が建てられており、曲輪や堀切などが残っている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在、御堂山丹野城跡には石碑が建てられており、曲輪や堀切などが残っている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109953861,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109953861"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-282219-0081": {
     "area": "兵庫県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-282219-0081",
     "lastChecked": "2026-12-09T14:59:46+00:00",
     "name": "金山城跡",
@@ -119,13 +165,39 @@
         "requestedUrl": "https://www.city.tambasasayama.lg.jp/material/files/group/36/0163.pdf",
         "status": "non_html_manual",
         "url": "https://www.city.tambasasayama.lg.jp/material/files/group/36/0163.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E5%9F%8E_%28%E4%B8%B9%E6%B3%A2%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「金山城 (丹波国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "天正6年（1578年）9月、織田信長家臣・明智光秀は波多野秀治の籠る八上城（多紀郡）への攻撃を開始したが、その際、黒井城（氷上郡）の赤井氏と波多野秀治との連携阻止を図って、多紀郡・氷上郡の郡境に金山城を築いた。",
+          "光秀による丹波攻略は天正7年（1579年）9月頃に完了したが、同年10月に築城した加伊原新城（丹波市）を、光秀は自ら破却してその建造物を金山城に移したといい（『八幡神社縁起』）、これによれば丹波攻略のために築かれた金山城がそれ以後も使われたということになる。"
+        ],
+        "digest": "23e2bb2a45802e5f39aef1b32156fc203c2c02ed4ecefce796d810bd7fca5608",
+        "historyEvidence": [
+          "天正6年（1578年）9月、織田信長家臣・明智光秀は波多野秀治の籠る八上城（多紀郡）への攻撃を開始したが、その際、黒井城（氷上郡）の赤井氏と波多野秀治との連携阻止を図って、多紀郡・氷上郡の郡境に金山城を築いた。",
+          "『丹波志』によると、同年9月頃から築城が始まったという。",
+          "光秀による丹波攻略は天正7年（1579年）9月頃に完了したが、同年10月に築城した加伊原新城（丹波市）を、光秀は自ら破却してその建造物を金山城に移したといい（『八幡神社縁起』）、これによれば丹波攻略のために築かれた金山城がそれ以後も使われたということになる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 104032900,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=104032900"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-332038-0113": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332038-0113",
     "lastChecked": "2026-12-09T14:47:56+00:00",
     "name": "河原山城跡",
@@ -138,11 +210,13 @@
         "url": "https://www.city.tsuyama.lg.jp/common/photo/free/files/13462/202007311642500301418.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-334235-0025": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-334235-0025",
     "lastChecked": "2026-12-09T14:55:24+00:00",
     "name": "早島戸川家陣屋跡",
@@ -156,11 +230,13 @@
         "url": "https://www.town.hayashima.lg.jp/material/files/group/10/r209keikankeikaku.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-342092-0122": {
     "area": "広島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-342092-0122",
     "lastChecked": "2026-12-09T14:56:33+00:00",
     "name": "福原城跡",
@@ -180,11 +256,13 @@
         "url": "https://www.city.miyoshi.hiroshima.jp/soshiki/49/3527.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-municipal-JMH-112119-0064": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-municipal-JMH-112119-0064",
     "lastChecked": "2026-12-09T14:39:18+00:00",
     "name": "本庄城跡",
@@ -204,13 +282,61 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9C%AC%E5%BA%84%E5%9F%8E%E8%B7%A1%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%BA%84%E5%9F%8E_%28%E6%AD%A6%E8%94%B5%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「本庄城 (武蔵国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "本庄城（ほんじょうじょう）は、埼玉県本庄市（武蔵国児玉郡本庄）にあった戦国時代の日本の城（平山城）。",
+          "本庄宮内少輔実忠が古河公方家を迎え撃つために、弘治2年（1556年）に構築し、元の本拠地であった東本庄館から移動した。",
+          "永禄10年（1567年）に北条軍に攻められ落城させられるも、本庄氏は降伏し、後北条方に服属することで城を回復した。",
+          "天正8年（1580年）、実忠の死後に家督を継いだ本庄隼人正近朝が城主となった。",
+          "天正18年（1590年）に後北条氏傘下として豊臣秀吉と対立し、小田原城へ籠城するも開城に際して自害した。",
+          "同年5月27日には本庄城も落城しており、鎌倉時代から本庄の地を支配してきた武蔵国の本庄氏は滅亡した。"
+        ],
+        "digest": "0cb3b366c26540fba2264bcb29c2b64879505617bdf2afe443f39b0ca3e275da",
+        "historyEvidence": [
+          "本庄城（ほんじょうじょう）は、埼玉県本庄市（武蔵国児玉郡本庄）にあった戦国時代の日本の城（平山城）。",
+          "石垣の城ではなく、畿内の近世城郭のような天守も存在しなかった。",
+          "本庄宮内少輔実忠が古河公方家を迎え撃つために、弘治2年（1556年）に構築し、元の本拠地であった東本庄館から移動した。",
+          "永禄10年（1567年）に北条軍に攻められ落城させられるも、本庄氏は降伏し、後北条方に服属することで城を回復した。",
+          "天正8年（1580年）、実忠の死後に家督を継いだ本庄隼人正近朝が城主となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "石垣の城ではなく、畿内の近世城郭のような天守も存在しなかった。",
+          "この小笠原氏本庄城も、石垣ではなく、崖を利用し土塁を築き、板塀と櫓を構えてはいたが天守は無く、本丸にあった館は今日のお寺の本堂のような形であったと見られ、つまり典型的な戦国期関東の城郭形式であったと見られる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98642869,
+        "schoolConnections": [
+          {
+            "evidence": "同年5月27日には本庄城も落城しており、鎌倉時代から本庄の地を支配してきた武蔵国の本庄氏は滅亡した。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "本庄城（ほんじょうじょう）は、埼玉県本庄市（武蔵国児玉郡本庄）にあった戦国時代の日本の城（平山城）。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "天正18年（1590年）に後北条氏傘下として豊臣秀吉と対立し、小田原城へ籠城するも開城に際して自害した。",
+            "topic": "豊臣秀吉の全国統一"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98642869"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-tourist-148": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-tourist-148",
     "lastChecked": "2026-12-09T14:39:54+00:00",
     "name": "あいおい白龍城",
@@ -230,13 +356,203 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%81%82%E3%81%84%E3%81%8A%E3%81%84%E7%99%BD%E9%BE%8D%E5%9F%8E%22+%E5%85%B5%E5%BA%AB%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%81%8A%E3%81%84%E7%99%BD%E9%BE%8D%E5%9F%8E",
+        "credit": "日本語版Wikipedia「あいおい白龍城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1986年（昭和61年）、石川島播磨重工（現在のIHI）の造船部門が相生市から撤退したことに伴い、市は産業構造転換臨時措置法の適用を受け、1989年（平成元年）にリゾート開発計画「相生アクアポリス構想」を発表した。",
+          "1991年（平成3年）に「あいおいアクアポリス」を設立。",
+          "艇庫は手狭になり2017年（平成29年）9月に800mほど南東へ移転した。"
+        ],
+        "digest": "d7b0fc3b2a781eb0cc523f7efbbeec15b36a1810e9df3d84aad77cc76653a374",
+        "historyEvidence": [
+          "1986年（昭和61年）、石川島播磨重工（現在のIHI）の造船部門が相生市から撤退したことに伴い、市は産業構造転換臨時措置法の適用を受け、1989年（平成元年）にリゾート開発計画「相生アクアポリス構想」を発表した。",
+          "1991年（平成3年）に「あいおいアクアポリス」を設立。",
+          "艇庫は手狭になり2017年（平成29年）9月に800mほど南東へ移転した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108600539,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108600539"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
+  },
+  "facility:bunka-401-1278": {
+    "area": "岐阜県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1278",
+    "name": "野古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「野古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "68e1403676f1ca863bf124f0dbedb5c0d68db8fceb328066e70b07e4f8dd21cb",
+        "historyEvidence": [
+          "野古墳群（のこふんぐん）は、岐阜県揖斐郡大野町にある古墳群。",
+          "約1平方キロメートルの地域に中・小型の古墳が集中している。",
+          "かつては28基以上の古墳があったという。",
+          "14基が国の史跡「野古墳群」に指定されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 100446587,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=100446587"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2131": {
+    "area": "鳥取県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2131",
+    "name": "福市遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B8%82%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「福市遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "福市遺跡（ふくいちいせき）は、鳥取県米子市福市、通称「長者原台地」上に所在する弥生時代後期から古墳時代中期を中心とする集落遺跡・複合遺跡。",
+          "1966年（昭和41年）～1968年（昭和43年）、住宅団地造成工事に先立つ発掘調査によって発見された。"
+        ],
+        "digest": "346c74efee03c490cac02a402f400f4ba2860a9c3360200be3e4f4e2ac579c6d",
+        "historyEvidence": [
+          "福市遺跡（ふくいちいせき）は、鳥取県米子市福市、通称「長者原台地」上に所在する弥生時代後期から古墳時代中期を中心とする集落遺跡・複合遺跡。",
+          "1966年（昭和41年）～1968年（昭和43年）、住宅団地造成工事に先立つ発掘調査によって発見された。",
+          "東西500メートル、南北400メートルの範囲から、竪穴建物跡・土壙墓・古墳・横穴墓などの遺構が217基検出され、居住域と墓域が分離されている。",
+          "遺物は、土器、石器（石斧・敲石・石台等）など約35,000点が出土した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "東西500メートル、南北400メートルの範囲から、竪穴建物跡・土壙墓・古墳・横穴墓などの遺構が217基検出され、居住域と墓域が分離されている。",
+          "竪穴建物の形態が円形から方形に変わる様子や、10棟前後を単位とする特徴がある。",
+          "遺物は、土器、石器（石斧・敲石・石台等）など約35,000点が出土した。",
+          "遺跡は環境整備（公園化）がはかられ、福市考古資料館にて遺物が収蔵・展示されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 95779249,
+        "schoolConnections": [
+          {
+            "evidence": "福市遺跡（ふくいちいせき）は、鳥取県米子市福市、通称「長者原台地」上に所在する弥生時代後期から古墳時代中期を中心とする集落遺跡・複合遺跡。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "福市遺跡（ふくいちいせき）は、鳥取県米子市福市、通称「長者原台地」上に所在する弥生時代後期から古墳時代中期を中心とする集落遺跡・複合遺跡。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=95779249"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2294": {
+    "area": "岡山県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2294",
+    "name": "箕作阮甫旧宅",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%AE%95%E4%BD%9C%E9%98%AE%E7%94%AB%E6%97%A7%E5%AE%85",
+        "credit": "日本語版Wikipedia「箕作阮甫旧宅」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "箕作阮甫（1799年10月5日-1863年8月1日）は、江戸時代後半の洋学（蘭学）全盛期の中心的な学者のひとりで、洋学所や種痘館の設立に務めたほか、外交にも携わり、医学書をはじめ語学や地理、歴史、兵法など多様な分野の200点近い翻訳著述を行い、西洋文明の輸入消化に大きな功績を遺した洋学者である。",
+          "箕作家は、阮甫の5代前の当主であった曽祖父・貞辨の世代から医業に携わり、阮甫の父である3代目貞固の時代から津山松平家の藩医を務めた、父や2人の兄の夭折により12歳で家督を継いだ阮甫が、1812年（文化9年）に14歳で現在の津山市戸川町にある邸宅に転居するまでの少年期を過ごした家で。",
+          "道路に面した面したスペースは仕事場として使われ、奥に奥座敷、その奥に坪庭が作られ、さらに奥に離れ家や土蔵などが建つ、江戸時代末期の街道筋の町家の特徴を現在まで残している。",
+          "旧宅はかつて出雲街道と呼ばれた街道沿いに位置し、津山城が築城された元和年間（1615年から1624年）の末頃には林田新町と呼ばれ、町家が立ち並んでいた一画にある。",
+          "当地は水陸交通の要衝であったことから次第に繁栄し、1626年（寛永3年）に浪人・佐々木太郎兵衛の請願によって城下に編入された際に、東西二町に分割され、東新町及び西新町と呼ばれるようになった。",
+          "箕作家転居後、旧宅は明治から大正時代にかけて、鍛冶屋、豆腐屋などに使用されていた。"
+        ],
+        "digest": "2b61bda3854cfd88158842386f3d7e8d13ea8ae5dc8ecaff12bded599933af42",
+        "historyEvidence": [
+          "箕作阮甫（1799年10月5日-1863年8月1日）は、江戸時代後半の洋学（蘭学）全盛期の中心的な学者のひとりで、洋学所や種痘館の設立に務めたほか、外交にも携わり、医学書をはじめ語学や地理、歴史、兵法など多様な分野の200点近い翻訳著述を行い、西洋文明の輸入消化に大きな功績を遺した洋学者である。",
+          "箕作家は、阮甫の5代前の当主であった曽祖父・貞辨の世代から医業に携わり、阮甫の父である3代目貞固の時代から津山松平家の藩医を務めた、父や2人の兄の夭折により12歳で家督を継いだ阮甫が、1812年（文化9年）に14歳で現在の津山市戸川町にある邸宅に転居するまでの少年期を過ごした家で。",
+          "道路に面した面したスペースは仕事場として使われ、奥に奥座敷、その奥に坪庭が作られ、さらに奥に離れ家や土蔵などが建つ、江戸時代末期の街道筋の町家の特徴を現在まで残している。",
+          "旧宅はかつて出雲街道と呼ばれた街道沿いに位置し、津山城が築城された元和年間（1615年から1624年）の末頃には林田新町と呼ばれ、町家が立ち並んでいた一画にある。",
+          "解体の際には、旧来の構造や阮甫が居住していた当時の様式に復元することが求められたが、当時の遺構は調査によっても知ることはできなかった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "解体の際には、旧来の構造や阮甫が居住していた当時の様式に復元することが求められたが、当時の遺構は調査によっても知ることはできなかった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98240780,
+        "schoolConnections": [
+          {
+            "evidence": "箕作阮甫（1799年10月5日-1863年8月1日）は、江戸時代後半の洋学（蘭学）全盛期の中心的な学者のひとりで、洋学所や種痘館の設立に務めたほか、外交にも携わり、医学書をはじめ語学や地理、歴史、兵法など多様な分野の200点近い翻訳著述を行い、西洋文明の輸入消化に大きな功績を遺した洋学者である。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98240780"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2677": {
+    "area": "福岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2677",
+    "name": "潜塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%BD%9C%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「潜塚古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "副葬品から、築造時期は5世紀中葉とみられる。",
+          "1959年に内部主体の調査が実施された。"
+        ],
+        "digest": "c8d4ce6b22353f99e3239c51b08a46066548ed5b166de9ef9384921186a47648",
+        "historyEvidence": [
+          "潜塚古墳（くぐりづかこふん）は、福岡県大牟田市黄金町にある古墳（円墳）。",
+          "大牟田市内の独立丘陵上に営まれた古墳で、周囲の農地化により原形を損なっている。",
+          "径30メートル、高さ7メートルほどの円墳と推定されるが、前方後円墳の可能性もある。",
+          "副葬品から、築造時期は5世紀中葉とみられる。",
+          "本古墳は、その副葬品の内容から、畿内様式の古式古墳の南限とされている。",
+          "1959年に内部主体の調査が実施された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "径30メートル、高さ7メートルほどの円墳と推定されるが、前方後円墳の可能性もある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110902680,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110902680"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hist-20261209-tokyo-hama-rikyu": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-tokyo-hama-rikyu",
     "lastChecked": "2026-12-09T14:43:04+00:00",
     "name": "浜離宮恩賜庭園",
@@ -250,13 +566,49 @@
         "structuredEvents": [],
         "title": "浜離宮恩賜庭園 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E9%9B%A2%E5%AE%AE%E6%81%A9%E8%B3%9C%E5%BA%AD%E5%9C%92"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E9%9B%A2%E5%AE%AE%E6%81%A9%E8%B3%9C%E5%BA%AD%E5%9C%92",
+        "credit": "日本語版Wikipedia「浜離宮恩賜庭園」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "江戸時代に甲府藩下屋敷の庭園として造成され、その後徳川将軍家の離れ御殿（御浜御殿）や、宮内省管理の離宮（浜離宮）を経て、東京都に下賜され都立公園として開放された。",
+          "天正18年（1590年）、徳川家康が関東の領主として、江戸入城の頃は城の東方の平地は至る所は芦原で、武士の屋敷や町人の家として割り付ける土地は10町にも満たなかった。"
+        ],
+        "digest": "ea51a915dcd3e969222f835affce69f89661aaac2458c2c2cd5d08404dbcf43b",
+        "historyEvidence": [
+          "浜離宮恩賜庭園（はまりきゅう おんしていえん）は、東京都中央区浜離宮庭園にある潮入の池と二つの鴨場をもつ都立庭園である。",
+          "江戸時代に甲府藩下屋敷の庭園として造成され、その後徳川将軍家の離れ御殿（御浜御殿）や、宮内省管理の離宮（浜離宮）を経て、東京都に下賜され都立公園として開放された。",
+          "近年、かつて園内にあった複数の建築物の再建が進められており、4棟のお茶屋などが復元されている。",
+          "天正18年（1590年）、徳川家康が関東の領主として、江戸入城の頃は城の東方の平地は至る所は芦原で、武士の屋敷や町人の家として割り付ける土地は10町にも満たなかった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "浜離宮恩賜庭園（はまりきゅう おんしていえん）は、東京都中央区浜離宮庭園にある潮入の池と二つの鴨場をもつ都立庭園である。",
+          "旧浜離宮庭園（きゅう はまりきゅう ていえん）として特別史跡・特別名勝に指定されている。",
+          "江戸時代に甲府藩下屋敷の庭園として造成され、その後徳川将軍家の離れ御殿（御浜御殿）や、宮内省管理の離宮（浜離宮）を経て、東京都に下賜され都立公園として開放された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111553402,
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代に甲府藩下屋敷の庭園として造成され、その後徳川将軍家の離れ御殿（御浜御殿）や、宮内省管理の離宮（浜離宮）を経て、東京都に下賜され都立公園として開放された。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111553402"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112119-0004": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112119-0004",
     "lastChecked": "2026-12-09T14:39:59+00:00",
     "name": "二本松遺跡古墳時代住居跡",
@@ -278,11 +630,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BA%8C%E6%9C%AC%E6%9D%BE%E9%81%BA%E8%B7%A1%E5%8F%A4%E5%A2%B3%E6%99%82%E4%BB%A3%E4%BD%8F%E5%B1%85%E8%B7%A1%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1525": {
     "area": "愛媛県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1525",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "伝村上雅房墓と禅興寺",
@@ -295,11 +649,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2500/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2766": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2766",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "瑞泉寺太子堂",
@@ -312,11 +668,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3759/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3921": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3921",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "春風萬里荘",
@@ -329,11 +687,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4889/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4053": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4053",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "塩澤寺地蔵堂",
@@ -346,11 +706,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5020/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4118": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4118",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "生島足島神社本殿内殿",
@@ -363,11 +725,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5085/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4354": {
     "area": "和歌山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4354",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "鳴滝山圓明寺（鳴滝不動尊）",
@@ -380,6 +744,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5315/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

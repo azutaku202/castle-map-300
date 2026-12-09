@@ -1,24 +1,70 @@
 {
   "castle:119": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:119",
-    "lastChecked": "2026-12-09T14:37:05+00:00",
+    "lastChecked": "2026-12-09T15:00:59+00:00",
     "name": "杉山城",
-    "nextCheck": "2026-12-11T14:37:05+00:00",
+    "nextCheck": "2026-12-13T15:00:59+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9D%89%E5%B1%B1%E5%9F%8E%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "digest": "0c73b8c73b8f4149f7bd2daa6b1712f256bc2ee5e1354b924f75c93230660f4c",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.ranzan.saitama.jp/0000003374.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "国指定史跡　杉山城跡 | 嵐山町（らんざんまち）ホームページ",
+        "url": "https://www.town.ranzan.saitama.jp/0000003374.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%89%E5%B1%B1%E5%9F%8E",
+        "credit": "日本語版Wikipedia「杉山城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "2017年（平成29年）4月6日、「続日本100名城」（119番）に選定された。",
+          "2002年（平成14年）〜2006年（平成18年）にわたってトレンチを用いた範囲確認調査が5次にわたって行われ、遺構面は1面（すなわち1相）のみで時期差をうかがわせる層位は確認されなかった。"
+        ],
+        "digest": "d96273ba66a095d56fd02d09f824bc2a45bd52c1b155afe4d0986f1b02c98c6d",
+        "historyEvidence": [
+          "市野川左岸の山の上に築かれた山城だが、築城の主や年代についてはほとんど分かっていない。",
+          "地元豪族の金子主水による築城との伝承はあるが、文献資料には現れない。",
+          "従来、縄張りが極めて緻密で巧妙なため、後北条氏の時代に造築されたものではないかとの見方が有力であったが、発掘調査にもとづく考古学的な知見からは、山内上杉氏時代の城である可能性が強くなっている。",
+          "この縄張りを主とする城郭史的観点と考古学的観点の見解の相違を「杉山城問題」と呼んでいたが、後に発掘調査を裏付ける文書の提示により文献史学的観点を含めた見解の相違へと深化している。",
+          "2017年（平成29年）4月6日、「続日本100名城」（119番）に選定された。",
+          "基本的には曲輪とそれに伴う堀や土塁のほか井戸跡の遺構が確認されている。",
+          "2002年（平成14年）〜2006年（平成18年）にわたってトレンチを用いた範囲確認調査が5次にわたって行われ、遺構面は1面（すなわち1相）のみで時期差をうかがわせる層位は確認されなかった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "基本的には曲輪とそれに伴う堀や土塁のほか井戸跡の遺構が確認されている。",
+          "2002年（平成14年）〜2006年（平成18年）にわたってトレンチを用いた範囲確認調査が5次にわたって行われ、遺構面は1面（すなわち1相）のみで時期差をうかがわせる層位は確認されなかった。",
+          "本郭で、土塁及びそれに伴う溝、本郭の東虎口に平坦な石を用いて石列がつくられていた。",
+          "挽き橋が西方向に井戸郭へ向かって架けられていたと考えられる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110576336,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110576336"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:165": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:165",
     "lastChecked": "2026-12-09T14:27:45+00:00",
     "name": "大和郡山城",
@@ -30,11 +76,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004165"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:4": {
     "area": "青森県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:4",
     "lastChecked": "2026-12-09T14:28:27+00:00",
     "name": "弘前城",
@@ -62,11 +110,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/99"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-092045-0092": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-092045-0092",
     "lastChecked": "2026-12-09T14:39:11+00:00",
     "name": "清水城跡",
@@ -79,11 +129,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B8%85%E6%B0%B4%E5%9F%8E%E8%B7%A1%22+%E6%A0%83%E6%9C%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-332143-0026": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332143-0026",
     "lastChecked": "2026-12-09T14:43:04+00:00",
     "name": "佐井田城",
@@ -95,11 +147,13 @@
         "url": "https://www.city.maniwa.lg.jp/uploaded/attachment/37669.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003874": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003874",
     "lastChecked": "2026-12-09T14:35:25+00:00",
     "name": "旧大國家住宅（岡山県和気郡和気町尺所） 酉蔵",
@@ -117,11 +171,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%97%A7%E5%A4%A7%E5%9C%8B%E5%AE%B6%E4%BD%8F%E5%AE%85%EF%BC%88%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%92%8C%E6%B0%97%E9%83%A1%E5%92%8C%E6%B0%97%E7%94%BA%E5%B0%BA%E6%89%80%EF%BC%89+%E9%85%89%E8%94%B5%22+%E5%B2%A1%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004485": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004485",
     "lastChecked": "2026-12-09T14:58:25+00:00",
     "name": "河本家住宅（鳥取県東伯郡琴浦町） 土蔵",
@@ -156,11 +212,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004485"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004546": {
     "area": "岩手県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004546",
     "lastChecked": "2026-12-09T14:59:38+00:00",
     "name": "旧朴舘家住宅（岩手県二戸郡一戸町） 土蔵",
@@ -201,11 +259,397 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004546"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004654": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004654",
+    "lastChecked": "2026-12-09T15:02:51+00:00",
+    "name": "旧鈴木家住宅（愛知県豊田市足助町） 大工小屋",
+    "nextCheck": "2026-12-11T15:02:51+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。"
+        ],
+        "digest": "94b2adf8fbbc3fb6fa888389e8cdeb6d048aa82e158f1c64e7154e401a36b031",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+          "旧鈴木家住宅は、足助において最大級の敷地をもち、主屋は地区内で最古の遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+          "旧鈴木家住宅は、足助において最大級の敷地をもち、主屋は地区内で最古の遺構である。",
+          "近世から近代にかけての建物が良好に残り、足助の大規模商家の発展過程を示すものとして価値が高く、重要伝統的建造物群保存地区の核として重要である。"
+        ],
+        "officialFields": {
+          "building": "大工小屋",
+          "date": "寛永2年頃",
+          "era": "江戸末期",
+          "structure": "桁行10.0m、梁間5.4m、二階建、切妻造、東北西面庇付、南面下屋及び北面塀附属、桟瓦葺一部鉄板葺",
+          "year": "1849頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004654",
+        "schoolConnections": [
+          {
+            "evidence": "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004654"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004696": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004696",
+    "lastChecked": "2026-12-09T15:03:51+00:00",
+    "name": "尾﨑家住宅（鳥取県東伯郡湯梨浜町） 物置及び薪小屋",
+    "nextCheck": "2026-12-11T15:03:51+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+          "尾﨑家住宅は、18世紀中期に遡る大規模な主屋をもち、仏間、土蔵群、門長屋は当地方の大規模農家の屋敷構えを伝えるものとして価値が高い。"
+        ],
+        "digest": "5e3e8e008bbe2b3bc32f8de3fbddf100fde1314990acf20597f3ddab5adb0658",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+          "尾﨑家住宅は、18世紀中期に遡る大規模な主屋をもち、仏間、土蔵群、門長屋は当地方の大規模農家の屋敷構えを伝えるものとして価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+          "主屋と同時期に作庭された庭「松甫園」は名勝に指定されている。",
+          "主屋は、土間の独立柱など古い形式を残す一方、庭に面して数寄屋座敷を持つなど新しい要素も見られ、当地方の農家住宅の発展過程を示す。",
+          "尾﨑家住宅は、18世紀中期に遡る大規模な主屋をもち、仏間、土蔵群、門長屋は当地方の大規模農家の屋敷構えを伝えるものとして価値が高い。"
+        ],
+        "officialFields": {
+          "building": "物置及び薪小屋",
+          "date": "18世紀中期",
+          "era": "江戸中期",
+          "structure": "桁行23.0m、梁間3.8m、切妻造、西面庇付、桟瓦葺、南面門附属",
+          "year": "1701-1800"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004696",
+        "schoolConnections": [
+          {
+            "evidence": "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004696"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004968": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004968",
+    "lastChecked": "2026-12-09T15:09:27+00:00",
+    "name": "旧奈良監獄 北倉庫",
+    "nextCheck": "2026-12-11T15:09:27+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "ff67593581affde301bb24b1b05c234ed5562a382860e5ffdab6c78d2a6a5a16",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "中核となる建物群は,ロマネスクを基調とした煉瓦壁の外観で統一され,左右対称の整然とした計画で配置されており,意匠的にも優れている。",
+          "明治政府が刑事施設の国際標準化を目指して計画した監獄の希少な遺構として歴史的価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "中核となる建物群は,ロマネスクを基調とした煉瓦壁の外観で統一され,左右対称の整然とした計画で配置されており,意匠的にも優れている。",
+          "明治政府が刑事施設の国際標準化を目指して計画した監獄の希少な遺構として歴史的価値が高い。"
+        ],
+        "officialFields": {
+          "building": "北倉庫",
+          "date": "明治41",
+          "era": "明治",
+          "structure": "煉瓦造一部木造、建築面積400.09m2、桟瓦葺",
+          "year": "1908"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004968",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004968"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005006": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005006",
+    "lastChecked": "2026-12-09T15:10:11+00:00",
+    "name": "旧内田家住宅 納戸蔵",
+    "nextCheck": "2026-12-11T15:10:11+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治2年建築の主屋の周囲に多数の附属屋が建ち並び,豪壮な屋敷構えを構成している。"
+        ],
+        "digest": "61f96ab281646520937582cdba5ace9a59a97de05a9b46b20836ca146d0c79b3",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治2年建築の主屋の周囲に多数の附属屋が建ち並び,豪壮な屋敷構えを構成している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "明治2年建築の主屋の周囲に多数の附属屋が建ち並び,豪壮な屋敷構えを構成している。",
+          "主屋は,広い土間に重厚な梁を架け,居室部には「仏間」と「神屋」と呼ばれる部屋を並べる。",
+          "主屋に接続する座敷は上質なつくりで,廻船主たちが「戎構」という寄合を開いていたと伝える。",
+          "旧内田家住宅は,主屋の平面形式や附属建物の構成などに廻船主の住宅としての特徴をよく備え,明治初期に成立した屋敷構えをほぼ完全に留めており,太平洋側で希少な廻船主の住宅として高い価値を有している。"
+        ],
+        "officialFields": {
+          "building": "納戸蔵",
+          "date": "明治5頃",
+          "era": "明治",
+          "structure": "土蔵造、建築面積69.66平方メートル、二階建、桟瓦葺",
+          "year": "1872頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005006",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005006"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005312": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005312",
+    "lastChecked": "2026-12-09T15:15:56+00:00",
+    "name": "旧伊藤家住宅 表物置",
+    "nextCheck": "2026-12-11T15:15:56+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "筑豊の炭鉱経営者伊藤傳右エ門の本邸として,明治31年代から建設が始まり,昭和時代初期まで増改築を重ねた。"
+        ],
+        "digest": "ec57c465de69449920ecc29569570e7abc28058a866cdfe6156150a711f8b8ad",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "筑豊の炭鉱経営者伊藤傳右エ門の本邸として,明治31年代から建設が始まり,昭和時代初期まで増改築を重ねた。",
+          "主屋は,南西の玄関から北へ廊下を延ばし,北の庭園に向かって,本座敷,主人居間及び東座敷(夫人居間)を東方に,食堂,台所などを西方に配置する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は,南西の玄関から北へ廊下を延ばし,北の庭園に向かって,本座敷,主人居間及び東座敷(夫人居間)を東方に,食堂,台所などを西方に配置する。",
+          "複雑な平面は屋根の構成に変化を与え,庭園からの見返しに興趣ある景色を供している。",
+          "土蔵や事務所,長屋門などの付属建物も上質で,意匠優秀な和風住宅として高い価値が認められる。"
+        ],
+        "officialFields": {
+          "building": "表物置",
+          "date": "明治39年",
+          "era": "明治",
+          "structure": "土蔵造、建築面積三六・四八平方メートル、二階建、桟瓦葺",
+          "year": "1906"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005312",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005312"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003466": {
+    "area": "北海道",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003466",
+    "name": "鷲ノ木遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B7%B2%E3%83%8E%E6%9C%A8%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「鷲ノ木遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "鷲ノ木遺跡（わしのきいせき）は、北海道茅部郡森町鷲ノ木町にある縄文時代の遺跡。",
+          "縄文時代後期前半（約4,000年前）の環状列石と竪穴墓域、配石遺構や竪穴建物が発見されており、北日本における縄文時代の墓制や祭祀、東北地方との交流を考えるうえで貴重な遺跡である。",
+          "2002年（平成14年） 鷲ノ木4遺跡発掘調査の際に、工事用道路の法面から遺物が採集され、鷲ノ木5遺跡として登録される。",
+          "2003年（平成15年） 環状列石の存在が明らかになると伴に、環状列石南側約5メートル地点で発見された竪穴墓域とあわせ、遺跡の重要性が確認される。",
+          "鷲ノ木遺跡 - 2006年（平成18年）1月26日指定。"
+        ],
+        "digest": "ee9a9e45522a7d707ef7e6b86128932695668c738a954f2aa05d982981fb9465",
+        "historyEvidence": [
+          "thumb|250px|森町遺跡発掘事務所内にある鷲ノ木遺跡の模型。",
+          "鷲ノ木遺跡（わしのきいせき）は、北海道茅部郡森町鷲ノ木町にある縄文時代の遺跡。",
+          "縄文時代後期前半（約4,000年前）の環状列石と竪穴墓域、配石遺構や竪穴建物が発見されており、北日本における縄文時代の墓制や祭祀、東北地方との交流を考えるうえで貴重な遺跡である。",
+          "環状列石と竪穴墓域は、桂川支流の上毛無沢川と下毛無沢川に挟まれた標高68メートルの舌状台地の南西部に位置し、環状列石構築期に前後する遺構が南方の標高約20メートル低い台地から発見されている。",
+          "2002年（平成14年） 鷲ノ木4遺跡発掘調査の際に、工事用道路の法面から遺物が採集され、鷲ノ木5遺跡として登録される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "縄文時代後期前半（約4,000年前）の環状列石と竪穴墓域、配石遺構や竪穴建物が発見されており、北日本における縄文時代の墓制や祭祀、東北地方との交流を考えるうえで貴重な遺跡である。",
+          "環状列石と竪穴墓域は、桂川支流の上毛無沢川と下毛無沢川に挟まれた標高68メートルの舌状台地の南西部に位置し、環状列石構築期に前後する遺構が南方の標高約20メートル低い台地から発見されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107052074,
+        "schoolConnections": [
+          {
+            "evidence": "鷲ノ木遺跡（わしのきいせき）は、北海道茅部郡森町鷲ノ木町にある縄文時代の遺跡。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107052074"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00003491": {
+    "area": "岩手県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003491",
+    "name": "一関本寺の農村景観",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%80%E9%96%A2%E6%9C%AC%E5%AF%BA%E3%81%AE%E8%BE%B2%E6%9D%91%E6%99%AF%E8%A6%B3",
+        "credit": "日本語版Wikipedia「一関本寺の農村景観」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "2006年（平成18年）に重要文化的景観として選定された。"
+        ],
+        "digest": "fe24864f0268e4f71604a893ff8436499d64e557d6f1e087fecf4d228fb32419",
+        "historyEvidence": [
+          "2006年（平成18年）に重要文化的景観として選定された。",
+          "岩手県南地方の、寒冷地気候や盆地地形など自然的条件に適応しつつ、奥州藤原氏の時代より、稲作等を継続的に営むことにより形成された特色のある農村の文化的景観である。",
+          "農耕地・里山の生態系は多様性を維持し、居住地近郊は、小さく不揃いな水田や用水路が残っており、自然環境に対応しつつ形成された伝統的農村地帯を形成している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "農耕地・里山の生態系は多様性を維持し、居住地近郊は、小さく不揃いな水田や用水路が残っており、自然環境に対応しつつ形成された伝統的農村地帯を形成している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109929443,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109929443"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3206": {
+    "area": "青森県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3206",
+    "name": "二ツ森貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E3%83%84%E6%A3%AE%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「二ツ森貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "二ツ森貝塚（ふたつもりかいづか）は、青森県上北郡七戸町にある縄文時代前期前葉～中期末葉（およそ5,500年前から4,000年前）の貝塚を伴う集落遺跡。",
+          "縄文時代初期〜中期（紀元前3500〜2000年頃）の海面は現在より5〜6mほど高く、気温も2℃ほど高かった。"
+        ],
+        "digest": "527b9899b0ab4daff747e11c789b4d5eb2f0200bc3711c2516096a1a8e3b51b8",
+        "historyEvidence": [
+          "二ツ森貝塚（ふたつもりかいづか）は、青森県上北郡七戸町にある縄文時代前期前葉～中期末葉（およそ5,500年前から4,000年前）の貝塚を伴う集落遺跡。",
+          "縄文時代初期〜中期（紀元前3500〜2000年頃）の海面は現在より5〜6mほど高く、気温も2℃ほど高かった。",
+          "当時、東北地方には縄文人が住み、その多くは沿岸集落に住んでいた。",
+          "このような集落に関連する貝塚には、骨、植物材料、軟体動物の殻、小屋、岩石、その他の遺物や生態系が含まれていて、これらの特徴は縄文社会の食生活や習慣を知るのに役立つ。",
+          "二ツ森貝塚は、青森県内で最大の遺跡であることはもちろん、東北地方でも最大級の規模を誇る遺跡であり、マダイ、スズキ、ヒラメ、フグ、サケなどの魚骨、シカやイノシシなどの獣骨のほか、土器、狩や漁に使った道具、骨角器などが出土している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "二ツ森貝塚は、青森県内で最大の遺跡であることはもちろん、東北地方でも最大級の規模を誇る遺跡であり、マダイ、スズキ、ヒラメ、フグ、サケなどの魚骨、シカやイノシシなどの獣骨のほか、土器、狩や漁に使った道具、骨角器などが出土している。",
+          "そのほか、この地域では本来産出されないヒスイや黒曜石なども出土し、他地域と交流・交易があったことがわかっている。",
+          "現在、この貝塚は史跡公園として保存され、復元された2棟の「竪穴建物」、植生環境「縄文の森」、散策路、見晴らし台などが整備されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109941375,
+        "schoolConnections": [
+          {
+            "evidence": "二ツ森貝塚（ふたつもりかいづか）は、青森県上北郡七戸町にある縄文時代前期前葉～中期末葉（およそ5,500年前から4,000年前）の貝塚を伴う集落遺跡。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109941375"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-568": {
+    "area": "群馬県",
+    "attempts": 0,
+    "id": "facility:bunka-401-568",
+    "name": "岩宿遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%AE%BF%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「岩宿遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "岩宿遺跡（いわじゅくいせき）は、群馬県みどり市笠懸町阿左美にある旧石器時代の遺跡。",
+          "1946年（昭和21年）頃、当時在野の考古学者であった相沢忠洋によって発見された。",
+          "この発見によって、それまで土器時代以前の日本列島に人類は居住していなかったとされた定説を覆し、日本にも旧石器時代が存在したことが証明された。",
+          "これ以降、日本全国において旧石器時代の遺跡の発見が相次ぐことになった。",
+          "1949年（昭和24年）、杉原荘介の主導による明治大学の発掘調査で、切通の北側がA区、南側がB区と命名され、A区において上下2層の石器文化層が確認された。",
+          "この結果は、旧石器時代の段階における植物資源の広汎な活用を示唆する。"
+        ],
+        "digest": "a817101fe8047337bda158eb5f863b769b367f806754ad7374be204e4bce7061",
+        "historyEvidence": [
+          "岩宿遺跡（いわじゅくいせき）は、群馬県みどり市笠懸町阿左美にある旧石器時代の遺跡。",
+          "1946年（昭和21年）頃、当時在野の考古学者であった相沢忠洋によって発見された。",
+          "この発見によって、それまで土器時代以前の日本列島に人類は居住していなかったとされた定説を覆し、日本にも旧石器時代が存在したことが証明された。",
+          "これ以降、日本全国において旧石器時代の遺跡の発見が相次ぐことになった。",
+          "thumb|B地点は「史跡岩宿遺跡遺構保護観察施設」（岩宿ドーム）として公開されている"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|B地点は「史跡岩宿遺跡遺構保護観察施設」（岩宿ドーム）として公開されている"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110986951,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110986951"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:g65-10": {
     "area": "愛知県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:g65-10",
     "lastChecked": "2026-12-09T14:59:17+00:00",
     "name": "清洲城天主閣（歴史展示）",
@@ -219,11 +663,13 @@
         "url": "https://www.city.kiyosu.aichi.jp/shisetsu_annai/kanko_shisetsu_sonota/kiyosujo.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:guide-198-6221": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-198-6221",
     "lastChecked": "2026-12-09T14:48:53+00:00",
     "name": "ミュージアム知覧（南九州市立博物館）",
@@ -242,28 +688,39 @@
         "url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/rekishibunkazaika/bunkazai/4/2/397.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m84-kagoshima-hirota": {
     "area": "鹿児島県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m84-kagoshima-hirota",
-    "lastChecked": "2026-12-09T14:43:06+00:00",
+    "lastChecked": "2026-12-09T15:00:53+00:00",
     "name": "南種子町広田遺跡ミュージアム",
-    "nextCheck": "2026-12-11T14:43:06+00:00",
+    "nextCheck": "2026-12-13T15:00:53+00:00",
     "observations": [
       {
         "discovered": [],
         "requestedUrl": "https://museum.bunka.go.jp/guide/",
         "status": "directory_only",
         "url": "https://museum.bunka.go.jp/guide/"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.minamitane.kagoshima.jp/",
+        "status": "access_restricted",
+        "url": "https://www.town.minamitane.kagoshima.jp/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1017": {
     "area": "神奈川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1017",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "長谷寺",
@@ -274,13 +731,41 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1880/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1880/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%B0%B7%E5%AF%BA_%28%E7%94%B1%E5%88%A9%E6%9C%AC%E8%8D%98%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「長谷寺 (由利本荘市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "正法山長谷寺は、1775年（安永4年）、亀田藩の僧是山泰覚により創建された寺院である。",
+          "1784年（天明4年）には、鎌倉長谷寺の本尊と同木から彫り出されたという小仏を胎内仏として十一面観音立像の製作が始まり、2年後に完成した。",
+          "1888年（明治21年）に堂塔伽藍のすべてが火事により焼失したが、4年後に観音像が再建、さらに9年後には本堂が再建された。"
+        ],
+        "digest": "bf6a82a514dd7581673754cdd542c6afbc89072d8e9c17bb4517fe9d49eb520f",
+        "historyEvidence": [
+          "当寺に安置されている高さ約9m、木製金箔押しの長谷十一面観音立像は通称赤田大仏と呼ばれ、奈良県桜井市の長谷寺（はせでら）、神奈川県鎌倉市の長谷寺（はせでら）と並び日本三大長谷観音の一つと言われている。",
+          "正法山長谷寺は、1775年（安永4年）、亀田藩の僧是山泰覚により創建された寺院である。",
+          "1784年（天明4年）には、鎌倉長谷寺の本尊と同木から彫り出されたという小仏を胎内仏として十一面観音立像の製作が始まり、2年後に完成した。",
+          "1888年（明治21年）に堂塔伽藍のすべてが火事により焼失したが、4年後に観音像が再建、さらに9年後には本堂が再建された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 90839869,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=90839869"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-112": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-112",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "熊川番所",
@@ -293,11 +778,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/573/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1533": {
     "area": "愛媛県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1533",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "武志（務司）城跡と中渡（中途）城跡",
@@ -310,11 +797,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2508/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2378": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2378",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "旧瀧田家住宅",
@@ -327,11 +816,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3309/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3012": {
     "area": "大分県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3012",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "智恩寺",
@@ -344,11 +835,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4005/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4400": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4400",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "七尾城跡、住吉神社",
@@ -361,6 +854,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5361/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

@@ -2,6 +2,7 @@
   "castle:152": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:152",
     "lastChecked": "2026-12-09T14:45:06+00:00",
     "name": "津城",
@@ -12,30 +13,91 @@
         "requestedUrl": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=cult_col01&pkey=0000000704",
         "status": "unavailable",
         "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=cult_col01&pkey=0000000704"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%9F%8E",
+        "credit": "日本語版Wikipedia「津城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|250px|right|津城の航空写真（1982年撮影・国土航空写真）",
+          "江戸時代初期に築城の名手・藤堂高虎により近代城郭として大改修され津藩の藩庁となった。",
+          "現在の津市の古称は安濃津（あのつ）であり、平安時代より伊勢国政治経済の中心地となっていた。",
+          "鎌倉時代は藤原南家の流れの工藤氏を祖とする長野氏が支配していた。",
+          "津城の起源は戦国時代の永禄年間（1558年 - 1569年）に、長野氏の一族の細野藤光が安濃・岩田の両河川の三角州に小規模な安濃津城を構えたことに始まる。",
+          "永禄11年（1568年）織田信長の伊勢侵攻により織田掃部頭（津田一安）が入城。"
+        ],
+        "digest": "586063e94da10fc281c994893274ace617e08e7d03c51e7fb9bf6add8912aeb0",
+        "historyEvidence": [
+          "thumb|250px|right|津城の航空写真（1982年撮影・国土航空写真）",
+          "thumb|250px|right|丑寅櫓",
+          "江戸時代初期に築城の名手・藤堂高虎により近代城郭として大改修され津藩の藩庁となった。",
+          "現在の津市の古称は安濃津（あのつ）であり、平安時代より伊勢国政治経済の中心地となっていた。",
+          "鎌倉時代は藤原南家の流れの工藤氏を祖とする長野氏が支配していた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|250px|right|丑寅櫓",
+          "信包は城郭を拡充し、石垣を普請し堀を巡らせて、本丸・二の丸・三の丸を整備した。",
+          "天正5年（1577年）には5重天守と小天守を落成した。",
+          "なお、天守は関ヶ原の戦いで焼失し再建されなかったとされる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106212527,
+        "schoolConnections": [
+          {
+            "evidence": "現在の津市の古称は安濃津（あのつ）であり、平安時代より伊勢国政治経済の中心地となっていた。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "鎌倉時代は藤原南家の流れの工藤氏を祖とする長野氏が支配していた。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "津城の起源は戦国時代の永禄年間（1558年 - 1569年）に、長野氏の一族の細野藤光が安濃・岩田の両河川の三角州に小規模な安濃津城を構えたことに始まる。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106212527"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-044458-0009": {
     "area": "宮城県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-044458-0009",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T15:00:44+00:00",
     "name": "多田川城跡",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-09T16:00:44+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%9A%E7%94%B0%E5%B7%9D%E5%9F%8E%E8%B7%A1%22+%E5%AE%AE%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.town.kami.miyagi.jp/material/files/group/32/42-tadagawajou.pdf"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kami.miyagi.jp/kanko_sports_bunka/rekishi_bunkazai/1176.html",
+        "status": "directory_only",
+        "url": "https://www.town.kami.miyagi.jp/kanko_sports_bunka/rekishi_bunkazai/1176.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-074624-0012": {
     "area": "福島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-074624-0012",
     "lastChecked": "2026-12-09T14:55:29+00:00",
     "name": "天神山城跡",
@@ -46,13 +108,49 @@
         "requestedUrl": "https://www.town.naraha.lg.jp/Files/2021/1-4%E6%A5%A2%E8%91%89%E7%94%BA%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7.pdf",
         "status": "non_html_manual",
         "url": "https://www.town.naraha.lg.jp/Files/2021/1-4%E6%A5%A2%E8%91%89%E7%94%BA%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%A5%9E%E5%B1%B1%E5%9F%8E_%28%E9%99%B8%E5%A5%A5%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「天神山城 (陸奥国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "文献資料等に記載がないため詳細は不明であるが、構造的に戦国時代末期の城郭に見られる特徴を有していることから、当時この地域を支配していた岩城氏によって築かれた城と考えられている。",
+          "1980年（昭和55年）7月に楢葉町教育委員会がⅡ郭と土塁の一部を対象に調査を行ったが、建物跡や遺物の発見には至らず、築城年代の特定には至らなかった。",
+          "同調査の調査概報によれば、縄張りが酷似する他の城館跡の年代を踏まえ、天神山城も戦国時代最末期のものではないかとまとめている。"
+        ],
+        "digest": "fecec67ca63f7db1f79df41e180d2784af0c04ec84bc9d8a0011509230a460ab",
+        "historyEvidence": [
+          "文献資料等に記載がないため詳細は不明であるが、構造的に戦国時代末期の城郭に見られる特徴を有していることから、当時この地域を支配していた岩城氏によって築かれた城と考えられている。",
+          "土塁や堀が極めて良好な状態で残っている。",
+          "1980年（昭和55年）7月に楢葉町教育委員会がⅡ郭と土塁の一部を対象に調査を行ったが、建物跡や遺物の発見には至らず、築城年代の特定には至らなかった。",
+          "同調査の調査概報によれば、縄張りが酷似する他の城館跡の年代を踏まえ、天神山城も戦国時代最末期のものではないかとまとめている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "土塁や堀が極めて良好な状態で残っている。",
+          "1980年（昭和55年）7月に楢葉町教育委員会がⅡ郭と土塁の一部を対象に調査を行ったが、建物跡や遺物の発見には至らず、築城年代の特定には至らなかった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 99634597,
+        "schoolConnections": [
+          {
+            "evidence": "文献資料等に記載がないため詳細は不明であるが、構造的に戦国時代末期の城郭に見られる特徴を有していることから、当時この地域を支配していた岩城氏によって築かれた城と考えられている。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=99634597"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-092100-0051": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-092100-0051",
     "lastChecked": "2026-12-09T14:39:12+00:00",
     "name": "小滝城跡",
@@ -65,11 +163,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B0%8F%E6%BB%9D%E5%9F%8E%E8%B7%A1%22+%E6%A0%83%E6%9C%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-342050-0058": {
     "area": "広島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-342050-0058",
     "lastChecked": "2026-12-09T14:55:54+00:00",
     "name": "馬神城跡",
@@ -88,11 +188,13 @@
         "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/58347.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-392120-0007": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-392120-0007",
     "lastChecked": "2026-12-09T14:48:40+00:00",
     "name": "談議所城跡",
@@ -105,11 +207,13 @@
         "url": "https://www.city.kami.lg.jp/soshiki/81/bunkazai1.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-00003540": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-00003540",
     "lastChecked": "2026-12-09T14:33:03+00:00",
     "name": "深大寺城跡",
@@ -149,13 +253,49 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003540"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E5%A4%A7%E5%AF%BA%E5%9F%8E",
+        "credit": "日本語版Wikipedia「深大寺城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "東京都及び調布市教育委員会は発掘調査を重ねており、築城者は不明だが、15世紀には「ふるき郭」が築かれていたようだ。",
+          "16世紀に入って北条氏は相模に進出し、扇谷上杉氏は南武蔵の防衛ラインとして「ふるき郭」を活用している。",
+          "大永4年（1524年）1月、江戸城を北条氏綱に攻略された扇谷上杉朝興は、巻き返しを図るため、居城の河越城から頻繁に南武蔵に出撃。",
+          "享禄3年（1530年）6月、朝興は深大寺城に、北条氏康は多摩川対岸の小沢城に陣を敷き、小沢原で合戦になった。",
+          "扇谷上杉方としては、北条勢を多摩川で食い止め、かつ江戸城奪還を図るため、天文6年（1537年）4月、13歳で父・朝興の跡を継いだ上杉朝定は難波田弾正広宗に命じて深大寺城を増築した。"
+        ],
+        "digest": "57fb5396900aed9f21453d1643ef5bbdbf7ade60fe764c5d7f6b622539ee9f55",
+        "historyEvidence": [
+          "主郭は東西50m・南北90mほどで、全周を土塁で囲み、北と南に平虎口を設け、北虎口は土橋を経て二郭に、南虎口は東の腰郭に通じると共に西の空濠からの侵入に備えている。",
+          "三郭は東西100mほどで、宅地化で遺構は失われている。",
+          "東京都及び調布市教育委員会は発掘調査を重ねており、築城者は不明だが、15世紀には「ふるき郭」が築かれていたようだ。",
+          "16世紀に入って北条氏は相模に進出し、扇谷上杉氏は南武蔵の防衛ラインとして「ふるき郭」を活用している。",
+          "大永4年（1524年）1月、江戸城を北条氏綱に攻略された扇谷上杉朝興は、巻き返しを図るため、居城の河越城から頻繁に南武蔵に出撃。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "主郭は東西50m・南北90mほどで、全周を土塁で囲み、北と南に平虎口を設け、北虎口は土橋を経て二郭に、南虎口は東の腰郭に通じると共に西の空濠からの侵入に備えている。",
+          "特に、北西端の櫓台は重要部署で、北虎口と二重土塁の空濠に加え二郭全体を監視している。",
+          "二郭は東西50m・南北120mほどで、南の土塁中央に平虎口を設け、西の土塁は復元されたものである。",
+          "三郭は東西100mほどで、宅地化で遺構は失われている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111792431,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111792431"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004315": {
     "area": "宮崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004315",
     "lastChecked": "2026-12-09T14:56:04+00:00",
     "name": "旧吉松家住宅 物置",
@@ -190,21 +330,182 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004315"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004972": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004972",
+    "lastChecked": "2026-12-09T15:09:35+00:00",
+    "name": "旧奈良監獄 精神病躁狂監",
+    "nextCheck": "2026-12-11T15:09:35+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "96b00ec92ee0cd8270602b4215e1d47001fca272b082c9c4542ea2d338c2ff82",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "中核となる建物群は,ロマネスクを基調とした煉瓦壁の外観で統一され,左右対称の整然とした計画で配置されており,意匠的にも優れている。",
+          "明治政府が刑事施設の国際標準化を目指して計画した監獄の希少な遺構として歴史的価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "中核となる建物群は,ロマネスクを基調とした煉瓦壁の外観で統一され,左右対称の整然とした計画で配置されており,意匠的にも優れている。",
+          "明治政府が刑事施設の国際標準化を目指して計画した監獄の希少な遺構として歴史的価値が高い。"
+        ],
+        "officialFields": {
+          "building": "精神病躁狂監",
+          "date": "明治41",
+          "era": "明治",
+          "structure": "煉瓦造、建築面積18.59m2、桟瓦葺",
+          "year": "1908"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004972",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004972"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1317": {
+    "area": "静岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1317",
+    "name": "韮山反射炉",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%9F%AE%E5%B1%B1%E5%8F%8D%E5%B0%84%E7%82%89",
+        "credit": "日本語版Wikipedia「韮山反射炉」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb| 鉄フレームは1957年（昭和32年）の保存工事で追加されたもの。",
+          "また、2007年（平成19年）、経済産業省により、近代化産業遺産に認定されている。",
+          "2020年（令和2年）6月9日、伊豆の国市の調査によって、鋳型を出し入れする「シャチ台」と型乾燥小屋の遺構が発見されている。",
+          "1840年（天保11年）のアヘン戦争に危機感を覚えた韮山代官江川英龍は海防政策の一つとして、鉄砲を鋳造するために必要な反射炉の建設を建議した。",
+          "韮山反射炉は、1853年（嘉永6年）の黒船来航を受けて、江戸幕府直営の反射炉として築造が決定された。",
+          "翌1854年（安政元年）、下田に入港したアメリカ合衆国のマシュー・ペリー艦隊の水兵が敷地内に侵入したため、築造場所が田方郡中村字鳴滝に変更された。"
+        ],
+        "digest": "7ed8b7f2af669dcdb415dc3caf885c158fdfad139d4c150cbe13d865dcaba00d",
+        "historyEvidence": [
+          "thumb| 鉄フレームは1957年（昭和32年）の保存工事で追加されたもの。",
+          "また、世界的にも実際に鋳鉄の溶解が行われた反射炉としては世界で唯一現存する遺構とされている。",
+          "また、2007年（平成19年）、経済産業省により、近代化産業遺産に認定されている。",
+          "2020年（令和2年）6月9日、伊豆の国市の調査によって、鋳型を出し入れする「シャチ台」と型乾燥小屋の遺構が発見されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "また、世界的にも実際に鋳鉄の溶解が行われた反射炉としては世界で唯一現存する遺構とされている。",
+          "2020年（令和2年）6月9日、伊豆の国市の調査によって、鋳型を出し入れする「シャチ台」と型乾燥小屋の遺構が発見されている。",
+          "炉体は、外側が伊豆石（緑色凝灰岩質石材）の組積造、内部が耐火煉瓦（伊豆天城山産出の土で焼かれた）のアーチ積となっている。",
+          "煙突も耐火煉瓦の組積で、その高さは約15.7メートル。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111610972,
+        "schoolConnections": [
+          {
+            "evidence": "翌1854年（安政元年）、下田に入港したアメリカ合衆国のマシュー・ペリー艦隊の水兵が敷地内に侵入したため、築造場所が田方郡中村字鳴滝に変更された。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111610972"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1366": {
+    "area": "静岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1366",
+    "name": "島田宿大井川川越遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%94%B0%E5%AE%BF%E5%A4%A7%E4%BA%95%E5%B7%9D%E5%B7%9D%E8%B6%8A%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「島田宿大井川川越遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1970年（昭和45年）から1982年（昭和57年）にかけて、川会所の移築復元、札場、仲間の宿、二番宿などの復元が行われており、市による発掘調査が並行して実施されている。",
+          "また、文化財指定後の市による調査結果から、史跡の一部追加指定および指定誤りによる一部指定解除が2014年（平成26年）3月18日に実施された。",
+          "2015年（平成27年）3月、島田市教育委員会により「島田宿大井川川越遺跡保存管理計画」が策定された。"
+        ],
+        "digest": "f679e932dfb40e15ded5e29966002346fc67ebc3b83b6e625a69288d8e641e5e",
+        "historyEvidence": [
+          "1970年（昭和45年）から1982年（昭和57年）にかけて、川会所の移築復元、札場、仲間の宿、二番宿などの復元が行われており、市による発掘調査が並行して実施されている。",
+          "また、文化財指定後の市による調査結果から、史跡の一部追加指定および指定誤りによる一部指定解除が2014年（平成26年）3月18日に実施された。",
+          "2015年（平成27年）3月、島田市教育委員会により「島田宿大井川川越遺跡保存管理計画」が策定された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 101501033,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=101501033"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-553": {
+    "area": "群馬県",
+    "attempts": 0,
+    "id": "facility:bunka-401-553",
+    "name": "武井廃寺塔跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E4%BA%95%E5%BB%83%E5%AF%BA%E5%A1%94%E8%B7%A1",
+        "credit": "日本語版Wikipedia「武井廃寺塔跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "指定名称は「武井廃寺塔跡」であるが、現在では奈良時代の火葬墓とする説が有力視される。",
+          "かつては白鳳寺院の塔跡と推定されたが、1969年（昭和44年）の発掘調査後は火葬墓とする説が有力視される。"
+        ],
+        "digest": "14ea4b6ba202b90153e76ba0224e92fdb3e0d19d40c12c1ac041c9060d34bcd4",
+        "historyEvidence": [
+          "武井廃寺塔跡（たけいはいじとうあと）は、群馬県桐生市新里町武井にある古墳（火葬墓）。",
+          "指定名称は「武井廃寺塔跡」であるが、現在では奈良時代の火葬墓とする説が有力視される。",
+          "かつては白鳳寺院の塔跡と推定されたが、1969年（昭和44年）の発掘調査後は火葬墓とする説が有力視される。",
+          "墳丘（基壇）の形は正八角形で、直径約18メートル・高さ約2メートルを測る。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳丘（基壇）の形は正八角形で、直径約18メートル・高さ約2メートルを測る。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110897074,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110897074"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hist-20261209-kuchiba": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-kuchiba",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "口羽家住宅",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:m3": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m3",
     "lastChecked": "2026-12-09T14:47:49+00:00",
     "name": "ジョン万次郎資料館",
@@ -218,13 +519,39 @@
         "structuredEvents": [],
         "title": "ジョン万次郎資料館（海の駅あしずり） - 土佐清水市",
         "url": "https://www.city.tosashimizu.kochi.jp/kanko/g01_jyonmanshiryokan.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%87%E6%AC%A1%E9%83%8E%E8%B3%87%E6%96%99%E9%A4%A8",
+        "credit": "日本語版Wikipedia「ジョン万次郎資料館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "ジョン万次郎資料館は足摺岬地区に「ジョン万ハウス」としてあったが建物の老朽化により、平成18年（2006年）4月20日に養老地区の海の駅あしずり構内に移転し、ジョン万次郎（本名・中濱萬次郎（なかはままんじろう） 1827年1月27日 - 1898年11月12日）の71年の生涯を紹介している。"
+        ],
+        "digest": "52600ac7001f43001452a186adc3e803082f439569aff49c29ef72c176efd466",
+        "historyEvidence": [
+          "ジョン万次郎資料館は足摺岬地区に「ジョン万ハウス」としてあったが建物の老朽化により、平成18年（2006年）4月20日に養老地区の海の駅あしずり構内に移転し、ジョン万次郎（本名・中濱萬次郎（なかはままんじろう） 1827年1月27日 - 1898年11月12日）の71年の生涯を紹介している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "ジョン万次郎資料館は足摺岬地区に「ジョン万ハウス」としてあったが建物の老朽化により、平成18年（2006年）4月20日に養老地区の海の駅あしずり構内に移転し、ジョン万次郎（本名・中濱萬次郎（なかはままんじろう） 1827年1月27日 - 1898年11月12日）の71年の生涯を紹介している。",
+          "ここでは模型やパネルでジョン万次郎の生涯をわかりやすく展示している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111595131,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111595131"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-432067-0066": {
     "area": "熊本県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-432067-0066",
     "lastChecked": "2026-12-09T14:58:29+00:00",
     "name": "肥後四位官郭公墓",
@@ -246,11 +573,13 @@
         "url": "https://www.city.tamana.lg.jp/q/aview/344/520.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1095": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1095",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "大沢谷内遺跡",
@@ -263,11 +592,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1958/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1494": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1494",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "市道北吸・桃山線　北吸トンネル（旧軍港引込線北吸隧道）",
@@ -280,11 +611,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2469/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2063": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2063",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "牧野本店店蔵・主屋・土蔵・足袋とくらしの博物館",
@@ -297,11 +630,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2994/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-22": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-22",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "中之条町六合赤岩伝統的建造物群保存地区",
@@ -314,11 +649,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/235/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3202": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3202",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "田山花袋関連資料(田山花袋記念文学館)",
@@ -331,11 +668,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4190/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4013": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4013",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "中ノ郷駅跡",
@@ -346,13 +685,46 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4980/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4980/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E3%83%8E%E9%83%B7%E9%A7%85",
+        "credit": "日本語版Wikipedia「中ノ郷駅」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1882年（明治15年）3月10日：官設鉄道の駅（一般駅）として開業。",
+          "1909年（明治42年）10月12日：線路名称制定、北陸本線所属駅となる。",
+          "1957年（昭和32年）10月1日：北陸本線木ノ本 - 敦賀間線路付替えにより、柳ヶ瀬線の所属となる。",
+          "1960年（昭和35年）8月1日：貨物の取扱を廃止、旅客駅となる。",
+          "1964年（昭和39年）5月11日：柳ヶ瀬線の廃線に伴い廃止。"
+        ],
+        "digest": "fba0e14300aa425e84a4c0316c3dd97b26fe6f499a0bf4645d72991b51dfee3a",
+        "historyEvidence": [
+          "本線時代には駅弁売りも出るほどの活況であった。",
+          "1882年（明治15年）3月10日：官設鉄道の駅（一般駅）として開業。",
+          "1909年（明治42年）10月12日：線路名称制定、北陸本線所属駅となる。",
+          "1957年（昭和32年）10月1日：北陸本線木ノ本 - 敦賀間線路付替えにより、柳ヶ瀬線の所属となる。",
+          "転車台と待避線の間のホームは主に下り線用として戦前使用されていたが戦後は鉄柱も取り払われ、使われずに草むしていた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "転車台と待避線の間のホームは主に下り線用として戦前使用されていたが戦後は鉄柱も取り払われ、使われずに草むしていた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109359124,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109359124"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-4032": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4032",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "シベリア経由欧亜連絡切符",
@@ -365,6 +737,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4999/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

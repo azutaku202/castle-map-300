@@ -2,6 +2,7 @@
   "castle:18": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:18",
     "lastChecked": "2026-12-09T14:27:58+00:00",
     "name": "鉢形城",
@@ -32,11 +33,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/601"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-033049-0054": {
     "area": "岩手県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-033049-0054",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "高水寺城跡",
@@ -49,11 +52,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%AB%98%E6%B0%B4%E5%AF%BA%E5%9F%8E%E8%B7%A1%22+%E5%B2%A9%E6%89%8B%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-094072-0021": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-094072-0021",
     "lastChecked": "2026-12-09T14:47:13+00:00",
     "name": "伊王野氏山城跡",
@@ -66,28 +71,41 @@
         "url": "https://www.town.nasu.lg.jp/0000/info-0000003962-1.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-104540-0010": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-104540-0010",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T15:00:45+00:00",
     "name": "阿岨城跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-09T16:00:45+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%98%BF%E5%B2%A8%E5%9F%8E%E8%B7%A1%22+%E7%BE%A4%E9%A6%AC%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.vill.showa.gunma.jp/kurashi/kyouiku/bunkazai/2017-0309-0939-29.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/bunkazai/2017-0224-1912-29.html",
+        "status": "directory_only",
+        "url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/bunkazai/2017-0224-1912-29.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-442038-0042": {
     "area": "大分県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-442038-0042",
     "lastChecked": "2026-12-09T14:39:52+00:00",
     "name": "一ツ戸城址",
@@ -100,11 +118,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%80%E3%83%84%E6%88%B8%E5%9F%8E%E5%9D%80%22+%E5%A4%A7%E5%88%86%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-municipal-JMH-232157-0005": {
     "area": "愛知県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-municipal-JMH-232157-0005",
     "lastChecked": "2026-12-09T14:59:11+00:00",
     "name": "木ノ下城跡",
@@ -122,13 +142,46 @@
         "requestedUrl": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/001/068/shi.r8.2.27.pdf",
         "status": "access_restricted",
         "url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/001/068/shi.r8.2.27.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E3%83%8E%E4%B8%8B%E5%9F%8E",
+        "credit": "日本語版Wikipedia「木ノ下城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1469年（文明元年）、越前国・尾張国の守護斯波義敏の命により、織田広近（尾張国上四郡守護代の織田敏広の弟）は小口城から犬山に移り、木ノ下城を築城し城主となる。",
+          "1537年（天文6年）、織田信康は乾山の砦に城郭を造営し、犬山城として整備する。",
+          "1564年（永禄7年）、織田信長が犬山城に籠もる織田信清を攻める際、かつての木ノ下城跡に宿営し、犬山城攻めの拠点とする（武功夜話による）。",
+          "1606年（慶長11年）、木ノ下城跡に愛宕山長泉寺延命院が建立される。",
+          "1979年（昭和54年）、城跡が犬山市指定史跡となる。"
+        ],
+        "digest": "3f8c77361bf32a5ea4a1f2154f2dd89e8fe45446c65c69e1ffc670ff5ff4d069",
+        "historyEvidence": [
+          "城の規模は、南北200メートル、東西200メートルほどの正方形であり、南方に二曲輪、三曲輪が構えられ、東側と北側に堀があったという。",
+          "1469年（文明元年）、越前国・尾張国の守護斯波義敏の命により、織田広近（尾張国上四郡守護代の織田敏広の弟）は小口城から犬山に移り、木ノ下城を築城し城主となる。",
+          "1537年（天文6年）、織田信康は乾山の砦に城郭を造営し、犬山城として整備する。",
+          "木ノ下城は廃城され、織田信康は犬山城に拠点を移す。",
+          "1564年（永禄7年）、織田信長が犬山城に籠もる織田信清を攻める際、かつての木ノ下城跡に宿営し、犬山城攻めの拠点とする（武功夜話による）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "城の規模は、南北200メートル、東西200メートルほどの正方形であり、南方に二曲輪、三曲輪が構えられ、東側と北側に堀があったという。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98274402,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98274402"
       }
     ],
-    "status": "access_restricted"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004009": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004009",
     "lastChecked": "2026-12-09T14:45:59+00:00",
     "name": "旧富岡製糸場 鉄水溜",
@@ -156,11 +209,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004009"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004341": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004341",
     "lastChecked": "2026-12-09T14:56:15+00:00",
     "name": "旧魚梁瀬森林鉄道施設 エヤ隧道",
@@ -202,11 +257,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004341"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004379": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004379",
     "lastChecked": "2026-12-09T14:56:36+00:00",
     "name": "旧西尾家住宅 主屋",
@@ -255,11 +312,193 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004379"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004693": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004693",
+    "lastChecked": "2026-12-09T15:03:46+00:00",
+    "name": "尾﨑家住宅（鳥取県東伯郡湯梨浜町） 南蔵",
+    "nextCheck": "2026-12-11T15:03:46+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+          "尾﨑家住宅は、18世紀中期に遡る大規模な主屋をもち、仏間、土蔵群、門長屋は当地方の大規模農家の屋敷構えを伝えるものとして価値が高い。"
+        ],
+        "digest": "82e5b316358c12f481839a172a4ee3153e23269496427a6fc71111d4cc97a1dc",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+          "尾﨑家住宅は、18世紀中期に遡る大規模な主屋をもち、仏間、土蔵群、門長屋は当地方の大規模農家の屋敷構えを伝えるものとして価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+          "主屋と同時期に作庭された庭「松甫園」は名勝に指定されている。",
+          "主屋は、土間の独立柱など古い形式を残す一方、庭に面して数寄屋座敷を持つなど新しい要素も見られ、当地方の農家住宅の発展過程を示す。",
+          "尾﨑家住宅は、18世紀中期に遡る大規模な主屋をもち、仏間、土蔵群、門長屋は当地方の大規模農家の屋敷構えを伝えるものとして価値が高い。"
+        ],
+        "officialFields": {
+          "building": "南蔵",
+          "date": "18世紀中期",
+          "era": "江戸中期",
+          "structure": "土蔵造、桁行5.8m、梁間4.5m、二階建、切妻造、東面庇付、北面門附属、桟瓦葺",
+          "year": "1701-1800"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004693",
+        "schoolConnections": [
+          {
+            "evidence": "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004693"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004914": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004914",
+    "lastChecked": "2026-12-09T15:08:03+00:00",
+    "name": "旧苅田家住宅（岡山県津山市勝間田町） 新蔵",
+    "nextCheck": "2026-12-11T15:08:03+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "苅田家は江戸時代中期に当地で酒造業を始め,江戸時代末期には城下屈指の大店となり,周囲の敷地を取り込みつつ主屋の増築や土蔵群の整備がなされた。",
+          "旧苅田家住宅は,主屋の海鼠壁を用いた外観構成などが当地方における町家建築の典型を示すとともに,屋敷構えも江戸時代以降継続して営んだ酒造業の繁栄とともに発展した過程を示しており,当地方を代表する商家の住宅として,歴史的価値が高い。"
+        ],
+        "digest": "b35ee33adaf7ae808640eb06dcf9aa90d2e3924a5bd10f0ebd8d0220c320f679",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "苅田家は江戸時代中期に当地で酒造業を始め,江戸時代末期には城下屈指の大店となり,周囲の敷地を取り込みつつ主屋の増築や土蔵群の整備がなされた。",
+          "旧苅田家住宅は,主屋の海鼠壁を用いた外観構成などが当地方における町家建築の典型を示すとともに,屋敷構えも江戸時代以降継続して営んだ酒造業の繁栄とともに発展した過程を示しており,当地方を代表する商家の住宅として,歴史的価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "苅田家は江戸時代中期に当地で酒造業を始め,江戸時代末期には城下屈指の大店となり,周囲の敷地を取り込みつつ主屋の増築や土蔵群の整備がなされた。",
+          "主屋は間口の広い町家で,旧城下の町家で最大規模を誇る。",
+          "旧苅田家住宅は,主屋の海鼠壁を用いた外観構成などが当地方における町家建築の典型を示すとともに,屋敷構えも江戸時代以降継続して営んだ酒造業の繁栄とともに発展した過程を示しており,当地方を代表する商家の住宅として,歴史的価値が高い。"
+        ],
+        "officialFields": {
+          "building": "新蔵",
+          "date": "明治",
+          "era": "明治",
+          "structure": "土蔵造、桁行13.7m、梁間6.8m、二階建、切妻造、スレート葺、東面切妻屋根付、桟瓦葺",
+          "year": "1868-1912"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004914",
+        "schoolConnections": [
+          {
+            "evidence": "苅田家は江戸時代中期に当地で酒造業を始め,江戸時代末期には城下屈指の大店となり,周囲の敷地を取り込みつつ主屋の増築や土蔵群の整備がなされた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004914"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005068": {
+    "area": "山形県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005068",
+    "lastChecked": "2026-12-09T15:11:31+00:00",
+    "name": "旧柏倉家住宅 裏門",
+    "nextCheck": "2026-12-11T15:11:31+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は明治38年に現在の形に改修された。"
+        ],
+        "digest": "4cc352a5fa92c0073fc84ab7b753b56c4db174a1c8c568f7bc1da9337fdf9c0a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は明治38年に現在の形に改修された。",
+          "明治期の南東北地方における上質な農家建築として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は明治38年に現在の形に改修された。"
+        ],
+        "officialFields": {
+          "building": "裏門",
+          "date": "文化12",
+          "era": "江戸後期",
+          "structure": "木造、建築面積三・二一平方メートル、二階建、鉄板葺",
+          "year": "1815"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005068",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005068"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005475": {
+    "area": "和歌山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005475",
+    "lastChecked": "2026-12-09T15:18:58+00:00",
+    "name": "角長（加納家住宅） 土蔵",
+    "nextCheck": "2026-12-11T15:18:58+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "敷地には、幕末から明治にかけて建設された建物群が残り、醤油醸造の隆盛とともに大型化する施設の発展過程を今日に伝える。"
+        ],
+        "digest": "496a64add53dd27ac8f34ea337b06c88869d52488df756adff5d03a2ef755c79",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "敷地には、幕末から明治にかけて建設された建物群が残り、醤油醸造の隆盛とともに大型化する施設の発展過程を今日に伝える。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "敷地には、幕末から明治にかけて建設された建物群が残り、醤油醸造の隆盛とともに大型化する施設の発展過程を今日に伝える。"
+        ],
+        "officialFields": {
+          "building": "土蔵",
+          "date": "明治中期",
+          "era": "明治",
+          "structure": "土蔵造、桁行6.9m、梁間4.0m、二階建、切妻造、本瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005475",
+        "schoolConnections": [
+          {
+            "evidence": "敷地には、幕末から明治にかけて建設された建物群が残り、醤油醸造の隆盛とともに大型化する施設の発展過程を今日に伝える。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005475"
+      }
+    ],
     "status": "licensed_candidate"
   },
   "facility:guide-147-6175": {
     "area": "静岡県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-147-6175",
     "lastChecked": "2026-12-09T14:58:55+00:00",
     "name": "掛川市立大東図書館",
@@ -280,21 +519,25 @@
         "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/6443.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:hk-20261209-wakkanai": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-20261209-wakkanai",
     "lastChecked": "2026-12-09T14:44:48+00:00",
     "name": "稚内市北方記念館",
     "nextCheck": "2026-12-11T14:44:48+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-066": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-066",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "留萌市海のふるさと館",
@@ -314,17 +557,43 @@
         "structuredEvents": [],
         "title": "留萌市海のふるさと館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E7%95%99%E8%90%8C%E5%B8%82%E6%B5%B7%E3%81%AE%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%95%99%E8%90%8C%E5%B8%82%E6%B5%B7%E3%81%AE%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8",
+        "credit": "日本語版Wikipedia「留萌市海のふるさと館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "留萌市が総事業費7億6000万円を投入して1989年6月10日に開館した博物館で、建物は鉄筋コンクリート造の地下1階地上2階建て、延べ床面積は2025平方メートルとなっている。"
+        ],
+        "digest": "0c029fc6ae21b6f65fdd3c7ab40f48c265719742ab903e69b95f8d98eb43799f",
+        "historyEvidence": [
+          "留萌市が総事業費7億6000万円を投入して1989年6月10日に開館した博物館で、建物は鉄筋コンクリート造の地下1階地上2階建て、延べ床面積は2025平方メートルとなっている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "留萌市が総事業費7億6000万円を投入して1989年6月10日に開館した博物館で、建物は鉄筋コンクリート造の地下1階地上2階建て、延べ床面積は2025平方メートルとなっている。",
+          "黄金岬付近のかつては日和山やのろし台として使われていた高台上にあり、1階の常設展示室にはニシン漁で栄えた留萌の歴史などに関連する所蔵品350点が展示されていて、2階には展望ラウンジやレストランがあり日本海を展望できる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 94348517,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=94348517"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m-20261209-iwate": {
     "area": "岩手県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m-20261209-iwate",
-    "lastChecked": "2026-12-09T14:55:47+00:00",
+    "lastChecked": "2026-12-09T15:01:17+00:00",
     "name": "岩手県立博物館",
-    "nextCheck": "2026-12-09T15:55:47+00:00",
+    "nextCheck": "2026-12-13T15:01:17+00:00",
     "observations": [
       {
         "digest": "e161050e8c9fa6d9c9e24a83e42535d8c6f08a75d33cb706bfe60651393a3854",
@@ -345,13 +614,61 @@
         "structuredEvents": [],
         "title": "ご利用案内｜岩手県立博物館",
         "url": "https://www2.pref.iwate.jp/~hp0910/guide/guide.html"
+      },
+      {
+        "digest": "4c257d3e0fa9cdd6dac9a556783099fee1cee94d1b4a79f3c85bee607780f008",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www2.pref.iwate.jp/~hp0910/tenji_floor/2f-rekishi.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "展示室のご案内｜岩手県立博物館",
+        "url": "https://www2.pref.iwate.jp/~hp0910/tenji_floor/2f-rekishi.html"
+      },
+      {
+        "digest": "a5a9e63adc8736fa7364ba00df7c948d10acbe2f09133bad29b4315e4b847aae",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www2.pref.iwate.jp/~hp0910/tenji_floor/2f-bunkazai.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "展示室のご案内｜岩手県立博物館",
+        "url": "https://www2.pref.iwate.jp/~hp0910/tenji_floor/2f-bunkazai.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%89%8B%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「岩手県立博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1980年に盛岡県制百年を記念して開館した。",
+          "受賞歴 - 第2回東北建築賞（1981年度）、第9回日本建築家協会25年賞（2009年度）"
+        ],
+        "digest": "4b80280691dc77e8bd996f3f9ba29720b6699ed59a06e85bf69670158c8626a8",
+        "historyEvidence": [
+          "1980年に盛岡県制百年を記念して開館した。",
+          "屋外に、重要文化財の民家、旧佐々木家住宅、旧藤野家住宅を展示。",
+          "受賞歴 - 第2回東北建築賞（1981年度）、第9回日本建築家協会25年賞（2009年度）"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "屋外に、重要文化財の民家、旧佐々木家住宅、旧藤野家住宅を展示。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111506608,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111506608"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112186-0196": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112186-0196",
     "lastChecked": "2026-12-09T14:44:44+00:00",
     "name": "お手長山古墳",
@@ -362,13 +679,43 @@
         "requestedUrl": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/fukayashishiteinobunkazai/index.html",
         "status": "directory_only",
         "url": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/fukayashishiteinobunkazai/index.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%81%8A%E6%89%8B%E9%95%B7%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「お手長山古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1965年(昭和40年)に後円部南側から石室が発見され、須恵器提瓶や銅腕が出土したとの伝承がある。",
+          "1988年(昭和63年)に墳丘南側で発掘調査が行われ、周溝から土師器坏、須恵器甕、長頸瓶などが出土した。"
+        ],
+        "digest": "bf207c6c44b2957968b8fcec30f2198ea0af7b995e5724e7b2ff70abdf0c5dc6",
+        "historyEvidence": [
+          "お手長山古墳（おてながやまこふん）は、埼玉県深谷市の熊野古墳群内にある帆立貝形古墳である。",
+          "1965年(昭和40年)に後円部南側から石室が発見され、須恵器提瓶や銅腕が出土したとの伝承がある。",
+          "1988年(昭和63年)に墳丘南側で発掘調査が行われ、周溝から土師器坏、須恵器甕、長頸瓶などが出土した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1965年(昭和40年)に後円部南側から石室が発見され、須恵器提瓶や銅腕が出土したとの伝承がある。",
+          "現在墳丘上に石室の石材らしき角閃石安山岩が散らばっている。",
+          "1988年(昭和63年)に墳丘南側で発掘調査が行われ、周溝から土師器坏、須恵器甕、長頸瓶などが出土した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 97229994,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=97229994"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-3925": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3925",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "八王子城跡御主殿出土品",
@@ -381,6 +728,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4892/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

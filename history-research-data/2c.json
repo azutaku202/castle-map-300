@@ -2,6 +2,7 @@
   "castle:Q866621": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:Q866621",
     "lastChecked": "2026-12-09T14:47:16+00:00",
     "name": "立花山城",
@@ -14,11 +15,13 @@
         "url": "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/item_id%3A101595"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-041009-0010": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-041009-0010",
     "lastChecked": "2026-12-09T14:39:11+00:00",
     "name": "郷六城跡",
@@ -31,11 +34,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%83%B7%E5%85%AD%E5%9F%8E%E8%B7%A1%22+%E5%AE%AE%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-112186-0043": {
     "area": "埼玉県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-112186-0043",
     "lastChecked": "2026-12-09T14:55:51+00:00",
     "name": "庁鼻和城跡",
@@ -55,11 +60,13 @@
         "url": "https://www.city.fukaya.saitama.jp/rekishi_bunkazai/shinobunkazai/fukayashishiteinobunkazai/index.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-262013-0066": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-262013-0066",
     "lastChecked": "2026-12-09T14:46:00+00:00",
     "name": "石原城跡",
@@ -71,11 +78,13 @@
         "url": "https://www.city.fukuchiyama.lg.jp/uploaded/life/1169_110805_misc.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-362026-0010": {
     "area": "徳島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-362026-0010",
     "lastChecked": "2026-12-09T14:56:58+00:00",
     "name": "土佐泊城跡",
@@ -93,13 +102,40 @@
         "requestedUrl": "https://www.city.naruto.tokushima.jp/docs/2025012100140/",
         "status": "access_restricted",
         "url": "https://www.city.naruto.tokushima.jp/docs/2025012100140/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E4%BD%90%E6%B3%8A%E5%9F%8E",
+        "credit": "日本語版Wikipedia「土佐泊城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "天文年間（1532年 - 1555年）に、名東郡黒田村から板野郡土佐泊（現鳴門市）に移った森元村によって築城された。",
+          "1582年、土佐の長宗我部元親が侵攻した際は、阿波、讃岐の殆どの城が長宗我部方に落ちた中で、落城せず持ちこたえた。",
+          "森氏は阿波に入部した蜂須賀家政から福井庄など3026石を拝領し、1586年（天正14年）椿泊に移った。"
+        ],
+        "digest": "b77880fe3e73316b6e021077b0b18139cad776b151ef88d7758cb3b204920b03",
+        "historyEvidence": [
+          "天文年間（1532年 - 1555年）に、名東郡黒田村から板野郡土佐泊（現鳴門市）に移った森元村によって築城された。",
+          "1582年、土佐の長宗我部元親が侵攻した際は、阿波、讃岐の殆どの城が長宗我部方に落ちた中で、落城せず持ちこたえた。",
+          "森氏は阿波に入部した蜂須賀家政から福井庄など3026石を拝領し、1586年（天正14年）椿泊に移った。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 94287097,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=94287097"
       }
     ],
-    "status": "access_restricted"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-382060-0035": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-382060-0035",
     "lastChecked": "2026-12-09T14:57:02+00:00",
     "name": "大浜城跡",
@@ -118,11 +154,13 @@
         "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/62415.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-3066": {
     "area": "沖縄県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-3066",
     "lastChecked": "2026-12-09T14:34:27+00:00",
     "name": "玉城城跡",
@@ -144,13 +182,47 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%8E%89%E5%9F%8E%E5%9F%8E%E8%B7%A1%22+%E6%B2%96%E7%B8%84%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%9F%8E%E5%9F%8E",
+        "credit": "日本語版Wikipedia「玉城城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "築城年代は不明だが石垣の積み方から約600年前のものと推定される。"
+        ],
+        "digest": "c5c565af3e0507f0d7ddd35e61c028ca2ab144e2e0a767a581b02d0353a2ba92",
+        "historyEvidence": [
+          "築城年代は不明だが石垣の積み方から約600年前のものと推定される。",
+          "そのうち二の郭・三の郭の石垣は沖縄戦後の米軍統治下で、米軍基地「知念補給地区」 (キャンプ知念) に隣接していたため建築用石材に崩され利用されてしまっている。",
+          "現在残っているのは主郭跡の城壁、石敷などの遺構のみである。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "築城年代は不明だが石垣の積み方から約600年前のものと推定される。",
+          "そのうち二の郭・三の郭の石垣は沖縄戦後の米軍統治下で、米軍基地「知念補給地区」 (キャンプ知念) に隣接していたため建築用石材に崩され利用されてしまっている。",
+          "現在残っているのは主郭跡の城壁、石敷などの遺構のみである。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 101684632,
+        "schoolConnections": [
+          {
+            "evidence": "そのうち二の郭・三の郭の石垣は沖縄戦後の米軍統治下で、米軍基地「知念補給地区」 (キャンプ知念) に隣接していたため建築用石材に崩され利用されてしまっている。",
+            "topic": "第二次世界大戦"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=101684632"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-municipal-JMH-202193-0015": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-municipal-JMH-202193-0015",
     "lastChecked": "2026-12-09T14:59:48+00:00",
     "name": "下之城跡",
@@ -169,11 +241,13 @@
         "url": "https://www.city.tomi.nagano.jp/file/121886.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004095": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004095",
     "lastChecked": "2026-12-09T14:47:54+00:00",
     "name": "布引水源地水道施設 締切堰堤",
@@ -185,11 +259,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004095"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004232": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004232",
     "lastChecked": "2026-12-09T14:55:11+00:00",
     "name": "手塚家住宅（長野県塩尻市大字奈良井） 別棟座敷",
@@ -233,61 +309,273 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004232"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005540": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005540",
+    "lastChecked": "2026-12-09T15:20:01+00:00",
+    "name": "旧広島陸軍被服支廠倉庫施設 一一番庫",
+    "nextCheck": "2026-12-11T15:20:01+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "日露戦争後、陸軍における兵站施設の充実のため大正3年に建設された。"
+        ],
+        "digest": "0c02b1776fd69bbadcbd126a6c926bc741506fe0ddccba18d66dbadbd4bfc5db",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "日露戦争後、陸軍における兵站施設の充実のため大正3年に建設された。",
+          "柱や梁、スラブなど主な構造を鉄筋コンクリート造、外壁などを煉瓦造とする希少な建造物で、鉄筋コンクリート造として現存最古級。",
+          "特異な形状の鉄筋を用いるカーン式鉄筋コンクリートの遺構としても希少。",
+          "旧陸軍被服廠の関連施設のうち、現存唯一の遺構としても歴史的価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "柱や梁、スラブなど主な構造を鉄筋コンクリート造、外壁などを煉瓦造とする希少な建造物で、鉄筋コンクリート造として現存最古級。",
+          "特異な形状の鉄筋を用いるカーン式鉄筋コンクリートの遺構としても希少。",
+          "基礎に場所打ちコンクリート杭の嚆矢であるコンプレッソル杭を採用し、屋根はモルタル製の桟に引掛桟瓦を葺くなど、先駆的な技術を用いる。",
+          "被爆後に臨時救護所となり、以降も継続して使用されてきた被爆建物である。"
+        ],
+        "officialFields": {
+          "building": "一一番庫",
+          "date": "大正3",
+          "era": "大正",
+          "structure": "鉄筋コンクリート造及び煉瓦造、建築面積2,340.09m2、三階建、桟瓦葺",
+          "year": "1914"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005540",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005540"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003513": {
+    "area": "千葉県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003513",
+    "name": "下総小金中野牧跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E7%B7%8F%E5%B0%8F%E9%87%91%E4%B8%AD%E9%87%8E%E7%89%A7%E8%B7%A1",
+        "credit": "日本語版Wikipedia「下総小金中野牧跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "下総小金中野牧跡は、1976年（昭和41年）、地元の下津谷達男を中心に鎌ケ谷中学校の教員、生徒の協力を得て調査が行なわれ、翌年、千葉県の県指定史跡となった。"
+        ],
+        "digest": "9d37f0f483218081e7408cc72632748078ed74c7c01c33f9a67da6120d9a068e",
+        "historyEvidence": [
+          "下総小金中野牧跡は、1976年（昭和41年）、地元の下津谷達男を中心に鎌ケ谷中学校の教員、生徒の協力を得て調査が行なわれ、翌年、千葉県の県指定史跡となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 104242337,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=104242337"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2008": {
+    "area": "奈良県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2008",
+    "name": "飛鳥寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%AF%BA",
+        "credit": "日本語版Wikipedia「飛鳥寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "飛鳥寺跡 - 1966年（昭和41年）4月21日指定。"
+        ],
+        "digest": "88efbd3c0118f11be93325080d882b418121813f3d562e6e85b4b5047d5993b4",
+        "historyEvidence": [
+          "開基（創立者）は蘇我馬子で、蘇我氏の氏寺である法興寺（仏法が興隆する寺の意）の後身である。",
+          "飛鳥寺跡 - 1966年（昭和41年）4月21日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111816003,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111816003"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2872": {
+    "area": "大分県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2872",
+    "name": "築山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%AF%89%E5%B1%B1%E5%8F%A4%E5%A2%B3_%28%E5%A4%A7%E5%88%86%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「築山古墳 (大分市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "築山古墳（つきやまこふん）は、大分県大分市（旧佐賀関町）大字神崎（ほんこうざき）字浄願寺にある5世紀代（古墳時代中期）の前方後円墳である。",
+          "副葬品などから5世紀中頃と推測されている。",
+          "1932年（昭和7年）の発見後、後円部頂上に神崎八幡神社が建立され露出した石棺に玉石を充填しておりその保存方法には問題を残す。",
+          "1966年（昭和41年）には大分県教育委員会により「新産業都市建設に伴う緊急調査」が行われた。",
+          "1996年に「石棺さま祭り」と題した祭事が復活。",
+          "2005年10月に行われた第10回の祭りは大分市より「おおいた元気印まちづくり応援事業」助成金を受け規模を拡大して行われた。"
+        ],
+        "digest": "1d53de2f785e510cf5793dd574af57448d6abe92422f19480375b5c6b417d79d",
+        "historyEvidence": [
+          "築山古墳（つきやまこふん）は、大分県大分市（旧佐賀関町）大字神崎（ほんこうざき）字浄願寺にある5世紀代（古墳時代中期）の前方後円墳である。",
+          "築山古墳は、佐賀関半島の北西海岸部、丘陵端部に位置する。",
+          "著名な猫塚古墳（碧玉製鍬形石、後漢鏡片、鉄剣、鉄戈などを出土した）の東南約一キロメートルのところにある。",
+          "亀塚古墳に県下最大の座を譲っているが、総量34キログラムという大量の朱が使われているなど、当時としては最高級の豪華葬であったことが判明し、水軍をもつ海人部（海部郡）の歴史を解き明かす上で重要な遺跡と位置づけられ、調査が続けられている。",
+          "副葬品などから5世紀中頃と推測されている。",
+          "1932年（昭和7年）の発見後、後円部頂上に神崎八幡神社が建立され露出した石棺に玉石を充填しておりその保存方法には問題を残す。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "築山古墳（つきやまこふん）は、大分県大分市（旧佐賀関町）大字神崎（ほんこうざき）字浄願寺にある5世紀代（古墳時代中期）の前方後円墳である。",
+          "著名な猫塚古墳（碧玉製鍬形石、後漢鏡片、鉄剣、鉄戈などを出土した）の東南約一キロメートルのところにある。",
+          "鉄剣・鏡・管玉という「三種の神器」が発見されるなど盗掘を免れた意義は大きいが、墳丘は周辺住民によって前方部と後円部を裁断する様に道路が造成、住宅建設で前方部が削られていた為、発見時には前方後円墳の形を成していなかった。",
+          "玄武文様のある紡錘車型石製品（韓国にその起源）などが出土したが、バイパス道路建設により一部消滅。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110413248,
+        "schoolConnections": [
+          {
+            "evidence": "築山古墳（つきやまこふん）は、大分県大分市（旧佐賀関町）大字神崎（ほんこうざき）字浄願寺にある5世紀代（古墳時代中期）の前方後円墳である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110413248"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-793": {
+    "area": "神奈川県",
+    "attempts": 0,
+    "id": "facility:bunka-401-793",
+    "name": "若宮大路",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E5%AE%AE%E5%A4%A7%E8%B7%AF",
+        "credit": "日本語版Wikipedia「若宮大路」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|250px|right|1868年（明治元年）の若宮大路",
+          "1986年（昭和61年）8月10日、「鎌倉幕府の遺跡」として旧建設省と「道の日」実行委員会により制定された「日本の道100選」のひとつに選定されている。",
+          "治承4年（1180年）に伊豆で挙兵した源頼朝は、同年10月に父・源義朝が本拠としていた鎌倉に入り、三方を山に囲まれて南だけ海に面した防衛上有利なこの地に幕府を開き、都市造営を行った。",
+          "若宮大路は、寿永元年（1182年）に頼朝が京都（平安京）の朱雀大路を参考にして、鎌倉の都市計画の第一歩として、また、妻・北条政子の安産祈願のため造られたものである。",
+          "鎌倉カーニバルは交通量の増加などにより1962年（昭和37年）で中止となったが、2016年から始った鎌倉市民カーニバルが、過去のカーニバルをモチーフとして若宮大路（鎌倉駅から由比ガ浜の区間）を使ったパレードを行っている。",
+          "2016年4月25日、日本遺産構成文化財に認定。"
+        ],
+        "digest": "fa421ac453ef77c1d56be85fd604801aa375b83a4424f84c7bb541bc5bdc0c8a",
+        "historyEvidence": [
+          "thumb|250px|right|1868年（明治元年）の若宮大路",
+          "若宮大路（わかみやおおじ）は、神奈川県鎌倉市の由比ヶ浜（滑川交差点）から鶴岡八幡宮に通じる参道であり、同市の目抜き通りの一つ。",
+          "現在は神奈川県道21号横浜鎌倉線の一部で、鶴岡八幡宮前から相模湾の由比ヶ浜へと大路は一直線に延び、参道の延長は約1.8キロメートル（km）に及ぶ。",
+          "1986年（昭和61年）8月10日、「鎌倉幕府の遺跡」として旧建設省と「道の日」実行委員会により制定された「日本の道100選」のひとつに選定されている。",
+          "治承4年（1180年）に伊豆で挙兵した源頼朝は、同年10月に父・源義朝が本拠としていた鎌倉に入り、三方を山に囲まれて南だけ海に面した防衛上有利なこの地に幕府を開き、都市造営を行った。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111423039,
+        "schoolConnections": [
+          {
+            "evidence": "1986年（昭和61年）8月10日、「鎌倉幕府の遺跡」として旧建設省と「道の日」実行委員会により制定された「日本の道100選」のひとつに選定されている。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111423039"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-250-6271": {
     "area": "スロバキア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-250-6271",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "スピシュスキー城 歴史・建築展示",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-276-6302": {
     "area": "フランス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-276-6302",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "タラスコン城 公開展示",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-284-6311": {
     "area": "ベルギー",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-284-6311",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "ディナン城塞 歴史見学コース",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-285-6312": {
     "area": "ベルギー",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-285-6312",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "フランドル伯城内展示（グラーフェンステーン）",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-296-6322": {
     "area": "ルクセンブルク",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-296-6322",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "ヴィアンデン城 歴史展示センター",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hist-20261209-ak-aoyagi": {
     "area": "秋田県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-ak-aoyagi",
     "lastChecked": "2026-12-09T14:56:05+00:00",
     "name": "角館 青柳家",
@@ -301,21 +589,61 @@
         "url": "https://www.city.semboku.akita.jp/sightseeing/travel/spot/01-01bukeyashiki.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m-20261209-nagano": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m-20261209-nagano",
     "lastChecked": "2026-12-09T14:44:48+00:00",
     "name": "長野県立歴史館",
     "nextCheck": "2026-12-11T14:44:48+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%87%8E%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E9%A4%A8",
+        "credit": "日本語版Wikipedia「長野県立歴史館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1988年（昭和63年）の第二次長野県総合計画を受け、1990年（平成2年）に建設基本構想骨子が決定した。",
+          "1992年（平成4年）から建設が始まり、1994年（平成6年）11月3日（文化の日）に開館した。",
+          "総合情報、考古資料、文献史料の3部門からなり、初の企画展として、「赤い土器のクニ 弥生時代の千曲川流域の土器」が開催された。"
+        ],
+        "digest": "16ed657cd2b17711fbfcea218e7578d7bc19ca6ccfcb284c35ba6c431676e472",
+        "historyEvidence": [
+          "長野県立歴史館（ながのけんりつれきしかん、）は、長野県千曲市の科野の里歴史公園内にある公立の博物館で、他に埴科古墳群、森将軍塚古墳館、科野のムラがある。",
+          "長野県内の高速道路や新幹線建設などに伴う発掘は長野県埋蔵文化財センターが行い、考古資料の整理、報告書の発行の後、長野県立歴史館に移管され、公開されている。",
+          "収蔵資料は、展示資料2,301点、図書 119,736冊、考古資料29,204箱、文献史料291,848点（平成26年度）。",
+          "1988年（昭和63年）の第二次長野県総合計画を受け、1990年（平成2年）に建設基本構想骨子が決定した。",
+          "1992年（平成4年）から建設が始まり、1994年（平成6年）11月3日（文化の日）に開館した。",
+          "総合情報、考古資料、文献史料の3部門からなり、初の企画展として、「赤い土器のクニ 弥生時代の千曲川流域の土器」が開催された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "収蔵資料は、展示資料2,301点、図書 119,736冊、考古資料29,204箱、文献史料291,848点（平成26年度）。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110015968,
+        "schoolConnections": [
+          {
+            "evidence": "総合情報、考古資料、文献史料の3部門からなり、初の企画展として、「赤い土器のクニ 弥生時代の千曲川流域の土器」が開催された。",
+            "topic": "弥生時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110015968"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112089-0063": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112089-0063",
     "lastChecked": "2026-12-09T14:46:49+00:00",
     "name": "東の上遺跡",
@@ -328,11 +656,13 @@
         "url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/bunkakyoyo/bunkazai/shishiteibunkazai/index.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112119-0057": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112119-0057",
     "lastChecked": "2026-12-09T14:47:28+00:00",
     "name": "普寛上人の墓",
@@ -348,11 +678,13 @@
         "url": "https://www.city.honjo.lg.jp/soshiki/kyoikuiinkai/bunkazai/tantoujouhou/bunkazai/1380503567132.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1235": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1235",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "石の寝屋古墳群",
@@ -365,11 +697,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2100/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1582": {
     "area": "佐賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1582",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "志田焼の里博物館（旧志田陶磁器株式会社工場）",
@@ -382,11 +716,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2557/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2839": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2839",
     "lastChecked": "2026-12-09T14:43:04+00:00",
     "name": "竹宇遺跡出土品",
@@ -399,6 +735,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3832/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

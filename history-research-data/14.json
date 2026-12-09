@@ -2,6 +2,7 @@
   "castle:226": {
     "area": "オーストリア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:226",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "ホーエンヴェルフェン城",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%9B%E3%83%BC%E3%82%A8%E3%83%B3%E3%83%B4%E3%82%A7%E3%83%AB%E3%83%95%E3%82%A7%E3%83%B3%E5%9F%8E%22+%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A2&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212164-0009": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212164-0009",
     "lastChecked": "2026-12-09T14:45:05+00:00",
     "name": "旗本青木氏陣屋跡",
@@ -30,15 +33,17 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/e5915c0b-39a9-4633-9185-7e4eb8845fa5/resource/f4ce6e4c-26af-4daa-b31d-bbdc73f5f79c/download/212164_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-332089-0028": {
     "area": "岡山県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332089-0028",
-    "lastChecked": "2026-12-09T14:56:37+00:00",
+    "lastChecked": "2026-12-09T15:01:30+00:00",
     "name": "鬼ノ身城跡",
-    "nextCheck": "2026-12-09T15:56:37+00:00",
+    "nextCheck": "2026-12-17T15:01:30+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -54,13 +59,25 @@
         "requestedUrl": "https://www.city.soja.okayama.jp/soshiki/26/2877.html",
         "status": "directory_only",
         "url": "https://www.city.soja.okayama.jp/soshiki/26/2877.html"
+      },
+      {
+        "digest": "b4e8344c979b6adab4738b1b1d5795016abc2efba7d2a2984bde915ef19aa006",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.soja.okayama.jp/soshiki/26/2937.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "市指定_鬼ノ身城跡 - 総社市ホームページ（文化財課）",
+        "url": "https://www.city.soja.okayama.jp/soshiki/26/2937.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-332143-0038": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332143-0038",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "久世陣屋跡",
@@ -72,11 +89,13 @@
         "url": "https://www.city.maniwa.lg.jp/uploaded/attachment/37669.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-332151-0096": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332151-0096",
     "lastChecked": "2026-12-09T14:47:38+00:00",
     "name": "林野城跡",
@@ -88,11 +107,13 @@
         "url": "https://www.city.mimasaka.lg.jp/material/files/group/48/SHISITEI.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-372064-0031": {
     "area": "香川県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-372064-0031",
     "lastChecked": "2026-12-09T14:58:23+00:00",
     "name": "昼寝城跡",
@@ -110,13 +131,55 @@
         "requestedUrl": "https://www.city.sanuki.kagawa.jp/education/culture/culturalasset",
         "status": "access_restricted",
         "url": "https://www.city.sanuki.kagawa.jp/education/culture/culturalasset"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%98%BC%E5%AF%9D%E5%9F%8E",
+        "credit": "日本語版Wikipedia「昼寝城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "築城されたのは嘉吉年間（1441年-1444年）、築城主は寒川光治と伝わる。",
+          "南北朝時代から室町時代にかけて、東讃に勢力を誇っていた寒川氏は仁明天皇の頃に讃岐朝臣の姓を賜り、代々寒川郡の郡司であったために寒川氏と称するようになった。",
+          "室町時代になると長尾荘の地頭に就任し、細川氏の被官となり大内郡・寒川郡と小豆島を領し、昼寝城、引田城、虎丸城を築いた。",
+          "大永3年（1523年）、寒川郡内の境界争いを端に発する塩ノ木合戦が起こる。",
+          "大永6年（1526年）、大内氏に属する寒川氏と三好氏に属する十河氏の紛争が起こり、十河氏に加勢する三好氏は昼寝城・池内城を攻撃しようとしたが、寒川氏は先に二本杉を攻め、十河氏・三好氏を敗走させた。",
+          "天正10年（1582年）8月、長宗我部氏の岩田雲長に率いられた部隊は石田・長尾に侵攻した。"
+        ],
+        "digest": "1d4415fcd365c7321d54712e8a33b1016c0393e56c1544aea4cc19fb332e51dc",
+        "historyEvidence": [
+          "東方の南端に土塁とみられる遺構が存在する。",
+          "築城されたのは嘉吉年間（1441年-1444年）、築城主は寒川光治と伝わる。",
+          "南北朝時代から室町時代にかけて、東讃に勢力を誇っていた寒川氏は仁明天皇の頃に讃岐朝臣の姓を賜り、代々寒川郡の郡司であったために寒川氏と称するようになった。",
+          "室町時代になると長尾荘の地頭に就任し、細川氏の被官となり大内郡・寒川郡と小豆島を領し、昼寝城、引田城、虎丸城を築いた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "東方の南端に土塁とみられる遺構が存在する。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103734058,
+        "schoolConnections": [
+          {
+            "evidence": "南北朝時代から室町時代にかけて、東讃に勢力を誇っていた寒川氏は仁明天皇の頃に讃岐朝臣の姓を賜り、代々寒川郡の郡司であったために寒川氏と称するようになった。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "南北朝時代から室町時代にかけて、東讃に勢力を誇っていた寒川氏は仁明天皇の頃に讃岐朝臣の姓を賜り、代々寒川郡の郡司であったために寒川氏と称するようになった。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103734058"
       }
     ],
-    "status": "access_restricted"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-462136-0004": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-462136-0004",
     "lastChecked": "2026-12-09T14:49:01+00:00",
     "name": "赤尾木城跡",
@@ -128,41 +191,327 @@
         "url": "https://www.city.nishinoomote.lg.jp/material/files/group/87/R080401bunkazaiichiran.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004639": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004639",
+    "lastChecked": "2026-12-09T15:02:22+00:00",
+    "name": "旧鈴木家住宅（愛知県豊田市足助町） 主屋",
+    "nextCheck": "2026-12-11T15:02:22+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治前期に離れ、上蔵が建設され、明治二九年に新座敷が整えられた。"
+        ],
+        "digest": "a55baa8f578f667d098cfd37b4bd3b7d21796d78ba90b48ab15a2bca292d3470",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧鈴木家住宅(愛知県豊田市足助町) 一六棟 主屋、仏間座敷、新座敷、本座敷、井戸屋形及び釜屋、旦過寮、離れ、上蔵、米置場、新蔵、飾物蔵、米蔵、大蔵、味噌蔵、門屋、大工小屋、土地 旧鈴木家住宅は、豊田市足助伝統的建造物群保存地区の中央、旧伊那街道に面して所在する。",
+          "各建物の建設年代は、主屋が足助の安永大火後、安永五年(一七七六)に再建されたもので、仏間座敷は主屋より少し前の建設、味噌蔵は主屋と同時期の建設とみられる。",
+          "文化七年(一八一〇)に主屋西の土地を購入し、同一四年に本座敷を、文政一一年(一八二八)に旦過寮を建設した。",
+          "井戸屋形及び釜屋もこの頃の建設とみられる。",
+          "飾物蔵、大工小屋もほぼ同時期の建設とみられる。",
+          "明治前期に離れ、上蔵が建設され、明治二九年に新座敷が整えられた。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧鈴木家住宅(愛知県豊田市足助町) 一六棟 主屋、仏間座敷、新座敷、本座敷、井戸屋形及び釜屋、旦過寮、離れ、上蔵、米置場、新蔵、飾物蔵、米蔵、大蔵、味噌蔵、門屋、大工小屋、土地 旧鈴木家住宅は、豊田市足助伝統的建造物群保存地区の中央、旧伊那街道に面して所在する。",
+          "街道に北面して主屋が建ち、主屋の南面中央から南へ仏間座敷と上蔵が、南面東端から南へ井戸屋形及び釜屋、米置場、新蔵が並ぶ。",
+          "主屋の西には北から本座敷、旦過寮、離れが並ぶ。",
+          "敷地内には水路があり、川に向けて排水する。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "安永5年",
+          "era": "江戸後期",
+          "structure": "桁行15.2メートル、梁間11.0メートル、一部二階、切妻造、西面便所、茶室及び渡廊下附属、桟瓦葺",
+          "year": "1776"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004639",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004639"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004908": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004908",
+    "lastChecked": "2026-12-09T15:07:50+00:00",
+    "name": "旧苅田家住宅（岡山県津山市勝間田町） 三階蔵",
+    "nextCheck": "2026-12-11T15:07:50+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "苅田家は江戸時代中期に当地で酒造業を始め,江戸時代末期には城下屈指の大店となり,周囲の敷地を取り込みつつ主屋の増築や土蔵群の整備がなされた。",
+          "旧苅田家住宅は,主屋の海鼠壁を用いた外観構成などが当地方における町家建築の典型を示すとともに,屋敷構えも江戸時代以降継続して営んだ酒造業の繁栄とともに発展した過程を示しており,当地方を代表する商家の住宅として,歴史的価値が高い。"
+        ],
+        "digest": "528b5ca3d87bda778c9b1bfea8cddc7dd065dabb4d139eccbb9818eaba526984",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "苅田家は江戸時代中期に当地で酒造業を始め,江戸時代末期には城下屈指の大店となり,周囲の敷地を取り込みつつ主屋の増築や土蔵群の整備がなされた。",
+          "旧苅田家住宅は,主屋の海鼠壁を用いた外観構成などが当地方における町家建築の典型を示すとともに,屋敷構えも江戸時代以降継続して営んだ酒造業の繁栄とともに発展した過程を示しており,当地方を代表する商家の住宅として,歴史的価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "苅田家は江戸時代中期に当地で酒造業を始め,江戸時代末期には城下屈指の大店となり,周囲の敷地を取り込みつつ主屋の増築や土蔵群の整備がなされた。",
+          "主屋は間口の広い町家で,旧城下の町家で最大規模を誇る。",
+          "旧苅田家住宅は,主屋の海鼠壁を用いた外観構成などが当地方における町家建築の典型を示すとともに,屋敷構えも江戸時代以降継続して営んだ酒造業の繁栄とともに発展した過程を示しており,当地方を代表する商家の住宅として,歴史的価値が高い。"
+        ],
+        "officialFields": {
+          "building": "三階蔵",
+          "date": "天保3",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行6.8m、梁間4.9m、三階建、切妻造、本瓦葺、西面庇付、桟瓦葺",
+          "year": "1832"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004908",
+        "schoolConnections": [
+          {
+            "evidence": "苅田家は江戸時代中期に当地で酒造業を始め,江戸時代末期には城下屈指の大店となり,周囲の敷地を取り込みつつ主屋の増築や土蔵群の整備がなされた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004908"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004983": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004983",
+    "lastChecked": "2026-12-09T15:09:42+00:00",
+    "name": "小岩井農場施設 玉蜀黍小屋(南西棟）",
+    "nextCheck": "2026-12-11T15:09:42+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "岩井農場は,明治24年に本格的な洋式農場を目指して井上勝により開設され,共同創設者の小野義眞,岩崎彌之助を含めた各々の頭文字から小岩井農場と命名された。"
+        ],
+        "digest": "fe7ec9636006abe43fbe816acaf725f7758b96c1c8c6fdc9f5088e3edc6a52cf",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "岩井農場は,明治24年に本格的な洋式農場を目指して井上勝により開設され,共同創設者の小野義眞,岩崎彌之助を含めた各々の頭文字から小岩井農場と命名された。",
+          "小岩井農場施設は,洋式農場を目指して設立された農場の基幹施設で,本部事務所や牛舎群,サイロや四階建倉庫など,時代毎の最新技術を積極的に導入し,改良を重ねた農場システムを示す一連の建物群が良好な状態で保存されており,我が国における近代農場の発展過程を知る上で重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "小岩井農場施設は,洋式農場を目指して設立された農場の基幹施設で,本部事務所や牛舎群,サイロや四階建倉庫など,時代毎の最新技術を積極的に導入し,改良を重ねた農場システムを示す一連の建物群が良好な状態で保存されており,我が国における近代農場の発展過程を知る上で重要である。"
+        ],
+        "officialFields": {
+          "building": "玉蜀黍小屋(南西棟)",
+          "date": "明治後期",
+          "era": "明治",
+          "structure": "南西棟 木造、建築面積80.33m2、鉄板葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004983",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004983"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005063": {
+    "area": "山形県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005063",
+    "lastChecked": "2026-12-09T15:11:21+00:00",
+    "name": "旧柏倉家住宅 仏間",
+    "nextCheck": "2026-12-11T15:11:21+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は明治33年に現在の形に改修された。"
+        ],
+        "digest": "f8a469e181a365ea3cce143ba68d6b08b54116ae22140b9d6bfe5790f424c4ab",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は明治33年に現在の形に改修された。",
+          "明治期の南東北地方における上質な農家建築として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は明治33年に現在の形に改修された。"
+        ],
+        "officialFields": {
+          "building": "仏間",
+          "date": "明和4",
+          "era": "江戸後期",
+          "structure": "土蔵造、建築面積一〇八・七一平方メートル、銅板葺、南面上湯殿及び渡廊下附属、金属板葺 附・仏壇 一基",
+          "year": "1770"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005063",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005063"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-117": {
+    "area": "岩手県",
+    "attempts": 0,
+    "id": "facility:bunka-401-117",
+    "name": "無量光院跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%84%A1%E9%87%8F%E5%85%89%E9%99%A2%E8%B7%A1",
+        "credit": "日本語版Wikipedia「無量光院跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "平安時代末期に奥州一帯（現在の東北地方）に勢力を振るった奥州藤原氏は、初代清衡が中尊寺、二代基衡が毛越寺を造営した。",
+          "『吾妻鏡』文治5年9月17日（1189年10月28日）条によれば、無量光院は京都府宇治市の平等院を模して造られ、新御堂（にいみどう）と号した。",
+          "無量光院跡 - 1955年（昭和30年）3月24日、史跡から種別変更。",
+          "2004年（平成16年）9月30日および2006年（平成18年）1月26日、追加指定。"
+        ],
+        "digest": "61184b1997ed7ea394440f7c53b568dc9a5e7e2b258bbcae6c90da1fcff2de26",
+        "historyEvidence": [
+          "無量光院は、藤原秀衡が京都の平等院を模して建立した寺院であった。",
+          "当時は平等院の規模をも上回る煌びやかな寺院であったが、度重なる火災で焼失し、今日では土塁や礎石が残るのみである。",
+          "平安時代末期に奥州一帯（現在の東北地方）に勢力を振るった奥州藤原氏は、初代清衡が中尊寺、二代基衡が毛越寺を造営した。",
+          "そして三代秀衡が建立したのが無量光院である。",
+          "『吾妻鏡』文治5年9月17日（1189年10月28日）条によれば、無量光院は京都府宇治市の平等院を模して造られ、新御堂（にいみどう）と号した。",
+          "無量光院跡 - 1955年（昭和30年）3月24日、史跡から種別変更。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "当時は平等院の規模をも上回る煌びやかな寺院であったが、度重なる火災で焼失し、今日では土塁や礎石が残るのみである。",
+          "本尊は平等院と同じ阿弥陀如来で、地形や建物の配置も平等院を模したとされるが、中堂前に塼（せん）を敷き詰めている点と池に中島がある点が平等院とは異なる。",
+          "建物は全体に東向きに作られ、敷地の西には金鶏山が位置していた。",
+          "配置は庭園から見ると夕日が本堂の背後の金鶏山へと沈んでいくように設計されており、浄土思想を体現していた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111868081,
+        "schoolConnections": [
+          {
+            "evidence": "平安時代末期に奥州一帯（現在の東北地方）に勢力を振るった奥州藤原氏は、初代清衡が中尊寺、二代基衡が毛越寺を造営した。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111868081"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1792": {
+    "area": "大阪府",
+    "attempts": 0,
+    "id": "facility:bunka-401-1792",
+    "name": "大坂城跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9D%82%E5%9F%8E",
+        "credit": "日本語版Wikipedia「大坂城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "大坂城または大阪城（おおさかじょう）は、現在の大阪府大阪市中央区大阪城（上町台地の先端、摂津国東成郡生玉荘大坂）にあった、安土桃山時代に築かれ、江戸時代に再築された日本の城。",
+          "1931年に復興された天守は博物館「大阪城天守閣」となっている。",
+          "現代では多くの観光客を迎え入れ、2019年のG20大阪サミットの際には、各国首脳が大坂城を背景に記念撮影をするなど、今も歴史の中を歩んでいる。",
+          "1583年（天正11年）から1598年（慶長3年）にかけて豊臣秀吉が築いた大坂城（豊臣大坂城）の遺構は、現在多くが埋没しており、地表に見ることのできる大坂城の遺構は、1620年（元和6年）から1629年（寛永6年）にかけて徳川秀忠が大規模な修築を施した大坂城（徳川大坂城）の遺構である。",
+          "ただし、徳川大坂城本丸の地中に埋没している豊臣大坂城詰ノ丸の石垣については、2025年（令和7年）4月1日に開館した「豊臣石垣館」の地下展示室で見ることができるようになった。",
+          "天守は1931年（昭和6年）に鉄骨鉄筋コンクリート（SRC）構造で、徳川時代に再建された天守台石垣の上に資料の乏しい豊臣時代の天守閣を想像し大坂夏の陣図屏風絵などを参考に模擬復興された創作物であるが、1997年（平成9年）に国の登録有形文化財となり、博物館「大阪城天守閣」として営業している。"
+        ],
+        "digest": "59e2e8e5641f52187e485730b80031ca944611c1ea7484fff6883064d5ff2c1e",
+        "historyEvidence": [
+          "大坂城または大阪城（おおさかじょう）は、現在の大阪府大阪市中央区大阪城（上町台地の先端、摂津国東成郡生玉荘大坂）にあった、安土桃山時代に築かれ、江戸時代に再築された日本の城。",
+          "1931年に復興された天守は博物館「大阪城天守閣」となっている。",
+          "大坂城は、石山本願寺を前身とし、豊臣秀吉による築城から、大坂の陣、徳川による再建、明治期の陸軍拠点、昭和期の市民による天守復興など、数多の歴史を歩んできた。",
+          "現代では多くの観光客を迎え入れ、2019年のG20大阪サミットの際には、各国首脳が大坂城を背景に記念撮影をするなど、今も歴史の中を歩んでいる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1931年に復興された天守は博物館「大阪城天守閣」となっている。",
+          "大坂城は、石山本願寺を前身とし、豊臣秀吉による築城から、大坂の陣、徳川による再建、明治期の陸軍拠点、昭和期の市民による天守復興など、数多の歴史を歩んできた。",
+          "1583年（天正11年）から1598年（慶長3年）にかけて豊臣秀吉が築いた大坂城（豊臣大坂城）の遺構は、現在多くが埋没しており、地表に見ることのできる大坂城の遺構は、1620年（元和6年）から1629年（寛永6年）にかけて徳川秀忠が大規模な修築を施した大坂城（徳川大坂城）の遺構である。",
+          "ただし、徳川大坂城本丸の地中に埋没している豊臣大坂城詰ノ丸の石垣については、2025年（令和7年）4月1日に開館した「豊臣石垣館」の地下展示室で見ることができるようになった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111774233,
+        "schoolConnections": [
+          {
+            "evidence": "大坂城は、石山本願寺を前身とし、豊臣秀吉による築城から、大坂の陣、徳川による再建、明治期の陸軍拠点、昭和期の市民による天守復興など、数多の歴史を歩んできた。",
+            "topic": "豊臣秀吉の全国統一"
+          },
+          {
+            "evidence": "関ヶ原の戦い（慶長5年〈1600年〉9月15日）に先立つ慶長5年5月12日、大坂城から極楽橋楼門が撤去され、豊臣秀吉（慶長3年〈1598年〉没）を祀る豊国神社（京都）に、正門として寄進・移築された（旧 豊国神社 正門）。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          },
+          {
+            "evidence": "大坂城または大阪城（おおさかじょう）は、現在の大阪府大阪市中央区大阪城（上町台地の先端、摂津国東成郡生玉荘大坂）にあった、安土桃山時代に築かれ、江戸時代に再築された日本の城。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111774233"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-277-6303": {
     "area": "フランス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-277-6303",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "ディフ城内常設展示",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-91-6132": {
     "area": "長崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-91-6132",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "島原城天守閣（キリシタン史料館等）",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-Q1196273-6330": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-Q1196273-6330",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "伏見城跡出土遺物展示室",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-20261209-abashiri-local": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-20261209-abashiri-local",
     "lastChecked": "2026-12-09T14:44:35+00:00",
     "name": "網走市立郷土博物館",
@@ -178,11 +527,13 @@
         "url": "https://ja.wikipedia.org/wiki/%E7%B6%B2%E8%B5%B0%E5%B8%82%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1568": {
     "area": "佐賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1568",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "初代金ヶ江三兵衛墓碑",
@@ -195,11 +546,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2543/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3360": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3360",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "圓教寺　摩尼殿",
@@ -212,11 +565,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4348/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3503": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3503",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "矢部家住宅",
@@ -229,11 +584,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4484/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3755": {
     "area": "沖縄県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3755",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "久米村周辺の史跡・旧跡",
@@ -246,11 +603,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4732/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4139": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4139",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "慶龍寺",
@@ -263,11 +622,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5105/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4216": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4216",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "大野寺",
@@ -278,8 +639,42 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5179/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5179/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%AF%BA",
+        "credit": "日本語版Wikipedia「大野寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "伝承では白鳳9年（681年）、役小角（役行者）によって草創され、天長元年（824年）に空海（弘法大師）が堂を建立して「慈尊院弥勒寺」と称したという。",
+          "宇陀川をはさんだ対岸にある弥勒磨崖仏は、「石仏縁起」（万治2年・1659年）や「興福寺別当次第」によれば、興福寺の僧・雅縁の発願により、承元元年（1207年）から制作が開始され、同3年に後鳥羽上皇臨席のもと開眼供養が行われたものである。",
+          "寺は1900年（明治33年）の火災で全焼した。",
+          "前述のように、興福寺の僧・雅縁の発願により、承元元年（1207年）から制作が開始され、同3年に後鳥羽上皇臨席のもと開眼供養が行われたものである。",
+          "1934年（昭和9年）11月10日指定。",
+          "石仏は岩盤からの地下水の滲出等で剥落の危険があったため、1993年から1999年にかけて保存修理工事を実施。"
+        ],
+        "digest": "b5d0a9c05835609d2637ad131072f7a959b0ed98139645b4a9e628ac59b830a3",
+        "historyEvidence": [
+          "伝承では白鳳9年（681年）、役小角（役行者）によって草創され、天長元年（824年）に空海（弘法大師）が堂を建立して「慈尊院弥勒寺」と称したという。",
+          "役小角は修験道の開祖とされる伝説的要素の多い人物であり、空海が堂を建立との話も創建を宗祖に仮託した伝承とされており、創建の正確な経緯は不明である。",
+          "近くにある室生寺は興福寺系（法相宗）の僧によって創建・整備されており、大野寺の磨崖仏造立にも興福寺の僧が関係していることから見て、興福寺と関係の深い寺院であったと考えられている。",
+          "宇陀川をはさんだ対岸にある弥勒磨崖仏は、「石仏縁起」（万治2年・1659年）や「興福寺別当次第」によれば、興福寺の僧・雅縁の発願により、承元元年（1207年）から制作が開始され、同3年に後鳥羽上皇臨席のもと開眼供養が行われたものである。",
+          "寺は1900年（明治33年）の火災で全焼した。",
+          "その際、本尊をはじめとする仏像などは持ち出されたが、現存する建物はすべて火災以後のものである。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "その際、本尊をはじめとする仏像などは持ち出されたが、現存する建物はすべて火災以後のものである。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 104714034,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=104714034"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

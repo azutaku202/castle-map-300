@@ -2,6 +2,7 @@
   "castle:51": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:51",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "安土城",
@@ -12,13 +13,56 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%AE%89%E5%9C%9F%E5%9F%8E%22+%E6%BB%8B%E8%B3%80%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%9C%9F%E5%9F%8E",
+        "credit": "日本語版Wikipedia「安土城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|172px|安土城がある安土山の空中写真（1982年）ステレオ写真はこちら",
+          "1582年（天正10年）、家臣明智光秀による信長への謀反（本能寺の変）の後まもなくして何らかの原因（後述）によって焼失し、その後廃城となり、現在は石垣などの一部の遺構を残すのみだが、当時実際に城を観覧した宣教師ルイス・フロイスなどが残した記録によって、焼失前の様子をうかがい知ることができる。",
+          "日本の城の歴史という観点からは、安土城は六角氏の観音寺城を見本に総石垣で普請された城郭であり初めて石垣に天守の上がる城となった、ここで培われた築城技術が安土桃山時代から江戸時代初期にかけて相次いで日本国中に築城された近世城郭の範となった。",
+          "滋賀県は1989年（平成元年）から20年にわたって安土城の発掘調査を実施した。",
+          "調査は当初予定通り2008年（平成20年）度の予算をもって2009年に終了した。",
+          "20年間で調査が実施されたのは史跡指定面積の約20%（17ヘクタール）にとどまったが滋賀県の財政事情から事業継続には至らず、全域の調査（50年から100年必要とされる）は将来にゆだねられることとなった。"
+        ],
+        "digest": "a88e56e7c131b91b6b605d5b371b4ec9e258ae95febcd5ed40cf0d2f0bce54fc",
+        "historyEvidence": [
+          "thumb|172px|安土城がある安土山の空中写真（1982年）ステレオ写真はこちら",
+          "六角氏（近江守護）の居城観音寺城の支城を拡張整備した城。",
+          "安土城は織田信長によって現在の安土山に建造され、大型の天守（現地では「天主」と表記）を初めて持つなど威容を誇った。",
+          "この城を築城した目的は岐阜城よりも当時の日本の中央拠点であった京に近く、琵琶湖の水運も利用できるため利便性があり、加えて北陸街道から京への要衝に位置していたことから、「越前・加賀の一向一揆に備えるため」あるいは「上杉謙信への警戒のため」などと推察されている。",
+          "1582年（天正10年）、家臣明智光秀による信長への謀反（本能寺の変）の後まもなくして何らかの原因（後述）によって焼失し、その後廃城となり、現在は石垣などの一部の遺構を残すのみだが、当時実際に城を観覧した宣教師ルイス・フロイスなどが残した記録によって、焼失前の様子をうかがい知ることができる。",
+          "日本の城の歴史という観点からは、安土城は六角氏の観音寺城を見本に総石垣で普請された城郭であり初めて石垣に天守の上がる城となった、ここで培われた築城技術が安土桃山時代から江戸時代初期にかけて相次いで日本国中に築城された近世城郭の範となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "安土城は織田信長によって現在の安土山に建造され、大型の天守（現地では「天主」と表記）を初めて持つなど威容を誇った。",
+          "総奉行は丹羽長秀、普請奉行に木村高重、大工棟梁には岡部又右衛門、縄張奉行には羽柴秀吉、石奉行には西尾吉次、小沢六郎三郎、吉田平内、大西某、瓦奉行には小川祐忠、堀部佐内、青山助一があたった。",
+          "1582年（天正10年）、家臣明智光秀による信長への謀反（本能寺の変）の後まもなくして何らかの原因（後述）によって焼失し、その後廃城となり、現在は石垣などの一部の遺構を残すのみだが、当時実際に城を観覧した宣教師ルイス・フロイスなどが残した記録によって、焼失前の様子をうかがい知ることができる。",
+          "日本の城の歴史という観点からは、安土城は六角氏の観音寺城を見本に総石垣で普請された城郭であり初めて石垣に天守の上がる城となった、ここで培われた築城技術が安土桃山時代から江戸時代初期にかけて相次いで日本国中に築城された近世城郭の範となった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111253486,
+        "schoolConnections": [
+          {
+            "evidence": "日本の城の歴史という観点からは、安土城は六角氏の観音寺城を見本に総石垣で普請された城郭であり初めて石垣に天守の上がる城となった、ここで培われた築城技術が安土桃山時代から江戸時代初期にかけて相次いで日本国中に築城された近世城郭の範となった。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111253486"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:Q11390477": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:Q11390477",
     "lastChecked": "2026-12-09T14:29:14+00:00",
     "name": "八上城",
@@ -53,34 +97,124 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3419"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E4%B8%8A%E5%9F%8E",
+        "credit": "日本語版Wikipedia「八上城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "八上城（やかみじょう）は、兵庫県丹波篠山市にあった中世、室町時代から戦国時代にかけて丹波国の国人である波多野氏が本拠とした日本の城（山城）。",
+          "15世紀後半に高城山南西尾根先端部に奥谷城を築き、城下町を奥谷に置く。",
+          "16世紀前半には高城山頂に八上城を本城として築く。",
+          "弘治3年（1557年）に一度松永久秀によって城を奪われたものの、永禄9年（1566年）に元秀が奪還。",
+          "天正3年（1575年）に織田信長の命を受けた明智光秀による攻略が開始され、波多野秀治には毛利氏や赤井氏の支援があったものの兵糧攻めにより城内は困窮した。",
+          "天正7年（1579年）に落城、秀治、秀尚、秀香は捕縛されて安土城下で処刑され、波多野氏は滅亡した。"
+        ],
+        "digest": "a565c0c95dbb1e4e71464519942a7ddbabefe2cb1b69e4ea3617e474a13ceb43",
+        "historyEvidence": [
+          "八上城（やかみじょう）は、兵庫県丹波篠山市にあった中世、室町時代から戦国時代にかけて丹波国の国人である波多野氏が本拠とした日本の城（山城）。",
+          "全体的に大規模な遺構だが､織豊期の改修は主郭Iを中心とした中枢部に限定されており､帯曲輪II､IIIは規格性に乏しく、古い中世遺構を継承している。",
+          "石見の人ともされる波多野清秀が応仁の乱にて戦功をあげて永正年間に多紀郡郡代に就任した際、多紀郡朝冶山に築城して居城としたことから八上城の歴史が始まる。",
+          "15世紀後半に高城山南西尾根先端部に奥谷城を築き、城下町を奥谷に置く。",
+          "16世紀前半には高城山頂に八上城を本城として築く。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "全体的に大規模な遺構だが､織豊期の改修は主郭Iを中心とした中枢部に限定されており､帯曲輪II､IIIは規格性に乏しく、古い中世遺構を継承している。",
+          "八上城は慶長14年（1609年）に廃城になるが、古風な中世式の遺構が残る典型的な山城である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109124602,
+        "schoolConnections": [
+          {
+            "evidence": "八上城（やかみじょう）は、兵庫県丹波篠山市にあった中世、室町時代から戦国時代にかけて丹波国の国人である波多野氏が本拠とした日本の城（山城）。",
+            "topic": "室町時代の社会"
+          },
+          {
+            "evidence": "八上城（やかみじょう）は、兵庫県丹波篠山市にあった中世、室町時代から戦国時代にかけて丹波国の国人である波多野氏が本拠とした日本の城（山城）。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109124602"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:Q17213418": {
     "area": "大阪府",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:Q17213418",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T15:01:12+00:00",
     "name": "下赤坂城",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T15:01:12+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%8B%E8%B5%A4%E5%9D%82%E5%9F%8E%22+%E5%A4%A7%E9%98%AA%E5%BA%9C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/kyoiku/syakaikyoiku/bunnkazai/9112.html",
+        "status": "directory_only",
+        "url": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/kyoiku/syakaikyoiku/bunnkazai/9112.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E8%B5%A4%E5%9D%82%E5%9F%8E",
+        "credit": "日本語版Wikipedia「下赤坂城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "240px|thumb|下赤坂城址に広がる棚田（2005年9月撮影）",
+          "鎌倉時代末期より南北朝時代に存在した楠木正成の城である。",
+          "元弘元年（1331年）、倒幕計画が発覚した後醍醐天皇が笠置山で挙兵すると、楠木正成もこれに呼応して当地で挙兵。",
+          "翌元弘2年（1332年）になると、正成が当城を奪還して再挙兵したものの落城し、楠木軍は上赤坂城・千早城に後退して抗戦を続けた。",
+          "南北朝期にも南朝方の拠点となったが、延文5年（正平15年、1360年）に落城した。"
+        ],
+        "digest": "17fe8aae09d0393a4abec4651584fd26843f75ab8271ae881529dd1ca254ce03",
+        "historyEvidence": [
+          "240px|thumb|下赤坂城址に広がる棚田（2005年9月撮影）",
+          "鎌倉時代末期より南北朝時代に存在した楠木正成の城である。",
+          "元弘元年（1331年）、倒幕計画が発覚した後醍醐天皇が笠置山で挙兵すると、楠木正成もこれに呼応して当地で挙兵。",
+          "熱湯や二重塀の活用、大木の投下等の奇策を用いて鎌倉幕府軍を翻弄したと伝えられるが、にわか造りの下赤坂城は大軍の攻撃に耐え切れずに落城、正成は金剛山に潜伏した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110432969,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉時代末期より南北朝時代に存在した楠木正成の城である。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "鎌倉時代末期より南北朝時代に存在した楠木正成の城である。",
+            "topic": "南北朝の動乱"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110432969"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-122131-0040": {
     "area": "千葉県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-122131-0040",
-    "lastChecked": "2026-12-09T14:58:29+00:00",
+    "lastChecked": "2026-12-09T15:01:29+00:00",
     "name": "東金城址",
-    "nextCheck": "2026-12-09T15:58:29+00:00",
+    "nextCheck": "2026-12-17T15:01:29+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -96,13 +230,59 @@
         "requestedUrl": "https://www.city.togane.chiba.jp/soshiki/7-4-0-0-0_4.html",
         "status": "directory_only",
         "url": "https://www.city.togane.chiba.jp/soshiki/7-4-0-0-0_4.html"
+      },
+      {
+        "digest": "95cebfd15cad7cbe97fdcfc60520ffd7a0a172206cb138e25cadd86505480587",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.togane.chiba.jp/0000000463.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "市指定文化財　東金城址（とうがねじょうし） | 東金市ホームページ",
+        "url": "https://www.city.togane.chiba.jp/0000000463.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%87%91%E5%9F%8E",
+        "credit": "日本語版Wikipedia「東金城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1521年（大永元年）に戦国武将である酒井定隆と酒井隆敏が土気城から田間城を経て東金へ移り、築いたといわれる。",
+          "1590年（天正18年）の豊臣秀吉の小田原攻めの際に、酒井氏は北条氏についたため、浅野長政によって接収される。",
+          "その後、徳川家康の関東入封後の1613年（慶長18年）、東金は家康の御鷹場（鷹狩の場）となり宿泊施設として東金御殿が建てられた。",
+          "1630年（寛永7年）の徳川秀忠を最後に鷹狩はおこなわれなくなり、1671年（寛文11年）には東金御殿も取り壊された。",
+          "1521年（大永元年）に酒井定隆によって築城。",
+          "1590年（天正18年）に豊臣秀吉の関東征伐の際に廃城。"
+        ],
+        "digest": "8446952b1d1575871412a8cb47c16e2f70d5cf3c8fba02580bd73986ae0f19ea",
+        "historyEvidence": [
+          "1521年（大永元年）に戦国武将である酒井定隆と酒井隆敏が土気城から田間城を経て東金へ移り、築いたといわれる。",
+          "1590年（天正18年）の豊臣秀吉の小田原攻めの際に、酒井氏は北条氏についたため、浅野長政によって接収される。",
+          "その後、徳川家康の関東入封後の1613年（慶長18年）、東金は家康の御鷹場（鷹狩の場）となり宿泊施設として東金御殿が建てられた。",
+          "1630年（寛永7年）の徳川秀忠を最後に鷹狩はおこなわれなくなり、1671年（寛文11年）には東金御殿も取り壊された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 99749638,
+        "schoolConnections": [
+          {
+            "evidence": "1590年（天正18年）の豊臣秀吉の小田原攻めの際に、酒井氏は北条氏についたため、浅野長政によって接収される。",
+            "topic": "豊臣秀吉の全国統一"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=99749638"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152269-0055": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152269-0055",
     "lastChecked": "2026-12-09T14:58:17+00:00",
     "name": "浦沢城址",
@@ -122,15 +302,17 @@
         "url": "https://www.city.minamiuonuma.niigata.jp/docs/889.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-182052-0002": {
     "area": "福井県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-182052-0002",
-    "lastChecked": "2026-12-09T14:56:17+00:00",
+    "lastChecked": "2026-12-09T15:01:51+00:00",
     "name": "亥山城址",
-    "nextCheck": "2026-12-09T15:56:17+00:00",
+    "nextCheck": "2026-12-17T15:01:51+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -146,13 +328,25 @@
         "requestedUrl": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/shokai/bunkazai.html",
         "status": "directory_only",
         "url": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/shokai/bunkazai.html"
+      },
+      {
+        "digest": "9282a17c9d913cd9e58dc834322be72f0d8ee1479e6a3e5cf557995633607f9f",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/shokai/iyama.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "市指定史跡　亥山城址　大野市公式ウェブサイト",
+        "url": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/shokai/iyama.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-432113-0055": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-432113-0055",
     "lastChecked": "2026-12-09T14:44:59+00:00",
     "name": "温知館跡",
@@ -164,11 +358,13 @@
         "url": "https://www.city.uto.lg.jp/d?q=68bb5d3bd168605dcbfc1513b72e5d87.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003917": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003917",
     "lastChecked": "2026-12-09T14:39:59+00:00",
     "name": "深澤家住宅（長野県塩尻市大字贄川） 北蔵",
@@ -203,11 +399,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003917"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004050": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004050",
     "lastChecked": "2026-12-09T14:47:23+00:00",
     "name": "富岩運河水閘施設（中島閘門） 閘門操作室",
@@ -219,11 +417,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004050"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004260": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004260",
     "lastChecked": "2026-12-09T14:55:22+00:00",
     "name": "旧三河島汚水処分場喞筒場施設 阻水扉室（西）",
@@ -259,11 +459,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004260"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004390": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004390",
     "lastChecked": "2026-12-09T14:56:50+00:00",
     "name": "石谷家住宅 家族棟",
@@ -302,11 +504,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004390"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004442": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004442",
     "lastChecked": "2026-12-09T14:57:51+00:00",
     "name": "旧玉名干拓施設 明丑開潮受堤防",
@@ -337,11 +541,164 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004442"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005128": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005128",
+    "lastChecked": "2026-12-09T15:12:40+00:00",
+    "name": "旧遠山家住宅 裏門及び外塀",
+    "nextCheck": "2026-12-11T15:12:40+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "日興証券創立者の遠山元一が郷里に建てた邸宅で,昭和11年までに住居部分が竣工し,その後,茶室などが整備された。"
+        ],
+        "digest": "b46e224cdd8bf4bc43c0005d8843197fe096897cd631b4fc675733c8dccbcb66",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "日興証券創立者の遠山元一が郷里に建てた邸宅で,昭和11年までに住居部分が竣工し,その後,茶室などが整備された。",
+          "東棟は茅葺の大型建築で,豪農であった生家の風情を受け継ぎつつ豪壮で格調高い形式と意匠をもつ。",
+          "いずれも多様で吟味された良材が使用されており,卓越した建築技術を駆使して建築された,極めて質の高い近代和風建築として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "裏門及び外塀",
+          "date": "昭和11頃",
+          "era": "昭和",
+          "structure": "裏門 四脚門、切妻造、桟瓦葺一部銅板葺、南面供待附属 外塀 3棟 裏門北方 鉄筋コンクリート造、延長6.2m 裏門南方 鉄筋コンクリート造、折曲り延長69.9m 長屋門東方 鉄筋コンクリート造、折曲り延長42.9m、通用門を含む",
+          "year": "1936頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005128",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005128"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00004082": {
+    "area": "千葉県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00004082",
+    "name": "墨古沢遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A2%A8%E5%8F%A4%E6%B2%A2%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「墨古沢遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|250px|千葉工業大学創造工学部の八馬 智の研究室メンバーが、史跡指定地内で2024年（令和6年）10月26日に設置した旧石器時代テントの推定復元（防風対策のため骨組みのみ復元）。",
+          "墨古沢遺跡（すみふるさわいせき）は、千葉県印旛郡酒々井町墨にある、後期旧石器時代から近世にかけての複合遺跡。",
+          "1999年（平成11年）から翌2000年（平成12年）にかけて、東関東自動車道酒々井パーキングエリア上り線の拡張工事に伴って発掘調査された。",
+          "2016年（平成28年）から2017年（平成29年）にも、県道77号線改良工事に伴い発掘調査が行われた。",
+          "これらの結果、調査範囲から近世の溝状遺構や、縄文時代中期後半の60棟近い竪穴建物からなる環状集落、後期旧石器時代にあたる約3万4千年前の環状ブロック群の西側半分が検出された。",
+          "2015年（平成27年）～2017年（平成29年）度には、前回調査で検出された旧石器時代の環状ブロック群検出地点の東隣で、トレンチ調査方式による確認調査が行われ、環状ブロック群の東側半分が検出された。"
+        ],
+        "digest": "1dd5902b0b562dd5fb1c478b8612aae5f325d03143e92b74afce2492dd43e3ee",
+        "historyEvidence": [
+          "thumb|250px|千葉工業大学創造工学部の八馬 智の研究室メンバーが、史跡指定地内で2024年（令和6年）10月26日に設置した旧石器時代テントの推定復元（防風対策のため骨組みのみ復元）。",
+          "環状ブロック群は、このような簡易な住まいが、十数棟ほど環状に配置されたキャンプ跡の遺構と考えられている。",
+          "墨古沢遺跡（すみふるさわいせき）は、千葉県印旛郡酒々井町墨にある、後期旧石器時代から近世にかけての複合遺跡。",
+          "1999年（平成11年）から翌2000年（平成12年）にかけて、東関東自動車道酒々井パーキングエリア上り線の拡張工事に伴って発掘調査された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "環状ブロック群は、このような簡易な住まいが、十数棟ほど環状に配置されたキャンプ跡の遺構と考えられている。",
+          "これらの結果、調査範囲から近世の溝状遺構や、縄文時代中期後半の60棟近い竪穴建物からなる環状集落、後期旧石器時代にあたる約3万4千年前の環状ブロック群の西側半分が検出された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103996856,
+        "schoolConnections": [
+          {
+            "evidence": "これらの結果、調査範囲から近世の溝状遺構や、縄文時代中期後半の60棟近い竪穴建物からなる環状集落、後期旧石器時代にあたる約3万4千年前の環状ブロック群の西側半分が検出された。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103996856"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-235": {
+    "area": "宮城県",
+    "attempts": 0,
+    "id": "facility:bunka-401-235",
+    "name": "陸奥上街道",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%99%B8%E5%A5%A5%E4%B8%8A%E8%A1%97%E9%81%93",
+        "credit": "日本語版Wikipedia「陸奥上街道」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1773年（安永2年）の『風土記御用書出』には「上街道」と記されている。",
+          "1689年（元禄2年）、松尾芭蕉と河合曾良は平泉からの帰途、この街道を通って岩出山へ向かった。"
+        ],
+        "digest": "d331b2f2bafd97d3ed0a3baa3a31ee177360c3586a0c37c3333488b65578f2d2",
+        "historyEvidence": [
+          "1773年（安永2年）の『風土記御用書出』には「上街道」と記されている。",
+          "1689年（元禄2年）、松尾芭蕉と河合曾良は平泉からの帰途、この街道を通って岩出山へ向かった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111659475,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111659475"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2644": {
+    "area": "福岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2644",
+    "name": "女山神籠石",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E5%B1%B1%E7%A5%9E%E7%B1%A0%E7%9F%B3",
+        "credit": "日本語版Wikipedia「女山神籠石」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "8ab2a62a5b9bb5a5f172e567ce21546b4dd64b06499c197876fda35cb4e1d43a",
+        "historyEvidence": [
+          "本項目では、城域内に所在する山内古墳群（やまうちこふんぐん、国の史跡に包含）についても解説する。",
+          "福岡県南部、筑後平野・有明海沿岸部を望む古塚山（標高約190メートル）の西側斜面に築城された古代山城である。",
+          "城は古塚山に土塁を巡らすことによって構築され、谷部4ヶ所では石塁の水門が構築される。",
+          "これまでに数次の発掘調査が実施されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "城は古塚山に土塁を巡らすことによって構築され、谷部4ヶ所では石塁の水門が構築される。",
+          "埋葬施設は横穴式石室で、西北西方向（平野部方向）に開口する。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109943917,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109943917"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-155-6182": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-155-6182",
     "lastChecked": "2026-12-09T14:48:49+00:00",
     "name": "紀和鉱山資料館",
@@ -354,11 +711,13 @@
         "url": "https://www.city.kumano.lg.jp/tourism/?content=193"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:guide-171-6197": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-171-6197",
     "lastChecked": "2026-12-09T14:55:10+00:00",
     "name": "備中高松城址資料館",
@@ -372,21 +731,25 @@
         "url": "https://www.pref.okayama.lg.jp/site/kodai/628728.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:hist-20261209-shoin-home": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-shoin-home",
     "lastChecked": "2026-12-09T14:43:01+00:00",
     "name": "吉田松陰幽囚ノ旧宅",
     "nextCheck": "2026-12-11T14:43:01+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-113620-0004": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-113620-0004",
     "lastChecked": "2026-12-09T14:45:54+00:00",
     "name": "平重能の墓",
@@ -399,11 +762,13 @@
         "url": "https://www.town.minano.saitama.jp/bunkazai/machishitei/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2348": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2348",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "旧柚木家住宅(西爽亭）",
@@ -416,11 +781,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3279/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-316": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-316",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "石神遺跡",
@@ -431,13 +798,47 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/970/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/970/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「石神遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "石神遺跡（いしがみいせき）は、奈良県高市郡明日香村にある飛鳥時代の遺跡。",
+          "1902年（明治35年）-1903年（明治36年）の発掘で、須弥山石と石人像が出土した。",
+          "1981年（昭和56年）から本格的な発掘調査が始まる。",
+          "2009年（平成21年）7月、発掘調査で620年-630年頃に建てられたと見られる寺院の瓦などが出土した。"
+        ],
+        "digest": "ee791beb91427cfbdf5e136acee370186f8fe40cc77499c78fd6e778e60722e3",
+        "historyEvidence": [
+          "石神遺跡（いしがみいせき）は、奈良県高市郡明日香村にある飛鳥時代の遺跡。",
+          "飛鳥寺の北西一帯、水落遺跡に隣接しており、斉明天皇や天武天皇など複数の時代の遺構がある。",
+          "1902年（明治35年）-1903年（明治36年）の発掘で、須弥山石と石人像が出土した。",
+          "1981年（昭和56年）から本格的な発掘調査が始まる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "飛鳥寺の北西一帯、水落遺跡に隣接しており、斉明天皇や天武天皇など複数の時代の遺構がある。",
+          "斉明天皇の頃は東西の区画になっており、西側は日常生活の場、東側は掘立柱建物と共に井戸や石溝が配置されており迎賓館や饗宴施設と推定されている。",
+          "1902年（明治35年）-1903年（明治36年）の発掘で、須弥山石と石人像が出土した。",
+          "この2つは飛鳥資料館に移設展示されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 100063506,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=100063506"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-4227": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4227",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "日本山海名産図会",
@@ -450,11 +851,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5188/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4253": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4253",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "沢の鶴株式会社大石蔵 附 灘の酒造用具一式 槽場遺構",
@@ -467,11 +870,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5214/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4355": {
     "area": "和歌山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4355",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "大福山本惠寺（直川観音）",
@@ -484,6 +889,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5316/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

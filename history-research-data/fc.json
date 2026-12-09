@@ -2,6 +2,7 @@
   "castle:Q1026929": {
     "area": "長崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:Q1026929",
     "lastChecked": "2026-12-09T14:29:10+00:00",
     "name": "日野江城",
@@ -33,17 +34,66 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2783"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%87%8E%E6%B1%9F%E5%9F%8E",
+        "credit": "日本語版Wikipedia「日野江城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1995年（平成7年）より2000年（平成12年）までの間に4次にわたる発掘調査が行われた。",
+          "2015年（平成27年）頃、調査によって発見された階段遺構は埋設保存され、現在は確認できない。",
+          "本ページに掲載されている画像は2015年当時に撮影したものである。",
+          "鎌倉時代前期の建保年間（1213年1219年）に高来郡を領する藤原経澄が築城した。",
+          "江戸時代初期には晴信は4万石を領し、日野江城は島原藩の藩庁となった。",
+          "しかし、慶長17年（1612年）晴信は岡本大八事件に連座した罪により甲斐国で切腹となった。"
+        ],
+        "digest": "dbef8b7290a6f7cb1921e858fec6dc0c641b4952954df660bc652427315710f4",
+        "historyEvidence": [
+          "1995年（平成7年）より2000年（平成12年）までの間に4次にわたる発掘調査が行われた。",
+          "この際に、他には安土城にしか見られない直線階段や、海外の技術を取り入れた石組み、金箔を施した瓦などが出土した。",
+          "2015年（平成27年）頃、調査によって発見された階段遺構は埋設保存され、現在は確認できない。",
+          "本ページに掲載されている画像は2015年当時に撮影したものである。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "この際に、他には安土城にしか見られない直線階段や、海外の技術を取り入れた石組み、金箔を施した瓦などが出土した。",
+          "2015年（平成27年）頃、調査によって発見された階段遺構は埋設保存され、現在は確認できない。",
+          "現在も遺構としては現在、石垣・空堀が確認できる。",
+          "前述の発掘調査で出土した遺構は晴信の時代のものである。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98653146,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉時代前期の建保年間（1213年1219年）に高来郡を領する藤原経澄が築城した。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "貴純の時代になると半島内の諸勢力を制圧し戦国大名へと成長していった。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "江戸時代初期には晴信は4万石を領し、日野江城は島原藩の藩庁となった。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98653146"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-092053-0058": {
     "area": "栃木県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-092053-0058",
-    "lastChecked": "2026-12-09T14:59:16+00:00",
+    "lastChecked": "2026-12-09T15:01:42+00:00",
     "name": "粟野城跡",
-    "nextCheck": "2026-12-09T15:59:16+00:00",
+    "nextCheck": "2026-12-17T15:01:42+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -59,13 +109,22 @@
         "requestedUrl": "https://www.city.kanuma.tochigi.jp/0297/info-0000001784-0.html",
         "status": "directory_only",
         "url": "https://www.city.kanuma.tochigi.jp/0297/info-0000001784-0.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.kanuma.tochigi.jp/0300/info-0000001989-0.html",
+        "status": "directory_only",
+        "url": "https://www.city.kanuma.tochigi.jp/0300/info-0000001989-0.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-162019-0119": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-162019-0119",
     "lastChecked": "2026-12-09T14:45:51+00:00",
     "name": "城生城跡",
@@ -75,13 +134,49 @@
         "requestedUrl": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/007/457/bunkazaiichiran.pdf",
         "status": "non_html_manual",
         "url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/007/457/bunkazaiichiran.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E7%94%9F%E5%9F%8E",
+        "credit": "日本語版Wikipedia「城生城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "南北朝時代に斎藤左衛門大夫入道常喜が北朝方に属して功を挙げ、足利尊氏より越中国楡原保を与えられた（『仁和寺文書』）のが史料における斎藤氏の初見である。",
+          "戦国時代になるとこの地は飛騨勢の北進を防ぐ拠点として、また飛騨越中間の交易の拠点として各勢力より重要視された。"
+        ],
+        "digest": "eda37c4b5717acbceb612fd0585ce25037a41ed8b8225f35b29ecca7b96ae68a",
+        "historyEvidence": [
+          "越中国婦負郡南部を支配した斎藤氏の居城である。",
+          "南北朝時代に斎藤左衛門大夫入道常喜が北朝方に属して功を挙げ、足利尊氏より越中国楡原保を与えられた（『仁和寺文書』）のが史料における斎藤氏の初見である。",
+          "恐らくはこのころに築城されたものと思われる。",
+          "戦国時代になるとこの地は飛騨勢の北進を防ぐ拠点として、また飛騨越中間の交易の拠点として各勢力より重要視された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109977550,
+        "schoolConnections": [
+          {
+            "evidence": "南北朝時代に斎藤左衛門大夫入道常喜が北朝方に属して功を挙げ、足利尊氏より越中国楡原保を与えられた（『仁和寺文書』）のが史料における斎藤氏の初見である。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "戦国時代になるとこの地は飛騨勢の北進を防ぐ拠点として、また飛騨越中間の交易の拠点として各勢力より重要視された。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109977550"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212121-0004": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212121-0004",
     "lastChecked": "2026-12-09T14:44:44+00:00",
     "name": "土岐頼貞・頼遠の館跡（大富館跡）",
@@ -93,11 +188,13 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/a2df64b9-f337-4fa5-90e9-60a0b9568b9d/resource/bf2e6869-c81b-4a89-80cb-d2c993bddd58/download/212121_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232114-0252": {
     "area": "愛知県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232114-0252",
     "lastChecked": "2026-12-09T14:58:31+00:00",
     "name": "松平氏遺跡 松平氏館跡",
@@ -117,11 +214,13 @@
         "url": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1005361.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-322041-0039": {
     "area": "島根県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-322041-0039",
     "lastChecked": "2026-12-09T14:59:26+00:00",
     "name": "四ツ山城跡",
@@ -143,11 +242,13 @@
         "url": "https://www.city.masuda.lg.jp/soshikikarasagasu/kyoikuiinkai/bunkazaika/3/3149.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003965": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003965",
     "lastChecked": "2026-12-09T14:45:28+00:00",
     "name": "八ツ沢発電所施設 水槽余水路",
@@ -159,11 +260,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003965"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004148": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004148",
     "lastChecked": "2026-12-09T14:48:38+00:00",
     "name": "旧野﨑家住宅（岡山県倉敷市児島味野） 玄関棟",
@@ -202,11 +305,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004148"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004226": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004226",
     "lastChecked": "2026-12-09T14:55:05+00:00",
     "name": "旧三河島汚水処分場喞筒場施設 阻水扉室（東）",
@@ -250,21 +355,175 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004226"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005180": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005180",
+    "lastChecked": "2026-12-09T15:14:09+00:00",
+    "name": "旧笹浪家住宅（北海道檜山郡上ノ国町） 米蔵・文庫蔵",
+    "nextCheck": "2026-12-11T15:14:09+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "米蔵・文庫蔵は嘉永元年(1848)の建築で,平成3年に一旦解体格納された後,平成14年に復旧された。"
+        ],
+        "digest": "e3238c6a0055a89028769d3bab567fc6865cb694337e9682894984a352f54d4f",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "米蔵・文庫蔵は嘉永元年(1848)の建築で,平成3年に一旦解体格納された後,平成14年に復旧された。",
+          "土蔵造2階建,切妻造,桟瓦葺で,内部は北側の文庫蔵と南側の米蔵に区分され,屋根下地には北海道の地域的特色を示す樺葺が使われている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "土蔵造2階建,切妻造,桟瓦葺で,内部は北側の文庫蔵と南側の米蔵に区分され,屋根下地には北海道の地域的特色を示す樺葺が使われている。",
+          "北海道内の漁家の中でも旧家である笹浪家の屋敷構えを構成する重要な建物である。"
+        ],
+        "officialFields": {
+          "building": "米蔵・文庫蔵",
+          "date": "嘉永元",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行9.1m、梁間5.5m、二階建、切妻造、桟瓦葺",
+          "year": "1848"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005180",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005180"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-1032": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:bunka-102-1032",
+    "lastChecked": "2026-12-09T15:21:57+00:00",
+    "name": "吉島家住宅（岐阜県高山市大新町） 文庫倉",
+    "nextCheck": "2026-12-11T15:21:57+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "fe90800f50839161964efbab14b4e82c5459e0a1be05611416c7cfa72d92e0ae",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "建物は明治40年に建てられ、全体に立ちが比較的低く細部の表現も穏やかであり、洗練された町家の手法をみせる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "建物は明治40年に建てられ、全体に立ちが比較的低く細部の表現も穏やかであり、洗練された町家の手法をみせる。",
+          "内部は主屋と突出部からなり、吹抜け部分に縦横に組まれた梁と小屋材は見応えがある。"
+        ],
+        "officialFields": {
+          "building": "文庫倉",
+          "date": "明治40",
+          "era": "明治",
+          "structure": "土蔵造、桁行3.8m、梁間7.4m、二階建、切妻造、桟瓦葺、東面一室附属、 鉄板葺",
+          "year": "1907"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/1032",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1032"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-2132": {
+    "area": "鳥取県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2132",
+    "name": "伯耆国分寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BC%AF%E8%80%86%E5%9B%BD%E5%88%86%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「伯耆国分寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1970年（昭和45年）以来の発掘調査の結果、寺域は東西182m・南北160mの規模で寺域の周囲に溝を巡らせ、溝の内側の南側に築地塀、残り三方には土塁が築かれていることが確認された。",
+          "『続左丞抄』には948年（天暦2年）に火災で焼失したと記されており、それを裏付けるかのように塔の付近には火災時に塔が北西方向に倒れたことを示唆する焦土の堆積が残されていた。"
+        ],
+        "digest": "b9df2d64fb1303837f524f313861aa6a1ac673ac3a9fccd6d37c28e2a78a3675",
+        "historyEvidence": [
+          "1970年（昭和45年）以来の発掘調査の結果、寺域は東西182m・南北160mの規模で寺域の周囲に溝を巡らせ、溝の内側の南側に築地塀、残り三方には土塁が築かれていることが確認された。",
+          "『続左丞抄』には948年（天暦2年）に火災で焼失したと記されており、それを裏付けるかのように塔の付近には火災時に塔が北西方向に倒れたことを示唆する焦土の堆積が残されていた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1970年（昭和45年）以来の発掘調査の結果、寺域は東西182m・南北160mの規模で寺域の周囲に溝を巡らせ、溝の内側の南側に築地塀、残り三方には土塁が築かれていることが確認された。",
+          "寺域の西寄りの区域に金堂・講堂・回廊の跡が検出され、これらの南方に南門跡、寺域の東南隅に塔跡がある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 97501274,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=97501274"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2204": {
+    "area": "島根県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2204",
+    "name": "山代方墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%BB%A3%E6%96%B9%E5%A2%B3",
+        "credit": "日本語版Wikipedia「山代方墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "現在では周辺は宅地化し、1982-1983年（昭和57-58年）に測量調査が、1992年度（平成4年度）に発掘調査が実施されている。"
+        ],
+        "digest": "daa298d5bc9d972d605afa72fb76635b10aa8a369c19a8abb74cb0092b36b1e7",
+        "historyEvidence": [
+          "山代方墳（やましろほうふん）は、島根県松江市山代町にある古墳。",
+          "山代・大庭古墳群を構成する古墳の1つ。",
+          "大庭鶏塚古墳・山代二子塚古墳・山代原古墳とともに、大型後期古墳群である山代・大庭古墳群を形成する。",
+          "現在では周辺は宅地化し、1982-1983年（昭和57-58年）に測量調査が、1992年度（平成4年度）に発掘調査が実施されている。",
+          "墳丘周囲には幅5.7-7.1メートルの周溝が巡らされ、さらにその外側に幅14メートル前後の周堤帯が巡らされており、周堤帯を含めた古墳全体としては一辺81-84メートルにおよぶ。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳丘周囲には幅5.7-7.1メートルの周溝が巡らされ、さらにその外側に幅14メートル前後の周堤帯が巡らされており、周堤帯を含めた古墳全体としては一辺81-84メートルにおよぶ。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110414981,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110414981"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:m84-fuk-kasuya": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-fuk-kasuya",
     "lastChecked": "2026-12-09T14:45:18+00:00",
     "name": "粕屋町立歴史資料館",
     "nextCheck": "2026-12-11T14:45:18+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112101-0039": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112101-0039",
     "lastChecked": "2026-12-09T14:47:33+00:00",
     "name": "小山朝政の墓",
@@ -277,11 +536,13 @@
         "url": "https://www.city.kazo.lg.jp/soshiki/shougai/kankou/kazochiiki/6497.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2940": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2940",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "鬼城山（鬼ノ城）",
@@ -294,11 +555,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3933/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3876": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3876",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "メルシャンワイン資料館収蔵品",
@@ -311,21 +574,25 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4844/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:reg-20261209-mishima-treasure": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:reg-20261209-mishima-treasure",
     "lastChecked": "2026-12-09T14:45:26+00:00",
     "name": "三嶋大社宝物館",
     "nextCheck": "2026-12-11T14:45:26+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:reg-20261209-shodo-school": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:reg-20261209-shodo-school",
     "lastChecked": "2026-12-09T14:48:05+00:00",
     "name": "岬の分教場（苗羽小学校旧田浦分校校舎）",
@@ -338,6 +605,7 @@
         "url": "https://www.town.shodoshima.lg.jp/kanko/other_info/tradition/bunkazai/3488.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   }
 }

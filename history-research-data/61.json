@@ -2,6 +2,7 @@
   "castle:82": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:82",
     "lastChecked": "2026-12-09T14:55:52+00:00",
     "name": "大洲城",
@@ -22,13 +23,61 @@
         "structuredEvents": [],
         "title": "大洲城 - 大洲市観光情報 - 大洲市ホームページ",
         "url": "https://www.city.ozu.ehime.jp/site/kanko/1223.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%9F%8E",
+        "credit": "日本語版Wikipedia「大洲城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "江戸時代初期、藤堂高虎らによって大規模に修築がなされ、近世城郭としての体裁を整えた。",
+          "また、明治維新後から現在に至る地元住民の城郭への保護活動と、平成16年（2004年）に主に市民による寄付によって完成往時を忠実に木造復元した4重4階の天守も特筆すべき点である。",
+          "この地に初めて築城したのは、鎌倉時代末期に守護として国入りした伊予宇都宮氏の宇都宮豊房で、元徳3年／元弘元年（1331年）のことであると伝わる。",
+          "しかし天正13年（1585年）にはその大野直之も豊臣秀吉の意を受けた小早川隆景によって攻め滅ぼされ、その小早川隆景が35万石で伊予に入封し、大洲城は一支城となった。",
+          "その後は戸田勝隆が城主として入ったが、文禄4年（1595年）に藤堂高虎が入城すると近世の城郭として整備された。",
+          "江戸時代初期の慶長14年（1609年）には淡路の洲本から脇坂安治が転封され、この2人の時代に天守をはじめとする建造物が造営された。"
+        ],
+        "digest": "86e24f3e65b74843b091b89c0d7a2c31868721f5057cc4ef09468fc942af5f6c",
+        "historyEvidence": [
+          "伊予宇都宮氏が創建した当初は、肱川と久米川の合流点にあたる地蔵ヶ岳に築城したことから地蔵ヶ岳城と呼ばれた。",
+          "江戸時代初期、藤堂高虎らによって大規模に修築がなされ、近世城郭としての体裁を整えた。",
+          "また、明治維新後から現在に至る地元住民の城郭への保護活動と、平成16年（2004年）に主に市民による寄付によって完成往時を忠実に木造復元した4重4階の天守も特筆すべき点である。",
+          "この地に初めて築城したのは、鎌倉時代末期に守護として国入りした伊予宇都宮氏の宇都宮豊房で、元徳3年／元弘元年（1331年）のことであると伝わる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "また、明治維新後から現在に至る地元住民の城郭への保護活動と、平成16年（2004年）に主に市民による寄付によって完成往時を忠実に木造復元した4重4階の天守も特筆すべき点である。",
+          "江戸時代初期の慶長14年（1609年）には淡路の洲本から脇坂安治が転封され、この2人の時代に天守をはじめとする建造物が造営された。",
+          "苧綿櫓（肱川堤防上にある）- 1833年に再建される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110792713,
+        "schoolConnections": [
+          {
+            "evidence": "この地に初めて築城したのは、鎌倉時代末期に守護として国入りした伊予宇都宮氏の宇都宮豊房で、元徳3年／元弘元年（1331年）のことであると伝わる。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "しかし天正13年（1585年）にはその大野直之も豊臣秀吉の意を受けた小早川隆景によって攻め滅ぼされ、その小早川隆景が35万石で伊予に入封し、大洲城は一支城となった。",
+            "topic": "豊臣秀吉の全国統一"
+          },
+          {
+            "evidence": "江戸時代初期、藤堂高虎らによって大規模に修築がなされ、近世城郭としての体裁を整えた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110792713"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-1536": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-1536",
     "lastChecked": "2026-12-09T14:33:58+00:00",
     "name": "阿坂城跡",
@@ -44,13 +93,51 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%98%BF%E5%9D%82%E5%9F%8E%E8%B7%A1%22+%E4%B8%89%E9%87%8D%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%98%BF%E5%9D%82%E5%9F%8E",
+        "credit": "日本語版Wikipedia「阿坂城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "建武2年（1335年）に北畠親房が顕家・顕信・顕能の3人の息子を伴って伊勢国に入った時に南勢（伊勢国南部）にいくつか築いた城のうちの1つが阿坂城であると言われている。"
+        ],
+        "digest": "f435af5f822819b6b452a4ea1e5c9f9f256caaf38c8f7b3375b3e7034c0999d6",
+        "historyEvidence": [
+          "伊勢国司から戦国大名となった北畠氏にとって北伊勢（伊勢国北部）に対する重要な拠点であった。",
+          "難攻不落の城として名をとどろかせた時代もあったが、織田信長の命令を受けた木下藤吉郎（豊臣秀吉）に攻められ、落城した。",
+          "2つの狭長な台状地を中心に、台状地間と両端に堀切を巡らす。",
+          "建武2年（1335年）に北畠親房が顕家・顕信・顕能の3人の息子を伴って伊勢国に入った時に南勢（伊勢国南部）にいくつか築いた城のうちの1つが阿坂城であると言われている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "2つの狭長な台状地を中心に、台状地間と両端に堀切を巡らす。",
+          "堀切や土塁は現存し、南郭には阿坂城のあったことを示す石碑が建てられている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98735725,
+        "schoolConnections": [
+          {
+            "evidence": "伊勢国司から戦国大名となった北畠氏にとって北伊勢（伊勢国北部）に対する重要な拠点であった。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "難攻不落の城として名をとどろかせた時代もあったが、織田信長の命令を受けた木下藤吉郎（豊臣秀吉）に攻められ、落城した。",
+            "topic": "豊臣秀吉の全国統一"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98735725"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:site-hoshigajo": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:site-hoshigajo",
     "lastChecked": "2026-12-09T14:45:57+00:00",
     "name": "星ヶ城",
@@ -66,11 +153,13 @@
         "url": "https://www.town.shodoshima.lg.jp/gyousei/kosodate_kyoiku/bunkazai/1/5935.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004019": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004019",
     "lastChecked": "2026-12-09T14:46:51+00:00",
     "name": "旧碓氷峠鉄道施設 第二隧道",
@@ -98,11 +187,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004019"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004523": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004523",
     "lastChecked": "2026-12-09T14:59:13+00:00",
     "name": "旧三井家下鴨別邸 玄関棟",
@@ -140,21 +231,274 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004523"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-401-00003445": {
+    "area": "福井県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003445",
+    "name": "一乗谷朝倉氏遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%80%E4%B9%97%E8%B0%B7%E6%9C%9D%E5%80%89%E6%B0%8F%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「一乗谷朝倉氏遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "一乗谷朝倉氏遺跡（いちじょうだに あさくらし いせき）は、福井県福井市城戸ノ内町にある戦国時代の遺跡（日本の城）。",
+          "戦国時代に一乗谷城を中心に越前国を支配した戦国大名朝倉氏の遺跡。",
+          "2019年（令和元年）には日本遺産「400年の歴史の扉を開ける旅 〜石から読み解く中世・近世のまちづくり 越前・福井〜」の構成文化財となり、一乗谷城は日本100名城の37番に選ばれている。",
+          "戦国時代の城下町と館跡、および背後の山城から構成される。",
+          "当主館や侍屋敷、寺院、職人や商人の町屋、庭園から道路に至るまで、戦国時代の町並みがほぼ完全な姿で発掘されている。",
+          "1972年（昭和47年）4月1日 福井県教育庁朝倉氏遺跡調査研究所が設置され、本格的な発掘調査と環境整備が始まった。"
+        ],
+        "digest": "53414332b0063264e473fc259e311d99de9e14ff258ff2d62b13ed4840322203",
+        "historyEvidence": [
+          "一乗谷朝倉氏遺跡（いちじょうだに あさくらし いせき）は、福井県福井市城戸ノ内町にある戦国時代の遺跡（日本の城）。",
+          "戦国時代に一乗谷城を中心に越前国を支配した戦国大名朝倉氏の遺跡。",
+          "2019年（令和元年）には日本遺産「400年の歴史の扉を開ける旅 〜石から読み解く中世・近世のまちづくり 越前・福井〜」の構成文化財となり、一乗谷城は日本100名城の37番に選ばれている。",
+          "戦国時代の城下町と館跡、および背後の山城から構成される。",
+          "当主館や侍屋敷、寺院、職人や商人の町屋、庭園から道路に至るまで、戦国時代の町並みがほぼ完全な姿で発掘されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "当主館や侍屋敷、寺院、職人や商人の町屋、庭園から道路に至るまで、戦国時代の町並みがほぼ完全な姿で発掘されている。",
+          "礎石や庭石が次々と発掘され、その保存状態が大変良いため遺構を全面発掘することになった。",
+          "2004年（平成16年）7月18日 福井豪雨に際し付近を流れる一乗谷川が氾濫し、遺構の一部と資料館が浸水の被害を受けた。",
+          "福井県が災害復旧工事を行い、2008年（平成20年）からは福井市が朝倉館跡庭園の背後の斜面の復旧工事を行った。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111897604,
+        "schoolConnections": [
+          {
+            "evidence": "一乗谷朝倉氏遺跡（いちじょうだに あさくらし いせき）は、福井県福井市城戸ノ内町にある戦国時代の遺跡（日本の城）。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111897604"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00003645": {
+    "area": "広島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003645",
+    "name": "二子塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%AD%90%E5%A1%9A%E5%8F%A4%E5%A2%B3_%28%E7%A6%8F%E5%B1%B1%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「二子塚古墳 (福山市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "2002年から2005年にかけて福山市教育委員会により国史跡の指定をめざす発掘調査が行なわれ、墳丘と後円部にある大規模な横穴式石室などが調査されている。",
+          "2006年に「福山古墳ロード」Aコースに指定され、地元郷土史団体(備陽史探訪の会）と福山市の協働により案内板設置などの整備が行われた。",
+          "二子塚古墳 - 2009年（平成21年）7月23日指定。"
+        ],
+        "digest": "2a64cc9f53e53f744dac59c5dcf52ba69e0e0cedb6590166e35effb1c39aa28d",
+        "historyEvidence": [
+          "二子塚古墳（ふたごづかこふん）は、広島県福山市駅家町中島にある古墳。",
+          "以前から知られていた後円部の大型の横穴式石室が調査され、金銅装双龍環頭柄頭などさまざまな遺物が出土している。",
+          "2002年から2005年にかけて福山市教育委員会により国史跡の指定をめざす発掘調査が行なわれ、墳丘と後円部にある大規模な横穴式石室などが調査されている。",
+          "2006年に「福山古墳ロード」Aコースに指定され、地元郷土史団体(備陽史探訪の会）と福山市の協働により案内板設置などの整備が行われた。",
+          "二子塚古墳 - 2009年（平成21年）7月23日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "以前から知られていた後円部の大型の横穴式石室が調査され、金銅装双龍環頭柄頭などさまざまな遺物が出土している。",
+          "尾根上に位置する前方後円墳で、前方部を西南西に置いている。",
+          "2002年から2005年にかけて福山市教育委員会により国史跡の指定をめざす発掘調査が行なわれ、墳丘と後円部にある大規模な横穴式石室などが調査されている。",
+          "墳丘は裾部分に墳丘を画する狭い周濠を設けており、墳丘長は68メートル、後円部径41メートル、前方部幅30メートルの規模である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109125268,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109125268"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00004025": {
+    "area": "大阪府",
+    "attempts": 0,
+    "id": "facility:bunka-401-00004025",
+    "name": "由義寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%94%B1%E7%BE%A9%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「由義寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "文献上では、天平14年（742年）12月30日の「智識優婆塞等貢進文」に寺名・寺僧行聖名が見えることを初見とする。",
+          "国史では、『続日本紀』天平神護元年（765年）条に称徳天皇による「弓削寺」への礼仏および食封200戸の施入のことや、同書の宝亀元年（770年）条に「由義寺」の塔造立の詔のことが見える（塔の完成に関する記述はなし）。",
+          "なお、『続日本紀』に見える「竜華寺（りゅうげじ）」を弓削寺と同一寺院とする説や、文治2年（1186年）の古文書に見える「弓削寺」を当寺と同一寺院とする説もある。",
+          "由義寺跡 - 2018年（平成30年）2月13日指定。"
+        ],
+        "digest": "3eeb8c7e2dad921ae18de0872edd5c289dc110da63bb26da5fe66e968ed62fa0",
+        "historyEvidence": [
+          "文献上では、天平14年（742年）12月30日の「智識優婆塞等貢進文」に寺名・寺僧行聖名が見えることを初見とする。",
+          "国史では、『続日本紀』天平神護元年（765年）条に称徳天皇による「弓削寺」への礼仏および食封200戸の施入のことや、同書の宝亀元年（770年）条に「由義寺」の塔造立の詔のことが見える（塔の完成に関する記述はなし）。",
+          "称徳天皇・道鏡の時代には、平城京に対する西京（にしのきょう）として由義宮（ゆげのみや）も営まれている。",
+          "なお、『続日本紀』に見える「竜華寺（りゅうげじ）」を弓削寺と同一寺院とする説や、文治2年（1186年）の古文書に見える「弓削寺」を当寺と同一寺院とする説もある。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 104189772,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=104189772"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1840": {
+    "area": "大阪府",
+    "attempts": 0,
+    "id": "facility:bunka-401-1840",
+    "name": "金山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「金山古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1946年（昭和21年）、1993-1994年（平成5-6年）に発掘調査が実施されている。",
+          "この金山古墳は、古墳時代後期-終末期の6世紀末-7世紀初頭頃と推定される。"
+        ],
+        "digest": "d48ec5f5c457428d48affd40b1329a6d89990ec81393502ecbf9fe2d188ead39",
+        "historyEvidence": [
+          "金山古墳（かなやまこふん）は、大阪府南河内郡河南町芹生谷（せりゅうたに）にある古墳。",
+          "大阪府南東部、葛城山西麓の河南台地最奥部の芹生谷に築造された古墳である。",
+          "1946年（昭和21年）、1993-1994年（平成5-6年）に発掘調査が実施されている。",
+          "北丘は2段築成で直径38.6メートル、南丘は3段築成で直径55.4メートルを測り、全体では墳丘長85.8メートルを測る。",
+          "墳丘周囲には平均深さ1.4メートルの双円形の周濠が巡らされており、周濠を含めた古墳総長は104メートルを測る。",
+          "この金山古墳は、古墳時代後期-終末期の6世紀末-7世紀初頭頃と推定される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "北丘は2段築成で直径38.6メートル、南丘は3段築成で直径55.4メートルを測り、全体では墳丘長85.8メートルを測る。",
+          "墳丘外表で埴輪は認められておらず、葺石は平坦面では一面に認められるが斜面ではくびれ部西側（北丘石室付近）でのみ認められるもののそれ以外はなく、南丘3段目では列石が認められる。",
+          "墳丘周囲には平均深さ1.4メートルの双円形の周濠が巡らされており、周濠を含めた古墳総長は104メートルを測る。",
+          "埋葬施設は、南丘では未調査のため明らかでないが、北丘では両袖式の横穴式石室が構築されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110416568,
+        "schoolConnections": [
+          {
+            "evidence": "この金山古墳は、古墳時代後期-終末期の6世紀末-7世紀初頭頃と推定される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110416568"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2882": {
+    "area": "大分県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2882",
+    "name": "四日市横穴群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E6%97%A5%E5%B8%82%E6%A8%AA%E7%A9%B4%E7%BE%A4",
+        "credit": "日本語版Wikipedia「四日市横穴群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "古墳時代後期には、埋葬者の階層が拡大し、数十から数百の墳墓が一か所に集まった群集墳が造られるようになった。",
+          "6世紀後半から7世紀にかけて築造されたものと推定されている。"
+        ],
+        "digest": "fe28eca34f80b6459f1c140bb5c7db7e049a40d3a05ce97af03cbc00300145ce",
+        "historyEvidence": [
+          "古墳時代後期には、埋葬者の階層が拡大し、数十から数百の墳墓が一か所に集まった群集墳が造られるようになった。",
+          "6世紀後半から7世紀にかけて築造されたものと推定されている。",
+          "横穴群は古くから知られていて開口しているものが多く、組織的な発掘調査も行われていないため、埋葬の態様や副葬品などについてはよく分かっていない。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 90023729,
+        "schoolConnections": [
+          {
+            "evidence": "古墳時代後期には、埋葬者の階層が拡大し、数十から数百の墳墓が一か所に集まった群集墳が造られるようになった。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=90023729"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-450": {
+    "area": "茨城県",
+    "attempts": 0,
+    "id": "facility:bunka-401-450",
+    "name": "小幡北山埴輪製作遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B9%A1%E5%8C%97%E5%B1%B1%E5%9F%B4%E8%BC%AA%E8%A3%BD%E4%BD%9C%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「小幡北山埴輪製作遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "小幡北山埴輪製作遺跡（おばたきたやまはにわせいさくいせき）は、茨城県茨城町にある古墳時代の遺跡。",
+          "遺跡の発見は1953年（昭和28年）に遡り、入植者の開墾に伴って多量の埴輪が出土したことにより、研究者の知るところとなった。"
+        ],
+        "digest": "f234af55138a9f76cdd0c70fe79cdeeeecd6b66aee4ee984cd821443ca918860",
+        "historyEvidence": [
+          "小幡北山埴輪製作遺跡（おばたきたやまはにわせいさくいせき）は、茨城県茨城町にある古墳時代の遺跡。",
+          "遺跡の発見は1953年（昭和28年）に遡り、入植者の開墾に伴って多量の埴輪が出土したことにより、研究者の知るところとなった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "遺跡の発見は1953年（昭和28年）に遡り、入植者の開墾に伴って多量の埴輪が出土したことにより、研究者の知るところとなった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109982549,
+        "schoolConnections": [
+          {
+            "evidence": "小幡北山埴輪製作遺跡（おばたきたやまはにわせいさくいせき）は、茨城県茨城町にある古墳時代の遺跡。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109982549"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-293-6319": {
     "area": "リヒテンシュタイン",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-293-6319",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "Old Cinema（Fürstliche Momente）",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112011-0006": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112011-0006",
     "lastChecked": "2026-12-09T14:44:40+00:00",
     "name": "小仙波貝塚",
@@ -167,11 +511,13 @@
         "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2671": {
     "area": "山形県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2671",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "紅の蔵及び収蔵資料（旧長谷川家）",
@@ -184,11 +530,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3664/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3591": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3591",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "塩飽勤番所",
@@ -199,8 +547,49 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4572/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4572/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E9%A3%BD%E5%8B%A4%E7%95%AA%E6%89%80",
+        "credit": "日本語版Wikipedia「塩飽勤番所」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "塩飽諸島は江戸時代に人名（にんみょう）と呼ばれる幕府の御用船方の集まりによって自治が許されており、その中から選ばれた年寄がこの勤番所において政務（島務）を行った。",
+          "建物は寛政10年（1798年）に建築された歴史あるもので、万延元年（1860年）に改築された後、旧本島村役場等に利用された。",
+          "1684年（貞享元年）勘定奉行の通達により、以後朱印状がなくても島中支配が認められた。",
+          "1798年（寛政10年）勤番所を築造。",
+          "1860年（万延元年）勤番所を改築。",
+          "1890年（明治23年）町村制により本島村が成立。"
+        ],
+        "digest": "fe038ccfee56668ed5066a274cbc2aa900e82c7ab6cc6dd1f0a6d9c2e22f3f64",
+        "historyEvidence": [
+          "現在では塩飽水軍の歴史を展示した資料館になっている。",
+          "塩飽諸島は江戸時代に人名（にんみょう）と呼ばれる幕府の御用船方の集まりによって自治が許されており、その中から選ばれた年寄がこの勤番所において政務（島務）を行った。",
+          "建物は寛政10年（1798年）に建築された歴史あるもので、万延元年（1860年）に改築された後、旧本島村役場等に利用された。",
+          "建物は史跡指定の後に全面改修を行い改築前の姿に復元され、現在は資料館として公開されている。",
+          "1684年（貞享元年）勘定奉行の通達により、以後朱印状がなくても島中支配が認められた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在では塩飽水軍の歴史を展示した資料館になっている。",
+          "建物は寛政10年（1798年）に建築された歴史あるもので、万延元年（1860年）に改築された後、旧本島村役場等に利用された。",
+          "建物は史跡指定の後に全面改修を行い改築前の姿に復元され、現在は資料館として公開されている。",
+          "南面する長屋門には番人部屋が付設し、主屋は入母屋造りで、詰め所は裏にあり、北西部の中庭には朱印庫が建てられている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 92514728,
+        "schoolConnections": [
+          {
+            "evidence": "塩飽諸島は江戸時代に人名（にんみょう）と呼ばれる幕府の御用船方の集まりによって自治が許されており、その中から選ばれた年寄がこの勤番所において政務（島務）を行った。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=92514728"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

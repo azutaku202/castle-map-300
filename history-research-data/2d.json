@@ -2,6 +2,7 @@
   "castle:298": {
     "area": "ロシア",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:298",
     "lastChecked": "2026-12-09T14:56:29+00:00",
     "name": "カザンのクレムリン",
@@ -21,11 +22,13 @@
         "url": "https://whc.unesco.org/en/list/980/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-035220-0005": {
     "area": "岩手県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-035220-0005",
     "lastChecked": "2026-12-09T14:58:37+00:00",
     "name": "典膳館跡",
@@ -45,11 +48,13 @@
         "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/036/100/05.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-083101-0021": {
     "area": "茨城県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-083101-0021",
     "lastChecked": "2026-12-09T14:57:54+00:00",
     "name": "孫根城跡",
@@ -74,11 +79,13 @@
         "url": "https://www.town.shirosato.lg.jp/kyouikuiinkai/bunkazai-shiryoukan/machishitei-bukazai/shiseki/page000049.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-102016-0041": {
     "area": "群馬県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-102016-0041",
     "lastChecked": "2026-12-09T14:56:00+00:00",
     "name": "室沢砦跡",
@@ -98,28 +105,39 @@
         "url": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/bunkazaihogo/gyomu/3/2/5106.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-113433-0053": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-113433-0053",
-    "lastChecked": "2026-12-09T14:39:46+00:00",
+    "lastChecked": "2026-12-09T15:01:00+00:00",
     "name": "中城跡",
-    "nextCheck": "2026-12-11T14:39:46+00:00",
+    "nextCheck": "2026-12-13T15:01:00+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%AD%E5%9F%8E%E8%B7%A1%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.ogawa.saitama.jp/gyosei/sosiki/17/12/1/756.html",
+        "status": "directory_only",
+        "url": "https://www.town.ogawa.saitama.jp/gyosei/sosiki/17/12/1/756.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152251-0023": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152251-0023",
     "lastChecked": "2026-12-09T14:55:58+00:00",
     "name": "中子沢要害山城跡",
@@ -144,11 +162,13 @@
         "url": "https://www.city.uonuma.lg.jp/site/bunkazai/1038128.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-205621-0013": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-205621-0013",
     "lastChecked": "2026-12-09T14:57:55+00:00",
     "name": "日向城跡",
@@ -170,11 +190,13 @@
         "url": "https://www.vill.kijimadaira.lg.jp/docs/2013030100150/"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-221309-0194": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-221309-0194",
     "lastChecked": "2026-12-09T14:39:47+00:00",
     "name": "高根城跡",
@@ -185,30 +207,77 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%AB%98%E6%A0%B9%E5%9F%8E%E8%B7%A1%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A0%B9%E5%9F%8E_%28%E9%81%A0%E6%B1%9F%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「高根城 (遠江国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "| build_y = 応永21年（1414年）。",
+          "1982年（昭和57年）2月16日、浜松市指定史跡となる。",
+          "発掘調査をもとに城郭の復元整備が行われ、2001年（平成13年）、本曲輪（ほんくるわ）部分に、井楼櫓（せいろうやぐら）、主殿、城門、土塀、木塀が木造復元された。",
+          "応永21年（1414年）、後醍醐天皇の孫・尹良親王を守るため、地元豪族・奥山金吾正定則によって築かれたとされる。",
+          "戦国時代には駿河今川氏に属したが、今川義元が桶狭間の戦いで敗退すると、武田信玄や徳川家康の勢力が及ぶようになる。",
+          "永禄12年（1569年）城主・奥山民部少輔貞益のとき、姻戚関係にあった信州遠山氏に攻められ落城した。"
+        ],
+        "digest": "5e082cdd27f53784dd4da33e99c9ba5354bf03392566962de3473a63998497ae",
+        "historyEvidence": [
+          "| build_y = 応永21年（1414年）。",
+          "1982年（昭和57年）2月16日、浜松市指定史跡となる。",
+          "発掘調査をもとに城郭の復元整備が行われ、2001年（平成13年）、本曲輪（ほんくるわ）部分に、井楼櫓（せいろうやぐら）、主殿、城門、土塀、木塀が木造復元された。",
+          "城跡では武田時代の山城の様子を見ることができるほか、浜松市水窪民俗資料館には、高根城についての展示がある。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "発掘調査をもとに城郭の復元整備が行われ、2001年（平成13年）、本曲輪（ほんくるわ）部分に、井楼櫓（せいろうやぐら）、主殿、城門、土塀、木塀が木造復元された。",
+          "城跡では武田時代の山城の様子を見ることができるほか、浜松市水窪民俗資料館には、高根城についての展示がある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109569509,
+        "schoolConnections": [
+          {
+            "evidence": "戦国時代には駿河今川氏に属したが、今川義元が桶狭間の戦いで敗退すると、武田信玄や徳川家康の勢力が及ぶようになる。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109569509"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-304280-0010": {
     "area": "和歌山県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-304280-0010",
-    "lastChecked": "2026-12-09T14:39:50+00:00",
+    "lastChecked": "2026-12-09T15:00:51+00:00",
     "name": "佐部城跡",
-    "nextCheck": "2026-12-11T14:39:50+00:00",
+    "nextCheck": "2026-12-13T15:00:51+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BD%90%E9%83%A8%E5%9F%8E%E8%B7%A1%22+%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kushimoto.wakayama.jp/gyosei/kushimoto-town/files/yoran_shiryo_2022.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.town.kushimoto.wakayama.jp/gyosei/kushimoto-town/files/yoran_shiryo_2022.pdf"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-322016-0088": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-322016-0088",
     "lastChecked": "2026-12-09T14:48:51+00:00",
     "name": "金山(坂口)要害山城",
@@ -221,11 +290,13 @@
         "url": "https://www.city.matsue.lg.jp/kanko_bunka_sports/rekishi_bunkazai/4/1/9694.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-462080-0044": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-462080-0044",
     "lastChecked": "2026-12-09T14:46:07+00:00",
     "name": "木牟礼城跡（きのむれじょうあと）",
@@ -255,11 +326,13 @@
         "url": "https://www.city.kagoshima-izumi.lg.jp/page/page_40030.html"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-462217-0024": {
     "area": "鹿児島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-462217-0024",
     "lastChecked": "2026-12-09T14:58:27+00:00",
     "name": "松山城跡",
@@ -295,11 +368,13 @@
         "url": "https://www.city.shibushi.lg.jp/soshiki/22/1455.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003907": {
     "area": "青森県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003907",
     "lastChecked": "2026-12-09T14:39:56+00:00",
     "name": "旧津島家住宅 煉瓦塀　（南方）",
@@ -317,21 +392,206 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%97%A7%E6%B4%A5%E5%B3%B6%E5%AE%B6%E4%BD%8F%E5%AE%85+%E7%85%89%E7%93%A6%E5%A1%80%E3%80%80%EF%BC%88%E5%8D%97%E6%96%B9%EF%BC%89%22+%E9%9D%92%E6%A3%AE%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-399": {
+    "area": "栃木県",
+    "attempts": 0,
+    "id": "facility:bunka-102-399",
+    "name": "旧下野煉化製造会社煉瓦窯",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%97%A7%E4%B8%8B%E9%87%8E%E7%85%89%E5%8C%96%E8%A3%BD%E9%80%A0%E4%BC%9A%E7%A4%BE%E7%85%89%E7%93%A6%E7%AA%AF",
+        "credit": "日本語版Wikipedia「旧下野煉化製造会社煉瓦窯」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "明治21年（1888年）10月、赤煉瓦（レンガ）製造のために「下野煉化製造会社」が設立された。",
+          "明治22年（1889年）には、野木村大手箱で赤煉瓦の製造が開始される。",
+          "当初、赤煉瓦焼成窯は登り窯1基だけであったが、明治23年（1890年）6月10日に、「ホフマン式輪窯」と呼ばれる当時最新鋭の煉瓦窯（東窯）が完成し、続いて、明治25年には同じホフマン式の西窯が完成して、赤煉瓦製造が本格的に開始された。",
+          "明治26年（1893年）、株式会社に移行して、社名を「下野煉化株式会社」に改め、理事長は馬越恭平に交代した。",
+          "赤煉瓦の生産量は、明治27年（1894年）には475万個、明治28年（1895年）には563万個、明治29年（1896年）には619万5千個と増大し、以後、大正期・昭和期にわたり、工場や鉄道建設のために赤煉瓦を供給した。",
+          "昭和46年（1971年）、社名を「株式会社シモレン」に改め、昭和47年（1972年）に需要の衰退により、赤煉瓦製造販売が中止された。"
+        ],
+        "digest": "dc0f78fb71690b66900651fc9297c33ffcdd7a23722424a684c09378e8d207d3",
+        "historyEvidence": [
+          "旧下野煉化製造会社煉瓦窯（きゅうしもつけれんがせいぞうがいしゃれんががま）は、栃木県下都賀郡野木町野木にある近代化遺産であり、赤煉瓦の製造に用いられた設備である。",
+          "明治21年（1888年）10月、赤煉瓦（レンガ）製造のために「下野煉化製造会社」が設立された。",
+          "出資者は、三井物産の三井武之助・益田孝・馬越恭平を中心とし、旧古河藩主土井利与や古河城下の豪商・丸山定之助らも参加した。",
+          "明治22年（1889年）には、野木村大手箱で赤煉瓦の製造が開始される。",
+          "当初、赤煉瓦焼成窯は登り窯1基だけであったが、明治23年（1890年）6月10日に、「ホフマン式輪窯」と呼ばれる当時最新鋭の煉瓦窯（東窯）が完成し、続いて、明治25年には同じホフマン式の西窯が完成して、赤煉瓦製造が本格的に開始された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "旧下野煉化製造会社煉瓦窯（きゅうしもつけれんがせいぞうがいしゃれんががま）は、栃木県下都賀郡野木町野木にある近代化遺産であり、赤煉瓦の製造に用いられた設備である。",
+          "明治21年（1888年）10月、赤煉瓦（レンガ）製造のために「下野煉化製造会社」が設立された。",
+          "明治22年（1889年）には、野木村大手箱で赤煉瓦の製造が開始される。",
+          "隣接する旧谷中村（現在は渡良瀬遊水地）では、原料となる良質な粘土が産出し、思川・渡良瀬川の水運により、製品輸送も容易であったため、煉瓦製造に適した立地であった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111712317,
+        "schoolConnections": [
+          {
+            "evidence": "出資者は、三井物産の三井武之助・益田孝・馬越恭平を中心とし、旧古河藩主土井利与や古河城下の豪商・丸山定之助らも参加した。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "赤煉瓦の生産量は、明治27年（1894年）には475万個、明治28年（1895年）には563万個、明治29年（1896年）には619万5千個と増大し、以後、大正期・昭和期にわたり、工場や鉄道建設のために赤煉瓦を供給した。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111712317"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-103-00000088": {
+    "area": "福岡県",
+    "attempts": 0,
+    "id": "facility:bunka-103-00000088",
+    "name": "八女市黒木",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%A5%B3%E5%B8%82%E9%BB%92%E6%9C%A8",
+        "credit": "日本語版Wikipedia「八女市黒木」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1587年（天正15年）に、矢部川と笠原川の合流点の北西にある素盞鳴神社を起点に現在の下町が形成され、その後東側に延びるように中町と上町が形成された。",
+          "その際に中井手用水が整備され、1714年（正徳4年）に黒木廻水路が整備された。",
+          "2009年（平成21年）6月30日、黒木町黒木として重要伝統的建造物群保存地区に選定された。",
+          "2010年（平成22年）2月1日に市町村合併により黒木町が八女市に編入されたため、登録名が八女市黒木となった。"
+        ],
+        "digest": "56a1c04408cd8338322e95cd55f6b94c7c40abad49741ede1307b3ba0c44fdcb",
+        "historyEvidence": [
+          "八女市（旧：八女郡黒木町）黒木は、猫尾城の城下町として定着し、廃城後は豊富な山産物を扱う久留米藩の在郷町として発展した。",
+          "1587年（天正15年）に、矢部川と笠原川の合流点の北西にある素盞鳴神社を起点に現在の下町が形成され、その後東側に延びるように中町と上町が形成された。",
+          "その際に中井手用水が整備され、1714年（正徳4年）に黒木廻水路が整備された。",
+          "明治後期から大正になると、真壁造や洋風建築も見られるようになった。",
+          "2009年（平成21年）6月30日、黒木町黒木として重要伝統的建造物群保存地区に選定された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "その際に中井手用水が整備され、1714年（正徳4年）に黒木廻水路が整備された。",
+          "町家は居蔵造と呼ばれるもので、入母屋造で妻入りの二階建て、浅瓦葺の屋根が基本となっている。",
+          "外壁は軒裏まで漆喰で塗り込められており防火性の高い。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109956215,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109956215"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-103-00000110": {
+    "area": "鳥取県",
+    "attempts": 0,
+    "id": "facility:bunka-103-00000110",
+    "name": "大山町所子",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E7%94%BA%E6%89%80%E5%AD%90",
+        "credit": "日本語版Wikipedia「大山町所子」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "江戸時代中期に集落の南東にカミ、北西にシモの2つの集落群が形成され、近世に入り役場や小学校が置かれた。",
+          "2013年12月27日に重要伝統的建造物群保存地区に選定された。"
+        ],
+        "digest": "3bba7a472d2cc932f577b89ff7f594086c8373657a93ba4340bbd5ac0610bb79",
+        "historyEvidence": [
+          "大山町所子は、大山の北麓に広がる扇状地上にあり、大山から流れる阿弥陀川から引いた水路を利用した田畑を主要産業として発展した農村集落である。",
+          "集落内を通る大山への参詣道である坊領道沿いには、重要文化財に選定されている門脇家住宅があり、これらを含めた近世から昭和初期にかけて建築された大規模な主屋や附属屋等からなる農家の家屋群と、集落内をめぐる水路や田畑等が一体となった伯耆地方の伝統的な農村景観を形成している。",
+          "江戸時代中期に集落の南東にカミ、北西にシモの2つの集落群が形成され、近世に入り役場や小学校が置かれた。",
+          "2013年12月27日に重要伝統的建造物群保存地区に選定された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "大山町所子は、大山の北麓に広がる扇状地上にあり、大山から流れる阿弥陀川から引いた水路を利用した田畑を主要産業として発展した農村集落である。",
+          "集落内を通る大山への参詣道である坊領道沿いには、重要文化財に選定されている門脇家住宅があり、これらを含めた近世から昭和初期にかけて建築された大規模な主屋や附属屋等からなる農家の家屋群と、集落内をめぐる水路や田畑等が一体となった伯耆地方の伝統的な農村景観を形成している。",
+          "家屋は道に主軸方向を沿わせた主屋、その周囲に長屋門や厩舎や蔵などが建てられている。",
+          "主屋の多くは切妻造の平屋か建ちの低い二階建となっている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109969485,
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代中期に集落の南東にカミ、北西にシモの2つの集落群が形成され、近世に入り役場や小学校が置かれた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109969485"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-570": {
+    "area": "群馬県",
+    "attempts": 0,
+    "id": "facility:bunka-401-570",
+    "name": "保渡田古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BF%9D%E6%B8%A1%E7%94%B0%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「保渡田古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "築造年代は、5世紀代の後半も終わりに近い頃から6世紀前半代にかけてであり、二子山古墳・八幡塚古墳・薬師塚古墳の順に造営されたと推定されている。",
+          "保渡田古墳群 - 1985年（昭和60年）9月3日指定、2003年（平成15年）8月27日に史跡範囲の追加指定。"
+        ],
+        "digest": "f950df8fdade9a76c9111ea568e6a479bf4175b2460eff7437c5b3555c784a7d",
+        "historyEvidence": [
+          "保渡田古墳群（ほどたこふんぐん / ほとだこふんぐん）は、群馬県高崎市保渡田町・井出町にある古墳群。",
+          "本古墳群は、榛名山の南麓の保渡田・井出の地に分布しており、二子山古墳・八幡塚古墳・薬師塚古墳の三基の大型前方後円墳が残っている。",
+          "群の西南部に最大規模の二子山古墳があり、その東北方に八幡塚古墳、その西北西に薬師塚古墳がある。",
+          "築造年代は、5世紀代の後半も終わりに近い頃から6世紀前半代にかけてであり、二子山古墳・八幡塚古墳・薬師塚古墳の順に造営されたと推定されている。",
+          "保渡田古墳群 - 1985年（昭和60年）9月3日指定、2003年（平成15年）8月27日に史跡範囲の追加指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "本古墳群は、榛名山の南麓の保渡田・井出の地に分布しており、二子山古墳・八幡塚古墳・薬師塚古墳の三基の大型前方後円墳が残っている。",
+          "出土品や遺跡についての情報は、隣接するかみつけの里博物館で公開・展示されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 104851439,
+        "schoolConnections": [
+          {
+            "evidence": "本古墳群は、榛名山の南麓の保渡田・井出の地に分布しており、二子山古墳・八幡塚古墳・薬師塚古墳の三基の大型前方後円墳が残っている。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=104851439"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-Q11429498-6378": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-Q11429498-6378",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "壬生町立歴史民俗資料館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-20261209-nibutani": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-20261209-nibutani",
     "lastChecked": "2026-12-09T14:45:51+00:00",
     "name": "平取町立二風谷アイヌ文化博物館",
@@ -344,11 +604,13 @@
         "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:m33": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m33",
     "lastChecked": "2026-12-09T14:48:17+00:00",
     "name": "兵庫県立歴史博物館",
@@ -371,13 +633,40 @@
         "structuredEvents": [],
         "title": "兵庫県立歴史博物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「兵庫県立歴史博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "e181f22f7b0fca03df12e78fab6df2e4371485a933130299fec1b9dcf4fabffd",
+        "historyEvidence": [
+          "所在地は姫路城址内中曲輪の武家屋敷跡で、好古園、姫路市立美術館、姫路市立動物園、姫路文学館などの文化施設が集まるエリアにある。",
+          "建物は近代建築家丹下健三により現代の城をイメージして設計された。",
+          "常設展示室では原始から近現代に至るまでの兵庫県の歴史を中心に展示するとともに、姫路城をはじめとする日本全国の城郭を、建築・歴史・城下町等様々な視点から紹介している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "所在地は姫路城址内中曲輪の武家屋敷跡で、好古園、姫路市立美術館、姫路市立動物園、姫路文学館などの文化施設が集まるエリアにある。",
+          "建物は近代建築家丹下健三により現代の城をイメージして設計された。",
+          "常設展示室では原始から近現代に至るまでの兵庫県の歴史を中心に展示するとともに、姫路城をはじめとする日本全国の城郭を、建築・歴史・城下町等様々な視点から紹介している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 104600169,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=104600169"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m82-sakura-hotta": {
     "area": "千葉県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m82-sakura-hotta",
     "lastChecked": "2026-12-09T14:59:39+00:00",
     "name": "旧堀田邸（さくら庭園）",
@@ -408,11 +697,13 @@
         "url": "https://www.city.sakura.lg.jp/soshiki/bunkaka/bunkazai/sisetsu/hotta/3615.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m84-fukuoka-miyako": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-fukuoka-miyako",
     "lastChecked": "2026-12-09T14:55:29+00:00",
     "name": "みやこ町歴史民俗博物館",
@@ -433,11 +724,13 @@
         "url": "https://museum.bunka.go.jp/guide/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-252018-0008": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-252018-0008",
     "lastChecked": "2026-12-09T14:45:08+00:00",
     "name": "石山貝塚",
@@ -448,13 +741,48 @@
         "requestedUrl": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx",
         "status": "unavailable",
         "url": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B1%B1%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「石山貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "サムネイル|石山観光会館にある標本（2024年10月）",
+          "石山貝塚（いしやまかいづか）は、滋賀県大津市石山寺3丁目2-28の、石光山石山寺山門付近に所在する縄文時代の貝塚。",
+          "1940年（昭和15年）に発見され、1959年（昭和34年）まで6回の発掘調査が行われた。"
+        ],
+        "digest": "b792f6fc3721c0752a81295aab1c1d1b575f2339dfe5b33d6471a220c181ad0c",
+        "historyEvidence": [
+          "サムネイル|石山観光会館にある標本（2024年10月）",
+          "石山貝塚（いしやまかいづか）は、滋賀県大津市石山寺3丁目2-28の、石光山石山寺山門付近に所在する縄文時代の貝塚。",
+          "1940年（昭和15年）に発見され、1959年（昭和34年）まで6回の発掘調査が行われた。",
+          "現在、石山観光協会や大津市埋蔵文化財調査センターなどに貝層の断面が保存されているほか、大津市歴史博物館でも出土遺物の一部が展示されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在、石山観光協会や大津市埋蔵文化財調査センターなどに貝層の断面が保存されているほか、大津市歴史博物館でも出土遺物の一部が展示されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111483764,
+        "schoolConnections": [
+          {
+            "evidence": "石山貝塚（いしやまかいづか）は、滋賀県大津市石山寺3丁目2-28の、石光山石山寺山門付近に所在する縄文時代の貝塚。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111483764"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-2041": {
     "area": "山形県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2041",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "風間家旧別邸　表門",
@@ -467,11 +795,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2972/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4399": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4399",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "益田市立歴史民俗資料館（旧美濃郡役所）",
@@ -484,6 +814,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5360/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

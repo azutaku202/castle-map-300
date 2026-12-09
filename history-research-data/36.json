@@ -2,6 +2,7 @@
   "castle:275": {
     "area": "フランス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:275",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "シノン城",
@@ -12,13 +13,47 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%B7%E3%83%8E%E3%83%B3%E5%9F%8E%22+%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%8E%E3%83%B3%E5%9F%8E",
+        "credit": "日本語版Wikipedia「シノン城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "4世紀の終わりごろに聖マルティヌスの弟子聖メクシムが、最初に庵を、次いで街の東の傾斜地に修道院を建てた。",
+          "後に城の基礎建築となるこの修道院は中世初期に最も栄え、美しく装飾された大きな教会堂、回廊、司祭の住居が1区画、といった規模を誇ったが、16世紀のユグノー戦争に続き1789年のフランス革命で城は閉鎖、一部解体された。",
+          "シノンの山は954年、ブロワ伯ティボー1世の拠点として築城された。",
+          "12世紀のシノンはアンジュー伯に属し、プランタジネット家出身のイングランド王ヘンリー2世の居城となっていた。",
+          "ヘンリー2世は、長さ1,300フィート以上、幅250フィート、高さ115フィート（14世紀の時計塔）という巨大な城の建築ほぼすべてに関わっている。",
+          "1173年、ヘンリー2世はシノン城ほか大陸側においてアンジュー帝国の要ともいえる3つの城（シノン城、・）を、末子のジョンに与えようとして、当時共同君主であった次男の若ヘンリー王の公然たる抗議にあい、やがてジョン以外の3人の息子たち、若ヘンリー、リチャード1世、ジェフリーの反乱をまねくこととなる。"
+        ],
+        "digest": "80a5f615e799a3dd3b072bd643cbdea880d3ad6696269f90874dcce86bdc38ff",
+        "historyEvidence": [
+          "4世紀の終わりごろに聖マルティヌスの弟子聖メクシムが、最初に庵を、次いで街の東の傾斜地に修道院を建てた。",
+          "後に城の基礎建築となるこの修道院は中世初期に最も栄え、美しく装飾された大きな教会堂、回廊、司祭の住居が1区画、といった規模を誇ったが、16世紀のユグノー戦争に続き1789年のフランス革命で城は閉鎖、一部解体された。",
+          "シノンの山は954年、ブロワ伯ティボー1世の拠点として築城された。",
+          "12世紀のシノンはアンジュー伯に属し、プランタジネット家出身のイングランド王ヘンリー2世の居城となっていた。",
+          "本丸（もしくは天守閣）は「クードレイの塔｣と呼ばれ、1307年に起こったテンプル騎士団の弾圧の際、騎士が抑留され拷問された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "本丸（もしくは天守閣）は「クードレイの塔｣と呼ばれ、1307年に起こったテンプル騎士団の弾圧の際、騎士が抑留され拷問された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107991281,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107991281"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232076-0014": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232076-0014",
     "lastChecked": "2026-12-09T14:43:05+00:00",
     "name": "御馬城跡",
@@ -31,11 +66,13 @@
         "url": "https://www.city.toyokawa.lg.jp/material/files/group/47/shiteibunkazaiichiran20260423.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-332143-0064": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332143-0064",
     "lastChecked": "2026-12-09T14:45:07+00:00",
     "name": "高田城",
@@ -47,11 +84,13 @@
         "url": "https://www.city.maniwa.lg.jp/uploaded/attachment/37669.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-402109-0138": {
     "area": "福岡県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-402109-0138",
     "lastChecked": "2026-12-09T14:59:55+00:00",
     "name": "鷹取城跡",
@@ -68,13 +107,37 @@
         "requestedUrl": "https://www.city.yame.fukuoka.jp/material/files/group/32/siteiitiran.pdf",
         "status": "non_html_manual",
         "url": "https://www.city.yame.fukuoka.jp/material/files/group/32/siteiitiran.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B7%B9%E5%8F%96%E5%9F%8E",
+        "credit": "日本語版Wikipedia「鷹取城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "d9b3ae868df83265b2e27578f163868b2dd3e1cb5f038fe490114bdd1e4d5edc",
+        "historyEvidence": [
+          "なお、同時代に肥前鷹取城（筑紫氏領勝尾城支城）とその西に肥前鷹取山城（少弐氏領）、筑前高鳥居城（杉氏、秋月氏領）、筑後鷹取城（星野氏領）など読音違いや同名の城があるので、常に混同された状況がある。",
+          "しかし城郭は上下2段の曲輪で構成され、虎口は四ヶ所に設けられ、全周を石垣と櫓で囲い、その規模の小ささの割には異例というほどの防御設備で固めており、さながらトーチカを思わせるような鉄壁の要塞であった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "しかし城郭は上下2段の曲輪で構成され、虎口は四ヶ所に設けられ、全周を石垣と櫓で囲い、その規模の小ささの割には異例というほどの防御設備で固めており、さながらトーチカを思わせるような鉄壁の要塞であった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109991996,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109991996"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-422134-0038": {
     "area": "長崎県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-422134-0038",
     "lastChecked": "2026-12-09T14:58:32+00:00",
     "name": "釜蓋城跡",
@@ -92,13 +155,36 @@
         "requestedUrl": "https://www.city.unzen.nagasaki.jp/kiji0032902/index.html",
         "status": "access_restricted",
         "url": "https://www.city.unzen.nagasaki.jp/kiji0032902/index.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%87%9C%E8%93%8B%E5%9F%8E",
+        "credit": "日本語版Wikipedia「釜蓋城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1577年（天正5年）- 有馬氏と対立していた佐賀・龍造寺隆信の軍が千々石を攻める。"
+        ],
+        "digest": "9de814321833ef6d5499f39011657708b9ff9348c13a2b5623fd8807a1117f95",
+        "historyEvidence": [
+          "1577年（天正5年）- 有馬氏と対立していた佐賀・龍造寺隆信の軍が千々石を攻める。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 100739384,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=100739384"
       }
     ],
-    "status": "access_restricted"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-478": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-478",
     "lastChecked": "2026-12-09T14:34:57+00:00",
     "name": "桜町陣屋跡",
@@ -129,13 +215,41 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/478"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E7%94%BA%E9%99%A3%E5%B1%8B%E8%B7%A1",
+        "credit": "日本語版Wikipedia「桜町陣屋跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "桜町陣屋跡（さくらまちじんやあと）は、栃木県真岡市物井にある江戸時代の陣屋遺跡である。"
+        ],
+        "digest": "e3b6dd9cdd965ef1b637acaa8a99f0e3638ce39a3bb6cd497d376e9640013d02",
+        "historyEvidence": [
+          "桜町陣屋跡（さくらまちじんやあと）は、栃木県真岡市物井にある江戸時代の陣屋遺跡である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 94740875,
+        "schoolConnections": [
+          {
+            "evidence": "桜町陣屋跡（さくらまちじんやあと）は、栃木県真岡市物井にある江戸時代の陣屋遺跡である。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=94740875"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004046": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004046",
     "lastChecked": "2026-12-09T14:47:19+00:00",
     "name": "旧堀田家住宅 土蔵",
@@ -147,11 +261,326 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004046"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004819": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004819",
+    "lastChecked": "2026-12-09T15:06:06+00:00",
+    "name": "中村家住宅 正門",
+    "nextCheck": "2026-12-11T15:06:06+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "新座敷は大正2年の建築で,望楼を持つ三階建とし,繊細な数寄屋意匠を駆使したつくりになる。"
+        ],
+        "digest": "9ff84679582571b3189862ae7b9e9850f08559dfa17cf7c5b057bedccecdc173",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "北前船主の大規模邸宅で,敷地は西に敦賀湾をのぞみ,村道を挟んで山側に主屋,新座敷等,海側に土蔵群が並んでいる。",
+          "新座敷は大正2年の建築で,望楼を持つ三階建とし,繊細な数寄屋意匠を駆使したつくりになる。",
+          "中村家住宅は,充実した質と規模を有する主屋,趣向を凝らした繊細な意匠になる三階建の新座敷など,近代的な形式や造形が導入された和風建築として価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "北前船主の大規模邸宅で,敷地は西に敦賀湾をのぞみ,村道を挟んで山側に主屋,新座敷等,海側に土蔵群が並んでいる。",
+          "中村家住宅は,充実した質と規模を有する主屋,趣向を凝らした繊細な意匠になる三階建の新座敷など,近代的な形式や造形が導入された和風建築として価値がある。"
+        ],
+        "officialFields": {
+          "building": "正門",
+          "date": "明治中期",
+          "era": "明治",
+          "structure": "一間薬医門、切妻造、南側潜戸付、北側袖塀付、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004819",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004819"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005453": {
+    "area": "秋田県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005453",
+    "lastChecked": "2026-12-09T15:18:21+00:00",
+    "name": "佐藤家住宅 米蔵及び検査所",
+    "nextCheck": "2026-12-11T15:18:21+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "佐藤家は江戸時代から農家、林業を営み、代々村役を務めた旧家である。"
+        ],
+        "digest": "8c6a152ab35854f4d80ac8e0d57d86e57ae2ce29ed99707ff548c380ca7f27f7",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "佐藤家は江戸時代から農家、林業を営み、代々村役を務めた旧家である。",
+          "主屋は、座敷棟、台所棟、帳場棟等を用途ごとに別棟でつくり、豪雪地帯にありながら廊下で中庭を囲む構成とする。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、座敷棟、台所棟、帳場棟等を用途ごとに別棟でつくり、豪雪地帯にありながら廊下で中庭を囲む構成とする。",
+          "トラスと金具を多用した小屋組により、柱の少ない大空間を、極めて高い天井高で実現する等、近代和風住宅の特色をよく示す。"
+        ],
+        "officialFields": {
+          "building": "米蔵及び検査所",
+          "date": "明治38頃",
+          "era": "明治",
+          "structure": "米蔵 土蔵造、建築面積139.50m2 検査所 木造、建築面積77.37m2、二階建 米蔵及び検査所 金属板葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005453",
+        "schoolConnections": [
+          {
+            "evidence": "佐藤家は江戸時代から農家、林業を営み、代々村役を務めた旧家である。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005453"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005492": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005492",
+    "lastChecked": "2026-12-09T15:19:29+00:00",
+    "name": "手取川七ヶ用水取水施設 富樫用水取入口水門",
+    "nextCheck": "2026-12-11T15:19:29+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "手取川を水源とし、金沢平野一帯を形成する手取川扇状地の要の位置に立地する明治34年建設の取水施設。"
+        ],
+        "digest": "7ff0bcbd94ec6a1cc01df8762d18a600c0e38bd8200bcf082d1cb184d4876c04",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "手取川を水源とし、金沢平野一帯を形成する手取川扇状地の要の位置に立地する明治34年建設の取水施設。",
+          "取水施設は、石造及び煉瓦造の大水門と煉瓦造の富樫用水取入口水門、全長209m超を測る煉瓦造の一~三号隧道(トンネル)及び予備隧道からなる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "取水施設は、石造及び煉瓦造の大水門と煉瓦造の富樫用水取入口水門、全長209m超を測る煉瓦造の一~三号隧道(トンネル)及び予備隧道からなる。"
+        ],
+        "officialFields": {
+          "building": "富樫用水取入口水門",
+          "date": "明治36頃",
+          "era": "明治",
+          "structure": "煉瓦造水門、幅員10.7m",
+          "year": "1903"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005492",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005492"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-2360": {
+    "area": "兵庫県",
+    "attempts": 0,
+    "id": "facility:bunka-102-2360",
+    "name": "旧山邑家住宅",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%B1%B1%E9%82%91%E5%AE%B6%E4%BD%8F%E5%AE%85",
+        "credit": "日本語版Wikipedia「旧山邑家住宅」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1947年に淀川製鋼所（現・ヨドコウ）が購入し、1971年にマンションへの建て替えを検討したが建築史研究者らの保存要望を受けて取りやめ、「ヨドコウ迎賓館」として一般の見学を受け付けている。",
+          "原設計は1918年で、ライトは1922年にアメリカ合衆国に帰国してしまったため、実際の建築はライトの下で帝国ホテルライト館の建設にも携わっていた、弟子の遠藤新と南信が行った、2019年2月16日より一般公開が再開されている。"
+        ],
+        "digest": "3dbc2ace9ecfe7771c1a9ac4d9ecabfeac04b2a641a4ad94bc1f2ea5f861ed4e",
+        "historyEvidence": [
+          "旧山邑家住宅（きゅうやまむらけじゅうたく）は、兵庫県芦屋市にある、灘五郷の造り酒屋・櫻正宗の八代目当主山邑太左衛門の別邸としてアメリカ人建築家フランク・ロイド・ライト（Frank Lloyd Wright）が設計した住宅である。",
+          "1947年に淀川製鋼所（現・ヨドコウ）が購入し、1971年にマンションへの建て替えを検討したが建築史研究者らの保存要望を受けて取りやめ、「ヨドコウ迎賓館」として一般の見学を受け付けている。",
+          "原設計は1918年で、ライトは1922年にアメリカ合衆国に帰国してしまったため、実際の建築はライトの下で帝国ホテルライト館の建設にも携わっていた、弟子の遠藤新と南信が行った、2019年2月16日より一般公開が再開されている。",
+          "ライトは敷地に対する建物配置が絶妙であるが、この旧山邑家住宅でも、それが実感できる。",
+          "芦屋川が海に向かってまっすぐに行く寸前の折れたところの急峻な丘に階段状に建っているため、建築物が密集した現在でも芦屋川を通じて大阪湾が一望できる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "ライトは敷地に対する建物配置が絶妙であるが、この旧山邑家住宅でも、それが実感できる。",
+          "建物全体を眺めながらエントランスに導かれるアプローチ、迷路状の流れるようなプラン、室内外の空間の細かい出入りなどライトのよく使った建築手法が存分に反映されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110002735,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110002735"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1019": {
+    "area": "石川県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1019",
+    "name": "真脇遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E8%84%87%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「真脇遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "真脇遺跡（まわきいせき）は、石川県鳳珠郡能登町字真脇にある縄文時代前期から晩期にいたる集落跡の遺跡である。",
+          "用水路工事に伴い1982年（昭和57年）から1983年（昭和58年）にかけて行われた発掘調査により発見された。",
+          "約6000年前から約2000年前まで、採集・漁撈の生活を営む集落があったものと考えられている。",
+          "2000年（平成12年）11月の発掘で、縄文時代中期頃の盛り土で区画された大規模な集団墓地遺構が検出された。",
+          "盛り土は、日本列島では、縄文時代後期に属する北海道斜里郡斜里町の環状土籬、弥生時代の墳丘墓、古墳時代の各種の古墳などがある。"
+        ],
+        "digest": "7ca61eed715c9e7322aaba2dac336a46a17d4286ee8e45d3d93fdefc8b8619dd",
+        "historyEvidence": [
+          "thumb|250px|真脇遺跡の環状木柱列",
+          "真脇遺跡（まわきいせき）は、石川県鳳珠郡能登町字真脇にある縄文時代前期から晩期にいたる集落跡の遺跡である。",
+          "用水路工事に伴い1982年（昭和57年）から1983年（昭和58年）にかけて行われた発掘調査により発見された。",
+          "そこから発掘される遺物（考古資料）なども豊富であるため、「考古学の教科書」などとも呼ばれる。",
+          "約6000年前から約2000年前まで、採集・漁撈の生活を営む集落があったものと考えられている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|250px|真脇遺跡の環状木柱列",
+          "用水路工事に伴い1982年（昭和57年）から1983年（昭和58年）にかけて行われた発掘調査により発見された。",
+          "発掘で出土した厚く堆積した300体を超える大量のイルカの骨や、長さ2.5メートルもある巨大な彫刻柱、土偶、埋葬人骨、厳つい風貌の土面は後期に属する日本最古の仮面、整然とした土層などが話題を呼んだ。",
+          "船は出土しなかったが、船の櫂（ヤチダモ材）が出土している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 102921453,
+        "schoolConnections": [
+          {
+            "evidence": "真脇遺跡（まわきいせき）は、石川県鳳珠郡能登町字真脇にある縄文時代前期から晩期にいたる集落跡の遺跡である。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "盛り土は、日本列島では、縄文時代後期に属する北海道斜里郡斜里町の環状土籬、弥生時代の墳丘墓、古墳時代の各種の古墳などがある。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "盛り土は、日本列島では、縄文時代後期に属する北海道斜里郡斜里町の環状土籬、弥生時代の墳丘墓、古墳時代の各種の古墳などがある。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=102921453"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1745": {
+    "area": "京都府",
+    "attempts": 0,
+    "id": "facility:bunka-401-1745",
+    "name": "千歳車塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E6%AD%B3%E8%BB%8A%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「千歳車塚古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "6世紀前半（古墳時代後期前半）の築造と推定され、古墳時代後期としては丹波地方で最大規模の古墳である。",
+          "2001-2005年度（平成13-17年度）にほ場整備事業・国営農地再編整備事業に伴う墳丘周囲の発掘調査が実施されている。",
+          "築造時期は、古墳時代後期の6世紀前半頃と推定される。",
+          "律令制下では和銅6年（713年）に分国されるまで丹波国・丹後国は1つの国であったことから、本古墳の被葬者も丹波・丹後地域を統括する勢力を有した可能性がある。",
+          "また本古墳は古墳時代中期の伝統的な「片直角型」前方後円墳を採用し、同時期の大王墓で継体大王（継体天皇）真陵とされる今城塚古墳（大阪府高槻市）のような新しい「剣菱型」前方後円墳とは性格を異にするという特徴を有しており、一説に被葬者は継体大王と同格の皇位継承候補者であった倭彦王（仲哀天皇5世孫）に比定されている。",
+          "この倭彦王とは丹波国桑田郡にいたという仲哀天皇（第14代）5世孫で、6世紀初めに武烈天皇（第25代）が後嗣なく崩御した際、男大迹王（のちの第26代継体天皇）とともに皇位継承候補者に挙げられていたが、皇位につくことはなかったという。"
+        ],
+        "digest": "58b89585ed00f8dbe1bcade325f26afe067d4ab2e61ea230ceb64d2924a09f77",
+        "historyEvidence": [
+          "千歳車塚古墳（ちとせくるまづかこふん）は、京都府亀岡市千歳町千歳車塚にある古墳。",
+          "6世紀前半（古墳時代後期前半）の築造と推定され、古墳時代後期としては丹波地方で最大規模の古墳である。",
+          "亀岡盆地東北部、稲築山から伸びる台地の先端部に築造された古墳である。",
+          "2001-2005年度（平成13-17年度）にほ場整備事業・国営農地再編整備事業に伴う墳丘周囲の発掘調査が実施されている。",
+          "築造時期は、古墳時代後期の6世紀前半頃と推定される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "2001-2005年度（平成13-17年度）にほ場整備事業・国営農地再編整備事業に伴う墳丘周囲の発掘調査が実施されている。",
+          "墳形は前方部が発達した前方後円形で、前方部を北西方向に向ける。",
+          "墳丘長は現在約82メートルであるが、元は88メートル程度とみられる。",
+          "墳丘外表では葺石・埴輪が認められ、墳丘左くびれ部には造出を有する可能性がある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110437573,
+        "schoolConnections": [
+          {
+            "evidence": "6世紀前半（古墳時代後期前半）の築造と推定され、古墳時代後期としては丹波地方で最大規模の古墳である。",
+            "topic": "古墳時代の社会"
+          },
+          {
+            "evidence": "律令制下では和銅6年（713年）に分国されるまで丹波国・丹後国は1つの国であったことから、本古墳の被葬者も丹波・丹後地域を統括する勢力を有した可能性がある。",
+            "topic": "律令国家と地方支配"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110437573"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1833": {
+    "area": "大阪府",
+    "attempts": 0,
+    "id": "facility:bunka-401-1833",
+    "name": "観音塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%A6%B3%E9%9F%B3%E5%A1%9A%E5%8F%A4%E5%A2%B3_%28%E7%BE%BD%E6%9B%B3%E9%87%8E%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「観音塚古墳 (羽曳野市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "内部に切石を組み合わせて構築した横口式石槨（石室構造の1種）を有しており、飛鳥時代に造られた終末期古墳の1つである。",
+          "観音塚古墳 - 1981年（昭和56年）4月22日指定。"
+        ],
+        "digest": "fc3aad46cd95737cda1935865d6d3c6e6c478bcbd3525484be5cb8da2e4b38d1",
+        "historyEvidence": [
+          "観音塚古墳（かんのんづかこふん）は、大阪府羽曳野市飛鳥にある古墳。",
+          "内部に切石を組み合わせて構築した横口式石槨（石室構造の1種）を有しており、飛鳥時代に造られた終末期古墳の1つである。",
+          "周辺は飛鳥千塚古墳群をはじめとする群集墳が営まれ、それらの中に数基の終末期古墳が点在しており、当古墳はその1基である。",
+          "こうした高度な石積み技術は、周辺のオーコ8号墳、鉢伏山西峰古墳にも認められ、朝鮮半島に技術的系譜を求める見解があり、石槨部の構築には高麗尺が用いられたという説もある。",
+          "観音塚古墳 - 1981年（昭和56年）4月22日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "内部に切石を組み合わせて構築した横口式石槨（石室構造の1種）を有しており、飛鳥時代に造られた終末期古墳の1つである。",
+          "墳丘の規模、形状は、ぶどう園として利用され、盛土の一部が失われていたことから明確ではないが径13メートルの円墳とみられる。",
+          "石槨部は身と蓋の2石で構成され、天井石の内側を屋根型に整形しており、家形石棺の内側の形状と共通する。",
+          "前室入口は階段状の敷居石が設置された後、柱状の石材を両側に立て、その上に梁石を架け渡しており、ここにも扉がはめられていたようである。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 100895969,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=100895969"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:m11": {
     "area": "山形県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m11",
     "lastChecked": "2026-12-09T14:55:00+00:00",
     "name": "米沢市上杉博物館",
@@ -168,11 +597,13 @@
         "url": "https://www.city.yonezawa.yamagata.jp/soshiki/18/2/syakaikyoikusisetsu/denkokunomori/10995.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-432113-0036": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-432113-0036",
     "lastChecked": "2026-12-09T14:47:52+00:00",
     "name": "小部田横穴墓群",
@@ -184,11 +615,13 @@
         "url": "https://www.city.uto.lg.jp/d?q=68bb5d3bd168605dcbfc1513b72e5d87.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1359": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1359",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "大山町所子伝統的建造物群保存地区",
@@ -201,11 +634,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2214/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2863": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2863",
     "lastChecked": "2026-12-09T14:43:08+00:00",
     "name": "御座岩岩陰遺跡",
@@ -218,11 +653,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3856/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3137": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3137",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "黄金山神社",
@@ -233,13 +670,54 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4128/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4128/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%BB%84%E9%87%91%E5%B1%B1%E7%A5%9E%E7%A4%BE_%28%E6%B6%8C%E8%B0%B7%E7%94%BA%29",
+        "credit": "日本語版Wikipedia「黄金山神社 (涌谷町)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "740年代、平城京で聖武天皇が大仏塗金のための黄金を切望していた。",
+          "天平21年（749年）4月22日のことであった。",
+          "900両もの砂金を収集し、奈良の都まで運ぶためには1年から2年の歳月が必要であり、実際に砂金が発見されたのは747年頃と考えられる。",
+          "これより後、天平神護年間まで（767年）に、現在の黄金山神社の場所に瓦葺の仏堂が造られた。",
+          "江戸時代に地元でははじめて黄金が出たところと言い伝えていた。",
+          "拝殿は、奈良時代の仏堂の礎石を流用して建てられていた。"
+        ],
+        "digest": "24f08ec2a1a1b885d266056d40d69a7c7d7b78701f474a73941678a575c1dfa1",
+        "historyEvidence": [
+          "740年代、平城京で聖武天皇が大仏塗金のための黄金を切望していた。",
+          "天平21年（749年）4月22日のことであった。",
+          "900両もの砂金を収集し、奈良の都まで運ぶためには1年から2年の歳月が必要であり、実際に砂金が発見されたのは747年頃と考えられる。",
+          "これより後、天平神護年間まで（767年）に、現在の黄金山神社の場所に瓦葺の仏堂が造られた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "これより後、天平神護年間まで（767年）に、現在の黄金山神社の場所に瓦葺の仏堂が造られた。",
+          "拝殿は、奈良時代の仏堂の礎石を流用して建てられていた。",
+          "これに対して、江戸時代後期の国学者沖安海は、小田郡黄金山神社の古い礎石と付近に散乱する古瓦に注目した。",
+          "昭和32年（1957年）、東北大学による発掘調査で奈良時代の建築物跡と屋根瓦が検出され、また、地質調査によっても涌谷町の土質に純度の高い良質の砂金が含有されることが判明したことから、小田郡の産金地が当地であることが確実になった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108841243,
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代に地元でははじめて黄金が出たところと言い伝えていた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108841243"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-4067": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4067",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "武水別神社 神主松田家館跡",
@@ -252,11 +730,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5034/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4412": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4412",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "大年ノ元遺跡",
@@ -269,11 +749,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5373/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-845": {
     "area": "福島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-845",
     "lastChecked": "2026-12-09T14:44:42+00:00",
     "name": "観音寺宝篋印塔",
@@ -286,6 +768,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1708/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

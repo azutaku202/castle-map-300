@@ -2,6 +2,7 @@
   "castle:94": {
     "area": "大分県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:94",
     "lastChecked": "2026-12-09T14:58:23+00:00",
     "name": "大分府内城",
@@ -21,11 +22,13 @@
         "url": "https://www.city.oita.oita.jp/o204/bunkasports/shitebunkazai/1352943146749.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-042161-0138": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-042161-0138",
     "lastChecked": "2026-12-09T14:39:11+00:00",
     "name": "滝野館跡",
@@ -38,11 +41,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%BB%9D%E9%87%8E%E9%A4%A8%E8%B7%A1%22+%E5%AE%AE%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152056-0048": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152056-0048",
     "lastChecked": "2026-12-09T14:45:36+00:00",
     "name": "鎌田城跡",
@@ -54,11 +59,13 @@
         "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/50/bunkazaiitiranhyou_20260401.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-182044-0046": {
     "area": "福井県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-182044-0046",
     "lastChecked": "2026-12-09T14:58:49+00:00",
     "name": "大塩城跡",
@@ -78,11 +85,13 @@
         "url": "https://www1.city.obama.fukui.jp/kanko-bunka/rekishi-bunka/bunkazai/p005633_d/fil/10.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-204862-0004": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-204862-0004",
     "lastChecked": "2026-12-09T14:57:55+00:00",
     "name": "平倉山城址",
@@ -105,11 +114,13 @@
         "url": "https://www.vill.otari.nagano.jp/kanko-bunka-sports/rekishi-bunkazai/1/1/1011.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212032-0224": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212032-0224",
     "lastChecked": "2026-12-09T14:39:57+00:00",
     "name": "森ヶ城跡",
@@ -128,11 +139,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A3%AE%E3%83%B6%E5%9F%8E%E8%B7%A1%22+%E5%B2%90%E9%98%9C%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212067-0228": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212067-0228",
     "lastChecked": "2026-12-09T14:37:17+00:00",
     "name": "阿木城跡",
@@ -148,13 +161,49 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%98%BF%E6%9C%A8%E5%9F%8E%E8%B7%A1%22+%E5%B2%90%E9%98%9C%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%9C%A8%E5%9F%8E",
+        "credit": "日本語版Wikipedia「阿木城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "戦国時代に岩村遠山氏が岩村城防衛のために築城した遠山十八支城の一つで、一族の安木遠山氏の居城であった。",
+          "岩村城が武田氏の重臣の秋山虎繁（信友）によって落城した後は、織田・遠山方の最前線基地として整備されたものの、天正2年（1574年）、武田勝頼による東濃侵攻の際に陥落し、その後復興されることはなかった。"
+        ],
+        "digest": "c7d00c39aca9962d19fd42fbbf5074f981723bb76f8ffe4e3c58788a44ed5b33",
+        "historyEvidence": [
+          "戦国時代に岩村遠山氏が岩村城防衛のために築城した遠山十八支城の一つで、一族の安木遠山氏の居城であった。",
+          "岩村城が武田氏の重臣の秋山虎繁（信友）によって落城した後は、織田・遠山方の最前線基地として整備されたものの、天正2年（1574年）、武田勝頼による東濃侵攻の際に陥落し、その後復興されることはなかった。",
+          "城ヶ峰と呼ばれる城山の南側登口には多数の出曲輪が置かれており、上部には本曲輪、二ノ曲輪、腰曲輪などが見られる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "城ヶ峰と呼ばれる城山の南側登口には多数の出曲輪が置かれており、上部には本曲輪、二ノ曲輪、腰曲輪などが見られる。",
+          "④土塁　土を突き固めて土手状に盛り上げ、防御壁や攻撃台とした。",
+          "⑤堀切　尾根伝いの敵を防ぐため、尾根をV字形などに掘り込んだもの。",
+          "⑦郭(曲輪)　城郭内にある一定の区画に分けられている平坦地。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108141100,
+        "schoolConnections": [
+          {
+            "evidence": "戦国時代に岩村遠山氏が岩村城防衛のために築城した遠山十八支城の一つで、一族の安木遠山氏の居城であった。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108141100"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-221309-0059": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-221309-0059",
     "lastChecked": "2026-12-09T14:39:47+00:00",
     "name": "篠ヶ嶺城跡",
@@ -167,11 +216,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%AF%A0%E3%83%B6%E5%B6%BA%E5%9F%8E%E8%B7%A1%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-362077-0058": {
     "area": "徳島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-362077-0058",
     "lastChecked": "2026-12-09T14:46:58+00:00",
     "name": "重清城跡",
@@ -182,13 +233,40 @@
         "requestedUrl": "https://www.city.mima.lg.jp/kanko/bunkazai/shishiteilist/",
         "status": "directory_only",
         "url": "https://www.city.mima.lg.jp/kanko/bunkazai/shishiteilist/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%87%8D%E6%B8%85%E5%9F%8E",
+        "credit": "日本語版Wikipedia「重清城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "暦応2年（1339年）、小笠原長親によって築かれたと伝わる。",
+          "天正6年（1577年）正月、城主の小笠原長政は、白地城の城主であった大西覚用の弟で長宗我部氏に人質として送られていた大西頼包と中鳥城主の久米刑馬によって謀殺された。",
+          "天正7年（1579年）、長宗我部元親が攻め入り、十河存保は5千人の兵をもってこれに対応したが敗れ、重清城は落城した。"
+        ],
+        "digest": "b5060eebd7403ee33b7c309bf32634775677918081c3af3eadbef73d96f5bc6c",
+        "historyEvidence": [
+          "暦応2年（1339年）、小笠原長親によって築かれたと伝わる。",
+          "天正6年（1577年）正月、城主の小笠原長政は、白地城の城主であった大西覚用の弟で長宗我部氏に人質として送られていた大西頼包と中鳥城主の久米刑馬によって謀殺された。",
+          "天正7年（1579年）、長宗我部元親が攻め入り、十河存保は5千人の兵をもってこれに対応したが敗れ、重清城は落城した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110776368,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110776368"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-00003704": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-00003704",
     "lastChecked": "2026-12-09T14:33:19+00:00",
     "name": "楠葉台場跡",
@@ -224,13 +302,62 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003704"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A5%A0%E8%91%89%E5%8F%B0%E5%A0%B4",
+        "credit": "日本語版Wikipedia「楠葉台場」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "幕末期に作られた台場は数多いが、欧米列強の外国船への備えが主目的であるため、多くは海岸に造られた。",
+          "嘉永7年（1854年）、ロシア帝国のエフィム・プチャーチンが指揮する軍艦「ディアナ号」が大阪湾に現れた。",
+          "文久3年（1863年）、京都守護職である会津藩主松平容保は、外国船が淀川を遡って京都に攻め込んで来ないように淀川の両岸に台場を建築することを建白し、勝海舟が奉行となって建設を始めた。",
+          "淀川右岸には高浜台場、少し奥に梶原台場が造られ、左岸の楠葉台場は慶応元年（1865年）に完成した。",
+          "慶応4年1月3日（1868年1月27日）に勃発した鳥羽・伏見の戦いで、江戸幕府軍は薩摩藩・長州藩の新政府軍に敗北し、さらに淀藩に裏切られたため、軍勢を淀川左岸の男山から橋本に集め、立て直しを図った。",
+          "明治時代になり、付近は荒れ果ててしまっていた。"
+        ],
+        "digest": "996be1c5d8760f23797e7f2829ad3ceaa1a62b0f012ef760c25fa26653e21446",
+        "historyEvidence": [
+          "北には行基が建立した行基四十九院の一つである久修園院がある。",
+          "水堀を備えた西洋式の稜堡式砲台である。",
+          "幕末期に作られた台場は数多いが、欧米列強の外国船への備えが主目的であるため、多くは海岸に造られた。",
+          "嘉永7年（1854年）、ロシア帝国のエフィム・プチャーチンが指揮する軍艦「ディアナ号」が大阪湾に現れた。",
+          "文久3年（1863年）、京都守護職である会津藩主松平容保は、外国船が淀川を遡って京都に攻め込んで来ないように淀川の両岸に台場を建築することを建白し、勝海舟が奉行となって建設を始めた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "水堀を備えた西洋式の稜堡式砲台である。",
+          "やがて南側の堀だけを残し、土塁は潰され、他の堀は埋め立てられて田畑となった。",
+          "1910年（明治43年）には京阪電気鉄道が開業し、遺構の西側は完全に潰された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110004085,
+        "schoolConnections": [
+          {
+            "evidence": "この付近一帯は、古墳時代から中世にいたる複合遺跡である楠葉中之芝遺跡でもある。",
+            "topic": "古墳時代の社会"
+          },
+          {
+            "evidence": "文久3年（1863年）、京都守護職である会津藩主松平容保は、外国船が淀川を遡って京都に攻め込んで来ないように淀川の両岸に台場を建築することを建白し、勝海舟が奉行となって建設を始めた。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "幕末期に作られた台場は数多いが、欧米列強の外国船への備えが主目的であるため、多くは海岸に造られた。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110004085"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-20": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-20",
     "lastChecked": "2026-12-09T14:34:07+00:00",
     "name": "桂ヶ岡砦跡",
@@ -246,13 +373,45 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A1%82%E3%83%B6%E5%B2%A1%E7%A0%A6%E8%B7%A1%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A1%82%E3%83%B6%E5%B2%A1%E7%A0%A6%E8%B7%A1",
+        "credit": "日本語版Wikipedia「桂ヶ岡砦跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "管理団体名 - 網走市（1936年4月4日）"
+        ],
+        "digest": "7fb1c5ef5bbe7ee5c0ccf38776ef515366c17754fd4899f14e1ab55ecc9c27c3",
+        "historyEvidence": [
+          "桂ヶ岡砦跡は、網走市の丘陵地桂ヶ岡公園内にある、近世アイヌ文化期の築造とされる内外二重の堀で囲まれたチャシの遺構である。",
+          "管理団体名 - 網走市（1936年4月4日）",
+          "指定基準 -  一．貝塚、集落跡、古墳その他この類の遺跡,二．都城跡、国郡庁跡、城跡、官公庁、戦跡その他政治に関する遺跡"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "桂ヶ岡砦跡は、網走市の丘陵地桂ヶ岡公園内にある、近世アイヌ文化期の築造とされる内外二重の堀で囲まれたチャシの遺構である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110003932,
+        "schoolConnections": [
+          {
+            "evidence": "桂ヶ岡砦跡は、網走市の丘陵地桂ヶ岡公園内にある、近世アイヌ文化期の築造とされる内外二重の堀で囲まれたチャシの遺構である。",
+            "topic": "アイヌ文化と北方の歴史"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110003932"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-nihonisan-3787": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-nihonisan-3787",
     "lastChecked": "2026-12-09T14:35:04+00:00",
     "name": "タブ山チャシ跡",
@@ -271,11 +430,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%BF%E3%83%96%E5%B1%B1%E3%83%81%E3%83%A3%E3%82%B7%E8%B7%A1%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004308": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004308",
     "lastChecked": "2026-12-09T14:56:00+00:00",
     "name": "石岡第一発電所施設 本館発電機室",
@@ -311,11 +472,233 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004308"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005233": {
+    "area": "千葉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005233",
+    "lastChecked": "2026-12-09T15:14:43+00:00",
+    "name": "犬吠埼灯台 旧霧笛舎",
+    "nextCheck": "2026-12-11T15:14:43+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "慶応4年(1868)に来日,明治9年に帰国するまでに多くの灯台の建設を主導した,イギリス人技師R・H・ブラントンの指導で建設された。",
+          "明治43年建設の旧霧笛舎も併せて保存する。"
+        ],
+        "digest": "251a94f60da4f97231a127573e77100feb5bc4240e4e7f886d19a312586db03c",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "慶応4年(1868)に来日,明治9年に帰国するまでに多くの灯台の建設を主導した,イギリス人技師R・H・ブラントンの指導で建設された。",
+          "灯台は,明治7年の初点灯で,高さ31m,煉瓦造の二重壁構造である。",
+          "地震の多い我が国に建設された初期の煉瓦造塔状構造物として,先駆的な技術が使われている。",
+          "明治43年建設の旧霧笛舎も併せて保存する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "灯台は,明治7年の初点灯で,高さ31m,煉瓦造の二重壁構造である。",
+          "地震の多い我が国に建設された初期の煉瓦造塔状構造物として,先駆的な技術が使われている。"
+        ],
+        "officialFields": {
+          "building": "旧霧笛舎",
+          "date": "明治43年",
+          "era": "明治",
+          "structure": "鉄造、建築面積102.25m2、鉄板葺",
+          "year": "1910"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005233",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005233"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005569": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005569",
+    "lastChecked": "2026-12-09T15:20:43+00:00",
+    "name": "園城寺 観音堂",
+    "nextCheck": "2026-12-11T15:20:43+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "ac775da453d9b073a1343db14e2f65d0e140cdbb6c45a2c6a58b90b1f0666ac3",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "観音堂は元禄2年(1689)の上棟で、寺院建築に対する規制をふまえて造営され、礼堂と正堂を合の間で繋ぐ構成。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "観音堂",
+          "date": "元禄2",
+          "era": "江戸中期",
+          "structure": "礼堂・合の間・正堂からなる 礼堂 桁行正面九間、背面七間、梁間五間、二重、入母屋造、西面軒下張出附属、向拝三間、本瓦葺 合の間 桁行二間、梁間三間、一重、両下造、南北軒下下屋附属、桟瓦葺一部金属板葺 正堂 正面一間、背面三間、側面三間、一重、宝形造、西面軒下張出附属、両側面下屋及び南下屋突出部附属、桟瓦葺",
+          "year": "1689"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005569",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005569"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1784": {
+    "area": "大阪府",
+    "attempts": 0,
+    "id": "facility:bunka-401-1784",
+    "name": "百済寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%99%BE%E6%B8%88%E5%AF%BA_%28%E6%9E%9A%E6%96%B9%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「百済寺 (枚方市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "天平勝宝2年（750年）頃に百済王敬福（くだらのこにきしきょうふく）によって建立されたと言われている。",
+          "その後1965-1967年に史跡公園としての整備が行われた。",
+          "1973年10月、「百済寺跡の松風」として枚方八景の一つに選ばれた。",
+          "なお奈良時代に創建されたが、七堂伽藍が完成したのは平安時代初期までかかったものと考えられている。",
+          "2005年から再整備事業が始められた目的にもこの点が挙げられている（外部リンク「特別史跡百済寺跡再整備事業に係る発掘調査」を参照）。",
+          "3回目は2007年12月現在、進行中である。"
+        ],
+        "digest": "02723e65627db995be26b542ee8e5e58da0c998f9176a0045f78030ce66e7623",
+        "historyEvidence": [
+          "天平勝宝2年（750年）頃に百済王敬福（くだらのこにきしきょうふく）によって建立されたと言われている。",
+          "その後1965-1967年に史跡公園としての整備が行われた。",
+          "1973年10月、「百済寺跡の松風」として枚方八景の一つに選ばれた。",
+          "金堂とその背後の講堂、食堂を中央に、それらの東西に塔を配した伽藍様式をもち、それぞれ礎石が残っている。",
+          "なお奈良時代に創建されたが、七堂伽藍が完成したのは平安時代初期までかかったものと考えられている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "金堂とその背後の講堂、食堂を中央に、それらの東西に塔を配した伽藍様式をもち、それぞれ礎石が残っている。",
+          "なお建築物は何度か焼失して残っておらず、基壇と礎石を復元した形で「百済寺跡公園」として整備されている。",
+          "堂塔の基壇や回廊の礎石が調査され、大略、東西両塔を備えた薬師寺式伽藍とみなされた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 104508824,
+        "schoolConnections": [
+          {
+            "evidence": "なお奈良時代に創建されたが、七堂伽藍が完成したのは平安時代初期までかかったものと考えられている。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=104508824"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-316": {
+    "area": "山形県",
+    "attempts": 0,
+    "id": "facility:bunka-401-316",
+    "name": "旧鐙屋",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%97%A7%E9%90%99%E5%B1%8B",
+        "credit": "日本語版Wikipedia「旧鐙屋」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "鐙屋は江戸時代から明治期にかけ、北前船交易において大廻船問屋などとして活躍し、その繁栄ぶりは井原西鶴の「日本永代蔵」にも紹介されるほどだった、内部は通り庭（土間）に面して十間余りの座敷と板の間が並んでいる。",
+          "1986年に所有者であった鐙谷家から市が土地と建物を取得し、1987年から一般公開を始める。",
+          "1990年から1997年度に建物全体の改修を行うが、それから約20年が経過し屋根などの傷みも激しいため、耐震補強工事も併せて、行うことになった。",
+          "この方針に基づき、2020年10月から5、6年の予定で休館する。"
+        ],
+        "digest": "09c7f280a2a4a5c9b22f855cf58f559a0b7e80b27d8798766f63664944143160",
+        "historyEvidence": [
+          "鐙屋は江戸時代から明治期にかけ、北前船交易において大廻船問屋などとして活躍し、その繁栄ぶりは井原西鶴の「日本永代蔵」にも紹介されるほどだった、内部は通り庭（土間）に面して十間余りの座敷と板の間が並んでいる。",
+          "1986年に所有者であった鐙谷家から市が土地と建物を取得し、1987年から一般公開を始める。",
+          "1990年から1997年度に建物全体の改修を行うが、それから約20年が経過し屋根などの傷みも激しいため、耐震補強工事も併せて、行うことになった。",
+          "この方針に基づき、2020年10月から5、6年の予定で休館する。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1986年に所有者であった鐙谷家から市が土地と建物を取得し、1987年から一般公開を始める。",
+          "1990年から1997年度に建物全体の改修を行うが、それから約20年が経過し屋根などの傷みも激しいため、耐震補強工事も併せて、行うことになった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111731032,
+        "schoolConnections": [
+          {
+            "evidence": "鐙屋は江戸時代から明治期にかけ、北前船交易において大廻船問屋などとして活躍し、その繁栄ぶりは井原西鶴の「日本永代蔵」にも紹介されるほどだった、内部は通り庭（土間）に面して十間余りの座敷と板の間が並んでいる。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111731032"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-820": {
+    "area": "神奈川県",
+    "attempts": 0,
+    "id": "facility:bunka-401-820",
+    "name": "大仏切通",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BB%8F%E5%88%87%E9%80%9A",
+        "credit": "日本語版Wikipedia「大仏切通」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "現在は新道がトンネルを抜けており、新道北側に旧道の一部が残されているが、現在見られる姿は、実際には1879年（明治12年）から翌年にかけて開削工事されたもので、このとき5丁（約545メートル）の山道を3丈（約9メートル）切り下げて人力車が通れるようにしたと切通の鎌倉側入口にある石碑に記されている。",
+          "一般には鎌倉時代からのものだろうと言われるが、発掘調査ではかわらけ（素焼きの小皿）の小片が出土した以外には見るべきものはない。",
+          "また、鎌倉時代に京などから鎌倉に来る記録では、初期にはほとんどが稲村路を通っており、後期には極楽寺坂切通を通ったと思われる文献もあり、鎌倉期にこの道が存在したことを確認することは困難である。",
+          "大仏切通の史料上の初出は江戸時代初期であり、1624年（元和10年）-1647年（正保4年）頃に刊行された『玉舟和尚鎌倉記』に「大仏坂（藤沢口）」がそれである。",
+          "よく知られるのは1685年（貞享2年）の『新編鎌倉志』の「大仏切通 大仏西の方なり。",
+          "現在の大仏切通は鎌倉側から常盤の出口に近くなるほど切通しが深くなり、上述の1879年（明治12年）の切り下げ工事と符合するが、その後の関東大震災での倒壊などで、とても人力車が走ったとは思えない状態になっている。"
+        ],
+        "digest": "893103fcb2bcf0300a2a1adc4e5b94bebd19ad696c42fe21a6a75e6cd2b046e1",
+        "historyEvidence": [
+          "大仏切通（だいぶつきりどおし）は鎌倉七口のひとつで、現在の神奈川県鎌倉市長谷と常盤・深沢地域を結ぶ切通し道。",
+          "現在は新道がトンネルを抜けており、新道北側に旧道の一部が残されているが、現在見られる姿は、実際には1879年（明治12年）から翌年にかけて開削工事されたもので、このとき5丁（約545メートル）の山道を3丈（約9メートル）切り下げて人力車が通れるようにしたと切通の鎌倉側入口にある石碑に記されている。",
+          "一般には鎌倉時代からのものだろうと言われるが、発掘調査ではかわらけ（素焼きの小皿）の小片が出土した以外には見るべきものはない。",
+          "また、鎌倉時代に京などから鎌倉に来る記録では、初期にはほとんどが稲村路を通っており、後期には極楽寺坂切通を通ったと思われる文献もあり、鎌倉期にこの道が存在したことを確認することは困難である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "一般には鎌倉時代からのものだろうと言われるが、発掘調査ではかわらけ（素焼きの小皿）の小片が出土した以外には見るべきものはない。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111423111,
+        "schoolConnections": [
+          {
+            "evidence": "一般には鎌倉時代からのものだろうと言われるが、発掘調査ではかわらけ（素焼きの小皿）の小片が出土した以外には見るべきものはない。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "大仏切通の史料上の初出は江戸時代初期であり、1624年（元和10年）-1647年（正保4年）頃に刊行された『玉舟和尚鎌倉記』に「大仏坂（藤沢口）」がそれである。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111423111"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:m-site-seijuji": {
     "area": "青森県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m-site-seijuji",
     "lastChecked": "2026-12-09T14:55:15+00:00",
     "name": "史跡聖寿寺館跡案内所",
@@ -339,11 +722,13 @@
         "url": "https://www.town.aomori-nanbu.lg.jp/page/1376.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m84-tokushima-matsu": {
     "area": "徳島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-tokushima-matsu",
     "lastChecked": "2026-12-09T14:44:58+00:00",
     "name": "松茂町歴史民俗資料館・人形浄瑠璃芝居資料館",
@@ -363,13 +748,36 @@
         "structuredEvents": [],
         "title": "松茂町歴史民俗資料館・人形浄瑠璃芝居資料館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E8%8C%82%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%B0%91%E4%BF%97%E8%B3%87%E6%96%99%E9%A4%A8%E3%83%BB%E4%BA%BA%E5%BD%A2%E6%B5%84%E7%91%A0%E7%92%83%E8%8A%9D%E5%B1%85%E8%B3%87%E6%96%99%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E8%8C%82%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%B0%91%E4%BF%97%E8%B3%87%E6%96%99%E9%A4%A8%E3%83%BB%E4%BA%BA%E5%BD%A2%E6%B5%84%E7%91%A0%E7%92%83%E8%8A%9D%E5%B1%85%E8%B3%87%E6%96%99%E9%A4%A8",
+        "credit": "日本語版Wikipedia「松茂町歴史民俗資料館・人形浄瑠璃芝居資料館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "679d8069aac6224e28bf54a71a4dce1338ebfe39efd55d489eb88723b0adff90",
+        "historyEvidence": [
+          "旧吉野川とともに生きてきた松茂町の歴史に関する古文書・民具・古写真などを展示している他に、阿波人形浄瑠璃芝居に関する頭・人形・絵画などを展示。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "旧吉野川とともに生きてきた松茂町の歴史に関する古文書・民具・古写真などを展示している他に、阿波人形浄瑠璃芝居に関する頭・人形・絵画などを展示。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111386640,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111386640"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-1061": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1061",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "秋葉遺跡出土品",
@@ -382,11 +790,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1924/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2442": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2442",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "旧魚梁瀬森林鉄道施設　法恩寺跨線橋",
@@ -399,6 +809,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3435/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

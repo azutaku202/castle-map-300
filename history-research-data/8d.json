@@ -2,6 +2,7 @@
   "castle:dir-JMH-023230-0001": {
     "area": "青森県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-023230-0001",
     "lastChecked": "2026-12-09T14:48:00+00:00",
     "name": "元城跡",
@@ -11,34 +12,116 @@
         "requestedUrl": "https://www.town.fukaura.lg.jp/doc/2022120100031/file_contents/2022120100031_fixed_docs_2022120100031_file_contents_2022.pdf",
         "status": "non_html_manual",
         "url": "https://www.town.fukaura.lg.jp/doc/2022120100031/file_contents/2022120100031_fixed_docs_2022120100031_file_contents_2022.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%83%E5%9F%8E_%28%E9%99%B8%E5%A5%A5%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「元城 (陸奥国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "最後の城主は千葉弾正で、戦国時代まで使用されていたものと推測される。"
+        ],
+        "digest": "bcef0553c5ae3d52a58c0d55f402d019d0200c26c07be34f2d0924566fd2c147",
+        "historyEvidence": [
+          "南方に5本の空堀があり、他の三方は沢に続く急斜面となっている。",
+          "最後の城主は千葉弾正で、戦国時代まで使用されていたものと推測される。",
+          "深浦館最大の特徴は、南側の幅50〜60mの稜線を直線状に断ち切った五重堀で、北東北ではほとんど類例のない大規模な遺構。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "南方に5本の空堀があり、他の三方は沢に続く急斜面となっている。",
+          "曲輪は2つあり、北側の一段高い位置に東西33メートル、南北88メートルの主郭がある。",
+          "深浦館最大の特徴は、南側の幅50〜60mの稜線を直線状に断ち切った五重堀で、北東北ではほとんど類例のない大規模な遺構。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98786867,
+        "schoolConnections": [
+          {
+            "evidence": "最後の城主は千葉弾正で、戦国時代まで使用されていたものと推測される。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98786867"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-063215-0047": {
     "area": "山形県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-063215-0047",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T15:00:46+00:00",
     "name": "溝延城址",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-13T15:00:46+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%BA%9D%E5%BB%B6%E5%9F%8E%E5%9D%80%22+%E5%B1%B1%E5%BD%A2%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kahoku.yamagata.jp/kankou_bunka_supo-tu/kankou_bunka/rekisi_bunka_geizyutu/4/3803.html",
+        "status": "directory_only",
+        "url": "https://www.town.kahoku.yamagata.jp/kankou_bunka_supo-tu/kankou_bunka/rekisi_bunka_geizyutu/4/3803.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%BA%9D%E5%BB%B6%E5%9F%8E",
+        "credit": "日本語版Wikipedia「溝延城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "溝延城は南北朝時代、寒河江城主寒河江時茂の嫡男茂信が築いたもので、寒河江城から見て寒河江川を挟んだ対岸に城を築いたのは、当時南朝側に属した寒河江氏が北朝側に属した旧領・北寒河江荘の経略を狙ったものである。",
+          "『河北町の歴史』によれば、溝延城は茂信が構築した南北朝時代と比較すると、時代が下るにつれてその重要性を失っていき、庄内地方と村山地方を結ぶ六十里越街道の村山側出口の要衝白岩城の重要性が高まっていった。",
+          "そこで室町時代中期の溝延城4代である満教は弱体であった白岩城に入って城を強化するとともに、溝延には叔父尊広の子孝満を入れて実権を城代安孫子伊代に与えたという。",
+          "天正12年（1584年）寒河江氏が最上氏によって滅ぼされると天正年間のうちに廃城にされたという。"
+        ],
+        "digest": "744712fdd7b100546b45f9a89ee0eef153af8e382faf237a715c044a3843f5c9",
+        "historyEvidence": [
+          "溝延城は南北朝時代、寒河江城主寒河江時茂の嫡男茂信が築いたもので、寒河江城から見て寒河江川を挟んだ対岸に城を築いたのは、当時南朝側に属した寒河江氏が北朝側に属した旧領・北寒河江荘の経略を狙ったものである。",
+          "『河北町の歴史』によれば、溝延城は茂信が構築した南北朝時代と比較すると、時代が下るにつれてその重要性を失っていき、庄内地方と村山地方を結ぶ六十里越街道の村山側出口の要衝白岩城の重要性が高まっていった。",
+          "そこで室町時代中期の溝延城4代である満教は弱体であった白岩城に入って城を強化するとともに、溝延には叔父尊広の子孝満を入れて実権を城代安孫子伊代に与えたという。",
+          "天正12年（1584年）寒河江氏が最上氏によって滅ぼされると天正年間のうちに廃城にされたという。",
+          "二の丸・三の丸の南西角、同じく三の丸北西角に土塁跡が認められ、本丸北東にも戦後まで土塁跡があった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "二の丸・三の丸の南西角、同じく三の丸北西角に土塁跡が認められ、本丸北東にも戦後まで土塁跡があった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111399507,
+        "schoolConnections": [
+          {
+            "evidence": "溝延城は南北朝時代、寒河江城主寒河江時茂の嫡男茂信が築いたもので、寒河江城から見て寒河江川を挟んだ対岸に城を築いたのは、当時南朝側に属した寒河江氏が北朝側に属した旧領・北寒河江荘の経略を狙ったものである。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "そこで室町時代中期の溝延城4代である満教は弱体であった白岩城に入って城を強化するとともに、溝延には叔父尊広の子孝満を入れて実権を城代安孫子伊代に与えたという。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111399507"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-132055-0003": {
     "area": "東京都",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-132055-0003",
-    "lastChecked": "2026-12-09T14:56:36+00:00",
+    "lastChecked": "2026-12-09T15:01:52+00:00",
     "name": "今井城跡",
-    "nextCheck": "2026-12-09T15:56:36+00:00",
+    "nextCheck": "2026-12-17T15:01:52+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -54,13 +137,63 @@
         "requestedUrl": "https://www.city.ome.tokyo.jp/site/provincial-history-museum/3143.html",
         "status": "directory_only",
         "url": "https://www.city.ome.tokyo.jp/site/provincial-history-museum/3143.html"
+      },
+      {
+        "digest": "d7ad85174d5b5a79f3dba55164c4bafffd6d4cf09dfe345ea4f86d2503d48e5a",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.ome.tokyo.jp/site/provincial-history-museum/2825.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "今井城跡（青梅市指定史跡） - 東京都青梅市公式ホームページ",
+        "url": "https://www.city.ome.tokyo.jp/site/provincial-history-museum/2825.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E4%BA%95%E5%9F%8E_%28%E6%AD%A6%E8%94%B5%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「今井城 (武蔵国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "応永23年（1416年）の上杉禅秀の乱に際して今井氏は反乱側についたものと見られ、乱の後は附近に三田氏が台頭する中、今井氏は所領を没収されながらも細々と続いた。",
+          "後の発掘調査によれば、文明14年（1482年）以降のいずれかの時点で城の墳墓が埋められ、その上に新しい城が築かれた痕跡があり、第三の勢力の進出を示唆している。",
+          "この第三の勢力とは北条氏であり、新城築城は大永4年（1524年）の北条氏綱による江戸城攻略以降のことと考えられる。",
+          "その後北条氏が上杉氏と対峙する中、今井城は北条氏が攻略線上に等間隔で配置した支城の一つとして機能していたが、天文20年（1551年）の平井城落城でその機能も無用となった。",
+          "今井氏は天正年間までは続いていたとされるが、その後は城の存在は忘れられ、江戸時代に編まれた『新編武蔵風土記稿』にも「堀ノ内」の地名があること以外は何の言及もない。",
+          "1953年（昭和28年）11月3日付けで市指定史跡となった。"
+        ],
+        "digest": "99724320396d0270a996f2ac096e2abfda69a86ad5df39a0fc85ee10c6b8ad3c",
+        "historyEvidence": [
+          "石垣と竹が綺麗に残っており、歴史を感じられる。",
+          "応永23年（1416年）の上杉禅秀の乱に際して今井氏は反乱側についたものと見られ、乱の後は附近に三田氏が台頭する中、今井氏は所領を没収されながらも細々と続いた。",
+          "後の発掘調査によれば、文明14年（1482年）以降のいずれかの時点で城の墳墓が埋められ、その上に新しい城が築かれた痕跡があり、第三の勢力の進出を示唆している。",
+          "この第三の勢力とは北条氏であり、新城築城は大永4年（1524年）の北条氏綱による江戸城攻略以降のことと考えられる。",
+          "その後北条氏が上杉氏と対峙する中、今井城は北条氏が攻略線上に等間隔で配置した支城の一つとして機能していたが、天文20年（1551年）の平井城落城でその機能も無用となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "石垣と竹が綺麗に残っており、歴史を感じられる。",
+          "石垣の周りは宅地化されてしまったため、住宅地である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108236400,
+        "schoolConnections": [
+          {
+            "evidence": "今井氏は天正年間までは続いていたとされるが、その後は城の存在は忘れられ、江戸時代に編まれた『新編武蔵風土記稿』にも「堀ノ内」の地名があること以外は何の言及もない。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108236400"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-173614-0031": {
     "area": "石川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-173614-0031",
     "lastChecked": "2026-12-09T14:55:41+00:00",
     "name": "龍ヶ峰城跡",
@@ -73,11 +206,13 @@
         "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/4858.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-204510-0017": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-204510-0017",
     "lastChecked": "2026-12-09T14:58:46+00:00",
     "name": "武居城跡(県史跡)",
@@ -97,11 +232,13 @@
         "url": "https://www.vill.asahi.nagano.jp/bunkazai/asahimurashitei/1522.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-313700-0001": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-313700-0001",
     "lastChecked": "2026-12-09T14:39:50+00:00",
     "name": "河口城跡",
@@ -112,13 +249,44 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B2%B3%E5%8F%A3%E5%9F%8E%E8%B7%A1%22+%E9%B3%A5%E5%8F%96%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%8F%A3%E5%9F%8E",
+        "credit": "日本語版Wikipedia「河口城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "湯梨浜町指定史跡天正7年（1579年）に南条氏が毛利氏より離反すると河口（山名）久氏は毛利方に属し、城は毛利方の拠点となった。",
+          "そのため、織田氏の攻撃目標となり、天正9年（1581年）9月には松井康之率いる水軍によって城下もろとも焼き払われ、泊浦の警固船65艘も焼かれている。",
+          "天正12年（1584年）に南条領と確定した後は南条方となり、慶長5年（1600年）の南条氏没落によって廃城となった。"
+        ],
+        "digest": "eab1b9c2b4b476d602a14662b524f6eceb2b5111b456022046d8043273becaaa",
+        "historyEvidence": [
+          "湯梨浜町指定史跡天正7年（1579年）に南条氏が毛利氏より離反すると河口（山名）久氏は毛利方に属し、城は毛利方の拠点となった。",
+          "そのため、織田氏の攻撃目標となり、天正9年（1581年）9月には松井康之率いる水軍によって城下もろとも焼き払われ、泊浦の警固船65艘も焼かれている。",
+          "天正12年（1584年）に南条領と確定した後は南条方となり、慶長5年（1600年）の南条氏没落によって廃城となった。",
+          "主郭は幅が15メートル～26メートル、横が60メートルと細長く、南東部に土塁、堀切が存在し、石積遺構も確認される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "主郭は幅が15メートル～26メートル、横が60メートルと細長く、南東部に土塁、堀切が存在し、石積遺構も確認される。",
+          "周辺の曲輪は近世～現代にかけて畑地として利用されており、改変の痕跡がある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103078908,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103078908"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-382060-0005": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-382060-0005",
     "lastChecked": "2026-12-09T14:55:54+00:00",
     "name": "高尾城跡",
@@ -137,28 +305,39 @@
         "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/62415.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-464520-0016": {
     "area": "鹿児島県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-464520-0016",
-    "lastChecked": "2026-12-09T14:39:52+00:00",
+    "lastChecked": "2026-12-09T15:01:09+00:00",
     "name": "松尾城跡",
-    "nextCheck": "2026-12-11T14:39:52+00:00",
+    "nextCheck": "2026-12-13T15:01:09+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9D%BE%E5%B0%BE%E5%9F%8E%E8%B7%A1%22+%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.yusui.kagoshima.jp/soshiki/7/819.html",
+        "status": "directory_only",
+        "url": "https://www.town.yusui.kagoshima.jp/soshiki/7/819.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:site-iwakiri": {
     "area": "宮城県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:site-iwakiri",
     "lastChecked": "2026-12-09T14:58:37+00:00",
     "name": "岩切城",
@@ -173,13 +352,58 @@
         "structuredEvents": [],
         "title": "指定文化財〈史跡〉岩切城跡 - 宮城県公式ウェブサイト",
         "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/kuni-siseki24.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%88%87%E5%9F%8E",
+        "credit": "日本語版Wikipedia「岩切城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "南北朝時代の初期、後醍醐天皇が皇子・義良親王（後の後村上天皇）を陸奥守、北畠顕家らとともに陸奥国府・多賀城へ派遣すると、多賀城に陸奥将軍府が樹立された。",
+          "南北朝時代から室町時代を経て戦国時代にかけての岩切城は、留守氏の居城として知られ、その所領は現在の岩切、利府、多賀城の一帯である。",
+          "元亀年間（1570年 - 73年）、留守政景（伊達政景）は居城を利府城に移し、岩切城は廃城となった。"
+        ],
+        "digest": "ecfc6d04f6de93ccb767e2645fa64d73aac4f22fac67ac1908458306a24664e8",
+        "historyEvidence": [
+          "東西約500メートル、南北約400メートルの天険の地を城域としており、標高106メートルの高森山の尾根を3段ないし4段に削平して中心となる曲輪を設け、峰続きの台地や谷を隔てた丘陵や台地の各所にも曲輪を置いて掘割を造って防御をかためている。",
+          "大震災により一部の遺構が崩れたが、現在は復元された。",
+          "南北朝時代の初期、後醍醐天皇が皇子・義良親王（後の後村上天皇）を陸奥守、北畠顕家らとともに陸奥国府・多賀城へ派遣すると、多賀城に陸奥将軍府が樹立された。",
+          "南北朝時代から室町時代を経て戦国時代にかけての岩切城は、留守氏の居城として知られ、その所領は現在の岩切、利府、多賀城の一帯である。",
+          "元亀年間（1570年 - 73年）、留守政景（伊達政景）は居城を利府城に移し、岩切城は廃城となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "東西約500メートル、南北約400メートルの天険の地を城域としており、標高106メートルの高森山の尾根を3段ないし4段に削平して中心となる曲輪を設け、峰続きの台地や谷を隔てた丘陵や台地の各所にも曲輪を置いて掘割を造って防御をかためている。",
+          "大震災により一部の遺構が崩れたが、現在は復元された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 102499514,
+        "schoolConnections": [
+          {
+            "evidence": "南北朝時代の初期、後醍醐天皇が皇子・義良親王（後の後村上天皇）を陸奥守、北畠顕家らとともに陸奥国府・多賀城へ派遣すると、多賀城に陸奥将軍府が樹立された。",
+            "topic": "律令国家と地方支配"
+          },
+          {
+            "evidence": "南北朝時代の初期、後醍醐天皇が皇子・義良親王（後の後村上天皇）を陸奥守、北畠顕家らとともに陸奥国府・多賀城へ派遣すると、多賀城に陸奥将軍府が樹立された。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "南北朝時代から室町時代を経て戦国時代にかけての岩切城は、留守氏の居城として知られ、その所領は現在の岩切、利府、多賀城の一帯である。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=102499514"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:battle-wiki-%E5%B7%9D%E4%B8%AD%E5%B3%B6%E5%8F%A4%E6%88%A6%E5%A0%B4": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:battle-wiki-%E5%B7%9D%E4%B8%AD%E5%B3%B6%E5%8F%A4%E6%88%A6%E5%A0%B4",
     "lastChecked": "2026-12-09T14:58:19+00:00",
     "name": "川中島古戦場",
@@ -200,13 +424,41 @@
         "requestedUrl": "https://www.city.nagano.nagano.jp/museum/josetsu/jyousetsu2f.html",
         "status": "directory_only",
         "url": "https://www.city.nagano.nagano.jp/museum/josetsu/jyousetsu2f.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E4%B8%AD%E5%B3%B6%E5%8F%A4%E6%88%A6%E5%A0%B4",
+        "credit": "日本語版Wikipedia「川中島古戦場」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "川中島古戦場は1969年（昭和44年）NHK大河ドラマ「天と地と」放映の前後頃から、一帯が公園化整備された。",
+          "この博物館の建物はその後1981年地方都市にあっては珍しい日本建築学会賞作品賞を受賞し、同年に建設省から全国公共建築百選にも選定された。"
+        ],
+        "digest": "c27bdf11319ed328a385335242713d745bf274db8afc389e4146cca8fbd14466",
+        "historyEvidence": [
+          "川中島古戦場は1969年（昭和44年）NHK大河ドラマ「天と地と」放映の前後頃から、一帯が公園化整備された。",
+          "八幡原史跡公園内には石碑の移設、馬に乗った謙信と見られる武将の剣を信玄が軍配で防いだという甲陽軍鑑の記述に基づく銅像が建てられて、長野市立博物館も建設された。",
+          "この博物館の建物はその後1981年地方都市にあっては珍しい日本建築学会賞作品賞を受賞し、同年に建設省から全国公共建築百選にも選定された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "この博物館の建物はその後1981年地方都市にあっては珍しい日本建築学会賞作品賞を受賞し、同年に建設省から全国公共建築百選にも選定された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106868546,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106868546"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003884": {
     "area": "青森県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003884",
     "lastChecked": "2026-12-09T14:35:32+00:00",
     "name": "旧津島家住宅 主屋",
@@ -224,11 +476,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%97%A7%E6%B4%A5%E5%B3%B6%E5%AE%B6%E4%BD%8F%E5%AE%85+%E4%B8%BB%E5%B1%8B%22+%E9%9D%92%E6%A3%AE%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004344": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004344",
     "lastChecked": "2026-12-09T14:56:18+00:00",
     "name": "旧魚梁瀬森林鉄道施設 明神口橋",
@@ -265,11 +519,341 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004344"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005126": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005126",
+    "lastChecked": "2026-12-09T15:12:36+00:00",
+    "name": "旧遠山家住宅 長屋門",
+    "nextCheck": "2026-12-11T15:12:36+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "日興証券創立者の遠山元一が郷里に建てた邸宅で,昭和11年までに住居部分が竣工し,その後,茶室などが整備された。"
+        ],
+        "digest": "e108b5e16c4e3b84168ce4bff1f8bbb23c50a8834a07bb999843cbe97f77b553",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "日興証券創立者の遠山元一が郷里に建てた邸宅で,昭和11年までに住居部分が竣工し,その後,茶室などが整備された。",
+          "東棟は茅葺の大型建築で,豪農であった生家の風情を受け継ぎつつ豪壮で格調高い形式と意匠をもつ。",
+          "いずれも多様で吟味された良材が使用されており,卓越した建築技術を駆使して建築された,極めて質の高い近代和風建築として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "長屋門",
+          "date": "昭和11頃",
+          "era": "昭和",
+          "structure": "木造、建築面積96.40m2、桟瓦葺",
+          "year": "1936頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005126",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005126"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005273": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005273",
+    "lastChecked": "2026-12-09T15:14:52+00:00",
+    "name": "旧山岸家住宅（石川県白山市白峰） 板蔵",
+    "nextCheck": "2026-12-11T15:14:52+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "17世紀後半から白山麓十八箇村の取次元(大庄屋)を勤めた豪農である。",
+          "雪深い山間の集落にあり,主屋は天保11年(1840)建設の土蔵造,三階建で,明治27年に移築,付座敷を接続した。"
+        ],
+        "digest": "1f37d7f9f28a99f5ca88f783259b8f71e4112c953c281cd2f8c2eb354d23467e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "17世紀後半から白山麓十八箇村の取次元(大庄屋)を勤めた豪農である。",
+          "雪深い山間の集落にあり,主屋は天保11年(1840)建設の土蔵造,三階建で,明治27年に移築,付座敷を接続した。",
+          "保存地区内で建設年代が判明する最古の民家で,手取川上流域に分布する土蔵造,切妻屋根の農家住宅を代表する主屋として貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "雪深い山間の集落にあり,主屋は天保11年(1840)建設の土蔵造,三階建で,明治27年に移築,付座敷を接続した。",
+          "保存地区内で建設年代が判明する最古の民家で,手取川上流域に分布する土蔵造,切妻屋根の農家住宅を代表する主屋として貴重である。",
+          "敷地内の土蔵群や,水路なども併せて保存を図る。"
+        ],
+        "officialFields": {
+          "building": "板蔵",
+          "date": "弘化2年",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行14.6m、梁間7.2m、三階建、切妻造、桟瓦葺",
+          "year": "1845"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005273",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005273"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005568": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005568",
+    "lastChecked": "2026-12-09T15:20:40+00:00",
+    "name": "旧小菅刑務所庁舎",
+    "nextCheck": "2026-12-11T15:20:40+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "14cf4034e12d067af785cff560ce55737367c61c4b58ad5c3a7fc74106ec112c",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "直線や折線、台形、逆台形など幾何学的な意匠で構成された内外装を含め、同時代の建築において傑出した独創性を示す。",
+          "夭折した蒲原の希少な作品であり、大正末から昭和初期に流行し、自由な造形表現を目指した、我が国における表現主義建築の掉尾を飾る建築として重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "date": "昭和4",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造、建築面積1,644.95m2、三階建、中央塔屋付、塀2基附属、鉄筋コンクリート造、南方折曲り延長34.3m、門一所含む、北方折曲り延長34.3m",
+          "year": "1929"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005568",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005568"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1509": {
+    "area": "三重県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1509",
+    "name": "野村一里塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%9D%91%E4%B8%80%E9%87%8C%E5%A1%9A",
+        "credit": "日本語版Wikipedia「野村一里塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "三重県に12カ所あった東海道の一里塚のうちで、江戸時代初期の築造当時の姿を留める唯一の塚である。"
+        ],
+        "digest": "e04861f07d4dfeecadd6c257f0b8dc9e36f9e9f552839871a601c496c6cb43ae",
+        "historyEvidence": [
+          "三重県に12カ所あった東海道の一里塚のうちで、江戸時代初期の築造当時の姿を留める唯一の塚である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110995043,
+        "schoolConnections": [
+          {
+            "evidence": "三重県に12カ所あった東海道の一里塚のうちで、江戸時代初期の築造当時の姿を留める唯一の塚である。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110995043"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-170": {
+    "area": "岩手県",
+    "attempts": 0,
+    "id": "facility:bunka-401-170",
+    "name": "崎山貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B4%8E%E5%B1%B1%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「崎山貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "崎山貝塚（さきやまかいづか）は、岩手県宮古市大字崎山第一地割・第二地割・第三地割にある縄文時代の貝塚および環状集落の遺跡。",
+          "特に宮古湾が深く入り込んだ沿岸の西側には、縄文時代の前期から晩期にかけて貝塚を伴う5か所の拠点的な集落が営まれた。",
+          "|来館者数 = 5,653人 (2019年度)"
+        ],
+        "digest": "b355ccb7666d17ef0edd54895e829ed9ac7d3fccbd275d21f51064ad524e63a5",
+        "historyEvidence": [
+          "崎山貝塚（さきやまかいづか）は、岩手県宮古市大字崎山第一地割・第二地割・第三地割にある縄文時代の貝塚および環状集落の遺跡。",
+          "特に宮古湾が深く入り込んだ沿岸の西側には、縄文時代の前期から晩期にかけて貝塚を伴う5か所の拠点的な集落が営まれた。",
+          "|名称 = 宮古市崎山貝塚縄文の森ミュージアム",
+          "|画像説明 =宮古市崎山貝塚縄文の森公園複合施設",
+          "|来館者数 = 5,653人 (2019年度)",
+          "また、園内には展示施設として「宮古市崎山貝塚縄文の森公園複合施設」が併設されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "また、園内には展示施設として「宮古市崎山貝塚縄文の森公園複合施設」が併設されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106786349,
+        "schoolConnections": [
+          {
+            "evidence": "崎山貝塚（さきやまかいづか）は、岩手県宮古市大字崎山第一地割・第二地割・第三地割にある縄文時代の貝塚および環状集落の遺跡。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106786349"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1960": {
+    "area": "奈良県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1960",
+    "name": "花山塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%B1%B1%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「花山塚古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "95015943106a8dfeee3acfc5276273555939e871859d912c6c89cbb195c26cb0",
+        "historyEvidence": [
+          "花山塚古墳（はなやまづかこふん/はなやまつかこふん）または花山西塚古墳（はなやまにしづかこふん）は、奈良県桜井市粟原にある古墳。",
+          "特異な磚槨式の横口式石槨を有する古墳として知られる。",
+          "本項目では南東に所在する花山東塚古墳についても解説する。",
+          "奈良盆地南東縁、女寄峠付近の尾根斜面に築造された古墳である。",
+          "墳丘は斜面を馬蹄形に掘り込んで整形したうえに構築されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳丘は斜面を馬蹄形に掘り込んで整形したうえに構築されている。",
+          "埋葬施設は磚槨式の横穴式石室で、南方向に開口するが、花山西塚古墳とは異なり奥室はない。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110417575,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110417575"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2692": {
+    "area": "福岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2692",
+    "name": "平塚川添遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%A1%9A%E5%B7%9D%E6%B7%BB%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「平塚川添遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "平塚川添遺跡（ひらつかかわぞえいせき）は、福岡県朝倉市平塚にある弥生時代中期から古墳時代初頭（紀元前1世紀から西暦4世紀ごろ）にかけての複合遺跡である。",
+          "1990年（平成2年）に平塚工業団地の造成中に発見され、当時の甘木市教育委員会と福岡県教育委員会により翌1991年（平成3年）8月から1993年（平成5年）5月まで発掘調査が進められた。"
+        ],
+        "digest": "c5f599fbda83ccca14a4af984bc2cc3211d019fc34e14638506c7772d0368deb",
+        "historyEvidence": [
+          "thumb|240px|復元された首長館と竪穴建物",
+          "平塚川添遺跡（ひらつかかわぞえいせき）は、福岡県朝倉市平塚にある弥生時代中期から古墳時代初頭（紀元前1世紀から西暦4世紀ごろ）にかけての複合遺跡である。",
+          "1990年（平成2年）に平塚工業団地の造成中に発見され、当時の甘木市教育委員会と福岡県教育委員会により翌1991年（平成3年）8月から1993年（平成5年）5月まで発掘調査が進められた。",
+          "遺構としては約17ヘクタールの範囲に多重の環濠、竪穴建物跡約300棟、掘立柱建物跡約100棟が確認されている。",
+          "遺物は生活土器のほかに銅矛・銅鏃・鏡片・貨泉などの青銅製品や、農具・建築部材・漁具などの木製品が出土しているが、鉄製品は出土していない。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|240px|復元された首長館と竪穴建物",
+          "遺構としては約17ヘクタールの範囲に多重の環濠、竪穴建物跡約300棟、掘立柱建物跡約100棟が確認されている。",
+          "中央部に内濠に囲まれた約2ヘクタールの楕円形の「中央集落」と称する集落があり、住居とみられる竪穴建物のほか、中央部と北東隅に大型の掘立柱建物跡が検出されている。",
+          "遺物は生活土器のほかに銅矛・銅鏃・鏡片・貨泉などの青銅製品や、農具・建築部材・漁具などの木製品が出土しているが、鉄製品は出土していない。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103618872,
+        "schoolConnections": [
+          {
+            "evidence": "平塚川添遺跡（ひらつかかわぞえいせき）は、福岡県朝倉市平塚にある弥生時代中期から古墳時代初頭（紀元前1世紀から西暦4世紀ごろ）にかけての複合遺跡である。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "平塚川添遺跡（ひらつかかわぞえいせき）は、福岡県朝倉市平塚にある弥生時代中期から古墳時代初頭（紀元前1世紀から西暦4世紀ごろ）にかけての複合遺跡である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103618872"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2773": {
+    "area": "長崎県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2773",
+    "name": "根曽古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E6%9B%BD%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「根曽古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "これまでに1922年（大正11年）の後藤守一の調査で4基が発見されていたが、1948年（昭和23年）の東亜考古学会の調査で5基が確認され、その後の調査でさらに1基が確認された。",
+          "なお、対馬の中心地は弥生時代には対馬島西海岸（三根地区の三根遺跡や仁位地区）にあったと推測されるが、古墳時代に入り出居塚古墳や本古墳群の築造時には対馬島東海岸の雞知浦に移動している。"
+        ],
+        "digest": "f883c06d5e9230819bfcfe40632bae53357b1a7d2c02a0d3685cac7910d25f4e",
+        "historyEvidence": [
+          "根曽古墳群（ねそこふんぐん、根曾古墳群）は、長崎県対馬市美津島町雞知（けち、鶏知）子ソ（ねそ）にある古墳群。",
+          "対馬では珍しい前方後円墳を3基含む古墳群である。",
+          "対馬島東海岸の雞知浦（けちうら）の岬にある、前方後円墳3基・円墳2基・不明1基（または前方後円墳3基・円墳3基）の計6基の古墳で構成される古墳群である。",
+          "これまでに1922年（大正11年）の後藤守一の調査で4基が発見されていたが、1948年（昭和23年）の東亜考古学会の調査で5基が確認され、その後の調査でさらに1基が確認された。",
+          "なお、対馬の中心地は弥生時代には対馬島西海岸（三根地区の三根遺跡や仁位地区）にあったと推測されるが、古墳時代に入り出居塚古墳や本古墳群の築造時には対馬島東海岸の雞知浦に移動している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "対馬では珍しい前方後円墳を3基含む古墳群である。",
+          "対馬島東海岸の雞知浦（けちうら）の岬にある、前方後円墳3基・円墳2基・不明1基（または前方後円墳3基・円墳3基）の計6基の古墳で構成される古墳群である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 101402157,
+        "schoolConnections": [
+          {
+            "evidence": "なお、対馬の中心地は弥生時代には対馬島西海岸（三根地区の三根遺跡や仁位地区）にあったと推測されるが、古墳時代に入り出居塚古墳や本古墳群の築造時には対馬島東海岸の雞知浦に移動している。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "対馬では珍しい前方後円墳を3基含む古墳群である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=101402157"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:g65-11": {
     "area": "岐阜県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:g65-11",
     "lastChecked": "2026-12-09T14:59:36+00:00",
     "name": "墨俣歴史資料館",
@@ -297,11 +881,13 @@
         "url": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000000/723/map.pdf"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:guide-187-6210": {
     "area": "長崎県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-187-6210",
     "lastChecked": "2026-12-09T14:59:07+00:00",
     "name": "五島観光歴史資料館",
@@ -316,33 +902,67 @@
         "structuredEvents": [],
         "title": "ご利用案内｜五島市 まるごとう",
         "url": "https://www.city.goto.nagasaki.jp/rekishi/010/20190204144900.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%B3%B6%E8%A6%B3%E5%85%89%E6%AD%B4%E5%8F%B2%E8%B3%87%E6%96%99%E9%A4%A8",
+        "credit": "日本語版Wikipedia「五島観光歴史資料館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1989年（平成元年）に、福江市の市制施行35周年を記念して、石田城の二の丸跡に建てられた。",
+          "2008年2月18日 - 4月15日まで、五島領古地図展として1850年（嘉永3年）時の石田城城郭地図、旧福江図、五島古図を展示した"
+        ],
+        "digest": "731beb71e0b63eb840ba7175b3f3f29a98f9a0f5fffa4fae2e05873e197c91cd",
+        "historyEvidence": [
+          "1989年（平成元年）に、福江市の市制施行35周年を記念して、石田城の二の丸跡に建てられた。",
+          "本館の1階は観光案内と資料研究室、2階に五島列島の遺跡、神社仏閣、五島藩関連などの歴史・人物資料、3階に五島列島の自然、民俗行事、生物、山岳、農業・漁業関係を常設展示している。",
+          "2008年2月18日 - 4月15日まで、五島領古地図展として1850年（嘉永3年）時の石田城城郭地図、旧福江図、五島古図を展示した"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "本館の1階は観光案内と資料研究室、2階に五島列島の遺跡、神社仏閣、五島藩関連などの歴史・人物資料、3階に五島列島の自然、民俗行事、生物、山岳、農業・漁業関係を常設展示している。",
+          "また、2階には伊能忠敬の五島市測量の際の、伊能宛の最後の書簡などが展示されている。",
+          "2008年2月18日 - 4月15日まで、五島領古地図展として1850年（嘉永3年）時の石田城城郭地図、旧福江図、五島古図を展示した"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106051314,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106051314"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:guide-204-6225": {
     "area": "イギリス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-204-6225",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "スコットランド国立戦争博物館（National War Museum）",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-244-6264": {
     "area": "スペイン",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-244-6264",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "シグエンサ城 パラドール歴史区画・展示",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hist-20261209-glover": {
     "area": "長崎県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-glover",
     "lastChecked": "2026-12-09T14:59:31+00:00",
     "name": "グラバー園",
@@ -376,30 +996,81 @@
         "structuredEvents": [],
         "title": "グラバー園 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%90%E3%83%BC%E5%9C%92"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%90%E3%83%BC%E5%9C%92",
+        "credit": "日本語版Wikipedia「グラバー園」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1859年（安政6年）の長崎開港後に長崎に来住したスコットランド人商人グラバー、リンガー、オルトの旧邸があった敷地に、長崎市内に残っていた歴史的建造物を移築しており、野外博物館の状態を呈している。",
+          "2004年（平成16年）10月1日 - 2007年（平成19年）9月30日の間、長崎市民は無料で入場できていたが、2007年（平成19年）10月1日より市民も通常料金が必要になった。",
+          "1939年（昭和14年）6月30日 - 三菱重工業長崎造船所、グラバーの息子倉場富三郎からグラバー邸を買収。",
+          "1945年（昭和20年） - アメリカ進駐軍の司令官公舎として接収（以後約4年間）。",
+          "接収解除後 - 新生長崎の観光地としてクローズアップされ、1952年（昭和27年）以来、田川務長崎市長が三菱造船所に譲渡の申し入れを行う。",
+          "1957年（昭和32年）10月10日 - 三菱重工業株式会社長崎造船所創業100年祝賀式記念事業として、グラバー邸を長崎市に寄贈。"
+        ],
+        "digest": "3ae5cf58baad28d5450aabe3338fdeb00b2ee444dc4e7d8d45c7cc5f07ba3660",
+        "historyEvidence": [
+          "1859年（安政6年）の長崎開港後に長崎に来住したスコットランド人商人グラバー、リンガー、オルトの旧邸があった敷地に、長崎市内に残っていた歴史的建造物を移築しており、野外博物館の状態を呈している。",
+          "世界遺産「明治日本の産業革命遺産 製鉄・製鋼、造船、石炭産業」（全23資産）の構成資産である旧グラバー住宅などの洋風建築がある。",
+          "2004年（平成16年）10月1日 - 2007年（平成19年）9月30日の間、長崎市民は無料で入場できていたが、2007年（平成19年）10月1日より市民も通常料金が必要になった。",
+          "1939年（昭和14年）6月30日 - 三菱重工業長崎造船所、グラバーの息子倉場富三郎からグラバー邸を買収。",
+          "南山手通り3番地敷地約1,277坪、建物約173坪。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "南山手通り3番地敷地約1,277坪、建物約173坪。",
+          "庭園入口の両側の土手を取り壊して石段にし、入口付近に駐車場を新設。",
+          "1965年（昭和40年）12月25日 - 長崎市、南山手町の旧リンガー（弟）住宅及び庭園を1,800万円で買収し、整備に着手。",
+          "5月31日 - 長崎市、旧オルト住宅及び庭園を取得。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110980273,
+        "schoolConnections": [
+          {
+            "evidence": "世界遺産「明治日本の産業革命遺産 製鉄・製鋼、造船、石炭産業」（全23資産）の構成資産である旧グラバー住宅などの洋風建築がある。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110980273"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-034": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-034",
-    "lastChecked": "2026-12-09T14:43:04+00:00",
+    "lastChecked": "2026-12-09T15:01:04+00:00",
     "name": "入江高砂貝塚館",
-    "nextCheck": "2026-12-11T14:43:04+00:00",
+    "nextCheck": "2026-12-13T15:01:04+00:00",
     "observations": [
       {
         "discovered": [],
         "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
         "status": "directory_only",
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.toyako.hokkaido.jp/",
+        "status": "access_restricted",
+        "url": "https://www.town.toyako.hokkaido.jp/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-212032-0360": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-212032-0360",
     "lastChecked": "2026-12-09T14:47:05+00:00",
     "name": "阿多粕口留番所跡",
@@ -412,11 +1083,13 @@
         "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1149": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1149",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "山村代官屋敷",
@@ -427,13 +1100,59 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2012/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2012/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9D%91%E4%BB%A3%E5%AE%98%E5%B1%8B%E6%95%B7",
+        "credit": "日本語版Wikipedia「山村代官屋敷」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "江戸時代は尾張藩重臣の山村甚兵衛家が代々世襲する木曾代官所であった。",
+          "木曽氏の一族であった山村良勝は慶長5年（1600年）の関ヶ原の戦いでは東軍に属した。",
+          "慶長7年（1602年）に父が死去すると、家督を継いで5700石の領主となり家康に仕え、江戸幕府旗本として福島関所の関守を兼ねた。",
+          "しかし元和元年（1615年）、木曾全域が尾張藩の所領となったため、幕府の旗本ではなくなり、尾張藩の直属の木曽代官となった。",
+          "木造平屋建373平方メートルの建物は、享保8年（1723年）に再建されたものである。",
+          "1967年（昭和42年）に福島町と新開村が合併して木曽福島町が発足すると、木曽福島町は所有者の山村鉄男から土地と建物を買収し、"
+        ],
+        "digest": "d569df6e54cbe8676c82f03de2bb759213911bb6f0ec640701c73297f50aeba6",
+        "historyEvidence": [
+          "江戸時代は尾張藩重臣の山村甚兵衛家が代々世襲する木曾代官所であった。",
+          "木曽氏の一族であった山村良勝は慶長5年（1600年）の関ヶ原の戦いでは東軍に属した。",
+          "慶長7年（1602年）に父が死去すると、家督を継いで5700石の領主となり家康に仕え、江戸幕府旗本として福島関所の関守を兼ねた。",
+          "しかし元和元年（1615年）、木曾全域が尾張藩の所領となったため、幕府の旗本ではなくなり、尾張藩の直属の木曽代官となった。",
+          "現在の敷地は旧山村家の御下屋敷の一部であり、建物と庭園からなる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在の敷地は旧山村家の御下屋敷の一部であり、建物と庭園からなる。",
+          "木造平屋建373平方メートルの建物は、享保8年（1723年）に再建されたものである。",
+          "庭園は木曽駒ヶ岳と永田山を借景とする池泉回遊式庭園である。",
+          "1967年（昭和42年）に福島町と新開村が合併して木曽福島町が発足すると、木曽福島町は所有者の山村鉄男から土地と建物を買収し、"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107705628,
+        "schoolConnections": [
+          {
+            "evidence": "木曽氏の一族であった山村良勝は慶長5年（1600年）の関ヶ原の戦いでは東軍に属した。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          },
+          {
+            "evidence": "江戸時代は尾張藩重臣の山村甚兵衛家が代々世襲する木曾代官所であった。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107705628"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-3068": {
     "area": "宮崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3068",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "西都原古墳群出土遺物",
@@ -446,11 +1165,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4061/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:reg-20261209-uchiko-kamihaga": {
     "area": "愛媛県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:reg-20261209-uchiko-kamihaga",
     "lastChecked": "2026-12-09T14:47:15+00:00",
     "name": "木蝋資料館上芳我邸",
@@ -470,8 +1191,45 @@
         "structuredEvents": [],
         "title": "木蝋資料館上芳我邸 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E8%9D%8B%E8%B3%87%E6%96%99%E9%A4%A8%E4%B8%8A%E8%8A%B3%E6%88%91%E9%82%B8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E8%9D%8B%E8%B3%87%E6%96%99%E9%A4%A8%E4%B8%8A%E8%8A%B3%E6%88%91%E9%82%B8",
+        "credit": "日本語版Wikipedia「木蝋資料館上芳我邸」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "内子は江戸時代から大洲和紙や木蝋の生産で栄えた町である。",
+          "文久元年（1861年）、木蝋生産を営む芳我家（本芳我家）から分家として上芳我家が独立し、現在地に店を構えた。",
+          "1998年6月、記念切手「日本の民家シリーズ第3集」として「上芳我家住宅」80円切手が発行された。",
+          "2005年（平成17年）には入館者数が100万人を突破した。"
+        ],
+        "digest": "e27d459d4ff0347e33a84d2f3f76d69e5c2807937d6b6efa6b621a88c66425c4",
+        "historyEvidence": [
+          "主屋など10棟の建物が重要文化財であり、文化財指定名称は上芳我家住宅（かみはがけじゅうたく）。",
+          "内子は江戸時代から大洲和紙や木蝋の生産で栄えた町である。",
+          "文久元年（1861年）、木蝋生産を営む芳我家（本芳我家）から分家として上芳我家が独立し、現在地に店を構えた。",
+          "1998年6月、記念切手「日本の民家シリーズ第3集」として「上芳我家住宅」80円切手が発行された。",
+          "2005年（平成17年）には入館者数が100万人を突破した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "主屋など10棟の建物が重要文化財であり、文化財指定名称は上芳我家住宅（かみはがけじゅうたく）。",
+          "通りの東側に主屋が建ち、中庭を囲むようにして炊事場、風呂場・便所、離座敷、仕舞部屋及び便所・産部屋などがある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109422255,
+        "schoolConnections": [
+          {
+            "evidence": "内子は江戸時代から大洲和紙や木蝋の生産で栄えた町である。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109422255"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

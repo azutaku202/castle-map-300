@@ -2,6 +2,7 @@
   "castle:144": {
     "area": "岐阜県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:144",
     "lastChecked": "2026-12-09T14:58:24+00:00",
     "name": "大垣城",
@@ -36,13 +37,52 @@
         "requestedUrl": "https://www.city.ogaki.lg.jp/0000071166.html",
         "status": "directory_only",
         "url": "https://www.city.ogaki.lg.jp/0000071166.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9E%A3%E5%9F%8E",
+        "credit": "日本語版Wikipedia「大垣城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|200px|復元天守閣2015年",
+          "戦国時代になると氏家直元が大規模な改修をして本格的な城郭としての整備された。",
+          "慶安2年（1649年）、 戸田氏鉄の代の改築によって明治に至る姿となった。"
+        ],
+        "digest": "f717b6f9e14858e2d7045a64a142889199da9955b7b6392721fae32cfc8c44b2",
+        "historyEvidence": [
+          "thumb|200px|復元天守閣2015年",
+          "宮川安定（安貞）が築いたともいわれているが、築城年代、築城者は特定できていない。",
+          "宮川氏築城当時は、牛屋川を外堀の代わりに利用し、本丸と二ノ丸のみであったという。",
+          "戦国時代になると氏家直元が大規模な改修をして本格的な城郭としての整備された。",
+          "慶安2年（1649年）、 戸田氏鉄の代の改築によって明治に至る姿となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|200px|復元天守閣2015年",
+          "伊藤祐盛が望楼型3重4階の天守閣を加え、石川氏によって総堀が加えられ、久松松平氏により天守が複合式層塔型4重4階へ改修されている。",
+          "開発により多くの遺構は失われたが、本丸の石垣および水門川として外堀の一部が残る。",
+          "現在修理され各務原市鵜沼宿に展示されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111523476,
+        "schoolConnections": [
+          {
+            "evidence": "戦国時代になると氏家直元が大規模な改修をして本格的な城郭としての整備された。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111523476"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:Q11612409": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:Q11612409",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "膳所城",
@@ -53,13 +93,43 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%86%B3%E6%89%80%E5%9F%8E%22+%E6%BB%8B%E8%B3%80%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%86%B3%E6%89%80%E5%9F%8E",
+        "credit": "日本語版Wikipedia「膳所城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|240px|right|膳所城の航空写真（1982年撮影・国土航空写真）",
+          "『滋賀文化財だより』No.77（1983年8月31日、編集発行:財団法人滋賀県文化財保護協会）を元に作成した。"
+        ],
+        "digest": "5827823ad1da25317853f579dd6068935a3a861f860e6c4fe57af14b8abdb1ec",
+        "historyEvidence": [
+          "thumb|240px|right|膳所城の航空写真（1982年撮影・国土航空写真）",
+          "thumb|近江国膳所城絵図（改修前の膳所城）",
+          "thumb|膳所城修復願ヶ所絵図（改修後の膳所城）",
+          "本丸には4重4階の天守が上げられ、水面に映える姿は里謡に「瀬田の唐橋、唐金擬宝珠（からかねぎぼし）、水に浮かぶは膳所の城」と謡われていた。",
+          "『滋賀文化財だより』No.77（1983年8月31日、編集発行:財団法人滋賀県文化財保護協会）を元に作成した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "本丸には4重4階の天守が上げられ、水面に映える姿は里謡に「瀬田の唐橋、唐金擬宝珠（からかねぎぼし）、水に浮かぶは膳所の城」と謡われていた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111217051,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111217051"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:Q7496432": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:Q7496432",
     "lastChecked": "2026-12-09T14:55:13+00:00",
     "name": "信貴山城",
@@ -84,13 +154,45 @@
         "structuredEvents": [],
         "title": "県指定 信貴山城(しぎさんじょう)跡 - 平群町ホームページ",
         "url": "https://www.town.heguri.nara.jp/soshiki/14/1090.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E8%B2%B4%E5%B1%B1%E5%9F%8E",
+        "credit": "日本語版Wikipedia「信貴山城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "実際の遺構については確認されていないが、文献上の建造年では伊丹城、楽田城（1558年）に次ぐ。"
+        ],
+        "digest": "dd1354d32fd2377917b56b6ffdc3cdba474d8de8ff73639f60026a9f81a6312b",
+        "historyEvidence": [
+          "曲輪の数は110以上あり、奈良県下最大規模の中世城郭である。",
+          "実際の遺構については確認されていないが、文献上の建造年では伊丹城、楽田城（1558年）に次ぐ。",
+          "『風雲信長記』によると、松永久秀は散漫となっていた防御施設を松永屋敷を中心に、木沢長政時代の曲輪を一部破棄し土塁、東側の階段曲輪、堀切など拠点防衛が可能なように大幅改修したのではないかと指摘している。",
+          "更に『風雲信長記』によると、上洛前、織田信長系統の山城築城技術に「横堀」という防御施設はなく「堀切」を使用していた。",
+          "織田信長系統でも、松永久秀の築城ノウハウを取り入れ、伊賀国の丸山城以降横堀があらわれてくる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "曲輪の数は110以上あり、奈良県下最大規模の中世城郭である。",
+          "『和州信貴山古城図』では、空鉢堂が建っている部分を本丸、少し下ったところにある細曲輪が二の丸、ハイキングコースがある部分を三の丸と記載されている。",
+          "信貴山城の天守については、『甲子夜話』に天守の始まりとして登場する。",
+          "実際の遺構については確認されていないが、文献上の建造年では伊丹城、楽田城（1558年）に次ぐ。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108881973,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108881973"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152102-0012": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152102-0012",
     "lastChecked": "2026-12-09T14:39:47+00:00",
     "name": "節黒城跡",
@@ -103,11 +205,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%AF%80%E9%BB%92%E5%9F%8E%E8%B7%A1%22+%E6%96%B0%E6%BD%9F%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-192058-0019": {
     "area": "山梨県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-192058-0019",
     "lastChecked": "2026-12-09T14:59:55+00:00",
     "name": "田安陣屋跡",
@@ -126,15 +230,17 @@
         "url": "https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/2767.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-313718-0009": {
     "area": "鳥取県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-313718-0009",
-    "lastChecked": "2026-12-09T14:57:51+00:00",
+    "lastChecked": "2026-12-09T15:02:03+00:00",
     "name": "八橋城跡",
-    "nextCheck": "2026-12-09T15:57:51+00:00",
+    "nextCheck": "2026-12-17T15:02:03+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -150,13 +256,46 @@
         "requestedUrl": "https://www.town.kotoura.tottori.jp/docs/2016030700061/",
         "status": "directory_only",
         "url": "https://www.town.kotoura.tottori.jp/docs/2016030700061/"
+      },
+      {
+        "digest": "9e696b48a7344e18ccdb9b17b536f3f6529b70bc9690f9d2f3e5c7c8567a59ac",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.kotoura.tottori.jp/docs/2012121900495/",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "八橋城跡 | 鳥取県琴浦町",
+        "url": "https://www.town.kotoura.tottori.jp/docs/2012121900495/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%A9%8B%E5%9F%8E",
+        "credit": "日本語版Wikipedia「八橋城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1932年（昭和7年）9月15日、朝日新聞社機が八橋沖に墜落した事故によって殉職した酒井憲次郎操縦士"
+        ],
+        "digest": "aa4471eeb5bee15347b25d6430cafbd741eb2d07b77d3fbb37c42c170b7a5af7",
+        "historyEvidence": [
+          "1932年（昭和7年）9月15日、朝日新聞社機が八橋沖に墜落した事故によって殉職した酒井憲次郎操縦士"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 105689548,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=105689548"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-352012-0094": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-352012-0094",
     "lastChecked": "2026-12-09T14:49:06+00:00",
     "name": "肥中台場跡",
@@ -169,11 +308,13 @@
         "url": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/71585.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-422118-0012": {
     "area": "長崎県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-422118-0012",
     "lastChecked": "2026-12-09T14:58:07+00:00",
     "name": "城嶽山城址",
@@ -193,15 +334,17 @@
         "url": "https://www.city.goto.nagasaki.jp/s009/010/040/010/020/20190424204533.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-434043-0003": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-434043-0003",
-    "lastChecked": "2026-12-09T14:55:24+00:00",
+    "lastChecked": "2026-12-09T15:00:52+00:00",
     "name": "今石城跡",
-    "nextCheck": "2026-12-09T15:55:24+00:00",
+    "nextCheck": "2026-12-13T15:00:52+00:00",
     "observations": [
       {
         "discovered": [
@@ -211,13 +354,25 @@
         "requestedUrl": "https://www.town.kikuyo.lg.jp/kiji003520/index.html",
         "status": "directory_only",
         "url": "https://www.town.kikuyo.lg.jp/kiji003520/index.html"
+      },
+      {
+        "digest": "76048db44c6dc87c27efa1ec315588aa4eb9b3bf3f3b237c4b8fe79aafebe110",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.kikuyo.lg.jp/kiji003497/index.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "今石城跡 / 菊陽町",
+        "url": "https://www.town.kikuyo.lg.jp/kiji003497/index.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-municipal-JMH-212016-0153": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-municipal-JMH-212016-0153",
     "lastChecked": "2026-12-09T14:43:23+00:00",
     "name": "長山城跡",
@@ -235,31 +390,382 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/ad9e1b9f-8819-4c8d-b5e9-b9831dae1d49/resource/ff7331f1-4773-4936-946a-00f3768616f2/download/212148_cultural_property_municipality-specify_202504.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004646": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004646",
+    "lastChecked": "2026-12-09T15:02:35+00:00",
+    "name": "旧鈴木家住宅（愛知県豊田市足助町） 上蔵",
+    "nextCheck": "2026-12-11T15:02:35+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。"
+        ],
+        "digest": "4e411902d5afe0b3268c9643aa89982190e9efb43cb34c21438b15ee0293b322",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+          "旧鈴木家住宅は、足助において最大級の敷地をもち、主屋は地区内で最古の遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+          "旧鈴木家住宅は、足助において最大級の敷地をもち、主屋は地区内で最古の遺構である。",
+          "近世から近代にかけての建物が良好に残り、足助の大規模商家の発展過程を示すものとして価値が高く、重要伝統的建造物群保存地区の核として重要である。"
+        ],
+        "officialFields": {
+          "building": "上蔵",
+          "date": "明治前期",
+          "era": "明治",
+          "structure": "土蔵造、桁行7.3m、梁間4.6m、二階建、切妻造、北面庇付、桟瓦葺、北面塀及び門附属",
+          "year": "1868-1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004646",
+        "schoolConnections": [
+          {
+            "evidence": "主屋は、足助の安永の大火後、安永5年(1776)の建設で、敷地を拡張しながら座敷や土蔵を順次増築し、明治時代までに現在の建物が整備された。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004646"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004666": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004666",
+    "lastChecked": "2026-12-09T15:02:53+00:00",
+    "name": "堀家住宅（兵庫県たつの市龍野町） 主屋",
+    "nextCheck": "2026-12-11T15:02:53+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "当地は江戸時代前期には龍野領に属したが、延享四年(一七四七)から一橋徳川家領となった。",
+          "各建物の建設年代は家蔵文書や鬼瓦銘からほぼ判明し、主屋が最も古く明和四年(一七六七)の建設で、周囲の建物は幕末までに建設されていった。"
+        ],
+        "digest": "95a3714b5b3e54c89b459a32e65ddd3e4aedd8ef949996e9344b153bdc0cccba",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "堀家住宅(兵庫県たつの市龍野町) 二三棟 主屋、浜座敷、裏座敷、内蔵、乾蔵、二番蔵、浜蔵、三番蔵、四番蔵、五番蔵、大乾蔵、八番蔵及び九番蔵、六番蔵及び七番蔵、東蔵、十番蔵、味噌部屋、柴小屋及び漬物部屋、コナシ部屋、養蚕部屋、牛小屋、長屋門、西門、オウラ北門、土地 堀家住宅は龍野城下町の東方、揖保川を挟んだ龍野町日飼に位置する。",
+          "当地は江戸時代前期には龍野領に属したが、延享四年(一七四七)から一橋徳川家領となった。",
+          "各建物の建設年代は家蔵文書や鬼瓦銘からほぼ判明し、主屋が最も古く明和四年(一七六七)の建設で、周囲の建物は幕末までに建設されていった。",
+          "乾蔵は文化六年(一八〇九)で、内蔵と二番蔵がほぼ同時期とみられ、長屋門は同一三年の建設である。",
+          "敷地東のコナシ部屋は天保九年(一八三八)の建設で、養蚕部屋と十番蔵が同時期である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "堀家住宅(兵庫県たつの市龍野町) 二三棟 主屋、浜座敷、裏座敷、内蔵、乾蔵、二番蔵、浜蔵、三番蔵、四番蔵、五番蔵、大乾蔵、八番蔵及び九番蔵、六番蔵及び七番蔵、東蔵、十番蔵、味噌部屋、柴小屋及び漬物部屋、コナシ部屋、養蚕部屋、牛小屋、長屋門、西門、オウラ北門、土地 堀家住宅は龍野城下町の東方、揖保川を挟んだ龍野町日飼に位置する。",
+          "中央に主屋を構え、南に長屋門を配す。",
+          "主屋の背面に内蔵、二番蔵、乾蔵が建ち、その西に味噌部屋を置く。",
+          "主屋の東側は農作業空間で、北のコナシ部屋と養蚕部屋、東の十番蔵、南東隅の牛小屋で囲む。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "明和4年",
+          "era": "江戸中期",
+          "structure": "居室部、オクニワ部、北座敷部、北西座敷部よりなる 居室部 桁行21.8m、梁間13.0m、入母屋造、南面玄関、西面化粧部屋、北面スイジバ及びエンノマ附属 オクニワ部 桁行8.3m、梁間11.0m、切妻造、東面馬屋附属、桁行3.8m、梁間4.9m、東面入母屋造 北座敷部 桁行7.8m、梁間6.5m、切妻造、東面浴室及び北面井戸屋形附属 北西座敷部 桁行10.8m、梁間5.9m、二階建、入母屋造、西面便所附属 総本瓦葺一部桟瓦葺",
+          "year": "1767"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004666",
+        "schoolConnections": [
+          {
+            "evidence": "当地は江戸時代前期には龍野領に属したが、延享四年(一七四七)から一橋徳川家領となった。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "各建物の建設年代は家蔵文書や鬼瓦銘からほぼ判明し、主屋が最も古く明和四年(一七六七)の建設で、周囲の建物は幕末までに建設されていった。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004666"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004813": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004813",
+    "lastChecked": "2026-12-09T15:05:54+00:00",
+    "name": "中村家住宅 新蔵",
+    "nextCheck": "2026-12-11T15:05:54+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "新座敷は大正2年の建築で,望楼を持つ三階建とし,繊細な数寄屋意匠を駆使したつくりになる。"
+        ],
+        "digest": "e07ad1d5d115a59870dd041463b79c68e58c67d484e82836bb70584dcbe21757",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "北前船主の大規模邸宅で,敷地は西に敦賀湾をのぞみ,村道を挟んで山側に主屋,新座敷等,海側に土蔵群が並んでいる。",
+          "新座敷は大正2年の建築で,望楼を持つ三階建とし,繊細な数寄屋意匠を駆使したつくりになる。",
+          "中村家住宅は,充実した質と規模を有する主屋,趣向を凝らした繊細な意匠になる三階建の新座敷など,近代的な形式や造形が導入された和風建築として価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "北前船主の大規模邸宅で,敷地は西に敦賀湾をのぞみ,村道を挟んで山側に主屋,新座敷等,海側に土蔵群が並んでいる。",
+          "中村家住宅は,充実した質と規模を有する主屋,趣向を凝らした繊細な意匠になる三階建の新座敷など,近代的な形式や造形が導入された和風建築として価値がある。"
+        ],
+        "officialFields": {
+          "building": "新蔵",
+          "date": "明治24",
+          "era": "明治",
+          "structure": "木造、建築面積26.02m2、二階建、西面庇付、桟瓦葺",
+          "year": "1881"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004813",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004813"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004816": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004816",
+    "lastChecked": "2026-12-09T15:06:00+00:00",
+    "name": "中村家住宅 前蔵",
+    "nextCheck": "2026-12-11T15:06:00+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "新座敷は大正2年の建築で,望楼を持つ三階建とし,繊細な数寄屋意匠を駆使したつくりになる。"
+        ],
+        "digest": "cee76dfff59b7d9c8e32df85805e62eff32e266dac6d2e089c1dff7048b77448",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "北前船主の大規模邸宅で,敷地は西に敦賀湾をのぞみ,村道を挟んで山側に主屋,新座敷等,海側に土蔵群が並んでいる。",
+          "新座敷は大正2年の建築で,望楼を持つ三階建とし,繊細な数寄屋意匠を駆使したつくりになる。",
+          "中村家住宅は,充実した質と規模を有する主屋,趣向を凝らした繊細な意匠になる三階建の新座敷など,近代的な形式や造形が導入された和風建築として価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "北前船主の大規模邸宅で,敷地は西に敦賀湾をのぞみ,村道を挟んで山側に主屋,新座敷等,海側に土蔵群が並んでいる。",
+          "中村家住宅は,充実した質と規模を有する主屋,趣向を凝らした繊細な意匠になる三階建の新座敷など,近代的な形式や造形が導入された和風建築として価値がある。"
+        ],
+        "officialFields": {
+          "building": "前蔵",
+          "date": "明治中期",
+          "era": "明治",
+          "structure": "木造、建築面積38.24m2、二階建、東面庇付、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004816",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004816"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005010": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005010",
+    "lastChecked": "2026-12-09T15:10:19+00:00",
+    "name": "聴竹居（旧藤井厚二自邸） 閑室",
+    "nextCheck": "2026-12-11T15:10:19+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "本屋は昭和3年の建築で,機能性や合理性を重視した平面計画になり,幾何学的形態と和風のしつらえを組み合わせ、洗練された空間を実現している。"
+        ],
+        "digest": "db6ab6ed7c94e5146eae747f14828a187e9c3efb05fa393e1817ed9ef55a905e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "本屋は昭和3年の建築で,機能性や合理性を重視した平面計画になり,幾何学的形態と和風のしつらえを組み合わせ、洗練された空間を実現している。",
+          "聴竹居は,工学的理論に基づいて設計された木造モダニズム住宅の先駆的事例として,住宅史上,建築学上,高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "閑室",
+          "date": "昭和3",
+          "era": "昭和",
+          "structure": "木造、建築面積45.90平方メートル、銅板葺一部桟瓦葺",
+          "year": "1928"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005010",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005010"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005317": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005317",
+    "lastChecked": "2026-12-09T15:16:06+00:00",
+    "name": "旧伊藤家住宅 長屋門",
+    "nextCheck": "2026-12-11T15:16:06+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "筑豊の炭鉱経営者伊藤傳右エ門の本邸として,明治36年代から建設が始まり,昭和時代初期まで増改築を重ねた。"
+        ],
+        "digest": "039a5e6125ae9f9dc953547aa51f24f4ec3cd05a21b9f2a645af40b22a5535ff",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "筑豊の炭鉱経営者伊藤傳右エ門の本邸として,明治36年代から建設が始まり,昭和時代初期まで増改築を重ねた。",
+          "主屋は,南西の玄関から北へ廊下を延ばし,北の庭園に向かって,本座敷,主人居間及び東座敷(夫人居間)を東方に,食堂,台所などを西方に配置する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は,南西の玄関から北へ廊下を延ばし,北の庭園に向かって,本座敷,主人居間及び東座敷(夫人居間)を東方に,食堂,台所などを西方に配置する。",
+          "複雑な平面は屋根の構成に変化を与え,庭園からの見返しに興趣ある景色を供している。",
+          "土蔵や事務所,長屋門などの付属建物も上質で,意匠優秀な和風住宅として高い価値が認められる。"
+        ],
+        "officialFields": {
+          "building": "長屋門",
+          "date": "大正10年",
+          "era": "大正",
+          "structure": "木造、建築面積九四・七〇平方メートル、二階建、桟瓦葺",
+          "year": "1921"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005317",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005317"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005590": {
+    "area": "広島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005590",
+    "lastChecked": "2026-12-09T15:21:17+00:00",
+    "name": "旧大浜埼通航潮流信号所施設 昼間潮流信号機",
+    "nextCheck": "2026-12-11T15:21:17+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治43年の設置時に、通航信号塔及び昼間潮流信号機、検潮器浪除塔を新築し、同27年建設の灯台を転用して夜間潮流信号塔とした。"
+        ],
+        "digest": "168295c1fdd5171fbbfcab44f9ace91e0c4e1ce36be7935989434d75efcd8888",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治43年の設置時に、通航信号塔及び昼間潮流信号機、検潮器浪除塔を新築し、同27年建設の灯台を転用して夜間潮流信号塔とした。",
+          "通航信号塔は屋根上に3つの角塔を並べ、木板で○△□の記号を表示して対向船舶の位置を知らせた。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "通航信号塔は屋根上に3つの角塔を並べ、木板で○△□の記号を表示して対向船舶の位置を知らせた。"
+        ],
+        "officialFields": {
+          "building": "昼間潮流信号機",
+          "date": "明治43",
+          "era": "明治",
+          "year": "1910"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005590",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005590"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-121-6153": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-121-6153",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T15:01:02+00:00",
     "name": "国史跡本佐倉城跡案内所",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T15:01:02+00:00",
+    "observations": [
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.shisui.chiba.jp/docs/2017122000045/",
+        "status": "directory_only",
+        "url": "https://www.town.shisui.chiba.jp/docs/2017122000045/"
+      }
+    ],
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m2": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m2",
     "lastChecked": "2026-12-09T14:44:48+00:00",
     "name": "高知県立坂本龍馬記念館",
     "nextCheck": "2026-12-11T14:44:48+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E7%9C%8C%E7%AB%8B%E5%9D%82%E6%9C%AC%E9%BE%8D%E9%A6%AC%E8%A8%98%E5%BF%B5%E9%A4%A8",
+        "credit": "日本語版Wikipedia「高知県立坂本龍馬記念館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "高知出身の幕末の志士・坂本龍馬をテーマにした博物館。"
+        ],
+        "digest": "89c648cd454289835a83a0b9f578581e6505c7de79b21925ad3d949056ddacd4",
+        "historyEvidence": [
+          "高知出身の幕末の志士・坂本龍馬をテーマにした博物館。",
+          "常設展示では龍馬が設立に関わった海援隊約規など龍馬の思想が現れたものや、龍馬が兄や姉・坂本乙女に宛てた手紙などが展示されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "常設展示では龍馬が設立に関わった海援隊約規など龍馬の思想が現れたものや、龍馬が兄や姉・坂本乙女に宛てた手紙などが展示されている。",
+          "ほかには暗殺二日前に書かれた陸奥宗光宛の書簡を受け、わずか1週間展示したのみで撤去された。",
+          "同年9月、同館の職員が数名ほど県の委嘱員となる形で銃刀法の問題を解決し、展示は再開されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109321670,
+        "schoolConnections": [
+          {
+            "evidence": "高知出身の幕末の志士・坂本龍馬をテーマにした博物館。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109321670"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-232114-0033": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-232114-0033",
     "lastChecked": "2026-12-09T14:44:34+00:00",
     "name": "大窪遺跡",
@@ -272,11 +778,13 @@
         "url": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1005361.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-106": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-106",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "白鬚神社古墳",
@@ -287,13 +795,44 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/548/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/548/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%AC%9A%E7%A5%9E%E7%A4%BE%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「白鬚神社古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "これまでに1995-1996年（平成7-8年）に若狭歴史民俗資料館（現在の福井県立若狭歴史博物館）による範囲確認調査が実施されている。",
+          "墳丘外表で葺石は認められていない（または6世紀初頭。"
+        ],
+        "digest": "e3fcac186938dca0575bb52ba4466cae70fca3e80d5019a7456001c6be7fd994",
+        "historyEvidence": [
+          "白鬚神社古墳（しらひげじんじゃこふん、白髭神社古墳）は、福井県小浜市平野にある古墳。",
+          "福井県南西部、若狭地方の北川左岸の山麓に築造された古墳である。",
+          "これまでに1995-1996年（平成7-8年）に若狭歴史民俗資料館（現在の福井県立若狭歴史博物館）による範囲確認調査が実施されている。",
+          "墳形は前方後円形で、前方部を西方向に向ける。",
+          "墳丘外表で葺石は認められていない（または6世紀初頭。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳形は前方後円形で、前方部を西方向に向ける。",
+          "墳丘外表で葺石は認められていない（または6世紀初頭。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110411142,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110411142"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-4241": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4241",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "芦屋川水車絵図",
@@ -306,6 +845,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5202/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

@@ -1,54 +1,59 @@
 {
-  "attempted": 4612,
-  "batch": 720,
+  "attempted": 6130,
+  "batch": 0,
   "bulkWikiCheckedCount": 0,
-  "cachedRequests": 19,
-  "directAttempted": 4611,
+  "compiledContentCount": 3117,
+  "compiledCounts": {
+    "existing_partial": 278,
+    "existing_structure_pass": 118,
+    "missing_individual_content": 5168,
+    "reference_only": 1264,
+    "source_backed_draft": 808,
+    "source_fidelity_pass": 649
+  },
+  "directAttempted": 5249,
   "draftCounts": {
-    "draft_ready": 235,
-    "partial_draft": 607
+    "draft_ready": 704,
+    "partial_draft": 753,
+    "reference_draft": 1264
   },
   "draftSourcesByKind": {
-    "existing_app": 395,
+    "existing_app": 380,
     "municipal_open": 8,
-    "national": 439
+    "national": 1069,
+    "wiki_ccby_sa": 1264
   },
-  "draftsTotal": 842,
-  "dumpImportedThisRun": 0,
-  "dumpMatched": 0,
-  "dumpScanComplete": false,
-  "individualSourceRequestsRecorded": 3927,
+  "draftsTotal": 2721,
+  "dumpImportedThisRun": 1859,
+  "dumpMatched": 1884,
+  "dumpScanComplete": true,
+  "individualSourceRequestsRecorded": 4647,
   "japanSearchCheckedTotal": 0,
-  "japanSearchErrors": [
-    "ValueError: robots or robots unavailable",
-    "ValueError: robots or robots unavailable"
-  ],
   "japanSearchMatchedTotal": 0,
-  "japanSearchNewChecked": 0,
-  "japanSearchNewMatches": 0,
-  "japanSearchRequests": 2,
-  "machineEvidenceCount": 481,
-  "matchedMunicipalNarratives": 20,
-  "networkRequests": 794,
-  "noDraftWithStructuralGaps": 7355,
+  "machineEvidenceCount": 2824,
+  "matchedMunicipalNarratives": 0,
+  "missingCompiledContent": 5168,
+  "noDraftWithStructuralGaps": 5446,
   "notice": "Machine evidence is not a completed or editorially verified story. Never publish automatically.",
   "publicationBlockers": [
     "source_review_not_complete",
     "incomplete_individual_stories"
   ],
   "publicationEligible": false,
-  "reusedExistingDrafts": 395,
+  "reproductionRejected": 0,
+  "reusedExistingDrafts": 380,
   "scope": 8285,
+  "sourceFidelityPass": 649,
   "statusCounts": {
-    "access_restricted": 118,
-    "licensed_candidate": 481,
-    "no_registered_individual_source": 677,
-    "no_usable_description": 1269,
-    "retry": 1335,
-    "source_found": 732
+    "access_restricted": 94,
+    "licensed_candidate": 2824,
+    "no_registered_individual_source": 481,
+    "no_usable_description": 1093,
+    "retry": 1148,
+    "source_found": 490
   },
-  "structuralGaps": 8197,
-  "structuralPass": 88,
-  "unattemptedGaps": 3585,
-  "updated": "2026-12-09T15:00:17+00:00"
+  "structuralGaps": 8167,
+  "structuralPass": 118,
+  "unattemptedGaps": 2067,
+  "updated": "2026-12-09T15:22:48+00:00"
 }

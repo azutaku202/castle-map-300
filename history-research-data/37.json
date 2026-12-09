@@ -1,11 +1,12 @@
 {
   "castle:dir-JMH-073229-0005": {
     "area": "福島県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-073229-0005",
-    "lastChecked": "2026-12-09T14:58:48+00:00",
+    "lastChecked": "2026-12-09T15:02:04+00:00",
     "name": "北田城跡",
-    "nextCheck": "2026-12-09T15:58:48+00:00",
+    "nextCheck": "2026-12-17T15:02:04+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -22,13 +23,63 @@
         "requestedUrl": "https://www.vill.yugawa.fukushima.jp/site/kyoiku-top/bunkazai.html",
         "status": "directory_only",
         "url": "https://www.vill.yugawa.fukushima.jp/site/kyoiku-top/bunkazai.html"
+      },
+      {
+        "digest": "25586e47e388bdfc1c6089af482612198c4cdea3a63bddabf1e9ba5ca7af7fcd",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.vill.yugawa.fukushima.jp/site/historic/09kogei-02.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "北田城跡出土品（1括） - 史跡・文化財 - 湯川村ホームページ",
+        "url": "https://www.vill.yugawa.fukushima.jp/site/historic/09kogei-02.html"
+      },
+      {
+        "digest": "7533e9860f92896cc118bbb855aa54ebb6c3461f7b519a9747da882391e7f78e",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.vill.yugawa.fukushima.jp/site/historic/09kogei-03.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "北田城跡 - 史跡・文化財 - 湯川村ホームページ",
+        "url": "https://www.vill.yugawa.fukushima.jp/site/historic/09kogei-03.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E7%94%B0%E5%9F%8E",
+        "credit": "日本語版Wikipedia「北田城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "鎌倉時代初期に佐原盛連の次男・広盛が北田氏を名乗り、城を築いたのが始まりと言われている。",
+          "応永9年（1402年）、北田氏は同じ蘆名氏一族で、新宮庄（現在の喜多方市一帯）地頭の新宮城主・新宮盛俊と結んで黒川城の蘆名氏に反旗を翻し、そのため応永16年（1409年）6月、北田城は蘆名氏によって攻め落とされ、城主・大庭政泰（北田上総介）父子らは討死し、北田氏は滅亡した。"
+        ],
+        "digest": "0b3418f554964ef660735f3d21ac1a92ce0c2320a43a8d450c08c21a73050ac5",
+        "historyEvidence": [
+          "鎌倉時代初期に佐原盛連の次男・広盛が北田氏を名乗り、城を築いたのが始まりと言われている。",
+          "応永9年（1402年）、北田氏は同じ蘆名氏一族で、新宮庄（現在の喜多方市一帯）地頭の新宮城主・新宮盛俊と結んで黒川城の蘆名氏に反旗を翻し、そのため応永16年（1409年）6月、北田城は蘆名氏によって攻め落とされ、城主・大庭政泰（北田上総介）父子らは討死し、北田氏は滅亡した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 101677645,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉時代初期に佐原盛連の次男・広盛が北田氏を名乗り、城を築いたのが始まりと言われている。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=101677645"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212032-0260": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212032-0260",
     "lastChecked": "2026-12-09T14:39:57+00:00",
     "name": "牛臥山城址",
@@ -47,11 +98,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%89%9B%E8%87%A5%E5%B1%B1%E5%9F%8E%E5%9D%80%22+%E5%B2%90%E9%98%9C%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-224294-0006": {
     "area": "静岡県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-224294-0006",
     "lastChecked": "2026-12-09T14:58:41+00:00",
     "name": "小長谷城址",
@@ -71,11 +124,13 @@
         "url": "https://www.town.kawanehon.shizuoka.jp/soshiki/shakaikyoiku/syakaikyoiku/bunkazai/13542.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-224618-0026": {
     "area": "静岡県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-224618-0026",
     "lastChecked": "2026-12-09T14:58:42+00:00",
     "name": "真田城跡",
@@ -95,11 +150,13 @@
         "url": "https://www.town.morimachi.shizuoka.jp/material/files/group/15/keikakuann.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-372081-0075": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-372081-0075",
     "lastChecked": "2026-12-09T14:47:38+00:00",
     "name": "本篠城跡",
@@ -112,11 +169,13 @@
         "url": "https://www.city.mitoyo.lg.jp/kakuka/kyouikuiinkai/shogai/3_1/history_bunnkazai/13936.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-382019-0081": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-382019-0081",
     "lastChecked": "2026-12-09T14:56:15+00:00",
     "name": "本山城跡",
@@ -136,11 +195,13 @@
         "url": "https://www.city.matsuyama.ehime.jp/shisei/opendata/metadata/bunkazai.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-392111-0022": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-392111-0022",
     "lastChecked": "2026-12-09T14:39:51+00:00",
     "name": "別役城跡",
@@ -158,11 +219,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%88%A5%E5%BD%B9%E5%9F%8E%E8%B7%A1%22+%E9%AB%98%E7%9F%A5%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-472107-0004": {
     "area": "沖縄県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-472107-0004",
     "lastChecked": "2026-12-09T14:48:37+00:00",
     "name": "南山城跡",
@@ -175,41 +238,366 @@
         "url": "https://www.city.itoman.lg.jp/site/itobunsub/20860.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004686": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004686",
+    "lastChecked": "2026-12-09T15:03:32+00:00",
+    "name": "堀家住宅（兵庫県たつの市龍野町） 長屋門",
+    "nextCheck": "2026-12-11T15:03:32+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。"
+        ],
+        "digest": "d9ebacf0e2515aff02a6088d7a31181993b42ed8c0f831e1b339472e98be24b3",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は敷地の中心に建ち、主屋の周囲を長屋門や座敷、多数の土蔵がとり囲むように建つ。",
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は敷地の中心に建ち、主屋の周囲を長屋門や座敷、多数の土蔵がとり囲むように建つ。",
+          "主屋の東には農作業用のコナシ部屋や牛小屋も残る。",
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。",
+          "堀家住宅は、年代が明らかなものとして播磨地方で最古の主屋をもち、近世に成立した屋敷構えが、破格の規模で維持されており貴重である。"
+        ],
+        "officialFields": {
+          "building": "長屋門",
+          "date": "文化13年",
+          "era": "江戸後期",
+          "structure": "桁行30.0m、梁間4.0m、二階建、入母屋造、本瓦葺",
+          "year": "1816"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004686",
+        "schoolConnections": [
+          {
+            "evidence": "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004686"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004911": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004911",
+    "lastChecked": "2026-12-09T15:07:56+00:00",
+    "name": "旧苅田家住宅（岡山県津山市勝間田町） 西蔵",
+    "nextCheck": "2026-12-11T15:07:56+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "苅田家は江戸時代中期に当地で酒造業を始め,江戸時代末期には城下屈指の大店となり,周囲の敷地を取り込みつつ主屋の増築や土蔵群の整備がなされた。",
+          "旧苅田家住宅は,主屋の海鼠壁を用いた外観構成などが当地方における町家建築の典型を示すとともに,屋敷構えも江戸時代以降継続して営んだ酒造業の繁栄とともに発展した過程を示しており,当地方を代表する商家の住宅として,歴史的価値が高い。"
+        ],
+        "digest": "a297ffcc409fec8631151197f125b0d51d6eb63fbed9a2c2ed8e389910e950a5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "苅田家は江戸時代中期に当地で酒造業を始め,江戸時代末期には城下屈指の大店となり,周囲の敷地を取り込みつつ主屋の増築や土蔵群の整備がなされた。",
+          "旧苅田家住宅は,主屋の海鼠壁を用いた外観構成などが当地方における町家建築の典型を示すとともに,屋敷構えも江戸時代以降継続して営んだ酒造業の繁栄とともに発展した過程を示しており,当地方を代表する商家の住宅として,歴史的価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "苅田家は江戸時代中期に当地で酒造業を始め,江戸時代末期には城下屈指の大店となり,周囲の敷地を取り込みつつ主屋の増築や土蔵群の整備がなされた。",
+          "主屋は間口の広い町家で,旧城下の町家で最大規模を誇る。",
+          "旧苅田家住宅は,主屋の海鼠壁を用いた外観構成などが当地方における町家建築の典型を示すとともに,屋敷構えも江戸時代以降継続して営んだ酒造業の繁栄とともに発展した過程を示しており,当地方を代表する商家の住宅として,歴史的価値が高い。"
+        ],
+        "officialFields": {
+          "building": "西蔵",
+          "date": "寛政2",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行10.5m、梁間7.9m、二階建、切妻造、本瓦葺、西面突出部 桁行7.8m、梁間3.9m、切妻造、本瓦葺",
+          "year": "1790"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004911",
+        "schoolConnections": [
+          {
+            "evidence": "苅田家は江戸時代中期に当地で酒造業を始め,江戸時代末期には城下屈指の大店となり,周囲の敷地を取り込みつつ主屋の増築や土蔵群の整備がなされた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004911"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005085": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005085",
+    "lastChecked": "2026-12-09T15:11:36+00:00",
+    "name": "早川家住宅 主屋",
+    "nextCheck": "2026-12-11T15:11:36+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "17ecc279fa3b16244577d242b03387d72a77a56392b6a10db0f8e1b0f32b77d5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は木造平屋一部2階建で,重厚な式台を構えて高い格式を備え,内部は吟味された材料と優れた工芸技術により,室毎に趣向を変えた洗練された意匠とする。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は木造平屋一部2階建で,重厚な式台を構えて高い格式を備え,内部は吟味された材料と優れた工芸技術により,室毎に趣向を変えた洗練された意匠とする。",
+          "構造には独自の耐震対策を施し,水害対策として石垣で地盤をかさ上げし,さらに高い石垣上に飯米庫や西ノ庫を建てる。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "明治25",
+          "era": "明治",
+          "structure": "木造、建築面積四七七・五五平方メートル、一部二階建、桟瓦葺、西面便所附属、銅板葺",
+          "year": "1892"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005085",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005085"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1382": {
+    "area": "静岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1382",
+    "name": "新豊院山古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%96%B0%E8%B1%8A%E9%99%A2%E5%B1%B1%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「新豊院山古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "新豊院山古墳群（しんぽういんやまこふんぐん）は、静岡県磐田市向笠竹ノ内に所在する弥生時代中期から古墳時代前期にわたる墳墓で構成された古墳群である。",
+          "1980年（昭和55年）8月から、D地区の土取り工事に先立って、発掘調査が実施された。",
+          "その結果、2基の前方後円墳（推定）と台状墓1基、弥生時代の土壙（どこう）や土器棺の存在が確認された。"
+        ],
+        "digest": "3c364ccdbb07c7e17e24f88f4be741937ce3fb6dfa4b73dd6fd9e5d3ec7183ea",
+        "historyEvidence": [
+          "新豊院山古墳群（しんぽういんやまこふんぐん）は、静岡県磐田市向笠竹ノ内に所在する弥生時代中期から古墳時代前期にわたる墳墓で構成された古墳群である。",
+          "本古墳群は、天竜川と太田川に挟まれた磐田原洪積台地の東縁辺部に小丘陵があり、その小丘陵上に30基以上の小型古墳・台状墓・周溝墓が分布している。",
+          "古墳群は、A～Dの4地区に分けられている。",
+          "1980年（昭和55年）8月から、D地区の土取り工事に先立って、発掘調査が実施された。",
+          "その結果、2基の前方後円墳（推定）と台状墓1基、弥生時代の土壙（どこう）や土器棺の存在が確認された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "その結果、2基の前方後円墳（推定）と台状墓1基、弥生時代の土壙（どこう）や土器棺の存在が確認された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 90268107,
+        "schoolConnections": [
+          {
+            "evidence": "新豊院山古墳群（しんぽういんやまこふんぐん）は、静岡県磐田市向笠竹ノ内に所在する弥生時代中期から古墳時代前期にわたる墳墓で構成された古墳群である。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "新豊院山古墳群（しんぽういんやまこふんぐん）は、静岡県磐田市向笠竹ノ内に所在する弥生時代中期から古墳時代前期にわたる墳墓で構成された古墳群である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=90268107"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1670": {
+    "area": "京都府",
+    "attempts": 0,
+    "id": "facility:bunka-401-1670",
+    "name": "丹後国分寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E5%BE%8C%E5%9B%BD%E5%88%86%E5%AF%BA",
+        "credit": "日本語版Wikipedia「丹後国分寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、丹後国国分僧寺の後継寺院にあたる。",
+          "2022年度（令和4年度）、丹後国分寺跡の範囲・内容確認調査：第2次調査（京都府教育委員会、2023・2024年に報告）。",
+          "2023年度（令和5年度）、丹後国分寺跡の範囲・内容確認調査：第3次調査（京都府教育委員会、2025年に報告）。",
+          "丹後国分寺跡 - 1930年（昭和5年）10月3日指定。"
+        ],
+        "digest": "ad6d0ac12b98d14ecc37a840d70645539ab3f34e3f83057f74911e1d5d7c12b7",
+        "historyEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、丹後国国分僧寺の後継寺院にあたる。",
+          "聖武天皇の詔で創建された国分寺の法燈を継ぐ寺院で、周辺では籠神社（丹後国一宮）が立地するほか丹後国府の立地も推定される。",
+          "寺地は古代・中世・近世で変遷しており、古代国分寺（創建期）の所在は詳らかでないが、中世期再興の金堂・塔・中門の礎石群が現在も遺存し、その北に近世国分寺（現国分寺）が所在する。",
+          "2022年度（令和4年度）、丹後国分寺跡の範囲・内容確認調査：第2次調査（京都府教育委員会、2023・2024年に報告）。",
+          "2023年度（令和5年度）、丹後国分寺跡の範囲・内容確認調査：第3次調査（京都府教育委員会、2025年に報告）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "寺地は古代・中世・近世で変遷しており、古代国分寺（創建期）の所在は詳らかでないが、中世期再興の金堂・塔・中門の礎石群が現在も遺存し、その北に近世国分寺（現国分寺）が所在する。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111165935,
+        "schoolConnections": [
+          {
+            "evidence": "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、丹後国国分僧寺の後継寺院にあたる。",
+            "topic": "律令国家と地方支配"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111165935"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-272": {
+    "area": "秋田県",
+    "attempts": 0,
+    "id": "facility:bunka-401-272",
+    "name": "岩井堂洞窟",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E4%BA%95%E5%A0%82%E6%B4%9E%E7%AA%9F",
+        "credit": "日本語版Wikipedia「岩井堂洞窟」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "岩井堂洞窟（いわいどうどうくつ）または岩井堂岩陰遺跡（いわいどういわかげいせき）は、秋田県湯沢市上院内字岩井堂ほかに所在する縄文時代の岩陰遺跡である。",
+          "1900年（明治33年）ころ、すでに第2洞窟から土器や石器の出土が知られていたが、遺跡として注目されたのは山下孫継ら地元の考古研究者が精力的な調査を行った1962年（昭和37年）のことで、その後1963年（昭和38年）から1970年（昭和45年）まで8次にわたって雄勝町教育委員会、1976年（昭和51年）には秋田県教育委員会が発掘調査を実施している。",
+          "第1洞窟は、稲荷社を祀るに際して削平と土盛りがなされており、土師器、縄文時代後期および晩期（大洞'A期）の遺物が少量出土するのみである。",
+          "第2洞窟は、深さ約1.2mにわたって7層の遺物堆積層があり、最下層である第7層からは縄文時代早期末の尖底土器の一群、第5層から前期に属する大木1式-5式の各様式、また、第3-第1層からは、後期中葉および晩期の縄文土器、続縄文土器、弥生土器、土師器が層位的に出土している。",
+          "第3層までに土師器から弥生土器、縄文時代晩期土器を経て後期までの遺物の存在が確認されているが、第4層（落盤層）は遺物はないものの、後述の第4洞窟の堆積層検出状況を考慮すると、縄文前期以前の文化層はさらに下層に埋蔵されているものと推定される。",
+          "1976年までの調査では、表土から岩盤まで14層を確認しており、その深さは約8mに達する。"
+        ],
+        "digest": "3e71c6eb9ea3a43aec36599eaedc5249ecf4b9a40878ffef45a7a71b33265112",
+        "historyEvidence": [
+          "岩井堂洞窟（いわいどうどうくつ）または岩井堂岩陰遺跡（いわいどういわかげいせき）は、秋田県湯沢市上院内字岩井堂ほかに所在する縄文時代の岩陰遺跡である。",
+          "1900年（明治33年）ころ、すでに第2洞窟から土器や石器の出土が知られていたが、遺跡として注目されたのは山下孫継ら地元の考古研究者が精力的な調査を行った1962年（昭和37年）のことで、その後1963年（昭和38年）から1970年（昭和45年）まで8次にわたって雄勝町教育委員会、1976年（昭和51年）には秋田県教育委員会が発掘調査を実施している。",
+          "第1洞窟は、稲荷社を祀るに際して削平と土盛りがなされており、土師器、縄文時代後期および晩期（大洞'A期）の遺物が少量出土するのみである。",
+          "第2洞窟は、深さ約1.2mにわたって7層の遺物堆積層があり、最下層である第7層からは縄文時代早期末の尖底土器の一群、第5層から前期に属する大木1式-5式の各様式、また、第3-第1層からは、後期中葉および晩期の縄文土器、続縄文土器、弥生土器、土師器が層位的に出土している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1900年（明治33年）ころ、すでに第2洞窟から土器や石器の出土が知られていたが、遺跡として注目されたのは山下孫継ら地元の考古研究者が精力的な調査を行った1962年（昭和37年）のことで、その後1963年（昭和38年）から1970年（昭和45年）まで8次にわたって雄勝町教育委員会、1976年（昭和51年）には秋田県教育委員会が発掘調査を実施している。",
+          "第1洞窟は、稲荷社を祀るに際して削平と土盛りがなされており、土師器、縄文時代後期および晩期（大洞'A期）の遺物が少量出土するのみである。",
+          "第2洞窟は、深さ約1.2mにわたって7層の遺物堆積層があり、最下層である第7層からは縄文時代早期末の尖底土器の一群、第5層から前期に属する大木1式-5式の各様式、また、第3-第1層からは、後期中葉および晩期の縄文土器、続縄文土器、弥生土器、土師器が層位的に出土している。",
+          "第4洞窟は岩井堂洞窟の中で最も保存状態にすぐれており、遺物出土量も最も多い。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109983180,
+        "schoolConnections": [
+          {
+            "evidence": "岩井堂洞窟（いわいどうどうくつ）または岩井堂岩陰遺跡（いわいどういわかげいせき）は、秋田県湯沢市上院内字岩井堂ほかに所在する縄文時代の岩陰遺跡である。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "第2洞窟は、深さ約1.2mにわたって7層の遺物堆積層があり、最下層である第7層からは縄文時代早期末の尖底土器の一群、第5層から前期に属する大木1式-5式の各様式、また、第3-第1層からは、後期中葉および晩期の縄文土器、続縄文土器、弥生土器、土師器が層位的に出土している。",
+            "topic": "弥生時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109983180"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-110-6147": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-110-6147",
-    "lastChecked": "2026-12-09T14:42:25+00:00",
+    "lastChecked": "2026-12-09T15:00:53+00:00",
     "name": "三春町歴史民俗資料館",
-    "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "nextCheck": "2026-12-13T15:00:53+00:00",
+    "observations": [
+      {
+        "digest": "3164390e060687d6586e8bb87de0e0abac3faa913aeac8b5f9b6e366a81183dd",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.miharu.fukushima.jp/soshiki/19/about/rekimin/gaiyo.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "三春町歴史民俗資料館の概要・利用案内 | 歴史民俗資料館 | 三春町ホームページ",
+        "url": "https://www.town.miharu.fukushima.jp/soshiki/19/about/rekimin/gaiyo.html"
+      }
+    ],
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:guide-254-6275": {
     "area": "チェコ",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-254-6275",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "チェスキー・クルムロフ城博物館・城塔",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:m17": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m17",
     "lastChecked": "2026-12-09T14:44:48+00:00",
     "name": "徳川美術館",
     "nextCheck": "2026-12-11T14:44:48+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B7%9D%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "credit": "日本語版Wikipedia「徳川美術館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1935年に、尾張徳川家19代当主徳川義親（よしちか）により創立された。",
+          "初代将軍、徳川家康の９男で尾張徳川家の初代である徳川義直が受け継いだ「駿府御分物（すんぷおわけもの）」（徳川家康の遺品）を中核に、江戸時代を通じて御三家筆頭であった尾張徳川家伝来の大名道具約1万件を所蔵する。"
+        ],
+        "digest": "2ab603535453802d8a6e49221a5ed0069d7731ef1f85d3fe710c713ec0e2adfc",
+        "historyEvidence": [
+          "1935年に、尾張徳川家19代当主徳川義親（よしちか）により創立された。",
+          "初代将軍、徳川家康の９男で尾張徳川家の初代である徳川義直が受け継いだ「駿府御分物（すんぷおわけもの）」（徳川家康の遺品）を中核に、江戸時代を通じて御三家筆頭であった尾張徳川家伝来の大名道具約1万件を所蔵する。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110682201,
+        "schoolConnections": [
+          {
+            "evidence": "初代将軍、徳川家康の９男で尾張徳川家の初代である徳川義直が受け継いだ「駿府御分物（すんぷおわけもの）」（徳川家康の遺品）を中核に、江戸時代を通じて御三家筆頭であった尾張徳川家伝来の大名道具約1万件を所蔵する。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110682201"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m84-ehime-bunka": {
     "area": "愛媛県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-ehime-bunka",
     "lastChecked": "2026-12-09T14:37:10+00:00",
     "name": "愛媛文華館",
@@ -226,13 +614,36 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%84%9B%E5%AA%9B%E6%96%87%E8%8F%AF%E9%A4%A8%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AA%9B%E6%96%87%E8%8F%AF%E9%A4%A8",
+        "credit": "日本語版Wikipedia「愛媛文華館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "555ba352478e41c9cd5aa040842361c257fa476288ba0228237582fa115b253a",
+        "historyEvidence": [
+          "日本･朝鮮･中国の古陶磁器を中心に茶具や刀剣・漆工芸品など約1,500点が展示されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "日本･朝鮮･中国の古陶磁器を中心に茶具や刀剣・漆工芸品など約1,500点が展示されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108892976,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108892976"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112127-0080": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112127-0080",
     "lastChecked": "2026-12-09T14:48:30+00:00",
     "name": "足利氏累代の墓跡",
@@ -245,11 +656,13 @@
         "url": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/6579.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1003": {
     "area": "神奈川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1003",
     "lastChecked": "2026-12-09T14:39:50+00:00",
     "name": "覚園寺",
@@ -266,13 +679,60 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%A6%9A%E5%9C%92%E5%AF%BA%22+%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%A6%9A%E5%9C%92%E5%AF%BA",
+        "credit": "日本語版Wikipedia「覚園寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "建保6年（1218年）、薬師如来の眷属である十二神将のうちの「戌神」（伐折羅大将）が北条義時の夢に現れたことが薬師堂建立の端緒であったという。",
+          "（吾妻鏡 建保6年（1218年）7月9日条）",
+          "（吾妻鏡 建保6年（1218年）12月2日条）",
+          "（吾妻鏡 建保7年（1219年）1月27日条、一部は2月8日条から）",
+          "（吾妻鏡 建保7年（1219年）2月8日条）",
+          "『吾妻鏡』寛元元年（1243年）2月2日条によれば、薬師堂は火災に遭うが仏像は運び出せたという。"
+        ],
+        "digest": "28f4c9551fb67ff50cf5063bd81c749b6d89ed4208e88c240644768fc3ae616a",
+        "historyEvidence": [
+          "覚園寺（かくおんじ）は、神奈川県鎌倉市二階堂にある真言宗泉涌寺派の仏教寺院である。",
+          "鎌倉幕府執権北条家歴代の尊崇を集めた寺院である。",
+          "相模国と武蔵国を結ぶ金沢街道から北に入った谷戸の奥に位置し、境内および周辺は自然環境が良好に保全され、都市化が進む以前の鎌倉の面影を最もよく残す寺の1つといわれている。",
+          "『吾妻鏡』及び現在の『覚園寺縁起』によれば、鎌倉幕府2代執権北条義時が建立した大倉薬師堂が覚園寺の起源とされる。",
+          "建保6年（1218年）、薬師如来の眷属である十二神将のうちの「戌神」（伐折羅大将）が北条義時の夢に現れたことが薬師堂建立の端緒であったという。",
+          "（吾妻鏡 建保6年（1218年）7月9日条）",
+          "（吾妻鏡 建保6年（1218年）12月2日条）"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111754736,
+        "schoolConnections": [
+          {
+            "evidence": "鎌倉幕府執権北条家歴代の尊崇を集めた寺院である。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "建武の新政後、南北朝時代に入ると、足利氏も覚園寺を祈願所とし保護した。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "覚園寺に現存する仏像は室町時代の応永年間（15世紀初頭）の銘をもつものが多く、この頃に寺内が整備されたものと思われる。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111754736"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-1443": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1443",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "歴史の見える丘",
@@ -283,13 +743,48 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2418/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2418/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%AD%B4%E5%8F%B2%E3%81%AE%E8%A6%8B%E3%81%88%E3%82%8B%E4%B8%98",
+        "credit": "日本語版Wikipedia「歴史の見える丘」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1982年（昭和57年）、国道487号沿いの呉港を望む小高い丘に細長い敷地で整備された公園。",
+          "屋根は骨組みは当時のままだが改築されており、ドック自体は1992年に埋め立てられ、現在では鋼板加工用の工場に転用されている。",
+          "子規句碑 - 1895年正岡子規が日清戦争の従軍記者となった友人の古島一雄を見送るため呉を訪れた際に、この地で詠んだ句を刻んだもの。",
+          "噫戦艦大和塔 - 1969年第30回大和進水式記念として呉大和会によって建立。",
+          "旧呉海軍工廠礎石記念塔 - 1982年まで点在していた呉鎮の礎石をこの地に集めてモニュメント化したもの。"
+        ],
+        "digest": "87c6cff96388bd643653e8ec4f814ee0d664c6cf99a9789cf7de7e7b29d4f938",
+        "historyEvidence": [
+          "1982年（昭和57年）、国道487号沿いの呉港を望む小高い丘に細長い敷地で整備された公園。",
+          "屋根付きなのは軍事秘匿のため目隠し用に作られたもので、長さ101m×幅49m、大和の全長の半分程度であるが丘からの目隠しとしては十分機能していた。",
+          "屋根は骨組みは当時のままだが改築されており、ドック自体は1992年に埋め立てられ、現在では鋼板加工用の工場に転用されている。",
+          "子規句碑 - 1895年正岡子規が日清戦争の従軍記者となった友人の古島一雄を見送るため呉を訪れた際に、この地で詠んだ句を刻んだもの。",
+          "噫戦艦大和塔 - 1969年第30回大和進水式記念として呉大和会によって建立。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "屋根付きなのは軍事秘匿のため目隠し用に作られたもので、長さ101m×幅49m、大和の全長の半分程度であるが丘からの目隠しとしては十分機能していた。",
+          "屋根は骨組みは当時のままだが改築されており、ドック自体は1992年に埋め立てられ、現在では鋼板加工用の工場に転用されている。",
+          "旧呉海軍工廠礎石記念塔 - 1982年まで点在していた呉鎮の礎石をこの地に集めてモニュメント化したもの。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110949403,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110949403"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-3678": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3678",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "垂水島津家墓所",
@@ -302,6 +797,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4655/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

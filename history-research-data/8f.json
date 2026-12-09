@@ -2,6 +2,7 @@
   "castle:33": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:33",
     "lastChecked": "2026-12-09T14:28:22+00:00",
     "name": "高岡城",
@@ -43,11 +44,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003893"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232076-0017": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232076-0017",
     "lastChecked": "2026-12-09T14:44:54+00:00",
     "name": "竹本城跡",
@@ -60,11 +63,13 @@
         "url": "https://www.city.toyokawa.lg.jp/material/files/group/47/shiteibunkazaiichiran20260423.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-372081-0103": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-372081-0103",
     "lastChecked": "2026-12-09T14:48:53+00:00",
     "name": "橘城跡",
@@ -77,11 +82,13 @@
         "url": "https://www.city.mitoyo.lg.jp/kakuka/kyouikuiinkai/shogai/3_1/history_bunnkazai/13936.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004162": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004162",
     "lastChecked": "2026-12-09T14:48:53+00:00",
     "name": "旧片山家住宅(岡山県高梁市成羽町） 弁柄蔵",
@@ -120,15 +127,154 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004162"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005111": {
+    "area": "宮城県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005111",
+    "lastChecked": "2026-12-09T15:12:03+00:00",
+    "name": "旧大沼家住宅 新蔵",
+    "nextCheck": "2026-12-11T15:12:03+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "敷地前面に重厚な意匠の店 (明治7年建築)と表門(同32年)を並べる豪壮な表構え,格調ある店の内部構成,店の背後に建つ本宅(大正5年建築)の形式などに,近代に発達した当地区の商家建築の特徴をよく示す。"
+        ],
+        "digest": "f301fb5d18e460f7fd242b334e6cdbef88fbc22aa0011cbc83cba024d55e8b8e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "敷地前面に重厚な意匠の店 (明治7年建築)と表門(同32年)を並べる豪壮な表構え,格調ある店の内部構成,店の背後に建つ本宅(大正5年建築)の形式などに,近代に発達した当地区の商家建築の特徴をよく示す。",
+          "また敷地奥に土蔵群を一列に並べ,その向かい側に前座敷などを配する建物配置は,当地区の最上層商家の特徴を備えている。",
+          "近世以来の屋敷構えの変遷も概ね明らかで,東北地方における大規模商家建築の発展の様相を理解するうえで高い価値を有している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "また敷地奥に土蔵群を一列に並べ,その向かい側に前座敷などを配する建物配置は,当地区の最上層商家の特徴を備えている。"
+        ],
+        "officialFields": {
+          "building": "新蔵",
+          "date": "文政11",
+          "era": "江戸後期",
+          "structure": "土蔵造、建築面積26.50m2、二階建、鉄板葺",
+          "year": "1828"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005111",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005111"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-401-3016": {
+    "area": "沖縄県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3016",
+    "name": "宇佐浜遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%87%E4%BD%90%E6%B5%9C%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「宇佐浜遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "宇佐浜遺跡（うざはまいせき）は、沖縄県国頭郡国頭村、沖縄本島最北端の辺戸岬近辺にある縄文時代の遺跡。",
+          "遺跡は1970年に琉球政府によって発掘調査がおこなわれており、貝塚をともない、建物跡らしき遺構を検出し、また、土器、石器が出土した。",
+          "奄美群島の宇宿上層式にほぼ平行し、年代としては本土の縄文時代末あるいは弥生時代はじめにあたる時期のものと推定される。"
+        ],
+        "digest": "08c497f2e513e8641162d03c68f7cf09b8643279e8932b450cb68dbe08ce02a7",
+        "historyEvidence": [
+          "宇佐浜遺跡（うざはまいせき）は、沖縄県国頭郡国頭村、沖縄本島最北端の辺戸岬近辺にある縄文時代の遺跡。",
+          "遺跡は1970年に琉球政府によって発掘調査がおこなわれており、貝塚をともない、建物跡らしき遺構を検出し、また、土器、石器が出土した。",
+          "琉球縄文土器時代後期に属する壺形尖底土器も出土している。",
+          "この土器は宇佐浜式土器と呼ばれ、沖縄から出土する尖底土器のなかでは最古の部類と推定されている。",
+          "奄美群島の宇宿上層式にほぼ平行し、年代としては本土の縄文時代末あるいは弥生時代はじめにあたる時期のものと推定される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "遺跡は1970年に琉球政府によって発掘調査がおこなわれており、貝塚をともない、建物跡らしき遺構を検出し、また、土器、石器が出土した。",
+          "琉球縄文土器時代後期に属する壺形尖底土器も出土している。",
+          "この土器は宇佐浜式土器と呼ばれ、沖縄から出土する尖底土器のなかでは最古の部類と推定されている。",
+          "海浜近くにはこれより少し時期の新しい川田原式土器が出土し、建物跡と思われる遺構も検出されたが沖縄の先史時代の遺構としては初めて発見されたもので学史的にも価値が高い。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 105526884,
+        "schoolConnections": [
+          {
+            "evidence": "宇佐浜遺跡（うざはまいせき）は、沖縄県国頭郡国頭村、沖縄本島最北端の辺戸岬近辺にある縄文時代の遺跡。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "奄美群島の宇宿上層式にほぼ平行し、年代としては本土の縄文時代末あるいは弥生時代はじめにあたる時期のものと推定される。",
+            "topic": "弥生時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=105526884"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-531": {
+    "area": "群馬県",
+    "attempts": 0,
+    "id": "facility:bunka-401-531",
+    "name": "瀧沢石器時代遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%80%A7%E6%B2%A2%E7%9F%B3%E5%99%A8%E6%99%82%E4%BB%A3%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「瀧沢石器時代遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "瀧沢石器時代遺跡（たきざわせっきじだいいせき）は、群馬県渋川市赤城町滝沢に位置する縄文時代の遺跡。",
+          "従来この地では、地表から土器・石器が採取されていたが、1926年（大正15年）春、畑地だった場所から炉が発見されたことがきっかけとなり発掘調査が行われた。",
+          "1926年の発掘後は埋め戻されていたが、1997年（平成9年）度以降、発掘調査を行い、大規模な環状列石遺構の存在が確認され、2004年（平成16年）2月27日に史跡の追加指定が行われた。"
+        ],
+        "digest": "99108547747b9b319b2b38964f141bbfa768bacf83d30ab94485b75c565120df",
+        "historyEvidence": [
+          "thumb|250px|right|瀧沢石器時代遺跡 出土品（渋川市赤城歴史資料館展示）",
+          "瀧沢石器時代遺跡（たきざわせっきじだいいせき）は、群馬県渋川市赤城町滝沢に位置する縄文時代の遺跡。",
+          "従来この地では、地表から土器・石器が採取されていたが、1926年（大正15年）春、畑地だった場所から炉が発見されたことがきっかけとなり発掘調査が行われた。",
+          "石鏃173点、石斧133点、岩版8点、長さ1メートル超のものを含む石棒、石剣、石皿、土器などが出土した。",
+          "1926年の発掘後は埋め戻されていたが、1997年（平成9年）度以降、発掘調査を行い、大規模な環状列石遺構の存在が確認され、2004年（平成16年）2月27日に史跡の追加指定が行われた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|250px|right|瀧沢石器時代遺跡 出土品（渋川市赤城歴史資料館展示）",
+          "石鏃173点、石斧133点、岩版8点、長さ1メートル超のものを含む石棒、石剣、石皿、土器などが出土した。",
+          "1926年の発掘後は埋め戻されていたが、1997年（平成9年）度以降、発掘調査を行い、大規模な環状列石遺構の存在が確認され、2004年（平成16年）2月27日に史跡の追加指定が行われた。",
+          "出土遺物は渋川市赤城歴史資料館に収蔵・展示されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103799149,
+        "schoolConnections": [
+          {
+            "evidence": "瀧沢石器時代遺跡（たきざわせっきじだいいせき）は、群馬県渋川市赤城町滝沢に位置する縄文時代の遺跡。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103799149"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hist-20261209-mie-hasegawa": {
     "area": "三重県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-mie-hasegawa",
-    "lastChecked": "2026-12-09T14:56:57+00:00",
+    "lastChecked": "2026-12-09T15:01:25+00:00",
     "name": "旧長谷川治郎兵衛家",
-    "nextCheck": "2026-12-09T15:56:57+00:00",
+    "nextCheck": "2026-12-17T15:01:25+00:00",
     "observations": [
       {
         "discovered": [],
@@ -145,13 +291,25 @@
         "requestedUrl": "https://www.city.matsusaka.mie.jp/site/kanko/spotinfo.html",
         "status": "directory_only",
         "url": "https://www.city.matsusaka.mie.jp/site/kanko/spotinfo.html"
+      },
+      {
+        "digest": "2784e01c8045b42f75d8557b40785bc87017d30b0f7f901da6f5314394dafc0f",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.matsusaka.mie.jp/site/kanko/kyuhasegawajirobeeke.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧長谷川治郎兵衛家 - お肉のまち 松阪市公式ホームページ",
+        "url": "https://www.city.matsusaka.mie.jp/site/kanko/kyuhasegawajirobeeke.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m26": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m26",
     "lastChecked": "2026-12-09T14:47:46+00:00",
     "name": "東御門・巽櫓",
@@ -164,11 +322,13 @@
         "url": "https://www.city.shizuoka.lg.jp/shisetsu/s0001140.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3652": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3652",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "鹿児島城跡大手口跡",
@@ -181,11 +341,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4629/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-680": {
     "area": "山形県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-680",
     "lastChecked": "2026-12-09T14:44:42+00:00",
     "name": "大日寺跡",
@@ -198,6 +360,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1543/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

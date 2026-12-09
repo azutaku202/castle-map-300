@@ -2,6 +2,7 @@
   "castle:121": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:121",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "本佐倉城",
@@ -12,13 +13,57 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9C%AC%E4%BD%90%E5%80%89%E5%9F%8E%22+%E5%8D%83%E8%91%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E4%BD%90%E5%80%89%E5%9F%8E",
+        "credit": "日本語版Wikipedia「本佐倉城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "2017年（平成29年）4月6日、「続日本100名城」（121番）に選定された。",
+          "室町時代後期に千葉宗家を倒して家督を奪った馬加氏（まくわりし）は、将軍足利義政の命により千葉実胤と自胤を支援した東常縁に討たれ滅亡した。",
+          "具体的な時期については、文明11年（1479年）に太田道灌が千葉輔胤を攻めたときに追い詰められた輔胤の籠城先が臼井城であったことから、この時点ではまだ本佐倉城は完成していなかったと推定されている。",
+          "『千学集』には文明16年6月3日（1484年6月25日）に千葉孝胤が佐倉に城を移したと記され、続いて延徳2年6月8日（1490年6月25日）に佐倉の市立が、同年8月12日（同8月27日）に町立が実施されているため、延徳2年に本佐倉城の本拠地としての整備が本格化したと考えられている。",
+          "その後、9代にわたって戦国大名千葉氏宗家の本拠地となったが、天正18年（1590年）、千葉氏が小田原征伐後に改易されると、徳川氏に接収されて一旦は破却され、代わりに城下に陣屋が設置された。",
+          "慶長7年（1602年）12月に5万石で松平忠輝が封じられるが、ひと月余後の慶長8年（1603年）2月、信濃国川中島に移封された。"
+        ],
+        "digest": "a05cb422336345944c1407adb78329f816867c3a9aebf9233db1123968fa6e64",
+        "historyEvidence": [
+          "2017年（平成29年）4月6日、「続日本100名城」（121番）に選定された。",
+          "室町時代後期に千葉宗家を倒して家督を奪った馬加氏（まくわりし）は、将軍足利義政の命により千葉実胤と自胤を支援した東常縁に討たれ滅亡した。",
+          "また太田道灌も実胤・自胤を支援し江戸城を築城するなどした。",
+          "なお、後述のように輔胤の嫡男孝胤の時代に築城されたとする説もある。",
+          "具体的な時期については、文明11年（1479年）に太田道灌が千葉輔胤を攻めたときに追い詰められた輔胤の籠城先が臼井城であったことから、この時点ではまだ本佐倉城は完成していなかったと推定されている。",
+          "一方の外郭は内郭から繋がる丘陵上を自然地形と空堀で分断した広大な地積を持ち、千葉氏の勢力が伸張したのち、家臣団の屋敷地として整備されたと考えられる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "一方の外郭は内郭から繋がる丘陵上を自然地形と空堀で分断した広大な地積を持ち、千葉氏の勢力が伸張したのち、家臣団の屋敷地として整備されたと考えられる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110342102,
+        "schoolConnections": [
+          {
+            "evidence": "室町時代後期に千葉宗家を倒して家督を奪った馬加氏（まくわりし）は、将軍足利義政の命により千葉実胤と自胤を支援した東常縁に討たれ滅亡した。",
+            "topic": "室町時代の社会"
+          },
+          {
+            "evidence": "その後、9代にわたって戦国大名千葉氏宗家の本拠地となったが、天正18年（1590年）、千葉氏が小田原征伐後に改易されると、徳川氏に接収されて一旦は破却され、代わりに城下に陣屋が設置された。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110342102"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:Q2970698": {
     "area": "東京都",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:Q2970698",
     "lastChecked": "2026-12-09T14:59:32+00:00",
     "name": "石神井城",
@@ -39,13 +84,60 @@
         "structuredEvents": [],
         "title": "石神井城跡 （しゃくじいじょうあと）：練馬区公式ホームページ",
         "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b007.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%9F%8E",
+        "credit": "日本語版Wikipedia「石神井城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "石神井城は平安時代から室町時代まで石神井川流域に勢力を張った豊島氏の後期の日本の城であり、長尾景春の乱で没落するまで同氏が拠った。",
+          "豊島氏は貞和5年（1349年）に石神井郷の一円支配を開始したものの、応安元年（1368年）の「平一揆の乱」に敗れて関東管領・上杉氏に所領を没収されており、その後応永2年（1395年）になってようやく同郷を還補（げんぽ=所領返却）されている。",
+          "平安期以来、武蔵の名族として名を馳せていた豊島氏は室町時代中期、新興勢力の扇谷上杉氏家宰太田氏と対立を深め、長尾景春の乱において太田道灌に攻められ没落した。",
+          "文明9年（1477年）のこの戦いにおいて、豊島氏は当主の泰経とその弟泰明（ただし、当時の史料には「勘解由左衛門尉」「平右衛門尉」との官途名の記述しかなく、実際にそう呼ばれていたか否かは不明である）はそれぞれ石神井城と練馬城に拠り道灌と対峙したが、同年4月13日練馬城を攻撃された後の江古田原の戦い（『鎌倉大草紙』では「江古田原・沼袋」）で惨敗を喫し、泰明は戦死、泰経は石神井城に敗走している（なお、以前は道灌が最初に攻めた城は「平塚城」とされていたが、現在は黒田基樹・齋藤慎一・則竹雄一・西股総生・伊禮正雄・葛城明彦・八巻孝夫・齋藤秀夫らの支持により「練馬城」が新たな通説となっている）。",
+          "なお、「落城の際には、城主の娘の『照姫』が三宝寺池に身を投げた」とも伝えられているが、これは1896年（明治29年）に作家の遅塚麗水が著した小説『照日松』のストーリーが流布されたもので、「照姫」は全くの架空の人物である。",
+          "この城の最終形が完成したのは太田道灌との緊張関係が高まった15世紀半ばで、同時期に江戸城への「対の城」として大掛かりな増・改築が行われた可能性が高い。"
+        ],
+        "digest": "ee01c2a9cfe9e5f29b56653bea166456244ff7b21f91d128abde92c755521ca8",
+        "historyEvidence": [
+          "石神井城は平安時代から室町時代まで石神井川流域に勢力を張った豊島氏の後期の日本の城であり、長尾景春の乱で没落するまで同氏が拠った。",
+          "石神井城の築城時期は定かではないが、一般的には室町中期頃であったと考えられている。",
+          "鎌倉期以降宇多氏・宮城氏らの館が構えられていた場所に、彼らと婚姻関係を結びながら石神井川流域の開発領主として勢力を伸ばした豊島氏が築いた城で、以後この地は豊島一族の本拠地にもなった。",
+          "豊島氏は貞和5年（1349年）に石神井郷の一円支配を開始したものの、応安元年（1368年）の「平一揆の乱」に敗れて関東管領・上杉氏に所領を没収されており、その後応永2年（1395年）になってようやく同郷を還補（げんぽ=所領返却）されている。",
+          "平安期以来、武蔵の名族として名を馳せていた豊島氏は室町時代中期、新興勢力の扇谷上杉氏家宰太田氏と対立を深め、長尾景春の乱において太田道灌に攻められ没落した。",
+          "ただし、同時期の他城郭とは異なり、台地の先端ではなく基部に占地し、堀切を用いて東西の両端を遮断している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "ただし、同時期の他城郭とは異なり、台地の先端ではなく基部に占地し、堀切を用いて東西の両端を遮断している。",
+          "現在城域一体は開発が進み旧態は失われているが、土塁と空堀を廻らせた内郭が僅かに残っており、発掘の結果、折れを伴った堀・土塁によって城内が複数の郭に区画されていたことが判っている。",
+          "北は三宝寺池、南・東は石神井川という“天然の水堀”によって守られていた。",
+          "台地の付け根部分は、幅約9メートル、深さ約3.5メートル（土塁頂部との高低差推定7メートル）、延長約300メートルにも及ぶ「大濠」によって断ち切られており、その先は小規模な空堀と土塁が内郭に至るまで連続する構造となっていた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111418360,
+        "schoolConnections": [
+          {
+            "evidence": "石神井城は平安時代から室町時代まで石神井川流域に勢力を張った豊島氏の後期の日本の城であり、長尾景春の乱で没落するまで同氏が拠った。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "石神井城は平安時代から室町時代まで石神井川流域に勢力を張った豊島氏の後期の日本の城であり、長尾景春の乱で没落するまで同氏が拠った。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111418360"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-052159-0052": {
     "area": "秋田県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-052159-0052",
     "lastChecked": "2026-12-09T14:56:59+00:00",
     "name": "安倍館跡",
@@ -64,11 +156,13 @@
         "url": "https://www.city.nikaho.akita.jp/material/files/group/40/052141_cultural_property.xlsx"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-184420-0003": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-184420-0003",
     "lastChecked": "2026-12-09T14:48:01+00:00",
     "name": "国吉城址",
@@ -79,13 +173,54 @@
         "requestedUrl": "https://www.town.fukui-mihama.lg.jp/soshiki/29/461.html",
         "status": "directory_only",
         "url": "https://www.town.fukui-mihama.lg.jp/soshiki/29/461.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%90%89%E5%9F%8E",
+        "credit": "日本語版Wikipedia「国吉城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "若狭国守護大名の武田氏重臣であった粟屋勝久が戦国時代に築き、越前国の朝倉氏の度重なる来襲に対して籠城戦などで守り抜いた。",
+          "のちに、織田信長が越前攻めで国吉城に駐軍した際、長年にわたる勝久の戦いぶりを賞賛したと伝わる、御岳山の北西尾根端の通称「城山」（標高197.3メートル）に築かれている、その城跡を利用して1556年（弘治2年）に粟屋勝久が改修し、築城したと言われる。",
+          "2009年（平成21年）4月に、国吉城の歴史を紹介するガイダンス施設である「若狭国吉城歴史資料館」が開館している。",
+          "2017年（平成29年）4月6日、続日本100名城（139番）に選定された。",
+          "また麓には、居館とみられる石垣も認められており、平時は居館で生活し、戦争時には山城に籠もるという、戦国時代の典型的な形態となっている。",
+          "1556年（弘治2年） - 粟屋勝久が国吉城を築く。"
+        ],
+        "digest": "b8ef99ae4dfca82975c10828625e317bf9397451c0f3e5b89f9b75ec9b6c8305",
+        "historyEvidence": [
+          "若狭国守護大名の武田氏重臣であった粟屋勝久が戦国時代に築き、越前国の朝倉氏の度重なる来襲に対して籠城戦などで守り抜いた。",
+          "のちに、織田信長が越前攻めで国吉城に駐軍した際、長年にわたる勝久の戦いぶりを賞賛したと伝わる、御岳山の北西尾根端の通称「城山」（標高197.3メートル）に築かれている、その城跡を利用して1556年（弘治2年）に粟屋勝久が改修し、築城したと言われる。",
+          "2009年（平成21年）4月に、国吉城の歴史を紹介するガイダンス施設である「若狭国吉城歴史資料館」が開館している。",
+          "2017年（平成29年）4月6日、続日本100名城（139番）に選定された。",
+          "近年、発掘調査や整備が進み、曲輪、石垣、土塁、堀切といった山城の構造物を見ることができる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "近年、発掘調査や整備が進み、曲輪、石垣、土塁、堀切といった山城の構造物を見ることができる。",
+          "また麓には、居館とみられる石垣も認められており、平時は居館で生活し、戦争時には山城に籠もるという、戦国時代の典型的な形態となっている。",
+          "居館と山城の両方の遺構が現在でも残っている点は、全国的に見ても珍しい。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111245623,
+        "schoolConnections": [
+          {
+            "evidence": "若狭国守護大名の武田氏重臣であった粟屋勝久が戦国時代に築き、越前国の朝倉氏の度重なる来襲に対して籠城戦などで守り抜いた。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111245623"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212172-0173": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212172-0173",
     "lastChecked": "2026-12-09T14:45:16+00:00",
     "name": "小谷城址",
@@ -97,11 +232,13 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/d84bfe8c-a2f0-447b-87ad-f3d174c50a24/resource/8e83df57-65bb-4aed-8eef-ad2637d8b3f3/download/212172_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232114-0029": {
     "area": "愛知県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232114-0029",
     "lastChecked": "2026-12-09T14:55:52+00:00",
     "name": "飯盛城址",
@@ -121,11 +258,13 @@
         "url": "https://www.city.toyota.aichi.jp/sportsbunka/bunka/1009223/1005361.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232211-0143": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232211-0143",
     "lastChecked": "2026-12-09T14:45:09+00:00",
     "name": "新城古城跡",
@@ -138,11 +277,13 @@
         "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shi-shiseki.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-242144-0015": {
     "area": "三重県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-242144-0015",
     "lastChecked": "2026-12-09T14:59:14+00:00",
     "name": "金井城址",
@@ -161,31 +302,132 @@
         "url": "https://www.city.inabe.mie.jp/_res/projects/default_project/_page_/001/001/741/bunnkazai.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004745": {
+    "area": "和歌山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004745",
+    "lastChecked": "2026-12-09T15:04:37+00:00",
+    "name": "濱口家住宅 主屋",
+    "nextCheck": "2026-12-11T15:04:37+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "各建物の建築年代は、主屋が江戸時代後期とみられ、本座敷が文書より文化十一年(一八一四)ころの上棟である。",
+          "土蔵や大工部屋などは明治二十七年(一八九四)から同三十年ころに土地の拡張とともに新築あるいは曳家されたもので、明治四十二年ころに御風楼が建築された。",
+          "新蔵は、家財道具の蔵で、明治三十年ころの建築である。",
+          "南米蔵は、江戸時代末期の建築で、明治二十七年に現在地へ曳家された。",
+          "北米蔵は、明治二十七年の建築である。",
+          "大工部屋は、明治三十年の建築である。"
+        ],
+        "digest": "67a9f14d9c66bebe81225f14ed953eceeee3c81b96c0a532de4b313e42a8e290",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "濱口家住宅 九棟 主屋、本座敷、御風楼、新蔵、文庫、南米蔵、北米蔵、大工部屋、左官部屋、土地 和歌山県有田郡広川町 東濱植林株式会社、広川町 濱口家住宅は、紀伊水道の広湾に面する広川町の中心部、広村堤防の東方に位置する。",
+          "各建物の建築年代は、主屋が江戸時代後期とみられ、本座敷が文書より文化十一年(一八一四)ころの上棟である。",
+          "土蔵や大工部屋などは明治二十七年(一八九四)から同三十年ころに土地の拡張とともに新築あるいは曳家されたもので、明治四十二年ころに御風楼が建築された。",
+          "御風楼は、木造、三階建、建築面積二七五・一〇平方メートルで、良材を用いて要所に数寄屋意匠を取り込んだ上質な和風座敷である。",
+          "新蔵は、家財道具の蔵で、明治三十年ころの建築である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "濱口家住宅 九棟 主屋、本座敷、御風楼、新蔵、文庫、南米蔵、北米蔵、大工部屋、左官部屋、土地 和歌山県有田郡広川町 東濱植林株式会社、広川町 濱口家住宅は、紀伊水道の広湾に面する広川町の中心部、広村堤防の東方に位置する。",
+          "敷地は通りに東面し、主屋が通りに面して中央北寄りに建つ。",
+          "主屋の南に本座敷、北に三階建の御風楼が建つ。",
+          "御風楼の西から南にかけては池や石組等で築かれた庭園が広がり、米蔵前は石垣、本座敷庭とは煉瓦塀で区画し、敷地周辺は煉瓦塀で囲んでいる。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "江戸後期",
+          "era": "江戸後期",
+          "structure": "木造、建築面積86.00m2、北面切妻造南面入母屋造、本瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004745",
+        "schoolConnections": [
+          {
+            "evidence": "各建物の建築年代は、主屋が江戸時代後期とみられ、本座敷が文書より文化十一年(一八一四)ころの上棟である。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004745"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004798": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004798",
+    "lastChecked": "2026-12-09T15:05:36+00:00",
+    "name": "旧朝香宮邸 倉庫",
+    "nextCheck": "2026-12-11T15:05:36+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "51eb870c6f71ddba823effb51725665a88aaf54e7826a7ed0ce867a23760f5f3",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "外観は装飾を排した意匠としているが,内部はガラスのレリーフ,照明器具,壁画,彫刻などで装飾している。",
+          "宮内省内匠寮による邸宅建築の頂点のひとつとして意匠的に優れており、価値が高い。",
+          "邸宅を構成している建築群や庭園も併せて保存を図る。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "外観は装飾を排した意匠としているが,内部はガラスのレリーフ,照明器具,壁画,彫刻などで装飾している。",
+          "邸宅を構成している建築群や庭園も併せて保存を図る。"
+        ],
+        "officialFields": {
+          "building": "倉庫",
+          "date": "昭和8",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造、建築面積118.30m2、二階建",
+          "year": "1933"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004798",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004798"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:dir-JMH-342149-0118": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:dir-JMH-342149-0118",
     "lastChecked": "2026-12-09T14:42:24+00:00",
     "name": "犬飼平古戦場",
     "nextCheck": "2026-12-11T14:42:24+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-20261209-esashi-museum": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-20261209-esashi-museum",
     "lastChecked": "2026-12-09T14:44:39+00:00",
     "name": "旧檜山爾志郡役所（江差町郷土資料館）",
     "nextCheck": "2026-12-11T14:44:39+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-20261209-matsumae-museum": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-20261209-matsumae-museum",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "松前町郷土資料館",
@@ -198,11 +440,13 @@
         "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-108": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-108",
     "lastChecked": "2026-12-09T14:45:12+00:00",
     "name": "厚岸町郷土館",
@@ -221,11 +465,13 @@
         "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:m22": {
     "area": "福井県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m22",
     "lastChecked": "2026-12-09T14:59:09+00:00",
     "name": "福井市立郷土歴史博物館",
@@ -267,13 +513,42 @@
         "structuredEvents": [],
         "title": "福井市立郷土歴史博物館",
         "url": "https://history-museum.city.fukui.lg.jp/index.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E5%B8%82%E7%AB%8B%E9%83%B7%E5%9C%9F%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「福井市立郷土歴史博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1953年（昭和28年）に足羽山に開館して以来、福井に関する史料を収集し、福井市春嶽公記念文庫をはじめとする福井藩、越前松平家に関する資料が充実している。",
+          "2004年（平成16年）3月21日、越前松平家の別邸であった養浩館庭園に隣接し、福井城の門舎人門が復原された福井城舎人門遺構を擁する現在地に移転新築開館した。"
+        ],
+        "digest": "9d0d8f39957446a120da1b4667e8c314995aa7fb7f756d3b0d0baf6f8453de4d",
+        "historyEvidence": [
+          "1953年（昭和28年）に足羽山に開館して以来、福井に関する史料を収集し、福井市春嶽公記念文庫をはじめとする福井藩、越前松平家に関する資料が充実している。",
+          "2004年（平成16年）3月21日、越前松平家の別邸であった養浩館庭園に隣接し、福井城の門舎人門が復原された福井城舎人門遺構を擁する現在地に移転新築開館した。",
+          "thumb|220px|none|当博物館で開催される、市内の花野谷1号墳からの出土物をもとにした「三角縁神獣鏡チョコ作りワークショップ」で作られたチョコレート製鏡"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "2004年（平成16年）3月21日、越前松平家の別邸であった養浩館庭園に隣接し、福井城の門舎人門が復原された福井城舎人門遺構を擁する現在地に移転新築開館した。",
+          "thumb|220px|none|当博物館で開催される、市内の花野谷1号墳からの出土物をもとにした「三角縁神獣鏡チョコ作りワークショップ」で作られたチョコレート製鏡"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110544133,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110544133"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-212032-0069": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-212032-0069",
     "lastChecked": "2026-12-09T14:43:04+00:00",
     "name": "加藤光正墓",
@@ -286,11 +561,13 @@
         "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-432067-0040": {
     "area": "熊本県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-432067-0040",
     "lastChecked": "2026-12-09T14:56:38+00:00",
     "name": "明人林均吾墓",
@@ -315,11 +592,13 @@
         "url": "https://www.city.tamana.lg.jp/q/aview/344/31156.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2819": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2819",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "一の沢の遺跡出土品",
@@ -332,11 +611,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3812/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3718": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3718",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "宝満寺跡",
@@ -347,13 +628,40 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4695/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4695/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%9D%E6%BA%80%E5%AF%BA_%28%E5%BF%97%E5%B8%83%E5%BF%97%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「宝満寺 (志布志市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "存在がはっきりするのは正和5年（1316年）に忍性の弟子である信仙英基により再建されたあたりからである。",
+          "その後、明治19年（1886年）、大慈寺の説教所が跡地に建てられたが、この説教所も昭和7年（1932年）に廃止された。",
+          "地元の宝満寺の信者により昭和11年（1936年）に再建されたのが現在残る宝満寺観音堂である。"
+        ],
+        "digest": "d0d05ee9a4f9ab45b0b3ea51ea6eb6e0405e5a36ea3a463cb8b506b7c5c9b145",
+        "historyEvidence": [
+          "存在がはっきりするのは正和5年（1316年）に忍性の弟子である信仙英基により再建されたあたりからである。",
+          "その後、明治19年（1886年）、大慈寺の説教所が跡地に建てられたが、この説教所も昭和7年（1932年）に廃止された。",
+          "地元の宝満寺の信者により昭和11年（1936年）に再建されたのが現在残る宝満寺観音堂である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98953783,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98953783"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-4330": {
     "area": "和歌山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4330",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "粉河寺",
@@ -364,8 +672,50 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5291/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5291/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%B2%89%E6%B2%B3%E5%AF%BA",
+        "credit": "日本語版Wikipedia「粉河寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "伝承によれば創建は宝亀元年（770年）、大伴孔子古（おおとものくじこ）によるとされる。",
+          "紀伊国の猟師・大伴孔子古は宝亀元年（770年）のある日、山中に不思議な光を発する場所を見つけて、そこに小さな庵を営んだ。",
+          "以上の説話がどこまで史実を反映したものかは定かでないが、粉河寺は平安時代には朝廷や貴族の保護を得て栄えたことは確かである。",
+          "西行の『山家集』や、架空の物語である『うつほ物語』『狭衣物語』にも粉河寺への言及があるなど、遅くとも平安時代中期・10世紀には観音霊場として著名であったことがわかる。",
+          "平安時代後期には、その頃から始まった西国三十三所観音霊場巡りの札所の1つとして栄えた。",
+          "鎌倉時代には天台宗の寺院として七堂伽藍、550箇坊もの子院を持ち、大勢の僧兵を擁し、寺領は4万石もあって広大な荘園を持ち。"
+        ],
+        "digest": "1a17874b624a3a7ae4108af02547baad6957e5ac71bac2962be8c349f73c2a18",
+        "historyEvidence": [
+          "伝承によれば創建は宝亀元年（770年）、大伴孔子古（おおとものくじこ）によるとされる。",
+          "紀伊国の猟師・大伴孔子古は宝亀元年（770年）のある日、山中に不思議な光を発する場所を見つけて、そこに小さな庵を営んだ。",
+          "以上の説話がどこまで史実を反映したものかは定かでないが、粉河寺は平安時代には朝廷や貴族の保護を得て栄えたことは確かである。",
+          "清少納言の『枕草子』194段には「寺は壺坂、笠置、法輪、高野、石山、粉川、志賀」とあり、『梁塵秘抄』に載せる今様には、「観音験（しるし）を見する寺、清水、石山、長谷の御山、粉河（後略）」とある。",
+          "西行の『山家集』や、架空の物語である『うつほ物語』『狭衣物語』にも粉河寺への言及があるなど、遅くとも平安時代中期・10世紀には観音霊場として著名であったことがわかる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "清少納言の『枕草子』194段には「寺は壺坂、笠置、法輪、高野、石山、粉川、志賀」とあり、『梁塵秘抄』に載せる今様には、「観音験（しるし）を見する寺、清水、石山、長谷の御山、粉河（後略）」とある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111528659,
+        "schoolConnections": [
+          {
+            "evidence": "以上の説話がどこまで史実を反映したものかは定かでないが、粉河寺は平安時代には朝廷や貴族の保護を得て栄えたことは確かである。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "鎌倉時代には天台宗の寺院として七堂伽藍、550箇坊もの子院を持ち、大勢の僧兵を擁し、寺領は4万石もあって広大な荘園を持ち。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111528659"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

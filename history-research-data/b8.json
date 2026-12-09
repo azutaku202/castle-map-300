@@ -1,11 +1,12 @@
 {
   "castle:184": {
     "area": "佐賀県・福岡県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:184",
-    "lastChecked": "2026-12-09T14:48:02+00:00",
+    "lastChecked": "2026-12-09T15:01:04+00:00",
     "name": "基肄城",
-    "nextCheck": "2026-12-09T15:48:02+00:00",
+    "nextCheck": "2026-12-09T16:01:04+00:00",
     "observations": [
       {
         "discovered": [
@@ -16,13 +17,29 @@
         "requestedUrl": "https://www.town.kiyama.lg.jp/kiji0031236/index.html",
         "status": "directory_only",
         "url": "https://www.town.kiyama.lg.jp/kiji0031236/index.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 406: Not Acceptable",
+        "requestedUrl": "https://www.town.kiyama.lg.jp/kiji0031236/3_1236_25466_up_36tdqede.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.kiyama.lg.jp/kiji0031236/3_1236_25466_up_36tdqede.pdf"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "TimeoutError: The read operation timed out",
+        "requestedUrl": "https://www.town.kiyama.lg.jp/kiji0034521/index.html",
+        "status": "unavailable",
+        "url": "https://www.town.kiyama.lg.jp/kiji0034521/index.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:72": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:72",
     "lastChecked": "2026-12-09T14:28:50+00:00",
     "name": "郡山城",
@@ -34,15 +51,17 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2331"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-112259-0018": {
     "area": "埼玉県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-112259-0018",
-    "lastChecked": "2026-12-09T14:59:14+00:00",
+    "lastChecked": "2026-12-09T15:01:42+00:00",
     "name": "宮寺氏館跡",
-    "nextCheck": "2026-12-09T15:59:14+00:00",
+    "nextCheck": "2026-12-17T15:01:42+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -58,13 +77,25 @@
         "requestedUrl": "https://www.city.iruma.saitama.jp/soshiki/hakubutsukan/rekishi_bunkazai/3/4/index.html",
         "status": "directory_only",
         "url": "https://www.city.iruma.saitama.jp/soshiki/hakubutsukan/rekishi_bunkazai/3/4/index.html"
+      },
+      {
+        "digest": "5ffed32fd8a5c731af47d7ee837428ed3af3bbb3ca63c9923a91c822c2f8f39f",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.iruma.saitama.jp/soshiki/hakubutsukan/rekishi_bunkazai/3/4/757.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "28 宮寺氏館跡／入間市｜香り豊かな緑の文化都市",
+        "url": "https://www.city.iruma.saitama.jp/soshiki/hakubutsukan/rekishi_bunkazai/3/4/757.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-203092-0036": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-203092-0036",
     "lastChecked": "2026-12-09T14:58:44+00:00",
     "name": "蟻城跡",
@@ -84,11 +115,13 @@
         "url": "https://www.town.sakuho.nagano.jp/2016/11/28/bunnkazai.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-402303-0026": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-402303-0026",
     "lastChecked": "2026-12-09T14:47:31+00:00",
     "name": "二丈岳城",
@@ -100,11 +133,13 @@
         "url": "https://www.city.itoshima.lg.jp/s033/010/020/010/050/20260401shiteibunkazaiichiran.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-00004148": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-00004148",
     "lastChecked": "2026-12-09T14:33:36+00:00",
     "name": "陣ノ内城跡",
@@ -137,13 +172,36 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004148"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%99%A3%E3%83%8E%E5%86%85%E5%9F%8E",
+        "credit": "日本語版Wikipedia「陣ノ内城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "発掘調査と関連史料の検討により、阿蘇氏の拠点が存在した場所に豊臣系大名の小西行長が築いた支城と考えられるようになり、2019年（令和元年）度に遺跡名が「陣ノ内館跡」から「陣ノ内城跡」へ変更された"
+        ],
+        "digest": "a1a22f27420c9ca1c03a01311f60855b009ffe9c8a3f2352f514b03b455e4b7d",
+        "historyEvidence": [
+          "発掘調査と関連史料の検討により、阿蘇氏の拠点が存在した場所に豊臣系大名の小西行長が築いた支城と考えられるようになり、2019年（令和元年）度に遺跡名が「陣ノ内館跡」から「陣ノ内城跡」へ変更された"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111303734,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111303734"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004035": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004035",
     "lastChecked": "2026-12-09T14:47:08+00:00",
     "name": "旧徳川家松戸戸定邸 離座敷棟",
@@ -155,11 +213,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004035"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004133": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004133",
     "lastChecked": "2026-12-09T14:48:24+00:00",
     "name": "三井石炭鉱業株式会社三池炭鉱旧万田坑施設 安全燈室及び浴室",
@@ -171,11 +231,224 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004133"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004594": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004594",
+    "lastChecked": "2026-12-09T15:01:06+00:00",
+    "name": "旧佐渡鉱山採鉱施設 高任貯鉱舎及びベルトコンベアヤード",
+    "nextCheck": "2026-12-11T15:01:06+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧佐渡鉱山は、江戸幕府が開いた相川金銀山を端緒とし、明治時代に一時官営となった後、民間の経営により平成元年まで操業した、わが国を代表する鉱山のひとつである。"
+        ],
+        "digest": "c928b715dff76d9bf9cb7af959859bc67f7f918bb86f4611d71bdf4dfb79d5d2",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧佐渡鉱山は、江戸幕府が開いた相川金銀山を端緒とし、明治時代に一時官営となった後、民間の経営により平成元年まで操業した、わが国を代表する鉱山のひとつである。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "高任貯鉱舎及びベルトコンベアヤード",
+          "date": "昭和13年",
+          "era": "昭和",
+          "structure": "貯鉱舎 鉄骨造及び鉄筋コンクリート造、建築面積241.33m2、切妻造 ベルトコンベアヤード 鉄骨造、延長31.3m、切妻造 ベルトコンベア及びトリッパー1基を含む、総スレート葺",
+          "year": "1938"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004594",
+        "schoolConnections": [
+          {
+            "evidence": "旧佐渡鉱山は、江戸幕府が開いた相川金銀山を端緒とし、明治時代に一時官営となった後、民間の経営により平成元年まで操業した、わが国を代表する鉱山のひとつである。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004594"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003705": {
+    "area": "兵庫県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003705",
+    "name": "会下山遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E4%B8%8B%E5%B1%B1%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「会下山遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "会下山遺跡（えげのやまいせき）は、兵庫県芦屋市内の北方から南に傾斜する六甲山堤の西半分にある弥生時代中期から後期の高地性集落遺跡。"
+        ],
+        "digest": "23c698716e74c301aebef911b7c10a8ab3627a96398cc246c0f1c4bc7ab600cd",
+        "historyEvidence": [
+          "会下山遺跡（えげのやまいせき）は、兵庫県芦屋市内の北方から南に傾斜する六甲山堤の西半分にある弥生時代中期から後期の高地性集落遺跡。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109948980,
+        "schoolConnections": [
+          {
+            "evidence": "会下山遺跡（えげのやまいせき）は、兵庫県芦屋市内の北方から南に傾斜する六甲山堤の西半分にある弥生時代中期から後期の高地性集落遺跡。",
+            "topic": "弥生時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109948980"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2956": {
+    "area": "宮崎県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2956",
+    "name": "茶臼原古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8C%B6%E8%87%BC%E5%8E%9F%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「茶臼原古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "d5298cab5f9c23a6d16f14fdf926c5302b51d93f877d24a01621778ef85e23d2",
+        "historyEvidence": [
+          "茶臼原古墳群（ちゃうすばるこふんぐん）は、宮崎県西都市茶臼原にある古墳群で、前方後円墳3基、円墳52基の計55基が確認されている。",
+          "一ツ瀬ダムから南東の西都市を通って日向灘に注ぐ一ツ瀬川の北東に位置する茶臼原台地に分布する古墳群で、55基のうち、最も発掘調査が進んでいるのは児屋根塚古墳（）で、周囲はほとんどが畑地となっている。",
+          "古墳群の中には児屋根塚古墳より古いと推定されているものもあるが未調査が多く、詳細は不明である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "茶臼原古墳群（ちゃうすばるこふんぐん）は、宮崎県西都市茶臼原にある古墳群で、前方後円墳3基、円墳52基の計55基が確認されている。",
+          "一ツ瀬ダムから南東の西都市を通って日向灘に注ぐ一ツ瀬川の北東に位置する茶臼原台地に分布する古墳群で、55基のうち、最も発掘調査が進んでいるのは児屋根塚古墳（）で、周囲はほとんどが畑地となっている。",
+          "古墳群の中には児屋根塚古墳より古いと推定されているものもあるが未調査が多く、詳細は不明である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107836168,
+        "schoolConnections": [
+          {
+            "evidence": "茶臼原古墳群（ちゃうすばるこふんぐん）は、宮崎県西都市茶臼原にある古墳群で、前方後円墳3基、円墳52基の計55基が確認されている。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107836168"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3244": {
+    "area": "神奈川県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3244",
+    "name": "田名向原遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%90%8D%E5%90%91%E5%8E%9F%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「田名向原遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "サムネイル|250px|旧石器時代建物遺構の原寸復元模型（史跡田名向原遺跡公園）",
+          "田名向原遺跡（たなむかいはらいせき）は、神奈川県相模原市中央区田名塩田に所在する後期旧石器時代末（約20,000年前-18,000年前）から縄文時代・古墳時代にかけての複合遺跡である。",
+          "遺跡の川寄りでは水成層の堆積がみられ、後期旧石器時代の本遺跡は相模川べりに位置していたと推定される。",
+          "本遺跡は田名塩田地区にある遺跡群（田名塩田遺跡群）の1つで、土地区画整理事業（住宅地化）に伴って1989年（平成元年）から発掘調査が行われ、古墳時代の古墳群（谷原古墳群）や縄文時代の村などが発見されていたが、1997年（平成9年）の調査で旧石器時代の平地建物跡と推定される遺構（住居状遺構）が発見された。",
+          "また、二次加工をともなう剥片や大量の母岩・石核も集中して見つかっており、旧石器時代人の石器製作の場として利用されたと推定されている。",
+          "2007年（平成19年）3月31日には遺跡公園「史跡田名向原遺跡公園」として開園した。"
+        ],
+        "digest": "b17eaba9f5ba925d6cd77f63bd0310a53e82391feb8416845663883bf1be01bc",
+        "historyEvidence": [
+          "サムネイル|250px|旧石器時代建物遺構の原寸復元模型（史跡田名向原遺跡公園）",
+          "田名向原遺跡（たなむかいはらいせき）は、神奈川県相模原市中央区田名塩田に所在する後期旧石器時代末（約20,000年前-18,000年前）から縄文時代・古墳時代にかけての複合遺跡である。",
+          "遺跡の川寄りでは水成層の堆積がみられ、後期旧石器時代の本遺跡は相模川べりに位置していたと推定される。",
+          "本遺跡は田名塩田地区にある遺跡群（田名塩田遺跡群）の1つで、土地区画整理事業（住宅地化）に伴って1989年（平成元年）から発掘調査が行われ、古墳時代の古墳群（谷原古墳群）や縄文時代の村などが発見されていたが、1997年（平成9年）の調査で旧石器時代の平地建物跡と推定される遺構（住居状遺構）が発見された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "サムネイル|250px|旧石器時代建物遺構の原寸復元模型（史跡田名向原遺跡公園）",
+          "本遺跡は田名塩田地区にある遺跡群（田名塩田遺跡群）の1つで、土地区画整理事業（住宅地化）に伴って1989年（平成元年）から発掘調査が行われ、古墳時代の古墳群（谷原古墳群）や縄文時代の村などが発見されていたが、1997年（平成9年）の調査で旧石器時代の平地建物跡と推定される遺構（住居状遺構）が発見された。",
+          "住居状遺構は、直径約10メートルの円形の範囲を円礫（川原石）で囲んだものであり、内部からは柱穴12基と焚き火跡2箇所が検出されている。",
+          "本遺構は、川辺に接していたと考えられ、サケ・マス類の季節的・集約的な漁場につくられた半定住用の建物と推定されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103936892,
+        "schoolConnections": [
+          {
+            "evidence": "田名向原遺跡（たなむかいはらいせき）は、神奈川県相模原市中央区田名塩田に所在する後期旧石器時代末（約20,000年前-18,000年前）から縄文時代・古墳時代にかけての複合遺跡である。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "田名向原遺跡（たなむかいはらいせき）は、神奈川県相模原市中央区田名塩田に所在する後期旧石器時代末（約20,000年前-18,000年前）から縄文時代・古墳時代にかけての複合遺跡である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103936892"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-434": {
+    "area": "茨城県",
+    "attempts": 0,
+    "id": "facility:bunka-401-434",
+    "name": "愛宕山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AE%95%E5%B1%B1%E5%8F%A4%E5%A2%B3_%28%E6%B0%B4%E6%88%B8%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「愛宕山古墳 (水戸市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1978年（昭和53年）の範囲確認調査で、周濠内から比較的大型の円筒埴輪片や須恵器が出土している。",
+          "茨城県内では石岡市の舟塚山古墳、常陸太田市の梵天山古墳に次いで3番目の大きさを誇る前方後円墳で、墳形や出土品の埴輪（黒斑を有する円筒埴輪）と須恵器（壺）などから、5世紀初めごろ（5世紀前半）または6世紀に築造された古墳と考えられてきたが、近年では、黒斑を有する埴輪の存在から5世紀前葉頃と理解する見解が主流である。"
+        ],
+        "digest": "c7204b86caa9c3d4ac191db8c79848db0e059e8ca8603a8919137fac6502cd84",
+        "historyEvidence": [
+          "愛宕山古墳（あたごやまこふん）は、茨城県水戸市愛宕町にある前方後円墳。",
+          "1978年（昭和53年）の範囲確認調査で、周濠内から比較的大型の円筒埴輪片や須恵器が出土している。",
+          "茨城県内では石岡市の舟塚山古墳、常陸太田市の梵天山古墳に次いで3番目の大きさを誇る前方後円墳で、墳形や出土品の埴輪（黒斑を有する円筒埴輪）と須恵器（壺）などから、5世紀初めごろ（5世紀前半）または6世紀に築造された古墳と考えられてきたが、近年では、黒斑を有する埴輪の存在から5世紀前葉頃と理解する見解が主流である。",
+          "周辺には、姫塚古墳をはじめとするかなりの数の古墳が存在し、古墳群を形成していた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "愛宕山古墳（あたごやまこふん）は、茨城県水戸市愛宕町にある前方後円墳。",
+          "1978年（昭和53年）の範囲確認調査で、周濠内から比較的大型の円筒埴輪片や須恵器が出土している。",
+          "茨城県内では石岡市の舟塚山古墳、常陸太田市の梵天山古墳に次いで3番目の大きさを誇る前方後円墳で、墳形や出土品の埴輪（黒斑を有する円筒埴輪）と須恵器（壺）などから、5世紀初めごろ（5世紀前半）または6世紀に築造された古墳と考えられてきたが、近年では、黒斑を有する埴輪の存在から5世紀前葉頃と理解する見解が主流である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110410136,
+        "schoolConnections": [
+          {
+            "evidence": "愛宕山古墳（あたごやまこふん）は、茨城県水戸市愛宕町にある前方後円墳。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110410136"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-182-6205": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-182-6205",
     "lastChecked": "2026-12-09T14:47:21+00:00",
     "name": "水城館",
@@ -188,15 +461,17 @@
         "url": "https://www.city.dazaifu.lg.jp/site/kanko/11428.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:guide-Q1037429-6331": {
     "area": "京都府",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:guide-Q1037429-6331",
-    "lastChecked": "2026-12-09T14:58:54+00:00",
+    "lastChecked": "2026-12-09T15:01:37+00:00",
     "name": "亀岡市文化資料館",
-    "nextCheck": "2026-12-09T15:58:54+00:00",
+    "nextCheck": "2026-12-17T15:01:37+00:00",
     "observations": [
       {
         "digest": "ec30a637a224843f9256ed9dff8ea632c38319b2b4476ca9fe55ba3f56771f61",
@@ -217,13 +492,32 @@
         "structuredEvents": [],
         "title": "亀岡市文化資料館",
         "url": "https://museums.city.kameoka.kyoto.jp/exhibition/wouy4rccnn"
+      },
+      {
+        "digest": "2c9c2bf183b0e1e02a8d28797fb0380ab623d30f7ee5fa90418758021a9d5e82",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://museums.city.kameoka.kyoto.jp/database/01s07h7",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "データベース | 亀岡市文化資料館",
+        "url": "https://museums.city.kameoka.kyoto.jp/database/01s07h7"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.kameoka.kyoto.jp/site/kankou/3618.html",
+        "status": "directory_only",
+        "url": "https://www.city.kameoka.kyoto.jp/site/kankou/3618.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m83-akiyama": {
     "area": "愛媛県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m83-akiyama",
     "lastChecked": "2026-12-09T14:48:12+00:00",
     "name": "秋山兄弟生誕地",
@@ -239,11 +533,13 @@
         "url": "https://info-faq.city.matsuyama.ehime.jp/faq/show/609?site_domain=default"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m83-hagi": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m83-hagi",
     "lastChecked": "2026-12-09T14:48:30+00:00",
     "name": "萩・明倫学舎（幕末ミュージアム）",
@@ -262,11 +558,13 @@
         "url": "https://www.city.hagi.lg.jp/site/meiringakusha/ticket.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m84-okinawa-haebaru": {
     "area": "沖縄県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-okinawa-haebaru",
     "lastChecked": "2026-12-09T14:55:23+00:00",
     "name": "南風原町立南風原文化センター",
@@ -287,6 +585,7 @@
         "url": "https://museum.bunka.go.jp/guide/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   }
 }

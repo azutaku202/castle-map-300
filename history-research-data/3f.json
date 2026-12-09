@@ -2,6 +2,7 @@
   "castle:Q846739": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:Q846739",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "松倉城（魚津）",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9D%BE%E5%80%89%E5%9F%8E%EF%BC%88%E9%AD%9A%E6%B4%A5%EF%BC%89%22+%E5%AF%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-062030-0089": {
     "area": "山形県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-062030-0089",
     "lastChecked": "2026-12-09T14:54:56+00:00",
     "name": "藤島城跡",
@@ -29,13 +32,44 @@
         "requestedUrl": "https://www.city.tsuruoka.lg.jp/bunka/rekishi/shitei-bunka-ichiran.files/13_historic_sites.pdf",
         "status": "non_html_manual",
         "url": "https://www.city.tsuruoka.lg.jp/bunka/rekishi/shitei-bunka-ichiran.files/13_historic_sites.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%B3%B6%E5%9F%8E",
+        "credit": "日本語版Wikipedia「藤島城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "築城された時期は、資料が残っていないため不明であるが、和銅年間（西暦708年から714年）に、平（平形）に国府が置かれた時の府城ではないかと考えられ、出羽守や鎮守府将軍の居城であった。"
+        ],
+        "digest": "7e64264fa36251d9ad8e5b7062047c5887a8c83b159429388d79b431f80cf8c3",
+        "historyEvidence": [
+          "天守閣を持たない平城であり、本丸の周りには内堀が囲み、外堀は自然の河川である藤島川を利用している。",
+          "築城された時期は、資料が残っていないため不明であるが、和銅年間（西暦708年から714年）に、平（平形）に国府が置かれた時の府城ではないかと考えられ、出羽守や鎮守府将軍の居城であった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "天守閣を持たない平城であり、本丸の周りには内堀が囲み、外堀は自然の河川である藤島川を利用している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 105303925,
+        "schoolConnections": [
+          {
+            "evidence": "築城された時期は、資料が残っていないため不明であるが、和銅年間（西暦708年から714年）に、平（平形）に国府が置かれた時の府城ではないかと考えられ、出羽守や鎮守府将軍の居城であった。",
+            "topic": "律令国家と地方支配"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=105303925"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-123471-0007": {
     "area": "千葉県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-123471-0007",
     "lastChecked": "2026-12-09T14:57:55+00:00",
     "name": "多古城跡（空堀）",
@@ -55,11 +89,13 @@
         "url": "https://www.town.tako.chiba.jp/category/bunya/kanko/rekishi/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202070-0010": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202070-0010",
     "lastChecked": "2026-12-09T14:58:27+00:00",
     "name": "須田古城跡（中世山城）",
@@ -79,11 +115,13 @@
         "url": "https://www.city.suzaka.nagano.jp/soshiki/4010/2/1/462.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-384844-0040": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-384844-0040",
     "lastChecked": "2026-12-09T14:56:24+00:00",
     "name": "目黒城跡",
@@ -103,11 +141,274 @@
         "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/3906.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004684": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004684",
+    "lastChecked": "2026-12-09T15:03:28+00:00",
+    "name": "堀家住宅（兵庫県たつの市龍野町） 養蚕部屋",
+    "nextCheck": "2026-12-11T15:03:28+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。"
+        ],
+        "digest": "c07694ad65be196c16cd6476bec826dc795a18a4e6dc2755500077ea56b50161",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は敷地の中心に建ち、主屋の周囲を長屋門や座敷、多数の土蔵がとり囲むように建つ。",
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は敷地の中心に建ち、主屋の周囲を長屋門や座敷、多数の土蔵がとり囲むように建つ。",
+          "主屋の東には農作業用のコナシ部屋や牛小屋も残る。",
+          "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。",
+          "堀家住宅は、年代が明らかなものとして播磨地方で最古の主屋をもち、近世に成立した屋敷構えが、破格の規模で維持されており貴重である。"
+        ],
+        "officialFields": {
+          "building": "養蚕部屋",
+          "date": "19世紀中期",
+          "era": "江戸末期",
+          "structure": "桁行南面5.4m、北面4.0m、梁間2.9m、切妻造、本瓦葺",
+          "year": "1801-1900"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004684",
+        "schoolConnections": [
+          {
+            "evidence": "主屋は、明和4年(1767)の建設で、周囲の長屋門や土蔵群は幕末までに順次建設された。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004684"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004988": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004988",
+    "lastChecked": "2026-12-09T15:09:52+00:00",
+    "name": "旧奈良監獄 周囲煉化塀（南塀）",
+    "nextCheck": "2026-12-11T15:09:52+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "e35e068db9b6158eb11a0034d1a1c5521c990f4b912b758b1f335b5921b36ed5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "中核となる建物群は,ロマネスクを基調とした煉瓦壁の外観で統一され,左右対称の整然とした計画で配置されており,意匠的にも優れている。",
+          "明治政府が刑事施設の国際標準化を目指して計画した監獄の希少な遺構として歴史的価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "中核となる建物群は,ロマネスクを基調とした煉瓦壁の外観で統一され,左右対称の整然とした計画で配置されており,意匠的にも優れている。",
+          "明治政府が刑事施設の国際標準化を目指して計画した監獄の希少な遺構として歴史的価値が高い。"
+        ],
+        "officialFields": {
+          "building": "周囲煉化塀(南塀)",
+          "date": "明治41",
+          "structure": "南塀 煉瓦造、総延長321.2m",
+          "year": "1908"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004988",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004988"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005146": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005146",
+    "lastChecked": "2026-12-09T15:13:16+00:00",
+    "name": "旧相馬家住宅 主屋",
+    "nextCheck": "2026-12-11T15:13:16+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "58955886cb45831cfce8fbf58a48397181133f826ce878622e051236d7b9d991",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は,内外とも和風意匠を基調とし,港を望む主座敷は,良材を駆使し,雄大な座敷飾を備えた上質な意匠の書院である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は,内外とも和風意匠を基調とし,港を望む主座敷は,良材を駆使し,雄大な座敷飾を備えた上質な意匠の書院である。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "明治44頃",
+          "era": "明治",
+          "structure": "木造、建築面積319.12m2、一部二階建、桟瓦葺・鉄板葺及び銅板葺",
+          "year": "1911頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005146",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005146"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005301": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005301",
+    "lastChecked": "2026-12-09T15:15:33+00:00",
+    "name": "犬伏家住宅 味噌蔵",
+    "nextCheck": "2026-12-11T15:15:33+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "藍の取引により財を築き,江戸時代後期から薬の製造・販売を営んだ。",
+          "吉野川の改修工事で敷地の一部が堤防用地となったため敷地を造成し,昭和6年から17年までに全体を建て替えた。"
+        ],
+        "digest": "f56f511384bd99a6376966c6de33f8bb3a4897ce3ddc7d5651c1e9343390cf34",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "藍の取引により財を築き,江戸時代後期から薬の製造・販売を営んだ。",
+          "吉野川の改修工事で敷地の一部が堤防用地となったため敷地を造成し,昭和6年から17年までに全体を建て替えた。",
+          "主屋の二階を積極的に居室化し,平面計画や構造技術においても近代的特徴を示す。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋の二階を積極的に居室化し,平面計画や構造技術においても近代的特徴を示す。",
+          "周囲より一段高く宅地を造成し,主屋を中心に土蔵群で囲む屋敷構えや,本瓦葺の多用など当地域の伝統を継承している。",
+          "宅地内の井戸等のほか,土地を併せて指定して保存を図る。"
+        ],
+        "officialFields": {
+          "building": "味噌蔵",
+          "date": "昭和8年",
+          "era": "昭和",
+          "structure": "土蔵造、建築面積五八・一九平方メートル、二階建、本瓦葺、 北西隅乾蔵間土塀附属、本瓦葺",
+          "year": "1933"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005301",
+        "schoolConnections": [
+          {
+            "evidence": "藍の取引により財を築き,江戸時代後期から薬の製造・販売を営んだ。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005301"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-201": {
+    "area": "宮城県",
+    "attempts": 0,
+    "id": "facility:bunka-401-201",
+    "name": "陸奥国分尼寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%99%B8%E5%A5%A5%E5%9B%BD%E5%88%86%E5%B0%BC%E5%AF%BA",
+        "credit": "日本語版Wikipedia「陸奥国分尼寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、陸奥国国分尼寺の後継寺院にあたる。",
+          "天平13年（741年）の聖武天皇の詔で創建された国分尼寺の寺基を継ぐと伝える寺院である。",
+          "中世末期に一帯を支配した国分氏によって国分僧寺とともに再建され、元亀元年（1570年）に明屋梵察和尚により再興された際に曹洞宗に改めている。",
+          "江戸時代には仙台藩主の伊達家から保護を受け、以後現在まで法燈を伝承する。",
+          "なお、現在の境内墓地には、慶長6年（1602年）に尼寺で自決したという和賀郡領主の和賀忠親主従の墓が残る。"
+        ],
+        "digest": "17692d265b34f02906ec49eeac0aacdf8c2325592976897ef990b594bbc39c36",
+        "historyEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、陸奥国国分尼寺の後継寺院にあたる。",
+          "天平13年（741年）の聖武天皇の詔で創建された国分尼寺の寺基を継ぐと伝える寺院である。",
+          "陸奥国分寺（僧寺）から東約700メートルの地に位置し、現在の境内一帯は古代の国分尼寺の遺構と重複する。",
+          "中世末期に一帯を支配した国分氏によって国分僧寺とともに再建され、元亀元年（1570年）に明屋梵察和尚により再興された際に曹洞宗に改めている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "陸奥国分寺（僧寺）から東約700メートルの地に位置し、現在の境内一帯は古代の国分尼寺の遺構と重複する。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 76543846,
+        "schoolConnections": [
+          {
+            "evidence": "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、陸奥国国分尼寺の後継寺院にあたる。",
+            "topic": "律令国家と地方支配"
+          },
+          {
+            "evidence": "江戸時代には仙台藩主の伊達家から保護を受け、以後現在まで法燈を伝承する。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=76543846"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2034": {
+    "area": "奈良県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2034",
+    "name": "飛鳥稲淵宮殿跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E7%A8%B2%E6%B7%B5%E5%AE%AE%E6%AE%BF%E8%B7%A1",
+        "credit": "日本語版Wikipedia「飛鳥稲淵宮殿跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "飛鳥稲淵宮殿跡（あすかいなぶちきゅうでんあと）は、奈良県高市郡明日香村大字稲淵（稲渕）に所在する飛鳥時代の宮殿跡である。",
+          "本宮殿跡の宮名については、『日本書紀』孝徳天皇の653年（白雉4年）、中大兄皇子（後の天智天皇）が難波宮から飛鳥宮に帰り、一時期過ごした「飛鳥川辺行宮」（あすかかわべのかりみや）にあてる説があるが、なお、今後の検討が必要とされている。",
+          "発掘調査は、1976年（昭和51年）と1977年（昭和52年）の両年に、奈良国立文化財研究所によって行われ、遺跡は南北約170メートル、東西約60メートルの広さであることが判明した。",
+          "建物の年代は、出土土器などから7世紀中頃に造営され、同世紀末に火災により焼失したことが分かる。"
+        ],
+        "digest": "6d28803cd6230e71fbf48cf44f06fd290f6e03aaf671be10dbb14ccc65dddeff",
+        "historyEvidence": [
+          "飛鳥稲淵宮殿跡（あすかいなぶちきゅうでんあと）は、奈良県高市郡明日香村大字稲淵（稲渕）に所在する飛鳥時代の宮殿跡である。",
+          "本宮殿跡の宮名については、『日本書紀』孝徳天皇の653年（白雉4年）、中大兄皇子（後の天智天皇）が難波宮から飛鳥宮に帰り、一時期過ごした「飛鳥川辺行宮」（あすかかわべのかりみや）にあてる説があるが、なお、今後の検討が必要とされている。",
+          "発掘調査は、1976年（昭和51年）と1977年（昭和52年）の両年に、奈良国立文化財研究所によって行われ、遺跡は南北約170メートル、東西約60メートルの広さであることが判明した。",
+          "主な遺構は、東西棟2軒、南北棟2軒の計4軒の掘立柱建物と建物の間に敷き詰められた石敷きである。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "主な遺構は、東西棟2軒、南北棟2軒の計4軒の掘立柱建物と建物の間に敷き詰められた石敷きである。",
+          "東西棟は発掘地の中央に位置し、東西5間以上、南北4間以上という大規模な建物である。",
+          "これら建物は、相互に柱筋を揃えるなどの規格性に優れ、建物を等間隔で配置するなど、きわめて計画的に建てられていることが分かる。",
+          "これらの規格性・計画性を考慮に入れて建物の規模や配置を復元すると、中央の建物は桁行9間（東西総長24.6メートル）、梁行4間（南北総長10.2メートル）の四面廂付の建物になり、北にある東西棟は桁行14間（総長24.6メートル）、梁行4間（8.8メートル）の南片廂つき建物になる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109126100,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109126100"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-38-6100": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-38-6100",
     "lastChecked": "2026-12-09T14:48:28+00:00",
     "name": "岩村歴史資料館",
@@ -121,23 +422,60 @@
         "structuredEvents": [],
         "title": "岩村歴史資料館／ようこそ恵那市へ｜恵那市公式ウェブサイト",
         "url": "https://www.city.ena.lg.jp/syougaigakushu_sports/rekishi_bunka/bunkashisetsu/7234.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%9D%91%E6%AD%B4%E5%8F%B2%E8%B3%87%E6%96%99%E9%A4%A8",
+        "credit": "日本語版Wikipedia「岩村歴史資料館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "旧・恵那郡岩村町により1972年（昭和47年）開館。"
+        ],
+        "digest": "a0863a1d8f015d8d02dee43a2057b876c4df68df43ce80f3f33c42010680c9a9",
+        "historyEvidence": [
+          "岩村歴史資料館（いわむられきししりょうかん）は、岐阜県恵那市にある資料展示施設である。",
+          "旧・恵那郡岩村町により1972年（昭和47年）開館。",
+          "岩村城の麓にあり、岩村藩藩主邸の跡地にある。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "岩村歴史資料館（いわむられきししりょうかん）は、岐阜県恵那市にある資料展示施設である。",
+          "岩村城、岩村藩に関する資料、岩村の城下町に関する資料が保管・展示されている。",
+          "隣接して「岩村民俗資料館」があり、民俗に関する資料が展示されている。",
+          "建物は旧・恵那郡上矢作町木ノ実の古民家を移築したものである。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111598685,
+        "schoolConnections": [
+          {
+            "evidence": "岩村城の麓にあり、岩村藩藩主邸の跡地にある。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111598685"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m84-fuk-kasuga": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-fuk-kasuga",
     "lastChecked": "2026-12-09T14:45:18+00:00",
     "name": "春日市奴国の丘歴史資料館",
     "nextCheck": "2026-12-11T14:45:18+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:nihonisan-111": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-111",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "旧逸見勘兵衛家住宅",
@@ -150,11 +488,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/563/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2599": {
     "area": "大分県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2599",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "旧耶馬渓鉄道線路跡（旧耶馬渓鉄道関連遺産）",
@@ -167,11 +507,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3592/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2836": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2836",
     "lastChecked": "2026-12-09T14:43:03+00:00",
     "name": "石原田北遺跡出土品",
@@ -184,11 +526,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3829/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4258": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4258",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "灘酒造業関係史料",
@@ -201,11 +545,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5219/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-801": {
     "area": "福島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-801",
     "lastChecked": "2026-12-09T14:44:42+00:00",
     "name": "南泉寺鐘楼門",
@@ -218,11 +564,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1664/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:reg-20261209-kanrin-grave": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:reg-20261209-kanrin-grave",
     "lastChecked": "2026-12-09T14:48:08+00:00",
     "name": "咸臨丸墓地",
@@ -238,6 +586,7 @@
         "url": "https://www.vill.ogasawara.tokyo.jp/sightseeing_chichi/info_chichijima/"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   }
 }

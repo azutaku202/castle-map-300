@@ -2,6 +2,7 @@
   "castle:dir-JMH-043222-0016": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-043222-0016",
     "lastChecked": "2026-12-09T14:39:11+00:00",
     "name": "小泉館跡",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B0%8F%E6%B3%89%E9%A4%A8%E8%B7%A1%22+%E5%AE%AE%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-235610-0048": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-235610-0048",
     "lastChecked": "2026-12-09T14:47:13+00:00",
     "name": "田内城址",
@@ -31,11 +34,13 @@
         "url": "https://www.town.shitara.lg.jp/soshiki/13/1253.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-322041-0037": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-322041-0037",
     "lastChecked": "2026-12-09T14:45:23+00:00",
     "name": "丸茂城跡",
@@ -48,11 +53,13 @@
         "url": "https://www.city.masuda.lg.jp/kanko_bunka_sports/rekishi_bunkazai/bunkazai/2/5212.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-394106-0024": {
     "area": "高知県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-394106-0024",
     "lastChecked": "2026-12-09T14:57:56+00:00",
     "name": "福良古城跡",
@@ -72,11 +79,13 @@
         "url": "https://www.vill.hidaka.kochi.jp/kurashi/files/202615184747.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003943": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003943",
     "lastChecked": "2026-12-09T14:44:43+00:00",
     "name": "旧磯野家住宅 表門",
@@ -105,11 +114,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003943"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004202": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004202",
     "lastChecked": "2026-12-09T14:54:51+00:00",
     "name": "旧美歎水源地水道施設 量水器室",
@@ -145,11 +156,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004202"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004295": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004295",
     "lastChecked": "2026-12-09T14:55:47+00:00",
     "name": "石岡第一発電所施設 取水堰堤",
@@ -189,11 +202,229 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004295"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004590": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004590",
+    "lastChecked": "2026-12-09T15:00:58+00:00",
+    "name": "旧佐渡鉱山採鉱施設 大立竪坑櫓",
+    "nextCheck": "2026-12-11T15:00:58+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "相川金銀山は、慶長六年(一六〇一)に鶴子(つるし)銀山の山師によって開かれたと伝えられ、江戸時代を通じて幕府直轄の鉱山として繁栄した。",
+          "道遊坑及び高任坑は明治時代に開削されているが基本的に素掘であり、コンクリート造や石造で施工されたのは、各施設の整備拡充が図られた昭和一五年頃と考えられる。",
+          "建設年代は昭和一五年頃と考えられる。",
+          "建設年代は形式上、明治時代後期と考えられる。"
+        ],
+        "digest": "18388edd01978cbb92a37205bda63f29668ba74e49effbe7fee77a35a213acd4",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧佐渡鉱山採鉱施設 三基四棟一所 大立竪坑櫓、大立竪坑捲揚機室、道遊坑及び高任坑、高任粗砕場、高任貯鉱舎及びベルトコンベアヤード、電車車庫(機械工場)、間ノ山上橋、間ノ山下橋 旧佐渡鉱山は、佐渡島(さどがしま)の北側を東西に延びる大佐渡山地の西辺に位置する。",
+          "相川金銀山は、慶長六年(一六〇一)に鶴子(つるし)銀山の山師によって開かれたと伝えられ、江戸時代を通じて幕府直轄の鉱山として繁栄した。",
+          "建屋は建築面積二二一・八四平方メートル、南面に開いたアーチ状の主体部(機械室)と北西隅の附属部(配電室)からなり、主体部は東西二室に別れ、西側にケージを昇降させるための捲揚機一基、東側に坑内機械の動力となるコンプレッサー一基を備える。",
+          "道遊坑及び高任坑は明治時代に開削されているが基本的に素掘であり、コンクリート造や石造で施工されたのは、各施設の整備拡充が図られた昭和一五年頃と考えられる。",
+          "建築面積五四一・九八平方メートル、斜面を掘込んで設けたコンクリート基礎の上に鉄骨造の建屋を建て、一階と二階、六階にそれぞれ切妻造、波形スレート葺の屋根をかけ、三階と四階、五階にそれぞれ片流れ、波形スレート葺の屋根をかける。",
+          "建設年代は昭和一五年頃と考えられる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧佐渡鉱山採鉱施設 三基四棟一所 大立竪坑櫓、大立竪坑捲揚機室、道遊坑及び高任坑、高任粗砕場、高任貯鉱舎及びベルトコンベアヤード、電車車庫(機械工場)、間ノ山上橋、間ノ山下橋 旧佐渡鉱山は、佐渡島(さどがしま)の北側を東西に延びる大佐渡山地の西辺に位置する。",
+          "山間部を西流する濁(にごり)川(がわ)沿いに立地し、上流の大立地区に竪坑櫓と同捲揚機室、下流の高任地区に粗砕場と貯鉱舎及びベルトコンベアヤードが置かれ、大立地区と高任地区の間に道遊坑及び高任坑が開削される。",
+          "大立竪坑櫓は、地下に複層する各坑道を縦に貫く竪坑内にケージを吊下げるためのもので、昭和一五年一〇月に完成した。",
+          "南斜面の中腹に建ち、上層の櫓と下層の貯鉱庫に別れる。"
+        ],
+        "officialFields": {
+          "building": "大立竪坑櫓",
+          "date": "昭和15年",
+          "era": "昭和",
+          "year": "1940"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004590",
+        "schoolConnections": [
+          {
+            "evidence": "相川金銀山は、慶長六年(一六〇一)に鶴子(つるし)銀山の山師によって開かれたと伝えられ、江戸時代を通じて幕府直轄の鉱山として繁栄した。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "道遊坑及び高任坑は明治時代に開削されているが基本的に素掘であり、コンクリート造や石造で施工されたのは、各施設の整備拡充が図られた昭和一五年頃と考えられる。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004590"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-1064": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:bunka-102-1064",
+    "lastChecked": "2026-12-09T15:22:39+00:00",
+    "name": "桑原家住宅（岐阜県養老郡上石津町） 米倉",
+    "nextCheck": "2026-12-11T15:22:39+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "abd45b4fb201409e34c93f576aabf86654a2a89721f9ec98b8cca02af99d6f8f",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "屋敷は山の斜面を切り開いて作られたもので、宅地中央に主屋を構え、その周囲に附属屋を配する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "屋敷は山の斜面を切り開いて作られたもので、宅地中央に主屋を構え、その周囲に附属屋を配する。",
+          "郷士の住宅としての屋敷構えがよく残り、高い石垣や土塀、池庭などはこの家のかつての社会的地位を示している。"
+        ],
+        "officialFields": {
+          "building": "米倉",
+          "date": "寛政7",
+          "era": "江戸後期",
+          "structure": "土蔵造、桁行9.1m、梁間3.8m、切妻造、桟瓦葺",
+          "year": "1795"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/1064",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1064"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1277": {
+    "area": "岐阜県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1277",
+    "name": "長塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%A1%9A%E5%8F%A4%E5%A2%B3_%28%E5%8F%AF%E5%85%90%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「長塚古墳 (可児市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1995-1997年度（平成7-9年度）に発掘調査が実施されている。",
+          "築造時期は、古墳時代前期の4世紀後半頃と推定される。"
+        ],
+        "digest": "4c416206599304e4bf4fc5df4585ca34c57ebf92637b76a34a728ad3b5469c61",
+        "historyEvidence": [
+          "長塚古墳（ながつかこふん）は、岐阜県可児市中恵土（なかえど）にある古墳。",
+          "西寺山古墳（可児市指定史跡）・野中古墳とともに「前波の三ツ塚（まえなみのみつつか）」と総称される。",
+          "岐阜県南部、木曽川・可児川の間の標高100メートル前後の中位河岸段丘の南縁に築造された古墳である。",
+          "1995-1997年度（平成7-9年度）に発掘調査が実施されている。",
+          "墳形は前方後円形で、前方部を西方向に向ける。",
+          "築造時期は、古墳時代前期の4世紀後半頃と推定される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳形は前方後円形で、前方部を西方向に向ける。",
+          "墳丘は2段築成で、大部分は盛土により、墳丘裾部では地山を削り出して構築される。",
+          "墳丘長は72メートルを測り、可児市内の古墳では最大規模になる。",
+          "墳丘外表では葺石・埴輪は確認されておらず、基壇や造出も認められていない。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110590218,
+        "schoolConnections": [
+          {
+            "evidence": "築造時期は、古墳時代前期の4世紀後半頃と推定される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110590218"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1351": {
+    "area": "静岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1351",
+    "name": "了仙寺",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BA%86%E4%BB%99%E5%AF%BA",
+        "credit": "日本語版Wikipedia「了仙寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "寛永12年（1635年）の創建で、開山は行学院日朝、開基は下田奉行今村正長。"
+        ],
+        "digest": "127c6d83aa563655cb2aaa32336f602b643c964134c2dd684535ac246e5b6b5f",
+        "historyEvidence": [
+          "寛永12年（1635年）の創建で、開山は行学院日朝、開基は下田奉行今村正長。",
+          "当寺の創建にあたっては、徳川家康が大坂夏の陣の時に目を患い、家臣の勧めで目の神様として崇められていた日朝に願を掛け、平癒したため寺の創建を約束したことがきっかけになっている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109941350,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109941350"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1854": {
+    "area": "兵庫県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1854",
+    "name": "和田岬砲台",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%94%B0%E5%B2%AC%E7%A0%B2%E5%8F%B0",
+        "credit": "日本語版Wikipedia「和田岬砲台」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "勝海舟の設計で1863年（文久3年）着工、1864年（元治元年）完成。",
+          "1863年（文久3年）勝海舟の設計により徳川幕府が建設、灘の嘉納次郎作が工事請負、着工。",
+          "1921年（大正11年）兵庫県史跡第1号に指定｡",
+          "1925年（大正15年）屋根及び内部の大修理実施。",
+          "2009年（平成21年）内部・外部周辺大修理。",
+          "2014年（平成26年）平成の大修理が完了。"
+        ],
+        "digest": "a0c498a91bf61effc09da158d00f23e88bca7a5da9f76eb79e682bc7785bdb6a",
+        "historyEvidence": [
+          "勝海舟の設計で1863年（文久3年）着工、1864年（元治元年）完成。",
+          "当時徳川幕府は同時に神戸の川崎、舞子と和田岬、西宮の香櫨園と今津、淡路島の松帆に同型の砲台を建設したが、現存するのは和田岬と香櫨園（西宮砲台）のみ。",
+          "1863年（文久3年）勝海舟の設計により徳川幕府が建設、灘の嘉納次郎作が工事請負、着工。",
+          "1921年（大正11年）兵庫県史跡第1号に指定｡",
+          "1925年（大正15年）屋根及び内部の大修理実施。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1925年（大正15年）屋根及び内部の大修理実施。",
+          "当時は周囲に星型土塁が築かれていた。",
+          "また内部には砲身冷却用の井戸がある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111345744,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111345744"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:municipal-JMH-212032-0033": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-212032-0033",
     "lastChecked": "2026-12-09T14:43:04+00:00",
     "name": "上村家の墓",
@@ -206,11 +437,13 @@
         "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-432113-0018": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-432113-0018",
     "lastChecked": "2026-12-09T14:45:30+00:00",
     "name": "向野田古墳",
@@ -220,13 +453,43 @@
         "requestedUrl": "https://www.city.uto.lg.jp/d?q=68bb5d3bd168605dcbfc1513b72e5d87.csv",
         "status": "non_html_manual",
         "url": "https://www.city.uto.lg.jp/d?q=68bb5d3bd168605dcbfc1513b72e5d87.csv"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%90%91%E9%87%8E%E7%94%B0%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「向野田古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "これまでに採土工事による大きな改変を受けているほか、1967-1969年（昭和42-44年）および1992年（平成4年）に発掘調査が実施されている。"
+        ],
+        "digest": "c64b979443a042222600336da0cc368859e7e7514695952beaedcae033b26203",
+        "historyEvidence": [
+          "向野田古墳（むこうのだこふん）は、熊本県宇土市松山町にある古墳。",
+          "熊本県中部、熊本平野・八代平野の間の丘陵上に築造された古墳である。",
+          "これまでに採土工事による大きな改変を受けているほか、1967-1969年（昭和42-44年）および1992年（平成4年）に発掘調査が実施されている。",
+          "墳形は前方後円形で、前方部を北方に向ける。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳形は前方後円形で、前方部を北方に向ける。",
+          "墳丘長：約86メートル - 他文献では97メートル。",
+          "元の墳丘は宇土市内では3番目、熊本県内では7番目の規模であった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110413339,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110413339"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-432113-0028": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-432113-0028",
     "lastChecked": "2026-12-09T14:47:10+00:00",
     "name": "宇土城跡（城山）",
@@ -238,11 +501,13 @@
         "url": "https://www.city.uto.lg.jp/d?q=68bb5d3bd168605dcbfc1513b72e5d87.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1111": {
     "area": "石川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1111",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "片山津玉造遺跡出土品",
@@ -255,11 +520,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1974/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2338": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2338",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "錦莞莚",
@@ -272,11 +539,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3269/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-562": {
     "area": "長崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-562",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "遣唐使史跡（姫神社）",
@@ -289,6 +558,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1425/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

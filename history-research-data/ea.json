@@ -2,6 +2,7 @@
   "castle:203": {
     "area": "イギリス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:203",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "ウォリック城",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%A6%E3%82%A9%E3%83%AA%E3%83%83%E3%82%AF%E5%9F%8E%22+%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:256": {
     "area": "デンマーク",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:256",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "フレデリクスボー城",
@@ -29,13 +32,49 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%95%E3%83%AC%E3%83%87%E3%83%AA%E3%82%AF%E3%82%B9%E3%83%9C%E3%83%BC%E5%9F%8E%22+%E3%83%87%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%AF&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AC%E3%83%87%E3%83%AA%E3%82%AF%E3%82%B9%E3%83%9C%E3%83%BC%E5%9F%8E",
+        "credit": "日本語版Wikipedia「フレデリクスボー城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|right|220px|ラザラス・バラッタによるフレデリスクボー城（1652年）",
+          "城の最も古い部分は1560年のもので、フレゼリク2世により建築された。",
+          "しかし現在の宮殿の大部分は、1602年から1620年にかけてクリスチャン4世がオランダ人建築家ハンス・ファン・シュテーヴィンケルとロレンツ・ファン・シュテーヴィンケルに命じて作らせたものである。",
+          "1648年にクリスチャン4世が死去すると、宮殿は主に公式行事に使用されるようになり、特に絶対王政下、宮殿の教会で聖別式や戴冠式が行われていた。",
+          "1671年: クリスチャン5世とシャルロッテ・アマーリエ・フォン・ヘッセン＝カッセル",
+          "1700年: フレデリク4世とルイーゼ・フォン・メクレンブルク"
+        ],
+        "digest": "03bf6961d5b6da8cdda0ae83ff7c28ef0a025eca840470a315c24ec5261fde49",
+        "historyEvidence": [
+          "クリスチャン4世の居城として建築され、現在は国立歴史博物館となっている。",
+          "元の城はフレゼリク2世により建設されており、現在の城はスカンディナヴィアで最も大きなルネサンス様式の宮殿となっている。",
+          "宮殿はパラス湖（デンマーク語: Slotsø）に浮かぶ3つの小島の上に位置しており、バロック様式の大きな庭園に隣接している。",
+          "thumb|right|220px|ラザラス・バラッタによるフレデリスクボー城（1652年）",
+          "城の最も古い部分は1560年のもので、フレゼリク2世により建築された。",
+          "しかし現在の宮殿の大部分は、1602年から1620年にかけてクリスチャン4世がオランダ人建築家ハンス・ファン・シュテーヴィンケルとロレンツ・ファン・シュテーヴィンケルに命じて作らせたものである。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "宮殿はパラス湖（デンマーク語: Slotsø）に浮かぶ3つの小島の上に位置しており、バロック様式の大きな庭園に隣接している。",
+          "このオランダ様式が気に入ったクリスチャン4世は、コペンハーゲン内に建築した新しい建物にも、この様式を取り入れた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 94238908,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=94238908"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-252093-0022": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-252093-0022",
     "lastChecked": "2026-12-09T14:45:38+00:00",
     "name": "篠山城跡",
@@ -48,11 +87,13 @@
         "url": "https://www.city.koka.lg.jp/secure/14494/20251231_shiteibunkazai_ichiran.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004394": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004394",
     "lastChecked": "2026-12-09T14:56:57+00:00",
     "name": "石谷家住宅 五号・六号蔵",
@@ -91,11 +132,479 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004394"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004588": {
+    "area": "香川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004588",
+    "lastChecked": "2026-12-09T15:00:54+00:00",
+    "name": "披雲閣（旧松平家高松別邸） 倉庫",
+    "nextCheck": "2026-12-11T15:00:54+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "江戸時代の御殿を意識した伝統的な配置や意匠をもち、百四十二畳敷の「大書院」から複数の小座敷を配した「杉の間」まで、充実した接客空間を擁する。",
+          "披雲閣は、旧城主によって近代に建設された大規模な和風住宅であり、江戸時代の城跡に再建された希少ある。",
+          "また、近代的な組織体制により設計と施工の管理が徹底された住宅建築であり、大正時代におけるわが国の大規模和風住宅の技術的水準を示すものとして重要である。"
+        ],
+        "digest": "f91d04b80568e6b577a2ef69be21db4be722148548f2bee6b70a8fa392d6fd4e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "三の丸の南面に開く桜御門を正門として敷地の中央に本館を建て、海に面した北側に庭園をつくる。",
+          "江戸時代の御殿を意識した伝統的な配置や意匠をもち、百四十二畳敷の「大書院」から複数の小座敷を配した「杉の間」まで、充実した接客空間を擁する。",
+          "披雲閣は、旧城主によって近代に建設された大規模な和風住宅であり、江戸時代の城跡に再建された希少ある。",
+          "また、近代的な組織体制により設計と施工の管理が徹底された住宅建築であり、大正時代におけるわが国の大規模和風住宅の技術的水準を示すものとして重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "三の丸の南面に開く桜御門を正門として敷地の中央に本館を建て、海に面した北側に庭園をつくる。"
+        ],
+        "officialFields": {
+          "building": "倉庫",
+          "date": "大正15年頃",
+          "era": "大正",
+          "structure": "木造、建築面積48.49m2、寄棟造、桟瓦葺",
+          "year": "1926"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004588",
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代の御殿を意識した伝統的な配置や意匠をもち、百四十二畳敷の「大書院」から複数の小座敷を配した「杉の間」まで、充実した接客空間を擁する。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004588"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005036": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005036",
+    "lastChecked": "2026-12-09T15:10:43+00:00",
+    "name": "旧石川県第二中学校本館",
+    "nextCheck": "2026-12-11T15:10:43+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "6cc557a0842abd5cc9c96d57fdaa00257d71c367e5635f9e1badb51a7065195d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "当時の設計指針を踏まえつつ,両翼部の内側には尖塔を建て,屋根の要所にペディメントを飾り,切妻屋根の小窓を規則的に配置するなど,その装飾には独創性がみられ,近代の学校建築の発展過程を知る上で,高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "当時の設計指針を踏まえつつ,両翼部の内側には尖塔を建て,屋根の要所にペディメントを飾り,切妻屋根の小窓を規則的に配置するなど,その装飾には独創性がみられ,近代の学校建築の発展過程を知る上で,高い価値が認められる。"
+        ],
+        "officialFields": {
+          "date": "明治32",
+          "era": "明治",
+          "structure": "木造、建築面積603.40m2、二階建、桟瓦葺一部銅板葺",
+          "year": "1899"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005036",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005036"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005122": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005122",
+    "lastChecked": "2026-12-09T15:12:26+00:00",
+    "name": "旧遠山家住宅 西棟",
+    "nextCheck": "2026-12-11T15:12:26+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "日興証券創立者の遠山元一が郷里に建てた邸宅で,昭和11年までに住居部分が竣工し,その後,茶室などが整備された。"
+        ],
+        "digest": "4715a39152e8e2afdbcaf324702e21e7c7e401931ca2a1b4813d1f1d8983cd4d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "日興証券創立者の遠山元一が郷里に建てた邸宅で,昭和11年までに住居部分が竣工し,その後,茶室などが整備された。",
+          "東棟は茅葺の大型建築で,豪農であった生家の風情を受け継ぎつつ豪壮で格調高い形式と意匠をもつ。",
+          "いずれも多様で吟味された良材が使用されており,卓越した建築技術を駆使して建築された,極めて質の高い近代和風建築として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "西棟",
+          "date": "昭和10",
+          "era": "昭和",
+          "structure": "木造、建築面積241.88m2、桟瓦葺",
+          "year": "1935"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005122",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005122"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-1059": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:bunka-102-1059",
+    "lastChecked": "2026-12-09T15:22:27+00:00",
+    "name": "旧太田脇本陣林家住宅（岐阜県美濃加茂市太田町） 主屋",
+    "nextCheck": "2026-12-11T15:22:27+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "9551251e9149f981c5a22069904deebee82a902b38f07b10deb1c14017d8abd5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧中山道の脇本陣で主屋に脇本陣座敷が付設される。",
+          "主屋は両妻に卯建をあげる切妻造二階建の大型住居で、脇本陣として年代も古く貴重な遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧中山道の脇本陣で主屋に脇本陣座敷が付設される。",
+          "主屋は両妻に卯建をあげる切妻造二階建の大型住居で、脇本陣として年代も古く貴重な遺構である。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "明和6(居室部)、安永2(座敷部)",
+          "era": "江戸後期",
+          "structure": "居室部 桁行14.3m、梁間17.9m、二階建、切妻造、板葺形銅板葺 座敷部 桁行5.6m、梁間9.4m、東端居室部に接続、西端切妻造、 板葺形銅板葺、西面湯殿及び便所附属",
+          "year": "1769(居室部)、1773(座敷部)"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/1059",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1059"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-2430": {
+    "area": "兵庫県",
+    "attempts": 0,
+    "id": "facility:bunka-102-2430",
+    "name": "神子畑鋳鉄橋",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%AD%90%E7%95%91%E9%8B%B3%E9%89%84%E6%A9%8B",
+        "credit": "日本語版Wikipedia「神子畑鋳鉄橋」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "橋は兵庫県朝来市佐嚢（さのう）地区を流れる神子畑川（みこばた）に架かる鋳鉄でできたアーチ橋で、川は円山川の支流で国道429号沿いに東西に流れており、神子畑鉱山で採掘された鉱石を生野の生野精錬所まで輸送するため1883年から2年の歳月をかけて約16kmの鉱石運搬道路を建設。",
+          "その運搬路建設の一環として手引車や牛車（1891年に鉄道馬車等のトロッコ用の線路が敷かれる）などのためにかけられた鉄橋群の一つである。",
+          "老朽化のため1982年には一年かけて永久保存を目的として修繕が行われた。",
+          "2007年に近代化産業遺産に認定された。",
+          "また、2017年度には日本遺産にも認定されている。"
+        ],
+        "digest": "fb73cb530557285b6e7d2ba8792f9215c99f9665570a44777dfa5b1acdf6a27d",
+        "historyEvidence": [
+          "橋は兵庫県朝来市佐嚢（さのう）地区を流れる神子畑川（みこばた）に架かる鋳鉄でできたアーチ橋で、川は円山川の支流で国道429号沿いに東西に流れており、神子畑鉱山で採掘された鉱石を生野の生野精錬所まで輸送するため1883年から2年の歳月をかけて約16kmの鉱石運搬道路を建設。",
+          "その運搬路建設の一環として手引車や牛車（1891年に鉄道馬車等のトロッコ用の線路が敷かれる）などのためにかけられた鉄橋群の一つである。",
+          "この工事は、明治政府の工部省が総工費4万円で建設した。",
+          "老朽化のため1982年には一年かけて永久保存を目的として修繕が行われた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110014695,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110014695"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1": {
+    "area": "北海道",
+    "attempts": 0,
+    "id": "facility:bunka-401-1",
+    "name": "手宮洞窟",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%89%8B%E5%AE%AE%E6%B4%9E%E7%AA%9F",
+        "credit": "日本語版Wikipedia「手宮洞窟」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "手宮洞窟の陰刻画はフゴッペ洞窟のものと同様に5世紀前後、続縄文時代中頃から後半にかけて刻印されたと考えられている。",
+          "1866年（慶応2年）、ニシン番屋の建築用材とする小樽軟石を探していた相模国小田原出身の石工・長兵衛により発見された。",
+          "1878年（明治11年）に榎本武揚が学会に紹介したことで世に知られるようになり、イギリスの地質学者ジョン・ミルンや開拓使、渡瀬荘三郎らによって次々と調査が行われた。",
+          "1949年（昭和24年）にはブロンズによる模刻と保存覆屋の整備、さらに1986年（昭和61年）から1995年（平成7年）にかけては保存修理作業が行われ、「手宮洞窟保存館」が完成した。"
+        ],
+        "digest": "2ac375cb84de4244254a31487fbc36fdbf55b475ace37b0a7b24e470020b0e9e",
+        "historyEvidence": [
+          "内部の壁面に刻まれた洞窟壁画で知られており、類似のものがロシア極東部や中国、朝鮮半島でも発見されているため、これらの地域の文明との相関説がある。",
+          "手宮洞窟の陰刻画はフゴッペ洞窟のものと同様に5世紀前後、続縄文時代中頃から後半にかけて刻印されたと考えられている。",
+          "1866年（慶応2年）、ニシン番屋の建築用材とする小樽軟石を探していた相模国小田原出身の石工・長兵衛により発見された。",
+          "1878年（明治11年）に榎本武揚が学会に紹介したことで世に知られるようになり、イギリスの地質学者ジョン・ミルンや開拓使、渡瀬荘三郎らによって次々と調査が行われた。",
+          "1949年（昭和24年）にはブロンズによる模刻と保存覆屋の整備、さらに1986年（昭和61年）から1995年（平成7年）にかけては保存修理作業が行われ、「手宮洞窟保存館」が完成した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "内部の壁面に刻まれた洞窟壁画で知られており、類似のものがロシア極東部や中国、朝鮮半島でも発見されているため、これらの地域の文明との相関説がある。",
+          "壁画には角のある人物や仮面をつけた人物、四足動物などが描かれており、かつては神代文字の一種として解読が試みられたこともあるが、現在ではシャーマニズム的性質をもった北東アジア由来の儀式の描写であるという説が有力である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106081046,
+        "schoolConnections": [
+          {
+            "evidence": "手宮洞窟の陰刻画はフゴッペ洞窟のものと同様に5世紀前後、続縄文時代中頃から後半にかけて刻印されたと考えられている。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106081046"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1412": {
+    "area": "愛知県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1412",
+    "name": "大山廃寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E5%BB%83%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「大山廃寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "また同寺と所縁がある児神社の境内から、近年になって平安時代の掘立柱建物3棟と中世の礎石建物2棟が見つかっている。",
+          "一時は「西の比叡山延暦寺、東の大山寺」と称されるほど隆盛を極めたが、1152年に比叡山延暦寺と三井寺との間に起きた法論の際、三井寺の僧徒によって襲撃され、寺は焼き討ちにあった。",
+          "以後細々と続いていたが、15世紀中頃に完全に廃絶した。"
+        ],
+        "digest": "4ad0fa64f7ff7ecb46af3ceea7ef85a08dfc0604ee10b6fb41bc3cb0f8cf426b",
+        "historyEvidence": [
+          "建物などはまったく残っておらず、僧坊があったとみられる平たくなった所に、塔を支えるために設置されたと考えられている5つの礎石がある。",
+          "また同寺と所縁がある児神社の境内から、近年になって平安時代の掘立柱建物3棟と中世の礎石建物2棟が見つかっている。",
+          "一時は「西の比叡山延暦寺、東の大山寺」と称されるほど隆盛を極めたが、1152年に比叡山延暦寺と三井寺との間に起きた法論の際、三井寺の僧徒によって襲撃され、寺は焼き討ちにあった。",
+          "以後細々と続いていたが、15世紀中頃に完全に廃絶した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "建物などはまったく残っておらず、僧坊があったとみられる平たくなった所に、塔を支えるために設置されたと考えられている5つの礎石がある。",
+          "また同寺と所縁がある児神社の境内から、近年になって平安時代の掘立柱建物3棟と中世の礎石建物2棟が見つかっている。",
+          "一帯からは瓦や陶磁器なども多数見つかっているが、これらの遺物は現在小牧市歴史館に展示・保存されている。",
+          "建物は跡形もなく焼き尽くされ、和尚と2人の稚児（子供の修行僧）が死亡した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 99166520,
+        "schoolConnections": [
+          {
+            "evidence": "また同寺と所縁がある児神社の境内から、近年になって平安時代の掘立柱建物3棟と中世の礎石建物2棟が見つかっている。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=99166520"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2287": {
+    "area": "岡山県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2287",
+    "name": "備中国分寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%82%99%E4%B8%AD%E5%9B%BD%E5%88%86%E5%AF%BA",
+        "credit": "日本語版Wikipedia「備中国分寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、備中国国分寺の後継寺院にあたる。",
+          "寺伝では、廃寺となっていた国分寺を天正年間（1573年-1592年）に備中高松城主・清水宗治が再興したが衰微し、江戸時代中期の宝永年間（1704年-1711年）に再建されたとされる。",
+          "備中国分寺跡 - 1968年（昭和43年）2月15日指定。",
+          "備中国分尼寺跡 - 1922年（大正11年）10月12日指定。"
+        ],
+        "digest": "53624953d2c89dca159d9a552bd58f1174f8cb4c936f183b8e10f3ae27ac4ef6",
+        "historyEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、備中国国分寺の後継寺院にあたる。",
+          "本項では現寺院とともに、創建当時の史跡である備中国分寺跡・備中国分尼寺跡（ともに国の史跡）についても解説する。",
+          "寺伝では、廃寺となっていた国分寺を天正年間（1573年-1592年）に備中高松城主・清水宗治が再興したが衰微し、江戸時代中期の宝永年間（1704年-1711年）に再建されたとされる。",
+          "備中国分寺跡 - 1968年（昭和43年）2月15日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111487171,
+        "schoolConnections": [
+          {
+            "evidence": "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、備中国国分寺の後継寺院にあたる。",
+            "topic": "律令国家と地方支配"
+          },
+          {
+            "evidence": "寺伝では、廃寺となっていた国分寺を天正年間（1573年-1592年）に備中高松城主・清水宗治が再興したが衰微し、江戸時代中期の宝永年間（1704年-1711年）に再建されたとされる。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111487171"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2295": {
+    "area": "岡山県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2295",
+    "name": "備前国分寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E5%9B%BD%E5%88%86%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「備前国分寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、備前国国分僧寺の寺院跡にあたる。",
+          "2011・2012年度（平成23・24年度）、第7・8次発掘調査（赤磐市教育委員会、2015年に報告書刊行）。",
+          "2016年度（平成28年度）、講堂跡地区の史跡整備完了。"
+        ],
+        "digest": "3dfa92a3bc387d75b3b0614f47514d136bd84a006017d38a6fb4e017c8d3d218",
+        "historyEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、備前国国分僧寺の寺院跡にあたる。",
+          "聖武天皇の詔で創建された国分僧寺の遺構に比定され、寺域南方には古代山陽道が通る。",
+          "現在は寺域西辺中央に国分寺八幡宮が鎮座するほか、寺域東方には両宮山古墳が、古代山陽道を挟んだ南方には国分尼寺跡が、南西約6.5キロメートルには備前国庁跡（岡山県指定史跡）が位置する。",
+          "2011・2012年度（平成23・24年度）、第7・8次発掘調査（赤磐市教育委員会、2015年に報告書刊行）。",
+          "2016年度（平成28年度）、講堂跡地区の史跡整備完了。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "聖武天皇の詔で創建された国分僧寺の遺構に比定され、寺域南方には古代山陽道が通る。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98820462,
+        "schoolConnections": [
+          {
+            "evidence": "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、備前国国分僧寺の寺院跡にあたる。",
+            "topic": "律令国家と地方支配"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98820462"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2838": {
+    "area": "熊本県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2838",
+    "name": "小田良古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E8%89%AF%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「小田良古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1977年（昭和52年）、三角町教育委員会が実施した予備的調査で装飾古墳であることが判明し、1978年（昭和53年）に同町教育委員会が本格的な調査を行った。",
+          "この古墳は構築状況や装飾文様、出土遺物からみて史跡千金甲古墳甲号に近いものとみられ、6世紀初めを前後する時期に営まれたものとみられている。"
+        ],
+        "digest": "7f9fae1b321d32c0fd5b00fd0d74c7cb96e1c5c826680e2dfb022a73c1444ef1",
+        "historyEvidence": [
+          "小田良古墳（おだらこふん）は、熊本県宇城市三角町にある古墳。",
+          "小田良古墳は、この宇土半島の北岸の海岸近くせまった低い丘陵の先端部に営まれた古墳である。",
+          "この古墳は径20メートルくらいの円墳であったとみられるが、既に封土の大半を失い、石室附近に石室用材が積まれていて「珍韓さん」と俗称されていたものである。",
+          "1977年（昭和52年）、三角町教育委員会が実施した予備的調査で装飾古墳であることが判明し、1978年（昭和53年）に同町教育委員会が本格的な調査を行った。",
+          "この古墳は構築状況や装飾文様、出土遺物からみて史跡千金甲古墳甲号に近いものとみられ、6世紀初めを前後する時期に営まれたものとみられている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "この古墳は径20メートルくらいの円墳であったとみられるが、既に封土の大半を失い、石室附近に石室用材が積まれていて「珍韓さん」と俗称されていたものである。",
+          "古墳上は海抜7.2メートルの畑地となっていて、畑地に石室周りの石障上縁が見える程度まで封土を削土されていた。",
+          "この石障の周囲には石室の壁の積石が残っている部分がある。",
+          "そしてその石室は東西3.5メートル、南北3.2メートルの土壙をほりこんで構築したものである。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110413298,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110413298"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-649": {
+    "area": "千葉県",
+    "attempts": 0,
+    "id": "facility:bunka-401-649",
+    "name": "姥山貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A7%A5%E5%B1%B1%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「姥山貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|250px|2012年（平成24年）5月撮影",
+          "姥山貝塚（うばやまかいづか）は、千葉県市川市柏井町一丁目にある縄文時代中期から後期にかけての貝塚を伴う環状集落の遺跡。",
+          "比較的早い時期からその存在が知られ、1893年（明治26年）以後何度か調査が行われていたが、本格的な調査は1926年（大正15年/昭和元年）の東京人類遠足会及び東京帝国大学人類学教室による発掘調査である。",
+          "その結果、縄文時代の竪穴建物跡が完全な形で検出されたばかりではなく、計20棟確認することが出来た。",
+          "これは縄文時代の集落の存在を示す最初の遺跡の発見であった。",
+          "新潟医療福祉大などによる2020年からの生物学的な調査により、上記の１つの竪穴住居跡から発見された５名の人骨について、成人女性２名と子供（５歳前後の男子と推定）には血縁関係がない、女性１名の食性が他の人骨とは異なっていたことなどが明らかになった。"
+        ],
+        "digest": "e963f27aa4fbe963ec9ca8655053b63491d2a33f745b01c367408c1f12d1fb3c",
+        "historyEvidence": [
+          "thumb|250px|2012年（平成24年）5月撮影",
+          "姥山貝塚（うばやまかいづか）は、千葉県市川市柏井町一丁目にある縄文時代中期から後期にかけての貝塚を伴う環状集落の遺跡。",
+          "比較的早い時期からその存在が知られ、1893年（明治26年）以後何度か調査が行われていたが、本格的な調査は1926年（大正15年/昭和元年）の東京人類遠足会及び東京帝国大学人類学教室による発掘調査である。",
+          "その結果、縄文時代の竪穴建物跡が完全な形で検出されたばかりではなく、計20棟確認することが出来た。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "その結果、縄文時代の竪穴建物跡が完全な形で検出されたばかりではなく、計20棟確認することが出来た。",
+          "ちなみに、この建物跡からはフグの骨も発掘されており、ここの住人たちはフグを食べて中毒死したとする説もあるが、詳細は不明である。",
+          "その後も周辺部の調査が進み、計39棟の竪穴建物跡、計143体の人骨が発掘されており、当時の集落の構成や埋葬に関する貴重な資料を提供した。",
+          "発掘された遺物は東京大学・南山大学・明治大学などに保管されているほか、同じ市川市内の堀之内貝塚に隣接して建設された市川考古博物館にも展示されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107823430,
+        "schoolConnections": [
+          {
+            "evidence": "姥山貝塚（うばやまかいづか）は、千葉県市川市柏井町一丁目にある縄文時代中期から後期にかけての貝塚を伴う環状集落の遺跡。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107823430"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:dir-JMH-182061-0036": {
     "area": "福井県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:dir-JMH-182061-0036",
     "lastChecked": "2026-12-09T14:59:19+00:00",
     "name": "伊知地古戦場",
@@ -108,35 +617,41 @@
         "url": "https://www.city.katsuyama.fukui.jp/uploaded/life/1712_36947_misc.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:guide-218-6236": {
     "area": "イタリア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-218-6236",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "ミラノ スフォルツァ城 市立博物館群",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-248-6269": {
     "area": "スペイン",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-248-6269",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "カラオーラ塔 アル・アンダルス博物館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-Q11475219-6343": {
     "area": "埼玉県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:guide-Q11475219-6343",
-    "lastChecked": "2026-12-09T14:58:25+00:00",
+    "lastChecked": "2026-12-09T15:01:31+00:00",
     "name": "岩槻郷土資料館",
-    "nextCheck": "2026-12-09T15:58:25+00:00",
+    "nextCheck": "2026-12-09T16:01:31+00:00",
     "observations": [
       {
         "digest": "9e738683f2c27ca269e8321d946d3766385d70686a6e1c6d16339c5e77f3ba70",
@@ -171,17 +686,38 @@
         "requestedUrl": "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/index.html",
         "status": "directory_only",
         "url": "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/index.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/index.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/001/p135130.html",
+        "status": "directory_only",
+        "url": "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/001/p135130.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/index.html",
+          "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/001/p009317_d/fil/iwakyuukannbi08.pdf"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/001/p009317.html",
+        "status": "directory_only",
+        "url": "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/001/p009317.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:hist-20261209-mie-gojoban": {
     "area": "三重県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-mie-gojoban",
-    "lastChecked": "2026-12-09T14:56:16+00:00",
+    "lastChecked": "2026-12-09T15:01:20+00:00",
     "name": "御城番屋敷",
-    "nextCheck": "2026-12-09T15:56:16+00:00",
+    "nextCheck": "2026-12-09T16:01:20+00:00",
     "observations": [
       {
         "digest": "5e075c1b96c585eb0c7639494376a492c6419380c3ef906b7176dd197b8e424c",
@@ -208,30 +744,90 @@
         "requestedUrl": "https://www.city.matsusaka.mie.jp/site/culture-info/index.html",
         "status": "directory_only",
         "url": "https://www.city.matsusaka.mie.jp/site/culture-info/index.html"
+      },
+      {
+        "discovered": [
+          "https://www.city.matsusaka.mie.jp/site/kanko/gojyobanyashiki.html"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.matsusaka.mie.jp/site/kanko/spotinfo.html",
+        "status": "directory_only",
+        "url": "https://www.city.matsusaka.mie.jp/site/kanko/spotinfo.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%9F%8E%E7%95%AA%E5%B1%8B%E6%95%B7",
+        "credit": "日本語版Wikipedia「御城番屋敷」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "御城番屋敷（ごじょうばんやしき）は、三重県松阪市殿町にある江戸時代末期の武士の住宅。",
+          "紀州藩家老田辺安藤家に紀州藩主徳川頼宣から遣わされていた与力衆の200-300石取り紀州藩士が、安藤家の陪臣となるよう命じられたことに抗議して、幕末の1856年（安政3年）与力衆20人が脱藩して浪人となった（田辺与力騒動）。",
+          "1863年（文久3年）松坂城南東の三の丸に藩士とその家族の住居として新築されたのがこの組屋敷である。"
+        ],
+        "digest": "074a48a9ddbb02c417aac7bc29bc9d566af61f60c205723f488953dc9d53ae43",
+        "historyEvidence": [
+          "御城番屋敷（ごじょうばんやしき）は、三重県松阪市殿町にある江戸時代末期の武士の住宅。",
+          "松坂御城番が居住した現存する組屋敷（長屋）遺構である。",
+          "紀州藩家老田辺安藤家に紀州藩主徳川頼宣から遣わされていた与力衆の200-300石取り紀州藩士が、安藤家の陪臣となるよう命じられたことに抗議して、幕末の1856年（安政3年）与力衆20人が脱藩して浪人となった（田辺与力騒動）。",
+          "脱藩から6年後、紀州藩主の直臣40石取りとして帰参を許され、松坂御城番職に就いた。",
+          "1863年（文久3年）松坂城南東の三の丸に藩士とその家族の住居として新築されたのがこの組屋敷である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "松坂御城番が居住した現存する組屋敷（長屋）遺構である。",
+          "ともに瓦葺、裏面に角屋が付属している。",
+          "建物を取り囲む槙の生垣や前庭、上り框のある玄関、畑地などと整然と建て並べられている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110794737,
+        "schoolConnections": [
+          {
+            "evidence": "御城番屋敷（ごじょうばんやしき）は、三重県松阪市殿町にある江戸時代末期の武士の住宅。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "紀州藩家老田辺安藤家に紀州藩主徳川頼宣から遣わされていた与力衆の200-300石取り紀州藩士が、安藤家の陪臣となるよう命じられたことに抗議して、幕末の1856年（安政3年）与力衆20人が脱藩して浪人となった（田辺与力騒動）。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110794737"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-025": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-025",
-    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "lastChecked": "2026-12-09T15:01:12+00:00",
     "name": "神恵内村郷土資料館",
-    "nextCheck": "2026-12-11T14:42:27+00:00",
+    "nextCheck": "2026-12-13T15:01:12+00:00",
     "observations": [
       {
         "discovered": [],
         "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
         "status": "directory_only",
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.vill.kamoenai.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.vill.kamoenai.hokkaido.jp/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-052": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-052",
     "lastChecked": "2026-12-09T14:48:06+00:00",
     "name": "せたな町生涯学習センター",
@@ -250,11 +846,13 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112011-0133": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112011-0133",
     "lastChecked": "2026-12-09T14:44:49+00:00",
     "name": "小河原家の墓",
@@ -267,11 +865,13 @@
         "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1004071.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2876": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2876",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "香炉形土器 （中道遺跡）",
@@ -284,11 +884,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3869/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2936": {
     "area": "和歌山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2936",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "濱口梧陵碑",
@@ -301,11 +903,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3929/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-307": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-307",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "斉明天皇陵（越智崗上陵）",
@@ -318,11 +922,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/952/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3232": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3232",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "名古屋市有松伝統的建造物群保存地区",
@@ -335,11 +941,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4220/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-37": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-37",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "大手町神明社拝殿",
@@ -352,6 +960,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/266/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

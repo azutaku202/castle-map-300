@@ -2,6 +2,7 @@
   "castle:117": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:117",
     "lastChecked": "2026-12-09T14:27:21+00:00",
     "name": "岩櫃城",
@@ -40,15 +41,17 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004080"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-044458-0005": {
     "area": "宮城県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-044458-0005",
-    "lastChecked": "2026-12-09T14:57:49+00:00",
+    "lastChecked": "2026-12-09T15:01:32+00:00",
     "name": "上狼塚館跡",
-    "nextCheck": "2026-12-09T15:57:49+00:00",
+    "nextCheck": "2026-12-17T15:01:32+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -64,30 +67,49 @@
         "requestedUrl": "https://www.town.kami.miyagi.jp/kanko_sports_bunka/rekishi_bunkazai/1176.html",
         "status": "directory_only",
         "url": "https://www.town.kami.miyagi.jp/kanko_sports_bunka/rekishi_bunkazai/1176.html"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kami.miyagi.jp/material/files/group/32/44-kamioinoduka.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.town.kami.miyagi.jp/material/files/group/32/44-kamioinoduka.pdf"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-093432-0002": {
     "area": "栃木県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-093432-0002",
-    "lastChecked": "2026-12-09T14:39:13+00:00",
+    "lastChecked": "2026-12-09T15:00:57+00:00",
     "name": "千本城跡",
-    "nextCheck": "2026-12-11T14:39:13+00:00",
+    "nextCheck": "2026-12-09T16:00:57+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%8D%83%E6%9C%AC%E5%9F%8E%E8%B7%A1%22+%E6%A0%83%E6%9C%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [
+          "https://www.town.motegi.tochigi.jp/motegi/nextpage.php?cd=409&syurui=2"
+        ],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.motegi.tochigi.jp/motegi/nextpage.php?cd=7700&syurui=1",
+        "status": "directory_only",
+        "url": "https://www.town.motegi.tochigi.jp/motegi/nextpage.php?cd=7700&syurui=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-182095-0013": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-182095-0013",
     "lastChecked": "2026-12-09T14:47:23+00:00",
     "name": "新善光寺城跡",
@@ -98,13 +120,57 @@
         "requestedUrl": "https://www.city.echizen.lg.jp/office/090/030/shiteibunkazai/siteibetu.html",
         "status": "directory_only",
         "url": "https://www.city.echizen.lg.jp/office/090/030/shiteibunkazai/siteibetu.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%96%84%E5%85%89%E5%AF%BA%E5%9F%8E",
+        "credit": "日本語版Wikipedia「新善光寺城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "新善光寺城（しんぜんこうじじょう）は、福井県越前市京町にあった南北朝時代の日本の城。",
+          "越前市指定史跡、新田義貞・脇屋義助ら南朝方との越前をめぐる争乱が始まった延元元年/建武3年（1336年）頃から登場する。",
+          "『太平記』によると、延元元年/建武3年（1336年）、南朝方に与した杣山城主瓜生保が当城を攻撃し一時落城するが、金ヶ崎城で北朝方に包囲された新田義貞を救援しに向かおうとした瓜生が今川頼貞らに討たれたため、すぐに北朝方に奪還される。",
+          "金ヶ崎城を落とされ瓜生氏の杣山城・杣山館に逃れた義貞らだったが、そこで勢力を回復し、延元3年/建武5年（1338年）2月に脇屋義助を主将として斯波高経の守る越前国府を攻撃する（日野川の戦い）。",
+          "貞治5年（1366年）、一連の争乱による戦死者を弔うため、城跡に如道の長男・良如（江戸時代の良如とは別人）が正覚寺を開いた。",
+          "なお、現在の正覚寺の山門は、江戸時代後期に造られた越前府中城の旧表門（市の有形文化財）で、明治時代に移築されたものである。"
+        ],
+        "digest": "9208cf0317399af65996e81eefb6108c593cc7bcb554b9464bbd7fd9bca83278",
+        "historyEvidence": [
+          "新善光寺城（しんぜんこうじじょう）は、福井県越前市京町にあった南北朝時代の日本の城。",
+          "越前市指定史跡、新田義貞・脇屋義助ら南朝方との越前をめぐる争乱が始まった延元元年/建武3年（1336年）頃から登場する。",
+          "『太平記』によると、延元元年/建武3年（1336年）、南朝方に与した杣山城主瓜生保が当城を攻撃し一時落城するが、金ヶ崎城で北朝方に包囲された新田義貞を救援しに向かおうとした瓜生が今川頼貞らに討たれたため、すぐに北朝方に奪還される。",
+          "金ヶ崎城を落とされ瓜生氏の杣山城・杣山館に逃れた義貞らだったが、そこで勢力を回復し、延元3年/建武5年（1338年）2月に脇屋義助を主将として斯波高経の守る越前国府を攻撃する（日野川の戦い）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98260762,
+        "schoolConnections": [
+          {
+            "evidence": "金ヶ崎城を落とされ瓜生氏の杣山城・杣山館に逃れた義貞らだったが、そこで勢力を回復し、延元3年/建武5年（1338年）2月に脇屋義助を主将として斯波高経の守る越前国府を攻撃する（日野川の戦い）。",
+            "topic": "律令国家と地方支配"
+          },
+          {
+            "evidence": "新善光寺城（しんぜんこうじじょう）は、福井県越前市京町にあった南北朝時代の日本の城。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "貞治5年（1366年）、一連の争乱による戦死者を弔うため、城跡に如道の長男・良如（江戸時代の良如とは別人）が正覚寺を開いた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98260762"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-214019-0192": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-214019-0192",
     "lastChecked": "2026-12-09T14:47:16+00:00",
     "name": "白樫城趾",
@@ -116,11 +182,13 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/202cb697-e266-43f1-a1a3-3259559b85bd/resource/bb48b087-11b4-4ad3-8afc-731243380721/download/214019_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-3366": {
     "area": "沖縄県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-3366",
     "lastChecked": "2026-12-09T14:34:41+00:00",
     "name": "下田原城跡",
@@ -136,13 +204,49 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%8B%E7%94%B0%E5%8E%9F%E5%9F%8E%E8%B7%A1%22+%E6%B2%96%E7%B8%84%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E7%94%B0%E5%8E%9F%E5%9F%8E",
+        "credit": "日本語版Wikipedia「下田原城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "八重山諸島では、12世紀末頃に農耕社会の発展と中国を主にした海外との交易の活発化などから支配者層が現れ、1500年に波照間島出身のオヤケアカハチが起こしたオヤケアカハチの乱によって琉球王国の支配下に置かれるまでの間、各地に群雄が割拠した。",
+          "下田原城は、15世紀から16世紀にかけての中国の青磁器片が出土していることから、この時期にはすでに築城されていたものと考えられているが、築城の正確な年代や、だれによって築かれたのかは不明である。"
+        ],
+        "digest": "4621926e2714d643573d8b3065c689ff1923dda1d2df4750d6d8491fad6e9908",
+        "historyEvidence": [
+          "八重山諸島では、12世紀末頃に農耕社会の発展と中国を主にした海外との交易の活発化などから支配者層が現れ、1500年に波照間島出身のオヤケアカハチが起こしたオヤケアカハチの乱によって琉球王国の支配下に置かれるまでの間、各地に群雄が割拠した。",
+          "波照間島には、この時代のものと推定される城跡等の遺跡が点在している。",
+          "下田原城は、15世紀から16世紀にかけての中国の青磁器片が出土していることから、この時期にはすでに築城されていたものと考えられているが、築城の正確な年代や、だれによって築かれたのかは不明である。",
+          "下田原城の規模は東西150メートル、南北100メートルに及び、崖上に野積みの珊瑚性石灰岩で造られた城壁に囲まれ、8つの郭状遺構が形成されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "下田原城は、15世紀から16世紀にかけての中国の青磁器片が出土していることから、この時期にはすでに築城されていたものと考えられているが、築城の正確な年代や、だれによって築かれたのかは不明である。",
+          "下田原城の規模は東西150メートル、南北100メートルに及び、崖上に野積みの珊瑚性石灰岩で造られた城壁に囲まれ、8つの郭状遺構が形成されている。",
+          "また、遠見台、石室、井戸などの跡も残っている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 97318737,
+        "schoolConnections": [
+          {
+            "evidence": "八重山諸島では、12世紀末頃に農耕社会の発展と中国を主にした海外との交易の活発化などから支配者層が現れ、1500年に波照間島出身のオヤケアカハチが起こしたオヤケアカハチの乱によって琉球王国の支配下に置かれるまでの間、各地に群雄が割拠した。",
+            "topic": "琉球王国と交流"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=97318737"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003919": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003919",
     "lastChecked": "2026-12-09T14:42:26+00:00",
     "name": "旧澤原家住宅（広島県呉市長ノ木町） 主屋",
@@ -183,11 +287,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003919"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004070": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004070",
     "lastChecked": "2026-12-09T14:47:35+00:00",
     "name": "松城家住宅 門及び塀（庭門及び塀）",
@@ -199,11 +305,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004070"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004163": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004163",
     "lastChecked": "2026-12-09T14:48:54+00:00",
     "name": "旧片山家住宅(岡山県高梁市成羽町） 仕事場及び部屋",
@@ -242,11 +350,229 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004163"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004740": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004740",
+    "lastChecked": "2026-12-09T15:04:27+00:00",
+    "name": "神戸女学院 社交館",
+    "nextCheck": "2026-12-11T15:04:27+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "神戸女学院は,明治初期にアメリカ婦人宣教師により開かれた私塾に始まるが,昭和8年に現在地に移転し,校舎を新築した。"
+        ],
+        "digest": "c06200a6a4402932223b473263e0444de6212c258cd2e57c1413c229be82a1be",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "神戸女学院は,明治初期にアメリカ婦人宣教師により開かれた私塾に始まるが,昭和8年に現在地に移転し,校舎を新築した。",
+          "各建物は,スクラッチ・タイルやS字瓦などで外観をスパニッシュ・ミッション風に統一しながらも,機能的に求められた空間の独創的な構成や,微妙に変化に富む細部の造形で個性を持たせるなど,美的均整の追求と実用への配慮が十全に達成されており,意匠的に優れている。",
+          "神戸女学院は,女子高等教育の理念の具現を目指して,台地の地勢や豊かな自然との調和をふまえた合理的なキャンパス計画に基づき,平面計画も含めて完成度の高い統一感のある建物群で構成されており,昭和初期の学校建築として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "各建物は,スクラッチ・タイルやS字瓦などで外観をスパニッシュ・ミッション風に統一しながらも,機能的に求められた空間の独創的な構成や,微妙に変化に富む細部の造形で個性を持たせるなど,美的均整の追求と実用への配慮が十全に達成されており,意匠的に優れている。",
+          "神戸女学院は,女子高等教育の理念の具現を目指して,台地の地勢や豊かな自然との調和をふまえた合理的なキャンパス計画に基づき,平面計画も含めて完成度の高い統一感のある建物群で構成されており,昭和初期の学校建築として価値が高い。"
+        ],
+        "officialFields": {
+          "building": "社交館",
+          "date": "昭和10",
+          "era": "昭和",
+          "structure": "鉄筋コンクリート造、建築面積339.33m2、三階建",
+          "year": "1935"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004740",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004740"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005059": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005059",
+    "lastChecked": "2026-12-09T15:11:15+00:00",
+    "name": "常願寺川砂防施設 泥谷堰堤",
+    "nextCheck": "2026-12-11T15:11:15+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "常願寺川砂防施設は,立山連峰から富山湾に注ぐ我が国屈指の急流荒廃河川,常願寺川に築かれた砂防施設群であり,大正15年から内務省により建設が進められた。",
+          "本宮堰堤は中流に位置し,平野部の手前で土砂を捕捉し災害を防ぐことを目的として昭和11年に建設された,我が国最大級の貯砂量を誇る重力式コンクリート造堰堤である。"
+        ],
+        "digest": "c52899af135b83bd22f2148bc06c164560bc7077e29a98eb1bfbbb0d7497100a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "常願寺川砂防施設は,立山連峰から富山湾に注ぐ我が国屈指の急流荒廃河川,常願寺川に築かれた砂防施設群であり,大正15年から内務省により建設が進められた。",
+          "本宮堰堤は中流に位置し,平野部の手前で土砂を捕捉し災害を防ぐことを目的として昭和11年に建設された,我が国最大級の貯砂量を誇る重力式コンクリート造堰堤である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "泥谷堰堤",
+          "date": "昭和6~7",
+          "era": "昭和",
+          "year": "1931~32"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005059",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005059"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005160": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005160",
+    "lastChecked": "2026-12-09T15:13:38+00:00",
+    "name": "伊藤家住宅 裏蔵",
+    "nextCheck": "2026-12-11T15:13:38+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "敷地内には,大火を免れた江戸時代末期の土蔵などの附属建物も多数保存され,明治期までに整えられた屋敷構えを良好に伝えている。"
+        ],
+        "digest": "485537d63573a65cceb4739d36fe8ccb97e21583cf33412c87e40641eefee8dd",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "伊藤家住宅は,日本海沿いに広大な屋敷を構える新潟県屈指の廻船主の住宅で,明治20年の大火後に主屋などが再建された。",
+          "敷地内には,大火を免れた江戸時代末期の土蔵などの附属建物も多数保存され,明治期までに整えられた屋敷構えを良好に伝えている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "伊藤家住宅は,日本海沿いに広大な屋敷を構える新潟県屈指の廻船主の住宅で,明治20年の大火後に主屋などが再建された。",
+          "敷地中央に主屋,その北西に3棟の蔵を矩折れに配し,更に塀を延ばして北西からの強風や火災の備えとする。",
+          "主屋は,平面形式や細部に上越地方の近世民家の特徴を備えつつ,接客部や台所の拡張,洗練された座敷飾,2階に多数設けられた居室などに,近代的発展の様相を示している。",
+          "敷地内には,大火を免れた江戸時代末期の土蔵などの附属建物も多数保存され,明治期までに整えられた屋敷構えを良好に伝えている。"
+        ],
+        "officialFields": {
+          "building": "裏蔵",
+          "date": "天保14",
+          "era": "江戸末期",
+          "structure": "土蔵造、建築面積25.41m2、二階建",
+          "year": "1843"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005160",
+        "schoolConnections": [
+          {
+            "evidence": "敷地内には,大火を免れた江戸時代末期の土蔵などの附属建物も多数保存され,明治期までに整えられた屋敷構えを良好に伝えている。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005160"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-2687": {
+    "area": "福岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2687",
+    "name": "石塚山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%A1%9A%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「石塚山古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "石塚山古墳（いしづかやまこふん）は、福岡県京都郡苅田町富久町1丁目に所在する古墳時代前期の前方後円墳。",
+          "江戸時代に銅鏡などの遺物が発掘されている。",
+          "1796年（寛政8年）に長さ5.5m、幅・高さとも1mの竪穴式石室が発掘されているが現在は実見できない。",
+          "石塚山古墳 - 1985年（昭和60年）1月31日指定、2017年（平成29年）10月13日に史跡範囲の追加指定。"
+        ],
+        "digest": "8cad8803975bc8560be222f8a09c893e9b9e3398eab8d8ec0951ec3bf9118404",
+        "historyEvidence": [
+          "石塚山古墳（いしづかやまこふん）は、福岡県京都郡苅田町富久町1丁目に所在する古墳時代前期の前方後円墳。",
+          "江戸時代に銅鏡などの遺物が発掘されている。",
+          "前方部は墳丘上にある神社建立時に上面が削平されている。",
+          "1796年（寛政8年）に長さ5.5m、幅・高さとも1mの竪穴式石室が発掘されているが現在は実見できない。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "石塚山古墳（いしづかやまこふん）は、福岡県京都郡苅田町富久町1丁目に所在する古墳時代前期の前方後円墳。",
+          "周防灘を望む緩斜面に築造された前方後円墳である。",
+          "前方部は墳丘上にある神社建立時に上面が削平されている。",
+          "墳丘には葺石が見られるが、埴輪の存在は確認されていない。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110421404,
+        "schoolConnections": [
+          {
+            "evidence": "石塚山古墳（いしづかやまこふん）は、福岡県京都郡苅田町富久町1丁目に所在する古墳時代前期の前方後円墳。",
+            "topic": "古墳時代の社会"
+          },
+          {
+            "evidence": "江戸時代に銅鏡などの遺物が発掘されている。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110421404"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-353": {
+    "area": "福島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-353",
+    "name": "霊山",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%9C%8A%E5%B1%B1_%28%E7%A6%8F%E5%B3%B6%E7%9C%8C%29",
+        "credit": "日本語版Wikipedia「霊山 (福島県)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "859年（貞観元年）に慈覚大師円仁によって開山された。",
+          "南北朝時代には北畠顕家の拠点となり、1337年8月に顕家が西国に出陣した後、1347年に霊山城が落城したことで歴史の表舞台から姿を消した。"
+        ],
+        "digest": "23d7d1ea05dbbc099dd6c2fbffad892156104940e03317a6829fede7a4f789d0",
+        "historyEvidence": [
+          "859年（貞観元年）に慈覚大師円仁によって開山された。",
+          "円仁が霊山寺を創建したことで東北山岳仏教の聖地となった。",
+          "南北朝時代には北畠顕家の拠点となり、1337年8月に顕家が西国に出陣した後、1347年に霊山城が落城したことで歴史の表舞台から姿を消した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106624406,
+        "schoolConnections": [
+          {
+            "evidence": "南北朝時代には北畠顕家の拠点となり、1337年8月に顕家が西国に出陣した後、1347年に霊山城が落城したことで歴史の表舞台から姿を消した。",
+            "topic": "南北朝の動乱"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106624406"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-154-6181": {
     "area": "三重県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-154-6181",
     "lastChecked": "2026-12-09T14:58:55+00:00",
     "name": "村山龍平記念館",
@@ -271,13 +597,50 @@
         "structuredEvents": [],
         "title": "田丸城跡周辺散策｜ 玉城町",
         "url": "https://kizuna.town.tamaki.mie.jp/chosei/shokai/syuuhen.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%91%E5%B1%B1%E9%BE%8D%E5%B9%B3%E8%A8%98%E5%BF%B5%E9%A4%A8",
+        "credit": "日本語版Wikipedia「村山龍平記念館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "村山龍平は嘉永3年（1850年）に伊勢国田丸（現・玉城町田丸）の紀州藩田丸城代に仕える家系に生まれ、後大阪へ移住、1879年（明治12年）に朝日新聞を創刊し、後に朝日新聞社の社主となった。",
+          "2003年（平成15年）4月9日には開館20周年記念式典を挙行し、玉城町長だけでなく朝日新聞社社主で村山の孫である村山美知子ら朝日新聞関係者らも含めて約100人が出席した。",
+          "2006年（平成18年）2月23日には朝日新聞の創刊第1号の複製が鳥羽市の個人宅で発見され、玉城町教育委員会に寄贈され、後に村山龍平記念館の展示品となった。",
+          "2008年（平成20年）4月には開館25周年記念特別展を、2010年（平成22年）4月には生誕160年特別展を、2011年（平成23年）4月には柔軟オブラートを発明した玉城町出身の小林政太郎が所蔵していた三重県指定文化財の千手観音の特別展示を開催した。",
+          "2013年（平成25年）には開館30周年を迎え4月4日に記念式典を開催、「朝日新聞のルーツと朝日新聞社所蔵美術品展」と題した特別展を朝日新聞社と玉城町が共催、横山大観作「富士山」などの絵画や第70回全国高等学校野球選手権大会に手塚治虫が寄せたパネルなど、朝日新聞社所有の品々を展示した。",
+          "2015年（平成27年）8月には、村山が野球殿堂入りしたことを記念して、表彰レリーフのレプリカと野球殿堂博物館からの殿堂入り通知書の特別展示を行った。"
+        ],
+        "digest": "b682fcdac7e42b50b00e2a1de66ac992ee740d8ae66e89b42b4f25edc7f5698b",
+        "historyEvidence": [
+          "村山龍平は嘉永3年（1850年）に伊勢国田丸（現・玉城町田丸）の紀州藩田丸城代に仕える家系に生まれ、後大阪へ移住、1879年（明治12年）に朝日新聞を創刊し、後に朝日新聞社の社主となった。",
+          "村山の遺品の展示を行うのみならず、教育長室、2階に玉城町郷土資料館・資料収蔵庫を設置する。",
+          "2003年（平成15年）4月9日には開館20周年記念式典を挙行し、玉城町長だけでなく朝日新聞社社主で村山の孫である村山美知子ら朝日新聞関係者らも含めて約100人が出席した。",
+          "2006年（平成18年）2月23日には朝日新聞の創刊第1号の複製が鳥羽市の個人宅で発見され、玉城町教育委員会に寄贈され、後に村山龍平記念館の展示品となった。",
+          "2008年（平成20年）4月には開館25周年記念特別展を、2010年（平成22年）4月には生誕160年特別展を、2011年（平成23年）4月には柔軟オブラートを発明した玉城町出身の小林政太郎が所蔵していた三重県指定文化財の千手観音の特別展示を開催した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "村山の遺品の展示を行うのみならず、教育長室、2階に玉城町郷土資料館・資料収蔵庫を設置する。",
+          "2006年（平成18年）2月23日には朝日新聞の創刊第1号の複製が鳥羽市の個人宅で発見され、玉城町教育委員会に寄贈され、後に村山龍平記念館の展示品となった。",
+          "2008年（平成20年）4月には開館25周年記念特別展を、2010年（平成22年）4月には生誕160年特別展を、2011年（平成23年）4月には柔軟オブラートを発明した玉城町出身の小林政太郎が所蔵していた三重県指定文化財の千手観音の特別展示を開催した。",
+          "2013年（平成25年）には開館30周年を迎え4月4日に記念式典を開催、「朝日新聞のルーツと朝日新聞社所蔵美術品展」と題した特別展を朝日新聞社と玉城町が共催、横山大観作「富士山」などの絵画や第70回全国高等学校野球選手権大会に手塚治虫が寄せたパネルなど、朝日新聞社所有の品々を展示した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110288330,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110288330"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m83-yoshii": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m83-yoshii",
     "lastChecked": "2026-12-09T14:44:39+00:00",
     "name": "吉井郷土資料館",
@@ -302,11 +665,13 @@
         "url": "https://www.city.takasaki.gunma.jp/soshiki/93/"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-212032-0140": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-212032-0140",
     "lastChecked": "2026-12-09T14:43:04+00:00",
     "name": "山崎弘泰墓",
@@ -319,11 +684,13 @@
         "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2356": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2356",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "北釜屋甕墓",
@@ -336,11 +703,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3287/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2930": {
     "area": "和歌山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2930",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "濱口梧陵記念館",
@@ -353,11 +722,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3923/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4007": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4007",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "山中信号所跡",
@@ -370,11 +741,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4974/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4173": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4173",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "山ノ谷橋",
@@ -385,13 +758,36 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5136/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5136/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E3%83%8E%E8%B0%B7%E6%A9%8B",
+        "credit": "日本語版Wikipedia「山ノ谷橋」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "| 路線名   = 一般市道山科御陵経62号線、やまのたにばし）は、1904年（明治37年）に竣工した日本で最初期の鉄筋コンクリート橋。"
+        ],
+        "digest": "cc84341f604ba047d8ed805f9df6cbea4475f22507ccbff053b04f5a320454d4",
+        "historyEvidence": [
+          "| 路線名   = 一般市道山科御陵経62号線、やまのたにばし）は、1904年（明治37年）に竣工した日本で最初期の鉄筋コンクリート橋。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111066412,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111066412"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-51": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-51",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "有礒正八幡宮（本殿・釣殿・拝殿及び弊殿）",
@@ -404,11 +800,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/294/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-585": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-585",
     "lastChecked": "2026-12-09T14:44:36+00:00",
     "name": "木本神宮",
@@ -421,16 +819,59 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1448/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:reg-20261209-kyoto-teradaya": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:reg-20261209-kyoto-teradaya",
     "lastChecked": "2026-12-09T14:45:26+00:00",
     "name": "寺田屋",
     "nextCheck": "2026-12-11T14:45:26+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E7%94%B0%E5%B1%8B",
+        "credit": "日本語版Wikipedia「寺田屋」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "幕末の寺田屋事件の舞台となったことで知られる。",
+          "1868年の鳥羽・伏見の戦いの際に被災したが、その後再建された。",
+          "平成20年（2008年）になって複数のメディアでこの点が取り上げられ、京都市は当時の記録等を調査し、同年9月24日に幕末当時の建物は鳥羽・伏見の戦いの兵火で焼失しており、現在の京都市伏見区南浜町263番地にある建物は後の時代に当時の敷地の西隣に建てられたものであると公式に結論した。",
+          "当時の建物の敷地は、現在の建物の東隣にある、石碑や像などが建っていて寺田屋の庭のようになっている場所（京都市伏見区南浜町262番地）であるが、この土地は大正3年（1914年）に所有者（寺田屋主人とは血縁関係にない）から当時の京都府紀伊郡伏見町に寄付され、市町村合併を経て現在は京都市の市有地である。",
+          "大正年間に現在の寺田屋の土地・建物は幕末当時の主人である寺田家の所有ではなくなっており、のちに経営そのものも跡継ぎのなくなった寺田家から離れている。",
+          "現在の寺田屋の13代目当主の頃は戦時で料飲閉鎖などがありその前の当主は商売気がなく、旅籠の軒燈も大提灯もなく屋号も示していなかったが、昭和36年（1961年）に第14代当主になった安達清が第14代寺田屋伊助を自称しそれらの表示を始めた。"
+        ],
+        "digest": "63745b1255464792582e80ef152cc96b4bcf93d774920c0ab3b5ee5ce7690175",
+        "historyEvidence": [
+          "幕末の寺田屋事件の舞台となったことで知られる。",
+          "1868年の鳥羽・伏見の戦いの際に被災したが、その後再建された。",
+          "平成20年（2008年）になって複数のメディアでこの点が取り上げられ、京都市は当時の記録等を調査し、同年9月24日に幕末当時の建物は鳥羽・伏見の戦いの兵火で焼失しており、現在の京都市伏見区南浜町263番地にある建物は後の時代に当時の敷地の西隣に建てられたものであると公式に結論した。",
+          "当時の建物の敷地は、現在の建物の東隣にある、石碑や像などが建っていて寺田屋の庭のようになっている場所（京都市伏見区南浜町262番地）であるが、この土地は大正3年（1914年）に所有者（寺田屋主人とは血縁関係にない）から当時の京都府紀伊郡伏見町に寄付され、市町村合併を経て現在は京都市の市有地である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "平成20年（2008年）になって複数のメディアでこの点が取り上げられ、京都市は当時の記録等を調査し、同年9月24日に幕末当時の建物は鳥羽・伏見の戦いの兵火で焼失しており、現在の京都市伏見区南浜町263番地にある建物は後の時代に当時の敷地の西隣に建てられたものであると公式に結論した。",
+          "当時の建物の敷地は、現在の建物の東隣にある、石碑や像などが建っていて寺田屋の庭のようになっている場所（京都市伏見区南浜町262番地）であるが、この土地は大正3年（1914年）に所有者（寺田屋主人とは血縁関係にない）から当時の京都府紀伊郡伏見町に寄付され、市町村合併を経て現在は京都市の市有地である。",
+          "京都市歴史資料館のウェブサイトにある「いしぶみデータベース」では、「寺田屋は鳥羽伏見の戦に罹災し，現在の建物はその後再建したものである」と紹介している。",
+          "大正年間に現在の寺田屋の土地・建物は幕末当時の主人である寺田家の所有ではなくなっており、のちに経営そのものも跡継ぎのなくなった寺田家から離れている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 104039478,
+        "schoolConnections": [
+          {
+            "evidence": "幕末の寺田屋事件の舞台となったことで知られる。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=104039478"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

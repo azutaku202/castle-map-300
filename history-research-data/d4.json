@@ -2,6 +2,7 @@
   "castle:276": {
     "area": "フランス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:276",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "タラスコン城",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%BF%E3%83%A9%E3%82%B9%E3%82%B3%E3%83%B3%E5%9F%8E%22+%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:284": {
     "area": "ベルギー",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:284",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "ディナン城",
@@ -31,11 +34,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%87%E3%82%A3%E3%83%8A%E3%83%B3%E5%9F%8E%22+%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-052159-0055": {
     "area": "秋田県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-052159-0055",
     "lastChecked": "2026-12-09T14:59:32+00:00",
     "name": "栗山館跡",
@@ -54,15 +59,17 @@
         "url": "https://www.city.nikaho.akita.jp/material/files/group/40/052141_cultural_property.xlsx"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-102024-0209": {
     "area": "群馬県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-102024-0209",
-    "lastChecked": "2026-12-09T14:57:33+00:00",
+    "lastChecked": "2026-12-09T15:01:32+00:00",
     "name": "松山城跡",
-    "nextCheck": "2026-12-09T15:57:33+00:00",
+    "nextCheck": "2026-12-17T15:01:32+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -78,13 +85,25 @@
         "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html",
         "status": "directory_only",
         "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/3225.html"
+      },
+      {
+        "digest": "d03d3c6e1a52f9ed29688216f757ac381feae32d144e587d5856aa88a5a74f7c",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.takasaki.gunma.jp/site/cultural-assets/4379.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "松山城跡 - 高崎市文化財情報 - 高崎市公式ホームページ",
+        "url": "https://www.city.takasaki.gunma.jp/site/cultural-assets/4379.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-113654-0021": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-113654-0021",
     "lastChecked": "2026-12-09T14:48:05+00:00",
     "name": "日尾城跡",
@@ -97,11 +116,13 @@
         "url": "https://www.town.ogano.lg.jp/cms/wp-content/uploads/2018/03/2007bunkazai.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152161-0094": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152161-0094",
     "lastChecked": "2026-12-09T14:48:37+00:00",
     "name": "徳合城跡",
@@ -113,11 +134,13 @@
         "url": "https://www.city.itoigawa.lg.jp/uploaded/attachment/18493.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152170-0035": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152170-0035",
     "lastChecked": "2026-12-09T14:59:28+00:00",
     "name": "西条城跡",
@@ -136,11 +159,13 @@
         "url": "https://www.city.myoko.niigata.jp/fs/2/8/9/1/3/1/_/%E5%A6%99%E9%AB%98%E5%B8%82%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%94%E6%9C%88%EF%BC%91%E6%97%A5%EF%BC%89.xlsx"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202096-0078": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202096-0078",
     "lastChecked": "2026-12-09T14:39:47+00:00",
     "name": "蟻塚城跡",
@@ -153,11 +178,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%9F%BB%E5%A1%9A%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-282278-0059": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-282278-0059",
     "lastChecked": "2026-12-09T14:49:18+00:00",
     "name": "波賀城跡",
@@ -169,11 +196,13 @@
         "url": "https://www.city.shiso.lg.jp/material/files/group/75/siryouhenn.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-432083-0141": {
     "area": "熊本県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-432083-0141",
     "lastChecked": "2026-12-09T14:59:54+00:00",
     "name": "霜野城跡",
@@ -193,11 +222,13 @@
         "url": "https://www.city.yamaga.kumamoto.jp/kiji00396/3_96_11829_up_ktyrydo6.pdf"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "castle:site-katsunuma": {
     "area": "山梨県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:site-katsunuma",
     "lastChecked": "2026-12-09T15:00:02+00:00",
     "name": "勝沼氏館",
@@ -209,13 +240,50 @@
         "requestedUrl": "https://www.pref.yamanashi.jp/bunka/maibun/yamanashinobunkazai_sb0006.html",
         "status": "directory_only",
         "url": "https://www.pref.yamanashi.jp/bunka/maibun/yamanashinobunkazai_sb0006.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E6%B2%BC%E6%B0%8F%E9%A4%A8",
+        "credit": "日本語版Wikipedia「勝沼氏館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "勝沼氏館（かつぬましやかた）は、山梨県甲州市（旧東山梨郡勝沼町字御所）にあった戦国時代の館（日本の城）。",
+          "1973年（昭和48年）に県立ワインセンターの建設候補地として調査が行われ、館跡の発見により内郭部が全面保存となり、1977年にかけて行われた7次の発掘調査によりほぼ全容が解明された。"
+        ],
+        "digest": "d6b45abc5f5a9a3b66eeff66f99586139c36cf4f10dfffef2b099f01f741d5b1",
+        "historyEvidence": [
+          "勝沼氏館（かつぬましやかた）は、山梨県甲州市（旧東山梨郡勝沼町字御所）にあった戦国時代の館（日本の城）。",
+          "1973年（昭和48年）に県立ワインセンターの建設候補地として調査が行われ、館跡の発見により内郭部が全面保存となり、1977年にかけて行われた7次の発掘調査によりほぼ全容が解明された。",
+          "生活遺構が多く、礎石のある建物址が23棟ある。",
+          "また、無遺構部分から広場址、庭石から庭園状遺構、ピットに焼土が充満した小鍛冶施設を伴う工房遺構なども見つかっている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "生活遺構が多く、礎石のある建物址が23棟ある。",
+          "縁石を用いて構築された水路址は幅30cmと45cmのものがあり、井戸と推定される水溜址と連結している。",
+          "門址は土塁を利用したコの字形で、新旧の2時期があり、礎石があることから上屋が存在していたとも考えられている。",
+          "また、無遺構部分から広場址、庭石から庭園状遺構、ピットに焼土が充満した小鍛冶施設を伴う工房遺構なども見つかっている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98239653,
+        "schoolConnections": [
+          {
+            "evidence": "勝沼氏館（かつぬましやかた）は、山梨県甲州市（旧東山梨郡勝沼町字御所）にあった戦国時代の館（日本の城）。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98239653"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004193": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004193",
     "lastChecked": "2026-12-09T14:49:06+00:00",
     "name": "旧美歎水源地水道施設 貯水池堰堤",
@@ -249,11 +317,393 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004193"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-103-00000093": {
+    "area": "福島県",
+    "attempts": 0,
+    "id": "facility:bunka-103-00000093",
+    "name": "南会津町前沢",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8D%97%E4%BC%9A%E6%B4%A5%E7%94%BA%E5%89%8D%E6%B2%A2",
+        "credit": "日本語版Wikipedia「南会津町前沢」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1907年（明治40年）に集落の建物のほとんどが焼失する大火に遭ったが、周辺地域の大工の手により一斉に再建されたことにより統一的な景観が生まれた。",
+          "前沢における保存活動は、1980年（昭和55年）、会津高原たかつえスキー場の調査で村を訪れた東京藝術大学の藤木忠善教授の提言に始まる。",
+          "2000年（平成12年）には手づくり郷土賞受賞。",
+          "市町村合併を経て、2011年（平成23年）6月20日に重要伝統的建造物群保存地区に選定された。"
+        ],
+        "digest": "4d0d4ef39f5b867435d1d747f6958d90d3e8dedf3a128307da037f17dfcc706a",
+        "historyEvidence": [
+          "1907年（明治40年）に集落の建物のほとんどが焼失する大火に遭ったが、周辺地域の大工の手により一斉に再建されたことにより統一的な景観が生まれた。",
+          "前沢における保存活動は、1980年（昭和55年）、会津高原たかつえスキー場の調査で村を訪れた東京藝術大学の藤木忠善教授の提言に始まる。",
+          "2000年（平成12年）には手づくり郷土賞受賞。",
+          "市町村合併を経て、2011年（平成23年）6月20日に重要伝統的建造物群保存地区に選定された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1907年（明治40年）に集落の建物のほとんどが焼失する大火に遭ったが、周辺地域の大工の手により一斉に再建されたことにより統一的な景観が生まれた。",
+          "建物の特徴は、L字に曲がった住まいの曲り家である。",
+          "曲り家では、当時の生活に欠かせない大切な牛や馬と人が一緒に生活する構造となっており、手前の突出部が牛や馬、奥の建物が人の生活空間となっている、曲り家での生活は継続されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109962230,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109962230"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-103-00000100": {
+    "area": "石川県",
+    "attempts": 0,
+    "id": "facility:bunka-103-00000100",
+    "name": "白山市白峰",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B1%B1%E5%B8%82%E7%99%BD%E5%B3%B0",
+        "credit": "日本語版Wikipedia「白山市白峰」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "その気候風土から稲作はほとんど行なわれておらず、江戸時代中期から養蚕が盛んに行なわれ発展した。"
+        ],
+        "digest": "8aa0a253915e74f7cf8cb0b869fc06c7870035afd4cd99cd7a6aeb0b85216ad4",
+        "historyEvidence": [
+          "その気候風土から稲作はほとんど行なわれておらず、江戸時代中期から養蚕が盛んに行なわれ発展した。",
+          "通りに面して社寺や大家が立ち並び、それを囲むように石垣が連なっており、山村でありながら建物が密集して町場のような景観を形成している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "通りに面して社寺や大家が立ち並び、それを囲むように石垣が連なっており、山村でありながら建物が密集して町場のような景観を形成している。",
+          "建物の特徴として、黄土色の大壁と縦長の窓が連続してみられ、薪などの出し入れのために玄関の2階部分に大背戸といわれる間口一間の出入口を設けている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110014462,
+        "schoolConnections": [
+          {
+            "evidence": "その気候風土から稲作はほとんど行なわれておらず、江戸時代中期から養蚕が盛んに行なわれ発展した。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110014462"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00003495": {
+    "area": "青森県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003495",
+    "name": "浜尻屋貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E5%B0%BB%E5%B1%8B%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「浜尻屋貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "浜尻屋貝塚（はましりやかいづか）は、青森県下北郡東通村尻屋にある室町時代の貝塚。",
+          "室町時代の14世紀前期から15世紀後期まで存在したと考えられており、古代に地方からの貢納品であった干アワビの生産地であったとみられる。"
+        ],
+        "digest": "0981315a788d85affe4c4aefeebd206849a898fe4b1fac98a8935ade0f90b0a4",
+        "historyEvidence": [
+          "浜尻屋貝塚（はましりやかいづか）は、青森県下北郡東通村尻屋にある室町時代の貝塚。",
+          "室町時代の14世紀前期から15世紀後期まで存在したと考えられており、古代に地方からの貢納品であった干アワビの生産地であったとみられる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110006975,
+        "schoolConnections": [
+          {
+            "evidence": "浜尻屋貝塚（はましりやかいづか）は、青森県下北郡東通村尻屋にある室町時代の貝塚。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110006975"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00003771": {
+    "area": "長崎県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003771",
+    "name": "鷹島神崎遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B7%B9%E5%B3%B6%E7%A5%9E%E5%B4%8E%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「鷹島神崎遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1274年（文永11年）の文永の役において主戦場となり、1281年（弘安4年）の弘安の役では沖合に展開していたモンゴル帝国（大元ウルス）・高麗連合軍の艦隊が暴風雨により甚大な被害を被ったことで知られる。",
+          "この海域では漁師が壺、刀剣、碇石などを引き揚げることが多く、1980年（昭和55年）以降考古学的調査が行われるようになった。",
+          "また、1981年（昭和56年）7月には遺跡発見届が提出され、周辺海域（鷹島南岸の東端「鵜ノ鼻」から西端「雷岬」までの7.5km、汀線より沖合200m）が埋蔵文化財包蔵地として周知された。",
+          "遺跡からは武具や陶磁器のほか、長さおよそ12メートルの竜骨など艦船の部材も見つかっており、2011年10月24日、琉球大学教授・池田栄史の研究チームが、伊万里湾の鷹島沖海底に沈んでいる沈没船を元寇時の元軍船（南宋で建造）と判定したと発表した。",
+          "その後2015年に2隻目の元寇船が見つかった。",
+          "2023年に新たな船体が発見され、2024年に3隻目と判定され、継続して調査が続けられている。"
+        ],
+        "digest": "93e775dfc52d0d4407ab06e049999dd33a4e83944963c9f7832443c692d6e4c9",
+        "historyEvidence": [
+          "1274年（文永11年）の文永の役において主戦場となり、1281年（弘安4年）の弘安の役では沖合に展開していたモンゴル帝国（大元ウルス）・高麗連合軍の艦隊が暴風雨により甚大な被害を被ったことで知られる。",
+          "この海域では漁師が壺、刀剣、碇石などを引き揚げることが多く、1980年（昭和55年）以降考古学的調査が行われるようになった。",
+          "調査の主体は文部省や文化庁、鷹島町教育委員会で、目的は水中考古学における調査法の研究開発や港湾改修事業のための緊急調査などである。",
+          "また、1981年（昭和56年）7月には遺跡発見届が提出され、周辺海域（鷹島南岸の東端「鵜ノ鼻」から西端「雷岬」までの7.5km、汀線より沖合200m）が埋蔵文化財包蔵地として周知された。",
+          "2026年には船尾部分が確認され、陶磁器、包丁やすり鉢などの調理用品、麻雀の祖先となる遊戯に使われる骨牌やサイコロなどの遊戯用品が出土した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "2026年には船尾部分が確認され、陶磁器、包丁やすり鉢などの調理用品、麻雀の祖先となる遊戯に使われる骨牌やサイコロなどの遊戯用品が出土した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111554844,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111554844"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-209": {
+    "area": "宮城県",
+    "attempts": 0,
+    "id": "facility:bunka-401-209",
+    "name": "大木囲貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9C%A8%E5%9B%B2%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「大木囲貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "大木囲貝塚（だいぎかこいかいづか）は、宮城県宮城郡七ヶ浜町東宮字大木・西大木・北大木・南大木に所在する縄文時代前期から中期にかけての貝塚を伴う大規模な環状集落の遺跡である。",
+          "東北地方南部における縄文時代の標式遺跡の1つ。",
+          "1917年（大正6年）に松本彦七郎、1918年（大正7年）に長谷部言人、1925年（大正14年）に清野謙次、1927年から1929年（昭和2年～4年）には山内清男・伊東信雄らによって、AからG地点の発掘調査が数次にわたって行われた。",
+          "貝層が厚さ2メートルにもわたっているために縄文時代前期前葉から中期後半までの良好な層位調査を行うことができた。",
+          "戦後になって、1949年（昭和24年）伊藤信雄が、1963年（昭和38年）・1965年（昭和40年）東北大学教育学部歴史研究室が発掘調査を行っている。",
+          "1972年（昭和47年）～1978年（昭和53年）に七ヶ浜町教育委員会が史跡整備のための発掘調査を行い、貝層の分布と規模が判り、竪穴建物跡1軒が検出された。"
+        ],
+        "digest": "410ae02a5ec81d84dfd2927c65778a4d76d3e8d4a91acf4ecb7e19cac844872e",
+        "historyEvidence": [
+          "thumb|right|220px|大木8b式土器（縄文中期中葉、関東の加曾利E2式並行)",
+          "大木囲貝塚（だいぎかこいかいづか）は、宮城県宮城郡七ヶ浜町東宮字大木・西大木・北大木・南大木に所在する縄文時代前期から中期にかけての貝塚を伴う大規模な環状集落の遺跡である。",
+          "東北地方南部における縄文時代の標式遺跡の1つ。",
+          "貝層に囲まれた空間からは、竪穴建物跡が確認されており、一時期に6～8軒の建物があったと考えられている。",
+          "1917年（大正6年）に松本彦七郎、1918年（大正7年）に長谷部言人、1925年（大正14年）に清野謙次、1927年から1929年（昭和2年～4年）には山内清男・伊東信雄らによって、AからG地点の発掘調査が数次にわたって行われた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "貝層に囲まれた空間からは、竪穴建物跡が確認されており、一時期に6～8軒の建物があったと考えられている。",
+          "山内は、各層位の出土土器を大木1式から10式（後に13型式）までの型式編年を行い、現在でも宮城県を中心とした東北地方中南部の前期から中期の縄文土器の編年基準として使用されている。",
+          "1972年（昭和47年）～1978年（昭和53年）に七ヶ浜町教育委員会が史跡整備のための発掘調査を行い、貝層の分布と規模が判り、竪穴建物跡1軒が検出された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108969348,
+        "schoolConnections": [
+          {
+            "evidence": "thumb|right|220px|大木8b式土器（縄文中期中葉、関東の加曾利E2式並行)",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108969348"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-216": {
+    "area": "宮城県",
+    "attempts": 0,
+    "id": "facility:bunka-401-216",
+    "name": "沼津貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E6%B4%A5%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「沼津貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "沼津貝塚（ぬまづかいづか）は、宮城県石巻市沼津字出外・八幡山にある縄文時代の代表的な貝塚。",
+          "縄文時代前期からの遺物が存在し、中期後半に入って貝層が形成され、縄文時代中期後半から後期初頭にかけてはハマグリを主体とし、縄文時代後期中葉から晩期前半にかけてはアサリ、縄文時代晩期後半から弥生時代にかけてヤマトシジミを主体とするの層順でみられる。",
+          "地元の毛利総七郎と遠藤源七によって、1908年（明治41年）から1929年（昭和4年）にかけて継続的に発掘調査され、長谷部言人や杉山寿栄男など多くの研究者も参加している。",
+          "戦後になって1958年（昭和33年）、1963年（昭和38年）、1967年（昭和42年）には研究会・大学・県などの研究団体が発掘調査している。"
+        ],
+        "digest": "03196b351d765a4a8a1ac2511d04e78f01ec330ba33aac699cfce1916aea7fb8",
+        "historyEvidence": [
+          "沼津貝塚（ぬまづかいづか）は、宮城県石巻市沼津字出外・八幡山にある縄文時代の代表的な貝塚。",
+          "縄文時代前期からの遺物が存在し、中期後半に入って貝層が形成され、縄文時代中期後半から後期初頭にかけてはハマグリを主体とし、縄文時代後期中葉から晩期前半にかけてはアサリ、縄文時代晩期後半から弥生時代にかけてヤマトシジミを主体とするの層順でみられる。",
+          "地元の毛利総七郎と遠藤源七によって、1908年（明治41年）から1929年（昭和4年）にかけて継続的に発掘調査され、長谷部言人や杉山寿栄男など多くの研究者も参加している。",
+          "出土品では、釣り針・銛・ヤスなどの骨角器が多いことが特徴である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "出土品では、釣り針・銛・ヤスなどの骨角器が多いことが特徴である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110006671,
+        "schoolConnections": [
+          {
+            "evidence": "沼津貝塚（ぬまづかいづか）は、宮城県石巻市沼津字出外・八幡山にある縄文時代の代表的な貝塚。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "縄文時代前期からの遺物が存在し、中期後半に入って貝層が形成され、縄文時代中期後半から後期初頭にかけてはハマグリを主体とし、縄文時代後期中葉から晩期前半にかけてはアサリ、縄文時代晩期後半から弥生時代にかけてヤマトシジミを主体とするの層順でみられる。",
+            "topic": "弥生時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110006671"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2444": {
+    "area": "山口県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2444",
+    "name": "萩往還",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%BE%80%E9%82%84",
+        "credit": "日本語版Wikipedia「萩往還」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "萩往還（はぎおうかん）は、江戸時代に整備された街道の一つ。",
+          "江戸時代以前から部分的に使われていた道を、関ヶ原の戦いで敗れた毛利氏（長州藩）が萩城に居を移した後の慶長9年（1604年）に、道幅二間（4m）の重要道路として整備した。",
+          "また、平成8年（1996年）には文化庁選定の歴史の道百選に、平成16年（2004年）には萩-山口間が美しい日本の歩きたくなるみち500選に選ばれている。",
+          "平成19年（2007年）9月に日本風景街道に登録されている。",
+          "平成23年（2011年）6月に、佐々並地区が『萩市佐々並市伝統的建造物群保存地区』として国の重要伝統的建造物群保存地区に選定された。"
+        ],
+        "digest": "c97021368f3c6f7f9bb8cf9f01e9214f0ed7d825c3c8d0aaf9473bf64f31bae4",
+        "historyEvidence": [
+          "萩往還（はぎおうかん）は、江戸時代に整備された街道の一つ。",
+          "江戸時代以前から部分的に使われていた道を、関ヶ原の戦いで敗れた毛利氏（長州藩）が萩城に居を移した後の慶長9年（1604年）に、道幅二間（4m）の重要道路として整備した。",
+          "また、平成8年（1996年）には文化庁選定の歴史の道百選に、平成16年（2004年）には萩-山口間が美しい日本の歩きたくなるみち500選に選ばれている。",
+          "平成19年（2007年）9月に日本風景街道に登録されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110018808,
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代以前から部分的に使われていた道を、関ヶ原の戦いで敗れた毛利氏（長州藩）が萩城に居を移した後の慶長9年（1604年）に、道幅二間（4m）の重要道路として整備した。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          },
+          {
+            "evidence": "萩往還（はぎおうかん）は、江戸時代に整備された街道の一つ。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110018808"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3004": {
+    "area": "鹿児島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3004",
+    "name": "宇宿貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%BF%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「宇宿貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "縄文時代前期から中世にかけての複合遺跡となっている。"
+        ],
+        "digest": "edeb73eb1e420e3efff10cab68928f61e7216c86e42c8461a12c51e4eb9abdbd",
+        "historyEvidence": [
+          "縄文時代前期から中世にかけての複合遺跡となっている。",
+          "貝塚のほか、石組建物跡や溝状遺構、貯蔵穴、土壙墓などからなる。",
+          "現在、遺跡は「宇宿貝塚史跡公園」として整備されており、発掘調査の跡も見学することが可能である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "貝塚のほか、石組建物跡や溝状遺構、貯蔵穴、土壙墓などからなる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109974092,
+        "schoolConnections": [
+          {
+            "evidence": "縄文時代前期から中世にかけての複合遺跡となっている。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109974092"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-686": {
+    "area": "東京都",
+    "attempts": 0,
+    "id": "facility:bunka-401-686",
+    "name": "高ヶ坂石器時代遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E3%83%B6%E5%9D%82%E7%9F%B3%E5%99%A8%E6%99%82%E4%BB%A3%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「高ヶ坂石器時代遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "高ヶ坂石器時代遺跡（こうがさかせっきじだいいせき）は、東京都町田市高ヶ坂にある縄文時代中期から後期の集落遺跡である。",
+          "1924年、南多摩郡南村の小学校長・山本亀三より、同村大字高ヶ坂で土器片が出土しているとの報告を聞き、翌1925年、後藤守一によって調査された。"
+        ],
+        "digest": "8e319814a037c247c01d6ae73118df97a281b08ce0abe1a2298c7b1e793e8069",
+        "historyEvidence": [
+          "thumb|right|250px|高ヶ坂石器時代遺跡の敷石建物。",
+          "高ヶ坂石器時代遺跡（こうがさかせっきじだいいせき）は、東京都町田市高ヶ坂にある縄文時代中期から後期の集落遺跡である。",
+          "縄文中期から後期の柄鏡形敷石建物があり、この種遺構として日本で初めて確認されたものである。",
+          "1924年、南多摩郡南村の小学校長・山本亀三より、同村大字高ヶ坂で土器片が出土しているとの報告を聞き、翌1925年、後藤守一によって調査された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|right|250px|高ヶ坂石器時代遺跡の敷石建物。",
+          "縄文中期から後期の柄鏡形敷石建物があり、この種遺構として日本で初めて確認されたものである。",
+          "1924年、南多摩郡南村の小学校長・山本亀三より、同村大字高ヶ坂で土器片が出土しているとの報告を聞き、翌1925年、後藤守一によって調査された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98341178,
+        "schoolConnections": [
+          {
+            "evidence": "高ヶ坂石器時代遺跡（こうがさかせっきじだいいせき）は、東京都町田市高ヶ坂にある縄文時代中期から後期の集落遺跡である。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98341178"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-36-6098": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-36-6098",
     "lastChecked": "2026-12-09T14:47:23+00:00",
     "name": "丸岡城マチヨリマーケット 展示ギャラリー",
@@ -266,31 +716,78 @@
         "url": "https://www.city.fukui-sakai.lg.jp/kankou/kanko-bunka/kanko/annaijo/machiyori.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m21": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m21",
     "lastChecked": "2026-12-09T14:44:48+00:00",
     "name": "仙台市博物館",
     "nextCheck": "2026-12-11T14:44:48+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「仙台市博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "伊達家が仙台市へ寄贈した文化財を保管、研究するために1961年（昭和36年）に開館した。",
+          "1951年（昭和26年）、かつて仙台藩主だった伊達家が、所有していた土地を仙台市に有償譲渡、一部を寄付した。",
+          "1958年（昭和33年）には、仙台市博物館並びに美術館設立促進連盟が結成され、署名活動を展開した。",
+          "1959年（昭和34年）仙台市長の島野武が市議会で、市制70周年記念事業として市営プールと博物館を建設することを表明した。",
+          "1960年（昭和35年）仙台城三の丸跡で博物館の建設工事が始まり、1961年（昭和36年）に仙台市博物館が開館した。",
+          "1975年（昭和50年）には文化財保護法に基づく国宝・重要文化財の公開勧告・承認出品施設となった。"
+        ],
+        "digest": "f7a93e4a43758aca7b91e5f94e987fd801fc1b165ce5cce5f4da0f8120555273",
+        "historyEvidence": [
+          "仙台だけでなく東北地方の歴史、文化史、美術、工芸資料を展示する人文科学系総合博物館と標榜する。",
+          "伊達家が仙台市へ寄贈した文化財を保管、研究するために1961年（昭和36年）に開館した。",
+          "1951年（昭和26年）、かつて仙台藩主だった伊達家が、所有していた土地を仙台市に有償譲渡、一部を寄付した。",
+          "これらを保存、展示する施設として博物館の建設が仙台市の課題となった。",
+          "1958年（昭和33年）には、仙台市博物館並びに美術館設立促進連盟が結成され、署名活動を展開した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "仙台だけでなく東北地方の歴史、文化史、美術、工芸資料を展示する人文科学系総合博物館と標榜する。",
+          "これらを保存、展示する施設として博物館の建設が仙台市の課題となった。",
+          "開館後10年のうちに、仙台市博物館では3次に渡る建物の増築が行われ、総床面積が開館当初より約2.7倍に増えた。",
+          "1983年（昭和58年）からの長い休館を経て、仙台市博物館は1986年（昭和61年）に新しく建設された建物で展示を再開した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110603805,
+        "schoolConnections": [
+          {
+            "evidence": "1951年（昭和26年）、かつて仙台藩主だった伊達家が、所有していた土地を仙台市に有償譲渡、一部を寄付した。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110603805"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m39": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m39",
     "lastChecked": "2026-12-09T14:44:57+00:00",
     "name": "大阪城天守閣（歴史博物館）",
     "nextCheck": "2026-12-11T14:44:57+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3038": {
     "area": "大分県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3038",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "岩戸寺",
@@ -301,13 +798,43 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4031/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4031/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%88%B8%E5%AF%BA_%28%E5%9B%BD%E6%9D%B1%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「岩戸寺 (国東市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "養老2年（718年）に仁聞菩薩によって開かれたと伝えられる古刹で、六郷満山の末山本寺であった。",
+          "寺の入口に立つ一対の仁王像のうち、右側の阿形像には文明10年（1478年）の銘があり、在銘の丸彫り仁王像としては日本最古のものである。",
+          "弘安6年（1283年）の銘があり、国東半島にある国東塔の中で最古と言われている。",
+          "2011年2月に修理の為一旦解体した所、3本の鉄製のノミの刃を発見した。",
+          "鑑定の結果、これらは塔ができた13世紀頃のものであると推定されている。"
+        ],
+        "digest": "1f67858f19429425ba95526e1a8d63237ef400331a4cfe58c072a9bcf6baba9a",
+        "historyEvidence": [
+          "養老2年（718年）に仁聞菩薩によって開かれたと伝えられる古刹で、六郷満山の末山本寺であった。",
+          "寺の入口に立つ一対の仁王像のうち、右側の阿形像には文明10年（1478年）の銘があり、在銘の丸彫り仁王像としては日本最古のものである。",
+          "弘安6年（1283年）の銘があり、国東半島にある国東塔の中で最古と言われている。",
+          "2011年2月に修理の為一旦解体した所、3本の鉄製のノミの刃を発見した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111528779,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111528779"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-64": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-64",
     "lastChecked": "2026-12-09T14:44:40+00:00",
     "name": "高岡商工会議所伏木支所",
@@ -318,8 +845,39 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/320/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/320/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%95%86%E5%B7%A5%E4%BC%9A%E8%AD%B0%E6%89%80%E4%BC%8F%E6%9C%A8%E6%94%AF%E6%89%80",
+        "credit": "日本語版Wikipedia「高岡商工会議所伏木支所」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "なお、2024年（令和6年）1月1日の能登半島地震で建物が被災し、組織としての高岡商工会議所伏木支所は近隣の建物に移転している。",
+          "伏木は明治時代後半に北海道への移民の中継地として、北海道への移住者、鰊場出稼人、能登や富山湾沿岸への旅行者で賑わった。"
+        ],
+        "digest": "cc75caa3b818917c4d144c3bac78c4d34c159931766a44ae28d379f3125b2048",
+        "historyEvidence": [
+          "なお、2024年（令和6年）1月1日の能登半島地震で建物が被災し、組織としての高岡商工会議所伏木支所は近隣の建物に移転している。",
+          "伏木は明治時代後半に北海道への移民の中継地として、北海道への移住者、鰊場出稼人、能登や富山湾沿岸への旅行者で賑わった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "なお、2024年（令和6年）1月1日の能登半島地震で建物が被災し、組織としての高岡商工会議所伏木支所は近隣の建物に移転している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111488731,
+        "schoolConnections": [
+          {
+            "evidence": "伏木は明治時代後半に北海道への移民の中継地として、北海道への移住者、鰊場出稼人、能登や富山湾沿岸への旅行者で賑わった。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111488731"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

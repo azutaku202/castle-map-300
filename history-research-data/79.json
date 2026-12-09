@@ -2,6 +2,7 @@
   "castle:300": {
     "area": "ロシア",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:300",
     "lastChecked": "2026-12-09T14:57:59+00:00",
     "name": "モスクワのクレムリン",
@@ -21,11 +22,13 @@
         "url": "https://whc.unesco.org/en/list/545/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-162108-0017": {
     "area": "富山県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-162108-0017",
     "lastChecked": "2026-12-09T14:55:58+00:00",
     "name": "井口城址",
@@ -46,17 +49,57 @@
         "structuredEvents": [],
         "title": "南砺市文化芸術アーカイブズ",
         "url": "https://culture-archives.city.nanto.toyama.jp/culture/bunkazai/bunkazai0196/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BA%95%E5%8F%A3%E5%9F%8E",
+        "credit": "日本語版Wikipedia「井口城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "詳しい築城年代は不明だが、鎌倉時代後期に付近を支配していた豪族井口氏が拠っていたと云い、恐らくこの時期に築かれたものと思われる。",
+          "正平年間（1346年 - 1370年）になると南朝方の有力者だった越中国守護桃井直常が越中国庄ノ城を拠点として周辺を支配した。",
+          "康安2年（1362年）には直常が信濃国より越中国へ侵入して兵を集め、北朝方であった加賀国守護の富樫氏を攻めるも撃退されて井口城へと逃げ帰っている（『太平記』）。",
+          "その後応安2年（1369年）に桃井直和（直常の子）が再び富樫氏を攻めたが再度失敗に終わり、逆に能登国守護の吉見氏に追撃されて同年9月24日、井口城は越中国千代ヶ様城と共に落城した。",
+          "なお、井口城は室町時代まで使用されていた形跡があるという。",
+          "また、安土桃山時代の1581年（天正9年）と1582年（天正10年）に勃発した、佐々成政と越中一向一揆との戦闘（窪城の戦い）において戦場となった「窪城」は、井口城のことではないかとする見解がある。"
+        ],
+        "digest": "637e6241412b744eadc2923cc86402ef9b81b24877e2c44eb790fba88c396042",
+        "historyEvidence": [
+          "なお同県下新川郡朝日町大家庄にあった井口城も同じく井口氏の居城である。",
+          "詳しい築城年代は不明だが、鎌倉時代後期に付近を支配していた豪族井口氏が拠っていたと云い、恐らくこの時期に築かれたものと思われる。",
+          "正平年間（1346年 - 1370年）になると南朝方の有力者だった越中国守護桃井直常が越中国庄ノ城を拠点として周辺を支配した。",
+          "康安2年（1362年）には直常が信濃国より越中国へ侵入して兵を集め、北朝方であった加賀国守護の富樫氏を攻めるも撃退されて井口城へと逃げ帰っている（『太平記』）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 105550873,
+        "schoolConnections": [
+          {
+            "evidence": "詳しい築城年代は不明だが、鎌倉時代後期に付近を支配していた豪族井口氏が拠っていたと云い、恐らくこの時期に築かれたものと思われる。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "なお、井口城は室町時代まで使用されていた形跡があるという。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=105550873"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-182079-0126": {
     "area": "福井県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-182079-0126",
-    "lastChecked": "2026-12-09T14:59:37+00:00",
+    "lastChecked": "2026-12-09T15:01:51+00:00",
     "name": "三床山城跡",
-    "nextCheck": "2026-12-09T15:59:37+00:00",
+    "nextCheck": "2026-12-17T15:01:51+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -72,13 +115,25 @@
         "requestedUrl": "https://www.city.sabae.fukui.jp/kosodate_kyoiku/manabenoyakata/bunkazai/siteitourokubunkazai/bunkazai-ichiran.html",
         "status": "directory_only",
         "url": "https://www.city.sabae.fukui.jp/kosodate_kyoiku/manabenoyakata/bunkazai/siteitourokubunkazai/bunkazai-ichiran.html"
+      },
+      {
+        "digest": "129e1ed65a77fc7a44a2ae16837f1d977dfa0feb0d73f33c5c2b52bf364371ae",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.sabae.fukui.jp/kosodate_kyoiku/manabenoyakata/bunkazai/sabae_bunkazai/shiseki/142-city.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "三床山城跡 – めがねのまちさばえ 鯖江市",
+        "url": "https://www.city.sabae.fukui.jp/kosodate_kyoiku/manabenoyakata/bunkazai/sabae_bunkazai/shiseki/142-city.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-342092-0044": {
     "area": "広島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-342092-0044",
     "lastChecked": "2026-12-09T14:56:02+00:00",
     "name": "国光城址",
@@ -98,11 +153,13 @@
         "url": "https://www.city.miyoshi.hiroshima.jp/soshiki/49/3527.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-382060-0021": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-382060-0021",
     "lastChecked": "2026-12-09T14:55:56+00:00",
     "name": "幻城跡",
@@ -121,11 +178,13 @@
         "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/62415.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-municipal-JMH-205419-0008": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-municipal-JMH-205419-0008",
     "lastChecked": "2026-12-09T14:58:43+00:00",
     "name": "小布施陣屋跡",
@@ -145,11 +204,13 @@
         "url": "https://www.town.obuse.nagano.jp/docs/2739.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004004": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004004",
     "lastChecked": "2026-12-09T14:45:50+00:00",
     "name": "那須疏水旧取水施設 導水路及び余水路",
@@ -161,11 +222,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004004"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004521": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004521",
     "lastChecked": "2026-12-09T14:59:10+00:00",
     "name": "片倉館 渡廊下",
@@ -202,11 +265,167 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004521"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005526": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005526",
+    "lastChecked": "2026-12-09T15:19:52+00:00",
+    "name": "旧尾藤家住宅（京都府与謝郡与謝野町字加悦） 新蔵",
+    "nextCheck": "2026-12-11T15:19:52+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "幕末に但馬地域から移築された主屋は地区内最古級で、但馬と丹後双方の民家の特徴を巧妙に採り入れ、その後建築された加悦地区の主屋に影響を及ぼした。"
+        ],
+        "digest": "fdc341011405c229d31e5f76a21d7af1041ae23edc2a0c78070eddb10883c757",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "幕末に但馬地域から移築された主屋は地区内最古級で、但馬と丹後双方の民家の特徴を巧妙に採り入れ、その後建築された加悦地区の主屋に影響を及ぼした。",
+          "新築や増改築、移築や曳家など建築の経緯が明らかで、洋風の応接間や書斎、煎茶趣味の新座敷など、近代化に伴い新味を加えて形成された屋敷は、近世末期から近代にかけて繁栄した加悦の変容をうつしている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "幕末に但馬地域から移築された主屋は地区内最古級で、但馬と丹後双方の民家の特徴を巧妙に採り入れ、その後建築された加悦地区の主屋に影響を及ぼした。",
+          "敷地は、正面に前庭付の主屋が建ち、背後の中庭周囲に奥座敷、新座敷、奥蔵などを整える独特の屋敷構え。"
+        ],
+        "officialFields": {
+          "building": "新蔵",
+          "date": "明治後期",
+          "era": "明治",
+          "structure": "土蔵造、桁行5.4m、梁間4.9m、二階建、切妻造、桟瓦葺",
+          "year": "1898-1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005526",
+        "schoolConnections": [
+          {
+            "evidence": "幕末に但馬地域から移築された主屋は地区内最古級で、但馬と丹後双方の民家の特徴を巧妙に採り入れ、その後建築された加悦地区の主屋に影響を及ぼした。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005526"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1434": {
+    "area": "愛知県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1434",
+    "name": "大平一里塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B9%B3%E4%B8%80%E9%87%8C%E5%A1%9A",
+        "credit": "日本語版Wikipedia「大平一里塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1928年（昭和3年）道路改修の際北側の塚は破壊され、南側だけが残った。",
+          "中央には樹齢350年のエノキが茂り、代表的な一里塚の景観を残していたが、1953年（昭和28年）の台風で倒木し、現在は二代目の若榎が樹勢よくのびて風情を保っている。",
+          "塚は周囲の石垣も崩れて荒れていたが、1970年（昭和45年）、塚のまわりに高さ1メートルの石垣をめぐらせ、鎖で囲み、内部には玉石を敷きつめて整備された。",
+          "江戸時代には、南塚の前に石垣を積んで柵をめぐらし、高札を立てることがあり、高札場と呼んだ。"
+        ],
+        "digest": "ee6ee00b7cd8cfab3bd72c10c345eed46216a953be57c7652c56739b3b0dfed1",
+        "historyEvidence": [
+          "1928年（昭和3年）道路改修の際北側の塚は破壊され、南側だけが残った。",
+          "中央には樹齢350年のエノキが茂り、代表的な一里塚の景観を残していたが、1953年（昭和28年）の台風で倒木し、現在は二代目の若榎が樹勢よくのびて風情を保っている。",
+          "塚は周囲の石垣も崩れて荒れていたが、1970年（昭和45年）、塚のまわりに高さ1メートルの石垣をめぐらせ、鎖で囲み、内部には玉石を敷きつめて整備された。",
+          "江戸時代には、南塚の前に石垣を積んで柵をめぐらし、高札を立てることがあり、高札場と呼んだ。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "塚は周囲の石垣も崩れて荒れていたが、1970年（昭和45年）、塚のまわりに高さ1メートルの石垣をめぐらせ、鎖で囲み、内部には玉石を敷きつめて整備された。",
+          "江戸時代には、南塚の前に石垣を積んで柵をめぐらし、高札を立てることがあり、高札場と呼んだ。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 92281992,
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代には、南塚の前に石垣を積んで柵をめぐらし、高札を立てることがあり、高札場と呼んだ。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=92281992"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1684": {
+    "area": "京都府",
+    "attempts": 0,
+    "id": "facility:bunka-401-1684",
+    "name": "高瀬川一之船入",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%80%AC%E5%B7%9D%E4%B8%80%E4%B9%8B%E8%88%B9%E5%85%A5",
+        "credit": "日本語版Wikipedia「高瀬川一之船入」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "二之船入は幻の船入とも呼べるもので、宝永2年（1705年）以前のわずか十数年間しか存在しなかった。",
+          "現存するのは一之船入のみで（2010年4月現在）、一之船入手前の高瀬川に往時の高瀬舟が再現されている。"
+        ],
+        "digest": "ea039263acfa0f699a86fd16d91d692f6bfa085042654d8048904120acd452ff",
+        "historyEvidence": [
+          "thumb|250px|一之船入（水路・現在の日本銀行京都支店〈左〉が陸揚場）",
+          "二之船入は幻の船入とも呼べるもので、宝永2年（1705年）以前のわずか十数年間しか存在しなかった。",
+          "現存するのは一之船入のみで（2010年4月現在）、一之船入手前の高瀬川に往時の高瀬舟が再現されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|250px|一之船入（水路・現在の日本銀行京都支店〈左〉が陸揚場）"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110046934,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110046934"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2867": {
+    "area": "大分県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2867",
+    "name": "千代丸古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BB%A3%E4%B8%B8%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「千代丸古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "312222403aebce985360d6b7110d6b81e5b360f7403eef84d16c8f7c0eb2ec89",
+        "historyEvidence": [
+          "千代丸古墳（ちよまるこふん）は、大分県大分市大字宮苑字千代丸にある古墳。",
+          "千代丸古墳は、大分川の支流である賀来川左岸で、大分川との合流点から約2キロメートル上流の丘陵に位置する。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 90040509,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=90040509"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-172-6198": {
     "area": "広島県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-172-6198",
     "lastChecked": "2026-12-09T14:57:40+00:00",
     "name": "三原市歴史民俗資料館",
@@ -232,11 +451,13 @@
         "url": "https://www.city.mihara.hiroshima.jp/site/kyouiku/zokunihon100.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-091": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-091",
     "lastChecked": "2026-12-09T14:55:45+00:00",
     "name": "西興部村郷土館",
@@ -257,11 +478,13 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m-hist-akayama": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m-hist-akayama",
     "lastChecked": "2026-12-09T14:55:10+00:00",
     "name": "川口市立文化財センター分館 歴史自然資料館",
@@ -275,11 +498,13 @@
         "url": "https://www.pref.saitama.lg.jp/b0102/osanpo/akayamajyou.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m84-tokyo-kiyose": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-tokyo-kiyose",
     "lastChecked": "2026-12-09T14:44:59+00:00",
     "name": "清瀬市郷土博物館",
@@ -292,11 +517,13 @@
         "url": "https://museum.bunka.go.jp/guide/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2432": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2432",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "旧魚梁瀬森林鉄道施設　五味隧道",
@@ -309,11 +536,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3425/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3619": {
     "area": "徳島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3619",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "武知家住宅",
@@ -324,8 +553,34 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4597/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4597/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E7%9F%A5%E5%AE%B6%E4%BD%8F%E5%AE%85",
+        "credit": "日本語版Wikipedia「武知家住宅」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "主屋は1862年（文久2年）に建てられており、二重の本瓦屋根や式台玄関、広く上質な座敷など高い格式を備えている。"
+        ],
+        "digest": "46e158f7f3260757b6dd4a4f29f9cca78a0ffebadf1f785048e26ba824f61167",
+        "historyEvidence": [
+          "広大な敷地の中央に主屋を建て、主屋の周囲を藍生産のための藍床などの附属施設で囲み、東側に通門を構える。",
+          "主屋は1862年（文久2年）に建てられており、二重の本瓦屋根や式台玄関、広く上質な座敷など高い格式を備えている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "広大な敷地の中央に主屋を建て、主屋の周囲を藍生産のための藍床などの附属施設で囲み、東側に通門を構える。",
+          "主屋は1862年（文久2年）に建てられており、二重の本瓦屋根や式台玄関、広く上質な座敷など高い格式を備えている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110004245,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110004245"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   }
 }

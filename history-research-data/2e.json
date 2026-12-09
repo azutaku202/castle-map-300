@@ -2,6 +2,7 @@
   "castle:dir-JMH-394106-0006": {
     "area": "高知県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-394106-0006",
     "lastChecked": "2026-12-09T14:56:45+00:00",
     "name": "土岐古城跡",
@@ -21,11 +22,13 @@
         "url": "https://www.vill.hidaka.kochi.jp/kurashi/files/202615184747.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-3030": {
     "area": "沖縄県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-3030",
     "lastChecked": "2026-12-09T14:34:22+00:00",
     "name": "知念城跡",
@@ -57,13 +60,47 @@
         "requestedUrl": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%BF%B5%E5%9F%8E",
         "status": "directory_only",
         "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%BF%B5%E5%9F%8E"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%BF%B5%E5%9F%8E",
+        "credit": "日本語版Wikipedia「知念城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "知念城（ちねんじょう、琉球語: ちねんグスク）は、沖縄県南城市知念にある12世紀末から13世紀にかけて築城されたグスク（御城）跡である。",
+          "2002年（平成14年）から行われた発掘調査で13世紀から15世紀にかけてを中心とした遺物が出土しているが、明治時代にいたるまで番所や学校などに使用され続けたため、中世から近代にかけての遺構が入り交ざった状態であるという。"
+        ],
+        "digest": "0aff33837f0288c7edeecf042c9331aa60fda0d8aa1e05fefac0e88ec320dacf",
+        "historyEvidence": [
+          "知念城（ちねんじょう、琉球語: ちねんグスク）は、沖縄県南城市知念にある12世紀末から13世紀にかけて築城されたグスク（御城）跡である。",
+          "自然石を用いた野面積みの石垣を持つ古城と、加工した石を切石積みした石垣を持つ新城の、2つの曲輪から成るグスクである。",
+          "2002年（平成14年）から行われた発掘調査で13世紀から15世紀にかけてを中心とした遺物が出土しているが、明治時代にいたるまで番所や学校などに使用され続けたため、中世から近代にかけての遺構が入り交ざった状態であるという。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "自然石を用いた野面積みの石垣を持つ古城と、加工した石を切石積みした石垣を持つ新城の、2つの曲輪から成るグスクである。",
+          "2002年（平成14年）から行われた発掘調査で13世紀から15世紀にかけてを中心とした遺物が出土しているが、明治時代にいたるまで番所や学校などに使用され続けたため、中世から近代にかけての遺構が入り交ざった状態であるという。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 101628961,
+        "schoolConnections": [
+          {
+            "evidence": "2002年（平成14年）から行われた発掘調査で13世紀から15世紀にかけてを中心とした遺物が出土しているが、明治時代にいたるまで番所や学校などに使用され続けたため、中世から近代にかけての遺構が入り交ざった状態であるという。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=101628961"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004197": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004197",
     "lastChecked": "2026-12-09T14:54:46+00:00",
     "name": "旧美歎水源地水道施設 二号濾過池",
@@ -99,11 +136,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004197"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004317": {
     "area": "宮崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004317",
     "lastChecked": "2026-12-09T14:56:06+00:00",
     "name": "旧吉松家住宅 外蔵",
@@ -138,11 +177,249 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004317"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004725": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004725",
+    "lastChecked": "2026-12-09T15:04:12+00:00",
+    "name": "旧馬場家牛込邸",
+    "nextCheck": "2026-12-11T15:04:12+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "2ea3b7a122ba0c7d85b8009bb56759a85c2a30f483a4ce9991a288aab7a635f9",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "馬場家は、一八世紀初期に初代与左衛門が越中国新川郡東岩瀬(現 富山市東岩瀬町)に居住したのが始まりで、七代久兵衛が天保四年(一八三三)ころから海運業を営み、明治初期には加越の北前五大船主に数えられた。",
+          "旧馬場家牛込邸は、正治が慶應義塾大学に進学したことを機に、東京における拠点として建設された邸宅である。",
+          "設計は逓信省技師の吉田鉄郎(一八九四~一九五六)、庭園設計は東京帝国大学教授の田村剛(一八九〇~一九七九)である。",
+          "吉田は、欧米出張の間に海外が日本建築に強い興味を持っていることを知り、独国で『Das Japanische Wohnhaus(日本の住宅)』(Ernst Wasmuth, 一九三五年)を出版、鹿苑寺金閣、本願寺飛雲閣、桂離宮等を紹介するとともに、現代の住宅作例として牛込邸の写真多数を掲載した。",
+          "建物は木造で、建築面積は五八二・五○平方メートルである。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "設計は逓信省技師の吉田鉄郎(一八九四~一九五六)、庭園設計は東京帝国大学教授の田村剛(一八九〇~一九七九)である。",
+          "敷地は南面と西面が道路に面した台形であるが、その中央に建物を置き、南には池を中心とした庭園をつくる。",
+          "庭園中央の池は、南西に滝口を設け、飛石、井筒等を配して北東へ延びる。",
+          "西の前庭に玄関を開き、庭園と前庭との間には庭門を設ける。"
+        ],
+        "officialFields": {
+          "date": "昭和3",
+          "era": "昭和",
+          "structure": "木造、建築面積582.86m2、一部二階建、桟瓦及び銅板葺",
+          "year": "1928"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004725",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004725"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004842": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004842",
+    "lastChecked": "2026-12-09T15:06:37+00:00",
+    "name": "平井家住宅 北蔵",
+    "nextCheck": "2026-12-11T15:06:37+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "平井家は江戸時代初期より当地に居住した商家で,近代には醸造業や鉱山経営などを手がけた。",
+          "主屋は大正10年の建築で,ミセの構えや通り土間は伝統的な平面になるが,ガラス窓を多用した開放的な外観,二階の広壮な大広間などの上質な接客空間,変化に富む屋根などに近代の特徴が窺える。"
+        ],
+        "digest": "eac8a8da08009bdda5b611183ebf67185255bc679cb83ea384d5379c9c8982b5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "平井家は江戸時代初期より当地に居住した商家で,近代には醸造業や鉱山経営などを手がけた。",
+          "主屋は大正10年の建築で,ミセの構えや通り土間は伝統的な平面になるが,ガラス窓を多用した開放的な外観,二階の広壮な大広間などの上質な接客空間,変化に富む屋根などに近代の特徴が窺える。",
+          "平井家住宅の主屋は,建築年代が明確で,かつ規模壮大な建物である。",
+          "当地方の伝統的な平面を継承しつつ,近代的な意匠と手法が随所に導入されており,優れた和風建築として高い価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は大正10年の建築で,ミセの構えや通り土間は伝統的な平面になるが,ガラス窓を多用した開放的な外観,二階の広壮な大広間などの上質な接客空間,変化に富む屋根などに近代の特徴が窺える。",
+          "平井家住宅の主屋は,建築年代が明確で,かつ規模壮大な建物である。",
+          "また伝統的な土蔵と煉瓦造の蔵が共存し,防火を意識した煉瓦塀で敷地を囲うなど,近代の展開を示す建造物が一体的に残っており,土地と併せて保存を図る。"
+        ],
+        "officialFields": {
+          "building": "北蔵",
+          "date": "大正10頃",
+          "era": "大正",
+          "structure": "煉瓦造、建築面積51.12m2、二階建、東面庇付、桟瓦葺",
+          "year": "1921"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004842",
+        "schoolConnections": [
+          {
+            "evidence": "平井家は江戸時代初期より当地に居住した商家で,近代には醸造業や鉱山経営などを手がけた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004842"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004884": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004884",
+    "lastChecked": "2026-12-09T15:07:23+00:00",
+    "name": "旧長谷川家住宅（三重県松阪市魚町） 主屋",
+    "nextCheck": "2026-12-11T15:07:23+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋を敷地東辺に構え、北西に大正座敷を雁行させ、主屋南隣の敷地角に表蔵を配して屋敷の表構えを構成し、江戸時代の敷地西辺を画す背割下水沿いに、南から米蔵、大蔵、新蔵、西蔵を建て並べる。",
+          "表座敷部と新座敷部は一八世紀後期の増築とみられ、表座敷部は明治二一年に改修を受けている。",
+          "小屋は大蔵と同様の形式とする 西蔵はもと文庫蔵で、江戸時代末期の建築とみられる。",
+          "離れは座敷棟と茶室棟からなる平屋建で、木札から明治二八年の建築とわかる。",
+          "江戸時代後期の建築とみられ、西背面に水屋を附属する。",
+          "旧長谷川家住宅は、江戸時代中期に遡る主屋の主体部を中核として、江戸時代後期から大正期にかけて家業の隆盛とともに拡張と充実を遂げた大型の町家建築で、正面構えや角座敷を設けた平面構成などに当地方の伝統的な町家形式を良く示すとともに、高い格式も具備している。"
+        ],
+        "digest": "8900d1874e993a222534dbf025904fbc8969f0d0bed1290cb837a6fa5dfa9935",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧長谷川家住宅(三重県松阪市魚町)八棟 主屋、大正座敷、大蔵、新蔵、米蔵、西蔵、表蔵、離れ 三重県松阪市 松 阪 市 旧長谷川家住宅は松坂城跡の北東に位置する旧町人町の魚町通りに東面して建つ。",
+          "主屋を敷地東辺に構え、北西に大正座敷を雁行させ、主屋南隣の敷地角に表蔵を配して屋敷の表構えを構成し、江戸時代の敷地西辺を画す背割下水沿いに、南から米蔵、大蔵、新蔵、西蔵を建て並べる。",
+          "大座敷部は棟札から天明二年の建築とわかる。",
+          "表座敷部と新座敷部は一八世紀後期の増築とみられ、表座敷部は明治二一年に改修を受けている。",
+          "両座敷部間の板の間はもとは中庭で、新座敷部側に内縁があったが、戦後の改修で室内化された。",
+          "小屋は大蔵と同様の形式とする 西蔵はもと文庫蔵で、江戸時代末期の建築とみられる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧長谷川家住宅(三重県松阪市魚町)八棟 主屋、大正座敷、大蔵、新蔵、米蔵、西蔵、表蔵、離れ 三重県松阪市 松 阪 市 旧長谷川家住宅は松坂城跡の北東に位置する旧町人町の魚町通りに東面して建つ。",
+          "広い間口をもつ町家で、主屋後方の背割下水を越えて、旧武家町の殿町にまたがる広大な屋敷地を占める。",
+          "敷地は、政幸が延宝三年に独立した頃に、魚町通りに面する現状の間口の中央寄り七間分ほど、奥行は背割下水までを取得して主屋主体部を建て、のち享保六年(一七二一)に後方に大蔵を建てたとみられる。",
+          "その後、享保二〇年頃に北側、明和五年(一七六八)頃に南側、天明二年(一七八二)頃と文政一〇年(一八二七)頃に北側、明治元年に、奉行所のあった殿町側の敷地を購入し、さらに明治前期に南側の敷地を順次買い足すなど拡張を繰り返すとともに建物の増改築を重ね、その間、回遊式の池泉庭園が築かれた。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "江戸中期",
+          "era": "江戸中期",
+          "structure": "桁行30.2m、梁間15.9m、切妻造、西面風呂及び便所、便所、台所附属、切妻造、桟瓦葺",
+          "year": "1661-1750"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004884",
+        "schoolConnections": [
+          {
+            "evidence": "主屋を敷地東辺に構え、北西に大正座敷を雁行させ、主屋南隣の敷地角に表蔵を配して屋敷の表構えを構成し、江戸時代の敷地西辺を画す背割下水沿いに、南から米蔵、大蔵、新蔵、西蔵を建て並べる。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004884"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1238": {
+    "area": "岐阜県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1238",
+    "name": "美濃国分寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E6%BF%83%E5%9B%BD%E5%88%86%E5%AF%BA",
+        "credit": "日本語版Wikipedia「美濃国分寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、美濃国国分僧寺の後継寺院にあたる。",
+          "聖武天皇の詔で創建された国分寺の法燈を継ぐ寺院で、古代国分寺は現国分寺南側の平坦地（青野原）に位置し、仁和3年（887年）に焼失、その後の再建を経て12世紀末頃には衰退したとされる。",
+          "そして、元和元年（1615年）に土中から掘り出された薬師如来像を本尊として現国分寺が再興されたという。",
+          "伝承内容は詳らかでなく、後述のように薬師如来像については後世の平安時代頃の作になるとされる。"
+        ],
+        "digest": "91257fcbc8dfb11267f2e48a083afeaa545b0077d75319419912d4f320d4a60b",
+        "historyEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、美濃国国分僧寺の後継寺院にあたる。",
+          "聖武天皇の詔で創建された国分寺の法燈を継ぐ寺院で、古代国分寺は現国分寺南側の平坦地（青野原）に位置し、仁和3年（887年）に焼失、その後の再建を経て12世紀末頃には衰退したとされる。",
+          "そして、元和元年（1615年）に土中から掘り出された薬師如来像を本尊として現国分寺が再興されたという。",
+          "付近では美濃国分尼寺跡のほか美濃国府跡・昼飯大塚古墳（美濃最大の古墳）が、南方には南宮大社（美濃国一宮）、西方には不破関も立地し、古くから政治的・文化的中心地かつ要所であったことが知られる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109738501,
+        "schoolConnections": [
+          {
+            "evidence": "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、美濃国国分僧寺の後継寺院にあたる。",
+            "topic": "律令国家と地方支配"
+          },
+          {
+            "evidence": "伝承内容は詳らかでなく、後述のように薬師如来像については後世の平安時代頃の作になるとされる。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109738501"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3294": {
+    "area": "静岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3294",
+    "name": "御厨古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%8E%A8%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「御厨古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "古墳時代前期の前方後円墳・円墳から構成される。",
+          "また、特に松林山古墳は静岡県では代表的な前期古墳であり、その他の古墳もこの地域の有力古墳であることから、遠江地方の古墳時代を考察するうえで重要視される古墳群になる。"
+        ],
+        "digest": "59e62018cd9a47f04c4412d27a0ae28f7c104c6695c6047e7c53f1f04e070bcb",
+        "historyEvidence": [
+          "御厨古墳群（みくりやこふんぐん）は、静岡県磐田市鎌田・新貝にある古墳群。",
+          "静岡県西部、天竜川東岸の磐田原台地南東縁、太田川が形成する沖積平野を望む位置に営造された古墳群である。",
+          "古墳時代前期の前方後円墳・円墳から構成される。",
+          "また、特に松林山古墳は静岡県では代表的な前期古墳であり、その他の古墳もこの地域の有力古墳であることから、遠江地方の古墳時代を考察するうえで重要視される古墳群になる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "古墳時代前期の前方後円墳・円墳から構成される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110412048,
+        "schoolConnections": [
+          {
+            "evidence": "古墳時代前期の前方後円墳・円墳から構成される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110412048"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hk-20261209-yakumo": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-20261209-yakumo",
     "lastChecked": "2026-12-09T14:55:41+00:00",
     "name": "八雲町郷土資料館・木彫り熊資料館",
@@ -156,15 +433,17 @@
         "url": "https://www.town.yakumo.lg.jp/soshiki/kyoudo/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-061": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-061",
-    "lastChecked": "2026-12-09T14:43:04+00:00",
+    "lastChecked": "2026-12-09T15:00:46+00:00",
     "name": "上富良野町郷土館",
-    "nextCheck": "2026-12-09T15:43:04+00:00",
+    "nextCheck": "2026-12-09T16:00:46+00:00",
     "observations": [
       {
         "discovered": [],
@@ -173,17 +452,27 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       },
       {
+        "extractVersion": 2,
         "reason": "ValueError: crawl delay exceeds checker limit",
         "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
         "status": "unavailable",
         "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kamifurano.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.kamifurano.hokkaido.jp/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-113": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-113",
     "lastChecked": "2026-12-09T14:47:09+00:00",
     "name": "中標津町郷土館",
@@ -200,13 +489,42 @@
         "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
         "status": "unavailable",
         "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%A8%99%E6%B4%A5%E7%94%BA%E9%83%B7%E5%9C%9F%E9%A4%A8",
+        "credit": "日本語版Wikipedia「中標津町郷土館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1971年7月1日 中標津町郷土館が開館。",
+          "1983年7月1日 旧北海道農事試験場根室支場陳列館（昭和3年11月10日建設）が移築復元により、中標津町郷土館緑ヶ丘分館となる（主に農業関係の資料展示）",
+          "2009年8月7日　緑ヶ丘分館が国の登録有形文化財（建造物）として登録される"
+        ],
+        "digest": "8811df9eb6d48c7a8f0ed99b39821109d77859d9f777280b5291f376deeec286",
+        "historyEvidence": [
+          "1971年7月1日 中標津町郷土館が開館。",
+          "1983年7月1日 旧北海道農事試験場根室支場陳列館（昭和3年11月10日建設）が移築復元により、中標津町郷土館緑ヶ丘分館となる（主に農業関係の資料展示）",
+          "2009年8月7日　緑ヶ丘分館が国の登録有形文化財（建造物）として登録される"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1983年7月1日 旧北海道農事試験場根室支場陳列館（昭和3年11月10日建設）が移築復元により、中標津町郷土館緑ヶ丘分館となる（主に農業関係の資料展示）"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109801338,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109801338"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m84-besshi": {
     "area": "愛媛県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-besshi",
     "lastChecked": "2026-12-09T14:45:17+00:00",
     "name": "別子銅山記念館",
@@ -220,23 +538,61 @@
         "structuredEvents": [],
         "title": "別子銅山記念館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%AD%90%E9%8A%85%E5%B1%B1%E8%A8%98%E5%BF%B5%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%AD%90%E9%8A%85%E5%B1%B1%E8%A8%98%E5%BF%B5%E9%A4%A8",
+        "credit": "日本語版Wikipedia「別子銅山記念館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "元禄年間から約280年もの長きにわたって日本の貿易・産業を支え、現在の住友グループの礎となり1973年（昭和48年）にその幕を閉じた別子銅山の歴史や技術を後世に伝えるために、1975年（昭和50年）に住友グループ各社が共同で設立した。",
+          "四阪島大煙突記念碑：平成26年（2014）9月建立。",
+          "別子1号機関車：準鉄道記念物指定番号1、1963年（昭和38年）10月14日指定。",
+          "かご電車：1938年から閉山の1972年まで東平から銅山峰嶺南の旧別子まで4kmの坑内の人の輸送に使用。",
+          "鉱山専用電気機関車ED104号：1950年電化の後に鉱石輸送のため日立製作所より部品を購入し別子事業所で組み立てた自社製で208tを引っ張る。"
+        ],
+        "digest": "4f5b39d4d99d7ea7215c3c5130b06f9362d2edbcbb46de16fc0f89b725071799",
+        "historyEvidence": [
+          "元禄年間から約280年もの長きにわたって日本の貿易・産業を支え、現在の住友グループの礎となり1973年（昭和48年）にその幕を閉じた別子銅山の歴史や技術を後世に伝えるために、1975年（昭和50年）に住友グループ各社が共同で設立した。",
+          "その山根の厚生施設跡に整備された山根公園の南部にある大山積神社の境内に記念館はあり、山の斜面を利用した半地下構造で屋根には1万本を越えるサツキが植えられており、周囲の景観を損ねることなく溶け込んだ雰囲気となっている。",
+          "四阪島大煙突記念碑：平成26年（2014）9月建立。",
+          "別子1号機関車：準鉄道記念物指定番号1、1963年（昭和38年）10月14日指定。",
+          "かご電車：1938年から閉山の1972年まで東平から銅山峰嶺南の旧別子まで4kmの坑内の人の輸送に使用。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "その山根の厚生施設跡に整備された山根公園の南部にある大山積神社の境内に記念館はあり、山の斜面を利用した半地下構造で屋根には1万本を越えるサツキが植えられており、周囲の景観を損ねることなく溶け込んだ雰囲気となっている。",
+          "また館外には明治期の近代化に一役買った日本初の山岳鉄道である鉱山列車「別子1号」や各車両の現物が展示されている。",
+          "その充実した展示品、施設の保存維持管理には多額の経費がかかるであろうが、この記念館の入場料は無料であり住友グループの資金などにより運営されている。",
+          "ロビー正面に大鉑（昭和43年に奉献された最後のもので約300kgの鉱石を藁で飾り神輿にしたもの）を展示、ついで次の６コーナーがある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111798229,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111798229"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:merged65-9": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:merged65-9",
     "lastChecked": "2026-12-09T14:45:22+00:00",
     "name": "小牧山歴史館",
     "nextCheck": "2026-12-11T14:45:22+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2038": {
     "area": "山形県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2038",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "風間家旧宅　西側板塀",
@@ -249,11 +605,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2969/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3096": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3096",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "旧栄小学校（安田侃彫刻美術館ｱﾙﾃﾋﾟｱｯﾂｱ美唄）",
@@ -266,11 +624,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4089/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3662": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3662",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "給黎城跡",
@@ -283,6 +643,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4639/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

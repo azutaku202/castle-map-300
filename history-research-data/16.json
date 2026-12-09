@@ -1,28 +1,38 @@
 {
   "castle:dir-JMH-064637-0006": {
     "area": "山形県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-064637-0006",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T15:00:53+00:00",
     "name": "横山城址",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-13T15:00:53+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A8%AA%E5%B1%B1%E5%9F%8E%E5%9D%80%22+%E5%B1%B1%E5%BD%A2%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.mikawa.yamagata.jp/kurashi/gakusyu/bunkazai.html",
+        "status": "directory_only",
+        "url": "https://www.town.mikawa.yamagata.jp/kurashi/gakusyu/bunkazai.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-103632-0083": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-103632-0083",
-    "lastChecked": "2026-12-09T14:48:01+00:00",
+    "lastChecked": "2026-12-09T15:00:47+00:00",
     "name": "麻場城址",
-    "nextCheck": "2026-12-09T15:48:01+00:00",
+    "nextCheck": "2026-12-13T15:00:47+00:00",
     "observations": [
       {
         "discovered": [
@@ -31,17 +41,29 @@
         "requestedUrl": "https://www.town.kanra.lg.jp/machi/rekishi/kanra/",
         "status": "directory_only",
         "url": "https://www.town.kanra.lg.jp/machi/rekishi/kanra/"
+      },
+      {
+        "digest": "f7ec3d14a779e5fbf70688326426df6a79a47f9976d1de9305017cd9e34df542",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.kanra.lg.jp/kyouiku/bunkazai/bunkazai/kanra/68.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "甘楽町 | 麻場城址",
+        "url": "https://www.town.kanra.lg.jp/kyouiku/bunkazai/bunkazai/kanra/68.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232131-0147": {
     "area": "愛知県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232131-0147",
-    "lastChecked": "2026-12-09T14:59:33+00:00",
+    "lastChecked": "2026-12-09T15:01:49+00:00",
     "name": "赤羽根古城跡",
-    "nextCheck": "2026-12-09T15:59:33+00:00",
+    "nextCheck": "2026-12-17T15:01:49+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -57,13 +79,25 @@
         "requestedUrl": "https://www.city.nishio.aichi.jp/sportskanko/bunkazai/1001485/1001610/index.html",
         "status": "directory_only",
         "url": "https://www.city.nishio.aichi.jp/sportskanko/bunkazai/1001485/1001610/index.html"
+      },
+      {
+        "digest": "2edadf133d1eedba155455831e448dcd07015f696f7b0ed9452725010ce3331e",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.nishio.aichi.jp/sportskanko/bunkazai/1001485/1001610/1001685/1002910.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "赤羽根古城跡｜西尾市公式ウェブサイト",
+        "url": "https://www.city.nishio.aichi.jp/sportskanko/bunkazai/1001485/1001610/1001685/1002910.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232157-0001": {
     "area": "愛知県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232157-0001",
     "lastChecked": "2026-12-09T14:58:08+00:00",
     "name": "敬道館跡",
@@ -83,11 +117,13 @@
         "url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/001/068/shi.r8.2.27.pdf"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-322041-0020": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-322041-0020",
     "lastChecked": "2026-12-09T14:45:08+00:00",
     "name": "道川城跡",
@@ -100,11 +136,13 @@
         "url": "https://www.city.masuda.lg.jp/kanko_bunka_sports/rekishi_bunkazai/bunkazai/2/5212.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-nihonisan-1523": {
     "area": "愛媛県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-nihonisan-1523",
     "lastChecked": "2026-12-09T14:35:03+00:00",
     "name": "甘崎城跡",
@@ -121,13 +159,51 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%94%98%E5%B4%8E%E5%9F%8E%E8%B7%A1%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%94%98%E5%B4%8E%E5%9F%8E",
+        "credit": "日本語版Wikipedia「甘崎城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "13世紀の元寇をきっかけとして、海武士の取り締まりから一転、海上交通の取り締まりをする役割を担い経て、南北朝期から戦国期にかけては村上水軍が東から下って来た船舶を捕捉して積荷を改め、通行税（関立）を徴収する拠点に至る。",
+          "海賊停止令が出た後の17世紀末にも当城はドイツ人に記録され、認知されるに至っている（後述の「海中縄張り」を参照）。",
+          "歴代城主は、三島村上水軍時代では、来島村上氏の4代村上通康、その後を家臣の村上吉継（16世紀前半）、豊臣秀吉が瀬戸内海の覇権を握ると藤堂高虎の属城となり、その従弟・良勝が城主となる。",
+          "慶長13年（1608年）の藤堂高虎の移封によって廃城となった。"
+        ],
+        "digest": "a67401fefa1e70fcb3ac81fb3e2c17eddb8e618ffe95cb44e04baf346f59e788",
+        "historyEvidence": [
+          "古代では大山祇神社の東方鎮護として機能した島だが、古名は「アマノサキ」で、アマは海人を、サキは防人の意を指し、鎌倉期に海人（海武士）を取り締まるために城砦が築かれた（海武士から警護する）ことから始まり、由来はそこからきている。",
+          "13世紀の元寇をきっかけとして、海武士の取り締まりから一転、海上交通の取り締まりをする役割を担い経て、南北朝期から戦国期にかけては村上水軍が東から下って来た船舶を捕捉して積荷を改め、通行税（関立）を徴収する拠点に至る。",
+          "海賊停止令が出た後の17世紀末にも当城はドイツ人に記録され、認知されるに至っている（後述の「海中縄張り」を参照）。",
+          "歴代城主は、三島村上水軍時代では、来島村上氏の4代村上通康、その後を家臣の村上吉継（16世紀前半）、豊臣秀吉が瀬戸内海の覇権を握ると藤堂高虎の属城となり、その従弟・良勝が城主となる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98221102,
+        "schoolConnections": [
+          {
+            "evidence": "13世紀の元寇をきっかけとして、海武士の取り締まりから一転、海上交通の取り締まりをする役割を担い経て、南北朝期から戦国期にかけては村上水軍が東から下って来た船舶を捕捉して積荷を改め、通行税（関立）を徴収する拠点に至る。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "歴代城主は、三島村上水軍時代では、来島村上氏の4代村上通康、その後を家臣の村上吉継（16世紀前半）、豊臣秀吉が瀬戸内海の覇権を握ると藤堂高虎の属城となり、その従弟・良勝が城主となる。",
+            "topic": "豊臣秀吉の全国統一"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98221102"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003926": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003926",
     "lastChecked": "2026-12-09T14:43:08+00:00",
     "name": "旧澤原家住宅（広島県呉市長ノ木町） 三ツ蔵(下蔵）",
@@ -139,11 +215,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003926"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004443": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004443",
     "lastChecked": "2026-12-09T14:57:52+00:00",
     "name": "旧玉名干拓施設 明豊開潮受堤防",
@@ -174,31 +252,279 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004443"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004774": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004774",
+    "lastChecked": "2026-12-09T15:05:06+00:00",
+    "name": "旧醸造試験所第一工場",
+    "nextCheck": "2026-12-11T15:05:06+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "明治三十四年(一九〇一)に設立が決まり、明治三十七年五月九日、大蔵省醸造試験所として創立した。",
+          "平成七年には主機能を東広島市へ移転したが、第一工場は技術講習の機能を存続し、現在でも講習が実施されている。",
+          "明治十九年より臨時建築局勤務となり、官庁集中計画の一環で議院建築の研究のためドイツに留学し、その後内務省や大蔵省に勤務、数多くの官庁建築を手がけた。"
+        ],
+        "digest": "a99eebcdec49eb27463e06e829d3648b589f3a91f026ec10a0fa37f4ec09c1d5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "明治三十四年(一九〇一)に設立が決まり、明治三十七年五月九日、大蔵省醸造試験所として創立した。",
+          "昭和二十年空襲で建物の多くを焼失したが、第一工場の主要部は焼失を免れた。",
+          "平成七年には主機能を東広島市へ移転したが、第一工場は技術講習の機能を存続し、現在でも講習が実施されている。",
+          "建築設計および監督は大蔵技師の妻木頼黄(一八五九~一九一六)が務め、宮崎善吉が工事を請け負った。",
+          "明治十九年より臨時建築局勤務となり、官庁集中計画の一環で議院建築の研究のためドイツに留学し、その後内務省や大蔵省に勤務、数多くの官庁建築を手がけた。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "昭和二十年空襲で建物の多くを焼失したが、第一工場の主要部は焼失を免れた。",
+          "建物はドイツのビール醸造施設の建築設備を応用した設計がなされ、空気層を設けた断熱性能の高い煉瓦造躯体と、ドイツのゲルマニア社製の醸造用機械により温度調整と清浄な空気の供給を可能とした。",
+          "建物は仕込部、階段部、製麹部、機械部からなる大規模な煉瓦造建造物で、建築面積九二三・三〇平方メートルである。",
+          "外観は化粧煉瓦の小口積を表し、要所に柱型と胴蛇腹をつくる。"
+        ],
+        "officialFields": {
+          "date": "明治37",
+          "era": "明治",
+          "structure": "煉瓦造、建築面積923.30m2、仕込部、階段部、製麹部、機械部よりなる 仕込部 二階建、鉄板葺 階段部 三階建、地下一階、一部平屋建鉄板葺 製麹部 平屋建 機械部 平屋建、鉄板葺",
+          "year": "1905"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004774",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004774"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004873": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004873",
+    "lastChecked": "2026-12-09T15:07:03+00:00",
+    "name": "旧中島家住宅 主屋",
+    "nextCheck": "2026-12-11T15:07:03+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "土蔵は主屋と同じく昭和五年の建設である。",
+          "氏神社は敷地の北西隅に南面して建ち、昭和五年一二月に地鎮祭を行った記録より、この頃の建設である。"
+        ],
+        "digest": "52116b0a0c7d27205075a1abdc0f127f60dd52f34a4126a3ec4f2dbb6d827895",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧中島家住宅 四棟 主屋、土蔵、氏神社、正門及び門衛所、土地 群馬県太田市 太 田 市 旧中島家住宅は、利根川左岸の自然堤防上に、約一万平方メートルに及ぶ敷地を占める。",
+          "施主の中島知久平は、我が国の航空機産業黎明期を牽引した中島飛行機製作所を創設した実業家で、本住宅は中島家の本邸として建設された。",
+          "車寄部は、平屋建、入母屋造、桟瓦葺、建築面積二五三・七〇平方メートルの南北棟で、中央に大きな唐破風造の「車寄」を張り出し、西面南端の切妻破風の妻に二重虹梁蟇股を飾る。",
+          "客室部は南面して建つ、平屋建、入母屋造、桟瓦葺、建築面積二四三・五五平方メートルの東西棟で、銅板葺の庇を廻らす。",
+          "居間部は、二階建、入母屋造、桟瓦葺、建築面積二一三・四九平方メートルの東西棟で、二階軒先と、一階下屋を銅板葺とする。",
+          "土蔵は主屋と同じく昭和五年の建設である。",
+          "氏神社は敷地の北西隅に南面して建ち、昭和五年一二月に地鎮祭を行った記録より、この頃の建設である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧中島家住宅 四棟 主屋、土蔵、氏神社、正門及び門衛所、土地 群馬県太田市 太 田 市 旧中島家住宅は、利根川左岸の自然堤防上に、約一万平方メートルに及ぶ敷地を占める。",
+          "昭和五年四月に主屋が上棟され、翌六年には附属建物の整備も行われた。",
+          "敷地南側に芝庭が広がり、北寄りに主屋を、主屋の東に土蔵を接続して建てる。",
+          "敷地北西隅には氏神社を祀り、北辺に沿って西から番頭部屋、洗濯場、高架水槽及びポンプ室、外便所、変電所、附属屋といった附属建物を並べる。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "昭和5",
+          "era": "昭和",
+          "structure": "車寄部 木造、建築面積253.70m2 客室部 木造、建築面積243.55m2 居間部 木造、建築面積213.49m2、二階建 食堂部 木造、建築面積185.11m2 総桟瓦葺",
+          "year": "1930"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004873",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004873"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004923": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004923",
+    "lastChecked": "2026-12-09T15:08:15+00:00",
+    "name": "小岩井農場施設 本部第二号倉庫",
+    "nextCheck": "2026-12-11T15:08:15+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "岩井農場は,明治24年に本格的な洋式農場を目指して井上勝により開設され,共同創設者の小野義眞,岩崎彌之助を含めた各々の頭文字から小岩井農場と命名された。"
+        ],
+        "digest": "56357b999abe17e666867681164d2cb9622c7ad9b4a88f3420fb922abeb175d2",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "岩井農場は,明治24年に本格的な洋式農場を目指して井上勝により開設され,共同創設者の小野義眞,岩崎彌之助を含めた各々の頭文字から小岩井農場と命名された。",
+          "小岩井農場施設は,洋式農場を目指して設立された農場の基幹施設で,本部事務所や牛舎群,サイロや四階建倉庫など,時代毎の最新技術を積極的に導入し,改良を重ねた農場システムを示す一連の建物群が良好な状態で保存されており,我が国における近代農場の発展過程を知る上で重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "小岩井農場施設は,洋式農場を目指して設立された農場の基幹施設で,本部事務所や牛舎群,サイロや四階建倉庫など,時代毎の最新技術を積極的に導入し,改良を重ねた農場システムを示す一連の建物群が良好な状態で保存されており,我が国における近代農場の発展過程を知る上で重要である。"
+        ],
+        "officialFields": {
+          "building": "本部第二号倉庫",
+          "date": "明治中期",
+          "era": "明治",
+          "structure": "木造、建築面積132.20m2、鉄板葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004923",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004923"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005049": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005049",
+    "lastChecked": "2026-12-09T15:10:54+00:00",
+    "name": "松殿山荘 蓮斎",
+    "nextCheck": "2026-12-11T15:10:54+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "この地を取得した高谷恒太郎が,茶道の普及を目的に,大正8年から昭和9年にかけて茶室を中心とする様々な建築群を整えた。"
+        ],
+        "digest": "6608da60d21d93bd4d69f6f62e8542ff6b2fd35656d4d2ae82bbef439ed8caa8",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "この地を取得した高谷恒太郎が,茶道の普及を目的に,大正8年から昭和9年にかけて茶室を中心とする様々な建築群を整えた。",
+          "広大な敷地の中央に建つ本館は,庭園に面して大書院棟や中書院棟などを並べた大規模建築で,本館の周囲には大小の茶室群などを配置する。",
+          "松殿山荘は,極めて高い建築技術によって施主の思想が具現化され,独創的かつ優れた形式と意匠を実現した,類まれな近代和風建築である。",
+          "書院式茶道の広間の振興と,茶室の改良と近代化を目指した遺構として,近代茶道史上,高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "広大な敷地の中央に建つ本館は,庭園に面して大書院棟や中書院棟などを並べた大規模建築で,本館の周囲には大小の茶室群などを配置する。",
+          "いずれの建物も,高谷の説く方円思想における象徴的図形である方形と円形を用いた独創的な意匠でまとめており,独自の茶の湯の空間を創出している。",
+          "書院式茶道の広間の振興と,茶室の改良と近代化を目指した遺構として,近代茶道史上,高い価値が認められる。"
+        ],
+        "officialFields": {
+          "building": "蓮斎",
+          "date": "昭和4",
+          "era": "昭和",
+          "structure": "木造、建築面積71.72m2、桟瓦葺一部鉄板葺",
+          "year": "1929"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005049",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005049"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3525": {
+    "area": "長崎県",
+    "attempts": 0,
+    "id": "facility:bunka-102-3525",
+    "name": "眼鏡橋",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9C%BC%E9%8F%A1%E6%A9%8B_%28%E8%AB%AB%E6%97%A9%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「眼鏡橋 (諫早市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "073a1ebff5d2a7646d15fca8193d3409c31403fed8dc5cdc8aaf1f58e52fd31f",
+        "historyEvidence": [
+          "{ \"type\": \"Feature\", \"geometry\": { \"type\": \"LineString\", \"coordinates\": [ [130.05374,32.84572], [130.05387,32.84613] ] }, \"properties\": { \"title\": \"建設時の眼鏡橋の位置（現在は人道橋「眼鏡橋」がある）\", \"stroke\": \"#cc00ff\", \"stroke-width\": 5 } }"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106493258,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106493258"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-75-6122": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-75-6122",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "萩博物館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「萩博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "長州藩の城下町であった山口県萩市は、現在も町中に多くの歴史資料・建造物が残っており、「江戸時代の地図がそのまま使えるまち」をキャッチコピーを掲げている。",
+          "1946年（昭和21年）6月 - 萩市熊谷町に科学館として創設。",
+          "1947年（昭和22年）8月 - 萩科学博物館に改称。",
+          "1959年（昭和34年）8月 - 萩市大字江向に移転し萩市郷土博物館となる。",
+          "2004年（平成16年）11月11日 - 萩博物館となって開館",
+          "2005年（平成17年） - 国土交通省手づくり郷土賞（地域整備部門）受賞。"
+        ],
+        "digest": "27b42af10124109eac87505dc442226fa17d651b0de0ab7ca6db82d4bb752a8d",
+        "historyEvidence": [
+          "長州藩の城下町であった山口県萩市は、現在も町中に多くの歴史資料・建造物が残っており、「江戸時代の地図がそのまま使えるまち」をキャッチコピーを掲げている。",
+          "そして、萩市全体を一つの広大な博物館として捉え、萩の歴史資源・自然環境を保存・活用するまちづくりの取り組み「萩まちじゅう博物館」構想の中核施設として、従来からあった「萩市郷土博物館」を改築移転する形で、萩市堀内の伝統的建造物群保存地区内の大野毛利家の屋敷跡に建設された。",
+          "1946年（昭和21年）6月 - 萩市熊谷町に科学館として創設。",
+          "1947年（昭和22年）8月 - 萩科学博物館に改称。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111853053,
+        "schoolConnections": [
+          {
+            "evidence": "長州藩の城下町であった山口県萩市は、現在も町中に多くの歴史資料・建造物が残っており、「江戸時代の地図がそのまま使えるまち」をキャッチコピーを掲げている。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111853053"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m84-fuk-umi": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-fuk-umi",
     "lastChecked": "2026-12-09T14:45:19+00:00",
     "name": "宇美町立歴史民俗資料館",
     "nextCheck": "2026-12-11T14:45:19+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:m84-tokyo-meiji": {
     "area": "東京都",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m84-tokyo-meiji",
     "lastChecked": "2026-12-09T14:57:37+00:00",
     "name": "明治大学博物館",
@@ -227,13 +553,47 @@
         "structuredEvents": [],
         "title": "明治大学博物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「明治大学博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "明治大学博物館は、それまで大学会館内にあった商品博物館・刑事博物館・考古学博物館を統合して2004年（平成16年）に開館した。",
+          "全日本博物館学会事務局が学芸員養成課程実習室内に置かれており、全国37の大学博物館関係者が一堂に会する「ユニバーシティ・ミュージアム・ミーティング」も2009年に初めて開催されている。",
+          "来館者は、2004年4月のリニューアルオープン以降で60万人を突破（2013年8月現在）、年間でも 74,991人 が訪れている（2013年度）。",
+          "さらに2016年3月には、常設展がリニューアルオープンした。"
+        ],
+        "digest": "51ac7c4073005d3fe8d79928598df46747987cae33ea6354b02d5dfb57d60868",
+        "historyEvidence": [
+          "thumb|240px|刑事部門に展示されている鉄の処女とギロチン",
+          "明治大学博物館は、それまで大学会館内にあった商品博物館・刑事博物館・考古学博物館を統合して2004年（平成16年）に開館した。",
+          "全日本博物館学会事務局が学芸員養成課程実習室内に置かれており、全国37の大学博物館関係者が一堂に会する「ユニバーシティ・ミュージアム・ミーティング」も2009年に初めて開催されている。",
+          "来館者は、2004年4月のリニューアルオープン以降で60万人を突破（2013年8月現在）、年間でも 74,991人 が訪れている（2013年度）。",
+          "さらに2016年3月には、常設展がリニューアルオープンした。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|240px|刑事部門に展示されている鉄の処女とギロチン",
+          "駿河台校舎アカデミーコモンの地階にあり、前身3館から引き継いだ商品部門（商学部）・刑事部門（法学部）・考古部門（文学部）と、大学史展示室、特別展示室から成る。",
+          "一般に無料公開されている常設展示に加え、特別展示室では1年を通して様々な展覧会が開催されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111227104,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111227104"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-111007-0107": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-111007-0107",
     "lastChecked": "2026-12-09T14:45:08+00:00",
     "name": "春日氏一族の墓",
@@ -245,11 +605,13 @@
         "url": "https://www.city.saitama.lg.jp/004/005/006/003/p001267_d/fil/bunkazaiitiran.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-202053-0048": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-202053-0048",
     "lastChecked": "2026-12-09T14:58:09+00:00",
     "name": "畦地1号古墳",
@@ -274,11 +636,13 @@
         "url": "https://www.city.iida.lg.jp/site/bunkazai/azechi1st.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1324": {
     "area": "和歌山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1324",
     "lastChecked": "2026-12-09T14:42:23+00:00",
     "name": "鯨供養碑",
@@ -291,11 +655,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2185/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2180": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2180",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "堺環濠都市遺跡",
@@ -308,11 +674,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3111/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2500": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2500",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "菊池川流域の弥生時代の大集落遺跡群",
@@ -325,11 +693,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3493/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2843": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2843",
     "lastChecked": "2026-12-09T14:43:05+00:00",
     "name": "花上寺遺跡出土土偶",
@@ -342,11 +712,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3836/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4463": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4463",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "長崎街道",
@@ -357,8 +729,95 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5424/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5424/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E8%A1%97%E9%81%93",
+        "credit": "日本語版Wikipedia「長崎街道」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "thumb|元禄頃の長崎街道 (ケンペル『日本誌』、ロンドン、1727年刊)",
+          "長崎街道（ながさきかいどう）は、江戸時代に整備された脇街道の一つで、豊前国小倉（北九州市小倉北区）の常盤橋を始点として、肥前国長崎（長崎県長崎市）に至る路線である。",
+          "また現代においては、江戸時代の長崎街道に沿って走る国道200号や国道3号および国道34号の通称としても用いられる。",
+          "江戸時代においては、鎖国政策の下で幕府が日本で唯一、外国との交易を行う港である長崎に通じる街道として非常に重視された。",
+          "天明３年（1783年）の「松平肥前守領内宿駅」では「長崎江之（えの）本通」として、彼杵通、塩田通、多良通が挙げられている。",
+          "慶安２年（1649年）にはその経路が記されるが、それ以降の絵図によると脇道となっているものの、多数の往来があった。"
+        ],
+        "digest": "4de2fc9a668f1a5bf688a448dfaed5f8d495347925e04bf4a9e6c62352e7e9e8",
+        "historyEvidence": [
+          "thumb|元禄頃の長崎街道 (ケンペル『日本誌』、ロンドン、1727年刊)",
+          "長崎街道（ながさきかいどう）は、江戸時代に整備された脇街道の一つで、豊前国小倉（北九州市小倉北区）の常盤橋を始点として、肥前国長崎（長崎県長崎市）に至る路線である。",
+          "また現代においては、江戸時代の長崎街道に沿って走る国道200号や国道3号および国道34号の通称としても用いられる。",
+          "江戸時代においては、鎖国政策の下で幕府が日本で唯一、外国との交易を行う港である長崎に通じる街道として非常に重視された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111372751,
+        "schoolConnections": [
+          {
+            "evidence": "長崎街道（ながさきかいどう）は、江戸時代に整備された脇街道の一つで、豊前国小倉（北九州市小倉北区）の常盤橋を始点として、肥前国長崎（長崎県長崎市）に至る路線である。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111372751"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
+  },
+  "facility:reg-20261209-ritsurin": {
+    "area": "香川県",
+    "attempts": 0,
+    "id": "facility:reg-20261209-ritsurin",
+    "name": "栗林公園",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92",
+        "credit": "日本語版Wikipedia「栗林公園」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "栗林公園（りつりんこうえん）は、香川県高松市に所在する江戸時代初期に築庭された回遊式大名庭園（日本庭園）。",
+          "紫雲山の東麓に所在し、紫雲山を背景に、6つの池と13の築山を配し、400年近い歴史を有する大名庭園である。",
+          "南庭は江戸時代初期の大名庭園の姿を今日に伝える。",
+          "北庭は檜御殿が建ち鴨場であったが、大正時代初期に近代庭園のスタイルを取り入れた宮内省の市川之雄の設計で改修の後、一部を改変して今日に至る。",
+          "本園の前身の「栗林荘」は、高松藩主の松平家11代の国もとの下屋敷として、228年間使用された。",
+          "1745年（延享2年）第5代藩主頼恭が「名所60景」を撰名し、作庭が完成したとされる。"
+        ],
+        "digest": "7794e2a605ce6a6699046b812dfb5223dca1e92b5e8806d6f3756fe697864460",
+        "historyEvidence": [
+          "栗林公園（りつりんこうえん）は、香川県高松市に所在する江戸時代初期に築庭された回遊式大名庭園（日本庭園）。",
+          "紫雲山の東麓に所在し、紫雲山を背景に、6つの池と13の築山を配し、400年近い歴史を有する大名庭園である。",
+          "南庭は江戸時代初期の大名庭園の姿を今日に伝える。",
+          "北庭は檜御殿が建ち鴨場であったが、大正時代初期に近代庭園のスタイルを取り入れた宮内省の市川之雄の設計で改修の後、一部を改変して今日に至る。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "栗林公園（りつりんこうえん）は、香川県高松市に所在する江戸時代初期に築庭された回遊式大名庭園（日本庭園）。",
+          "紫雲山の東麓に所在し、紫雲山を背景に、6つの池と13の築山を配し、400年近い歴史を有する大名庭園である。",
+          "面積は約75haで文化財庭園では、国内最大の広さである。",
+          "文化財庭園としてのカエデ・ツツジ・約1000本の手入れマツなどに加え、都市公園としてのウメ・サクラ・ハス・ショウブ・ハギなどが創出する四季折々の景観は、「一歩一景」とされている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111603273,
+        "schoolConnections": [
+          {
+            "evidence": "栗林公園（りつりんこうえん）は、香川県高松市に所在する江戸時代初期に築庭された回遊式大名庭園（日本庭園）。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "その後、高松藩松平家の国もとの下屋敷として幕末まで経営された。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111603273"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   }
 }

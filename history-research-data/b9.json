@@ -2,6 +2,7 @@
   "castle:28": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:28",
     "lastChecked": "2026-12-09T14:45:20+00:00",
     "name": "小諸城",
@@ -15,13 +16,62 @@
         "structuredEvents": [],
         "title": "懐古園の歴史／小諸市オフィシャルサイト",
         "url": "https://www.city.komoro.lg.jp/official/benri/facility_map/shisetsuannai/koen/komoroshidobutsuen/kaikoen/5969.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%AB%B8%E5%9F%8E",
+        "credit": "日本語版Wikipedia「小諸城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "長享元年（1487年）に大井光忠によって築城されたと考えられている。",
+          "戦国時代、武田信玄の東信州経営のために現在の縄張りとされた。",
+          "安土桃山時代から江戸時代にかけて、石垣を構築した近世城郭に改修された。",
+          "天文23年（1554年）に竣工する。",
+          "元亀年間以降の勝頼期には御一門衆の下曾根浄喜が城代を務めており、天正10年（1582年）3月の織田・徳川連合軍の甲斐侵攻に際しては小諸城に逃れてきた信豊を浄喜が自害に追い込み、信豊の首を織田信長に進上した。",
+          "天正10年（1582年）6月2日の本能寺の変により相模国の後北条氏が上野へ侵攻し、6月19日に一益は後北条氏との神流川の戦いで敗退する。"
+        ],
+        "digest": "357fc6541db2b6977cfeada0b2c82f8596b6c9e73f3f6e21f58aaae32c35519e",
+        "historyEvidence": [
+          "長享元年（1487年）に大井光忠によって築城されたと考えられている。",
+          "戦国時代、武田信玄の東信州経営のために現在の縄張りとされた。",
+          "安土桃山時代から江戸時代にかけて、石垣を構築した近世城郭に改修された。",
+          "現在のような構えとなったのは仙石秀久の改修によるもので、城郭は城下町である市街地よりも低地に縄張りされ、市街地から城内を見渡すことができ、このため穴城とも鍋蓋城ともいう別称がある。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "安土桃山時代から江戸時代にかけて、石垣を構築した近世城郭に改修された。",
+          "また、浅間山の田切地形の深い谷を空堀として利用しており、西側の千曲川の断崖も天然の防御として利用されている。",
+          "寛永3年（1626年）6月 に落雷によって天守が焼失した。",
+          "郭は本丸・二の丸・北の丸・南の丸・三ノ丸からなり、当時、門は大手門、二之門、三之門、中仕切門、黒門、不開門が有り大手門、二之門、三之門、中仕切門は渡櫓門で中仕切門は3階建ての櫓門で有り、黒門、不開門は高麗門で櫓は本丸北西の崖下の自然湧水を利用した水の手櫓、二の丸には1重1階地下1階建ての中澤川を分水して水を汲む為の水櫓、全国的に見ても水の確保が稀な仕組みを可能にしたのは水櫓であり、三之門の左前には土塀や平屋建ての花見櫓が有った。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111717508,
+        "schoolConnections": [
+          {
+            "evidence": "戦国時代、武田信玄の東信州経営のために現在の縄張りとされた。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "秀久は関ヶ原の戦いでは東軍についたが、その後も元和8年（1622年）に2代忠政が上田城へ転封となるまで居城した。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          },
+          {
+            "evidence": "安土桃山時代から江戸時代にかけて、石垣を構築した近世城郭に改修された。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111717508"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:Q11677293": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:Q11677293",
     "lastChecked": "2026-12-09T14:38:39+00:00",
     "name": "鹿野城",
@@ -32,13 +82,41 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%B9%BF%E9%87%8E%E5%9F%8E%22+%E9%B3%A5%E5%8F%96%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E9%87%8E%E5%9F%8E",
+        "credit": "日本語版Wikipedia「鹿野城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "cbd874b462e074c7fa57de46b043e9d654af31dcd73af33f0a3d9fa3493812bb",
+        "historyEvidence": [
+          "thumb|right|180px|濠と石垣",
+          "近年になって発掘調査が行われ、因幡池田氏の定紋である揚羽蝶紋や菊紋の軒丸瓦が出土している。",
+          "また裾瓦も出土しているため、金沢城や新発田城と同じような海鼠壁の城壁だったと推測されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|right|180px|濠と石垣",
+          "本丸には小規模な天守台が残り、2層程度の天守が存在していたと推測されている。",
+          "二の丸には朝鮮櫓・オランダ櫓の呼称をもつ櫓があったと伝わっている。",
+          "城の絵図等が残っていないため詳細は不明だが、こうした呼称をもつ櫓の例は全国的に見ても珍しい。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107556214,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107556214"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-023051-0018": {
     "area": "青森県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-023051-0018",
     "lastChecked": "2026-12-09T14:55:38+00:00",
     "name": "平舘陣屋跡（お仮屋）",
@@ -51,11 +129,13 @@
         "url": "https://www.town.sotogahama.lg.jp/bunka/bunka/files/bunkazaiichiran_20250926.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-042161-0067": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-042161-0067",
     "lastChecked": "2026-12-09T14:39:11+00:00",
     "name": "姫松館跡",
@@ -68,11 +148,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A7%AB%E6%9D%BE%E9%A4%A8%E8%B7%A1%22+%E5%AE%AE%E5%9F%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232211-0121": {
     "area": "愛知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232211-0121",
     "lastChecked": "2026-12-09T14:44:53+00:00",
     "name": "比丘尼城跡",
@@ -85,11 +167,13 @@
         "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shi-shiseki.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-242021-0002": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-242021-0002",
     "lastChecked": "2026-12-09T14:47:10+00:00",
     "name": "浜田城跡",
@@ -120,13 +204,45 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://www.city.yokkaichi.lg.jp/www/contents/1001000002683/index.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E7%94%B0%E5%9F%8E_%28%E4%BC%8A%E5%8B%A2%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「浜田城 (伊勢国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "文明2年（1470年）、この地を治める田原忠秀によって築かれた。",
+          "田原氏は、もともと上野国赤堀庄に住んでいたが、応永年間（1394年 - 1428年）に田原景信が伊勢に移り、四日市の赤堀に城を構えたとされる。",
+          "元綱は討死したが子の田原重綱は城を脱出し、織田信雄に属していたが、天正12年（1584年）の小牧・長久手の戦いで討死し、田原家は滅んだとされる。",
+          "四日市市教育委員会によると、この浜田城落城は天正3年(1575年)の事で、その際に浜田城は廃城された。"
+        ],
+        "digest": "54afadca27cc03e1fea620375bd1c28de9d6224dfbcc84323d3fbc10e8439078",
+        "historyEvidence": [
+          "文明2年（1470年）、この地を治める田原忠秀によって築かれた。",
+          "田原氏は、もともと上野国赤堀庄に住んでいたが、応永年間（1394年 - 1428年）に田原景信が伊勢に移り、四日市の赤堀に城を構えたとされる。",
+          "元綱は討死したが子の田原重綱は城を脱出し、織田信雄に属していたが、天正12年（1584年）の小牧・長久手の戦いで討死し、田原家は滅んだとされる。",
+          "四日市市教育委員会によると、この浜田城落城は天正3年(1575年)の事で、その際に浜田城は廃城された。",
+          "近鉄四日市駅に近いことから周囲が市街地化しており、現状では鵜の森神社周辺に土塁の一部が現存しているに過ぎず、当時の城の詳細は不明である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "近鉄四日市駅に近いことから周囲が市街地化しており、現状では鵜の森神社周辺に土塁の一部が現存しているに過ぎず、当時の城の詳細は不明である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107450401,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107450401"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-362051-0017": {
     "area": "徳島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-362051-0017",
     "lastChecked": "2026-12-09T14:55:04+00:00",
     "name": "川島城址",
@@ -144,13 +260,222 @@
         "requestedUrl": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B3%B6%E5%9F%8E",
         "status": "directory_only",
         "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B3%B6%E5%9F%8E"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B3%B6%E5%9F%8E",
+        "credit": "日本語版Wikipedia「川島城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1572年に三好氏の家臣であった篠原長房が滅ぼされた後、その功績によりこの地を与えられた川島兵衛之進（川島惟忠）が長房の上桜城に代わって城を築き、後の1585年には蜂須賀家政の家臣である林能勝が城主となる。",
+          "しかし一国一城令により1638年に廃城となる。",
+          "現在は川島公園として整備されており、二の丸跡に1981年に観光用に模擬天守閣（「レストハウス川島城」）が建設された。",
+          "内部はレストラン等の観光施設になっていたが、2019年に耐震機能が問題で閉館した。"
+        ],
+        "digest": "4903136b479f35c7bca94a07a637c0b92d95663659a9996556bc98ed51cbdafc",
+        "historyEvidence": [
+          "1572年に三好氏の家臣であった篠原長房が滅ぼされた後、その功績によりこの地を与えられた川島兵衛之進（川島惟忠）が長房の上桜城に代わって城を築き、後の1585年には蜂須賀家政の家臣である林能勝が城主となる。",
+          "しかし一国一城令により1638年に廃城となる。",
+          "現在は川島公園として整備されており、二の丸跡に1981年に観光用に模擬天守閣（「レストハウス川島城」）が建設された。",
+          "内部はレストラン等の観光施設になっていたが、2019年に耐震機能が問題で閉館した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在は川島公園として整備されており、二の丸跡に1981年に観光用に模擬天守閣（「レストハウス川島城」）が建設された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 105322565,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=105322565"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004987": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004987",
+    "lastChecked": "2026-12-09T15:09:51+00:00",
+    "name": "那須疏水旧取水施設 東隧道",
+    "nextCheck": "2026-12-11T15:09:51+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "東隧道は明治18年の開削当初の貴重な遺構であり、独特の変形五角形断面の石積みとする。"
+        ],
+        "digest": "2544d0f0efd20aea3929d94d3f78d80664d1c41c442b136f91206afc9a2feae6",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "東隧道は明治18年の開削当初の貴重な遺構であり、独特の変形五角形断面の石積みとする。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "東隧道は明治18年の開削当初の貴重な遺構であり、独特の変形五角形断面の石積みとする。"
+        ],
+        "officialFields": {
+          "building": "東隧道",
+          "date": "明治18",
+          "structure": "石造隧道 延長49.1m",
+          "year": "1885"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004987",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004987"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-2327": {
+    "area": "広島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2327",
+    "name": "安芸国分寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%89%E8%8A%B8%E5%9B%BD%E5%88%86%E5%AF%BA",
+        "credit": "日本語版Wikipedia「安芸国分寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、安芸国国分僧寺の後継寺院にあたる。",
+          "1936年（昭和11年）9月3日、「安芸国分寺塔跡」の名称で指定）。"
+        ],
+        "digest": "10f5b63bf67131038496ce602f85ec310aaeb4bffee5fbbe47de9fda542352c2",
+        "historyEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、安芸国国分僧寺の後継寺院にあたる。",
+          "聖武天皇の詔で創建された国分寺（金光明四天王護国之寺）の法燈を継ぐ寺院で、現在の境内に古代の国分寺跡が重複する。",
+          "古代国分寺跡の発掘調査ではこれまでに主要伽藍が確認されているほか、全国で初めてとなる国師院の確認や、国分寺造営時期の遺物の出土で全国でも数少ない例として注目される。",
+          "1936年（昭和11年）9月3日、「安芸国分寺塔跡」の名称で指定）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "古代国分寺跡の発掘調査ではこれまでに主要伽藍が確認されているほか、全国で初めてとなる国師院の確認や、国分寺造営時期の遺物の出土で全国でも数少ない例として注目される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108711945,
+        "schoolConnections": [
+          {
+            "evidence": "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、安芸国国分僧寺の後継寺院にあたる。",
+            "topic": "律令国家と地方支配"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108711945"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2630": {
+    "area": "福岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2630",
+    "name": "御所山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%89%80%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「御所山古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "豊前地方（福岡県東部・大分県北部地域）では石塚山古墳（苅田町富久町）と並び最大級の規模の古墳で、5世紀後半（古墳時代中期後半）頃の築造と推定される。",
+          "2007年度（平成19年度）から2015年度（平成27年度）にかけて発掘調査が実施されている。",
+          "築造時期は、古墳時代中期後半の5世紀後半頃と推定される。",
+          "苅田町域では、大型古墳として前述の石塚山古墳の築造も見られており、一帯に有力豪族が成長した様子が指摘される、2012年（平成24年）9月19日・2020年（令和2年）3月10日・2022年（令和4年）3月15日・2024年（令和6年）10月11日・2026年（令和8年）2月17日に史跡範囲の追加指定。"
+        ],
+        "digest": "dd3b9dbd6fdb62515a4804d06a356685c11e745e2fcabd2e7fd7e48c16eb1a14",
+        "historyEvidence": [
+          "御所山古墳（ごしょやまこふん）は、福岡県京都郡苅田町大字与原にある古墳。",
+          "豊前地方（福岡県東部・大分県北部地域）では石塚山古墳（苅田町富久町）と並び最大級の規模の古墳で、5世紀後半（古墳時代中期後半）頃の築造と推定される。",
+          "福岡県東部、周防灘を望む低丘陵上に築造された大型前方後円墳である。",
+          "2007年度（平成19年度）から2015年度（平成27年度）にかけて発掘調査が実施されている。",
+          "墳丘長は119メートルを測り、石塚山古墳（苅田町富久町、推定墳丘長約130メートル）と並び豊前地方では最大級の規模になる。",
+          "築造時期は、古墳時代中期後半の5世紀後半頃と推定される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "福岡県東部、周防灘を望む低丘陵上に築造された大型前方後円墳である。",
+          "墳形は前方後円形で、前方部を北方向に向ける。",
+          "墳丘長は119メートルを測り、石塚山古墳（苅田町富久町、推定墳丘長約130メートル）と並び豊前地方では最大級の規模になる。",
+          "また墳丘外表では埴輪・葺石が検出されているほか、墳丘周囲には幅約5メートルの周濠が巡らされている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110413878,
+        "schoolConnections": [
+          {
+            "evidence": "豊前地方（福岡県東部・大分県北部地域）では石塚山古墳（苅田町富久町）と並び最大級の規模の古墳で、5世紀後半（古墳時代中期後半）頃の築造と推定される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110413878"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2993": {
+    "area": "鹿児島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2993",
+    "name": "横瀬古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E7%80%AC%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「横瀬古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "鹿児島県では第2位の規模の古墳で、5世紀中葉-後半（古墳時代中期）頃の築造と推定される。",
+          "江戸時代から知られた古墳で、現在は前方部に祠が祀られている。",
+          "この横瀬古墳は、墳形・埋葬施設・出土品等より古墳時代中期の5世紀中葉-後半頃の築造と推定される。"
+        ],
+        "digest": "e4d8b57659eb4997d141323f3cf7203181f1259b9edc6e928e50d6cd8f0c5705",
+        "historyEvidence": [
+          "横瀬古墳（よこせこふん、横瀬大塚山古墳）は、鹿児島県曽於郡大崎町横瀬にある古墳。",
+          "鹿児島県では第2位の規模の古墳で、5世紀中葉-後半（古墳時代中期）頃の築造と推定される。",
+          "鹿児島県東部、志布志湾から西方の標高6メートルの水田地帯に築造された大型前方後円墳である。",
+          "江戸時代から知られた古墳で、現在は前方部に祠が祀られている。",
+          "墳丘長は約137メートルを測り、鹿児島県では唐仁大塚古墳（東串良町、154メートル）に次ぐ第2位の規模になる。",
+          "この横瀬古墳は、墳形・埋葬施設・出土品等より古墳時代中期の5世紀中葉-後半頃の築造と推定される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "鹿児島県東部、志布志湾から西方の標高6メートルの水田地帯に築造された大型前方後円墳である。",
+          "墳形は前方後円形で、前方部を南西方に向ける。",
+          "墳丘長は約137メートルを測り、鹿児島県では唐仁大塚古墳（東串良町、154メートル）に次ぐ第2位の規模になる。",
+          "墳丘外表では円筒埴輪・形象埴輪（盾形埴輪など）が検出されている（埴輪を伴う古墳としては日本最南端）。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110413126,
+        "schoolConnections": [
+          {
+            "evidence": "鹿児島県では第2位の規模の古墳で、5世紀中葉-後半（古墳時代中期）頃の築造と推定される。",
+            "topic": "古墳時代の社会"
+          },
+          {
+            "evidence": "江戸時代から知られた古墳で、現在は前方部に祠が祀られている。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110413126"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:g65-01": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:g65-01",
     "lastChecked": "2026-12-09T14:43:20+00:00",
     "name": "長浜市長浜城歴史博物館",
@@ -169,31 +494,37 @@
         "url": "https://www.city.nagahama.lg.jp/0000002425.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:guide-233-6251": {
     "area": "ギリシャ",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-233-6251",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "リンドスのアクロポリス・公開史跡",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-243-6263": {
     "area": "スペイン",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-243-6263",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "Castillo de Coca 城内展示室",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-Q11542748-6382": {
     "area": "秋田県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-Q11542748-6382",
     "lastChecked": "2026-12-09T14:55:01+00:00",
     "name": "横手公園展望台（横手城）",
@@ -217,21 +548,25 @@
         "url": "https://www.city.yokote.lg.jp/shisetsu/1005520/1004547.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m18": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m18",
     "lastChecked": "2026-12-09T14:44:48+00:00",
     "name": "松江歴史館",
     "nextCheck": "2026-12-11T14:44:48+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3033": {
     "area": "大分県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3033",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "旧千燈寺",
@@ -244,6 +579,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4026/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

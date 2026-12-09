@@ -2,6 +2,7 @@
   "castle:9": {
     "area": "秋田県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:9",
     "lastChecked": "2026-12-09T14:45:33+00:00",
     "name": "久保田城",
@@ -20,11 +21,13 @@
         "url": "https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1002685/1009873/1009870/1002300.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-192074-0011": {
     "area": "山梨県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-192074-0011",
     "lastChecked": "2026-12-09T14:58:21+00:00",
     "name": "武田信義館跡",
@@ -49,11 +52,13 @@
         "url": "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/1/1408.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212032-0137": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212032-0137",
     "lastChecked": "2026-12-09T14:39:53+00:00",
     "name": "山下城跡",
@@ -72,11 +77,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B1%B1%E4%B8%8B%E5%9F%8E%E8%B7%A1%22+%E5%B2%90%E9%98%9C%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-222143-0043": {
     "area": "静岡県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-222143-0043",
     "lastChecked": "2026-12-09T14:56:35+00:00",
     "name": "朝日山城跡",
@@ -93,13 +100,38 @@
         "requestedUrl": "https://opendata.pref.shizuoka.jp/dataset/9750/resource/66369/222143_cultural_property.csv",
         "status": "non_html_manual",
         "url": "https://opendata.pref.shizuoka.jp/dataset/9750/resource/66369/222143_cultural_property.csv"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%97%A5%E5%B1%B1%E5%9F%8E_%28%E9%A7%BF%E6%B2%B3%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「朝日山城 (駿河国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "276a8fdaa92453ea89ed4506624498d0e972a1996a0df9aba2eee52e3799c5c5",
+        "historyEvidence": [
+          "岡部氏の居城とされる中世の山城である。",
+          "尾根筋に複数の曲輪が連なる連郭式山城で、現在、「朝日稲荷神社」が鎮座する牛伏山頂上には一ノ曲輪から三ノ曲輪の平坦面や土塁が残る。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "尾根筋に複数の曲輪が連なる連郭式山城で、現在、「朝日稲荷神社」が鎮座する牛伏山頂上には一ノ曲輪から三ノ曲輪の平坦面や土塁が残る。",
+          "神社から東方に向かう尾根筋上には「南曲輪」と呼ばれる平坦地があり、東に志太平野を一望できる展望台となっている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111514709,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111514709"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232122-0030": {
     "area": "愛知県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232122-0030",
     "lastChecked": "2026-12-09T14:55:55+00:00",
     "name": "山崎城址",
@@ -119,11 +151,13 @@
         "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/documents/r7-siteibunkazai.pdf"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-452092-0005": {
     "area": "宮崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-452092-0005",
     "lastChecked": "2026-12-09T14:47:22+00:00",
     "name": "加久藤城跡",
@@ -134,13 +168,43 @@
         "requestedUrl": "https://www.city.ebino.lg.jp/kanko/rekishi_bunka/3188.html",
         "status": "directory_only",
         "url": "https://www.city.ebino.lg.jp/kanko/rekishi_bunka/3188.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E4%B9%85%E8%97%A4%E5%9F%8E",
+        "credit": "日本語版Wikipedia「加久藤城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "応永年間（1394年～1428年）に北原氏が、真幸院小田村の山に「久藤城（ひさふじじょう）」として築き徳満城の支城とした。",
+          "永禄5年（1562年）に北原氏が滅ぶと島津氏の所有となり、島津義弘により中城と新城を加えられ、それらを縄張りに加えて「加久藤城」と名を改められた。",
+          "川上忠智を城代とし、義弘の正室（広瀬氏）と嫡子の鶴寿丸（つるひさまる）を住まわせていたが、元亀3年（1572年）5月4日に木崎原の戦いが起こる。",
+          "天正4年（1576年）に鶴寿丸が8歳で病死すると、城中に墓をつくり葬った。",
+          "元和元年（1615年）の一国一城令により廃城。"
+        ],
+        "digest": "476aa70d9b12e699024d5703dac4c4aa7d56f7682a78a4cfca35b5344c79692c",
+        "historyEvidence": [
+          "応永年間（1394年～1428年）に北原氏が、真幸院小田村の山に「久藤城（ひさふじじょう）」として築き徳満城の支城とした。",
+          "永禄5年（1562年）に北原氏が滅ぶと島津氏の所有となり、島津義弘により中城と新城を加えられ、それらを縄張りに加えて「加久藤城」と名を改められた。",
+          "川上忠智を城代とし、義弘の正室（広瀬氏）と嫡子の鶴寿丸（つるひさまる）を住まわせていたが、元亀3年（1572年）5月4日に木崎原の戦いが起こる。",
+          "天正4年（1576年）に鶴寿丸が8歳で病死すると、城中に墓をつくり葬った。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103225002,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103225002"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:site-kawanoe": {
     "area": "愛媛県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:site-kawanoe",
     "lastChecked": "2026-12-09T14:59:40+00:00",
     "name": "川之江城",
@@ -155,13 +219,62 @@
         "structuredEvents": [],
         "title": "川之江城史の紹介 - 紙あふるるまち～四国中央市～",
         "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/30/3616.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E4%B9%8B%E6%B1%9F%E5%9F%8E",
+        "credit": "日本語版Wikipedia「川之江城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "伊予・讃岐・土佐・阿波を結ぶ交通の要衝である川之江の鷲尾山山頂に位置した川之江城は、南北朝時代から戦国時代にかけての城であり、別名仏殿城といわれるように本来は仏閣であった。",
+          "昭和59年（1984年）に川之江市制施行30周年記念事業の一環として城山公園整備事業が行われ、本丸跡に天守、涼櫓、櫓門、隅櫓、控塀などが建築された。",
+          "南北朝時代、南朝方の武将であった河野氏の砦のひとつとして、土肥義昌が南朝：延元2年/北朝：建武4年（1337年）に川之江城を築いた。",
+          "しかし南朝：興国3年/北朝：暦応5年・康永元年（1342年）に細川頼春の攻撃を受けて落城、土肥義昌は討ち死を遂げた。",
+          "交通の要衝であった川之江城はそれからも攻略対象となり、南朝 : 正平19年/北朝 : 貞治3年（1364年）と、南朝 : 天授5年/北朝 : 永和5年・康暦元年（1379年）にも落城の憂き目にあっている。",
+          "河野氏の所領になった川之江城は妻鳥友春が城主となったが、元亀3年（1572年）に三好氏配下の薦田大和守の攻撃を受けている。"
+        ],
+        "digest": "9c4f1ddc5259d2f4eb9ede645b7c1081ec554ac22a85508032b69c2ada38db4a",
+        "historyEvidence": [
+          "伊予・讃岐・土佐・阿波を結ぶ交通の要衝である川之江の鷲尾山山頂に位置した川之江城は、南北朝時代から戦国時代にかけての城であり、別名仏殿城といわれるように本来は仏閣であった。",
+          "昭和59年（1984年）に川之江市制施行30周年記念事業の一環として城山公園整備事業が行われ、本丸跡に天守、涼櫓、櫓門、隅櫓、控塀などが建築された。",
+          "南北朝時代、南朝方の武将であった河野氏の砦のひとつとして、土肥義昌が南朝：延元2年/北朝：建武4年（1337年）に川之江城を築いた。",
+          "しかし南朝：興国3年/北朝：暦応5年・康永元年（1342年）に細川頼春の攻撃を受けて落城、土肥義昌は討ち死を遂げた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "昭和59年（1984年）に川之江市制施行30周年記念事業の一環として城山公園整備事業が行われ、本丸跡に天守、涼櫓、櫓門、隅櫓、控塀などが建築された。",
+          "犬山城天守を模した天守であり、その他の石垣や櫓、城門等も史実に即したものではなく、当時の名残を留めるものは、模擬天守の石垣の周囲に残存する僅かな石垣だけである。",
+          "城地の主要部分は石垣が配されており、加藤嘉明再建時のものと見られる。",
+          "また、山を区画するように堀切や竪堀も存在し、これらは中世期の名残と推測される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110779552,
+        "schoolConnections": [
+          {
+            "evidence": "伊予・讃岐・土佐・阿波を結ぶ交通の要衝である川之江の鷲尾山山頂に位置した川之江城は、南北朝時代から戦国時代にかけての城であり、別名仏殿城といわれるように本来は仏閣であった。",
+            "topic": "南北朝の動乱"
+          },
+          {
+            "evidence": "伊予・讃岐・土佐・阿波を結ぶ交通の要衝である川之江の鷲尾山山頂に位置した川之江城は、南北朝時代から戦国時代にかけての城であり、別名仏殿城といわれるように本来は仏閣であった。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "天正13年（1585年）6月16日、豊臣秀吉の四国平定軍が四国へ侵攻を開始（四国攻め）。",
+            "topic": "豊臣秀吉の全国統一"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110779552"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004086": {
     "area": "秋田県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004086",
     "lastChecked": "2026-12-09T14:47:44+00:00",
     "name": "三浦家住宅（秋田県秋田市金足黒川） 米蔵",
@@ -204,11 +317,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004086"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004224": {
     "area": "岩手県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004224",
     "lastChecked": "2026-12-09T14:55:03+00:00",
     "name": "旧千葉家住宅（岩手県遠野市綾織町） 稲荷社",
@@ -244,11 +359,364 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004224"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004690": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004690",
+    "lastChecked": "2026-12-09T15:03:40+00:00",
+    "name": "尾﨑家住宅（鳥取県東伯郡湯梨浜町） 仏間",
+    "nextCheck": "2026-12-11T15:03:40+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+          "尾﨑家住宅は、18世紀中期に遡る大規模な主屋をもち、仏間、土蔵群、門長屋は当地方の大規模農家の屋敷構えを伝えるものとして価値が高い。"
+        ],
+        "digest": "859808b4e0cc2cb6936cc73d3dc21ee65c15791d964bdcfc0e218bf5018b7248",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+          "尾﨑家住宅は、18世紀中期に遡る大規模な主屋をもち、仏間、土蔵群、門長屋は当地方の大規模農家の屋敷構えを伝えるものとして価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+          "主屋と同時期に作庭された庭「松甫園」は名勝に指定されている。",
+          "主屋は、土間の独立柱など古い形式を残す一方、庭に面して数寄屋座敷を持つなど新しい要素も見られ、当地方の農家住宅の発展過程を示す。",
+          "尾﨑家住宅は、18世紀中期に遡る大規模な主屋をもち、仏間、土蔵群、門長屋は当地方の大規模農家の屋敷構えを伝えるものとして価値が高い。"
+        ],
+        "officialFields": {
+          "building": "仏間",
+          "date": "18世紀中期、昭和4年移築",
+          "era": "江戸中期",
+          "structure": "桁行12.4m、梁間10.1m、入母屋造、南面便所付、東面離れ及び渡廊下附属、桟瓦葺",
+          "year": "1701-1800、1929移築"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004690",
+        "schoolConnections": [
+          {
+            "evidence": "尾﨑家は、室町時代に宇野に入り、近世には庄屋を勤め、18世紀中期に現在の敷地に移転し、主屋、仏間、門長屋、土蔵群を新築した。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004690"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004887": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004887",
+    "lastChecked": "2026-12-09T15:07:30+00:00",
+    "name": "旧長谷川家住宅（三重県松阪市魚町） 新蔵",
+    "nextCheck": "2026-12-11T15:07:30+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋の中心部と大蔵が江戸時代中期に建てられ,その後,両側の敷地を順次取得して拡張するとともに,座敷の増築や,土蔵群の建築が行われ,明治期には背面側の広大な敷地を購入し,庭園が築かれた。",
+          "旧長谷川家住宅は,江戸時代中期に遡る主屋の主体部を中核として,家業の隆盛とともに拡張と充実を遂げた大型の町家建築で,豪壮な屋敷構え全体が良好に保存されている。"
+        ],
+        "digest": "01547f0bd4e885f691411d9ff9f445c94a96dea07827121ceebec92a40f9a1a5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋の中心部と大蔵が江戸時代中期に建てられ,その後,両側の敷地を順次取得して拡張するとともに,座敷の増築や,土蔵群の建築が行われ,明治期には背面側の広大な敷地を購入し,庭園が築かれた。",
+          "旧長谷川家住宅は,江戸時代中期に遡る主屋の主体部を中核として,家業の隆盛とともに拡張と充実を遂げた大型の町家建築で,豪壮な屋敷構え全体が良好に保存されている。",
+          "伊勢における江戸店持ち商人の住宅の発展過程が明瞭に理解される遺構として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋の中心部と大蔵が江戸時代中期に建てられ,その後,両側の敷地を順次取得して拡張するとともに,座敷の増築や,土蔵群の建築が行われ,明治期には背面側の広大な敷地を購入し,庭園が築かれた。",
+          "旧長谷川家住宅は,江戸時代中期に遡る主屋の主体部を中核として,家業の隆盛とともに拡張と充実を遂げた大型の町家建築で,豪壮な屋敷構え全体が良好に保存されている。",
+          "伊勢における江戸店持ち商人の住宅の発展過程が明瞭に理解される遺構として価値が高い。"
+        ],
+        "officialFields": {
+          "building": "新蔵",
+          "date": "享保20",
+          "era": "江戸中期",
+          "structure": "土蔵造、桁行7.1m、梁間5.4m、二階建、切妻造、南面下屋附属、桟瓦葺",
+          "year": "1735"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004887",
+        "schoolConnections": [
+          {
+            "evidence": "主屋の中心部と大蔵が江戸時代中期に建てられ,その後,両側の敷地を順次取得して拡張するとともに,座敷の増築や,土蔵群の建築が行われ,明治期には背面側の広大な敷地を購入し,庭園が築かれた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004887"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004961": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004961",
+    "lastChecked": "2026-12-09T15:09:13+00:00",
+    "name": "旧奈良監獄 夜間寝房（第四寮）",
+    "nextCheck": "2026-12-11T15:09:13+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "6c918b4152ee8fedf5f9cc7afa39fe2b91cfc9756725c657b07704f64d656864",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "中核となる建物群は,ロマネスクを基調とした煉瓦壁の外観で統一され,左右対称の整然とした計画で配置されており,意匠的にも優れている。",
+          "明治政府が刑事施設の国際標準化を目指して計画した監獄の希少な遺構として歴史的価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "中核となる建物群は,ロマネスクを基調とした煉瓦壁の外観で統一され,左右対称の整然とした計画で配置されており,意匠的にも優れている。",
+          "明治政府が刑事施設の国際標準化を目指して計画した監獄の希少な遺構として歴史的価値が高い。"
+        ],
+        "officialFields": {
+          "building": "夜間寝房(第四寮)",
+          "date": "明治41",
+          "era": "明治",
+          "structure": "煉瓦造、建築面積732.77m2、二階建、北東面渡廊下附属、煉瓦造、建築面積34.88m2、二階建、地下一階、桟瓦葺",
+          "year": "1908"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004961",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004961"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005302": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005302",
+    "lastChecked": "2026-12-09T15:15:35+00:00",
+    "name": "犬伏家住宅 機械工場",
+    "nextCheck": "2026-12-11T15:15:35+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "藍の取引により財を築き,江戸時代後期から薬の製造・販売を営んだ。",
+          "吉野川の改修工事で敷地の一部が堤防用地となったため敷地を造成し,昭和6年から18年までに全体を建て替えた。"
+        ],
+        "digest": "6d9e41309ee2d2b6d75b3569de55b6458534d95f6666d4139b942bedacb335f7",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "藍の取引により財を築き,江戸時代後期から薬の製造・販売を営んだ。",
+          "吉野川の改修工事で敷地の一部が堤防用地となったため敷地を造成し,昭和6年から18年までに全体を建て替えた。",
+          "主屋の二階を積極的に居室化し,平面計画や構造技術においても近代的特徴を示す。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋の二階を積極的に居室化し,平面計画や構造技術においても近代的特徴を示す。",
+          "周囲より一段高く宅地を造成し,主屋を中心に土蔵群で囲む屋敷構えや,本瓦葺の多用など当地域の伝統を継承している。",
+          "宅地内の井戸等のほか,土地を併せて指定して保存を図る。"
+        ],
+        "officialFields": {
+          "building": "機械工場",
+          "date": "昭和7年",
+          "era": "昭和",
+          "structure": "土蔵造、建築面積九三・一〇平方メートル、二階建、本瓦葺",
+          "year": "1932"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005302",
+        "schoolConnections": [
+          {
+            "evidence": "藍の取引により財を築き,江戸時代後期から薬の製造・販売を営んだ。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005302"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1750": {
+    "area": "京都府",
+    "attempts": 0,
+    "id": "facility:bunka-401-1750",
+    "name": "芝ヶ原古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8A%9D%E3%83%B6%E5%8E%9F%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「芝ヶ原古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1986年（昭和61年）に宅地開発に先立つ発掘調査が実施されている。",
+          "木棺内からは銅鏡・銅釧・玉類などの副葬品が出土しており、特に銅釧の出土は珍しい例として注目される（または3世紀前半）頃と推定される。",
+          "芝ヶ原古墳 - 1989年（平成元年）9月6日指定、2012年（平成24年）1月24日に史跡範囲の追加指定。"
+        ],
+        "digest": "a1b0270fbc43c46dced49f820de0f9b3a179230e4a5a6dd42a1d2212480d8de5",
+        "historyEvidence": [
+          "芝ヶ原古墳（しばがはらこふん、芝ケ原古墳/芝ヶ原12号墳）は、京都府城陽市寺田大谷にある古墳。",
+          "久津川古墳群（うち芝ヶ原古墳群）を構成する古墳の1つ。",
+          "京都府南部、城陽市北部の丘陵上に築造された古墳である。",
+          "一帯では久津川車塚古墳を始めとする久津川古墳群が分布し、その支群の芝ヶ原古墳群を構成する古墳の1つ（芝ヶ原12号墳）になる。",
+          "1986年（昭和61年）に宅地開発に先立つ発掘調査が実施されている。",
+          "墳丘の段築は認められておらず、墳丘外表で葺石は認められていない。",
+          "木棺内からは銅鏡・銅釧・玉類などの副葬品が出土しており、特に銅釧の出土は珍しい例として注目される（または3世紀前半）頃と推定される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳丘の段築は認められておらず、墳丘外表で葺石は認められていない。",
+          "木棺内からは銅鏡・銅釧・玉類などの副葬品が出土しており、特に銅釧の出土は珍しい例として注目される（または3世紀前半）頃と推定される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110412928,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110412928"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1967": {
+    "area": "奈良県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1967",
+    "name": "額田部窯跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%A1%8D%E7%94%B0%E9%83%A8%E7%AA%AF%E8%B7%A1",
+        "credit": "日本語版Wikipedia「額田部窯跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1928年（昭和3年）に、額安寺五輪塔（重要文化財）の西約30mの地点で発見された。",
+          "出土遺物から鎌倉時代の瓦窯と判明し、鎌倉時代に額安寺が再興された際に瓦を焼いたとみられている。"
+        ],
+        "digest": "5662d75f38e0f6212519b3fcf0fe0f1162bb4e4f139f276b1fb825392b1dc5a8",
+        "historyEvidence": [
+          "1928年（昭和3年）に、額安寺五輪塔（重要文化財）の西約30mの地点で発見された。",
+          "出土遺物から鎌倉時代の瓦窯と判明し、鎌倉時代に額安寺が再興された際に瓦を焼いたとみられている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "出土遺物から鎌倉時代の瓦窯と判明し、鎌倉時代に額安寺が再興された際に瓦を焼いたとみられている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 78553799,
+        "schoolConnections": [
+          {
+            "evidence": "出土遺物から鎌倉時代の瓦窯と判明し、鎌倉時代に額安寺が再興された際に瓦を焼いたとみられている。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=78553799"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2190": {
+    "area": "島根県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2190",
+    "name": "荒島古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B3%B6%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「荒島古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "荒島古墳群（あらしまこふんぐん）は島根県安来市に所在する弥生時代後期から古墳時代前期にかけての古墳群。"
+        ],
+        "digest": "c379b87acc2364fa6da1ec81fb4bcf486d6f2960f329ac4510c693d106b45b3c",
+        "historyEvidence": [
+          "荒島古墳群（あらしまこふんぐん）は島根県安来市に所在する弥生時代後期から古墳時代前期にかけての古墳群。",
+          "荒島古墳群は造山古墳群の1-4号墳、大成古墳、塩津山墳墓群の1-11号墳を包含する古墳群である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110018647,
+        "schoolConnections": [
+          {
+            "evidence": "荒島古墳群（あらしまこふんぐん）は島根県安来市に所在する弥生時代後期から古墳時代前期にかけての古墳群。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "荒島古墳群（あらしまこふんぐん）は島根県安来市に所在する弥生時代後期から古墳時代前期にかけての古墳群。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110018647"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-785": {
+    "area": "神奈川県",
+    "attempts": 0,
+    "id": "facility:bunka-401-785",
+    "name": "寸沢嵐石器時代遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AF%B8%E6%B2%A2%E5%B5%90%E7%9F%B3%E5%99%A8%E6%99%82%E4%BB%A3%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「寸沢嵐石器時代遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "寸沢嵐石器時代遺跡（すわらしせっきじだいいせき/すあらしせっきじだいいせき）は、神奈川県相模原市緑区寸沢嵐にある縄文時代中期末（約4500～4000年前）の集落遺跡。",
+          "近隣での敷石建物の最初の発見は、1924年（大正13年）10月に発見された東京都町田市にある高ヶ坂石器時代遺跡で、神奈川県内では初めてとなる縄文時代中期の寸沢嵐石器時代遺跡の発見は敷石建物研究の黎明期にあたり、関東地方の典型的な敷石建物として考古学研究史の上で欠くことのできない重要な遺跡といえる。"
+        ],
+        "digest": "dbcea84bb8184dfb82586d111e73eaa803b45895cbb0761ebf50376868ce4d7a",
+        "historyEvidence": [
+          "サムネイル|250px|right|寸沢嵐石器時代遺跡の柄鏡形竪穴建物（敷石建物）遺構。",
+          "寸沢嵐石器時代遺跡（すわらしせっきじだいいせき/すあらしせっきじだいいせき）は、神奈川県相模原市緑区寸沢嵐にある縄文時代中期末（約4500～4000年前）の集落遺跡。",
+          "サムネイル|250px|right|遺構保存建屋の外観。",
+          "発見当初は十分に遺跡に関する研究が進んでおらず、石器時代の遺跡と考えられたため名称に「石器時代」遺跡と命名されたが、後に遺跡の大部分は縄文期の遺跡と判明した。",
+          "近隣での敷石建物の最初の発見は、1924年（大正13年）10月に発見された東京都町田市にある高ヶ坂石器時代遺跡で、神奈川県内では初めてとなる縄文時代中期の寸沢嵐石器時代遺跡の発見は敷石建物研究の黎明期にあたり、関東地方の典型的な敷石建物として考古学研究史の上で欠くことのできない重要な遺跡といえる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "サムネイル|250px|right|寸沢嵐石器時代遺跡の柄鏡形竪穴建物（敷石建物）遺構。",
+          "サムネイル|250px|right|遺構保存建屋の外観。",
+          "発見された敷石建物跡は東西に約5.1メートル、南北に約4.5メートルの楕円形の主体部（より細かくは長径4.3メートル、短径3.3メートルの主体部と北東部に幅0.8メートル、長さ1.4メートルの張り出し部分）からなり、床には20～50cmの平らな河原石が敷き詰められ、その間に小石を詰めて固めて作られている。",
+          "敷石建物跡の遺跡からは多くの遺物も見つかっており、石斧、石器、土器などが出土している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109974751,
+        "schoolConnections": [
+          {
+            "evidence": "寸沢嵐石器時代遺跡（すわらしせっきじだいいせき/すあらしせっきじだいいせき）は、神奈川県相模原市緑区寸沢嵐にある縄文時代中期末（約4500～4000年前）の集落遺跡。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109974751"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hk-directory-20261209-115": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-115",
     "lastChecked": "2026-12-09T14:54:48+00:00",
     "name": "羅臼町郷土資料館",
@@ -269,11 +737,13 @@
         "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:m-20261209-kamakura": {
     "area": "神奈川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m-20261209-kamakura",
     "lastChecked": "2026-12-09T14:48:41+00:00",
     "name": "鎌倉歴史文化交流館",
@@ -298,11 +768,13 @@
         "url": "https://www.city.kamakura.kanagawa.jp/kyouiku/bunka/muryou.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m-site-katsunoo": {
     "area": "佐賀県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m-site-katsunoo",
     "lastChecked": "2026-12-09T14:59:49+00:00",
     "name": "鳥栖市立図書館 2階 勝尾城筑紫氏遺跡常設展示",
@@ -330,11 +802,13 @@
         "url": "https://www.city.tosu.lg.jp/soshiki/13/99070.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3743": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3743",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "掛橋坂",
@@ -347,11 +821,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4720/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4147": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4147",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "十石坂観音堂",
@@ -364,6 +840,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5113/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

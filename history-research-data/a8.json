@@ -1,11 +1,12 @@
 {
   "castle:dir-JMH-012335-0018": {
     "area": "北海道",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-012335-0018",
-    "lastChecked": "2026-12-09T14:56:48+00:00",
+    "lastChecked": "2026-12-09T15:01:24+00:00",
     "name": "館山チャシ",
-    "nextCheck": "2026-12-09T15:56:48+00:00",
+    "nextCheck": "2026-12-17T15:01:24+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -21,13 +22,21 @@
         "requestedUrl": "https://www.city.date.hokkaido.jp/kyoiku/detail/00001368.html",
         "status": "directory_only",
         "url": "https://www.city.date.hokkaido.jp/kyoiku/detail/00001368.html"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://www.city.date.hokkaido.jp/hotnews/files/00001300/00001368/4.pdf",
+        "status": "non_html_manual",
+        "url": "https://www.city.date.hokkaido.jp/hotnews/files/00001300/00001368/4.pdf"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-064025-0023": {
     "area": "山形県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-064025-0023",
     "lastChecked": "2026-12-09T14:55:37+00:00",
     "name": "荒砥城址",
@@ -39,13 +48,36 @@
         "requestedUrl": "https://www.town.shirataka.lg.jp/1271.htm",
         "status": "directory_only",
         "url": "https://www.town.shirataka.lg.jp/1271.htm"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8D%92%E7%A0%A5%E5%9F%8E_%28%E5%87%BA%E7%BE%BD%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「荒砥城 (出羽国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "0f34c56d40764d84f104692db5e4e8c18575f0ed2b9035c83e8d7c85252ad02a",
+        "historyEvidence": [
+          "八乙女神社 - 階段の途中には井戸跡もある。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "八乙女神社 - 階段の途中には井戸跡もある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98642455,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98642455"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-083101-0006": {
     "area": "茨城県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-083101-0006",
     "lastChecked": "2026-12-09T14:56:24+00:00",
     "name": "下圷館跡",
@@ -70,15 +102,17 @@
         "url": "https://www.town.shirosato.lg.jp/kyouikuiinkai/bunkazai-shiryoukan/machishitei-bukazai/shiseki/page000050.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-102067-0054": {
     "area": "群馬県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-102067-0054",
-    "lastChecked": "2026-12-09T14:58:20+00:00",
+    "lastChecked": "2026-12-09T15:01:48+00:00",
     "name": "小沢城跡",
-    "nextCheck": "2026-12-09T15:58:20+00:00",
+    "nextCheck": "2026-12-17T15:01:48+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -94,13 +128,25 @@
         "requestedUrl": "https://www.city.numata.gunma.jp/kyouiku/bunkazai/ichiran/shi/index.html",
         "status": "directory_only",
         "url": "https://www.city.numata.gunma.jp/kyouiku/bunkazai/ichiran/shi/index.html"
+      },
+      {
+        "digest": "91ed4319662a892741c5b957471aee92f4bdd1654d3342eea82d6f2417c95faf",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.numata.gunma.jp/kyouiku/bunkazai/ichiran/shi/1000882.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "小沢城跡｜沼田市公式ホームページ",
+        "url": "https://www.city.numata.gunma.jp/kyouiku/bunkazai/ichiran/shi/1000882.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-103616-0028": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-103616-0028",
     "lastChecked": "2026-12-09T14:55:37+00:00",
     "name": "春秋館跡",
@@ -117,11 +163,13 @@
         "url": "https://www.town.shimonita.lg.jp/kyouiku/m02/m06/17.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202037-0058": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202037-0058",
     "lastChecked": "2026-12-09T14:55:50+00:00",
     "name": "岡城跡",
@@ -138,13 +186,39 @@
         "requestedUrl": "https://www.city.ueda.nagano.jp/uploaded/attachment/83335.pdf",
         "status": "non_html_manual",
         "url": "https://www.city.ueda.nagano.jp/uploaded/attachment/83335.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%9F%8E_%28%E4%BF%A1%E6%BF%83%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「岡城 (信濃国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "83c42db7ed15c50bdbddbbff25d9d9e03e25f0a6cd1a1545219d0dce77030211",
+        "historyEvidence": [
+          "築城年月は記録が現存しないことから不詳である。",
+          "岡城の南東約5kmに武田氏が岡城建設前まで重要拠点として使用していた塩田城があるが、永禄年間初期から文献に登場しなくなり岡城の名が見えてくるので、築城時期はその頃と思われる。",
+          "岡城は輪郭式の平山城で台地上にあり、浦野川を背にして本曲輪の三方を外郭が囲う形である。",
+          "東西及び北側に甲州流築城術の特徴である丸馬出しと三日月堀を備え、南側は断崖となっている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "岡城は輪郭式の平山城で台地上にあり、浦野川を背にして本曲輪の三方を外郭が囲う形である。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98875971,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98875971"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-204145-0001": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-204145-0001",
     "lastChecked": "2026-12-09T14:57:55+00:00",
     "name": "左京城山の山城",
@@ -164,11 +238,13 @@
         "url": "https://www.vill.yasuoka.nagano.jp/docs/2498.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-221309-0071": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-221309-0071",
     "lastChecked": "2026-12-09T14:39:47+00:00",
     "name": "佐久城跡",
@@ -181,11 +257,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BD%90%E4%B9%85%E5%9F%8E%E8%B7%A1%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-2404": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-2404",
     "lastChecked": "2026-12-09T14:34:11+00:00",
     "name": "敷山城跡",
@@ -203,11 +281,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%95%B7%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E5%B1%B1%E5%8F%A3%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004113": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004113",
     "lastChecked": "2026-12-09T14:48:02+00:00",
     "name": "旧手宮鉄道施設 機関車庫三号",
@@ -219,11 +299,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004113"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004117": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004117",
     "lastChecked": "2026-12-09T14:48:07+00:00",
     "name": "旧手宮鉄道施設 擁壁",
@@ -235,11 +317,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004117"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004514": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004514",
     "lastChecked": "2026-12-09T14:58:56+00:00",
     "name": "明治神宮宝物殿 事務所",
@@ -279,38 +363,216 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004514"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-1000": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-1000",
+    "lastChecked": "2026-12-09T15:21:37+00:00",
+    "name": "松下家住宅（長野県下伊那郡大鹿村） 主屋",
+    "nextCheck": "2026-12-11T15:21:37+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "d77c66410c7c2061588e1a8da6b79dfd60a7f137656b63ed20d1d8ef38bfdee2",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "梁は非常に長大で家の端から端まで一本で通したところもある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "梁は非常に長大で家の端から端まで一本で通したところもある。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "文政3",
+          "era": "江戸後期",
+          "structure": "桁行14.6m、梁間15.8m、一部二階、切妻造、妻入、中央部 越屋根、 鉄板葺、南面・東面及び北面庇付、桟瓦及び鉄板葺、便所二所附属",
+          "year": "1820"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/1000",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1000"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3790": {
+    "area": "岐阜県",
+    "attempts": 0,
+    "id": "facility:bunka-102-3790",
+    "name": "美濃橋",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E6%BF%83%E6%A9%8B",
+        "credit": "日本語版Wikipedia「美濃橋」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "2012年（平成24年）から耐震診断を含む詳細調査が行われ、2016年（平成28年）から5ヵ年かけて修復工事が実施された。",
+          "供用開始：1916年（大正5年）8月"
+        ],
+        "digest": "80ef904ee073bb43e79daa66e7fc4760e471002424f2ece6f153aaf0455e7a5d",
+        "historyEvidence": [
+          "設計・建築は、岐阜県出身の建築技師、戸谷亥名蔵。",
+          "2012年（平成24年）から耐震診断を含む詳細調査が行われ、2016年（平成28年）から5ヵ年かけて修復工事が実施された。",
+          "供用開始：1916年（大正5年）8月"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107264618,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107264618"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1288": {
+    "area": "岐阜県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1288",
+    "name": "老洞・朝倉須恵器窯跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%80%81%E6%B4%9E%E3%83%BB%E6%9C%9D%E5%80%89%E9%A0%88%E6%81%B5%E5%99%A8%E7%AA%AF%E8%B7%A1",
+        "credit": "日本語版Wikipedia「老洞・朝倉須恵器窯跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "昭和42年（1967年）朝倉古窯跡から美濃国の刻印のある須恵器が発見される。",
+          "さらに昭和52年（1977年）11月に地元の中学生が老洞で美濃国の文字がある須恵器の陶片を発見した。",
+          "これらは7世紀末から8世紀前半の飛鳥時代後期から奈良時代初頭にかけて稼働していたとみられ、老洞古窯群においては最も古い窯が3号窯で、その後1号窯、2号窯の順に構築されたことが判明している。",
+          "これらの出土品は平成5年（1999年）に重要文化財（考古資料）に指定され、岐阜市歴史博物館で保管されている。"
+        ],
+        "digest": "bf90359c03ba0baee0f947744d0eaf516583bcf874e771de1e37f0c754f5c9d0",
+        "historyEvidence": [
+          "昭和42年（1967年）朝倉古窯跡から美濃国の刻印のある須恵器が発見される。",
+          "さらに昭和52年（1977年）11月に地元の中学生が老洞で美濃国の文字がある須恵器の陶片を発見した。",
+          "これらは7世紀末から8世紀前半の飛鳥時代後期から奈良時代初頭にかけて稼働していたとみられ、老洞古窯群においては最も古い窯が3号窯で、その後1号窯、2号窯の順に構築されたことが判明している。",
+          "出土品の大半は須恵器の坏であるが、壺、甕などのほか、一部土師器もみられ出土物はすべて合わせると7万点を超える。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "出土品の大半は須恵器の坏であるが、壺、甕などのほか、一部土師器もみられ出土物はすべて合わせると7万点を超える。",
+          "この窯で生産された美濃国の刻印のある陶器は平城京や藤原京のほか美濃国分寺や伊勢斎宮跡、愛知県、大阪府、長野県常川遺跡でも出土している。",
+          "刻印須恵器の出土から朝廷向けに生産された美濃国衙と関係の深い施設であったとみられる。",
+          "窯跡のうち老洞一号窯跡からは刻印のある須恵器が1300点ほど出土し、さらに刻印に用いられた印章もみつかっている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 81533882,
+        "schoolConnections": [
+          {
+            "evidence": "この窯で生産された美濃国の刻印のある陶器は平城京や藤原京のほか美濃国分寺や伊勢斎宮跡、愛知県、大阪府、長野県常川遺跡でも出土している。",
+            "topic": "律令国家と地方支配"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=81533882"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1355": {
+    "area": "静岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1355",
+    "name": "賤機山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%B3%A4%E6%A9%9F%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「賤機山古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "江戸時代に石室・石棺が発見され、1949年（昭和24年）以降に発掘調査が実施されている。",
+          "築造時期は、古墳時代後期の6世紀後半（須恵器TK43型式期）頃と推定され、7世紀前半頃までの複数回の追葬が想定される。"
+        ],
+        "digest": "25c3019a34413abb4e3945e69b51d8f5be4a5e026c9a9e453d5f71649cbe8869",
+        "historyEvidence": [
+          "賤機山古墳（しずはたやまこふん、賤機山3号墳）は、静岡県静岡市葵区宮ヶ崎町にある古墳。",
+          "静岡県中部、静岡平野北東部の安倍川沿いに突き出した舌状丘陵（賤機丘陵）の先端部（標高約50メートル・比高約30メートル）に単独で築造された古墳である。",
+          "丘陵上には一本松古墳（1号墳）・麓山神社後古墳（2号墳）などが分布し、賤機山古墳群を構成する。",
+          "江戸時代に石室・石棺が発見され、1949年（昭和24年）以降に発掘調査が実施されている。",
+          "築造時期は、古墳時代後期の6世紀後半（須恵器TK43型式期）頃と推定され、7世紀前半頃までの複数回の追葬が想定される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "江戸時代に石室・石棺が発見され、1949年（昭和24年）以降に発掘調査が実施されている。",
+          "墳丘構築前には特に南側で大規模な造成を行い、急傾斜地に平坦面が整地されている。",
+          "墳丘外表では段築・葺石は認められていない。",
+          "墳丘裾部では、南側で直径40センチメートル程度の角礫を3段積む外護列石が認められているが、全周するかは明らかでない。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110680061,
+        "schoolConnections": [
+          {
+            "evidence": "築造時期は、古墳時代後期の6世紀後半（須恵器TK43型式期）頃と推定され、7世紀前半頃までの複数回の追葬が想定される。",
+            "topic": "古墳時代の社会"
+          },
+          {
+            "evidence": "江戸時代に石室・石棺が発見され、1949年（昭和24年）以降に発掘調査が実施されている。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110680061"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:hist-20261209-ito-home": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-ito-home",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "伊藤博文旧宅",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-043": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-043",
-    "lastChecked": "2026-12-09T14:43:04+00:00",
+    "lastChecked": "2026-12-09T15:00:47+00:00",
     "name": "木古内町郷土資料館「いかりん館」",
-    "nextCheck": "2026-12-11T14:43:04+00:00",
+    "nextCheck": "2026-12-13T15:00:47+00:00",
     "observations": [
       {
         "discovered": [],
         "requestedUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html",
         "status": "directory_only",
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kikonai.hokkaido.jp/",
+        "status": "directory_only",
+        "url": "https://www.town.kikonai.hokkaido.jp/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1043": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1043",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "割野遺跡",
@@ -323,11 +585,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1906/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2751": {
     "area": "栃木県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2751",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "旧黒田原駅舎瓦",
@@ -340,11 +604,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3744/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3505": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3505",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "三百田氏住宅",
@@ -357,11 +623,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4486/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-396": {
     "area": "広島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-396",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "旧尾道商業会議所（尾道商業会議所記念館）",
@@ -374,11 +642,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1268/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4522": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4522",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "鑑内橋",
@@ -391,6 +661,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5482/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

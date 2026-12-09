@@ -2,6 +2,7 @@
   "castle:259": {
     "area": "ドイツ",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:259",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "ハイデルベルク城",
@@ -12,30 +13,66 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%8F%E3%82%A4%E3%83%87%E3%83%AB%E3%83%99%E3%83%AB%E3%82%AF%E5%9F%8E%22+%E3%83%89%E3%82%A4%E3%83%84&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%A4%E3%83%87%E3%83%AB%E3%83%99%E3%83%AB%E3%82%AF%E5%9F%8E",
+        "credit": "日本語版Wikipedia「ハイデルベルク城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1689年にルイ14世の軍によって破壊され、1693年に一部だけが修復された。"
+        ],
+        "digest": "4bf37571d5702a7a89cd63829fcbbfe19bb58b5a8b1b8bae2d35a78fbd14b744",
+        "historyEvidence": [
+          "プファルツ継承戦争で破壊されるまで、この城はプファルツ選帝侯の居城であった。",
+          "1689年にルイ14世の軍によって破壊され、1693年に一部だけが修復された。",
+          "この城趾はアルプスの北側で最も重要なルネサンス建築の遺構を含んでいる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "この城趾はアルプスの北側で最も重要なルネサンス建築の遺構を含んでいる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110154225,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110154225"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-033057-0024": {
     "area": "岩手県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-033057-0024",
-    "lastChecked": "2026-12-09T14:38:39+00:00",
+    "lastChecked": "2026-12-09T15:01:06+00:00",
     "name": "煙山館跡",
-    "nextCheck": "2026-12-11T14:38:39+00:00",
+    "nextCheck": "2026-12-13T15:01:06+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E7%85%99%E5%B1%B1%E9%A4%A8%E8%B7%A1%22+%E5%B2%A9%E6%89%8B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.town.yahaba.iwate.jp/soshiki/kyouiku/manabi/2016021600011/",
+        "status": "access_restricted",
+        "url": "https://www.town.yahaba.iwate.jp/soshiki/kyouiku/manabi/2016021600011/"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-072044-0182": {
     "area": "福島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-072044-0182",
     "lastChecked": "2026-12-09T14:48:38+00:00",
     "name": "大館城跡",
@@ -45,13 +82,57 @@
         "requestedUrl": "https://www.city.iwaki.lg.jp/www/contents/1001000004837/simple/bunkazai.csv",
         "status": "non_html_manual",
         "url": "https://www.city.iwaki.lg.jp/www/contents/1001000004837/simple/bunkazai.csv"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A4%A8%E5%9F%8E_%28%E9%99%B8%E5%A5%A5%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「大館城 (陸奥国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "大館城（おおだてじょう）あるいは大館は、福島県いわき市の内郷御台境町・好間町下好間にかけてあった室町時代から戦国時代の日本の城。",
+          "16世紀初頭にこの城付近の地名として「平」が現れてからは平城（たいらじょう）や平大館のように呼ばれたと想定される。",
+          "1980年代末ごろから、江戸時代の磐城平城（いわきたいらじょう）と区別・対比するため、飯野平城（いいのたいらじょう）の名称が大館（城）のほかに使われるようになる（なお、現在の地名での平には位置していない）。",
+          "正確な築城者・築城年代（時期）は不明だが、岩城氏（海道平氏）の庶流の白土隆弘（岩城常朝）が築いたという伝承が正しいとすると、14世紀後半ないし15世紀初頭ということになる。",
+          "いずれにせよ、文安4年10月20日（1447年11月28日）付の「刑部大輔昌隆押書」という文書に「大館」が現れるので、築城時期はそれ以前である。",
+          "自治体資料や観光関係施設などの案内で、文明15年（1483年）築城とする説が見うけられるが、大館を岩城氏惣領・当主の居城とした後、あるいは居城とするに際して行われた増改築などを誤伝したものであろう。"
+        ],
+        "digest": "96dee6b96644de7aac520bd4b05fe15967e051c155298096c447fb8221531d77",
+        "historyEvidence": [
+          "大館城（おおだてじょう）あるいは大館は、福島県いわき市の内郷御台境町・好間町下好間にかけてあった室町時代から戦国時代の日本の城。",
+          "16世紀初頭にこの城付近の地名として「平」が現れてからは平城（たいらじょう）や平大館のように呼ばれたと想定される。",
+          "1980年代末ごろから、江戸時代の磐城平城（いわきたいらじょう）と区別・対比するため、飯野平城（いいのたいらじょう）の名称が大館（城）のほかに使われるようになる（なお、現在の地名での平には位置していない）。",
+          "正確な築城者・築城年代（時期）は不明だが、岩城氏（海道平氏）の庶流の白土隆弘（岩城常朝）が築いたという伝承が正しいとすると、14世紀後半ないし15世紀初頭ということになる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110901127,
+        "schoolConnections": [
+          {
+            "evidence": "大館城（おおだてじょう）あるいは大館は、福島県いわき市の内郷御台境町・好間町下好間にかけてあった室町時代から戦国時代の日本の城。",
+            "topic": "室町時代の社会"
+          },
+          {
+            "evidence": "大館城（おおだてじょう）あるいは大館は、福島県いわき市の内郷御台境町・好間町下好間にかけてあった室町時代から戦国時代の日本の城。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "常隆以降は、代々の岩城氏当主の居城として受け継がれることになるが、関ヶ原の戦い後に岩城氏は改易・所領没収され、かわって1602年（慶長7年）に鳥居忠政が10万石で入部し、大館城の新たな城主となった。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110901127"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-142051-0019": {
     "area": "神奈川県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-142051-0019",
     "lastChecked": "2026-12-09T14:59:07+00:00",
     "name": "大庭城跡",
@@ -69,13 +150,36 @@
         "requestedUrl": "https://www.city.fujisawa.kanagawa.jp/bunkazai/kyoiku/bunka/bunkazai/mokuroku.html",
         "status": "directory_only",
         "url": "https://www.city.fujisawa.kanagawa.jp/bunkazai/kyoiku/bunka/bunkazai/mokuroku.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%BA%AD%E5%9F%8E",
+        "credit": "日本語版Wikipedia「大庭城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "f1ba37c19d1de35345af473ac7baa6fc7acf5fb34ce21ac7b247a4c6371e3c63",
+        "historyEvidence": [
+          "城跡には現在も多くの遺構が残り、大庭城址公園として整備されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "城跡には現在も多くの遺構が残り、大庭城址公園として整備されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 101282824,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=101282824"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-162094-0007": {
     "area": "富山県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-162094-0007",
     "lastChecked": "2026-12-09T14:59:36+00:00",
     "name": "今石動寺城跡",
@@ -98,11 +202,13 @@
         "url": "https://www.city.oyabe.toyama.jp/bunkasports/1002986/1002987/1002991.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-202037-0057": {
     "area": "長野県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-202037-0057",
     "lastChecked": "2026-12-09T14:55:50+00:00",
     "name": "天白城跡",
@@ -121,11 +227,13 @@
         "url": "https://www.city.ueda.nagano.jp/uploaded/attachment/83335.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-322075-0030": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-322075-0030",
     "lastChecked": "2026-12-09T14:48:30+00:00",
     "name": "本明城跡",
@@ -138,15 +246,17 @@
         "url": "https://www.city.gotsu.lg.jp/soshiki/29/4429.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-352110-0012": {
     "area": "山口県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-352110-0012",
-    "lastChecked": "2026-12-09T14:59:29+00:00",
+    "lastChecked": "2026-12-09T15:01:46+00:00",
     "name": "泊台場跡",
-    "nextCheck": "2026-12-09T15:59:29+00:00",
+    "nextCheck": "2026-12-17T15:01:46+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -162,13 +272,25 @@
         "requestedUrl": "https://www.city.nagato.yamaguchi.jp/soshiki/63/23176.html",
         "status": "directory_only",
         "url": "https://www.city.nagato.yamaguchi.jp/soshiki/63/23176.html"
+      },
+      {
+        "digest": "eea1188b2fb6ff80d2540b94dbb17677691be7873be4b9d32cbf38aeba317a11",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.nagato.yamaguchi.jp/soshiki/63/24846.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "泊台場跡 - 長門市ホームページ",
+        "url": "https://www.city.nagato.yamaguchi.jp/soshiki/63/24846.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-tourist-190": {
     "area": "愛媛県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-tourist-190",
     "lastChecked": "2026-12-09T14:39:57+00:00",
     "name": "えひめこどもの城",
@@ -188,13 +310,40 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%81%88%E3%81%B2%E3%82%81%E3%81%93%E3%81%A9%E3%82%82%E3%81%AE%E5%9F%8E%22+%E6%84%9B%E5%AA%9B%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%81%88%E3%81%B2%E3%82%81%E3%81%93%E3%81%A9%E3%82%82%E3%81%AE%E5%9F%8E",
+        "credit": "日本語版Wikipedia「えひめこどもの城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "児童福祉法に基づく児童厚生施設として1998年に完成。",
+          "入園者減少による赤字のため、2006年より指定管理者制度による運営に移行する。",
+          "2018年現在「伊予鉄総合企画」が運営している。"
+        ],
+        "digest": "86eb4f2ff2e3fca2e6fca0dab9933c65929ada09264954d72f2259a87e728c4e",
+        "historyEvidence": [
+          "児童福祉法に基づく児童厚生施設として1998年に完成。",
+          "入園者減少による赤字のため、2006年より指定管理者制度による運営に移行する。",
+          "2018年現在「伊予鉄総合企画」が運営している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108106562,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108106562"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00003958": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00003958",
     "lastChecked": "2026-12-09T14:45:14+00:00",
     "name": "八ツ沢発電所施設 第四号水路橋",
@@ -206,11 +355,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003958"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004023": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004023",
     "lastChecked": "2026-12-09T14:46:55+00:00",
     "name": "旧碓氷峠鉄道施設 第六隧道",
@@ -238,11 +389,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004023"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004181": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004181",
     "lastChecked": "2026-12-09T14:48:56+00:00",
     "name": "清洲橋",
@@ -271,13 +424,40 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004181"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B4%B2%E6%A9%8B",
+        "credit": "日本語版Wikipedia「清洲橋」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "関東大震災の震災復興の一環として1928年（昭和3年）に建設され、自碇式鋼鉄製吊橋という特徴的な構造形式を採用した優美なデザインが特徴。"
+        ],
+        "digest": "063aa253e31e7ed5cb36ff0f60321bbef1f77efc5ce30727277c75cf524a0222",
+        "historyEvidence": [
+          "「清洲」という名称は公募により、建設当時の両岸である深川区清住町と日本橋区中洲町から採られた。",
+          "関東大震災の震災復興の一環として1928年（昭和3年）に建設され、自碇式鋼鉄製吊橋という特徴的な構造形式を採用した優美なデザインが特徴。",
+          "震災後の架橋を主導したのは帝都復興院橋梁課長の田中豊であり、永代橋はアメリカ人技術者の助力を得たが、清洲橋は日本人だけで設計、建設した（その橋は第二次世界大戦で破壊された後、別の橋が再建された為、現在は吊橋ではない）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "震災後の架橋を主導したのは帝都復興院橋梁課長の田中豊であり、永代橋はアメリカ人技術者の助力を得たが、清洲橋は日本人だけで設計、建設した（その橋は第二次世界大戦で破壊された後、別の橋が再建された為、現在は吊橋ではない）。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111691155,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111691155"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004287": {
     "area": "秋田県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004287",
     "lastChecked": "2026-12-09T14:55:39+00:00",
     "name": "金家住宅 洋館",
@@ -320,21 +500,158 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004287"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-401-00003933": {
+    "area": "広島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00003933",
+    "name": "甲立古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%94%B2%E7%AB%8B%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「甲立古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "広島県では第2位の規模の古墳で、4世紀後半（古墳時代前期末）頃の築造と推定される。",
+          "2008年（平成20年）に古墳として認知され、2010年度（平成22年度）以降に発掘調査が実施されている。"
+        ],
+        "digest": "627c7f3f01040cbe174d7868caf6471fcfa0cadc10ba270b27d1f4b9f4d7dacc",
+        "historyEvidence": [
+          "甲立古墳（こうたちこふん）は、広島県安芸高田市甲田町上甲立にある古墳。",
+          "広島県では第2位の規模の古墳で、4世紀後半（古墳時代前期末）頃の築造と推定される。",
+          "広島県北部、旧甲立町市街地の北西、菊山南東麓の尾根上に築造された古墳である。",
+          "2008年（平成20年）に古墳として認知され、2010年度（平成22年度）以降に発掘調査が実施されている。",
+          "墳形は前方後円形で、墳丘主軸を南北方向として前方部を南方向に向ける。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳形は前方後円形で、墳丘主軸を南北方向として前方部を南方向に向ける。",
+          "墳丘は後円部で3段築成、前方部で2段築成。",
+          "墳丘長は77.5メートルを測り、広島県内では三ツ城1号墳（東広島市、墳丘長92メートル）に次ぐ第2位の規模になる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110414188,
+        "schoolConnections": [
+          {
+            "evidence": "広島県では第2位の規模の古墳で、4世紀後半（古墳時代前期末）頃の築造と推定される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110414188"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-311": {
+    "area": "山形県",
+    "attempts": 0,
+    "id": "facility:bunka-401-311",
+    "name": "稲荷森古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E8%8D%B7%E6%A3%AE%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「稲荷森古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "山形県では最大、東北地方では第7位の規模の古墳で、4世紀末（古墳時代中期初頭）頃の築造と推定される。",
+          "1980年（昭和55年）5月24日指定。"
+        ],
+        "digest": "61080ad1786639c0891de735be3d71ec0c632d3be538854080ee8a4e2dc376d1",
+        "historyEvidence": [
+          "稲荷森古墳（いなりもりこふん）は、山形県南陽市長岡にある古墳。",
+          "山形県では最大、東北地方では第7位の規模の古墳で、4世紀末（古墳時代中期初頭）頃の築造と推定される。",
+          "山形県南部、米沢盆地北縁で吉野川右岸の長岡丘陵上において、孤立丘の丘尾を切断して築造された大型前方後円墳である。",
+          "大型古墳としては日本海側内陸部で最北に位置する。",
+          "1980年（昭和55年）5月24日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "山形県南部、米沢盆地北縁で吉野川右岸の長岡丘陵上において、孤立丘の丘尾を切断して築造された大型前方後円墳である。",
+          "墳形は前方後円形で、前方部を南南西方向に向ける。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110823617,
+        "schoolConnections": [
+          {
+            "evidence": "山形県では最大、東北地方では第7位の規模の古墳で、4世紀末（古墳時代中期初頭）頃の築造と推定される。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110823617"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-637": {
+    "area": "千葉県",
+    "attempts": 0,
+    "id": "facility:bunka-401-637",
+    "name": "弁天山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BC%81%E5%A4%A9%E5%B1%B1%E5%8F%A4%E5%A2%B3_%28%E5%AF%8C%E6%B4%A5%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「弁天山古墳 (富津市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "明治元年（1868年）に小久保藩の藩校を建設するために墳麓を削って以来、墳丘は度々改変を受けていたが、昭和2年（1927年）4月に小学校を建設するため後円部の墳頂にあった厳島神社の一部を崩した際に石室の一部が見つかり、内務省に報告された。"
+        ],
+        "digest": "b658e8174078f7911d365aeccc775c07f098f1cd765157c2924e55d76eaa51ae",
+        "historyEvidence": [
+          "弁天山古墳（べんてんやまこふん）は、千葉県富津市小久保にある前方後円墳である。",
+          "富津岬の南側の付け根に流下する小久保川・岩瀬川の下流地域に単独で存在する前方後円墳で、内裏塚古墳の南4キロメートルに位置する。",
+          "明治元年（1868年）に小久保藩の藩校を建設するために墳麓を削って以来、墳丘は度々改変を受けていたが、昭和2年（1927年）4月に小学校を建設するため後円部の墳頂にあった厳島神社の一部を崩した際に石室の一部が見つかり、内務省に報告された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "弁天山古墳（べんてんやまこふん）は、千葉県富津市小久保にある前方後円墳である。",
+          "富津岬の南側の付け根に流下する小久保川・岩瀬川の下流地域に単独で存在する前方後円墳で、内裏塚古墳の南4キロメートルに位置する。",
+          "墳丘裾に円筒埴輪が巡ることが確認されているが、形象埴輪は未確認である。",
+          "明治元年（1868年）に小久保藩の藩校を建設するために墳麓を削って以来、墳丘は度々改変を受けていたが、昭和2年（1927年）4月に小学校を建設するため後円部の墳頂にあった厳島神社の一部を崩した際に石室の一部が見つかり、内務省に報告された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 104045008,
+        "schoolConnections": [
+          {
+            "evidence": "弁天山古墳（べんてんやまこふん）は、千葉県富津市小久保にある前方後円墳である。",
+            "topic": "古墳時代の社会"
+          },
+          {
+            "evidence": "明治元年（1868年）に小久保藩の藩校を建設するために墳麓を削って以来、墳丘は度々改変を受けていたが、昭和2年（1927年）4月に小学校を建設するため後円部の墳頂にあった厳島神社の一部を崩した際に石室の一部が見つかり、内務省に報告された。",
+            "topic": "江戸時代の教育"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=104045008"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-122-6154": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-122-6154",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "千葉県立中央博物館 大多喜城分館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hist-20261209-hi-umeda": {
     "area": "青森県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-hi-umeda",
     "lastChecked": "2026-12-09T14:58:54+00:00",
     "name": "旧梅田家住宅",
@@ -355,21 +672,25 @@
         "url": "https://www.city.hirosaki.aomori.jp/oshirase/jouhou/bunkazai300405.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:m84-fuk-nogata": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-fuk-nogata",
     "lastChecked": "2026-12-09T14:45:19+00:00",
     "name": "直方市石炭記念館",
     "nextCheck": "2026-12-11T14:45:19+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-432067-0035": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-432067-0035",
     "lastChecked": "2026-12-09T14:45:28+00:00",
     "name": "弁財天古墳",
@@ -382,11 +703,13 @@
         "url": "https://www.city.tamana.lg.jp/q/aview/564/22145.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1212": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1212",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "富士社社殿（松田一門の建築群）",
@@ -399,11 +722,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2077/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3276": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3276",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "白浜遺跡出土遺物",
@@ -416,11 +741,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4264/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4264": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4264",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "矢野家住宅",
@@ -433,6 +760,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5225/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

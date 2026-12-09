@@ -2,6 +2,7 @@
   "castle:17": {
     "area": "群馬県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:17",
     "lastChecked": "2026-12-09T14:59:36+00:00",
     "name": "金山城",
@@ -24,11 +25,13 @@
         "url": "https://www.city.ota.gunma.jp/page/4378.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:268": {
     "area": "ノルウェー",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:268",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "アーケルスフース城",
@@ -41,11 +44,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%A2%E3%83%BC%E3%82%B1%E3%83%AB%E3%82%B9%E3%83%95%E3%83%BC%E3%82%B9%E5%9F%8E%22+%E3%83%8E%E3%83%AB%E3%82%A6%E3%82%A7%E3%83%BC&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152099-0002": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152099-0002",
     "lastChecked": "2026-12-09T14:59:17+00:00",
     "name": "加茂山要害城砦跡",
@@ -65,11 +70,13 @@
         "url": "https://www.city.kamo.niigata.jp/docs/30136.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-162019-0140": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-162019-0140",
     "lastChecked": "2026-12-09T14:47:50+00:00",
     "name": "大道城跡",
@@ -81,11 +88,13 @@
         "url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/007/457/bunkazaiichiran.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-372081-0035": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-372081-0035",
     "lastChecked": "2026-12-09T14:45:08+00:00",
     "name": "高井城跡",
@@ -98,11 +107,13 @@
         "url": "https://www.city.mitoyo.lg.jp/kakuka/kyouikuiinkai/shogai/3_1/history_bunnkazai/13936.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-462233-0011": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-462233-0011",
     "lastChecked": "2026-12-09T14:45:42+00:00",
     "name": "松尾城跡",
@@ -114,31 +125,215 @@
         "url": "https://www.city.minamikyushu.lg.jp/material/files/group/20/shiteibunkaitiran.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
+  },
+  "facility:bunka-401-00004086": {
+    "area": "香川県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00004086",
+    "name": "紫雲出山遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%B4%AB%E9%9B%B2%E5%87%BA%E5%B1%B1%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「紫雲出山遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "紫雲出山遺跡（しうでやまいせき/しうんでやまいせき/しゅうでやまいせき）は、香川県三豊市詫間町に所在する弥生時代中期後半の高地性集落の遺跡である。",
+          "本遺跡は、弥生時代中期の初めごろから始まって、出土遺物の量から判断して、中期も終わりに近づくにつれて集落の規模が拡大し、人口も増加したらしいが、中期をもって終わっている。",
+          "本遺跡から出土した石鏃や剣先が豊富な事実と石鏃の重さから、弥生時代に戦いがあったと佐原真は考えた。",
+          "1947年（昭和22年）4月、山頂での造園植樹中に土器が出土したのが遺跡発見の端緒となった。",
+          "1955年（昭和30年）12月、小林行雄が調査することになった。",
+          "1957年（昭和32年）8月までに第3次調査が行われ、中期前半の土器・貝輪・鹿角製結合式釣針・獣魚骨を含む大型二枚貝・サザエを主体とする貝塚が出土している。"
+        ],
+        "digest": "485c8c8efee52ca45539af3a6f4918fb2fa783d67cf1b847e2409a0d6e5b9529",
+        "historyEvidence": [
+          "紫雲出山遺跡（しうでやまいせき/しうんでやまいせき/しゅうでやまいせき）は、香川県三豊市詫間町に所在する弥生時代中期後半の高地性集落の遺跡である。",
+          "本遺跡の出土遺物の種類は、普通の集落跡における一通りのものがそろっており、その点では特殊性は認められない。",
+          "本遺跡は、弥生時代中期の初めごろから始まって、出土遺物の量から判断して、中期も終わりに近づくにつれて集落の規模が拡大し、人口も増加したらしいが、中期をもって終わっている。",
+          "本遺跡から出土した石鏃や剣先が豊富な事実と石鏃の重さから、弥生時代に戦いがあったと佐原真は考えた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "本遺跡の出土遺物の種類は、普通の集落跡における一通りのものがそろっており、その点では特殊性は認められない。",
+          "本遺跡は、弥生時代中期の初めごろから始まって、出土遺物の量から判断して、中期も終わりに近づくにつれて集落の規模が拡大し、人口も増加したらしいが、中期をもって終わっている。",
+          "本遺跡から出土した石鏃や剣先が豊富な事実と石鏃の重さから、弥生時代に戦いがあったと佐原真は考えた。",
+          "1947年（昭和22年）4月、山頂での造園植樹中に土器が出土したのが遺跡発見の端緒となった。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110015003,
+        "schoolConnections": [
+          {
+            "evidence": "紫雲出山遺跡（しうでやまいせき/しうんでやまいせき/しゅうでやまいせき）は、香川県三豊市詫間町に所在する弥生時代中期後半の高地性集落の遺跡である。",
+            "topic": "弥生時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110015003"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1049": {
+    "area": "福井県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1049",
+    "name": "武田耕雲斎等墓",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E7%94%B0%E8%80%95%E9%9B%B2%E6%96%8E%E7%AD%89%E5%A2%93",
+        "credit": "日本語版Wikipedia「武田耕雲斎等墓」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "武田耕雲斎等墓（たけだこううんさいとうのはか）は、幕末に水戸藩の天狗党員353名が処刑後に埋葬された墳墓である。",
+          "3年後の1868年（慶応4年）に盛り土することで、1辺が16間（30メートル）、高さ2間（4メートル）の方形墳墓となり、その上に15基の墓碑が建てられた。",
+          "1914年（大正3年）に大改修がなされ、現在のように墓石は松原神社の方角の西向きとなり、前後2列の配置となった。",
+          "1864年（元治元年）3月、尊皇攘夷を掲げた水戸藩の藤田小四郎らが筑波山で天狗党を結成して挙兵し、朝廷に直接その志を直訴すべく、武田耕雲斎を首領として総勢800名で上洛を開始した。",
+          "加賀藩の扱いは天狗党員の心情を慮り丁重なものであったが、翌1865年（元治2年）1月27日に幕府役人に引き渡されると状況は一変し、牢屋代わりの鰊蔵（肥料用の鰊粕を収容するための土蔵）に押し込められた。",
+          "その後、苛烈な処置に世間・諸藩からの批判が高まったためか、翌1866年（慶応2年）5月15日、小浜藩預かりとなっていた約110名が准藩士として罪を赦され、衣服や金子などの支給を受けて永厳寺に身柄を移され、同年5月26日から1867年（慶応3年）5月まで敦賀に滞在、その後美方郡佐柿に移された。"
+        ],
+        "digest": "7806d888ef4dc4d33fe848fee4080904c9dc6032ffe6eb91f15e80940b79ccd6",
+        "historyEvidence": [
+          "武田耕雲斎等墓（たけだこううんさいとうのはか）は、幕末に水戸藩の天狗党員353名が処刑後に埋葬された墳墓である。",
+          "3年後の1868年（慶応4年）に盛り土することで、1辺が16間（30メートル）、高さ2間（4メートル）の方形墳墓となり、その上に15基の墓碑が建てられた。",
+          "1914年（大正3年）に大改修がなされ、現在のように墓石は松原神社の方角の西向きとなり、前後2列の配置となった。",
+          "1864年（元治元年）3月、尊皇攘夷を掲げた水戸藩の藤田小四郎らが筑波山で天狗党を結成して挙兵し、朝廷に直接その志を直訴すべく、武田耕雲斎を首領として総勢800名で上洛を開始した。",
+          "なお、墳墓の階段を上がった入口に設けられていた鉄製の門扉は、戦時中の金属供出により失われたが、現在でも門柱は残っている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "なお、墳墓の階段を上がった入口に設けられていた鉄製の門扉は、戦時中の金属供出により失われたが、現在でも門柱は残っている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111713631,
+        "schoolConnections": [
+          {
+            "evidence": "武田耕雲斎等墓（たけだこううんさいとうのはか）は、幕末に水戸藩の天狗党員353名が処刑後に埋葬された墳墓である。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111713631"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1429": {
+    "area": "愛知県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1429",
+    "name": "正法寺古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E6%B3%95%E5%AF%BA%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「正法寺古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "正法寺古墳（しょうぼうじこふん）は、愛知県西尾市（旧幡豆郡吉良町）吉良町乙川西大山にある古墳時代中期の前方後円墳。",
+          "2001・2002年度の調査結果からすると、墳丘は整った3段築成の前方後円墳だが、前方部前端ラインが墳丘主軸に対して斜交するとする（ただし文献では墳丘主軸の設定定義の説明がなされていない）。"
+        ],
+        "digest": "6d1014442d7a6005cd78ab3bd1e567901f7db5dff951d93dd1ab6c4d82619870",
+        "historyEvidence": [
+          "正法寺古墳（しょうぼうじこふん）は、愛知県西尾市（旧幡豆郡吉良町）吉良町乙川西大山にある古墳時代中期の前方後円墳。",
+          "2001・2002年度の調査結果からすると、墳丘は整った3段築成の前方後円墳だが、前方部前端ラインが墳丘主軸に対して斜交するとする（ただし文献では墳丘主軸の設定定義の説明がなされていない）。",
+          "出土した須恵器の時期は埴輪から想定される時期と時期差を認めざるを得ず、古墳完成時に使用された物とは断定できないが、出土位置から後円部頂に供献された物が転落したものとみられる、とする。",
+          "伊勢地域では本墳とほぼ同時期に精巧な船形埴輪を出土した宝塚1号墳が築造されており、伊勢湾・三河湾の両岸に築かれた両古墳は、東国へ至る交通路の安定確保を意図する畿内政権の強い影響下において成立したといえる、とする。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "正法寺古墳（しょうぼうじこふん）は、愛知県西尾市（旧幡豆郡吉良町）吉良町乙川西大山にある古墳時代中期の前方後円墳。",
+          "2001・2002年度の調査結果からすると、墳丘は整った3段築成の前方後円墳だが、前方部前端ラインが墳丘主軸に対して斜交するとする（ただし文献では墳丘主軸の設定定義の説明がなされていない）。",
+          "出土した須恵器の時期は埴輪から想定される時期と時期差を認めざるを得ず、古墳完成時に使用された物とは断定できないが、出土位置から後円部頂に供献された物が転落したものとみられる、とする。",
+          "伊勢地域では本墳とほぼ同時期に精巧な船形埴輪を出土した宝塚1号墳が築造されており、伊勢湾・三河湾の両岸に築かれた両古墳は、東国へ至る交通路の安定確保を意図する畿内政権の強い影響下において成立したといえる、とする。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 89009201,
+        "schoolConnections": [
+          {
+            "evidence": "正法寺古墳（しょうぼうじこふん）は、愛知県西尾市（旧幡豆郡吉良町）吉良町乙川西大山にある古墳時代中期の前方後円墳。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=89009201"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-288-6314": {
     "area": "ポルトガル",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-288-6314",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "ムーア城 解説センター",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
+  },
+  "facility:hk-20261209-shimamatsu": {
+    "area": "北海道",
+    "attempts": 0,
+    "id": "facility:hk-20261209-shimamatsu",
+    "name": "旧島松駅逓所",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%B3%B6%E6%9D%BE%E9%A7%85%E9%80%93%E6%89%80",
+        "credit": "日本語版Wikipedia「旧島松駅逓所」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1877年（明治10年）：島松村から移った中山久蔵が請人となり、鶴谷新次郎が駅逓取扱人となる。",
+          "1881年（明治14年）9月2日：北海道巡幸中の明治天皇が昼食の休憩をとるための行在所となる。",
+          "1884年（明治17年）8月：中山久蔵が駅逓取扱人となる。",
+          "ただし、1948年（昭和23年）、他の日本各地の明治天皇「聖蹟」とともに史跡指定は解除された。",
+          "1946年（昭和21年）：駅逓制度の廃止。"
+        ],
+        "digest": "3b080cc7ffcaeaeac7d63de49768e0b3958b5acf697e885fcb8f810cc743ce27",
+        "historyEvidence": [
+          "1877年（明治10年）：島松村から移った中山久蔵が請人となり、鶴谷新次郎が駅逓取扱人となる。",
+          "1881年（明治14年）9月2日：北海道巡幸中の明治天皇が昼食の休憩をとるための行在所となる。",
+          "1884年（明治17年）8月：中山久蔵が駅逓取扱人となる。",
+          "ただし、1948年（昭和23年）、他の日本各地の明治天皇「聖蹟」とともに史跡指定は解除された。",
+          "同年から7年間をかけて建物の修理復元工事が実施された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "同年から7年間をかけて建物の修理復元工事が実施された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111010862,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111010862"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:m84-fuk-iwai": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-fuk-iwai",
     "lastChecked": "2026-12-09T14:45:18+00:00",
     "name": "八女市岩戸山歴史文化交流館 いわいの郷",
     "nextCheck": "2026-12-11T14:45:18+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:m84-ibaraki-kaizuka": {
     "area": "茨城県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m84-ibaraki-kaizuka",
     "lastChecked": "2026-12-09T14:59:52+00:00",
     "name": "上高津貝塚ふるさと歴史の広場",
@@ -167,13 +362,36 @@
         "structuredEvents": [],
         "title": "上高津貝塚ふるさと歴史の広場 | 土浦市公式ホームページ",
         "url": "https://www.city.tsuchiura.lg.jp/kamitakatsukaizuka/index.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%AB%98%E6%B4%A5%E8%B2%9D%E5%A1%9A%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%AD%B4%E5%8F%B2%E3%81%AE%E5%BA%83%E5%A0%B4",
+        "credit": "日本語版Wikipedia「上高津貝塚ふるさと歴史の広場」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1995年（平成7年）10月17日に開館した。"
+        ],
+        "digest": "8d9314da7ef7a5d0cef3e76c3ad72ec7645f373b43660ee0abf1a2cf7eef56cf",
+        "historyEvidence": [
+          "1995年（平成7年）10月17日に開館した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108378419,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108378419"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-1090": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1090",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "的場遺跡",
@@ -184,13 +402,54 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1953/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1953/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9A%84%E5%A0%B4%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「的場遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "現在は新潟流通センターとなっているが、かつては的場山と呼ばれる砂丘があり、その一帯が遺跡範囲で、縄文時代晩期から中世まで断続に存在していた。",
+          "1989年（平成元年）と1990年（平成2年）に新潟流通センター拡張計画に伴い新潟市教育委員会が発掘調査をした。",
+          "さらに奈良時代・平安時代の遺物も大量に見つかった。"
+        ],
+        "digest": "4f970a2a1e4957753f9ba448891c9694a741e3aee91be9d729c83248c3b102f7",
+        "historyEvidence": [
+          "現在は新潟流通センターとなっているが、かつては的場山と呼ばれる砂丘があり、その一帯が遺跡範囲で、縄文時代晩期から中世まで断続に存在していた。",
+          "1989年（平成元年）と1990年（平成2年）に新潟流通センター拡張計画に伴い新潟市教育委員会が発掘調査をした。",
+          "その結果、大型の倉庫を含む14棟の掘立柱建物跡が見つかった。",
+          "さらに奈良時代・平安時代の遺物も大量に見つかった。",
+          "特徴的なのは、錘や浮きなどの漁具のほか、木簡や和同開珎など、古代の官衙（役所）に関連する遺物が大量に出土したことである。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "その結果、大型の倉庫を含む14棟の掘立柱建物跡が見つかった。",
+          "特徴的なのは、錘や浮きなどの漁具のほか、木簡や和同開珎など、古代の官衙（役所）に関連する遺物が大量に出土したことである。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 99197794,
+        "schoolConnections": [
+          {
+            "evidence": "現在は新潟流通センターとなっているが、かつては的場山と呼ばれる砂丘があり、その一帯が遺跡範囲で、縄文時代晩期から中世まで断続に存在していた。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "さらに奈良時代・平安時代の遺物も大量に見つかった。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=99197794"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-3155": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3155",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "大谷鉱山採掘資料一式",
@@ -203,11 +462,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5541/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4245": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4245",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "西宮神社嘉永橋",
@@ -220,11 +481,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5206/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4326": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4326",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "逢坂　妙荘厳王本事品",
@@ -237,6 +500,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5287/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

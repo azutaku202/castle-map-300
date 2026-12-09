@@ -2,6 +2,7 @@
   "castle:181": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:181",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "小倉城",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B0%8F%E5%80%89%E5%9F%8E%22+%E7%A6%8F%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:22": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:22",
     "lastChecked": "2026-12-09T14:28:12+00:00",
     "name": "八王子城",
@@ -44,11 +47,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/718"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "castle:Q11559695": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:Q11559695",
     "lastChecked": "2026-12-09T14:55:46+00:00",
     "name": "淀城",
@@ -60,13 +65,63 @@
         "requestedUrl": "https://www2.city.kyoto.lg.jp/html/somu/rekishi/fm/nenpyou/toshi_nenpyo.html",
         "status": "directory_only",
         "url": "https://www2.city.kyoto.lg.jp/html/somu/rekishi/fm/nenpyou/toshi_nenpyo.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B7%80%E5%9F%8E",
+        "credit": "日本語版Wikipedia「淀城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "江戸時代には久松松平家、戸田氏、稲葉氏など譜代大名が居城した。",
+          "安土桃山時代、豊臣秀吉が、側室茶々の産所として築かせた淀城（旧淀城）は桂川と宇治川（旧河道）の合流点に挟まれた納所、現在の位置より北へ約500メートルの位置にあった。",
+          "江戸時代に、木幡山にあった徳川氏の伏見城の廃城により、その代わりとして江戸幕府が松平定綱に命じて新たに築かせた。",
+          "『徳川実紀』によると元和9年（1623年）8月、2代将軍徳川秀忠からの命で松平定綱が淀藩へ所領3万5千石で入部を命じられた。",
+          "城郭は寛永2年（1625年）にほぼ完成した。",
+          "翌、寛永3年（1626年）6月には大御所徳川秀忠が、また同年8月には征夷大将軍徳川家光が淀城の縄張りを調べに来城したようである。"
+        ],
+        "digest": "1eb4e780a5e1ab0aba8d2df9e96344c84a0e0d15181e49d0a1b9fcee79f751a6",
+        "historyEvidence": [
+          "現在は本丸の石垣と堀の一部が残っている。",
+          "江戸時代には久松松平家、戸田氏、稲葉氏など譜代大名が居城した。",
+          "安土桃山時代、豊臣秀吉が、側室茶々の産所として築かせた淀城（旧淀城）は桂川と宇治川（旧河道）の合流点に挟まれた納所、現在の位置より北へ約500メートルの位置にあった。",
+          "こちらは、鶴松死後に拾丸誕生後養子となっていた豊臣秀次が謀反の疑いを掛けられた際、城主であった木村重茲の連座とともに廃城とされた。",
+          "江戸時代に、木幡山にあった徳川氏の伏見城の廃城により、その代わりとして江戸幕府が松平定綱に命じて新たに築かせた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在は本丸の石垣と堀の一部が残っている。",
+          "また『淀古今真佐子』によると、廃城となった伏見城の資材を転用、二条城の天守を移築し築かれたと伝えられている。",
+          "宝暦6年（1756年）の落雷により天守や建物の大半が焼失し、徳川幕府は再建に1万両を淀藩に貸し付けたようだが、天守や本丸御殿は再建されなかった。",
+          "今日は本丸周辺の整備が進み、開発の手を免れた石垣及び堀が保存されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107233121,
+        "schoolConnections": [
+          {
+            "evidence": "安土桃山時代、豊臣秀吉が、側室茶々の産所として築かせた淀城（旧淀城）は桂川と宇治川（旧河道）の合流点に挟まれた納所、現在の位置より北へ約500メートルの位置にあった。",
+            "topic": "豊臣秀吉の全国統一"
+          },
+          {
+            "evidence": "江戸時代には久松松平家、戸田氏、稲葉氏など譜代大名が居城した。",
+            "topic": "江戸時代の幕藩体制"
+          },
+          {
+            "evidence": "その松平乗邑も下総国に転じた後は享保8年（1723年）に稲葉正知が10万石で城主となったのち、幕末まで稲葉氏が城主を務めた。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107233121"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-112020-0151": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-112020-0151",
     "lastChecked": "2026-12-09T14:39:46+00:00",
     "name": "斎藤別当実盛館跡",
@@ -79,11 +134,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%96%8E%E8%97%A4%E5%88%A5%E5%BD%93%E5%AE%9F%E7%9B%9B%E9%A4%A8%E8%B7%A1%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212199-0070": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212199-0070",
     "lastChecked": "2026-12-09T14:45:38+00:00",
     "name": "八幡城跡",
@@ -95,11 +152,13 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-2244": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-2244",
     "lastChecked": "2026-12-09T14:34:09+00:00",
     "name": "院庄館跡（児島高徳伝説地）",
@@ -130,11 +189,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2244"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004060": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004060",
     "lastChecked": "2026-12-09T14:47:27+00:00",
     "name": "旧八百津発電所施設 余水路",
@@ -164,11 +225,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004060"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004303": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004303",
     "lastChecked": "2026-12-09T14:55:56+00:00",
     "name": "石岡第一発電所施設 第一号水路橋",
@@ -204,21 +267,147 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004303"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005502": {
+    "area": "宮崎県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005502",
+    "lastChecked": "2026-12-09T15:19:35+00:00",
+    "name": "日髙家住宅 燻製室",
+    "nextCheck": "2026-12-11T15:19:35+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "7126ebd09abed7c257dd03cceeb05acd4de9f37b74f34b2166756e1dbf6ea31c",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は明治中期から大正初期にかけて整えられ、良材を用いて格式高い座敷飾りを備える大広間、立地を生かした眺望の良い座敷を設ける。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は明治中期から大正初期にかけて整えられ、良材を用いて格式高い座敷飾りを備える大広間、立地を生かした眺望の良い座敷を設ける。",
+          "銘木は黒柿を床柱や付書院等へ多用し、仏間の出床状の構えも珍しい。",
+          "鰤加工にかかる煉瓦造の燻製室も併せて伝わり、敷地とあわせ一体的に保存を図る。"
+        ],
+        "officialFields": {
+          "building": "燻製室",
+          "date": "大正期",
+          "era": "大正",
+          "structure": "煉瓦造、建築面積13.52m2"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005502",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005502"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-401-2168": {
+    "area": "島根県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2168",
+    "name": "宝塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%9D%E5%A1%9A%E5%8F%A4%E5%A2%B3_%28%E5%87%BA%E9%9B%B2%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「宝塚古墳 (出雲市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "古くは江戸時代の地誌に記述が見えるほか、発掘調査は実施されていない。",
+          "築造時期は、古墳時代後期-終末期の6世紀末-7世紀初頭頃と推定される。"
+        ],
+        "digest": "7d20f931a457a36bd38d1a1abfa806217532ee6dc6605875783d786fd7386d63",
+        "historyEvidence": [
+          "宝塚古墳（たからづかこふん、一保塚（いっぽづか））は、島根県出雲市下古志町にある古墳。",
+          "島根県東部、出雲平野南部の神戸川南岸の旧自然堤防上に築造された古墳である。",
+          "現在は出雲西高等学校の東側の水田地帯に所在し、墳丘は大きく削平されて石室天井石が露出しており、周囲の水田面は度重なる洪水の堆積で石室床面よりも高い位置まで上昇している。",
+          "古くは江戸時代の地誌に記述が見えるほか、発掘調査は実施されていない。",
+          "築造時期は、古墳時代後期-終末期の6世紀末-7世紀初頭頃と推定される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在は出雲西高等学校の東側の水田地帯に所在し、墳丘は大きく削平されて石室天井石が露出しており、周囲の水田面は度重なる洪水の堆積で石室床面よりも高い位置まで上昇している。",
+          "埋葬施設は片袖式の横穴式石室で、南方向に開口する。",
+          "凝灰岩の切石を使用した整美な石室で、玄室内には横口式家形石棺を据える。",
+          "古くから開口するため石室内の副葬品は明らかでなく、鉄鏃数個のみが知られる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110414963,
+        "schoolConnections": [
+          {
+            "evidence": "築造時期は、古墳時代後期-終末期の6世紀末-7世紀初頭頃と推定される。",
+            "topic": "古墳時代の社会"
+          },
+          {
+            "evidence": "古くは江戸時代の地誌に記述が見えるほか、発掘調査は実施されていない。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110414963"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3313": {
+    "area": "静岡県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3313",
+    "name": "大知波峠廃寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%9F%A5%E6%B3%A2%E5%B3%A0%E5%BB%83%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「大知波峠廃寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "大知波峠廃寺跡（おおちはとうげはいじあと/おおちばとうげはいじあと）は、静岡県湖西市大知波にある平安時代中期（10世紀半ば～11世紀末）の廃寺跡。"
+        ],
+        "digest": "e2a2a02f1678b231e8df120ecea1d057b2009bd9ebd5fcaa3f856f2b84e95efd",
+        "historyEvidence": [
+          "大知波峠廃寺跡（おおちはとうげはいじあと/おおちばとうげはいじあと）は、静岡県湖西市大知波にある平安時代中期（10世紀半ば～11世紀末）の廃寺跡。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109969617,
+        "schoolConnections": [
+          {
+            "evidence": "大知波峠廃寺跡（おおちはとうげはいじあと/おおちばとうげはいじあと）は、静岡県湖西市大知波にある平安時代中期（10世紀半ば～11世紀末）の廃寺跡。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109969617"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-Q2970698-6376": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-Q2970698-6376",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "練馬区立石神井公園ふるさと文化館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-20261209-nanae": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-20261209-nanae",
     "lastChecked": "2026-12-09T14:43:07+00:00",
     "name": "七飯町歴史館",
@@ -231,11 +420,13 @@
         "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-045": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-045",
     "lastChecked": "2026-12-09T14:55:21+00:00",
     "name": "森町遺跡発掘調査事務所",
@@ -256,11 +447,13 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m-hist-yubikan": {
     "area": "宮城県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m-hist-yubikan",
     "lastChecked": "2026-12-09T14:59:34+00:00",
     "name": "旧有備館および庭園",
@@ -292,11 +485,13 @@
         "url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/kyoikuiinkaijimukyoku/iwadeyamakominkan/shisetu/17713.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m84-koga": {
     "area": "茨城県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m84-koga",
     "lastChecked": "2026-12-09T14:55:51+00:00",
     "name": "古河歴史博物館",
@@ -326,13 +521,42 @@
         "structuredEvents": [],
         "title": "古河歴史博物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E6%B2%B3%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E6%B2%B3%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「古河歴史博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1990年11月3日、市政40周年を記念して開館した。",
+          "建築家の吉田桂二が設計し、1992年の日本建築学会賞（作品賞）、1996年の公共建築賞（建設大臣表彰・文化施設部門）を受賞した。"
+        ],
+        "digest": "c220fb026928c8da568a52600cd8f347f9540f8fe4c73452003f12e706b8cea6",
+        "historyEvidence": [
+          "thumb|right|200px|ストリートオルガン（展示ホール）",
+          "1990年11月3日、市政40周年を記念して開館した。",
+          "建築家の吉田桂二が設計し、1992年の日本建築学会賞（作品賞）、1996年の公共建築賞（建設大臣表彰・文化施設部門）を受賞した。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|right|200px|ストリートオルガン（展示ホール）",
+          "古河城の諏訪曲輪（出城）跡地に建てられている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109306782,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109306782"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112011-0055": {
     "area": "埼玉県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112011-0055",
     "lastChecked": "2026-12-09T14:57:38+00:00",
     "name": "市指定史跡 浅間神社古墳",
@@ -357,11 +581,13 @@
         "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1003884/1003885/1003900.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-202045-0060": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-202045-0060",
     "lastChecked": "2026-12-09T14:49:00+00:00",
     "name": "姥ヶ懐古墳",
@@ -374,11 +600,13 @@
         "url": "https://www.city.okaya.lg.jp/material/files/group/30/14376.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3488": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3488",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "桂見遺跡出土縄文時代遺物一括",
@@ -391,11 +619,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4469/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4078": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4078",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "八幡遺跡群（更級郡衙推定地）",
@@ -408,6 +638,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5045/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

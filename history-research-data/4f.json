@@ -2,6 +2,7 @@
   "castle:34": {
     "area": "石川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:34",
     "lastChecked": "2026-12-09T14:28:23+00:00",
     "name": "七尾城",
@@ -13,28 +14,39 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/993"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-063010-0006": {
     "area": "山形県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-063010-0006",
-    "lastChecked": "2026-12-09T14:39:11+00:00",
+    "lastChecked": "2026-12-09T15:01:08+00:00",
     "name": "山野辺城址",
-    "nextCheck": "2026-12-11T14:39:11+00:00",
+    "nextCheck": "2026-12-13T15:01:08+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B1%B1%E9%87%8E%E8%BE%BA%E5%9F%8E%E5%9D%80%22+%E5%B1%B1%E5%BD%A2%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.yamanobe.yamagata.jp/soshiki/33/yamanobe-bunnkazai.html",
+        "status": "directory_only",
+        "url": "https://www.town.yamanobe.yamagata.jp/soshiki/33/yamanobe-bunnkazai.html"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-112411-0010": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-112411-0010",
     "lastChecked": "2026-12-09T14:54:55+00:00",
     "name": "川崎平右衛門陣屋跡",
@@ -47,11 +59,13 @@
         "url": "https://www.city.tsurugashima.lg.jp/bunka-sports-kankou/bunkazai/tsurugashima-bunkazai/page000486.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-152251-0010": {
     "area": "新潟県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-152251-0010",
     "lastChecked": "2026-12-09T14:55:53+00:00",
     "name": "俎板平城跡",
@@ -76,11 +90,13 @@
         "url": "https://www.city.uonuma.lg.jp/site/bunkazai/1037826.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-192112-0056": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-192112-0056",
     "lastChecked": "2026-12-09T14:39:47+00:00",
     "name": "御坂城跡",
@@ -102,13 +118,48 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://www.city.fuefuki.yamanashi.jp/documents/607/5bf21d9faea4d.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%9D%82%E5%9F%8E",
+        "credit": "日本語版Wikipedia「御坂城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "築城年代は不明だが、戦国時代に甲斐武田氏が築いたといわれている。",
+          "天正10年（1582年）3月、織田・徳川連合軍による甲州征伐によって武田氏は滅亡する同年6月、織田信長が本能寺の変に倒れると、相模国の北条氏直、三河国の徳川家康らが甲斐・信濃を巡り争う（天正壬午の乱）。",
+          "城地の所在場所は長らく不明であったが、1968年（昭和43年）に御坂城の古地図が発見され、調査の結果遺構も発見された。"
+        ],
+        "digest": "2b6ac7522964de42e30768830dc9fab3b374658c72c4fc1c418c18343556cbe0",
+        "historyEvidence": [
+          "築城年代は不明だが、戦国時代に甲斐武田氏が築いたといわれている。",
+          "天正10年（1582年）3月、織田・徳川連合軍による甲州征伐によって武田氏は滅亡する同年6月、織田信長が本能寺の変に倒れると、相模国の北条氏直、三河国の徳川家康らが甲斐・信濃を巡り争う（天正壬午の乱）。",
+          "北条・徳川間で和睦が成立すると北条氏は撤兵し、甲斐国は徳川家康のものとなり、城もそのまま廃城となったと思われる。",
+          "城地の所在場所は長らく不明であったが、1968年（昭和43年）に御坂城の古地図が発見され、調査の結果遺構も発見された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "城地の所在場所は長らく不明であったが、1968年（昭和43年）に御坂城の古地図が発見され、調査の結果遺構も発見された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98239530,
+        "schoolConnections": [
+          {
+            "evidence": "築城年代は不明だが、戦国時代に甲斐武田氏が築いたといわれている。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98239530"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212199-0162": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212199-0162",
     "lastChecked": "2026-12-09T14:45:38+00:00",
     "name": "太鼓部屋砦跡",
@@ -120,11 +171,13 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-215058-0014": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-215058-0014",
     "lastChecked": "2026-12-09T14:48:10+00:00",
     "name": "和知城址",
@@ -136,11 +189,13 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/e32ec2b7-7888-43b5-8658-01ebeddf13ea/resource/a1b92068-5b1a-46d1-9a7f-435b6e04b412/download/215058_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-292010-0165": {
     "area": "奈良県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-292010-0165",
     "lastChecked": "2026-12-09T14:59:31+00:00",
     "name": "多聞城跡",
@@ -162,11 +217,13 @@
         "url": "https://www.city.nara.lg.jp/site/bunkazai/263742.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-464929-0009": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-464929-0009",
     "lastChecked": "2026-12-09T14:39:52+00:00",
     "name": "川上城跡",
@@ -179,11 +236,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B7%9D%E4%B8%8A%E5%9F%8E%E8%B7%A1%22+%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004505": {
     "area": "岩手県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004505",
     "lastChecked": "2026-12-09T14:58:38+00:00",
     "name": "旧高橋家住宅 表門",
@@ -218,11 +277,220 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004505"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005130": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005130",
+    "lastChecked": "2026-12-09T15:12:44+00:00",
+    "name": "松榮家住宅 主屋",
+    "nextCheck": "2026-12-11T15:12:44+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "528c21202e9012e0593a9871c95ea0d9344cde46782628e43e8d7f015ce9486e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋と,後方に並ぶオモ蔵,新蔵は明治44年に上棟され,2棟の蔵は大きな鞘で一体的に覆われている。",
+          "平面計画や優れた空間構成に,近代佐渡における町家建築の発展形態を示す,雄大かつ上質な住宅として,高い価値が認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋と,後方に並ぶオモ蔵,新蔵は明治44年に上棟され,2棟の蔵は大きな鞘で一体的に覆われている。",
+          "主屋の平面構成は佐渡の町家の基本形式にならいながら,重厚な軸部やオエと土間の広壮な吹抜など,雄大な内部空間を実現している。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "明治44",
+          "era": "明治",
+          "structure": "主体部、座敷部、客間部、仏間部からなる 主体部 木造、建築面積238.37m2、一部二階建 座敷部 木造、建築面積114.31m2 客間部 木造、建築面積40.15m2 仏間部 木造、建築面積53.91m2 総桟瓦葺",
+          "year": "1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005130",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005130"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00004143": {
+    "area": "奈良県",
+    "attempts": 0,
+    "id": "facility:bunka-401-00004143",
+    "name": "條ウル神古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A2%9D%E3%82%A6%E3%83%AB%E7%A5%9E%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「條ウル神古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "墳丘は大きく削平され、1916年（大正5年）に「條ノ古墳」として報告されたのち、近年に発掘調査が実施されている。",
+          "築造時期は、古墳時代後期の6世紀後半頃と推定されるに比定する説等がある。"
+        ],
+        "digest": "b5ac3fd9055508863b1988267d446f17c4e01303ddca774d9decd6d6c3dae8c8",
+        "historyEvidence": [
+          "條ウル神古墳（じょううるがみこふん）は、奈良県御所市條にある古墳。",
+          "形状は前方後円墳（または長方形墳）。",
+          "全国で最大級の規模の横穴式石室・家形石棺を有する古墳として知られる。",
+          "奈良盆地南西縁に築造された古墳である。",
+          "南側の丘陵地では群集墳である巨勢山古墳群（総数700基以上）の分布が知られる。",
+          "墳丘は大きく削平され、1916年（大正5年）に「條ノ古墳」として報告されたのち、近年に発掘調査が実施されている。",
+          "築造時期は、古墳時代後期の6世紀後半頃と推定されるに比定する説等がある。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "形状は前方後円墳（または長方形墳）。",
+          "全国で最大級の規模の横穴式石室・家形石棺を有する古墳として知られる。",
+          "墳丘は大きく削平され、1916年（大正5年）に「條ノ古墳」として報告されたのち、近年に発掘調査が実施されている。",
+          "墳形は前方後円形（または長方形）で、前方部（南墳丘）を南南東方向に向ける。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111971779,
+        "schoolConnections": [
+          {
+            "evidence": "築造時期は、古墳時代後期の6世紀後半頃と推定されるに比定する説等がある。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111971779"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1055": {
+    "area": "福井県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1055",
+    "name": "西塚古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「西塚古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "2026年度（令和8年度）、史跡範囲の追加指定予定（官報告示を経て正式指定となる）。"
+        ],
+        "digest": "40f531e2da5a8ac597d7dee6b0e7498d02fc5a365efe6528af5363d9c1b76e31",
+        "historyEvidence": [
+          "西塚古墳（にしづかこふん）は、福井県三方上中郡若狭町脇袋にある古墳。",
+          "上中古墳群（うち脇袋古墳群）を構成する古墳の1つ。",
+          "福井県南西部、若狭地方中央部にある膳部山（ぜんぶやま）の西側山麓に築造された古墳である。",
+          "膳部山山麓は、本古墳含む7基（現存確認5基）からなる脇袋古墳群が築造された地域であるが、特に若狭地方の広域首長墓（若狭の王墓）とされる古墳3基（上ノ塚古墳・西塚古墳・中塚古墳）を含み、「王家の谷」に擬される）で、主軸を東西方向として長さ5.46メートル・幅1.27メートル・高さ1.5メートルを測り、石室内部では赤色顔料を塗布する。",
+          "2026年度（令和8年度）、史跡範囲の追加指定予定（官報告示を経て正式指定となる）。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "膳部山山麓は、本古墳含む7基（現存確認5基）からなる脇袋古墳群が築造された地域であるが、特に若狭地方の広域首長墓（若狭の王墓）とされる古墳3基（上ノ塚古墳・西塚古墳・中塚古墳）を含み、「王家の谷」に擬される）で、主軸を東西方向として長さ5.46メートル・幅1.27メートル・高さ1.5メートルを測り、石室内部では赤色顔料を塗布する。",
+          "石室内からは豊富な副葬品が出土したほか、その他の出土品のうち埴輪には吉備地方・尾張地方の特色が認められており、当時の地域間交流が示唆される。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110414678,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110414678"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2560": {
+    "area": "愛媛県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2560",
+    "name": "上黒岩岩陰遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%BB%92%E5%B2%A9%E5%B2%A9%E9%99%B0%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「上黒岩岩陰遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "上黒岩岩陰遺跡（かみくろいわいわかげいせき）は、愛媛県上浮穴郡久万高原町（発見当時は美川村）で1961年（昭和36年）に発見された縄文時代早期を中心とする岩陰遺跡である。",
+          "1961年に近在の中学生によって発見されて一躍有名になった遺跡である。",
+          "発見以来1970年まで、5次にわたって発掘調査が実施された。",
+          "その結果、第1層から第9層まで遺物包含層が確認され、縄文時代草創期から縄文時代後期までの1万年近くにわたって使用されてきた岩陰であったことが判明した。",
+          "1962年（昭和37年）10月の調査で、とくに第4層からは縄文時代早期の埋葬人骨。",
+          "また、1962年（昭和37年）8月には日本考古学協会洞穴遺跡特別調査委員会（江坂輝弥等）による調査が行われ、第14層までの掘り下げ、第9層からは、縄文時代草創期の細隆起線文土器、有舌尖頭器、矢柄研磨器、削器、礫器、緑泥片岩製の礫石に線刻した岩版7個などが一括して出土している。"
+        ],
+        "digest": "71a510e3f9647623fda6e065fc1e5e4086e3a92d14c14271dd6ebc4cb0385215",
+        "historyEvidence": [
+          "thumb|200px|right|上黒岩岩陰遺跡出土の女神像を刻んだ線刻礫のひとつ",
+          "上黒岩岩陰遺跡（かみくろいわいわかげいせき）は、愛媛県上浮穴郡久万高原町（発見当時は美川村）で1961年（昭和36年）に発見された縄文時代早期を中心とする岩陰遺跡である。",
+          "1961年に近在の中学生によって発見されて一躍有名になった遺跡である。",
+          "発見以来1970年まで、5次にわたって発掘調査が実施された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|200px|right|上黒岩岩陰遺跡出土の女神像を刻んだ線刻礫のひとつ",
+          "また、1962年（昭和37年）8月には日本考古学協会洞穴遺跡特別調査委員会（江坂輝弥等）による調査が行われ、第14層までの掘り下げ、第9層からは、縄文時代草創期の細隆起線文土器、有舌尖頭器、矢柄研磨器、削器、礫器、緑泥片岩製の礫石に線刻した岩版7個などが一括して出土している。",
+          "この種の像が出土したのは日本では上黒岩岩陰遺跡が初めてであった。",
+          "同じ土層からはおよそ1万4千5百年前の、発見当時としては世界最古級の土器片も出土した。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111861958,
+        "schoolConnections": [
+          {
+            "evidence": "上黒岩岩陰遺跡（かみくろいわいわかげいせき）は、愛媛県上浮穴郡久万高原町（発見当時は美川村）で1961年（昭和36年）に発見された縄文時代早期を中心とする岩陰遺跡である。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111861958"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-560": {
+    "area": "群馬県",
+    "attempts": 0,
+    "id": "facility:bunka-401-560",
+    "name": "八幡山古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B1%B1%E5%8F%A4%E5%A2%B3_%28%E5%89%8D%E6%A9%8B%E5%B8%82%29",
+        "credit": "日本語版Wikipedia「八幡山古墳 (前橋市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "墳丘盛土下に浅間山の噴火に伴うC軽石層がみられることから、古墳の築造は4世紀の半ばから後半と推定される。"
+        ],
+        "digest": "4927efe0132e8c8c5c3b624bae022ff64727ae3dda1ebb70d9e3894cb10651e7",
+        "historyEvidence": [
+          "八幡山古墳（はちまんやまこふん、前橋八幡山古墳）は、群馬県前橋市朝倉町にある古墳。",
+          "朝倉・広瀬古墳群を構成する古墳の1つ。",
+          "前方部約200mの地には前橋天神山古墳が位置しており、両墳が継起的関係を持って毛野の地に出現した初期古墳であることが推定できる。",
+          "墳丘盛土下に浅間山の噴火に伴うC軽石層がみられることから、古墳の築造は4世紀の半ばから後半と推定される。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳丘盛土下に浅間山の噴火に伴うC軽石層がみられることから、古墳の築造は4世紀の半ばから後半と推定される。",
+          "葺石は河原石で墳丘斜面全体に敷設されていたと推定されるが、特に墳丘裾部の根石は直径30cmを超えるような大型石材を石垣状に配列している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 93821693,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=93821693"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:dir-JMH-072125-0005": {
     "area": "福島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:dir-JMH-072125-0005",
     "lastChecked": "2026-12-09T14:48:52+00:00",
     "name": "城ノ内古戦場",
@@ -235,11 +503,13 @@
         "url": "https://www.city.motomiya.lg.jp/site/kanko/239.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:guide-131-6160": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-131-6160",
     "lastChecked": "2026-12-09T14:48:53+00:00",
     "name": "村上市郷土資料館（おしゃぎり会館）",
@@ -252,41 +522,49 @@
         "url": "https://www.city.murakami.lg.jp/site/kanko/oshagiri.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:guide-241-6261": {
     "area": "スウェーデン",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-241-6261",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "グリプスホルム城 国立肖像画コレクション",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-271-6296": {
     "area": "フランス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-271-6296",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "アンジェ城 黙示録のタペストリー展示室・解説室",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hist-20261209-tanaka": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hist-20261209-tanaka",
     "lastChecked": "2026-12-09T14:43:03+00:00",
     "name": "旧田中別邸",
     "nextCheck": "2026-12-11T14:43:03+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:hk-20261209-abashiri-northern": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-20261209-abashiri-northern",
     "lastChecked": "2026-12-09T14:44:37+00:00",
     "name": "北海道立北方民族博物館",
@@ -300,17 +578,46 @@
         "structuredEvents": [],
         "title": "北海道立北方民族博物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E7%AB%8B%E5%8C%97%E6%96%B9%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E7%AB%8B%E5%8C%97%E6%96%B9%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「北海道立北方民族博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1971年に網走市が北海道知事に道立施設としての設置を要望したに基本計画策定、同年から翌年3月にかけて、建築および展示の基本・実施設計が進められた。",
+          "歴代館長は、大林太良（1990年5月～1996年3月）、岡田宏明（1996年4月～2003年3月）、谷本一之（2003年4月～2010年3月）、岡田淳子（2010年4月～2017年3月）、津曲敏郎（2017年4月～）である。"
+        ],
+        "digest": "44e4165f3811e6fc839be93dcb3509c29b7bcd422685ad338b7590c74b26bb34",
+        "historyEvidence": [
+          "建物全体は水鳥が羽を広げた形であり、正面エントランスホールは、北方地域に見られる円錐型のテントをイメージしている。",
+          "1971年に網走市が北海道知事に道立施設としての設置を要望したに基本計画策定、同年から翌年3月にかけて、建築および展示の基本・実施設計が進められた。",
+          "歴代館長は、大林太良（1990年5月～1996年3月）、岡田宏明（1996年4月～2003年3月）、谷本一之（2003年4月～2010年3月）、岡田淳子（2010年4月～2017年3月）、津曲敏郎（2017年4月～）である。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "建物全体は水鳥が羽を広げた形であり、正面エントランスホールは、北方地域に見られる円錐型のテントをイメージしている。",
+          "1971年に網走市が北海道知事に道立施設としての設置を要望したに基本計画策定、同年から翌年3月にかけて、建築および展示の基本・実施設計が進められた。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111730197,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111730197"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m58": {
     "area": "埼玉県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:m58",
-    "lastChecked": "2026-12-09T14:56:02+00:00",
+    "lastChecked": "2026-12-09T15:01:41+00:00",
     "name": "川越市立博物館",
-    "nextCheck": "2026-12-09T15:56:02+00:00",
+    "nextCheck": "2026-12-09T16:01:41+00:00",
     "observations": [
       {
         "discovered": [
@@ -350,13 +657,64 @@
         "requestedUrl": "https://www.city.kawagoe.saitama.jp/shisei/info/1007964/1008066/1008073.html",
         "status": "directory_only",
         "url": "https://www.city.kawagoe.saitama.jp/shisei/info/1007964/1008066/1008073.html"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.kawagoe.saitama.jp/cgi-crm/CRM030/CRM030_001/G290270010/1013703",
+        "status": "access_restricted",
+        "url": "https://www.city.kawagoe.saitama.jp/cgi-crm/CRM030/CRM030_001/G290270010/1013703"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.kawagoe.saitama.jp/cgi-crm/CRM030/CRM030_001/G290270010/1008073",
+        "status": "access_restricted",
+        "url": "https://www.city.kawagoe.saitama.jp/cgi-crm/CRM030/CRM030_001/G290270010/1008073"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E8%B6%8A%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「川越市立博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "川越藩の城下町として発展してきた川越に関する資料の収集・保存・調査研究・公開を目的として建設され、1990年（平成2年）3月1日に開館した。",
+          "2002年（平成14年）12月1日には隣に川越市立美術館が開館した。",
+          "市制60周年記念事業の一つとして1981年（昭和56年）より準備を進めて建設されたもので、川越市の考古・歴史・民俗等を中心に扱う人文系総合博物館である。",
+          "1978年（昭和53年）12月　川越市立博物館建設資金積立金条例制定",
+          "1982年（昭和57年）1月　 川越市立郷土博物館基本構想検討委員会設置……16名委嘱",
+          "1983年（昭和58年）3月 　川越市創造計画基本計画に博物館新設構想が組み込まれる。"
+        ],
+        "digest": "d9366d0f852c3dcbe3ab5759deb7e76489f437de2bce306ac9642039ee030337",
+        "historyEvidence": [
+          "川越市立博物館（かわごえしりつはくぶつかん）は、埼玉県川越市郭町の川越城二の丸跡に建設された川越市立の博物館。",
+          "川越藩の城下町として発展してきた川越に関する資料の収集・保存・調査研究・公開を目的として建設され、1990年（平成2年）3月1日に開館した。",
+          "2002年（平成14年）12月1日には隣に川越市立美術館が開館した。",
+          "市制60周年記念事業の一つとして1981年（昭和56年）より準備を進めて建設されたもので、川越市の考古・歴史・民俗等を中心に扱う人文系総合博物館である。",
+          "1986年（昭和61年）10月　展示基本設計は計画提案（プロポーザル）により実施することに決定"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "1986年（昭和61年）10月　展示基本設計は計画提案（プロポーザル）により実施することに決定",
+          "1987年（昭和62年）1月　 展示基本設計業務委託契約　㈱丹青社",
+          "1987年（昭和62年）12月　展示実施設計業務委託契約　㈱丹青社",
+          "1988年（昭和63年）10月　展示実施設計完了"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110943575,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110943575"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m81-kawanoe": {
     "area": "愛媛県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m81-kawanoe",
     "lastChecked": "2026-12-09T14:47:46+00:00",
     "name": "川之江城天守閣 展示室",
@@ -369,11 +727,13 @@
         "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/30/3619.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m81-miyazaki": {
     "area": "宮崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m81-miyazaki",
     "lastChecked": "2026-12-09T14:45:08+00:00",
     "name": "宮崎県総合博物館",
@@ -387,13 +747,48 @@
         "structuredEvents": [],
         "title": "宮崎県総合博物館 - Wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%9C%8C%E7%B7%8F%E5%90%88%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%9C%8C%E7%B7%8F%E5%90%88%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「宮崎県総合博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1951年4月1日 - 宮崎県立博物館設置",
+          "1951年6月1日 - 宮崎県立博物館開館（宮崎神宮徴古館にて）",
+          "1953年 - 宮崎県立博物館初代館長に日高重孝を迎える",
+          "1967年8月1日 - 西都原資料館（県立博物館分館）設置",
+          "1968年7月1日 - 西都原資料館（考古資料室）開館",
+          "1971年3月2日 - 宮崎県総合博物館設置"
+        ],
+        "digest": "f5b7c689807a8f4c78f088881e6fee368a20ef9fa9f8404704e6437bf5f0fbe9",
+        "historyEvidence": [
+          "本館は自然史展示室、歴史展示室、民俗展示室、みんなの情報室からなり、屋外に民家園をもつ",
+          "1951年4月1日 - 宮崎県立博物館設置",
+          "1951年6月1日 - 宮崎県立博物館開館（宮崎神宮徴古館にて）",
+          "1953年 - 宮崎県立博物館初代館長に日高重孝を迎える",
+          "1967年8月1日 - 西都原資料館（県立博物館分館）設置"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "本館は自然史展示室、歴史展示室、民俗展示室、みんなの情報室からなり、屋外に民家園をもつ",
+          "2010年 - 副館長の斉藤政美が県内でビャクブ科ナベワリ属の新種を2種発見し、「コバナナベワリ」、「ヒュウガナベワリ」と名付け、標本と写真を展示する特別展を行う"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110201962,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110201962"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m84-shirotto": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-shirotto",
     "lastChecked": "2026-12-09T14:49:08+00:00",
     "name": "四万十市郷土博物館しろっと",
@@ -406,15 +801,17 @@
         "url": "https://www.city.shimanto.lg.jp/site/museum/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m87-kushiro-museum": {
     "area": "北海道",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "facility:m87-kushiro-museum",
-    "lastChecked": "2026-12-09T14:59:24+00:00",
+    "lastChecked": "2026-12-09T15:01:35+00:00",
     "name": "釧路市立博物館",
-    "nextCheck": "2026-12-09T15:59:24+00:00",
+    "nextCheck": "2026-12-09T16:01:35+00:00",
     "observations": [
       {
         "discovered": [
@@ -449,13 +846,66 @@
         "requestedUrl": "https://www.city.kushiro.lg.jp/museum/bunkazai/1005708/1002737/kushirogawa.html",
         "status": "directory_only",
         "url": "https://www.city.kushiro.lg.jp/museum/bunkazai/1005708/1002737/kushirogawa.html"
+      },
+      {
+        "digest": "88a7fe1ccc2ddd2f6ee34cf48203a0114cb51828a1bda1f9d0c04698477ee6d6",
+        "extractVersion": 2,
+        "kind": "reference",
+        "requestedUrl": "https://ja.wikipedia.org/wiki/%E9%87%A7%E8%B7%AF%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "釧路市立博物館 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%87%A7%E8%B7%AF%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      },
+      {
+        "digest": "aa2e1bf8b5a1a2bf9c1b7844f71ccdae5ecfb4b7272ea0d1e3c28b1cfe0f95d5",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.kushiro.lg.jp/museum/oshirase/1002246/1010811/1002247.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "釧路市立博物館館報　430-439号｜釧路市ホームページ",
+        "url": "https://www.city.kushiro.lg.jp/museum/oshirase/1002246/1010811/1002247.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%87%A7%E8%B7%AF%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「釧路市立博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "設計は釧路市出身の毛綱毅曠によるもので建物の外観は金の鳥が翼を広げた姿をイメージし土の色をイメージした褐色のタイルを張った形としており、1984年（昭和59年）に第36回日本建築学会賞を受賞している。"
+        ],
+        "digest": "5368e230e4feac66fab44a8bd2482cfe0a2603ad7c27ac4a8fb5ec9acc03ee03",
+        "historyEvidence": [
+          "設計は釧路市出身の毛綱毅曠によるもので建物の外観は金の鳥が翼を広げた姿をイメージし土の色をイメージした褐色のタイルを張った形としており、1984年（昭和59年）に第36回日本建築学会賞を受賞している。",
+          "館内は高天原・葦原中国・根の国の三層で神話を表した日本の神社様式やヨーロッパ建築に見られる天地人に分けた表現に倣った毛綱の「三層の意識」の設計思想に基づき漁業・鉱業といった「大地や海の記憶」に関する展示を一階・都市に関する展示を二階、アイヌ民族など祖先に関する展示を4階に据え二重螺旋をもした16本のワイヤーを用いた装飾をあしらった階段でつないだ形で往復別の順路とし。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "設計は釧路市出身の毛綱毅曠によるもので建物の外観は金の鳥が翼を広げた姿をイメージし土の色をイメージした褐色のタイルを張った形としており、1984年（昭和59年）に第36回日本建築学会賞を受賞している。",
+          "館内は高天原・葦原中国・根の国の三層で神話を表した日本の神社様式やヨーロッパ建築に見られる天地人に分けた表現に倣った毛綱の「三層の意識」の設計思想に基づき漁業・鉱業といった「大地や海の記憶」に関する展示を一階・都市に関する展示を二階、アイヌ民族など祖先に関する展示を4階に据え二重螺旋をもした16本のワイヤーを用いた装飾をあしらった階段でつないだ形で往復別の順路とし。",
+          "常設展示では、「サウンド・スケープ一音の風景一」という音楽で各展示のテーマを表現する試みがなされている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108585456,
+        "schoolConnections": [
+          {
+            "evidence": "館内は高天原・葦原中国・根の国の三層で神話を表した日本の神社様式やヨーロッパ建築に見られる天地人に分けた表現に倣った毛綱の「三層の意識」の設計思想に基づき漁業・鉱業といった「大地や海の記憶」に関する展示を一階・都市に関する展示を二階、アイヌ民族など祖先に関する展示を4階に据え二重螺旋をもした16本のワイヤーを用いた装飾をあしらった階段でつないだ形で往復別の順路とし。",
+            "topic": "アイヌ文化と北方の歴史"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108585456"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:m87-soma-history": {
     "area": "福島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m87-soma-history",
     "lastChecked": "2026-12-09T14:47:46+00:00",
     "name": "相馬市歴史資料収蔵館・郷土蔵",
@@ -468,15 +918,17 @@
         "url": "https://www.city.soma.fukushima.jp/digital/syuuzoukan/index.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-044210-0004": {
     "area": "宮城県",
-    "attempts": 1,
+    "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-044210-0004",
-    "lastChecked": "2026-12-09T14:55:38+00:00",
+    "lastChecked": "2026-12-09T15:01:03+00:00",
     "name": "旧宮床伊達家住宅",
-    "nextCheck": "2026-12-09T15:55:38+00:00",
+    "nextCheck": "2026-12-13T15:01:03+00:00",
     "observations": [
       {
         "discovered": [
@@ -486,13 +938,25 @@
         "requestedUrl": "https://www.town.taiwa.miyagi.jp/soshiki/shogaigakushu/bunkazai/1123.html",
         "status": "directory_only",
         "url": "https://www.town.taiwa.miyagi.jp/soshiki/shogaigakushu/bunkazai/1123.html"
+      },
+      {
+        "digest": "28fe214ea498ac4a0af307617215fe31295dfc1919e491fcc41e22dd50d62e8c",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.town.taiwa.miyagi.jp/soshiki/shogaigakushu/bunkazai/193.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "旧宮床伊達家住宅（大和町指定有形文化財）／大和町",
+        "url": "https://www.town.taiwa.miyagi.jp/soshiki/shogaigakushu/bunkazai/193.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112062-0044": {
     "area": "埼玉県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112062-0044",
     "lastChecked": "2026-12-09T14:58:06+00:00",
     "name": "大日塚古墳",
@@ -515,13 +979,39 @@
         "structuredEvents": [],
         "title": "大日塚古墳／行田市",
         "url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/1/2325.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「大日塚古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "600491ed0cfc5d01ca34453d30aef113af93d51760c5308d51fd19d31bcee772",
+        "historyEvidence": [
+          "大日塚古墳（だいにちづかこふん）は、埼玉県行田市佐間に所在する円墳である。",
+          "現在は保護のためセンター内に展示されているが、古墳の脇にその複製が展示されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在は保護のためセンター内に展示されているが、古墳の脇にその複製が展示されている。",
+          "墳丘は複数の主体部構築のため2回の改変が行われている。",
+          "墳丘と周溝から埴輪が発見されたが、第1次墳丘に伴うものとみられる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 54229689,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=54229689"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-1063": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1063",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "栃倉遺跡",
@@ -534,11 +1024,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1926/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1117": {
     "area": "石川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1117",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "滝ヶ原下村八幡神社遺跡",
@@ -551,11 +1043,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1980/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2840": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2840",
     "lastChecked": "2026-12-09T14:43:04+00:00",
     "name": "海戸遺跡出土品",
@@ -568,11 +1062,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3833/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3514": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3514",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "宇倍神社",
@@ -583,13 +1079,51 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4495/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4495/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%80%8D%E7%A5%9E%E7%A4%BE",
+        "credit": "日本語版Wikipedia「宇倍神社」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "承徳3年（1099年）、因幡守となった平時範が国府に初登庁した翌日に当社に参拝して奉幣や告文を行い、郡司からの利田請文を奉納したと知られる。",
+          "中世以降、社領を失って衰退し、天正9年（1581年）、羽柴秀吉の鳥取城攻めで社殿全てが灰燼となり、神職も離散したが、『鳥取藩史』によると、江戸時代初期、寛永10年（1633年）鳥取藩主池田光仲の社領25石の寄進を受けて社殿も復興したとされ、歴代藩主の崇敬を受けた。",
+          "明治4年（1871年）に国幣中社に列し、戦後は神社本庁の別表神社となっている。"
+        ],
+        "digest": "e30a0eea0f35eae8e6cba9808083225a34a15007be6a7931ae860f34130a99b5",
+        "historyEvidence": [
+          "祖神を祀ったとされる伊福部氏の居住したころが創建と思われる。",
+          "なお、本殿裏に残る2つの「双履石」は古墳の一部であり、後に武内宿禰に関する伝説がつくられたとされる。",
+          "承徳3年（1099年）、因幡守となった平時範が国府に初登庁した翌日に当社に参拝して奉幣や告文を行い、郡司からの利田請文を奉納したと知られる。",
+          "中世以降、社領を失って衰退し、天正9年（1581年）、羽柴秀吉の鳥取城攻めで社殿全てが灰燼となり、神職も離散したが、『鳥取藩史』によると、江戸時代初期、寛永10年（1633年）鳥取藩主池田光仲の社領25石の寄進を受けて社殿も復興したとされ、歴代藩主の崇敬を受けた。",
+          "明治4年（1871年）に国幣中社に列し、戦後は神社本庁の別表神社となっている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111867911,
+        "schoolConnections": [
+          {
+            "evidence": "承徳3年（1099年）、因幡守となった平時範が国府に初登庁した翌日に当社に参拝して奉幣や告文を行い、郡司からの利田請文を奉納したと知られる。",
+            "topic": "律令国家と地方支配"
+          },
+          {
+            "evidence": "中世以降、社領を失って衰退し、天正9年（1581年）、羽柴秀吉の鳥取城攻めで社殿全てが灰燼となり、神職も離散したが、『鳥取藩史』によると、江戸時代初期、寛永10年（1633年）鳥取藩主池田光仲の社領25石の寄進を受けて社殿も復興したとされ、歴代藩主の崇敬を受けた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111867911"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-4024": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4024",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "木之本宿",
@@ -602,11 +1136,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4991/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-527": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-527",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "裂田溝",
@@ -619,11 +1155,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5531/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:reg-20261209-izushiru": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:reg-20261209-izushiru",
     "lastChecked": "2026-12-09T14:48:41+00:00",
     "name": "伊豆の国歴史館いずしる",
@@ -647,6 +1185,7 @@
         "url": "https://www.city.izunokuni.shizuoka.jp/bunka_bunkazai/izusiru/tenjisyoukai.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   }
 }

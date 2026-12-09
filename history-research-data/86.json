@@ -2,6 +2,7 @@
   "castle:dir-JMH-052108-0014": {
     "area": "秋田県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-052108-0014",
     "lastChecked": "2026-12-09T14:45:29+00:00",
     "name": "八森城址",
@@ -13,11 +14,13 @@
         "url": "https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/003/593/1003593_001.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-252034-0245": {
     "area": "滋賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-252034-0245",
     "lastChecked": "2026-12-09T14:47:02+00:00",
     "name": "垣見氏館跡",
@@ -29,15 +32,17 @@
         "url": "https://www.city.nagahama.lg.jp/cmsfiles/contents/0000014/14176/ichiran.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-382141-0144": {
     "area": "愛媛県",
-    "attempts": 2,
+    "attempts": 3,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-382141-0144",
-    "lastChecked": "2026-12-09T14:56:35+00:00",
+    "lastChecked": "2026-12-09T15:01:24+00:00",
     "name": "白木ヶ城跡",
-    "nextCheck": "2026-12-09T15:56:35+00:00",
+    "nextCheck": "2026-12-17T15:01:24+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -53,13 +58,270 @@
         "requestedUrl": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/skinenbutsu_shiseki/index.html",
         "status": "directory_only",
         "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/skinenbutsu_shiseki/index.html"
+      },
+      {
+        "digest": "2f013119d72f0d0e80ca1dd4d36f5f08e88606bcad141d202d2abcc288e41c48",
+        "extractVersion": 2,
+        "kind": "official",
+        "requestedUrl": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/skinenbutsu_shiseki/4734.html",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "市指定 白木ヶ城跡／西予市",
+        "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/skinenbutsu_shiseki/4734.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004707": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004707",
+    "lastChecked": "2026-12-09T15:03:59+00:00",
+    "name": "荻野家住宅(福井県三方上中郡若狭町) 表荷蔵",
+    "nextCheck": "2026-12-11T15:03:59+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "f4b46f17f8006fc92653a22445d67db2f3d00b45a6b7295ee3ca5e4afbbd2394",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は、文化8年(1811)頃に建設された熊川宿最古の町家であり、通り土間の表側を広くとる平面構成などに当地方の伝統的な町家の形式を示す。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は、文化8年(1811)頃に建設された熊川宿最古の町家であり、通り土間の表側を広くとる平面構成などに当地方の伝統的な町家の形式を示す。",
+          "また主屋に隣接して街道に面して建つ荷蔵や、敷地を縦に貫く石敷の通路などは問屋の構えを良く残しており、物資流通で栄えた熊川宿の核となる建物として価値が高い。"
+        ],
+        "officialFields": {
+          "building": "表荷蔵",
+          "date": "江戸後期",
+          "era": "江戸後期",
+          "structure": "土蔵造、桁行4.5m、梁間3.6m、二階建、切妻造、東面付属屋附属、桁行4.1m、梁間5.8m、切妻造、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004707",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004707"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004830": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004830",
+    "lastChecked": "2026-12-09T15:06:12+00:00",
+    "name": "旧網走監獄 庁舎",
+    "nextCheck": "2026-12-11T15:06:12+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "319f3c954a71bab5c0431063ea9b8dcc87277441d40d23ed2a244844d8afc835",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "同四二年火災により建物の大半を焼失したが、同四二年八月二六日から復旧工事を開始し、同四五年三月三一日に竣工した。",
+          "要所に意匠的な工夫がなされた庁舎建築である。",
+          "旧網走監獄の庁舎、舎房及び中央見張所、教誨堂は、監獄における主要施設であり、トラス架構の技術や細やかな細部意匠に司法省の設計水準や収容者の施工技術を良く示し、明治期の木造監獄建築の数少ない遺例として歴史的価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "同四二年火災により建物の大半を焼失したが、同四二年八月二六日から復旧工事を開始し、同四五年三月三一日に竣工した。",
+          "建物は明治四五年のものが長らく使用されてきたが、昭和四八年に始まった刑務所施設の全面改築に伴い主要建物の移築保存が図られることとなった。",
+          "西を正面に東西に軸線を通し、現存する煉瓦造正門を模した正門の奥に庁舎が、背後に舎房及び中央見張所が建つ。",
+          "庁舎は、木造、平屋建で、桁行三九・九メートル、梁間一〇・〇メートルの本体の左右両端後方に両翼を延ばしコの字形の平面とし、正面中央に玄関を張り出す。"
+        ],
+        "officialFields": {
+          "building": "庁舎",
+          "date": "明治45",
+          "era": "明治",
+          "structure": "木造、建築面積499.99m2、鉄板葺",
+          "year": "1912"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004830",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004830"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004876": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004876",
+    "lastChecked": "2026-12-09T15:07:09+00:00",
+    "name": "旧中島家住宅 正門及び門衛所",
+    "nextCheck": "2026-12-11T15:07:09+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "594257163e5f44363bf3a2737c2cadba08ed03d9f24122e401e2f6ee49ec2161",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧中島家住宅は,戦前の航空機産業を牽引した中島飛行機製作所社主の中島知久平が建てた大規模住宅で,設計は宮内省内匠寮出身の中里清五郎と伊藤藤一により,主屋が昭和5年に完成し,翌年には敷地内の建物が概ね整った。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧中島家住宅は,戦前の航空機産業を牽引した中島飛行機製作所社主の中島知久平が建てた大規模住宅で,設計は宮内省内匠寮出身の中里清五郎と伊藤藤一により,主屋が昭和5年に完成し,翌年には敷地内の建物が概ね整った。",
+          "主屋は,和洋の意匠を巧みに折衷した車寄部,雄大で気品ある内部空間の客室部,利根川河川敷に設けた飛行場を眺望した二階建の居間部など,用途の異なる建物を口字形に配して中庭を囲むという,当時の大規模邸宅の特徴を良く示している。"
+        ],
+        "officialFields": {
+          "building": "正門及び門衛所",
+          "date": "昭和6",
+          "era": "昭和",
+          "structure": "正門 一間薬医門、間口3.6m、本瓦葺、北方潜戸及び南方袖塀付、本瓦葺 門衛所 木造、建築面積19.83m2、桟瓦葺",
+          "year": "1931"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004876",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004876"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00004891": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004891",
+    "lastChecked": "2026-12-09T15:07:38+00:00",
+    "name": "旧長谷川家住宅（三重県松阪市魚町） 離れ",
+    "nextCheck": "2026-12-11T15:07:38+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "主屋の中心部と大蔵が江戸時代中期に建てられ,その後,両側の敷地を順次取得して拡張するとともに,座敷の増築や,土蔵群の建築が行われ,明治期には背面側の広大な敷地を購入し,庭園が築かれた。",
+          "旧長谷川家住宅は,江戸時代中期に遡る主屋の主体部を中核として,家業の隆盛とともに拡張と充実を遂げた大型の町家建築で,豪壮な屋敷構え全体が良好に保存されている。"
+        ],
+        "digest": "b553298e47f4443448b7147e96e86a13d5d1b3371bac590b79e082fe1a5d78dd",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋の中心部と大蔵が江戸時代中期に建てられ,その後,両側の敷地を順次取得して拡張するとともに,座敷の増築や,土蔵群の建築が行われ,明治期には背面側の広大な敷地を購入し,庭園が築かれた。",
+          "旧長谷川家住宅は,江戸時代中期に遡る主屋の主体部を中核として,家業の隆盛とともに拡張と充実を遂げた大型の町家建築で,豪壮な屋敷構え全体が良好に保存されている。",
+          "伊勢における江戸店持ち商人の住宅の発展過程が明瞭に理解される遺構として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋の中心部と大蔵が江戸時代中期に建てられ,その後,両側の敷地を順次取得して拡張するとともに,座敷の増築や,土蔵群の建築が行われ,明治期には背面側の広大な敷地を購入し,庭園が築かれた。",
+          "旧長谷川家住宅は,江戸時代中期に遡る主屋の主体部を中核として,家業の隆盛とともに拡張と充実を遂げた大型の町家建築で,豪壮な屋敷構え全体が良好に保存されている。",
+          "伊勢における江戸店持ち商人の住宅の発展過程が明瞭に理解される遺構として価値が高い。"
+        ],
+        "officialFields": {
+          "building": "離れ",
+          "date": "明治28",
+          "era": "明治",
+          "structure": "座敷棟及び茶室棟からなる 座敷棟 桁行8.2m、梁間4.6m、寄棟造、各面下屋附属、桟瓦葺、塀付 茶室棟 東西7.2m、南北5.8m、渡廊下附属、桟瓦葺、南面及び西面庇付、銅板葺",
+          "year": "1895"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004891",
+        "schoolConnections": [
+          {
+            "evidence": "主屋の中心部と大蔵が江戸時代中期に建てられ,その後,両側の敷地を順次取得して拡張するとともに,座敷の増築や,土蔵群の建築が行われ,明治期には背面側の広大な敷地を購入し,庭園が築かれた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004891"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005058": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005058",
+    "lastChecked": "2026-12-09T15:11:13+00:00",
+    "name": "常願寺川砂防施設 本宮堰堤",
+    "nextCheck": "2026-12-11T15:11:13+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "常願寺川砂防施設は,立山連峰から富山湾に注ぐ我が国屈指の急流荒廃河川,常願寺川に築かれた砂防施設群であり,大正15年から内務省により建設が進められた。",
+          "本宮堰堤は中流に位置し,平野部の手前で土砂を捕捉し災害を防ぐことを目的として昭和11年に建設された,我が国最大級の貯砂量を誇る重力式コンクリート造堰堤である。"
+        ],
+        "digest": "5184b5a77dad7f6cc83dcd0e314d187a5e5a0a7cdaef3092edad2012c76171c3",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "常願寺川砂防施設は,立山連峰から富山湾に注ぐ我が国屈指の急流荒廃河川,常願寺川に築かれた砂防施設群であり,大正15年から内務省により建設が進められた。",
+          "本宮堰堤は中流に位置し,平野部の手前で土砂を捕捉し災害を防ぐことを目的として昭和11年に建設された,我が国最大級の貯砂量を誇る重力式コンクリート造堰堤である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "本宮堰堤",
+          "date": "昭和11",
+          "era": "昭和",
+          "year": "1936"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005058",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005058"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-00005543": {
+    "area": "愛媛県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005543",
+    "lastChecked": "2026-12-09T15:20:07+00:00",
+    "name": "釣島灯台 灯台",
+    "nextCheck": "2026-12-11T15:20:07+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "「日本の灯台の父」と呼ばれる英国人リチャード・ヘンリー・ブラントンが明治元年の来日直後に、立地選定から建設まで主導した我が国最初期の洋式灯台の一つである。"
+        ],
+        "digest": "92827c4c1fe03f223bf4515918edd56c2547aa8bad00e29b2cfad6b4f3563a18",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "兵庫の開港にあわせて瀬戸内海に建設された灯台の一つ。",
+          "「日本の灯台の父」と呼ばれる英国人リチャード・ヘンリー・ブラントンが明治元年の来日直後に、立地選定から建設まで主導した我が国最初期の洋式灯台の一つである。",
+          "旧官舎、旧倉庫といった関連施設が、敷地を構成する石垣と共に良好な状態で残る点でも貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧官舎、旧倉庫といった関連施設が、敷地を構成する石垣と共に良好な状態で残る点でも貴重である。"
+        ],
+        "officialFields": {
+          "building": "灯台",
+          "date": "明治6",
+          "era": "明治",
+          "structure": "石造及び金属製、建築面積46.12m2",
+          "year": "1873"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005543",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005543"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-Q11652257-6367": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-Q11652257-6367",
     "lastChecked": "2026-12-09T14:47:25+00:00",
     "name": "又木茶屋",
@@ -72,11 +334,13 @@
         "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=mica_col07&pkey=0000000007"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "facility:merged65-8": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:merged65-8",
     "lastChecked": "2026-12-09T14:54:50+00:00",
     "name": "土浦市立博物館",
@@ -98,23 +362,67 @@
         "requestedUrl": "https://www.city.tsuchiura.lg.jp/page/dir000378.html",
         "status": "directory_only",
         "url": "https://www.city.tsuchiura.lg.jp/page/dir000378.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%B5%A6%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "credit": "日本語版Wikipedia「土浦市立博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1988年（昭和63年）に県南地区初の大規模博物館として開館し。",
+          "前身は1975年（昭和50年）に開館した土浦市立郷土資料館であり、同館の資料を引き継ぐとともに、学識経験者らによる構想策定、『土浦市史』編纂（へんさん）の成果、土浦市文化財愛護の会の活動を反映して開館した。",
+          "1988年（昭和63年）6月23日に登録博物館として認可を得て、同年7月2日に土浦市立博物館が開館した、9月から10月にかけて福島県立博物館のコレクションを中心に茨城県のものも加えて藁人形の展示を行った。",
+          "1990年（平成2年）6月より、土浦の農家で1945年（昭和20年）頃まで使われていた高機（たかばた）を用いた機織り体験教室を開講した。",
+          "1994年（平成6年）2月から3月にかけては近世に日本で作られた地球儀25点を一堂に集めた展覧会を開催し、土浦の町人・沼尻墨僊の手製地球儀などが披露された。",
+          "例えば1996年（平成8年）2月から3月には坤輿万国全図をテーマにした展覧会を開催し、宮城県図書館から借用した原本のほか、山村才助が所有していたものを含む写本12点（現存は22点）を展示するとともに、大学生によるメンタルマップ30点も公開した。"
+        ],
+        "digest": "39f50690018b75cf38c5fa151deca770a7a3463999b9eeb2fb55e8308c3e9f3f",
+        "historyEvidence": [
+          "土浦の歴史と文化について展示を行う施設であり、国宝や重要文化財を含む土浦藩主の土屋家が所有していた刀剣類を所蔵する。",
+          "1988年（昭和63年）に県南地区初の大規模博物館として開館し。",
+          "前身は1975年（昭和50年）に開館した土浦市立郷土資料館であり、同館の資料を引き継ぐとともに、学識経験者らによる構想策定、『土浦市史』編纂（へんさん）の成果、土浦市文化財愛護の会の活動を反映して開館した。",
+          "土浦城二の丸跡に建っており、土浦藩主の土屋家が所有していた刀剣や茶道具を展示する「大名土屋家の文化」コーナーを有する。",
+          "1988年（昭和63年）6月23日に登録博物館として認可を得て、同年7月2日に土浦市立博物館が開館した、9月から10月にかけて福島県立博物館のコレクションを中心に茨城県のものも加えて藁人形の展示を行った。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "土浦の歴史と文化について展示を行う施設であり、国宝や重要文化財を含む土浦藩主の土屋家が所有していた刀剣類を所蔵する。",
+          "土浦城二の丸跡に建っており、土浦藩主の土屋家が所有していた刀剣や茶道具を展示する「大名土屋家の文化」コーナーを有する。",
+          "城址公園である亀城公園の土浦城東櫓は土浦市立博物館の付属展示館として位置付けられており、入館券は共通化されている。",
+          "1988年（昭和63年）6月23日に登録博物館として認可を得て、同年7月2日に土浦市立博物館が開館した、9月から10月にかけて福島県立博物館のコレクションを中心に茨城県のものも加えて藁人形の展示を行った。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109403586,
+        "schoolConnections": [
+          {
+            "evidence": "土浦の歴史と文化について展示を行う施設であり、国宝や重要文化財を含む土浦藩主の土屋家が所有していた刀剣類を所蔵する。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109403586"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-042056-0004": {
     "area": "宮城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-042056-0004",
     "lastChecked": "2026-12-09T14:45:22+00:00",
     "name": "浦の浜貝塚",
     "nextCheck": "2026-12-11T14:45:22+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112011-0139": {
     "area": "埼玉県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112011-0139",
     "lastChecked": "2026-12-09T14:58:11+00:00",
     "name": "市指定史跡 三変稲荷神社古墳",
@@ -139,11 +447,13 @@
         "url": "https://www.city.kawagoe.saitama.jp/kurashi/bunka/1003787/1003798/1003884/1003885/1003899.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-12": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-12",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "熊沢蕃山宅跡",
@@ -156,11 +466,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/67/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2820": {
     "area": "山梨県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2820",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "酒呑馬遺跡出土品",
@@ -173,11 +485,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3813/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3083": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3083",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "旧北炭夕張炭鉱天竜坑",
@@ -190,11 +504,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4076/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4277": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4277",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "御影公会堂",
@@ -207,11 +523,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5238/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4443": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4443",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "吹屋郷土館",
@@ -224,11 +542,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5404/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:reg-20261209-shodo-library": {
     "area": "香川県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:reg-20261209-shodo-library",
     "lastChecked": "2026-12-09T14:47:17+00:00",
     "name": "小豆島町立図書館（星ヶ城出土資料展示）",
@@ -247,6 +567,7 @@
         "url": "https://www.town.shodoshima.lg.jp/gyousei/kosodate_kyoiku/bunkazai/1/5935.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   }
 }

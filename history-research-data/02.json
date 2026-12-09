@@ -2,6 +2,7 @@
   "castle:225": {
     "area": "オーストリア",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:225",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "フォルヒテンシュタイン城",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%95%E3%82%A9%E3%83%AB%E3%83%92%E3%83%86%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3%E5%9F%8E%22+%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A2&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:Q657667": {
     "area": "三重県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:Q657667",
     "lastChecked": "2026-12-09T14:57:44+00:00",
     "name": "鳥羽城",
@@ -39,13 +42,39 @@
         "structuredEvents": [],
         "title": "県史跡鳥羽城跡／鳥羽市ホームページ",
         "url": "https://www.city.toba.mie.jp/kanko_bunka_sports/rekishi_bunkazai/bunkazai/3910.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E7%BE%BD%E5%9F%8E",
+        "credit": "日本語版Wikipedia「鳥羽城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "『極秘諸国城図』のうち鳥羽城の絵図が2018年（平成30年）に発見確認され、2019年（令和元年）に公表された。"
+        ],
+        "digest": "b36cb7322140ee81b881668158602828e0cb4d82eb9a17d44555acc52bb2ea7b",
+        "historyEvidence": [
+          "山麓北側の武家屋敷跡には市役所・城山公園・旧鳥羽幼稚園（木造平屋）などが造られ、遺構は本丸と旧家老屋敷の石垣が残っている。",
+          "『極秘諸国城図』のうち鳥羽城の絵図が2018年（平成30年）に発見確認され、2019年（令和元年）に公表された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "山麓北側の武家屋敷跡には市役所・城山公園・旧鳥羽幼稚園（木造平屋）などが造られ、遺構は本丸と旧家老屋敷の石垣が残っている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111513212,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111513212"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-232122-0168": {
     "area": "愛知県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232122-0168",
     "lastChecked": "2026-12-09T14:58:59+00:00",
     "name": "岩根城址",
@@ -65,11 +94,13 @@
         "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/documents/r7-siteibunkazai.pdf"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-302066-0100": {
     "area": "和歌山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-302066-0100",
     "lastChecked": "2026-12-09T14:54:52+00:00",
     "name": "鶴ヶ城跡",
@@ -81,13 +112,46 @@
         "requestedUrl": "https://www.city.tanabe.lg.jp/soshiki/kyoikuiinkai/6/3/1/1871.html",
         "status": "directory_only",
         "url": "https://www.city.tanabe.lg.jp/soshiki/kyoikuiinkai/6/3/1/1871.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E3%83%B6%E5%9F%8E_%28%E7%B4%80%E4%BC%8A%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「鶴ヶ城 (紀伊国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "南北朝時代、玉置直虎（下野守）によって築城された。"
+        ],
+        "digest": "7ea2d8a1902a1c1de6867a6b808dd804a60cc00ce5953211778d873b95b4121a",
+        "historyEvidence": [
+          "南北朝時代、玉置直虎（下野守）によって築城された。",
+          "玉置氏には手取城を居城とした和佐玉置氏と並んで、こちらは山地玉置氏と称される。",
+          "直虎の死後は子の玉置上野が受け継ぎ、代々居城としていたようだが和佐玉置氏が没落した頃に廃城になったようである。",
+          "城は山城で、遺構として石垣と堀の跡が残されている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "城は山城で、遺構として石垣と堀の跡が残されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111335817,
+        "schoolConnections": [
+          {
+            "evidence": "南北朝時代、玉置直虎（下野守）によって築城された。",
+            "topic": "南北朝の動乱"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111335817"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-324493-0028": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-324493-0028",
     "lastChecked": "2026-12-09T14:55:33+00:00",
     "name": "二ツ山城跡",
@@ -99,13 +163,39 @@
         "requestedUrl": "https://www.town.ohnan.lg.jp/soshiki/21/1553.html",
         "status": "directory_only",
         "url": "https://www.town.ohnan.lg.jp/soshiki/21/1553.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E3%83%84%E5%B1%B1%E5%9F%8E",
+        "credit": "日本語版Wikipedia「二ツ山城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "天正19年(1591年)に出羽元実が出雲国に移封となり廃城になった。"
+        ],
+        "digest": "d16c92dd71d497137940acf5858a00901ba89b5af33fb892315f6fa9bd7114c3",
+        "historyEvidence": [
+          "天正19年(1591年)に出羽元実が出雲国に移封となり廃城になった。",
+          "標高530メートル、比高180メートルの二ツ山頂上を主郭とする典型的な連郭式山城で、「二ツ山」の名前の通り、城跡は本丸と西の丸の二つの高い曲輪を中心とした縄張りとなっている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "標高530メートル、比高180メートルの二ツ山頂上を主郭とする典型的な連郭式山城で、「二ツ山」の名前の通り、城跡は本丸と西の丸の二つの高い曲輪を中心とした縄張りとなっている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108186799,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108186799"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-JMH-394017-0014": {
     "area": "高知県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-394017-0014",
     "lastChecked": "2026-12-09T14:55:30+00:00",
     "name": "大野見城跡",
@@ -122,11 +212,13 @@
         "url": "https://www.town.nakatosa.lg.jp/life/detail.php?hdnKey=129"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-nihonisan-3794": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-nihonisan-3794",
     "lastChecked": "2026-12-09T14:35:05+00:00",
     "name": "会津藩陣屋跡",
@@ -145,11 +237,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BC%9A%E6%B4%A5%E8%97%A9%E9%99%A3%E5%B1%8B%E8%B7%A1%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:site-akayama-jinya": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:site-akayama-jinya",
     "lastChecked": "2026-12-09T14:39:59+00:00",
     "name": "赤山陣屋",
@@ -162,11 +256,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%B5%A4%E5%B1%B1%E9%99%A3%E5%B1%8B%22+%E5%9F%BC%E7%8E%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:site-hasedo": {
     "area": "山形県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:site-hasedo",
     "lastChecked": "2026-12-09T14:47:52+00:00",
     "name": "長谷堂城",
@@ -180,13 +276,49 @@
         "structuredEvents": [],
         "title": "市長のやまがた自慢「長谷堂城跡」｜山形市公式ホームページ",
         "url": "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%B0%B7%E5%A0%82%E5%9F%8E",
+        "credit": "日本語版Wikipedia「長谷堂城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1514年（永正11年）、伊達稙宗が当城を落としたとの記録が長谷堂城の初見である。",
+          "歴史上、最も当城が注目されたのは1600年（慶長5年）、関ヶ原の戦いとほぼ同時期に発生した慶長出羽合戦（長谷堂城の戦い）（西軍の上杉景勝が東軍の最上義光を侵攻したもの）の頃である。",
+          "しかし、1622年（元和8年）に最上騒動により、山形藩主・最上義俊が改易されると、幕府は周辺諸藩に軍勢を出させ、各城の受け取りをさせた。"
+        ],
+        "digest": "cc7a6b23bd343e8368a1f61c5f121eaae930399ccfa767910011770618748a52",
+        "historyEvidence": [
+          "1514年（永正11年）、伊達稙宗が当城を落としたとの記録が長谷堂城の初見である。",
+          "歴史上、最も当城が注目されたのは1600年（慶長5年）、関ヶ原の戦いとほぼ同時期に発生した慶長出羽合戦（長谷堂城の戦い）（西軍の上杉景勝が東軍の最上義光を侵攻したもの）の頃である。",
+          "しかし、1622年（元和8年）に最上騒動により、山形藩主・最上義俊が改易されると、幕府は周辺諸藩に軍勢を出させ、各城の受け取りをさせた。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111399326,
+        "schoolConnections": [
+          {
+            "evidence": "歴史上、最も当城が注目されたのは1600年（慶長5年）、関ヶ原の戦いとほぼ同時期に発生した慶長出羽合戦（長谷堂城の戦い）（西軍の上杉景勝が東軍の最上義光を侵攻したもの）の頃である。",
+            "topic": "関ヶ原の戦いと江戸幕府"
+          },
+          {
+            "evidence": "しかし、1622年（元和8年）に最上騒動により、山形藩主・最上義俊が改易されると、幕府は周辺諸藩に軍勢を出させ、各城の受け取りをさせた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111399326"
       }
     ],
-    "status": "source_found"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004122": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004122",
     "lastChecked": "2026-12-09T14:48:12+00:00",
     "name": "舞鶴旧鎮守府水道施設 岸谷川下流取水堰堤",
@@ -198,11 +330,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004122"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004183": {
     "area": "東京都",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004183",
     "lastChecked": "2026-12-09T14:48:58+00:00",
     "name": "勝鬨橋",
@@ -225,13 +359,89 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004183"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E9%AC%A8%E6%A9%8B",
+        "credit": "日本語版Wikipedia「勝鬨橋」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "日本で現存する数少ない可動橋（跳開橋）であるが、1980年に機械部への送電を取り止めており、可動部もロックされ、跳開することはない。",
+          "跳開部の機械設備は2017年度、日本機械学会から機械遺産に認定された。"
+        ],
+        "digest": "0b0420ef2d99d62863f6050ee5c0a97d3845285d74727a3f24f6235a195fece6",
+        "historyEvidence": [
+          "日本で現存する数少ない可動橋（跳開橋）であるが、1980年に機械部への送電を取り止めており、可動部もロックされ、跳開することはない。",
+          "跳開部の機械設備は2017年度、日本機械学会から機械遺産に認定された。",
+          "橋梁の歩道の上部には、4つの小屋が設けられており、それぞれ運転室、見張室、宿直室などとなっている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "橋梁の歩道の上部には、4つの小屋が設けられており、それぞれ運転室、見張室、宿直室などとなっている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109657804,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109657804"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
+  },
+  "facility:bunka-401-2893": {
+    "area": "大分県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2893",
+    "name": "川部・高森古墳群",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E9%83%A8%E3%83%BB%E9%AB%98%E6%A3%AE%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+        "credit": "日本語版Wikipedia「川部・高森古墳群」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "これらの前方後円墳の被葬者は、古墳時代に宇佐地方を支配していた首長、おそらくは宇佐国造家の一族ではないかと考えられ、周囲の古墳や周溝墓はその一族や臣下の墓と推測されている。",
+          "3世紀から6世紀の間に同じ地域に継続して古墳が築造されていることから、長期にわたって安定した支配が行われていたことがうかがわれる。",
+          "川部・高森古墳群 - 1980年（昭和55年）3月24日指定。"
+        ],
+        "digest": "ae63451e52ead4941a2e8f63a6ce8c720d29d73cf4a319f884a52d5103a14380",
+        "historyEvidence": [
+          "川部・高森古墳群（かわべ・たかもりこふんぐん）は、大分県宇佐市大字高森字京塚にある古墳群。",
+          "この古墳群を含む一帯は、史跡公園宇佐風土記の丘として整備されている。",
+          "川部・高森古墳群は、宇佐市を南から北に流れる駅館川右岸の台地に位置し、6基の前方後円墳を中心として、周辺に約120基の円墳や周溝墓が集積した古墳群である。",
+          "大分県内では最大の古墳群であり、九州全体でも約320基の古墳からなる宮崎県の西都原古墳群に次ぐ規模を有する。",
+          "これらの前方後円墳の被葬者は、古墳時代に宇佐地方を支配していた首長、おそらくは宇佐国造家の一族ではないかと考えられ、周囲の古墳や周溝墓はその一族や臣下の墓と推測されている。",
+          "3世紀から6世紀の間に同じ地域に継続して古墳が築造されていることから、長期にわたって安定した支配が行われていたことがうかがわれる。",
+          "川部・高森古墳群 - 1980年（昭和55年）3月24日指定。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "川部・高森古墳群は、宇佐市を南から北に流れる駅館川右岸の台地に位置し、6基の前方後円墳を中心として、周辺に約120基の円墳や周溝墓が集積した古墳群である。",
+          "6基の前方後円墳の配置に規則性はなく、その軸方向も様々である。",
+          "周辺の古墳や周溝墓には、墳丘が消失しているなどのために墳墓であるとただちに判別できないものも多い。",
+          "これらの前方後円墳の被葬者は、古墳時代に宇佐地方を支配していた首長、おそらくは宇佐国造家の一族ではないかと考えられ、周囲の古墳や周溝墓はその一族や臣下の墓と推測されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110647834,
+        "schoolConnections": [
+          {
+            "evidence": "川部・高森古墳群は、宇佐市を南から北に流れる駅館川右岸の台地に位置し、6基の前方後円墳を中心として、周辺に約120基の円墳や周溝墓が集積した古墳群である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110647834"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-95-6135": {
     "area": "大分県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-95-6135",
     "lastChecked": "2026-12-09T14:58:31+00:00",
     "name": "竹田市歴史文化館 由学館（岡城ガイダンスセンター）",
@@ -252,11 +462,13 @@
         "url": "https://www.city.taketa.oita.jp/bunka_rekishi_kanko/yugakukan/3452.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:hk-directory-20261209-078": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-078",
     "lastChecked": "2026-12-09T14:46:55+00:00",
     "name": "ところ遺跡の森",
@@ -275,11 +487,13 @@
         "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/19museum-guide.html"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:m84-fukuoka-koyanose": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m84-fukuoka-koyanose",
     "lastChecked": "2026-12-09T14:42:26+00:00",
     "name": "北九州市立長崎街道木屋瀬宿記念館",
@@ -292,11 +506,13 @@
         "url": "https://museum.bunka.go.jp/guide/"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112062-0045": {
     "area": "埼玉県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112062-0045",
     "lastChecked": "2026-12-09T14:59:07+00:00",
     "name": "梅貞童子の墓",
@@ -321,11 +537,13 @@
         "url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/bunkazaihogo/gyomu/rekishi_bunkazai/1/2268.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-113018-0002": {
     "area": "埼玉県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-113018-0002",
     "lastChecked": "2026-12-09T14:58:44+00:00",
     "name": "伊奈熊蔵忠勝の墓",
@@ -350,11 +568,13 @@
         "url": "https://www.town.saitama-ina.lg.jp/0000003742.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-330": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-330",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "高松塚古墳壁画",
@@ -367,11 +587,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/998/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3510": {
     "area": "鳥取県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3510",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "不動院岩屋堂",
@@ -382,13 +604,46 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4491/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4491/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8D%E5%8B%95%E9%99%A2%E5%B2%A9%E5%B1%8B%E5%A0%82",
+        "credit": "日本語版Wikipedia「不動院岩屋堂」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "岩屋堂地区に伝わる「書上帳」によれば、大同元年（806年）の創建という、天正9年（1581年）に豊臣秀吉の因幡侵攻により焼失し、当堂だけが残ったといわれる。"
+        ],
+        "digest": "aae88cb79dd10578e853d3e0c3f60d5619f96b49b5efddff132a553c6e5118b8",
+        "historyEvidence": [
+          "不動院岩屋堂（ふどういんいわやどう）は鳥取県八頭郡若桜町にある修験道寺院の建築である。",
+          "八東川の支流となる吉川川（よしかわがわ）沿いに位置し、高さ約13メートル、間口約7メートル、奥行約10メートルの天然の岩窟に嵌め込まれるようにして造られた寺院建築で、建物の高さは約10メートル、桁行3間（5.0メートル）､梁間3間（5.0メートル）、一重。",
+          "岩屋堂地区に伝わる「書上帳」によれば、大同元年（806年）の創建という、天正9年（1581年）に豊臣秀吉の因幡侵攻により焼失し、当堂だけが残ったといわれる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "八東川の支流となる吉川川（よしかわがわ）沿いに位置し、高さ約13メートル、間口約7メートル、奥行約10メートルの天然の岩窟に嵌め込まれるようにして造られた寺院建築で、建物の高さは約10メートル、桁行3間（5.0メートル）､梁間3間（5.0メートル）、一重。",
+          "床下を長い柱で支える懸造で、花燈窓があり。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109930190,
+        "schoolConnections": [
+          {
+            "evidence": "岩屋堂地区に伝わる「書上帳」によれば、大同元年（806年）の創建という、天正9年（1581年）に豊臣秀吉の因幡侵攻により焼失し、当堂だけが残ったといわれる。",
+            "topic": "豊臣秀吉の全国統一"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109930190"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-3546": {
     "area": "島根県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3546",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "市山八幡宮（いちやまはちまんぐう）",
@@ -401,11 +656,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4527/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4199": {
     "area": "奈良県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4199",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "室生寺の境内",
@@ -418,11 +675,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5162/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-576": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-576",
     "lastChecked": "2026-12-09T14:44:34+00:00",
     "name": "老神神社",
@@ -435,6 +694,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1439/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

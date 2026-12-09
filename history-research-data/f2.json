@@ -2,6 +2,7 @@
   "castle:dir-JMH-212032-0223": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212032-0223",
     "lastChecked": "2026-12-09T14:39:56+00:00",
     "name": "梨打城跡",
@@ -20,11 +21,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%A2%A8%E6%89%93%E5%9F%8E%E8%B7%A1%22+%E5%B2%90%E9%98%9C%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-352080-0099": {
     "area": "山口県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-352080-0099",
     "lastChecked": "2026-12-09T14:48:37+00:00",
     "name": "高森城址",
@@ -37,11 +40,13 @@
         "url": "https://www.city.iwakuni.lg.jp/soshiki/55/2991.html"
       }
     ],
-    "status": "access_restricted"
+    "status": "access_restricted",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-423220-0007": {
     "area": "長崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-423220-0007",
     "lastChecked": "2026-12-09T14:39:51+00:00",
     "name": "河原城址",
@@ -54,11 +59,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%B2%B3%E5%8E%9F%E5%9F%8E%E5%9D%80%22+%E9%95%B7%E5%B4%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-462047-0007": {
     "area": "鹿児島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-462047-0007",
     "lastChecked": "2026-12-09T14:48:50+00:00",
     "name": "桜之城跡",
@@ -93,11 +100,13 @@
         "url": "https://www.city.makurazaki.lg.jp/site/history/5654.html"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004024": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004024",
     "lastChecked": "2026-12-09T14:46:56+00:00",
     "name": "旧碓氷峠鉄道施設 第七隧道",
@@ -125,11 +134,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004024"
       }
     ],
-    "status": "licensed_candidate"
+    "status": "licensed_candidate",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004047": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004047",
     "lastChecked": "2026-12-09T14:47:20+00:00",
     "name": "富岩運河水閘施設（中島閘門） 閘門",
@@ -141,11 +152,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004047"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004458": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004458",
     "lastChecked": "2026-12-09T14:58:00+00:00",
     "name": "旧吉田家住宅（千葉県柏市花野井） 新座敷",
@@ -187,11 +200,333 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004458"
       }
     ],
+    "status": "licensed_candidate",
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00004928": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00004928",
+    "lastChecked": "2026-12-09T15:08:26+00:00",
+    "name": "小岩井農場施設 第三号牛舎",
+    "nextCheck": "2026-12-11T15:08:26+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "岩井農場は,明治24年に本格的な洋式農場を目指して井上勝により開設され,共同創設者の小野義眞,岩崎彌之助を含めた各々の頭文字から小岩井農場と命名された。"
+        ],
+        "digest": "1d87226f9ab3302be8485f526403b8cd9b9275f83a56a10a1c6a11d2febb8d16",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "岩井農場は,明治24年に本格的な洋式農場を目指して井上勝により開設され,共同創設者の小野義眞,岩崎彌之助を含めた各々の頭文字から小岩井農場と命名された。",
+          "小岩井農場施設は,洋式農場を目指して設立された農場の基幹施設で,本部事務所や牛舎群,サイロや四階建倉庫など,時代毎の最新技術を積極的に導入し,改良を重ねた農場システムを示す一連の建物群が良好な状態で保存されており,我が国における近代農場の発展過程を知る上で重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "小岩井農場施設は,洋式農場を目指して設立された農場の基幹施設で,本部事務所や牛舎群,サイロや四階建倉庫など,時代毎の最新技術を積極的に導入し,改良を重ねた農場システムを示す一連の建物群が良好な状態で保存されており,我が国における近代農場の発展過程を知る上で重要である。"
+        ],
+        "officialFields": {
+          "building": "第三号牛舎",
+          "date": "昭和10",
+          "era": "昭和",
+          "structure": "木造、建築面積1109.70m2、二階建、鉄板葺",
+          "year": "1935"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004928",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004928"
+      }
+    ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-103-55": {
+    "area": "宮崎県",
+    "attempts": 0,
+    "id": "facility:bunka-103-55",
+    "name": "椎葉村十根川",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A4%8E%E8%91%89%E6%9D%91%E5%8D%81%E6%A0%B9%E5%B7%9D",
+        "credit": "日本語版Wikipedia「椎葉村十根川」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1998年12月25日に、重要伝統的建造物群保存地区に選定された。"
+        ],
+        "digest": "7a040b0a97aeaa38b8a5d1f24e81f61c75fc652ecbfbc52df1272d3b4d660bc6",
+        "historyEvidence": [
+          "住居形態は椎葉型と呼ばれており、独特の建築様式の民家と馬屋や蔵が一列平面形式で配置されている。",
+          "斜面に築かれているため、屋敷地は石垣で造成されており、各所に石段が用いられている。",
+          "1998年12月25日に、重要伝統的建造物群保存地区に選定された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "斜面に築かれているため、屋敷地は石垣で造成されており、各所に石段が用いられている。",
+          "この石垣は、集落全域に分布しており高さ4m、長さ40mを越えるものもある。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110004063,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110004063"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1448": {
+    "area": "愛知県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1448",
+    "name": "入海貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%A5%E6%B5%B7%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「入海貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "約7000年前の縄文時代早期の貝塚である。",
+          "大正時代初期に確認され、愛知県史跡主事を務めていた小栗鉄次郎がその重要性について指摘をした1938年ごろから研究者の注意を引くようになり、現在までに4度の発掘調査が行われている。",
+          "1946年には東海地方の考古学研究に大きな足跡を残した吉田富夫により、その特徴から入海式土器と呼んで縄文早期末の標式土器として用いられることが提唱された。"
+        ],
+        "digest": "29f643be9dbee092fdb9bb165e5741e51479b4abf0690ead2057a56133e75d11",
+        "historyEvidence": [
+          "約7000年前の縄文時代早期の貝塚である。",
+          "大正時代初期に確認され、愛知県史跡主事を務めていた小栗鉄次郎がその重要性について指摘をした1938年ごろから研究者の注意を引くようになり、現在までに4度の発掘調査が行われている。",
+          "出土した貝類はハイガイが約75%、マガキが約15%を占め、他にアカニシやシジミなどがある。",
+          "このほか土器や石器、骨角器、土偶、石の鏃、シカやイノシシの骨が出土しているが、獣骨の出土はわずかであったことから、狩猟を生業の中心とはせず、海で獲れる豊富な貝類を食生活の支えとしていたと考えられる。",
+          "1946年には東海地方の考古学研究に大きな足跡を残した吉田富夫により、その特徴から入海式土器と呼んで縄文早期末の標式土器として用いられることが提唱された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "出土した貝類はハイガイが約75%、マガキが約15%を占め、他にアカニシやシジミなどがある。",
+          "このほか土器や石器、骨角器、土偶、石の鏃、シカやイノシシの骨が出土しているが、獣骨の出土はわずかであったことから、狩猟を生業の中心とはせず、海で獲れる豊富な貝類を食生活の支えとしていたと考えられる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 108960621,
+        "schoolConnections": [
+          {
+            "evidence": "約7000年前の縄文時代早期の貝塚である。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=108960621"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2289": {
+    "area": "岡山県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2289",
+    "name": "津島遺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B3%B6%E9%81%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「津島遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "津島遺跡（つしまいせき）は、岡山県岡山市北区いずみ町の岡山県総合グラウンドおよびその周辺にひろがる、縄文時代晩期から弥生時代・古墳時代にかけての複合遺跡。",
+          "全国で初めて、弥生時代前期の集落と水田が隣接して発見されたことで学史上著名。",
+          "また、弥生時代後期の河川跡からは建物の部材などを含む木製品多数も見つかっている。",
+          "その後、2005年（平成17年）の晴れの国おかやま国体の開催に伴う岡山県総合グラウンドの再整備に先行して発掘調査が行われ、弥生時代後期の高床建物の建築部材などが検出された。",
+          "2002年（平成14年）に集落域と水田域が国の史跡に追加指定され、遺跡の整備工事は2009年（平成21年）3月に完成した。"
+        ],
+        "digest": "470d46456e7315bc20c48e6336adc19dfbf6a2ce9e6e1f58fc648d5afa4d4323",
+        "historyEvidence": [
+          "thumb|right|250px|津島遺跡（津島やよい広場）画像奥の建物は左から順に、竪穴建物・高床建物・掘立柱建物。",
+          "津島遺跡（つしまいせき）は、岡山県岡山市北区いずみ町の岡山県総合グラウンドおよびその周辺にひろがる、縄文時代晩期から弥生時代・古墳時代にかけての複合遺跡。",
+          "全国で初めて、弥生時代前期の集落と水田が隣接して発見されたことで学史上著名。",
+          "近年の調査では、上記の水田とは別に、畦畔で区画された弥生前期の水田も広範囲にわたって検出された。",
+          "このことから、弥生前期の段階では2種類の水田が並存した可能性も考えられている。",
+          "また、弥生時代後期の河川跡からは建物の部材などを含む木製品多数も見つかっている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "thumb|right|250px|津島遺跡（津島やよい広場）画像奥の建物は左から順に、竪穴建物・高床建物・掘立柱建物。",
+          "また、弥生時代後期の河川跡からは建物の部材などを含む木製品多数も見つかっている。",
+          "その後、2005年（平成17年）の晴れの国おかやま国体の開催に伴う岡山県総合グラウンドの再整備に先行して発掘調査が行われ、弥生時代後期の高床建物の建築部材などが検出された。",
+          "竪穴建物や高床建物のほか、湿地や水田部分が再現されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98170153,
+        "schoolConnections": [
+          {
+            "evidence": "津島遺跡（つしまいせき）は、岡山県岡山市北区いずみ町の岡山県総合グラウンドおよびその周辺にひろがる、縄文時代晩期から弥生時代・古墳時代にかけての複合遺跡。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "津島遺跡（つしまいせき）は、岡山県岡山市北区いずみ町の岡山県総合グラウンドおよびその周辺にひろがる、縄文時代晩期から弥生時代・古墳時代にかけての複合遺跡。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "津島遺跡（つしまいせき）は、岡山県岡山市北区いずみ町の岡山県総合グラウンドおよびその周辺にひろがる、縄文時代晩期から弥生時代・古墳時代にかけての複合遺跡。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98170153"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3210": {
+    "area": "茨城県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3210",
+    "name": "陸平貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%99%B8%E5%B9%B3%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「陸平貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "1879年（明治12年）当時、東京大学生でエドワード・S・モースに学んだ佐々木忠次郎、飯島魁によって日本人で初めて発掘調査が行われた遺跡であり「日本考古学の原点」と称され、考古学史の観点からも重要な遺跡である。",
+          "そののち、1970年代に住宅団地開発計画がもちあがり、遺跡は破壊の危機に直面するが、開発計画自体が中止された。",
+          "また、1980年代にもリゾート開発が計画され、今回は、当初から「開発と遺跡保存は並列」という理念のもとで完全保存が検討された。"
+        ],
+        "digest": "2635ecc5718fe897efbf5aa6d8920b966f4f6566f0e1e593f668ed74c2fe01c6",
+        "historyEvidence": [
+          "遺物は中期から後期を主時期とする土器や土偶、土製晶、石器、骨角器、貝製品が出土している。",
+          "動物遺体としては、ハマグリを中心に、シオフキ、サルボウ、ハイガイ、マガキ、アカニシなどの内湾に生息する貝の貝殻のほか、クロダイ、スズキ、フグなどの魚骨、シカ、イノシシ、ウサギなどの獣骨も出土している。",
+          "周辺は陸平貝塚公園として整備されており、公園内には発掘調査をもとに竪穴建物などが復元されている。",
+          "1879年（明治12年）当時、東京大学生でエドワード・S・モースに学んだ佐々木忠次郎、飯島魁によって日本人で初めて発掘調査が行われた遺跡であり「日本考古学の原点」と称され、考古学史の観点からも重要な遺跡である。",
+          "そののち、1970年代に住宅団地開発計画がもちあがり、遺跡は破壊の危機に直面するが、開発計画自体が中止された。",
+          "また、1980年代にもリゾート開発が計画され、今回は、当初から「開発と遺跡保存は並列」という理念のもとで完全保存が検討された。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "遺物は中期から後期を主時期とする土器や土偶、土製晶、石器、骨角器、貝製品が出土している。",
+          "動物遺体としては、ハマグリを中心に、シオフキ、サルボウ、ハイガイ、マガキ、アカニシなどの内湾に生息する貝の貝殻のほか、クロダイ、スズキ、フグなどの魚骨、シカ、イノシシ、ウサギなどの獣骨も出土している。",
+          "周辺は陸平貝塚公園として整備されており、公園内には発掘調査をもとに竪穴建物などが復元されている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106786230,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106786230"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-3293": {
+    "area": "奈良県",
+    "attempts": 0,
+    "id": "facility:bunka-401-3293",
+    "name": "キトラ古墳",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%88%E3%83%A9%E5%8F%A4%E5%A2%B3",
+        "credit": "日本語版Wikipedia「キトラ古墳」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "キトラ古墳 - 2000年11月24日指定"
+        ],
+        "digest": "7a134fdd2a203aa18557d2bc5a46940f2a1f369645687ff246ecdeb22f9cae7c",
+        "historyEvidence": [
+          "キトラ古墳（キトラこふん）は、奈良県高市郡明日香村の南西部、阿部山に築かれた古墳。",
+          "墳丘にある石室内に壁画が発見され高松塚古墳と共に保存事業が進められている。",
+          "thumb|200px|石室レプリカ（キトラ古墳壁画体験館 四神の館）",
+          "キトラ古墳 - 2000年11月24日指定"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "墳丘にある石室内に壁画が発見され高松塚古墳と共に保存事業が進められている。",
+          "thumb|200px|石室レプリカ（キトラ古墳壁画体験館 四神の館）",
+          "奥壁・側壁・天井の全面には漆喰が塗られ、壁画がほどこされている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111440165,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111440165"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-523": {
+    "area": "群馬県",
+    "attempts": 0,
+    "id": "facility:bunka-401-523",
+    "name": "上野国分寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%9B%BD%E5%88%86%E5%AF%BA%E8%B7%A1",
+        "credit": "日本語版Wikipedia「上野国分寺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、上野国国分僧寺の寺院跡にあたる。"
+        ],
+        "digest": "015ad5c4457ff2c277d5d9d75c78e3c701ceb8e6464feb45d35674cd493ed3ea",
+        "historyEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、上野国国分僧寺の寺院跡にあたる。",
+          "一帯は律令制以前にも山王廃寺のような古代寺院が建立された地で、律令制下では国分僧寺・尼寺のほか東方に上野国府（推定地）も営まれている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109466416,
+        "schoolConnections": [
+          {
+            "evidence": "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、上野国国分僧寺の寺院跡にあたる。",
+            "topic": "律令国家と地方支配"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109466416"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-569": {
+    "area": "群馬県",
+    "attempts": 0,
+    "id": "facility:bunka-401-569",
+    "name": "女堀",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E5%A0%80",
+        "credit": "日本語版Wikipedia「女堀」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "女堀の目的地は1130年（大治5年）に待賢門院によって創建された法金剛院の荘園であった渕名荘であり、渕名荘は法金剛院創建と同時期に在地豪族によって施入された地とみられる。"
+        ],
+        "digest": "a84dcbed0c636cfeb109cc86c28161b8a92fc6b26d6dd7261fbf6c9ab603d4fd",
+        "historyEvidence": [
+          "女堀の目的地は1130年（大治5年）に待賢門院によって創建された法金剛院の荘園であった渕名荘であり、渕名荘は法金剛院創建と同時期に在地豪族によって施入された地とみられる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 102336940,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=102336940"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
   },
   "facility:guide-152-6179": {
     "area": "三重県",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:guide-152-6179",
     "lastChecked": "2026-12-09T14:58:36+00:00",
     "name": "城下町テラス－津まん中歴史資料館－",
@@ -205,21 +540,25 @@
         "url": "https://www.info.city.tsu.mie.jp/shisei/keikaku_matizukuri_torikumi/1005750/1005752/1005770/1005772.html"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:guide-30-6092": {
     "area": "長野県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-30-6092",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "高遠町歴史博物館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:m16": {
     "area": "北海道",
     "attempts": 2,
+    "bulkWikiTitles": [],
     "id": "facility:m16",
     "lastChecked": "2026-12-09T14:59:13+00:00",
     "name": "箱館奉行所",
@@ -258,21 +597,46 @@
         "url": "https://www.city.hakodate.hokkaido.jp/docs/2018060800018/"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:m40": {
     "area": "北海道",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:m40",
     "lastChecked": "2026-12-09T14:44:57+00:00",
     "name": "五稜郭タワー",
     "nextCheck": "2026-12-11T14:44:57+00:00",
-    "observations": [],
-    "status": "no_registered_individual_source"
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BA%94%E7%A8%9C%E9%83%AD%E3%82%BF%E3%83%AF%E3%83%BC",
+        "credit": "日本語版Wikipedia「五稜郭タワー」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "adff09d20c165a36e749896e6676e68c8c2924f0c972f704cbb8527c44473f62",
+        "historyEvidence": [
+          "98 m（軒高）、その後現代表取締役社長中野恒の祖父で東京の不動産会社で北海道地区の担当役員を務めていた中野真輔が興味を持ち建設に着手。",
+          "建設にあたっては海上保安庁のヘリコプターを用いて写真による眺望の調査を行い80メートル級のタワーが望ましいとされたものの、展望台の位置は45メートルだった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111475726,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111475726"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:municipal-JMH-112119-0034": {
     "area": "埼玉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112119-0034",
     "lastChecked": "2026-12-09T14:42:29+00:00",
     "name": "安養院小倉家の墓碑群",
@@ -288,11 +652,13 @@
         "url": "https://www.city.honjo.lg.jp/soshiki/kyoikuiinkai/bunkazai/tantoujouhou/bunkazai/1380503567132.html"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "facility:nihonisan-1046": {
     "area": "新潟県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-1046",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "上原E遺跡",
@@ -305,11 +671,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1909/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2355": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2355",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "越前釜跡群",
@@ -322,11 +690,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3286/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2767": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2767",
     "lastChecked": "2026-12-09T14:42:28+00:00",
     "name": "雲水一疋龍",
@@ -339,11 +709,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3760/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3413": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3413",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "観心寺旧子院槙本院",
@@ -356,11 +728,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4394/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3768": {
     "area": "沖縄県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3768",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "御茶屋御殿跡",
@@ -371,13 +745,51 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4745/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4745/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E8%8C%B6%E5%B1%8B%E5%BE%A1%E6%AE%BF",
+        "credit": "日本語版Wikipedia「御茶屋御殿」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "建設・造園は尚貞王代の1677年（康熙16年）～1682年（康熙21年）の間とされる。",
+          "1683年（康煕22年）に琉球を訪れた冊封使一行の接待の一部が御殿で執り行われた。",
+          "2006年12月25日、那覇市議会の12月定例会において「御茶屋御殿の早期復元・整備を求める意見書」が議決された",
+          "2013年11月5日には参議院内閣委員会において秋野公造参議院議員が、世界遺産である首里城と一体的に用いられていた御茶屋御殿が昭和８年には沖縄の国宝第一候補であった経緯に触れて、沖縄文化の源流として世界遺産に推薦することの検討を求めている。",
+          "2016年、文化財登録に向けて那覇市は、登録の前提となる残された石垣の測量調査や図面の作成業務をする計画で、文化庁の補助金の活用を目指している。"
+        ],
+        "digest": "d116bf519117dba325cd3992f6e01feb3421a6dd675b73bb5e79f9802a80cfe0",
+        "historyEvidence": [
+          "建設・造園は尚貞王代の1677年（康熙16年）～1682年（康熙21年）の間とされる。",
+          "1683年（康煕22年）に琉球を訪れた冊封使一行の接待の一部が御殿で執り行われた。",
+          "2006年12月25日、那覇市議会の12月定例会において「御茶屋御殿の早期復元・整備を求める意見書」が議決された",
+          "2013年11月5日には参議院内閣委員会において秋野公造参議院議員が、世界遺産である首里城と一体的に用いられていた御茶屋御殿が昭和８年には沖縄の国宝第一候補であった経緯に触れて、沖縄文化の源流として世界遺産に推薦することの検討を求めている。",
+          "2016年、文化財登録に向けて那覇市は、登録の前提となる残された石垣の測量調査や図面の作成業務をする計画で、文化庁の補助金の活用を目指している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "2016年、文化財登録に向けて那覇市は、登録の前提となる残された石垣の測量調査や図面の作成業務をする計画で、文化庁の補助金の活用を目指している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 90471882,
+        "schoolConnections": [
+          {
+            "evidence": "2013年11月5日には参議院内閣委員会において秋野公造参議院議員が、世界遺産である首里城と一体的に用いられていた御茶屋御殿が昭和８年には沖縄の国宝第一候補であった経緯に触れて、沖縄文化の源流として世界遺産に推薦することの検討を求めている。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=90471882"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-4517": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4517",
     "lastChecked": "2026-12-09T14:43:12+00:00",
     "name": "麦島城跡(八代城跡群)",
@@ -390,11 +802,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5478/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-591": {
     "area": "熊本県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-591",
     "lastChecked": "2026-12-09T14:44:37+00:00",
     "name": "太田家住宅",
@@ -407,11 +821,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1454/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-67": {
     "area": "富山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-67",
     "lastChecked": "2026-12-09T14:44:42+00:00",
     "name": "佐野家住宅",
@@ -424,6 +840,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/326/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }

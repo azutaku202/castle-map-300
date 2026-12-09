@@ -2,6 +2,7 @@
   "castle:273": {
     "area": "フランス",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:273",
     "lastChecked": "2026-12-09T14:37:05+00:00",
     "name": "ヴィトレ城",
@@ -14,11 +15,13 @@
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%83%B4%E3%82%A3%E3%83%88%E3%83%AC%E5%9F%8E%22+%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9&srlimit=5&format=json&utf8=1"
       }
     ],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-082201-0032": {
     "area": "茨城県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-082201-0032",
     "lastChecked": "2026-12-09T14:47:52+00:00",
     "name": "長峰城跡",
@@ -30,11 +33,13 @@
         "url": "https://www.city.tsukuba.lg.jp/material/files/group/156/R7_tsukuba_shiteibunkazaiichiran.pdf"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212199-0190": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212199-0190",
     "lastChecked": "2026-12-09T14:45:38+00:00",
     "name": "寒水城跡",
@@ -46,11 +51,13 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-212199-0697": {
     "area": "岐阜県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212199-0697",
     "lastChecked": "2026-12-09T14:45:38+00:00",
     "name": "長尾城跡",
@@ -62,11 +69,13 @@
         "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/71dc2155-7217-404a-81e0-da337f57332f/resource/d38d6377-c859-42ba-a7f3-4cebd1eeb186/download/212199_cultural_property_municipality-specify_202204.csv"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-284424-0021": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-284424-0021",
     "lastChecked": "2026-12-09T14:55:26+00:00",
     "name": "谷城跡",
@@ -83,11 +92,13 @@
         "url": "https://www.town.ichikawa.lg.jp/info/302"
       }
     ],
-    "status": "source_found"
+    "status": "source_found",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-333468-0030": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-333468-0030",
     "lastChecked": "2026-12-09T14:48:09+00:00",
     "name": "和気北曽根城跡",
@@ -100,11 +111,13 @@
         "url": "https://www.town.wake.lg.jp/material/files/group/18/33883.pdf"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "castle:dir-JMH-454010-0053": {
     "area": "宮崎県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-JMH-454010-0053",
     "lastChecked": "2026-12-09T14:55:39+00:00",
     "name": "高鍋城跡",
@@ -115,13 +128,61 @@
         "requestedUrl": "https://www.town.takanabe.lg.jp/material/files/group/17/bunnkazaiitirann.pdf",
         "status": "non_html_manual",
         "url": "https://www.town.takanabe.lg.jp/material/files/group/17/bunnkazaiitirann.pdf"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%8D%8B%E5%9F%8E",
+        "credit": "日本語版Wikipedia「高鍋城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "城跡に見られるような縄張りとなったのは慶長12年（1607年）である。",
+          "高鍋城はかつて財部城（たからべじょう）と呼ばれ、平安時代末期に宇佐八幡宮の神官の出で、日向の豪族となった土持氏によって築かれたといわれる古城である。",
+          "土持氏は室町時代までこの地に勢力を張ったが、戦国時代になると、日向に勢力を伸ばしてきた伊東氏の所領となった。",
+          "長禄元年（1457年）7月に、都於郡城主の伊東祐堯が大軍をもって城を攻撃。",
+          "天正3年（1575年）、この当時の落合民部少輔の子・落合丹後守ら若衆36人が、木崎原の戦いで没した伊東祐安および、その嫡男・伊東祐次の跡目問題で、伊東義祐の寵臣・伊東帰雲斎の専横が原因で反乱に至り（反乱時は34人）、その果てに殺される事件が発生する。",
+          "この事件が元で、落合民部少輔は帰雲斎を深く恨むようになり、天正5年（1577年）に伊東義祐が一時的に豊後に退去する際に、落合は島津氏に寝返り、財部城は島津氏の城に帰して川上忠智が城主として差遣される。"
+        ],
+        "digest": "87070f51d8f2c35197abff36b88859d08c66899fc461bdab42c7cc41dcaf09a6",
+        "historyEvidence": [
+          "城跡に見られるような縄張りとなったのは慶長12年（1607年）である。",
+          "高鍋城はかつて財部城（たからべじょう）と呼ばれ、平安時代末期に宇佐八幡宮の神官の出で、日向の豪族となった土持氏によって築かれたといわれる古城である。",
+          "土持氏は室町時代までこの地に勢力を張ったが、戦国時代になると、日向に勢力を伸ばしてきた伊東氏の所領となった。",
+          "長禄元年（1457年）7月に、都於郡城主の伊東祐堯が大軍をもって城を攻撃。",
+          "慶長12年（1607年）に大幅な改修工事がなされ、このときに三階櫓などを築いている。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "慶長12年（1607年）に大幅な改修工事がなされ、このときに三階櫓などを築いている。",
+          "明治4年（1871年）本丸に高鍋県の県庁が置かれ、同年11月に美々津県に合併し出張所として使用されたが、明治6年（1874年）に宮崎県へ統合された後、全ての建物は払い下げられ撤去された。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 98652574,
+        "schoolConnections": [
+          {
+            "evidence": "高鍋城はかつて財部城（たからべじょう）と呼ばれ、平安時代末期に宇佐八幡宮の神官の出で、日向の豪族となった土持氏によって築かれたといわれる古城である。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "土持氏は室町時代までこの地に勢力を張ったが、戦国時代になると、日向に勢力を伸ばしてきた伊東氏の所領となった。",
+            "topic": "室町時代の社会"
+          },
+          {
+            "evidence": "土持氏は室町時代までこの地に勢力を張ったが、戦国時代になると、日向に勢力を伸ばしてきた伊東氏の所領となった。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=98652574"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "castle:dir-bunka-401-1383": {
     "area": "静岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "castle:dir-bunka-401-1383",
     "lastChecked": "2026-12-09T14:33:54+00:00",
     "name": "長浜城跡",
@@ -137,13 +198,51 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%95%B7%E6%B5%9C%E5%9F%8E%E8%B7%A1%22+%E9%9D%99%E5%B2%A1%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B5%9C%E5%9F%8E_%28%E4%BC%8A%E8%B1%86%E5%9B%BD%29",
+        "credit": "日本語版Wikipedia「長浜城 (伊豆国)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "現在まで戦国時代の海賊城の遺構を多く残していることで知られる。",
+          "1985年度（昭和60年度）の長浜城跡詳細分布調査により、それまでは、別荘地取り壊し後に放置されたことにより判然としなくなっていた曲輪の配置等が明らかになった。"
+        ],
+        "digest": "65591dd1014e149f45f3f94a2adfd3cafa5b5b069727120420ac4db125717cb0",
+        "historyEvidence": [
+          "現在まで戦国時代の海賊城の遺構を多く残していることで知られる。",
+          "築城された時期をある程度特定でき、水軍の根拠地という目的が建築当初から固まっていたことなどから、中世の城郭を研究する上で一定の価値を認められている。",
+          "長浜城が築城されていた沼津市の内浦地区は、駿河湾が奥深く入り込んだ、奥駿河湾と呼ばれる海域に面している。",
+          "奥駿河湾の最奥部は更に江浦湾と内浦湾に分かれているが、長浜城は内浦湾の海岸に面して築城されている。",
+          "1985年度（昭和60年度）の長浜城跡詳細分布調査により、それまでは、別荘地取り壊し後に放置されたことにより判然としなくなっていた曲輪の配置等が明らかになった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "現在まで戦国時代の海賊城の遺構を多く残していることで知られる。",
+          "1985年度（昭和60年度）の長浜城跡詳細分布調査により、それまでは、別荘地取り壊し後に放置されたことにより判然としなくなっていた曲輪の配置等が明らかになった。",
+          "城跡は土塁をもつ第1曲輪第4曲輪と小規模な曲輪群からなり、これらはL字状に配置されている。",
+          "各曲輪間には堀切が設けられ、山側に沿って土塁を巡らせている。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 103216240,
+        "schoolConnections": [
+          {
+            "evidence": "現在まで戦国時代の海賊城の遺構を多く残していることで知られる。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=103216240"
       }
     ],
-    "status": "no_usable_description"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004127": {
     "area": "京都府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004127",
     "lastChecked": "2026-12-09T14:48:17+00:00",
     "name": "舞鶴旧鎮守府水道施設 旧第二配水池",
@@ -155,11 +254,13 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004127"
       }
     ],
-    "status": "no_usable_description"
+    "status": "no_usable_description",
+    "wikidataChecked": false
   },
   "facility:bunka-102-00004238": {
     "area": "徳島県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:bunka-102-00004238",
     "lastChecked": "2026-12-09T14:55:13+00:00",
     "name": "三河家住宅",
@@ -198,43 +299,287 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004238"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B2%B3%E5%AE%B6%E4%BD%8F%E5%AE%85",
+        "credit": "日本語版Wikipedia「三河家住宅」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "昭和4年（1929年）、産婦人科病院を開院していた医学博士である三河義行がドイツ留学中に徳島県立工業学校建築科（現徳島県立徳島科学技術高等学校）出身の建築家である木内豊次郎と出会い、同世代ということもあり意気投合、交流を深めた。"
+        ],
+        "digest": "761d9f267ab8c804147d6a315f1eda7165d15293c9d96019dd29184447c45613",
+        "historyEvidence": [
+          "昭和4年（1929年）、産婦人科病院を開院していた医学博士である三河義行がドイツ留学中に徳島県立工業学校建築科（現徳島県立徳島科学技術高等学校）出身の建築家である木内豊次郎と出会い、同世代ということもあり意気投合、交流を深めた。",
+          "構造の強化だけでなく、装飾にいたってもコンクリートの特性を最大限に生かし、他に類を見ないユニークな建築物となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109929799,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109929799"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
+  },
+  "facility:bunka-102-00005636": {
+    "area": "宮崎県",
+    "attempts": 1,
+    "id": "facility:bunka-102-00005636",
+    "lastChecked": "2026-12-09T15:21:31+00:00",
+    "name": "鞍埼灯台",
+    "nextCheck": "2026-12-11T15:21:31+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "eb34927a2587dc22ec4b02514ea82922b5ba60efc880cb018e2d1c691cee395b",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "日本人技術者が主導して建設した我が国最初期のコンクリート造構造物としても重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "date": "明治17",
+          "era": "明治",
+          "structure": "金属製及びコンクリート造、建築面積107.62m2",
+          "year": "1884"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005636",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005636"
       }
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-401-1065": {
+    "area": "福井県",
+    "attempts": 0,
+    "id": "facility:bunka-401-1065",
+    "name": "若狭国分寺跡",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E7%8B%AD%E5%9B%BD%E5%88%86%E5%AF%BA",
+        "credit": "日本語版Wikipedia「若狭国分寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、若狭国国分僧寺の後継寺院にあたる。",
+          "2015年（平成27年）4月24日、「海と都をつなぐ若狭の往来文化遺産群 - 御食国（みけつくに）若狭と鯖街道 - 」の構成文化財として日本遺産に認定される。",
+          "近年の研究では、詔の当初は付近の地方豪族の氏寺が若狭国分寺に充てられたが、平安時代初期頃に至って現在地に新規寺院として建立されたと推測される。",
+          "江戸時代には金堂跡地に釈迦堂が再建されて法燈を伝承するとともに、現在までに薬師如来坐像（国の重要文化財）などの文化財を伝世する。",
+          "国分寺建立の詔は天平13年（741年）に出されたが、その時点では東方にあった地方豪族の氏寺の太興寺廃寺（跡地は小浜市太興寺）が転用されて若狭国分寺に充てられ、平安時代初期頃に至って現在地に寺院が建立されたと考えられている。",
+          "上記の根拠としては、当地からは8世紀代の瓦が出土しないこと、建物が小規模で平安期寺院にも類似すること、慶長8年（1603年）の『若狭国分寺釈迦堂再建勧進帳』に大同2年（807年）の建立と見えること等が指摘される。"
+        ],
+        "digest": "8eed8afe6d2521be74c5d731d26691068a1df78ddf81653906489df778922b16",
+        "historyEvidence": [
+          "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、若狭国国分僧寺の後継寺院にあたる。",
+          "2015年（平成27年）4月24日、「海と都をつなぐ若狭の往来文化遺産群 - 御食国（みけつくに）若狭と鯖街道 - 」の構成文化財として日本遺産に認定される。",
+          "聖武天皇の詔で創建された国分寺の法燈を継ぐ寺院で、現在の境内は古代の国分寺跡と重複する。",
+          "近年の研究では、詔の当初は付近の地方豪族の氏寺が若狭国分寺に充てられたが、平安時代初期頃に至って現在地に新規寺院として建立されたと推測される。",
+          "通常の国分寺跡に比べて建物規模が小さい点、また寺域内に古墳が残る点で特徴を有する。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "通常の国分寺跡に比べて建物規模が小さい点、また寺域内に古墳が残る点で特徴を有する。",
+          "上記の根拠としては、当地からは8世紀代の瓦が出土しないこと、建物が小規模で平安期寺院にも類似すること、慶長8年（1603年）の『若狭国分寺釈迦堂再建勧進帳』に大同2年（807年）の建立と見えること等が指摘される。",
+          "瓦については、経済的理由で瓦葺でなかったとする説もあるが、前述の太興寺廃寺や若狭神宮寺では平城京系瓦の出土が知られる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 107972509,
+        "schoolConnections": [
+          {
+            "evidence": "奈良時代に聖武天皇の詔により日本各地に建立された国分寺のうち、若狭国国分僧寺の後継寺院にあたる。",
+            "topic": "律令国家と地方支配"
+          },
+          {
+            "evidence": "近年の研究では、詔の当初は付近の地方豪族の氏寺が若狭国分寺に充てられたが、平安時代初期頃に至って現在地に新規寺院として建立されたと推測される。",
+            "topic": "平安時代の社会"
+          },
+          {
+            "evidence": "鎌倉時代中期の文永2年（1265年）成立の『若狭国惣田数帳案』には僧寺・尼寺の寺領が記載されており、同時期までは両寺院の存続が認められる。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=107972509"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-130": {
+    "area": "岩手県",
+    "attempts": 0,
+    "id": "facility:bunka-401-130",
+    "name": "蛸ノ浦貝塚",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E8%9B%B8%E3%83%8E%E6%B5%A6%E8%B2%9D%E5%A1%9A",
+        "credit": "日本語版Wikipedia「蛸ノ浦貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "蛸ノ浦貝塚（たこのうらかいづか）は、岩手県大船渡市赤崎町にある縄文時代前期から中期にかけての貝塚を伴う集落遺跡である。",
+          "貝層は、厚さが最大で2メートルに達し、縄文時代中期の貝塚としては国内最大級のものである。"
+        ],
+        "digest": "9dadcefdf452929db0dd5cfe9bac9ace4925315b815ab639ec661142b3ff5f6e",
+        "historyEvidence": [
+          "蛸ノ浦貝塚（たこのうらかいづか）は、岩手県大船渡市赤崎町にある縄文時代前期から中期にかけての貝塚を伴う集落遺跡である。",
+          "貝層は、厚さが最大で2メートルに達し、縄文時代中期の貝塚としては国内最大級のものである。",
+          "貝塚には屈葬人骨や建物跡のほか、アサリ、マガキなどの貝類、マグロ、タイなどの魚骨層、シカ、イノシシなどのほ乳類の獣骨層などのほか、石器や縄文土器、骨角器が多数出土している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "貝塚には屈葬人骨や建物跡のほか、アサリ、マガキなどの貝類、マグロ、タイなどの魚骨層、シカ、イノシシなどのほ乳類の獣骨層などのほか、石器や縄文土器、骨角器が多数出土している。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 110027845,
+        "schoolConnections": [
+          {
+            "evidence": "蛸ノ浦貝塚（たこのうらかいづか）は、岩手県大船渡市赤崎町にある縄文時代前期から中期にかけての貝塚を伴う集落遺跡である。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=110027845"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2985": {
+    "area": "鹿児島県",
+    "attempts": 0,
+    "id": "facility:bunka-401-2985",
+    "name": "佐多旧薬園",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%A4%9A%E6%97%A7%E8%96%AC%E5%9C%92",
+        "credit": "日本語版Wikipedia「佐多旧薬園」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "山川、吉野の2カ所がほとんど現状を留めていないのに対し、佐多薬園は30アールの土地に藩政当時の植物がそのまま植わっており、貴重な場所として昭和7年（1932年）10月9日に国の史跡となった。"
+        ],
+        "digest": "877f3f33aaa53834d49a0e6e05dc11dfd2688db2b6cd83e784d625723dee20d4",
+        "historyEvidence": [
+          "佐多薬園は島津重豪家老の新納時升が藩主にリュウガンを献上するために宝暦年間頃開発したのが始まりといわれるが、史料でも正確な設置年月日を明らかにすることが出来ない。",
+          "山川、吉野の2カ所がほとんど現状を留めていないのに対し、佐多薬園は30アールの土地に藩政当時の植物がそのまま植わっており、貴重な場所として昭和7年（1932年）10月9日に国の史跡となった。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 99239616,
+        "schoolConnections": [
+          {
+            "evidence": "佐多薬園は島津重豪家老の新納時升が藩主にリュウガンを献上するために宝暦年間頃開発したのが始まりといわれるが、史料でも正確な設置年月日を明らかにすることが出来ない。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=99239616"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
+  "facility:bunka-401-812": {
+    "area": "神奈川県",
+    "attempts": 0,
+    "id": "facility:bunka-401-812",
+    "name": "亀ヶ谷坂",
+    "observations": [
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BA%80%E3%83%B6%E8%B0%B7%E5%9D%82",
+        "credit": "日本語版Wikipedia「亀ヶ谷坂」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "江戸時代初期の『玉舟和尚鎌倉記』では「亀ヶ井坂」、徳川光圀が命じて編纂させた1685年（貞享2年）の『新編鎌倉志』以降は「亀ヶ谷坂」と書かれている。",
+          "ただし、鎌倉時代にこの位置に道があった確実な証拠はない。",
+          "一般に流布している仁治元年（1240年）に北条泰時が開削したとの説は、『吾妻鏡』の同年10月10日および19日の条に依拠しているが、そこに書かれているのは「山内の道路を造らるべきの由その沙汰有り」であり、道筋はここ亀ヶ谷坂、そして巨福呂坂のどちらもが考えられる。",
+          "そのどちらかはともかく、遅くとも鎌倉時代後期までには、現在の位置に道（切通し）があった状況証拠を確認することができる。"
+        ],
+        "digest": "28311c77dfc30405d3eaa855504f09891ae63c435aa12284216540655f2d12ac",
+        "historyEvidence": [
+          "thumb|250px|right|亀ヶ谷坂の北鎌倉側（山ノ内）登り口",
+          "県道21号（鎌倉街道）の長寿寺門前にある。",
+          "thumb|250px|right|鎌倉側（扇ガ谷）",
+          "亀ヶ谷坂（かめがやつさか）は鎌倉七口のひとつ。",
+          "江戸時代初期の『玉舟和尚鎌倉記』では「亀ヶ井坂」、徳川光圀が命じて編纂させた1685年（貞享2年）の『新編鎌倉志』以降は「亀ヶ谷坂」と書かれている。",
+          "ただし、鎌倉時代にこの位置に道があった確実な証拠はない。",
+          "一般に流布している仁治元年（1240年）に北条泰時が開削したとの説は、『吾妻鏡』の同年10月10日および19日の条に依拠しているが、そこに書かれているのは「山内の道路を造らるべきの由その沙汰有り」であり、道筋はここ亀ヶ谷坂、そして巨福呂坂のどちらもが考えられる。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 109941330,
+        "schoolConnections": [
+          {
+            "evidence": "ただし、鎌倉時代にこの位置に道があった確実な証拠はない。",
+            "topic": "武士の政権と鎌倉時代"
+          },
+          {
+            "evidence": "江戸時代初期の『玉舟和尚鎌倉記』では「亀ヶ井坂」、徳川光圀が命じて編纂させた1685年（貞享2年）の『新編鎌倉志』以降は「亀ヶ谷坂」と書かれている。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=109941330"
+      }
+    ],
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true
+  },
   "facility:guide-122-6155": {
     "area": "千葉県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-122-6155",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "大多喜城分館 研修館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-85-6127": {
     "area": "福岡県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-85-6127",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "福岡城・鴻臚館案内処 三の丸スクエア",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:guide-89-6130": {
     "area": "佐賀県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:guide-89-6130",
     "lastChecked": "2026-12-09T14:42:25+00:00",
     "name": "佐賀県立佐賀城本丸歴史館",
     "nextCheck": "2026-12-11T14:42:25+00:00",
     "observations": [],
-    "status": "no_registered_individual_source"
+    "status": "no_registered_individual_source",
+    "wikidataChecked": false
   },
   "facility:nihonisan-124": {
     "area": "福井県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-124",
     "lastChecked": "2026-12-09T14:42:22+00:00",
     "name": "旧古河屋別邸",
@@ -245,13 +590,52 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/601/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/601/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%B1%8B%E5%88%A5%E9%82%B8",
+        "credit": "日本語版Wikipedia「旧古河屋別邸」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [
+          "旧古河屋別邸（きゅうふるかわやべってい）は、福井県小浜市にある江戸時代後期の建物。",
+          "通称は「護松園」で、2021年（令和3年）から「GOSHOEN」として若狭塗箸メーカーの株式会社マツ勘が管理運営している。",
+          "この建物は5代目の古河屋嘉太夫（かだゆう）によって建てられた木造2階建てで数寄屋造りの別邸で、書院小屋裏に残された棟札から文化12年（1815年）の建築であることが判明している。",
+          "2021年に若狭塗箸メーカーの株式会社マツ勘が施設を取得し、地元の人や観光客の交流施設として整備している。"
+        ],
+        "digest": "769f4f5e093949cebfd35d76b8cab3fc41441f4b1b4e1ac28ecc10c0ba53950b",
+        "historyEvidence": [
+          "旧古河屋別邸（きゅうふるかわやべってい）は、福井県小浜市にある江戸時代後期の建物。",
+          "通称は「護松園」で、2021年（令和3年）から「GOSHOEN」として若狭塗箸メーカーの株式会社マツ勘が管理運営している。",
+          "この建物は5代目の古河屋嘉太夫（かだゆう）によって建てられた木造2階建てで数寄屋造りの別邸で、書院小屋裏に残された棟札から文化12年（1815年）の建築であることが判明している。",
+          "2021年に若狭塗箸メーカーの株式会社マツ勘が施設を取得し、地元の人や観光客の交流施設として整備している。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [
+          "旧古河屋別邸（きゅうふるかわやべってい）は、福井県小浜市にある江戸時代後期の建物。",
+          "「旧古河屋別邸 附 庭園（護松園）」として福井県有形文化財（建造物）に指定されている。",
+          "この建物は5代目の古河屋嘉太夫（かだゆう）によって建てられた木造2階建てで数寄屋造りの別邸で、書院小屋裏に残された棟札から文化12年（1815年）の建築であることが判明している。",
+          "構造形式は入母屋造りで、桟瓦葺、軒先銅板葺であるが、当初は杮葺で、桟瓦とされたのは明治期とされる。"
+        ],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 106122290,
+        "schoolConnections": [
+          {
+            "evidence": "旧古河屋別邸（きゅうふるかわやべってい）は、福井県小浜市にある江戸時代後期の建物。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=106122290"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-197": {
     "area": "三重県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-197",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "斎宮跡出土品（斎宮歴史博物館）",
@@ -264,11 +648,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/14/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-2193": {
     "area": "大阪府",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2193",
     "lastChecked": "2026-12-09T14:42:27+00:00",
     "name": "叡福寺",
@@ -279,13 +665,37 @@
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3124/",
         "status": "unavailable",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3124/"
+      },
+      {
+        "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8F%A1%E7%A6%8F%E5%AF%BA",
+        "credit": "日本語版Wikipedia「叡福寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
+        "dataset": "https://dumps.wikimedia.org/jawiki/latest/jawiki-latest-pages-articles-multistream.xml.bz2",
+        "dateEvidence": [],
+        "digest": "714d48419176e6bac4bf63644b2c833072e6ef85dd987cd2717ca208afffb5ec",
+        "historyEvidence": [
+          "聖徳太子の墓所とされる叡福寺北古墳（磯長墓〈しながのはか〉）がある。",
+          "聖徳太子建立三太子の一つで、野中寺（羽曳野市）の「中の太子」、大聖勝軍寺（八尾市）の「下の太子」に対して、「上の太子」と呼ばれている。",
+          "当寺にある叡福寺北古墳（磯長墓）には、聖徳太子、太子の母・穴穂部間人皇女、太子の妃・膳部菩岐々美郎女が埋葬されているとされ、「三骨一廟」と呼ばれる。",
+          "当寺の所在する磯長（しなが）は蘇我氏ゆかりの地であり、聖徳太子の父・用明天皇と母はともに蘇我氏の血を引いているが、この古墳の被葬者を聖徳太子とすることについては異説もある。"
+        ],
+        "kind": "wiki_ccby_sa",
+        "observationEvidence": [],
+        "policy": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "referenceOnly": true,
+        "revision": 111566490,
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=111566490"
       }
     ],
-    "status": "retry"
+    "status": "licensed_candidate",
+    "wikiDumpMatched": true,
+    "wikidataChecked": false
   },
   "facility:nihonisan-2964": {
     "area": "岡山県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-2964",
     "lastChecked": "2026-12-09T14:43:09+00:00",
     "name": "上東遺跡出土の桃の種",
@@ -298,11 +708,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3957/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-3195": {
     "area": "群馬県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-3195",
     "lastChecked": "2026-12-09T14:43:10+00:00",
     "name": "東武鉄道館林駅",
@@ -315,11 +727,13 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4183/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   },
   "facility:nihonisan-4275": {
     "area": "兵庫県",
     "attempts": 1,
+    "bulkWikiTitles": [],
     "id": "facility:nihonisan-4275",
     "lastChecked": "2026-12-09T14:43:11+00:00",
     "name": "私立灘中学校・高等学校本館",
@@ -332,6 +746,7 @@
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5236/"
       }
     ],
-    "status": "retry"
+    "status": "retry",
+    "wikidataChecked": false
   }
 }
