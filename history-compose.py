@@ -24,7 +24,7 @@ def existing_observation(row,existing):
     paragraphs=[x.strip() for x in re.findall(r"[^。！？\n]+[。！？]?",body) if len(x.strip())>=18]
     history=[x for x in paragraphs if EVENT.search(x) and not DESIGNATION.search(x)]
     dates=[x for x in paragraphs if WHEN.search(x) and not DESIGNATION.search(x)]
-    if not history or not dates:return None
+    if not history:return None
     school=[{"topic":t.strip(),"evidence":body[:200]} for t in re.split(r"／| / ",existing.get("school","")) if t.strip()]
     views=[x for x in paragraphs if VIEW.search(x) and not DESIGNATION.search(x)]
     if existing.get("look"):views=[existing["look"]]+views
@@ -114,7 +114,7 @@ def tests():
     profile=dict(ob,historyEvidence=[],dateEvidence=[],observationEvidence=[],schoolConnections=[],officialFields={"era":"明治","year":"1902","structure":"木造二階建"},profileOnly=True,extractVersion=2)
     p=draft(row,{"observations":[profile]})
     assert p["status"]=="partial_draft" and "narrative_detail" in p["gaps"] and "1902" in p["paragraphs"][0]
-    missing_date=dict(ob,historyEvidence=["石垣の発掘調査で遺構が確認された。"],dateEvidence=[],extractVersion=2)
+    missing_date=dict(ob,historyEvidence=["石垣の発掘調査では城内の建物の遺構が確認された。"],dateEvidence=[],extractVersion=2)
     assert "historical_time" in draft(row,{"observations":[missing_date]})["gaps"]
     assert draft(row,{"observations":[dict(ob,kind="wiki_ccby_sa")]})["status"]=="reference_draft"
     assert "independent_official_source" in draft(row,{"observations":[dict(ob,kind="wiki_ccby_sa")]})["gaps"]
