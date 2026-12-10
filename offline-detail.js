@@ -176,6 +176,19 @@ function render(v){
   if(mode.textContent!==s)mode.textContent=s;
  }
 }
+function preview(root,c){
+ if(!valid(c?.lon,c?.lat))return false;
+ const region=c.group===3||c.region==='eu'?'eu':'jp',p=packs.filter(x=>x.region===region&&x.b[0]<=c.lat&&x.b[2]>=c.lat&&x.b[1]<=c.lon&&x.b[3]>=c.lon).sort((a,b)=>b.savedAt-a.savedAt)[0];
+ if(!p)return false;
+ const [w,s,e,n]=box(p),width=e-w,height=n-s;
+ const map=svg('svg',{viewBox:[w,-n,width,height].join(' '),role:'img','aria-label':c.name+'を含む保存済み周辺地図',class:'guide-offline-map'});
+ map.append(svg('rect',{x:w,y:-n,width,height,fill:'#f1f2e9'}));
+ const group=svg('g',{transform:'scale(1,-1)'}),colors={green:'#c6d9b9',waterArea:'#b8ddec',building:'#c6bdb0',stream:'#74afcc',minor:'#9c9d96',path:'#8d7556',main:'#686e6a',rail:'#565458'};
+ for(const k of ORDER)if(p.paths[k]){const fill=['green','waterArea','building'].includes(k);group.append(svg('path',{d:p.paths[k],fill:fill?colors[k]:'none',stroke:colors[k],'stroke-width':fill ? .5:k==='main'?1.7:1,'vector-effect':'non-scaling-stroke','fill-rule':'evenodd','stroke-linejoin':'round'}));}
+ const radius=Math.max(width,height)*.022;group.append(svg('circle',{cx:c.lon,cy:merc(c.lat),r:radius,fill:'#a53f35',stroke:'#fff','stroke-width':2,'vector-effect':'non-scaling-stroke'}));map.append(group);
+ root.append(map,node('p','赤い点＝'+c.name+'の収録座標。地図は取得時点の地物で、登城口・通行可否・現況は保証しません。',{class:'guide-note'}),node('small','取得：'+new Date(p.savedAt).toLocaleDateString('ja-JP')+' ／ OSMデータ：'+(p.sourceDate||'不明')));
+ root.append(node('a','© OpenStreetMap contributors / ODbL',{href:'https://www.openstreetmap.org/copyright',target:'_blank',rel:'noopener noreferrer'}));return true;
+}
 function init(b){
  hooks=b;layer=svg('g',{id:'offline-vector-layer','pointer-events':'none','aria-hidden':'true'});$('atlas').insertBefore(layer,$('online-tiles'));
  credit=node('a','© OpenStreetMap contributors',{id:'offline-detail-credit',href:'https://www.openstreetmap.org/copyright',target:'_blank',rel:'noopener noreferrer'});credit.hidden=true;
@@ -195,5 +208,5 @@ function init(b){
  window.addEventListener('online',updateControls);window.addEventListener('offline',()=>{request?.abort();updateControls();});window.addEventListener('pagehide',()=>request?.abort());
  updateControls();load();
 }
-window.CASTLE_OFFLINE_DETAIL={init,draw:render,bounds,query,compile,box,validatePack};
+window.CASTLE_OFFLINE_DETAIL={init,draw:render,preview,bounds,query,compile,box,validatePack};
 })();
