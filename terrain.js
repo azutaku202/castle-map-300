@@ -216,7 +216,7 @@ async function save(){
  const refresh=$('terrain-refresh').checked,missing=req.filter(t=>!tiles.has(key(t)));
  if(tiles.size+missing.length>MAX)return say('保存上限です。地形保存を整理してください。');
  const conn=navigator.connection||navigator.webkitConnection||navigator.mozConnection;
- if(conn?.type==='cellular')return say('Wi-Fiに接続して保存してください。');
+ if(conn?.type==='cellular'||conn?.saveData)return say('Wi-Fiに接続し、データ節約設定を確認してから保存してください。');
  if(!confirm('国土地理院からこの範囲の標高データ（基本'+req.length+'枚、欠測の場合は下位縮尺も）を取得し、端末内に保存します。Wi-Fi接続を確認しましたか？'))return;
  const ac=new AbortController();abort=ac;lastRequest=Date.now();const timer=setTimeout(()=>ac.abort(),120000),attempted=new Set();let saved=0,unavailable=0,limited=false;
  controls();
