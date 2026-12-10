@@ -1,0 +1,5565 @@
+{
+  "schema": 2,
+  "created": "2026-12-10",
+  "series": {
+    "id": "boshin-campaign",
+    "title": "戊辰戦争｜政権交代から地域の戦後まで",
+    "orderedEpisodeIds": [
+      "toba-fushimi",
+      "asahiyama",
+      "hatamaki"
+    ],
+    "status": "three authored draft episodes; not full campaign"
+  },
+  "calendar": "歴史上の月日は旧暦。西暦換算を明示した日付のみ新暦も併記。現在の史跡座標は歴史上の部隊座標ではない。",
+  "notes": [
+    "AI生成画像なし。史料はリンクのみで画像の転載はしない。",
+    "史実の概略を公的資料と地域資料で照合。全個別命題の原史料再校閲は未完了。",
+    "現行の講義プレイヤーが理解する title/text/sources/focus/relatedNames/battleState を維持。追加のカメラ・部隊データは将来の接続用で実装完了とは扱わない。",
+    "既存データで座標未確認の地点はnull。実際の経路の線・兵力・勢力領域は未確定につき描画しない。"
+  ],
+  "episodes": [
+    {
+      "id": "toba-fushimi",
+      "name": "鳥羽・伏見の戦いと明治維新の始まり",
+      "period": "1867～1871年（中心：1868年）",
+      "course": "restoration",
+      "castles": [
+        53,
+        54,
+        21,
+        12,
+        2
+      ],
+      "otherCastles": [
+        "淀城",
+        "白石城",
+        "長岡城",
+        "相馬中村城"
+      ],
+      "people": [
+        "徳川慶喜",
+        "榎本武揚",
+        "河井継之助"
+      ],
+      "sources": [
+        [
+          "国立公文書館｜激動幕末年表",
+          "https://www.archives.go.jp/exhibition/digital/bakumatsu/history.html"
+        ],
+        [
+          "アジア歴史資料センター｜戊辰戦争",
+          "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+        ],
+        [
+          "国立公文書館｜近代国家日本の登場・年表",
+          "https://www.archives.go.jp/exhibition/digital/modean_state/history.html"
+        ],
+        [
+          "京都市伏見区｜江戸時代～幕末の伏見",
+          "https://www.city.kyoto.lg.jp/fushimi/page/0000013321.html"
+        ],
+        [
+          "京都市観光Navi｜鳥羽伏見の戦い跡",
+          "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=425"
+        ],
+        [
+          "国立公文書館｜東京への変貌・年表",
+          "https://www.archives.go.jp/exhibition/digital/henbou/history.html"
+        ],
+        [
+          "白石市｜白石市の歴史",
+          "https://www.city.shiroishi.miyagi.jp/soshiki/30/55.html"
+        ],
+        [
+          "長岡市｜河井継之助の足跡",
+          "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/jinbutu6.html"
+        ],
+        [
+          "小千谷市｜朝日山古戦場",
+          "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/asahiyamakosenjo.html"
+        ],
+        [
+          "南相馬市博物館｜佐藤精明と戊辰戦争",
+          "https://www.city.minamisoma.lg.jp/portal/culture/museum/chosa/1/rekishi/sensou/25193.html"
+        ]
+      ],
+      "dictionary": {
+        "鳥羽": "とば",
+        "伏見": "ふしみ",
+        "小御所会議": "こごしょかいぎ",
+        "辞官納地": "じかんのうち",
+        "徳川慶喜": "とくがわよしのぶ",
+        "錦の御旗": "にしきのみはた",
+        "淀城": "よどじょう",
+        "御香宮神社": "ごこうのみやじんじゃ",
+        "奥羽越列藩同盟": "おううえつれっぱんどうめい",
+        "榎本武揚": "えのもとたけあき",
+        "蝦夷地": "えぞち",
+        "戊辰戦争": "ぼしんせんそう"
+      },
+      "targetSeconds": 825,
+      "frames": [
+        {
+          "sceneId": "toba-01",
+          "title": "開国から内戦へ：幕府の権威が揺らぐ",
+          "text": "京都と江戸を結ぶ広い地図から始めましょう。江戸幕府は二百年以上にわたって諸大名を統制してきました。しかし開国によって外交、貿易、軍事の問題が国内政治と結び付き、将軍だけで全国の方針を決めることが難しくなりました。幕府のもとで政治を続けながら改革しようとする人々と、朝廷を中心に新しい政権を組織しようとする人々が競い合います。薩摩藩と長州藩の協力は、幕府に対抗する政治勢力を強めました。ここで注意したいのは、この時点で全国の藩が二つの陣営にはっきり分かれていたわけではないことです。藩ごとに政策、家臣の意見、朝廷との関係が違っていました。",
+          "subtitle": "京都と江戸を結ぶ広い地図から始めましょう。江戸幕府は二百年以上にわたって諸大名を統制してきました。しかし開国によって外交、貿易、軍事の問題が国内政治と結び付き、将軍だけで全国の方針を決めることが難しくなりました。幕府のもとで政治を続けながら改革しようとする人々と、朝廷を中心に新しい政権を組織しようとする人々が競い合います。薩摩藩と長州藩の協力は、幕府に対抗する政治勢力を強めました。ここで注意したいのは、この時点で全国の藩が二つの陣営にはっきり分かれていたわけではないことです。藩ごとに政策、家臣の意見、朝廷との関係が違っていました。",
+          "sites": [
+            "江戸城",
+            "二条城"
+          ],
+          "focus": [
+            21,
+            53
+          ],
+          "relatedNames": [
+            "江戸城",
+            "二条城"
+          ],
+          "locationRefs": [
+            {
+              "name": "江戸城",
+              "id": 21,
+              "lat": 35.68832,
+              "lon": 139.75439,
+              "group": 1
+            },
+            {
+              "name": "二条城",
+              "id": 53,
+              "lat": 35.01417,
+              "lon": 135.7475,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1866～1868年",
+            "actors": [
+              "徳川幕府｜外交と全国政治を担う従来の政権",
+              "薩摩藩｜長州藩との協力を進める",
+              "長州藩｜幕府との対立が深まる"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "徳川幕府",
+              "state": "外交と全国政治を担う従来の政権",
+              "location": "江戸城",
+              "locationId": 21,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "薩摩藩",
+              "state": "長州藩との協力を進める",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長州藩",
+              "state": "幕府との対立が深まる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 35.351245,
+              "lon": 137.750945
+            },
+            "zoom": null,
+            "locationRefs": [
+              21,
+              53
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "国立公文書館｜激動幕末年表",
+              "https://www.archives.go.jp/exhibition/digital/bakumatsu/history.html"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-02",
+          "title": "大政奉還と残された問題",
+          "text": "1867年、徳川慶喜は大政奉還を申し出ました。これは従来幕府が担っていた政権を朝廷へ返すという決断です。ただし、大政奉還という言葉から、その日に徳川家の土地や家臣がすべて消えたと考えてはいけません。徳川家には広い領地と財源、武士団、外交実務を担う組織が残っていました。どのような政府をつくり、慶喜がその中でどれほどの地位を占めるのか。旧幕府の人材をどう扱うのか。これらはまだ解決していません。政権の返上と新政府の確立は別の段階なのです。後の戦争を理解するには、この未決着の問題を押さえる必要があります。",
+          "subtitle": "1867年、徳川慶喜は大政奉還を申し出ました。これは従来幕府が担っていた政権を朝廷へ返すという決断です。ただし、大政奉還という言葉から、その日に徳川家の土地や家臣がすべて消えたと考えてはいけません。徳川家には広い領地と財源、武士団、外交実務を担う組織が残っていました。どのような政府をつくり、慶喜がその中でどれほどの地位を占めるのか。旧幕府の人材をどう扱うのか。これらはまだ解決していません。政権の返上と新政府の確立は別の段階なのです。後の戦争を理解するには、この未決着の問題を押さえる必要があります。",
+          "sites": [
+            "二条城",
+            "江戸城"
+          ],
+          "focus": [
+            53,
+            21
+          ],
+          "relatedNames": [
+            "二条城",
+            "江戸城"
+          ],
+          "locationRefs": [
+            {
+              "name": "二条城",
+              "id": 53,
+              "lat": 35.01417,
+              "lon": 135.7475,
+              "group": 1
+            },
+            {
+              "name": "江戸城",
+              "id": 21,
+              "lat": 35.68832,
+              "lon": 139.75439,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1867年10月14日（旧暦）",
+            "actors": [
+              "徳川慶喜｜大政奉還を申し出る",
+              "朝廷｜新たな政治体制を検討する",
+              "薩摩・長州の政治勢力｜幕府に代わる体制を求める"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "徳川慶喜",
+              "state": "大政奉還を申し出る",
+              "location": "二条城",
+              "locationId": 53,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "朝廷",
+              "state": "新たな政治体制を検討する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "薩摩・長州の政治勢力",
+              "state": "幕府に代わる体制を求める",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 35.351245,
+              "lon": 137.750945
+            },
+            "zoom": null,
+            "locationRefs": [
+              53,
+              21
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "国立公文書館｜激動幕末年表",
+              "https://www.archives.go.jp/exhibition/digital/bakumatsu/history.html"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-03",
+          "title": "王政復古と小御所会議",
+          "text": "慶応3年12月9日、王政復古の大号令が出され、新しい政治体制が始まります。その直後の小御所会議では徳川慶喜の処遇が問題になり、官職と領地の返上、いわゆる辞官納地が求められました。旧幕府側にとって、これは単に役職名が変わるだけの問題ではありません。徳川家の経済的基盤や、従来の政治的発言力に関わる要求でした。一方で新政府にとっては、旧幕府の影響力が強く残れば、新しい政権を思うように運営できないという問題がありました。この対立を、地図上の国境が変わったと説明することはできません。争われていたのは、まず国家の政治権限と領地の処分です。",
+          "subtitle": "慶応3年12月9日、王政復古の大号令が出され、新しい政治体制が始まります。その直後の小御所会議では徳川慶喜の処遇が問題になり、官職と領地の返上、いわゆる辞官納地が求められました。旧幕府側にとって、これは単に役職名が変わるだけの問題ではありません。徳川家の経済的基盤や、従来の政治的発言力に関わる要求でした。一方で新政府にとっては、旧幕府の影響力が強く残れば、新しい政権を思うように運営できないという問題がありました。この対立を、地図上の国境が変わったと説明することはできません。争われていたのは、まず国家の政治権限と領地の処分です。",
+          "sites": [
+            "二条城",
+            "京都御所"
+          ],
+          "focus": [
+            53
+          ],
+          "relatedNames": [
+            "二条城",
+            "京都御所"
+          ],
+          "locationRefs": [
+            {
+              "name": "二条城",
+              "id": 53,
+              "lat": 35.01417,
+              "lon": 135.7475,
+              "group": 1
+            },
+            {
+              "name": "京都御所",
+              "id": null,
+              "lat": null,
+              "lon": null
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1867年12月9日（旧暦）",
+            "actors": [
+              "新政府｜王政復古によって新体制を発足させる",
+              "徳川慶喜｜官職と領地の返上を求められる",
+              "旧幕臣｜新政府の措置への不満が高まる"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "新政府",
+              "state": "王政復古によって新体制を発足させる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "徳川慶喜",
+              "state": "官職と領地の返上を求められる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "旧幕臣",
+              "state": "新政府の措置への不満が高まる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "city",
+            "center": {
+              "lat": 35.01417,
+              "lon": 135.7475
+            },
+            "zoom": null,
+            "locationRefs": [
+              53
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "国立公文書館｜近代国家日本の登場・年表",
+              "https://www.archives.go.jp/exhibition/digital/modean_state/history.html"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ],
+            [
+              "京都市伏見区｜江戸時代～幕末の伏見",
+              "https://www.city.kyoto.lg.jp/fushimi/page/0000013321.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-04",
+          "title": "慶喜が大坂城へ移る",
+          "text": "二条城から大坂城へ視点を移します。慶喜は京都を離れ、大坂城を拠点としました。大坂は商業と水運の大きな中心で、京都とは淀川を通じて結ばれています。幕府側にとって大坂城は単なる居住施設ではなく、多くの人員を集め、政治と軍事の調整を行える拠点でした。これに対して京都には朝廷と新政府があります。両者の間の伏見や鳥羽は、都への出入りに関わる重要な地域でした。旧幕府側には会津藩・桑名藩などが加わっていましたが、各藩や各組織の考えは一様ではありません。この時点の人物の正確な宿営地は、確認できる範囲に限って表示します。",
+          "subtitle": "二条城から大坂城へ視点を移します。慶喜は京都を離れ、大坂城を拠点としました。大坂は商業と水運の大きな中心で、京都とは淀川を通じて結ばれています。幕府側にとって大坂城は単なる居住施設ではなく、多くの人員を集め、政治と軍事の調整を行える拠点でした。これに対して京都には朝廷と新政府があります。両者の間の伏見や鳥羽は、都への出入りに関わる重要な地域でした。旧幕府側には会津藩・桑名藩などが加わっていましたが、各藩や各組織の考えは一様ではありません。この時点の人物の正確な宿営地は、確認できる範囲に限って表示します。",
+          "sites": [
+            "二条城",
+            "大阪城",
+            "淀城"
+          ],
+          "focus": [
+            53,
+            54
+          ],
+          "relatedNames": [
+            "二条城",
+            "大阪城",
+            "淀城"
+          ],
+          "locationRefs": [
+            {
+              "name": "二条城",
+              "id": 53,
+              "lat": 35.01417,
+              "lon": 135.7475,
+              "group": 1
+            },
+            {
+              "name": "大阪城",
+              "id": 54,
+              "lat": 34.68734,
+              "lon": 135.526,
+              "group": 1
+            },
+            {
+              "name": "淀城",
+              "id": "Q11559695",
+              "lat": 34.90505,
+              "lon": 135.7177
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1867年12月12日（旧暦）",
+            "actors": [
+              "徳川慶喜｜京都から大坂へ移る",
+              "会津藩｜旧幕府側の政治・軍事関係に参加",
+              "桑名藩｜旧幕府側に参加"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "徳川慶喜",
+              "state": "京都から大坂へ移る",
+              "location": "大阪城",
+              "locationId": 54,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "会津藩",
+              "state": "旧幕府側の政治・軍事関係に参加",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "桑名藩",
+              "state": "旧幕府側に参加",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 34.868853333333334,
+              "lon": 135.66373333333334
+            },
+            "zoom": null,
+            "locationRefs": [
+              53,
+              54,
+              "Q11559695"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "京都市観光Navi｜鳥羽伏見の戦い跡",
+              "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=425"
+            ],
+            [
+              "京都市伏見区｜江戸時代～幕末の伏見",
+              "https://www.city.kyoto.lg.jp/fushimi/page/0000013321.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-05",
+          "title": "伏見の地理を読む",
+          "text": "地図を京都の南へ絞りましょう。伏見は河川交通と陸路が交差する港町として発展し、都と大坂をつなぐ地域でした。鳥羽方面と伏見方面は近接していますが、同じ場所ではありません。城南宮、伏見奉行所のあった地域、御香宮神社、さらに南の淀に注目すると、戦争が町と街道の上で起きたことが分かります。大規模な合戦場というと、平らな野原を想像しがちです。しかしここでは、集落、道、水辺が連続する地理が背景にありました。現代地図は位置を知る手がかりになりますが、当時の川筋、道路、建物と完全に同じではない点に注意が必要です。",
+          "subtitle": "地図を京都の南へ絞りましょう。伏見は河川交通と陸路が交差する港町として発展し、都と大坂をつなぐ地域でした。鳥羽方面と伏見方面は近接していますが、同じ場所ではありません。城南宮、伏見奉行所のあった地域、御香宮神社、さらに南の淀に注目すると、戦争が町と街道の上で起きたことが分かります。大規模な合戦場というと、平らな野原を想像しがちです。しかしここでは、集落、道、水辺が連続する地理が背景にありました。現代地図は位置を知る手がかりになりますが、当時の川筋、道路、建物と完全に同じではない点に注意が必要です。",
+          "sites": [
+            "大阪城",
+            "淀城",
+            "城南宮",
+            "御香宮神社"
+          ],
+          "focus": [
+            54
+          ],
+          "relatedNames": [
+            "大阪城",
+            "淀城",
+            "城南宮",
+            "御香宮神社"
+          ],
+          "locationRefs": [
+            {
+              "name": "大阪城",
+              "id": 54,
+              "lat": 34.68734,
+              "lon": 135.526,
+              "group": 1
+            },
+            {
+              "name": "淀城",
+              "id": "Q11559695",
+              "lat": 34.90505,
+              "lon": 135.7177
+            },
+            {
+              "name": "城南宮",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "御香宮神社",
+              "id": null,
+              "lat": null,
+              "lon": null
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年正月（旧暦）",
+            "actors": [
+              "旧幕府側｜大坂方面から京都に向かう",
+              "薩摩藩｜京都南方の防衛に関与",
+              "長州藩｜伏見方面で新政府側に参加"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "旧幕府側",
+              "state": "大坂方面から京都に向かう",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "薩摩藩",
+              "state": "京都南方の防衛に関与",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長州藩",
+              "state": "伏見方面で新政府側に参加",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": {
+              "lat": 34.796195,
+              "lon": 135.62185
+            },
+            "zoom": null,
+            "locationRefs": [
+              54,
+              "Q11559695"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "京都市伏見区｜江戸時代～幕末の伏見",
+              "https://www.city.kyoto.lg.jp/fushimi/page/0000013321.html"
+            ],
+            [
+              "京都市観光Navi｜鳥羽伏見の戦い跡",
+              "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=425"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-06",
+          "title": "鳥羽・伏見で衝突",
+          "text": "慶応4年1月3日、鳥羽と伏見で旧幕府側と新政府側が衝突し、戊辰戦争が始まりました。西暦では1月27日に当たります。鳥羽側だけの出来事ではなく、伏見側でも戦闘が発生します。旧幕府兵、会津・桑名の藩兵、新政府側の薩摩・長州など、それぞれの所属を分けて考えましょう。後世の物語では一人の武将がすべてを決めたように描かれることがありますが、実際には複数の組織が別の場所で行動し、政治的な判断も絡み合っていました。資料から戦闘地域が確認できても、全員の居場所や行動を分単位で確定できるとは限りません。ここでは不明な位置を地図上に作りません。",
+          "subtitle": "慶応4年1月3日、鳥羽と伏見で旧幕府側と新政府側が衝突し、戊辰戦争が始まりました。西暦では1月27日に当たります。鳥羽側だけの出来事ではなく、伏見側でも戦闘が発生します。旧幕府兵、会津・桑名の藩兵、新政府側の薩摩・長州など、それぞれの所属を分けて考えましょう。後世の物語では一人の武将がすべてを決めたように描かれることがありますが、実際には複数の組織が別の場所で行動し、政治的な判断も絡み合っていました。資料から戦闘地域が確認できても、全員の居場所や行動を分単位で確定できるとは限りません。ここでは不明な位置を地図上に作りません。",
+          "sites": [
+            "城南宮",
+            "御香宮神社",
+            "淀城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "城南宮",
+            "御香宮神社",
+            "淀城"
+          ],
+          "locationRefs": [
+            {
+              "name": "城南宮",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "御香宮神社",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "淀城",
+              "id": "Q11559695",
+              "lat": 34.90505,
+              "lon": 135.7177
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年1月3日（旧暦）／1月27日（新暦）",
+            "actors": [
+              "薩摩藩｜鳥羽方面・伏見方面で新政府側",
+              "長州藩｜伏見方面で新政府側",
+              "旧幕府兵｜京都への進出を試みる",
+              "会津藩｜旧幕府側として参戦",
+              "桑名藩｜旧幕府側として参戦"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "薩摩藩",
+              "state": "鳥羽方面・伏見方面で新政府側",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長州藩",
+              "state": "伏見方面で新政府側",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "旧幕府兵",
+              "state": "京都への進出を試みる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "会津藩",
+              "state": "旧幕府側として参戦",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "桑名藩",
+              "state": "旧幕府側として参戦",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": {
+              "lat": 34.90505,
+              "lon": 135.7177
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11559695"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "京都市観光Navi｜鳥羽伏見の戦い跡",
+              "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=425"
+            ],
+            [
+              "京都市伏見区｜江戸時代～幕末の伏見",
+              "https://www.city.kyoto.lg.jp/fushimi/page/0000013321.html"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-07",
+          "title": "錦の御旗と政治的な転機",
+          "text": "鳥羽・伏見の戦いが進む中で、朝廷の旗を掲げる新政府側と、それに対抗する旧幕府側という政治的な区分が強くなります。錦の御旗は軍事上の勝敗だけでなく、朝廷がどちらを正当な軍と認めるかという意味を持ちました。江戸時代を通じて幕府に仕えてきた大名たちにとって、新政府の命令に従うか、従来の関係を維持するかは重大な問題です。戦場の一勝一敗だけで全国の大名の態度が機械的に決まったわけではありませんが、政治的な正統性の変化は各藩の選択に影響しました。旗そのものに戦局を変える魔法の力があったと考えるのではなく、その背後にある政治秩序を見ましょう。",
+          "subtitle": "鳥羽・伏見の戦いが進む中で、朝廷の旗を掲げる新政府側と、それに対抗する旧幕府側という政治的な区分が強くなります。錦の御旗は軍事上の勝敗だけでなく、朝廷がどちらを正当な軍と認めるかという意味を持ちました。江戸時代を通じて幕府に仕えてきた大名たちにとって、新政府の命令に従うか、従来の関係を維持するかは重大な問題です。戦場の一勝一敗だけで全国の大名の態度が機械的に決まったわけではありませんが、政治的な正統性の変化は各藩の選択に影響しました。旗そのものに戦局を変える魔法の力があったと考えるのではなく、その背後にある政治秩序を見ましょう。",
+          "sites": [
+            "二条城",
+            "淀城",
+            "大阪城"
+          ],
+          "focus": [
+            53,
+            54
+          ],
+          "relatedNames": [
+            "二条城",
+            "淀城",
+            "大阪城"
+          ],
+          "locationRefs": [
+            {
+              "name": "二条城",
+              "id": 53,
+              "lat": 35.01417,
+              "lon": 135.7475,
+              "group": 1
+            },
+            {
+              "name": "淀城",
+              "id": "Q11559695",
+              "lat": 34.90505,
+              "lon": 135.7177
+            },
+            {
+              "name": "大阪城",
+              "id": 54,
+              "lat": 34.68734,
+              "lon": 135.526,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年1月3～5日（旧暦）",
+            "actors": [
+              "朝廷｜新政府側を官軍として位置付ける",
+              "旧幕府側｜戦闘の継続と政治的立場が困難になる",
+              "新政府側｜朝廷の権威を背景にする"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "朝廷",
+              "state": "新政府側を官軍として位置付ける",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "旧幕府側",
+              "state": "戦闘の継続と政治的立場が困難になる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府側",
+              "state": "朝廷の権威を背景にする",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 34.868853333333334,
+              "lon": 135.66373333333334
+            },
+            "zoom": null,
+            "locationRefs": [
+              53,
+              "Q11559695",
+              54
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "京都市観光Navi｜鳥羽伏見の戦い跡",
+              "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=425"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-08",
+          "title": "旧幕府側の敗退と大坂城",
+          "text": "戦いの結果、旧幕府側は敗退し、政局の中心は再び江戸へ移ります。慶喜も大坂を離れ江戸へ帰りました。ここで一つの違いを押さえましょう。大坂城から旧幕府側の指導者が離れることと、幕府に関わったすべての武士が直ちに抵抗をやめることは別です。京都周辺での敗北は旧幕府にとって深刻でしたが、江戸や東北には多くの武士団と政治的な問題が残っていました。新政府側も、戦場に勝っただけで全国の行政をすぐに支配できるわけではありません。次の課題は、江戸に残る徳川家をどう処分し、新政権の命令を諸藩へどう伝えるかでした。",
+          "subtitle": "戦いの結果、旧幕府側は敗退し、政局の中心は再び江戸へ移ります。慶喜も大坂を離れ江戸へ帰りました。ここで一つの違いを押さえましょう。大坂城から旧幕府側の指導者が離れることと、幕府に関わったすべての武士が直ちに抵抗をやめることは別です。京都周辺での敗北は旧幕府にとって深刻でしたが、江戸や東北には多くの武士団と政治的な問題が残っていました。新政府側も、戦場に勝っただけで全国の行政をすぐに支配できるわけではありません。次の課題は、江戸に残る徳川家をどう処分し、新政権の命令を諸藩へどう伝えるかでした。",
+          "sites": [
+            "淀城",
+            "大阪城",
+            "江戸城"
+          ],
+          "focus": [
+            54,
+            21
+          ],
+          "relatedNames": [
+            "淀城",
+            "大阪城",
+            "江戸城"
+          ],
+          "locationRefs": [
+            {
+              "name": "淀城",
+              "id": "Q11559695",
+              "lat": 34.90505,
+              "lon": 135.7177
+            },
+            {
+              "name": "大阪城",
+              "id": 54,
+              "lat": 34.68734,
+              "lon": 135.526,
+              "group": 1
+            },
+            {
+              "name": "江戸城",
+              "id": 21,
+              "lat": 35.68832,
+              "lon": 139.75439,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年1月（旧暦）",
+            "actors": [
+              "旧幕府軍｜鳥羽・伏見方面で敗退する",
+              "徳川慶喜｜大坂から江戸へ帰る",
+              "新政府｜京都周辺での戦いに勝利する"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "旧幕府軍",
+              "state": "鳥羽・伏見方面で敗退する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "徳川慶喜",
+              "state": "大坂から江戸へ帰る",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府",
+              "state": "京都周辺での戦いに勝利する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 35.09357,
+              "lon": 136.99936333333332
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11559695",
+              54,
+              21
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "京都市観光Navi｜鳥羽伏見の戦い跡",
+              "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=425"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ],
+            [
+              "国立公文書館｜激動幕末年表",
+              "https://www.archives.go.jp/exhibition/digital/bakumatsu/history.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-09",
+          "title": "江戸開城：戦争を避ける交渉",
+          "text": "新政府は徳川氏への追討を進め、江戸の処遇が全国の大きな焦点になりました。江戸城の引き渡しは、巨大な都市をめぐる政治的交渉の結果です。鳥羽・伏見で衝突した両勢力が、江戸でも同じように全面戦闘を行ったわけではありません。軍事的圧力の中で交渉による解決が選ばれたことに意味があります。ただし、江戸城の開城はすべての対立を解決したわけでもありません。旧幕府の組織に属する人々の行き先や、新政府に対する各地の態度など、課題が残りました。ここから地図の主役は京都・大坂から、関東、越後、奥羽へと移っていきます。",
+          "subtitle": "新政府は徳川氏への追討を進め、江戸の処遇が全国の大きな焦点になりました。江戸城の引き渡しは、巨大な都市をめぐる政治的交渉の結果です。鳥羽・伏見で衝突した両勢力が、江戸でも同じように全面戦闘を行ったわけではありません。軍事的圧力の中で交渉による解決が選ばれたことに意味があります。ただし、江戸城の開城はすべての対立を解決したわけでもありません。旧幕府の組織に属する人々の行き先や、新政府に対する各地の態度など、課題が残りました。ここから地図の主役は京都・大坂から、関東、越後、奥羽へと移っていきます。",
+          "sites": [
+            "江戸城",
+            "大阪城"
+          ],
+          "focus": [
+            21,
+            54
+          ],
+          "relatedNames": [
+            "江戸城",
+            "大阪城"
+          ],
+          "locationRefs": [
+            {
+              "name": "江戸城",
+              "id": 21,
+              "lat": 35.68832,
+              "lon": 139.75439,
+              "group": 1
+            },
+            {
+              "name": "大阪城",
+              "id": 54,
+              "lat": 34.68734,
+              "lon": 135.526,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年春",
+            "actors": [
+              "徳川慶喜｜恭順の態度を示す",
+              "旧幕府側の交渉関係者｜江戸の処分をめぐり交渉",
+              "新政府｜徳川氏追討と江戸の政権処理"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "徳川慶喜",
+              "state": "恭順の態度を示す",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "旧幕府側の交渉関係者",
+              "state": "江戸の処分をめぐり交渉",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府",
+              "state": "徳川氏追討と江戸の政権処理",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 35.18783,
+              "lon": 137.640195
+            },
+            "zoom": null,
+            "locationRefs": [
+              21,
+              54
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ],
+            [
+              "国立公文書館｜激動幕末年表",
+              "https://www.archives.go.jp/exhibition/digital/bakumatsu/history.html"
+            ],
+            [
+              "国立公文書館｜東京への変貌・年表",
+              "https://www.archives.go.jp/exhibition/digital/henbou/history.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-10",
+          "title": "東北諸藩の嘆願と同盟",
+          "text": "東北の地図を開きます。仙台藩と米沢藩は会津藩の救済を求め、白石城に諸藩の重臣が集まりました。やがて越後の諸藩も加わる連携が形成されます。この奥羽越列藩同盟を、昔から存在していた一つの国として理解してはいけません。各藩はそれぞれの領地や家臣団を持ち、協力の理由や新政府との交渉条件も違っていました。鳥羽・伏見で始まった争いが東北へつながった背景には、会津藩の処分をめぐる政治問題が存在していたのです。どの地域がいつどの側に加わったかは時期によって変わるため、現代の県境を軍事的な国境として塗り分けません。",
+          "subtitle": "東北の地図を開きます。仙台藩と米沢藩は会津藩の救済を求め、白石城に諸藩の重臣が集まりました。やがて越後の諸藩も加わる連携が形成されます。この奥羽越列藩同盟を、昔から存在していた一つの国として理解してはいけません。各藩はそれぞれの領地や家臣団を持ち、協力の理由や新政府との交渉条件も違っていました。鳥羽・伏見で始まった争いが東北へつながった背景には、会津藩の処分をめぐる政治問題が存在していたのです。どの地域がいつどの側に加わったかは時期によって変わるため、現代の県境を軍事的な国境として塗り分けません。",
+          "sites": [
+            "白石城",
+            "仙台城",
+            "会津若松城",
+            "米沢城"
+          ],
+          "focus": [
+            8,
+            12
+          ],
+          "relatedNames": [
+            "白石城",
+            "仙台城",
+            "会津若松城",
+            "米沢城"
+          ],
+          "locationRefs": [
+            {
+              "name": "白石城",
+              "id": 105,
+              "lat": 38.00259,
+              "lon": 140.61713,
+              "group": 2
+            },
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            },
+            {
+              "name": "会津若松城",
+              "id": 12,
+              "lat": 37.48778,
+              "lon": 139.92972,
+              "group": 1
+            },
+            {
+              "name": "米沢城",
+              "id": 109,
+              "lat": 37.9096,
+              "lon": 140.105,
+              "group": 2
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年春～夏",
+            "actors": [
+              "仙台藩｜会津藩の救済を求める",
+              "米沢藩｜仙台藩と会津藩救済のため協力",
+              "会津藩｜新政府による征討の対象",
+              "奥羽越列藩同盟｜諸藩の連携が形成される"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "仙台藩",
+              "state": "会津藩の救済を求める",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "米沢藩",
+              "state": "仙台藩と会津藩救済のため協力",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "会津藩",
+              "state": "新政府による征討の対象",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "奥羽越列藩同盟",
+              "state": "諸藩の連携が形成される",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 37.9131125,
+              "lon": 140.3770025
+            },
+            "zoom": null,
+            "locationRefs": [
+              105,
+              8,
+              12,
+              109
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "白石市｜白石市の歴史",
+              "https://www.city.shiroishi.miyagi.jp/soshiki/30/55.html"
+            ],
+            [
+              "国立公文書館｜近代国家日本の登場・年表",
+              "https://www.archives.go.jp/exhibition/digital/modean_state/history.html"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-11",
+          "title": "越後と浜通りで別の戦争が進行する",
+          "text": "戊辰戦争には一つだけの前線があったわけではありません。日本海側の越後では、長岡藩の中立交渉が成立せず、朝日山や長岡城をめぐる戦いへと進みます。一方、太平洋側の浜通りでは、相馬中村藩が東北諸藩と連携して新政府側に対抗しました。地図上で越後と浜通りを同時に見ると、会津はそれらの地域の間に位置しています。複数の地域で政治交渉と戦闘が並行したため、ある戦場で勝っても別の地域で不利になることがありました。次の教材では北越と浜通りを別々に詳しく追い、戦況の変化を地域ごとの時間軸で理解します。",
+          "subtitle": "戊辰戦争には一つだけの前線があったわけではありません。日本海側の越後では、長岡藩の中立交渉が成立せず、朝日山や長岡城をめぐる戦いへと進みます。一方、太平洋側の浜通りでは、相馬中村藩が東北諸藩と連携して新政府側に対抗しました。地図上で越後と浜通りを同時に見ると、会津はそれらの地域の間に位置しています。複数の地域で政治交渉と戦闘が並行したため、ある戦場で勝っても別の地域で不利になることがありました。次の教材では北越と浜通りを別々に詳しく追い、戦況の変化を地域ごとの時間軸で理解します。",
+          "sites": [
+            "長岡城",
+            "相馬中村城",
+            "仙台城",
+            "会津若松城"
+          ],
+          "focus": [
+            8,
+            12
+          ],
+          "relatedNames": [
+            "長岡城",
+            "相馬中村城",
+            "仙台城",
+            "会津若松城"
+          ],
+          "locationRefs": [
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            {
+              "name": "相馬中村城",
+              "id": "site-soma-nakamura",
+              "lat": 37.798046,
+              "lon": 140.914716
+            },
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            },
+            {
+              "name": "会津若松城",
+              "id": 12,
+              "lat": 37.48778,
+              "lon": 139.92972,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年夏",
+            "actors": [
+              "長岡藩｜中立交渉の決裂後に戦闘へ",
+              "相馬中村藩｜奥羽越列藩同盟に加わる",
+              "会津藩｜各方面の戦況に関わる",
+              "新政府軍｜北越・東北で作戦を進める"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "長岡藩",
+              "state": "中立交渉の決裂後に戦闘へ",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "相馬中村藩",
+              "state": "奥羽越列藩同盟に加わる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "会津藩",
+              "state": "各方面の戦況に関わる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府軍",
+              "state": "北越・東北で作戦を進める",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 37.7464315,
+              "lon": 140.138434
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11652026",
+              "site-soma-nakamura",
+              8,
+              12
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "長岡市｜河井継之助の足跡",
+              "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/jinbutu6.html"
+            ],
+            [
+              "小千谷市｜朝日山古戦場",
+              "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/asahiyamakosenjo.html"
+            ],
+            [
+              "南相馬市博物館｜佐藤精明と戊辰戦争",
+              "https://www.city.minamisoma.lg.jp/portal/culture/museum/chosa/1/rekishi/sensou/25193.html"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-12",
+          "title": "会津降伏から箱館へ",
+          "text": "東北の各地で戦闘と交渉が続いた後、1868年9月に会津藩が降伏します。しかし戦争はそこで終わりません。旧幕府側の榎本武揚らによる抵抗は蝦夷地へと移り、1869年5月、五稜郭の開城によって戊辰戦争は終結しました。ここで全国地図を再び見ましょう。京都の政治対立から始まった戦争は、越後、奥羽、箱館へと広がりました。城は防御施設であると同時に行政拠点でもあり、城の開城には政治組織の降伏という意味もありました。戦争の終わりを理解するには、最後の戦闘だけでなく、誰が政治権力を引き継いだかを見ることが重要です。",
+          "subtitle": "東北の各地で戦闘と交渉が続いた後、1868年9月に会津藩が降伏します。しかし戦争はそこで終わりません。旧幕府側の榎本武揚らによる抵抗は蝦夷地へと移り、1869年5月、五稜郭の開城によって戊辰戦争は終結しました。ここで全国地図を再び見ましょう。京都の政治対立から始まった戦争は、越後、奥羽、箱館へと広がりました。城は防御施設であると同時に行政拠点でもあり、城の開城には政治組織の降伏という意味もありました。戦争の終わりを理解するには、最後の戦闘だけでなく、誰が政治権力を引き継いだかを見ることが重要です。",
+          "sites": [
+            "会津若松城",
+            "五稜郭",
+            "江戸城"
+          ],
+          "focus": [
+            12,
+            2,
+            21
+          ],
+          "relatedNames": [
+            "会津若松城",
+            "五稜郭",
+            "江戸城"
+          ],
+          "locationRefs": [
+            {
+              "name": "会津若松城",
+              "id": 12,
+              "lat": 37.48778,
+              "lon": 139.92972,
+              "group": 1
+            },
+            {
+              "name": "五稜郭",
+              "id": 2,
+              "lat": 41.79694,
+              "lon": 140.75694,
+              "group": 1
+            },
+            {
+              "name": "江戸城",
+              "id": 21,
+              "lat": 35.68832,
+              "lon": 139.75439,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年秋～1869年5月（旧暦）",
+            "actors": [
+              "会津藩｜1868年9月に降伏",
+              "榎本武揚ら｜箱館で抵抗を続ける",
+              "新政府｜1869年の五稜郭開城で戦争を終える"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "会津藩",
+              "state": "1868年9月に降伏",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "榎本武揚ら",
+              "state": "箱館で抵抗を続ける",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府",
+              "state": "1869年の五稜郭開城で戦争を終える",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 38.32434666666666,
+              "lon": 140.14701666666664
+            },
+            "zoom": null,
+            "locationRefs": [
+              12,
+              2,
+              21
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "国立公文書館｜近代国家日本の登場・年表",
+              "https://www.archives.go.jp/exhibition/digital/modean_state/history.html"
+            ],
+            [
+              "国立公文書館｜激動幕末年表",
+              "https://www.archives.go.jp/exhibition/digital/bakumatsu/history.html"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-13",
+          "title": "戦後の新政府と地域社会",
+          "text": "旧幕府が倒れた後、明治政府は行政制度を再編します。江戸は東京と改称され、江戸城の役割も変わりました。1869年には版籍奉還が行われ、1871年には廃藩置県によって藩を基礎とした地方支配の仕組みが大きく変わります。旧大名や旧藩士にとっては、戦争で敗れたかどうかだけでなく、俸禄や土地、身分に関わる社会制度が変わったことも重大でした。こうした変化は農村や商工業者にも影響します。鳥羽・伏見の勝利から明治の制度がそのまま完成したのではなく、数年をかけて行政権限の集中が進められたのです。",
+          "subtitle": "旧幕府が倒れた後、明治政府は行政制度を再編します。江戸は東京と改称され、江戸城の役割も変わりました。1869年には版籍奉還が行われ、1871年には廃藩置県によって藩を基礎とした地方支配の仕組みが大きく変わります。旧大名や旧藩士にとっては、戦争で敗れたかどうかだけでなく、俸禄や土地、身分に関わる社会制度が変わったことも重大でした。こうした変化は農村や商工業者にも影響します。鳥羽・伏見の勝利から明治の制度がそのまま完成したのではなく、数年をかけて行政権限の集中が進められたのです。",
+          "sites": [
+            "江戸城",
+            "二条城",
+            "大阪城"
+          ],
+          "focus": [
+            21,
+            53,
+            54
+          ],
+          "relatedNames": [
+            "江戸城",
+            "二条城",
+            "大阪城"
+          ],
+          "locationRefs": [
+            {
+              "name": "江戸城",
+              "id": 21,
+              "lat": 35.68832,
+              "lon": 139.75439,
+              "group": 1
+            },
+            {
+              "name": "二条城",
+              "id": 53,
+              "lat": 35.01417,
+              "lon": 135.7475,
+              "group": 1
+            },
+            {
+              "name": "大阪城",
+              "id": 54,
+              "lat": 34.68734,
+              "lon": 135.526,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868～1871年",
+            "actors": [
+              "明治新政府｜統一的な政治・行政制度を整備する",
+              "旧諸侯｜版籍奉還・廃藩置県で地位が変わる",
+              "旧藩士｜旧来の雇用や給付の仕組みが変化する"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "明治新政府",
+              "state": "統一的な政治・行政制度を整備する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "旧諸侯",
+              "state": "版籍奉還・廃藩置県で地位が変わる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "旧藩士",
+              "state": "旧来の雇用や給付の仕組みが変化する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 35.12994333333333,
+              "lon": 137.00929666666667
+            },
+            "zoom": null,
+            "locationRefs": [
+              21,
+              53,
+              54
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "国立公文書館｜近代国家日本の登場・年表",
+              "https://www.archives.go.jp/exhibition/digital/modean_state/history.html"
+            ],
+            [
+              "国立公文書館｜東京への変貌・年表",
+              "https://www.archives.go.jp/exhibition/digital/henbou/history.html"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "toba-14",
+          "title": "伏見の町と残された史跡",
+          "text": "最後に、現在の京都・伏見へ戻りましょう。伏見の歴史は戊辰戦争だけではありません。港町や城下町として発展してきた町に、幕末の戦争が重なったという視点が必要です。城南宮周辺、御香宮神社、淀の町などは、現在の地理と当時の出来事を結び付けて学べる場所です。ただし記念碑や現在の建築物を、無条件に戦闘当時の現物と見なしてはいけません。自治体の説明、史料の制作年代、後世の記念施設を区別します。次は北越戊辰戦争の朝日山・長岡城の攻防へ。全国の変化が一つの地方都市の生活にどう影響したのかを追います。",
+          "subtitle": "最後に、現在の京都・伏見へ戻りましょう。伏見の歴史は戊辰戦争だけではありません。港町や城下町として発展してきた町に、幕末の戦争が重なったという視点が必要です。城南宮周辺、御香宮神社、淀の町などは、現在の地理と当時の出来事を結び付けて学べる場所です。ただし記念碑や現在の建築物を、無条件に戦闘当時の現物と見なしてはいけません。自治体の説明、史料の制作年代、後世の記念施設を区別します。次は北越戊辰戦争の朝日山・長岡城の攻防へ。全国の変化が一つの地方都市の生活にどう影響したのかを追います。",
+          "sites": [
+            "城南宮",
+            "御香宮神社",
+            "淀城",
+            "二条城"
+          ],
+          "focus": [
+            53
+          ],
+          "relatedNames": [
+            "城南宮",
+            "御香宮神社",
+            "淀城",
+            "二条城"
+          ],
+          "locationRefs": [
+            {
+              "name": "城南宮",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "御香宮神社",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "淀城",
+              "id": "Q11559695",
+              "lat": 34.90505,
+              "lon": 135.7177
+            },
+            {
+              "name": "二条城",
+              "id": 53,
+              "lat": 35.01417,
+              "lon": 135.7475,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "現在",
+            "actors": [
+              "京都・伏見｜戦場跡と町の歴史を伝える",
+              "歴史資料｜公文書や地域史を読み合わせる"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "京都・伏見",
+              "state": "戦場跡と町の歴史を伝える",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "歴史資料",
+              "state": "公文書や地域史を読み合わせる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": {
+              "lat": 34.95961,
+              "lon": 135.7326
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11559695",
+              53
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "京都市伏見区｜江戸時代～幕末の伏見",
+              "https://www.city.kyoto.lg.jp/fushimi/page/0000013321.html"
+            ],
+            [
+              "京都市観光Navi｜鳥羽伏見の戦い跡",
+              "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=425"
+            ],
+            [
+              "国立公文書館｜激動幕末年表",
+              "https://www.archives.go.jp/exhibition/digital/bakumatsu/history.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        }
+      ],
+      "relatedLessonIds": [
+        "asahiyama",
+        "hatamaki"
+      ],
+      "characters": 3546,
+      "production": {
+        "script": "written",
+        "sourceLinks": "registered per scene",
+        "historicalReview": "initial cross-reference; final specialist review pending",
+        "locationData": "existing IDs and coordinates where identified; unresolved sites null",
+        "mapAnimation": "not implemented",
+        "unitRouteAnimation": "not implemented",
+        "imageRights": "no images included",
+        "captions": "same narration; existing player splits into pages",
+        "audio": "not generated",
+        "playback": "not tested",
+        "release": "not public"
+      }
+    },
+    {
+      "id": "asahiyama",
+      "name": "朝日山・長岡城の攻防と北越戊辰戦争",
+      "period": "1868年（慶応4年）～明治初期",
+      "course": "restoration",
+      "castles": [
+        68,
+        12
+      ],
+      "otherCastles": [
+        "長岡城",
+        "朝日山古戦場",
+        "榎峠古戦場パーク",
+        "八丁沖古戦場パーク"
+      ],
+      "people": [
+        "河井継之助",
+        "岩村精一郎",
+        "時山直八",
+        "小林虎三郎",
+        "山田方谷",
+        "佐久間象山",
+        "新国英之助"
+      ],
+      "sources": [
+        [
+          "アジア歴史資料センター｜戊辰戦争",
+          "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+        ],
+        [
+          "国立公文書館｜激動幕末年表",
+          "https://www.archives.go.jp/exhibition/digital/bakumatsu/history.html"
+        ],
+        [
+          "新潟県｜北越戊辰戦争ゆかりの地",
+          "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892696946.html"
+        ],
+        [
+          "都市再生機構｜長岡の歴史と先人",
+          "https://www.ur-net.go.jp/produce/case/nagaoka/about/history.html"
+        ],
+        [
+          "新潟県｜新政府軍上陸の地・長岡城址・記念館",
+          "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356894366685.html"
+        ],
+        [
+          "長岡市｜米百俵の精神",
+          "https://www.city.nagaoka.niigata.jp/kurashi/cate12/kome100/kome100.html"
+        ],
+        [
+          "長岡市｜河井継之助の足跡",
+          "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/jinbutu6.html"
+        ],
+        [
+          "新潟県｜雪峠・慈眼寺・東忠",
+          "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356891872085.html"
+        ],
+        [
+          "白石市｜白石市の歴史",
+          "https://www.city.shiroishi.miyagi.jp/soshiki/30/55.html"
+        ],
+        [
+          "小千谷市｜朝日山古戦場",
+          "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/asahiyamakosenjo.html"
+        ],
+        [
+          "新潟県｜榎峠・朝日山古戦場",
+          "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892632230.html"
+        ],
+        [
+          "新潟県｜大黒・北越戊辰戦争伝承館・八丁沖",
+          "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356899128031.html"
+        ],
+        [
+          "新潟県｜八十里越",
+          "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356900476457.html"
+        ],
+        [
+          "国立公文書館｜近代国家日本の登場・年表",
+          "https://www.archives.go.jp/exhibition/digital/modean_state/history.html"
+        ]
+      ],
+      "dictionary": {
+        "北越戊辰戦争": "ほくえつぼしんせんそう",
+        "河井継之助": "かわいつぎのすけ",
+        "岩村精一郎": "いわむらせいいちろう",
+        "時山直八": "ときやまなおはち",
+        "慈眼寺": "じげんじ",
+        "小千谷": "おぢや",
+        "榎峠": "えのきとうげ",
+        "朝日山": "あさひやま",
+        "山道軍": "さんどうぐん",
+        "八丁沖": "はっちょうおき",
+        "八十里越": "はちじゅうりごえ",
+        "浦柄": "うらがら",
+        "新国英之助": "にっくにえいのすけ",
+        "山田方谷": "やまだほうこく",
+        "小林虎三郎": "こばやしとらさぶろう",
+        "佐久間象山": "さくましょうざん",
+        "塹壕": "ざんごう",
+        "減封": "げんぽう"
+      },
+      "targetSeconds": 957,
+      "frames": [
+        {
+          "sceneId": "asahi-01",
+          "title": "全国の政局が長岡に及ぶ",
+          "text": "越後の長岡は、日本海側の信濃川流域に発達した城下町です。まず全国地図に京都、江戸、会津、長岡を表示します。1867年の大政奉還と王政復古を経ても、政治権力と旧幕府の領地の処分は未決着でした。翌年、鳥羽・伏見で戦争が始まり、長岡を含む諸藩は新政権にどう対応するかを迫られます。長岡で戦闘が始まったのは、突然この町に戦争が起きたからではありません。全国の政権交代に対する各藩の選択、朝廷と旧幕府の関係、越後の地理という複数の問題が重なって起きたのです。",
+          "subtitle": "越後の長岡は、日本海側の信濃川流域に発達した城下町です。まず全国地図に京都、江戸、会津、長岡を表示します。1867年の大政奉還と王政復古を経ても、政治権力と旧幕府の領地の処分は未決着でした。翌年、鳥羽・伏見で戦争が始まり、長岡を含む諸藩は新政権にどう対応するかを迫られます。長岡で戦闘が始まったのは、突然この町に戦争が起きたからではありません。全国の政権交代に対する各藩の選択、朝廷と旧幕府の関係、越後の地理という複数の問題が重なって起きたのです。",
+          "sites": [
+            "二条城",
+            "江戸城",
+            "長岡城",
+            "会津若松城"
+          ],
+          "focus": [
+            53,
+            21,
+            12
+          ],
+          "relatedNames": [
+            "二条城",
+            "江戸城",
+            "長岡城",
+            "会津若松城"
+          ],
+          "locationRefs": [
+            {
+              "name": "二条城",
+              "id": 53,
+              "lat": 35.01417,
+              "lon": 135.7475,
+              "group": 1
+            },
+            {
+              "name": "江戸城",
+              "id": 21,
+              "lat": 35.68832,
+              "lon": 139.75439,
+              "group": 1
+            },
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            {
+              "name": "会津若松城",
+              "id": 12,
+              "lat": 37.48778,
+              "lon": 139.92972,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1867～1868年",
+            "actors": [
+              "徳川慶喜｜大政奉還後に新政府との対立を経る",
+              "新政府｜旧幕府勢力の処分と全国政権の確立を進める",
+              "長岡藩｜新体制への対応を迫られる"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "徳川慶喜",
+              "state": "大政奉還後に新政府との対立を経る",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府",
+              "state": "旧幕府勢力の処分と全国政権の確立を進める",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長岡藩",
+              "state": "新体制への対応を迫られる",
+              "location": "長岡城",
+              "locationId": "Q11652026",
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 36.409422500000005,
+              "lon": 138.5711875
+            },
+            "zoom": null,
+            "locationRefs": [
+              53,
+              21,
+              "Q11652026",
+              12
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ],
+            [
+              "国立公文書館｜激動幕末年表",
+              "https://www.archives.go.jp/exhibition/digital/bakumatsu/history.html"
+            ],
+            [
+              "新潟県｜北越戊辰戦争ゆかりの地",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892696946.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-02",
+          "title": "牧野家と長岡城の経済的基盤",
+          "text": "長岡城は牧野家が治めた城下町の中心でした。藩は七万四千石余の規模を持ちます。石高は現代の人口や現金収入と同じ指標ではなく、土地の生産力を米に換算して表す制度上の数値です。藩が軍備を整えるには武士を動員するだけでなく、財政を管理し、食料や物資を準備する必要がありました。城の周囲には武家屋敷だけでなく町人の暮らす場所もあり、政治の決定による負担は武士だけに限られません。後に長岡城と城下が戦場になると、この経済と生活の基盤が直接傷つきます。現在の長岡駅周辺がかつての城の中心付近であることも確認しましょう。",
+          "subtitle": "長岡城は牧野家が治めた城下町の中心でした。藩は七万四千石余の規模を持ちます。石高は現代の人口や現金収入と同じ指標ではなく、土地の生産力を米に換算して表す制度上の数値です。藩が軍備を整えるには武士を動員するだけでなく、財政を管理し、食料や物資を準備する必要がありました。城の周囲には武家屋敷だけでなく町人の暮らす場所もあり、政治の決定による負担は武士だけに限られません。後に長岡城と城下が戦場になると、この経済と生活の基盤が直接傷つきます。現在の長岡駅周辺がかつての城の中心付近であることも確認しましょう。",
+          "sites": [
+            "長岡城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "長岡城"
+          ],
+          "locationRefs": [
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "江戸時代～幕末",
+            "actors": [
+              "牧野家｜長岡藩の大名家",
+              "長岡藩士｜藩主に仕え領国の行政を担う",
+              "城下の住民｜商業・職人仕事・生活を営む"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "牧野家",
+              "state": "長岡藩の大名家",
+              "location": "長岡城",
+              "locationId": "Q11652026",
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長岡藩士",
+              "state": "藩主に仕え領国の行政を担う",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "城下の住民",
+              "state": "商業・職人仕事・生活を営む",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11652026"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "都市再生機構｜長岡の歴史と先人",
+              "https://www.ur-net.go.jp/produce/case/nagaoka/about/history.html"
+            ],
+            [
+              "新潟県｜新政府軍上陸の地・長岡城址・記念館",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356894366685.html"
+            ],
+            [
+              "長岡市｜米百俵の精神",
+              "https://www.city.nagaoka.niigata.jp/kurashi/cate12/kome100/kome100.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-03",
+          "title": "河井継之助の成長と学び",
+          "text": "河井継之助は1827年に長岡の藩士の家に生まれます。後に江戸で佐久間象山に学び、備中松山では藩財政の立て直しに取り組んだ山田方谷に師事しました。長崎なども訪ね、外の世界に関する知識を広げていきます。この経歴から、継之助を合戦の指揮官だけとして見るのは不十分だと分かります。国のあり方、藩の経済、人材の育成をどう結び付けるかという問題にも向き合った人物でした。地図では長岡、江戸、備中松山を順に参照しますが、これらを直線で結ぶとしても実際の旅の経路を意味しません。遊学の途中の詳細な宿泊地などは史料を確認してから追加します。",
+          "subtitle": "河井継之助は1827年に長岡の藩士の家に生まれます。後に江戸で佐久間象山に学び、備中松山では藩財政の立て直しに取り組んだ山田方谷に師事しました。長崎なども訪ね、外の世界に関する知識を広げていきます。この経歴から、継之助を合戦の指揮官だけとして見るのは不十分だと分かります。国のあり方、藩の経済、人材の育成をどう結び付けるかという問題にも向き合った人物でした。地図では長岡、江戸、備中松山を順に参照しますが、これらを直線で結ぶとしても実際の旅の経路を意味しません。遊学の途中の詳細な宿泊地などは史料を確認してから追加します。",
+          "sites": [
+            "長岡城",
+            "江戸城",
+            "備中松山城"
+          ],
+          "focus": [
+            21,
+            68
+          ],
+          "relatedNames": [
+            "長岡城",
+            "江戸城",
+            "備中松山城"
+          ],
+          "locationRefs": [
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            {
+              "name": "江戸城",
+              "id": 21,
+              "lat": 35.68832,
+              "lon": 139.75439,
+              "group": 1
+            },
+            {
+              "name": "備中松山城",
+              "id": 68,
+              "lat": 34.80909,
+              "lon": 133.62232,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1827年～1860年代",
+            "actors": [
+              "河井継之助｜長岡藩士の家に生まれ、各地で学ぶ",
+              "佐久間象山｜河井が江戸で学んだ人物",
+              "山田方谷｜備中松山で河井が師事した人物"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "河井継之助",
+              "state": "長岡藩士の家に生まれ、各地で学ぶ",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "佐久間象山",
+              "state": "河井が江戸で学んだ人物",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "山田方谷",
+              "state": "備中松山で河井が師事した人物",
+              "location": "備中松山城",
+              "locationId": 68,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 35.981609999999996,
+              "lon": 137.40995
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11652026",
+              21,
+              68
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "長岡市｜河井継之助の足跡",
+              "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/jinbutu6.html"
+            ],
+            [
+              "新潟県｜新政府軍上陸の地・長岡城址・記念館",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356894366685.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-04",
+          "title": "藩政改革と中立構想",
+          "text": "幕末、継之助は長岡藩の要職に就いて改革を進めます。藩財政の改善、藩士の待遇や教育、兵制の改革などがその内容に含まれます。近代的な軍備を整えることも、単なる新しい武器の購入ではなく、組織を維持する財政と人材に関係していました。戊辰戦争が始まると、継之助は武装を維持しながらも長岡藩が戦争に巻き込まれない立場を模索しました。これが武装中立と説明される構想です。しかし中立とは、本人が宣言すれば他の勢力が自動的に認める立場ではありません。新政府と周辺諸藩がその方針を受け入れるかという政治的な条件がありました。",
+          "subtitle": "幕末、継之助は長岡藩の要職に就いて改革を進めます。藩財政の改善、藩士の待遇や教育、兵制の改革などがその内容に含まれます。近代的な軍備を整えることも、単なる新しい武器の購入ではなく、組織を維持する財政と人材に関係していました。戊辰戦争が始まると、継之助は武装を維持しながらも長岡藩が戦争に巻き込まれない立場を模索しました。これが武装中立と説明される構想です。しかし中立とは、本人が宣言すれば他の勢力が自動的に認める立場ではありません。新政府と周辺諸藩がその方針を受け入れるかという政治的な条件がありました。",
+          "sites": [
+            "長岡城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "長岡城"
+          ],
+          "locationRefs": [
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1865～1868年",
+            "actors": [
+              "河井継之助｜藩財政・兵制などの改革に取り組む",
+              "長岡藩｜全国の政局に備える"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "河井継之助",
+              "state": "藩財政・兵制などの改革に取り組む",
+              "location": "長岡城",
+              "locationId": "Q11652026",
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長岡藩",
+              "state": "全国の政局に備える",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11652026"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "新潟県｜新政府軍上陸の地・長岡城址・記念館",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356894366685.html"
+            ],
+            [
+              "長岡市｜河井継之助の足跡",
+              "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/jinbutu6.html"
+            ],
+            [
+              "都市再生機構｜長岡の歴史と先人",
+              "https://www.ur-net.go.jp/produce/case/nagaoka/about/history.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-05",
+          "title": "小千谷談判：なぜ交渉は失敗したのか",
+          "text": "小千谷の慈眼寺で継之助と新政府側の岩村精一郎らによる交渉が行われました。継之助は戦争を避ける道を探り、新政府側との和解に向けた時間を求めます。しかし交渉はまとまりませんでした。重要なのは、対面した二人の性格の違いだけで戦争を説明しないことです。新政府側には全国に新しい命令系統を確立する課題があり、長岡藩側には藩の独自性と立場を守るという課題がありました。交渉が不成立になれば、双方の間に戦争を回避する共通の条件が成立しなかったことになります。実際に交わされた言葉の細部には史料による違いがあり、録音のような再現会話は行いません。",
+          "subtitle": "小千谷の慈眼寺で継之助と新政府側の岩村精一郎らによる交渉が行われました。継之助は戦争を避ける道を探り、新政府側との和解に向けた時間を求めます。しかし交渉はまとまりませんでした。重要なのは、対面した二人の性格の違いだけで戦争を説明しないことです。新政府側には全国に新しい命令系統を確立する課題があり、長岡藩側には藩の独自性と立場を守るという課題がありました。交渉が不成立になれば、双方の間に戦争を回避する共通の条件が成立しなかったことになります。実際に交わされた言葉の細部には史料による違いがあり、録音のような再現会話は行いません。",
+          "sites": [
+            "長岡城",
+            "慈眼寺",
+            "朝日山古戦場"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "長岡城",
+            "慈眼寺",
+            "朝日山古戦場"
+          ],
+          "locationRefs": [
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            {
+              "name": "慈眼寺",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "朝日山古戦場",
+              "id": "dir-JMH-152081-0019",
+              "lat": null,
+              "lon": null
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦5月2日／新暦6月21日",
+            "actors": [
+              "河井継之助｜長岡藩を代表して交渉",
+              "岩村精一郎｜新政府側の軍監として応対"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "河井継之助",
+              "state": "長岡藩を代表して交渉",
+              "location": "慈眼寺",
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "岩村精一郎",
+              "state": "新政府側の軍監として応対",
+              "location": "慈眼寺",
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11652026",
+              "dir-JMH-152081-0019"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "新潟県｜雪峠・慈眼寺・東忠",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356891872085.html"
+            ],
+            [
+              "長岡市｜河井継之助の足跡",
+              "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/jinbutu6.html"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-06",
+          "title": "奥羽越列藩同盟と北越の前線",
+          "text": "長岡藩は新政府軍との対立を深め、奥羽越列藩同盟に参加します。会津、桑名など他の藩の兵も越後の戦闘に関わりました。同盟といっても、それぞれの部隊が常に同じ指揮命令のもとに行動したと考えてはいけません。藩の出身地域と実際に戦った地域を分けて見る必要があります。会津藩は東北の戦争にも関係しながら、越後にも部隊を送りました。桑名藩の兵が三重県にだけいたわけでもありません。長岡だけに注目すると、こうした複数の地域にまたがる連携が見えなくなります。地図上では会津・仙台・米沢の城と長岡を参照し、各藩の広域関係を示します。",
+          "subtitle": "長岡藩は新政府軍との対立を深め、奥羽越列藩同盟に参加します。会津、桑名など他の藩の兵も越後の戦闘に関わりました。同盟といっても、それぞれの部隊が常に同じ指揮命令のもとに行動したと考えてはいけません。藩の出身地域と実際に戦った地域を分けて見る必要があります。会津藩は東北の戦争にも関係しながら、越後にも部隊を送りました。桑名藩の兵が三重県にだけいたわけでもありません。長岡だけに注目すると、こうした複数の地域にまたがる連携が見えなくなります。地図上では会津・仙台・米沢の城と長岡を参照し、各藩の広域関係を示します。",
+          "sites": [
+            "長岡城",
+            "会津若松城",
+            "仙台城",
+            "米沢城"
+          ],
+          "focus": [
+            12,
+            8
+          ],
+          "relatedNames": [
+            "長岡城",
+            "会津若松城",
+            "仙台城",
+            "米沢城"
+          ],
+          "locationRefs": [
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            {
+              "name": "会津若松城",
+              "id": 12,
+              "lat": 37.48778,
+              "lon": 139.92972,
+              "group": 1
+            },
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            },
+            {
+              "name": "米沢城",
+              "id": 109,
+              "lat": 37.9096,
+              "lon": 140.105,
+              "group": 2
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦5月",
+            "actors": [
+              "長岡藩｜新政府との戦闘を選ぶ",
+              "会津藩｜同盟諸藩との関係を維持",
+              "桑名藩｜越後方面の同盟軍に参加",
+              "仙台・米沢両藩｜会津救済を求めた政治連携の中心"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "長岡藩",
+              "state": "新政府との戦闘を選ぶ",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "会津藩",
+              "state": "同盟諸藩との関係を維持",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "桑名藩",
+              "state": "越後方面の同盟軍に参加",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "仙台・米沢両藩",
+              "state": "会津救済を求めた政治連携の中心",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 37.77432,
+              "lon": 139.936005
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11652026",
+              12,
+              8,
+              109
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "白石市｜白石市の歴史",
+              "https://www.city.shiroishi.miyagi.jp/soshiki/30/55.html"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ],
+            [
+              "小千谷市｜朝日山古戦場",
+              "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/asahiyamakosenjo.html"
+            ],
+            [
+              "長岡市｜米百俵の精神",
+              "https://www.city.nagaoka.niigata.jp/kurashi/cate12/kome100/kome100.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-07",
+          "title": "榎峠の争奪",
+          "text": "信濃川の周辺へ移動します。榎峠は三国街道に関わる要地で、長岡藩の戦いはここから本格化します。新潟県の地域解説は、旧暦5月10日に長岡藩が新政府側の占めていた榎峠を奪い返した経過を紹介しています。別働隊が関わったことも記録されています。ただし、一つ一つの部隊が通った正確な道路や山道を現代地図上で再現できる資料は、この台本では確認できていません。峠と周辺の地形、長岡や小千谷との位置関係を見て、なぜ山間部が前線となったのかを理解します。この局地的な結果だけで北越全体の勝敗が決まったわけではなく、続く朝日山の争いに結び付いていきます。",
+          "subtitle": "信濃川の周辺へ移動します。榎峠は三国街道に関わる要地で、長岡藩の戦いはここから本格化します。新潟県の地域解説は、旧暦5月10日に長岡藩が新政府側の占めていた榎峠を奪い返した経過を紹介しています。別働隊が関わったことも記録されています。ただし、一つ一つの部隊が通った正確な道路や山道を現代地図上で再現できる資料は、この台本では確認できていません。峠と周辺の地形、長岡や小千谷との位置関係を見て、なぜ山間部が前線となったのかを理解します。この局地的な結果だけで北越全体の勝敗が決まったわけではなく、続く朝日山の争いに結び付いていきます。",
+          "sites": [
+            "榎峠古戦場パーク",
+            "朝日山古戦場",
+            "長岡城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "榎峠古戦場パーク",
+            "朝日山古戦場",
+            "長岡城"
+          ],
+          "locationRefs": [
+            {
+              "name": "榎峠古戦場パーク",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "朝日山古戦場",
+              "id": "dir-JMH-152081-0019",
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦5月10日／新暦6月29日",
+            "actors": [
+              "長岡藩兵｜榎峠の戦いに参加",
+              "長岡藩の別働隊｜県資料が別働隊の関与を記録",
+              "新政府軍｜榎峠方面で戦う"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "長岡藩兵",
+              "state": "榎峠の戦いに参加",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長岡藩の別働隊",
+              "state": "県資料が別働隊の関与を記録",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府軍",
+              "state": "榎峠方面で戦う",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            "zoom": null,
+            "locationRefs": [
+              "dir-JMH-152081-0019",
+              "Q11652026"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "新潟県｜榎峠・朝日山古戦場",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892632230.html"
+            ],
+            [
+              "小千谷市｜朝日山古戦場",
+              "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/asahiyamakosenjo.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-08",
+          "title": "朝日山の地形と両軍の構成",
+          "text": "朝日山は小千谷にある標高341メートルの山で、榎峠とともに軍事上の要地になりました。小千谷市の解説によると、長岡・会津・桑名の連合軍がこの地域に布陣し、薩摩・長州を主力とする山道軍との戦闘が続きました。ここでは、双方を単純に東軍と西軍の二種類にまとめず、参加が確認できる藩を別々に表示します。山の上と街道、水辺、城下町はそれぞれ異なる役割を持つ地形です。現在の朝日山には砲座や塹壕の痕跡が伝わっていますが、地表のすべての形を当時の遺構とみなすことはできません。正確な部隊位置には追加の資料が必要です。",
+          "subtitle": "朝日山は小千谷にある標高341メートルの山で、榎峠とともに軍事上の要地になりました。小千谷市の解説によると、長岡・会津・桑名の連合軍がこの地域に布陣し、薩摩・長州を主力とする山道軍との戦闘が続きました。ここでは、双方を単純に東軍と西軍の二種類にまとめず、参加が確認できる藩を別々に表示します。山の上と街道、水辺、城下町はそれぞれ異なる役割を持つ地形です。現在の朝日山には砲座や塹壕の痕跡が伝わっていますが、地表のすべての形を当時の遺構とみなすことはできません。正確な部隊位置には追加の資料が必要です。",
+          "sites": [
+            "朝日山古戦場",
+            "榎峠古戦場パーク",
+            "長岡城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "朝日山古戦場",
+            "榎峠古戦場パーク",
+            "長岡城"
+          ],
+          "locationRefs": [
+            {
+              "name": "朝日山古戦場",
+              "id": "dir-JMH-152081-0019",
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "榎峠古戦場パーク",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦5月10日以降",
+            "actors": [
+              "長岡藩｜朝日山の同盟側部隊",
+              "会津藩｜朝日山の同盟側部隊",
+              "桑名藩｜朝日山の同盟側部隊",
+              "薩摩藩｜山道軍の主力の一つ",
+              "長州藩｜山道軍の主力の一つ"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "長岡藩",
+              "state": "朝日山の同盟側部隊",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "会津藩",
+              "state": "朝日山の同盟側部隊",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "桑名藩",
+              "state": "朝日山の同盟側部隊",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "薩摩藩",
+              "state": "山道軍の主力の一つ",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長州藩",
+              "state": "山道軍の主力の一つ",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            "zoom": null,
+            "locationRefs": [
+              "dir-JMH-152081-0019",
+              "Q11652026"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "小千谷市｜朝日山古戦場",
+              "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/asahiyamakosenjo.html"
+            ],
+            [
+              "新潟県｜榎峠・朝日山古戦場",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892632230.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-09",
+          "title": "時山直八と、前線にいた個々の人々",
+          "text": "朝日山で戦った人々の中には、長州奇兵隊の参謀であった時山直八がいました。旧暦5月13日の戦闘で時山は命を落とします。小千谷市は、会津藩士の新国英之助らの墓も麓の浦柄の神社に残ると紹介しています。ここから分かるのは、同じ戦場の記憶が勝った側だけのものでも、負けた側だけのものでもないということです。新しい政府を支持した人、藩や家族とのつながりの中で戦った人、それぞれの選択が歴史に重なっています。人物を覚えるときには、所属と役割、確認できる行動、残された記録を結び付けましょう。本人の心情や最期の言葉を根拠なく作ることはしません。",
+          "subtitle": "朝日山で戦った人々の中には、長州奇兵隊の参謀であった時山直八がいました。旧暦5月13日の戦闘で時山は命を落とします。小千谷市は、会津藩士の新国英之助らの墓も麓の浦柄の神社に残ると紹介しています。ここから分かるのは、同じ戦場の記憶が勝った側だけのものでも、負けた側だけのものでもないということです。新しい政府を支持した人、藩や家族とのつながりの中で戦った人、それぞれの選択が歴史に重なっています。人物を覚えるときには、所属と役割、確認できる行動、残された記録を結び付けましょう。本人の心情や最期の言葉を根拠なく作ることはしません。",
+          "sites": [
+            "朝日山古戦場",
+            "浦柄諏訪神社"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "朝日山古戦場",
+            "浦柄諏訪神社"
+          ],
+          "locationRefs": [
+            {
+              "name": "朝日山古戦場",
+              "id": "dir-JMH-152081-0019",
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "浦柄諏訪神社",
+              "id": null,
+              "lat": null,
+              "lon": null
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦5月13日",
+            "actors": [
+              "時山直八｜長州奇兵隊の参謀。朝日山で戦死",
+              "奇兵隊｜朝日山の新政府側部隊",
+              "新国英之助｜会津藩士。地域に墓が残る",
+              "会津・長岡・桑名の藩兵｜同盟側として戦闘に参加"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "時山直八",
+              "state": "長州奇兵隊の参謀。朝日山で戦死",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "奇兵隊",
+              "state": "朝日山の新政府側部隊",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新国英之助",
+              "state": "会津藩士。地域に墓が残る",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "会津・長岡・桑名の藩兵",
+              "state": "同盟側として戦闘に参加",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": null,
+            "zoom": null,
+            "locationRefs": [
+              "dir-JMH-152081-0019"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "小千谷市｜朝日山古戦場",
+              "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/asahiyamakosenjo.html"
+            ],
+            [
+              "新潟県｜榎峠・朝日山古戦場",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892632230.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-10",
+          "title": "長岡城の最初の落城",
+          "text": "榎峠や朝日山での戦いに同盟側が善戦しても、長岡城下そのものが安全になったわけではありません。旧暦5月19日、新政府側が信濃川を越えて長岡へ進み、長岡城は最初の落城を迎えました。ここでは山間部の戦況と城下の戦況を切り替えて見ることが重要です。一つの前線で有利な状態にあっても、別の地域で状況が変われば藩全体の維持は難しくなります。城を失うという出来事は、城内の兵が敗れたという意味だけでなく、政治や物資の拠点を失うことでもあります。町の火災や住民の被害が生じたことも、この戦いを学ぶうえで欠かせません。",
+          "subtitle": "榎峠や朝日山での戦いに同盟側が善戦しても、長岡城下そのものが安全になったわけではありません。旧暦5月19日、新政府側が信濃川を越えて長岡へ進み、長岡城は最初の落城を迎えました。ここでは山間部の戦況と城下の戦況を切り替えて見ることが重要です。一つの前線で有利な状態にあっても、別の地域で状況が変われば藩全体の維持は難しくなります。城を失うという出来事は、城内の兵が敗れたという意味だけでなく、政治や物資の拠点を失うことでもあります。町の火災や住民の被害が生じたことも、この戦いを学ぶうえで欠かせません。",
+          "sites": [
+            "朝日山古戦場",
+            "長岡城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "朝日山古戦場",
+            "長岡城"
+          ],
+          "locationRefs": [
+            {
+              "name": "朝日山古戦場",
+              "id": "dir-JMH-152081-0019",
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦5月19日／新暦7月8日",
+            "actors": [
+              "同盟軍｜榎峠・朝日山方面で戦闘を続ける",
+              "新政府軍｜信濃川を越えて長岡城下に進出",
+              "長岡藩｜長岡城を失う",
+              "城下の住民｜戦争による被害を受ける"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "同盟軍",
+              "state": "榎峠・朝日山方面で戦闘を続ける",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府軍",
+              "state": "信濃川を越えて長岡城下に進出",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長岡藩",
+              "state": "長岡城を失う",
+              "location": "長岡城",
+              "locationId": "Q11652026",
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "城下の住民",
+              "state": "戦争による被害を受ける",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            "zoom": null,
+            "locationRefs": [
+              "dir-JMH-152081-0019",
+              "Q11652026"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "新潟県｜新政府軍上陸の地・長岡城址・記念館",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356894366685.html"
+            ],
+            [
+              "長岡市｜河井継之助の足跡",
+              "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/jinbutu6.html"
+            ],
+            [
+              "都市再生機構｜長岡の歴史と先人",
+              "https://www.ur-net.go.jp/produce/case/nagaoka/about/history.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-11",
+          "title": "城を失っても続いた抵抗",
+          "text": "長岡城の最初の落城は北越戊辰戦争の終わりではありません。長岡藩の側は抵抗を続け、城を取り戻そうとします。長岡の周辺には、戦争当時と現在で景観が大きく異なる地域があります。八丁沖は当時、広い湿地帯であり、現在の平坦な市街地や田畑だけを見て当時の状況を判断することはできません。大黒周辺などの戦跡は、その地域に戦闘が広がったことを示しています。戦争の歴史では、現在の地理的な位置と過去の景観を区別することが重要です。古地図や地形の復元が確認できない場合は、湿地の正確な輪郭や、軍が移動した足跡を描かずに説明します。",
+          "subtitle": "長岡城の最初の落城は北越戊辰戦争の終わりではありません。長岡藩の側は抵抗を続け、城を取り戻そうとします。長岡の周辺には、戦争当時と現在で景観が大きく異なる地域があります。八丁沖は当時、広い湿地帯であり、現在の平坦な市街地や田畑だけを見て当時の状況を判断することはできません。大黒周辺などの戦跡は、その地域に戦闘が広がったことを示しています。戦争の歴史では、現在の地理的な位置と過去の景観を区別することが重要です。古地図や地形の復元が確認できない場合は、湿地の正確な輪郭や、軍が移動した足跡を描かずに説明します。",
+          "sites": [
+            "長岡城",
+            "大黒古戦場パーク",
+            "八丁沖古戦場パーク"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "長岡城",
+            "大黒古戦場パーク",
+            "八丁沖古戦場パーク"
+          ],
+          "locationRefs": [
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            {
+              "name": "大黒古戦場パーク",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "八丁沖古戦場パーク",
+              "id": null,
+              "lat": null,
+              "lon": null
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦5～7月",
+            "actors": [
+              "長岡藩｜城の奪還を目指して戦闘を継続",
+              "新政府軍｜長岡方面を押さえる",
+              "周辺の住民｜前線の移動と戦争の影響を受ける"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "長岡藩",
+              "state": "城の奪還を目指して戦闘を継続",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府軍",
+              "state": "長岡方面を押さえる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "周辺の住民",
+              "state": "前線の移動と戦争の影響を受ける",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11652026"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "新潟県｜大黒・北越戊辰戦争伝承館・八丁沖",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356899128031.html"
+            ],
+            [
+              "長岡市｜河井継之助の足跡",
+              "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/jinbutu6.html"
+            ],
+            [
+              "新潟県｜北越戊辰戦争ゆかりの地",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892696946.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-12",
+          "title": "八丁沖と長岡城の奪還",
+          "text": "旧暦7月25日、長岡藩は八丁沖に関わる作戦によって長岡城を取り戻しました。一度失った藩の中心を回復したことは、長岡側の戦闘が最初の落城後も続いていた証拠です。ここで戦争全体を見渡すと、城を奪還しても長岡藩の経済的な負担、兵の消耗、他地域の戦況が解消したわけではありません。城という拠点の占有と、地域全体で戦争を続けられる力は別なのです。新潟県の資料は八丁沖の当時の自然環境と奪還の経過を紹介していますが、実際の移動線を正確な座標として復元するには追加の検証が必要です。現段階では八丁沖と長岡城の出来事の関係を説明します。",
+          "subtitle": "旧暦7月25日、長岡藩は八丁沖に関わる作戦によって長岡城を取り戻しました。一度失った藩の中心を回復したことは、長岡側の戦闘が最初の落城後も続いていた証拠です。ここで戦争全体を見渡すと、城を奪還しても長岡藩の経済的な負担、兵の消耗、他地域の戦況が解消したわけではありません。城という拠点の占有と、地域全体で戦争を続けられる力は別なのです。新潟県の資料は八丁沖の当時の自然環境と奪還の経過を紹介していますが、実際の移動線を正確な座標として復元するには追加の検証が必要です。現段階では八丁沖と長岡城の出来事の関係を説明します。",
+          "sites": [
+            "八丁沖古戦場パーク",
+            "長岡城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "八丁沖古戦場パーク",
+            "長岡城"
+          ],
+          "locationRefs": [
+            {
+              "name": "八丁沖古戦場パーク",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦7月25日／新暦9月11日",
+            "actors": [
+              "河井継之助｜長岡藩の軍事総督",
+              "長岡藩兵｜長岡城を奪還する",
+              "新政府軍｜長岡城をめぐる戦闘を継続"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "河井継之助",
+              "state": "長岡藩の軍事総督",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長岡藩兵",
+              "state": "長岡城を奪還する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府軍",
+              "state": "長岡城をめぐる戦闘を継続",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11652026"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "新潟県｜大黒・北越戊辰戦争伝承館・八丁沖",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356899128031.html"
+            ],
+            [
+              "新潟県｜八十里越",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356900476457.html"
+            ],
+            [
+              "長岡市｜河井継之助の足跡",
+              "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/jinbutu6.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-13",
+          "title": "二度目の落城",
+          "text": "長岡城を取り戻した後も新政府側との戦いは続き、継之助は負傷します。奪還から四日後に長岡城は再び陥落しました。この時点で長岡藩の軍事的・政治的な状況は大きく悪化します。戦闘を続ける中心人物が負傷し、城を失ったことは、家臣たちの行動にも影響しました。しかし城が落ちた瞬間に家臣や家族が消滅するわけではありません。戦場を離れる人、別の地域へ向かう人、故郷に残る人がいます。長岡側の一部は会津方面を目指しました。地図を長岡から越後と会津の山地へ移し、次の場面で、戦いの敗北が人々の移動にどのようにつながったかを見ます。",
+          "subtitle": "長岡城を取り戻した後も新政府側との戦いは続き、継之助は負傷します。奪還から四日後に長岡城は再び陥落しました。この時点で長岡藩の軍事的・政治的な状況は大きく悪化します。戦闘を続ける中心人物が負傷し、城を失ったことは、家臣たちの行動にも影響しました。しかし城が落ちた瞬間に家臣や家族が消滅するわけではありません。戦場を離れる人、別の地域へ向かう人、故郷に残る人がいます。長岡側の一部は会津方面を目指しました。地図を長岡から越後と会津の山地へ移し、次の場面で、戦いの敗北が人々の移動にどのようにつながったかを見ます。",
+          "sites": [
+            "長岡城",
+            "八十里越",
+            "会津若松城"
+          ],
+          "focus": [
+            12
+          ],
+          "relatedNames": [
+            "長岡城",
+            "八十里越",
+            "会津若松城"
+          ],
+          "locationRefs": [
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            {
+              "name": "八十里越",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "会津若松城",
+              "id": 12,
+              "lat": 37.48778,
+              "lon": 139.92972,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦7月29日",
+            "actors": [
+              "河井継之助｜戦闘で重傷を負う",
+              "長岡藩兵｜長岡城を再び失い、会津方面へ退く",
+              "新政府軍｜長岡城を再び押さえる"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "河井継之助",
+              "state": "戦闘で重傷を負う",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長岡藩兵",
+              "state": "長岡城を再び失い、会津方面へ退く",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府軍",
+              "state": "長岡城を再び押さえる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 37.467600000000004,
+              "lon": 139.39143
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11652026",
+              12
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "新潟県｜八十里越",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356900476457.html"
+            ],
+            [
+              "長岡市｜河井継之助の足跡",
+              "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/jinbutu6.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-14",
+          "title": "八十里越と河井継之助の最期",
+          "text": "越後と会津を結ぶ八十里越は、当時も交易に利用された山越えの道でした。継之助は負傷した状態で長岡を離れ、見附、栃尾などを経て八十里越へ向かったと新潟県の資料は説明しています。彼は会津の塩沢村、現在の福島県只見町で亡くなりました。長岡に生まれた藩士が、全国の政治変動の中で遠い山村で生涯を終えたことになります。ただし、その最期を英雄的な物語だけで締めくくってはいけません。長岡の町は戦争の被害を受け、多くの家臣と住民の暮らしが変わりました。継之助がいなくなった後、長岡の人々がどのように藩と地域を再建したのかが、次の歴史です。",
+          "subtitle": "越後と会津を結ぶ八十里越は、当時も交易に利用された山越えの道でした。継之助は負傷した状態で長岡を離れ、見附、栃尾などを経て八十里越へ向かったと新潟県の資料は説明しています。彼は会津の塩沢村、現在の福島県只見町で亡くなりました。長岡に生まれた藩士が、全国の政治変動の中で遠い山村で生涯を終えたことになります。ただし、その最期を英雄的な物語だけで締めくくってはいけません。長岡の町は戦争の被害を受け、多くの家臣と住民の暮らしが変わりました。継之助がいなくなった後、長岡の人々がどのように藩と地域を再建したのかが、次の歴史です。",
+          "sites": [
+            "長岡城",
+            "八十里越",
+            "会津若松城"
+          ],
+          "focus": [
+            12
+          ],
+          "relatedNames": [
+            "長岡城",
+            "八十里越",
+            "会津若松城"
+          ],
+          "locationRefs": [
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            {
+              "name": "八十里越",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "会津若松城",
+              "id": 12,
+              "lat": 37.48778,
+              "lon": 139.92972,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦8月",
+            "actors": [
+              "河井継之助｜負傷した状態で会津方面へ移動し、塩沢村で死去",
+              "長岡藩の同行者｜会津方面への移動に関わる"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "河井継之助",
+              "state": "負傷した状態で会津方面へ移動し、塩沢村で死去",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長岡藩の同行者",
+              "state": "会津方面への移動に関わる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 37.467600000000004,
+              "lon": 139.39143
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11652026",
+              12
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "新潟県｜八十里越",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356900476457.html"
+            ],
+            [
+              "長岡市｜河井継之助の足跡",
+              "https://www.city.nagaoka.niigata.jp/kankou/rekishi/ijin/jinbutu6.html"
+            ],
+            [
+              "新潟県｜北越戊辰戦争ゆかりの地",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892696946.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-15",
+          "title": "減封と小林虎三郎の復興政策",
+          "text": "戦後、長岡藩の石高は七万四千石から二万四千石に減らされました。石高の減少は藩の収入と家臣を維持する仕組みに大きな影響を与えます。焼失した城下を再建しなければならない時期に、藩が使える資源も縮小したのです。ここで小林虎三郎という人物に注目します。虎三郎は開戦に反対した立場にあり、敗戦後には教育を通じた復興に取り組みました。救援の米を教育のための資金として活用した米百俵の話は、長岡の戦後史を象徴しています。河井継之助と小林虎三郎の違いを、単純な善悪や勝敗で評価するのではなく、戦時の決断と戦後の復興という異なる課題に対応した人物として考えましょう。",
+          "subtitle": "戦後、長岡藩の石高は七万四千石から二万四千石に減らされました。石高の減少は藩の収入と家臣を維持する仕組みに大きな影響を与えます。焼失した城下を再建しなければならない時期に、藩が使える資源も縮小したのです。ここで小林虎三郎という人物に注目します。虎三郎は開戦に反対した立場にあり、敗戦後には教育を通じた復興に取り組みました。救援の米を教育のための資金として活用した米百俵の話は、長岡の戦後史を象徴しています。河井継之助と小林虎三郎の違いを、単純な善悪や勝敗で評価するのではなく、戦時の決断と戦後の復興という異なる課題に対応した人物として考えましょう。",
+          "sites": [
+            "長岡城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "長岡城"
+          ],
+          "locationRefs": [
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年末～明治初期",
+            "actors": [
+              "牧野家｜戦後に藩の規模が縮小する",
+              "小林虎三郎｜敗戦後の教育と復興に取り組む",
+              "長岡藩の人々｜城下の再建と生活の立て直しを担う"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "牧野家",
+              "state": "戦後に藩の規模が縮小する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "小林虎三郎",
+              "state": "敗戦後の教育と復興に取り組む",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長岡藩の人々",
+              "state": "城下の再建と生活の立て直しを担う",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11652026"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "長岡市｜米百俵の精神",
+              "https://www.city.nagaoka.niigata.jp/kurashi/cate12/kome100/kome100.html"
+            ],
+            [
+              "都市再生機構｜長岡の歴史と先人",
+              "https://www.ur-net.go.jp/produce/case/nagaoka/about/history.html"
+            ],
+            [
+              "国立公文書館｜近代国家日本の登場・年表",
+              "https://www.archives.go.jp/exhibition/digital/modean_state/history.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "asahi-16",
+          "title": "長岡駅・古戦場・伝承館を結び直す",
+          "text": "長岡城の中心付近には現在の長岡駅や市街地があり、朝日山には戦争の遺構や墓碑が残っています。北越戊辰戦争伝承館では地域住民の経験にも光が当てられています。史跡を訪ねるとき、記念碑の建立年代と戦闘の年代を区別し、現存の建物を当時の城そのものと混同しないようにしましょう。今回の教材では、小千谷談判、榎峠・朝日山、長岡城の二度の落城、会津への移動、そして教育による復興までをつなげました。長岡だけで戦争が完結したわけではなく、東北の浜通りでも別の戦争が進行していました。次の旗巻峠の教材では、そこで藩の所属が途中で変化したことに注目します。",
+          "subtitle": "長岡城の中心付近には現在の長岡駅や市街地があり、朝日山には戦争の遺構や墓碑が残っています。北越戊辰戦争伝承館では地域住民の経験にも光が当てられています。史跡を訪ねるとき、記念碑の建立年代と戦闘の年代を区別し、現存の建物を当時の城そのものと混同しないようにしましょう。今回の教材では、小千谷談判、榎峠・朝日山、長岡城の二度の落城、会津への移動、そして教育による復興までをつなげました。長岡だけで戦争が完結したわけではなく、東北の浜通りでも別の戦争が進行していました。次の旗巻峠の教材では、そこで藩の所属が途中で変化したことに注目します。",
+          "sites": [
+            "長岡城",
+            "朝日山古戦場",
+            "八丁沖古戦場パーク",
+            "北越戊辰戦争伝承館"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "長岡城",
+            "朝日山古戦場",
+            "八丁沖古戦場パーク",
+            "北越戊辰戦争伝承館"
+          ],
+          "locationRefs": [
+            {
+              "name": "長岡城",
+              "id": "Q11652026",
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            {
+              "name": "朝日山古戦場",
+              "id": "dir-JMH-152081-0019",
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "八丁沖古戦場パーク",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "北越戊辰戦争伝承館",
+              "id": null,
+              "lat": null,
+              "lon": null
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "現在",
+            "actors": [
+              "小千谷市｜朝日山の遺構を保存・紹介する",
+              "長岡市｜城址と戦後の復興の記憶を伝える",
+              "地域の伝承館｜住民から見た戦争を伝える"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "小千谷市",
+              "state": "朝日山の遺構を保存・紹介する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "長岡市",
+              "state": "城址と戦後の復興の記憶を伝える",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "地域の伝承館",
+              "state": "住民から見た戦争を伝える",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            },
+            "zoom": null,
+            "locationRefs": [
+              "Q11652026",
+              "dir-JMH-152081-0019"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "新潟県｜北越戊辰戦争ゆかりの地",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892696946.html"
+            ],
+            [
+              "小千谷市｜朝日山古戦場",
+              "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/asahiyamakosenjo.html"
+            ],
+            [
+              "新潟県｜大黒・北越戊辰戦争伝承館・八丁沖",
+              "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356899128031.html"
+            ],
+            [
+              "都市再生機構｜長岡の歴史と先人",
+              "https://www.ur-net.go.jp/produce/case/nagaoka/about/history.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        }
+      ],
+      "relatedLessonIds": [
+        "toba-fushimi",
+        "hatamaki"
+      ],
+      "characters": 4112,
+      "production": {
+        "script": "written",
+        "sourceLinks": "registered per scene",
+        "historicalReview": "initial cross-reference; final specialist review pending",
+        "locationData": "existing IDs and coordinates where identified; unresolved sites null",
+        "mapAnimation": "not implemented",
+        "unitRouteAnimation": "not implemented",
+        "imageRights": "no images included",
+        "captions": "same narration; existing player splits into pages",
+        "audio": "not generated",
+        "playback": "not tested",
+        "release": "not public"
+      }
+    },
+    {
+      "id": "hatamaki",
+      "name": "旗巻峠・浜通りの戦いと仙台藩の戦後",
+      "period": "1868～1871年（慶応4年～明治4年）",
+      "course": "restoration",
+      "castles": [
+        8,
+        12
+      ],
+      "otherCastles": [
+        "白石城",
+        "米沢城",
+        "相馬中村城",
+        "駒ヶ嶺館"
+      ],
+      "people": [
+        "伊達慶邦",
+        "相馬季胤",
+        "細谷十太夫",
+        "伊達邦成",
+        "河井継之助"
+      ],
+      "sources": [
+        [
+          "白石市｜白石市の歴史",
+          "https://www.city.shiroishi.miyagi.jp/soshiki/30/55.html"
+        ],
+        [
+          "アジア歴史資料センター｜戊辰戦争",
+          "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+        ],
+        [
+          "国立公文書館｜近代国家日本の登場・年表",
+          "https://www.archives.go.jp/exhibition/digital/modean_state/history.html"
+        ],
+        [
+          "宮城県｜みやぎむかし今・明治",
+          "https://www.pref.miyagi.jp/site/profile/mukaima-meiji.html"
+        ],
+        [
+          "丸森町観光案内所｜旗巻古戦場跡",
+          "https://marumori.jp/spot/hatamaki-kosen-jyo-ato/"
+        ],
+        [
+          "相馬市観光協会｜相馬中村藩と戊辰戦争",
+          "https://soma-kanko.jp/trip/somanakamurahantotasinsensou/"
+        ],
+        [
+          "南相馬市博物館｜佐藤精明と戊辰戦争",
+          "https://www.city.minamisoma.lg.jp/portal/culture/museum/chosa/1/rekishi/sensou/25193.html"
+        ],
+        [
+          "南相馬市博物館｜中村藩という名称",
+          "https://www.city.minamisoma.lg.jp/portal/sections/61/6150/61503/study/1/rekishi/komonnjyo/24991.html"
+        ],
+        [
+          "宮城県観光連盟｜旗巻古戦場",
+          "https://miyagidmo.jp/history_culture/post-2556"
+        ],
+        [
+          "札幌市史デジタルアーカイブ｜戊辰戦争と仙台藩",
+          "https://adeac.jp/sapporo-lib/texthtml/d100020/mp000020-100020/ht510810"
+        ],
+        [
+          "伊達市噴火湾文化研究所｜近代",
+          "https://www.city.date.hokkaido.jp/funkawan/detail/00003175.html"
+        ],
+        [
+          "北海道伊達市｜まちの歴史",
+          "https://www.city.date.hokkaido.jp/hotnews/detail/00001367.html"
+        ],
+        [
+          "南相馬市博物館｜中村藩と近代のはじまり",
+          "https://www.city.minamisoma.lg.jp/portal/culture/museum/tenji/kikakuten_tokubetsuten/r3/16412.html"
+        ]
+      ],
+      "dictionary": {
+        "旗巻峠": "はたまきとうげ",
+        "奥羽越列藩同盟": "おううえつれっぱんどうめい",
+        "伊達慶邦": "だてよしくに",
+        "相馬季胤": "そうまとしたね",
+        "細谷十太夫": "ほそやじゅうだゆう",
+        "伊達邦成": "だてくにしげ",
+        "駒ヶ嶺": "こまがみね",
+        "浜通り": "はまどおり",
+        "平潟": "ひらかた",
+        "湯長谷": "ゆながや",
+        "原ノ町": "はらのまち",
+        "亘理": "わたり",
+        "有珠郡": "うすぐん",
+        "減封": "げんぽう",
+        "砲塁": "ほうるい"
+      },
+      "targetSeconds": 920,
+      "frames": [
+        {
+          "sceneId": "hata-01",
+          "title": "奥羽越列藩同盟の成立をたどる",
+          "text": "仙台城、白石城、米沢城、会津若松城を全国地図に表示します。鳥羽・伏見で旧幕府側が敗れた後、新政府は会津藩の処分を進めました。仙台・米沢の両藩は会津救済を求め、白石城には諸藩の重臣が集まります。この政治的な連携がやがて奥羽越列藩同盟へ発展しました。諸藩の立場は必ずしも同じではなく、当初の交渉から後の戦闘に移る過程にも差がありました。東北が一つの統一国家だったわけではないため、現代の県境に色を塗って一枚の勢力図とすることは避けます。各藩の本拠と、同時期の政治的な関係を個別に見ていくことが大切です。",
+          "subtitle": "仙台城、白石城、米沢城、会津若松城を全国地図に表示します。鳥羽・伏見で旧幕府側が敗れた後、新政府は会津藩の処分を進めました。仙台・米沢の両藩は会津救済を求め、白石城には諸藩の重臣が集まります。この政治的な連携がやがて奥羽越列藩同盟へ発展しました。諸藩の立場は必ずしも同じではなく、当初の交渉から後の戦闘に移る過程にも差がありました。東北が一つの統一国家だったわけではないため、現代の県境に色を塗って一枚の勢力図とすることは避けます。各藩の本拠と、同時期の政治的な関係を個別に見ていくことが大切です。",
+          "sites": [
+            "仙台城",
+            "白石城",
+            "会津若松城",
+            "米沢城"
+          ],
+          "focus": [
+            8,
+            12
+          ],
+          "relatedNames": [
+            "仙台城",
+            "白石城",
+            "会津若松城",
+            "米沢城"
+          ],
+          "locationRefs": [
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            },
+            {
+              "name": "白石城",
+              "id": 105,
+              "lat": 38.00259,
+              "lon": 140.61713,
+              "group": 2
+            },
+            {
+              "name": "会津若松城",
+              "id": 12,
+              "lat": 37.48778,
+              "lon": 139.92972,
+              "group": 1
+            },
+            {
+              "name": "米沢城",
+              "id": 109,
+              "lat": 37.9096,
+              "lon": 140.105,
+              "group": 2
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年春",
+            "actors": [
+              "仙台藩｜会津藩救済を求める諸藩連携の中心",
+              "米沢藩｜仙台藩と協力",
+              "会津藩｜新政府による征討の対象"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "仙台藩",
+              "state": "会津藩救済を求める諸藩連携の中心",
+              "location": "仙台城",
+              "locationId": 8,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "米沢藩",
+              "state": "仙台藩と協力",
+              "location": "米沢城",
+              "locationId": 109,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "会津藩",
+              "state": "新政府による征討の対象",
+              "location": "会津若松城",
+              "locationId": 12,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 37.9131125,
+              "lon": 140.3770025
+            },
+            "zoom": null,
+            "locationRefs": [
+              8,
+              105,
+              12,
+              109
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "白石市｜白石市の歴史",
+              "https://www.city.shiroishi.miyagi.jp/soshiki/30/55.html"
+            ],
+            [
+              "アジア歴史資料センター｜戊辰戦争",
+              "https://www.jacar.go.jp/learning/term.html?uid=Y20C300013"
+            ],
+            [
+              "国立公文書館｜近代国家日本の登場・年表",
+              "https://www.archives.go.jp/exhibition/digital/modean_state/history.html"
+            ],
+            [
+              "宮城県｜みやぎむかし今・明治",
+              "https://www.pref.miyagi.jp/site/profile/mukaima-meiji.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-02",
+          "title": "伊達家と相馬家の領域が接する場所",
+          "text": "東北の太平洋側へ地図を絞ります。仙台藩を治める伊達家と、相馬中村を本拠とする相馬家の領域は、浜通り北部から宮城県南部にあたる地域で接していました。旗巻峠は現在の宮城県丸森町と福島県相馬方面の境に近い場所です。戦国時代の伊達氏と相馬氏の争いを伝える地名の由来も紹介されていますが、伝承として扱い、近世の領域や戊辰戦争の戦況と混同しません。ここで重要なのは、江戸時代の大名家の関係が現代の県同士の関係とは別であることです。以前からの境界や道路、城や館の配置が、幕末の新しい戦争の舞台になったのです。",
+          "subtitle": "東北の太平洋側へ地図を絞ります。仙台藩を治める伊達家と、相馬中村を本拠とする相馬家の領域は、浜通り北部から宮城県南部にあたる地域で接していました。旗巻峠は現在の宮城県丸森町と福島県相馬方面の境に近い場所です。戦国時代の伊達氏と相馬氏の争いを伝える地名の由来も紹介されていますが、伝承として扱い、近世の領域や戊辰戦争の戦況と混同しません。ここで重要なのは、江戸時代の大名家の関係が現代の県同士の関係とは別であることです。以前からの境界や道路、城や館の配置が、幕末の新しい戦争の舞台になったのです。",
+          "sites": [
+            "仙台城",
+            "白石城",
+            "相馬中村城",
+            "旗巻古戦場"
+          ],
+          "focus": [
+            8
+          ],
+          "relatedNames": [
+            "仙台城",
+            "白石城",
+            "相馬中村城",
+            "旗巻古戦場"
+          ],
+          "locationRefs": [
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            },
+            {
+              "name": "白石城",
+              "id": 105,
+              "lat": 38.00259,
+              "lon": 140.61713,
+              "group": 2
+            },
+            {
+              "name": "相馬中村城",
+              "id": "site-soma-nakamura",
+              "lat": 37.798046,
+              "lon": 140.914716
+            },
+            {
+              "name": "旗巻古戦場",
+              "id": "dir-JMH-043419-0011",
+              "lat": null,
+              "lon": null
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "江戸時代～1868年",
+            "actors": [
+              "伊達家｜仙台藩を治める大名家",
+              "相馬家｜中村城を本拠とする大名家"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "伊達家",
+              "state": "仙台藩を治める大名家",
+              "location": "仙台城",
+              "locationId": 8,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "相馬家",
+              "state": "中村城を本拠とする大名家",
+              "location": "相馬中村城",
+              "locationId": "site-soma-nakamura",
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 38.01770533333333,
+              "lon": 140.79600200000002
+            },
+            "zoom": null,
+            "locationRefs": [
+              8,
+              105,
+              "site-soma-nakamura",
+              "dir-JMH-043419-0011"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "丸森町観光案内所｜旗巻古戦場跡",
+              "https://marumori.jp/spot/hatamaki-kosen-jyo-ato/"
+            ],
+            [
+              "相馬市観光協会｜相馬中村藩と戊辰戦争",
+              "https://soma-kanko.jp/trip/somanakamurahantotasinsensou/"
+            ],
+            [
+              "白石市｜白石市の歴史",
+              "https://www.city.shiroishi.miyagi.jp/soshiki/30/55.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-03",
+          "title": "中村藩はなぜ同盟に参加したのか",
+          "text": "相馬家の領国も、戊辰戦争を前に立場を選ばなければなりませんでした。中村藩は奥羽越列藩同盟に参加します。ただし、同盟への参加は仙台藩と中村藩が一つの行政組織になったことを意味しません。それぞれに藩主、家臣、領民、財政がありました。戦争に参加すれば家臣の動員や物資の負担が発生し、戦況が悪化すれば領内が危険にさらされます。中村藩の具体的な意思決定にはさらに藩の文書を調べる必要がありますが、会津救済を掲げた広域の連携と、各藩の独自の事情を分けて考えると理解しやすくなります。後にこの藩が立場を変えることも、その独自性と無関係ではありません。",
+          "subtitle": "相馬家の領国も、戊辰戦争を前に立場を選ばなければなりませんでした。中村藩は奥羽越列藩同盟に参加します。ただし、同盟への参加は仙台藩と中村藩が一つの行政組織になったことを意味しません。それぞれに藩主、家臣、領民、財政がありました。戦争に参加すれば家臣の動員や物資の負担が発生し、戦況が悪化すれば領内が危険にさらされます。中村藩の具体的な意思決定にはさらに藩の文書を調べる必要がありますが、会津救済を掲げた広域の連携と、各藩の独自の事情を分けて考えると理解しやすくなります。後にこの藩が立場を変えることも、その独自性と無関係ではありません。",
+          "sites": [
+            "相馬中村城",
+            "仙台城",
+            "会津若松城"
+          ],
+          "focus": [
+            8,
+            12
+          ],
+          "relatedNames": [
+            "相馬中村城",
+            "仙台城",
+            "会津若松城"
+          ],
+          "locationRefs": [
+            {
+              "name": "相馬中村城",
+              "id": "site-soma-nakamura",
+              "lat": 37.798046,
+              "lon": 140.914716
+            },
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            },
+            {
+              "name": "会津若松城",
+              "id": 12,
+              "lat": 37.48778,
+              "lon": 139.92972,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年春",
+            "actors": [
+              "相馬中村藩｜奥羽越列藩同盟に参加",
+              "仙台藩｜東北の諸藩と協力する",
+              "米沢藩｜同盟の一員として関わる"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "相馬中村藩",
+              "state": "奥羽越列藩同盟に参加",
+              "location": "相馬中村城",
+              "locationId": "site-soma-nakamura",
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "仙台藩",
+              "state": "東北の諸藩と協力する",
+              "location": "仙台城",
+              "locationId": 8,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "米沢藩",
+              "state": "同盟の一員として関わる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 37.846101999999995,
+              "lon": 140.56686533333334
+            },
+            "zoom": null,
+            "locationRefs": [
+              "site-soma-nakamura",
+              8,
+              12
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "南相馬市博物館｜佐藤精明と戊辰戦争",
+              "https://www.city.minamisoma.lg.jp/portal/culture/museum/chosa/1/rekishi/sensou/25193.html"
+            ],
+            [
+              "相馬市観光協会｜相馬中村藩と戊辰戦争",
+              "https://soma-kanko.jp/trip/somanakamurahantotasinsensou/"
+            ],
+            [
+              "白石市｜白石市の歴史",
+              "https://www.city.shiroishi.miyagi.jp/soshiki/30/55.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-04",
+          "title": "平潟から浜通りへ",
+          "text": "越後では朝日山や長岡城をめぐる戦闘が進行していました。同じ頃、日本の反対側に当たる太平洋沿岸でも新政府側の軍事行動が進みます。南相馬市博物館の解説は、新政府側が旧暦6月に現在の茨城県北茨城市にある平潟へ上陸したことを、浜通り方面で戦争が本格化する契機としています。浜通りには泉、湯長谷、平など別々の藩があり、それぞれの行政拠点が存在しました。南の地域で戦況が変われば、その北にある中村藩の状況も変わります。地図上では南北の位置関係と地域名を確認し、史料で確かめていない部隊の細かな通過経路は描画しません。",
+          "subtitle": "越後では朝日山や長岡城をめぐる戦闘が進行していました。同じ頃、日本の反対側に当たる太平洋沿岸でも新政府側の軍事行動が進みます。南相馬市博物館の解説は、新政府側が旧暦6月に現在の茨城県北茨城市にある平潟へ上陸したことを、浜通り方面で戦争が本格化する契機としています。浜通りには泉、湯長谷、平など別々の藩があり、それぞれの行政拠点が存在しました。南の地域で戦況が変われば、その北にある中村藩の状況も変わります。地図上では南北の位置関係と地域名を確認し、史料で確かめていない部隊の細かな通過経路は描画しません。",
+          "sites": [
+            "平潟",
+            "相馬中村城",
+            "仙台城"
+          ],
+          "focus": [
+            8
+          ],
+          "relatedNames": [
+            "平潟",
+            "相馬中村城",
+            "仙台城"
+          ],
+          "locationRefs": [
+            {
+              "name": "平潟",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "相馬中村城",
+              "id": "site-soma-nakamura",
+              "lat": 37.798046,
+              "lon": 140.914716
+            },
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦6月",
+            "actors": [
+              "新政府軍｜平潟に上陸し浜通り方面で戦闘を進める",
+              "中村藩｜仙台藩などと連携して対応する",
+              "泉藩・湯長谷藩・平藩｜浜通り南部で戦況に巻き込まれる"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "新政府軍",
+              "state": "平潟に上陸し浜通り方面で戦闘を進める",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "中村藩",
+              "state": "仙台藩などと連携して対応する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "泉藩・湯長谷藩・平藩",
+              "state": "浜通り南部で戦況に巻き込まれる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 38.025262999999995,
+              "lon": 140.885438
+            },
+            "zoom": null,
+            "locationRefs": [
+              "site-soma-nakamura",
+              8
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "南相馬市博物館｜佐藤精明と戊辰戦争",
+              "https://www.city.minamisoma.lg.jp/portal/culture/museum/chosa/1/rekishi/sensou/25193.html"
+            ],
+            [
+              "相馬市観光協会｜相馬中村藩と戊辰戦争",
+              "https://soma-kanko.jp/trip/somanakamurahantotasinsensou/"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-05",
+          "title": "いわき三藩の陥落と中村への圧力",
+          "text": "浜通り南部で泉藩、湯長谷藩、平藩が次々に敗れます。地図ではそれぞれの藩が存在した地域を順に参照します。大きな同盟に参加していても、すべての藩が同時に同じ場所で戦うわけではありません。ある藩の拠点が失われると、周辺の藩が戦闘の負担を引き受ける状況が生まれます。中村藩は南方の戦況が悪化する中で、仙台藩などとの連携を続けながら自領の防衛という課題に直面しました。藩の命令に従って出陣した家臣にとっても、この情勢の変化は故郷と家族の生活に関わる問題です。こうして、浜通りの戦争は相馬方面へ広がっていきました。",
+          "subtitle": "浜通り南部で泉藩、湯長谷藩、平藩が次々に敗れます。地図ではそれぞれの藩が存在した地域を順に参照します。大きな同盟に参加していても、すべての藩が同時に同じ場所で戦うわけではありません。ある藩の拠点が失われると、周辺の藩が戦闘の負担を引き受ける状況が生まれます。中村藩は南方の戦況が悪化する中で、仙台藩などとの連携を続けながら自領の防衛という課題に直面しました。藩の命令に従って出陣した家臣にとっても、この情勢の変化は故郷と家族の生活に関わる問題です。こうして、浜通りの戦争は相馬方面へ広がっていきました。",
+          "sites": [
+            "平潟",
+            "原ノ町宿",
+            "相馬中村城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "平潟",
+            "原ノ町宿",
+            "相馬中村城"
+          ],
+          "locationRefs": [
+            {
+              "name": "平潟",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "原ノ町宿",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "相馬中村城",
+              "id": "site-soma-nakamura",
+              "lat": 37.798046,
+              "lon": 140.914716
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦6～7月",
+            "actors": [
+              "新政府軍｜泉・湯長谷・平方面で勝利を重ねる",
+              "泉藩｜新政府側の進出を受ける",
+              "湯長谷藩｜新政府側の進出を受ける",
+              "平藩｜新政府側の進出を受ける",
+              "中村藩｜南方の戦況に対応する"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "新政府軍",
+              "state": "泉・湯長谷・平方面で勝利を重ねる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "泉藩",
+              "state": "新政府側の進出を受ける",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "湯長谷藩",
+              "state": "新政府側の進出を受ける",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "平藩",
+              "state": "新政府側の進出を受ける",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "中村藩",
+              "state": "南方の戦況に対応する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 37.798046,
+              "lon": 140.914716
+            },
+            "zoom": null,
+            "locationRefs": [
+              "site-soma-nakamura"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "南相馬市博物館｜佐藤精明と戊辰戦争",
+              "https://www.city.minamisoma.lg.jp/portal/culture/museum/chosa/1/rekishi/sensou/25193.html"
+            ],
+            [
+              "相馬市観光協会｜相馬中村藩と戊辰戦争",
+              "https://soma-kanko.jp/trip/somanakamurahantotasinsensou/"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-06",
+          "title": "浪江・原ノ町と中村藩の戦況",
+          "text": "中村藩の領域にも戦争が迫ります。原ノ町など、今も人々が暮らしている町が戦時の移動や政治判断に関わった場所でした。歴史の地図は、単に城の名前だけを並べるものではありません。城を本拠とする大名の命令が、宿場や村、領内の家臣にどのような影響を及ぼしたのかを考えるためにあります。中村藩は浜通りの戦況が不利になる中で、戦いを続けるか新政府に従うかという選択に直面しました。当時の領民の意見を一つにまとめることはできませんし、藩の選択がすべての家臣の個人的意思と一致したとも限りません。後世に残った日記や記録を通じて、個々の立場を見ていく必要があります。",
+          "subtitle": "中村藩の領域にも戦争が迫ります。原ノ町など、今も人々が暮らしている町が戦時の移動や政治判断に関わった場所でした。歴史の地図は、単に城の名前だけを並べるものではありません。城を本拠とする大名の命令が、宿場や村、領内の家臣にどのような影響を及ぼしたのかを考えるためにあります。中村藩は浜通りの戦況が不利になる中で、戦いを続けるか新政府に従うかという選択に直面しました。当時の領民の意見を一つにまとめることはできませんし、藩の選択がすべての家臣の個人的意思と一致したとも限りません。後世に残った日記や記録を通じて、個々の立場を見ていく必要があります。",
+          "sites": [
+            "原ノ町宿",
+            "相馬中村城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "原ノ町宿",
+            "相馬中村城"
+          ],
+          "locationRefs": [
+            {
+              "name": "原ノ町宿",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "相馬中村城",
+              "id": "site-soma-nakamura",
+              "lat": 37.798046,
+              "lon": 140.914716
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦7～8月",
+            "actors": [
+              "中村藩｜新政府側との戦闘で劣勢になる",
+              "仙台藩｜同盟側として浜通りの戦いに関わる",
+              "新政府軍｜中村藩方面への進出を続ける"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "中村藩",
+              "state": "新政府側との戦闘で劣勢になる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "仙台藩",
+              "state": "同盟側として浜通りの戦いに関わる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府軍",
+              "state": "中村藩方面への進出を続ける",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 37.798046,
+              "lon": 140.914716
+            },
+            "zoom": null,
+            "locationRefs": [
+              "site-soma-nakamura"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "南相馬市博物館｜佐藤精明と戊辰戦争",
+              "https://www.city.minamisoma.lg.jp/portal/culture/museum/chosa/1/rekishi/sensou/25193.html"
+            ],
+            [
+              "相馬市観光協会｜相馬中村藩と戊辰戦争",
+              "https://soma-kanko.jp/trip/somanakamurahantotasinsensou/"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-07",
+          "title": "中村藩の降伏：同盟関係が変化する",
+          "text": "旧暦8月、中村藩は新政府側に降伏します。ここが旗巻峠の戦いを理解するうえで特に重要な転機です。開戦時に同盟側だった藩が、最後まで同じ立場で戦ったとは限りません。降伏した後の中村藩は、新政府の命令に対応する側へと立場を変えます。つまり旗巻峠の近くにある相馬中村城を、戦争期間を通じて一つの勢力色で塗り続けると誤解を招くのです。新政府に従った中村藩と、まだ抵抗している仙台藩の間の境は、以前とは異なる政治的な意味を持つようになりました。降伏は家臣の生活や藩の将来を左右する重大な決定でしたが、戦争の終結そのものではありません。",
+          "subtitle": "旧暦8月、中村藩は新政府側に降伏します。ここが旗巻峠の戦いを理解するうえで特に重要な転機です。開戦時に同盟側だった藩が、最後まで同じ立場で戦ったとは限りません。降伏した後の中村藩は、新政府の命令に対応する側へと立場を変えます。つまり旗巻峠の近くにある相馬中村城を、戦争期間を通じて一つの勢力色で塗り続けると誤解を招くのです。新政府に従った中村藩と、まだ抵抗している仙台藩の間の境は、以前とは異なる政治的な意味を持つようになりました。降伏は家臣の生活や藩の将来を左右する重大な決定でしたが、戦争の終結そのものではありません。",
+          "sites": [
+            "相馬中村城",
+            "仙台城",
+            "旗巻古戦場"
+          ],
+          "focus": [
+            8
+          ],
+          "relatedNames": [
+            "相馬中村城",
+            "仙台城",
+            "旗巻古戦場"
+          ],
+          "locationRefs": [
+            {
+              "name": "相馬中村城",
+              "id": "site-soma-nakamura",
+              "lat": 37.798046,
+              "lon": 140.914716
+            },
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            },
+            {
+              "name": "旗巻古戦場",
+              "id": "dir-JMH-043419-0011",
+              "lat": null,
+              "lon": null
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦8月",
+            "actors": [
+              "中村藩｜新政府に降伏し、政治的立場が変わる",
+              "仙台藩｜同盟側の抵抗を続ける",
+              "新政府軍｜中村藩の帰順後も戦闘を継続"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "中村藩",
+              "state": "新政府に降伏し、政治的立場が変わる",
+              "location": "相馬中村城",
+              "locationId": "site-soma-nakamura",
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "仙台藩",
+              "state": "同盟側の抵抗を続ける",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府軍",
+              "state": "中村藩の帰順後も戦闘を継続",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 38.025262999999995,
+              "lon": 140.885438
+            },
+            "zoom": null,
+            "locationRefs": [
+              "site-soma-nakamura",
+              8,
+              "dir-JMH-043419-0011"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "南相馬市博物館｜佐藤精明と戊辰戦争",
+              "https://www.city.minamisoma.lg.jp/portal/culture/museum/chosa/1/rekishi/sensou/25193.html"
+            ],
+            [
+              "相馬市観光協会｜相馬中村藩と戊辰戦争",
+              "https://soma-kanko.jp/trip/somanakamurahantotasinsensou/"
+            ],
+            [
+              "南相馬市博物館｜中村藩という名称",
+              "https://www.city.minamisoma.lg.jp/portal/sections/61/6150/61503/study/1/rekishi/komonnjyo/24991.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-08",
+          "title": "駒ヶ嶺と旗巻峠の位置関係",
+          "text": "旗巻峠へ視点を移します。丸森町の観光案内所は、浜街道の駒ヶ嶺館が落ちた後、旗巻峠が仙台藩の最後の拠点の一つとなった経過を説明しています。駒ヶ嶺は海側の街道に関わる地域で、旗巻峠は山地にある地域です。二つの地点の性格を区別して見てください。ここでいう最後の拠点とは、仙台藩の南方方面での抵抗が終わりに近づいたことを示す表現であって、戊辰戦争全国の最後の戦場という意味ではありません。戦争全体は後に箱館まで続きます。現在の道路と当時の街道を同一視せず、旗巻峠の正確な部隊配置については追加調査の対象とします。",
+          "subtitle": "旗巻峠へ視点を移します。丸森町の観光案内所は、浜街道の駒ヶ嶺館が落ちた後、旗巻峠が仙台藩の最後の拠点の一つとなった経過を説明しています。駒ヶ嶺は海側の街道に関わる地域で、旗巻峠は山地にある地域です。二つの地点の性格を区別して見てください。ここでいう最後の拠点とは、仙台藩の南方方面での抵抗が終わりに近づいたことを示す表現であって、戊辰戦争全国の最後の戦場という意味ではありません。戦争全体は後に箱館まで続きます。現在の道路と当時の街道を同一視せず、旗巻峠の正確な部隊配置については追加調査の対象とします。",
+          "sites": [
+            "相馬中村城",
+            "駒ヶ嶺館",
+            "旗巻古戦場",
+            "仙台城"
+          ],
+          "focus": [
+            8
+          ],
+          "relatedNames": [
+            "相馬中村城",
+            "駒ヶ嶺館",
+            "旗巻古戦場",
+            "仙台城"
+          ],
+          "locationRefs": [
+            {
+              "name": "相馬中村城",
+              "id": "site-soma-nakamura",
+              "lat": 37.798046,
+              "lon": 140.914716
+            },
+            {
+              "name": "駒ヶ嶺館",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "旗巻古戦場",
+              "id": "dir-JMH-043419-0011",
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦8～9月",
+            "actors": [
+              "仙台藩｜南方の拠点を維持しようとする",
+              "新政府軍｜浜街道方面から戦闘を進める",
+              "中村藩｜帰順後の立場で新政府側に関わる"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "仙台藩",
+              "state": "南方の拠点を維持しようとする",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府軍",
+              "state": "浜街道方面から戦闘を進める",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "中村藩",
+              "state": "帰順後の立場で新政府側に関わる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": {
+              "lat": 38.025262999999995,
+              "lon": 140.885438
+            },
+            "zoom": null,
+            "locationRefs": [
+              "site-soma-nakamura",
+              "dir-JMH-043419-0011",
+              8
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "丸森町観光案内所｜旗巻古戦場跡",
+              "https://marumori.jp/spot/hatamaki-kosen-jyo-ato/"
+            ],
+            [
+              "南相馬市博物館｜佐藤精明と戊辰戦争",
+              "https://www.city.minamisoma.lg.jp/portal/culture/museum/chosa/1/rekishi/sensou/25193.html"
+            ],
+            [
+              "相馬市観光協会｜相馬中村藩と戊辰戦争",
+              "https://soma-kanko.jp/trip/somanakamurahantotasinsensou/"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-09",
+          "title": "旗巻峠の戦い：所属を分けて理解する",
+          "text": "旗巻峠では仙台藩側と新政府側の戦闘が起こりました。前の場面の中村藩の降伏を踏まえると、この戦いが単に東北対西日本という構図では説明できないことが分かります。中村藩は戦争の途中で立場を変えており、戦争の開始時と後期では勢力の関係が異なります。仙台藩の側にも個々の家臣や組織が存在しましたが、現段階では確実な部隊名・人数・陣地の対応をすべて確認できていません。そこで、参加主体を明示しつつ未確定の地点には部隊の点を置かず、史跡の説明を中心にします。地形と政治的な関係を理解することを優先し、演出のための想像上の軍勢や陣地は表示しません。",
+          "subtitle": "旗巻峠では仙台藩側と新政府側の戦闘が起こりました。前の場面の中村藩の降伏を踏まえると、この戦いが単に東北対西日本という構図では説明できないことが分かります。中村藩は戦争の途中で立場を変えており、戦争の開始時と後期では勢力の関係が異なります。仙台藩の側にも個々の家臣や組織が存在しましたが、現段階では確実な部隊名・人数・陣地の対応をすべて確認できていません。そこで、参加主体を明示しつつ未確定の地点には部隊の点を置かず、史跡の説明を中心にします。地形と政治的な関係を理解することを優先し、演出のための想像上の軍勢や陣地は表示しません。",
+          "sites": [
+            "旗巻古戦場",
+            "相馬中村城",
+            "仙台城"
+          ],
+          "focus": [
+            8
+          ],
+          "relatedNames": [
+            "旗巻古戦場",
+            "相馬中村城",
+            "仙台城"
+          ],
+          "locationRefs": [
+            {
+              "name": "旗巻古戦場",
+              "id": "dir-JMH-043419-0011",
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "相馬中村城",
+              "id": "site-soma-nakamura",
+              "lat": 37.798046,
+              "lon": 140.914716
+            },
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦9月",
+            "actors": [
+              "仙台藩｜旗巻峠で新政府側と戦う",
+              "新政府軍｜仙台藩の抵抗を打破する",
+              "中村藩｜帰順後は新政府側の立場になる"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "仙台藩",
+              "state": "旗巻峠で新政府側と戦う",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府軍",
+              "state": "仙台藩の抵抗を打破する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "中村藩",
+              "state": "帰順後は新政府側の立場になる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": {
+              "lat": 38.025262999999995,
+              "lon": 140.885438
+            },
+            "zoom": null,
+            "locationRefs": [
+              "dir-JMH-043419-0011",
+              "site-soma-nakamura",
+              8
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "丸森町観光案内所｜旗巻古戦場跡",
+              "https://marumori.jp/spot/hatamaki-kosen-jyo-ato/"
+            ],
+            [
+              "宮城県観光連盟｜旗巻古戦場",
+              "https://miyagidmo.jp/history_culture/post-2556"
+            ],
+            [
+              "南相馬市博物館｜佐藤精明と戊辰戦争",
+              "https://www.city.minamisoma.lg.jp/portal/culture/museum/chosa/1/rekishi/sensou/25193.html"
+            ],
+            [
+              "相馬市観光協会｜相馬中村藩と戊辰戦争",
+              "https://soma-kanko.jp/trip/somanakamurahantotasinsensou/"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-10",
+          "title": "細谷十太夫と仙台藩士の記憶",
+          "text": "旗巻古戦場には仙台藩士の戦死塚や砲塁台の跡が残り、仙台藩のからす組の隊長を務めた細谷十太夫が文字を書いた記念碑も伝わっています。石碑は戦闘の瞬間に作られた資料とは限りません。戦後に人々がどのように出来事を記憶し、記録したのかを示す資料として読む必要があります。藩士たちが戦闘のどの地点でどの行動をしたかは、碑文だけでは確定できない場合があります。また、隊の名称から構成員全員の経歴を推測することもできません。個々の人物を取り上げるなら、日記、家臣名簿、墓碑、自治体の史料集などを照合し、名前や身分を正確に記録することが重要です。",
+          "subtitle": "旗巻古戦場には仙台藩士の戦死塚や砲塁台の跡が残り、仙台藩のからす組の隊長を務めた細谷十太夫が文字を書いた記念碑も伝わっています。石碑は戦闘の瞬間に作られた資料とは限りません。戦後に人々がどのように出来事を記憶し、記録したのかを示す資料として読む必要があります。藩士たちが戦闘のどの地点でどの行動をしたかは、碑文だけでは確定できない場合があります。また、隊の名称から構成員全員の経歴を推測することもできません。個々の人物を取り上げるなら、日記、家臣名簿、墓碑、自治体の史料集などを照合し、名前や身分を正確に記録することが重要です。",
+          "sites": [
+            "旗巻古戦場"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "旗巻古戦場"
+          ],
+          "locationRefs": [
+            {
+              "name": "旗巻古戦場",
+              "id": "dir-JMH-043419-0011",
+              "lat": null,
+              "lon": null
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦9月",
+            "actors": [
+              "細谷十太夫｜からす組の隊長。後世に記念碑の文字を揮毫",
+              "仙台藩士｜戦死塚に戦争の記憶が残る",
+              "地域住民｜戦跡の記憶を伝える"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "細谷十太夫",
+              "state": "からす組の隊長。後世に記念碑の文字を揮毫",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "仙台藩士",
+              "state": "戦死塚に戦争の記憶が残る",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "地域住民",
+              "state": "戦跡の記憶を伝える",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "local",
+            "center": null,
+            "zoom": null,
+            "locationRefs": [
+              "dir-JMH-043419-0011"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "丸森町観光案内所｜旗巻古戦場跡",
+              "https://marumori.jp/spot/hatamaki-kosen-jyo-ato/"
+            ],
+            [
+              "宮城県観光連盟｜旗巻古戦場",
+              "https://miyagidmo.jp/history_culture/post-2556"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-11",
+          "title": "仙台藩の降伏と会津の戦い",
+          "text": "旗巻峠での戦いの後、仙台藩は新政府への降伏に至ります。白石市の地域史も、旧暦9月に東北の同盟側が不利な情勢の中で降伏した経過を説明しています。同じ月には会津藩も降伏しました。全国地図へ戻ると、越後では長岡城が再び落ち、浜通りでは中村藩が帰順し、さらに東北の主要な抵抗が終わりに向かっていたことが分かります。ただし、各藩の降伏の日付や戦後処分の内容はそれぞれ異なります。戦争は一斉に終わったわけではありません。仙台藩の敗戦の意味を知るため、ここからは戦後の領地、家臣団、地域社会の変化を追います。",
+          "subtitle": "旗巻峠での戦いの後、仙台藩は新政府への降伏に至ります。白石市の地域史も、旧暦9月に東北の同盟側が不利な情勢の中で降伏した経過を説明しています。同じ月には会津藩も降伏しました。全国地図へ戻ると、越後では長岡城が再び落ち、浜通りでは中村藩が帰順し、さらに東北の主要な抵抗が終わりに向かっていたことが分かります。ただし、各藩の降伏の日付や戦後処分の内容はそれぞれ異なります。戦争は一斉に終わったわけではありません。仙台藩の敗戦の意味を知るため、ここからは戦後の領地、家臣団、地域社会の変化を追います。",
+          "sites": [
+            "仙台城",
+            "白石城",
+            "会津若松城",
+            "旗巻古戦場"
+          ],
+          "focus": [
+            8,
+            12
+          ],
+          "relatedNames": [
+            "仙台城",
+            "白石城",
+            "会津若松城",
+            "旗巻古戦場"
+          ],
+          "locationRefs": [
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            },
+            {
+              "name": "白石城",
+              "id": 105,
+              "lat": 38.00259,
+              "lon": 140.61713,
+              "group": 2
+            },
+            {
+              "name": "会津若松城",
+              "id": 12,
+              "lat": 37.48778,
+              "lon": 139.92972,
+              "group": 1
+            },
+            {
+              "name": "旗巻古戦場",
+              "id": "dir-JMH-043419-0011",
+              "lat": null,
+              "lon": null
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年旧暦9月",
+            "actors": [
+              "仙台藩｜新政府に降伏",
+              "米沢藩｜戦況と交渉の変化に対応",
+              "会津藩｜同月に降伏に至る",
+              "新政府｜東北諸藩の戦後処分へ進む"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "仙台藩",
+              "state": "新政府に降伏",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "米沢藩",
+              "state": "戦況と交渉の変化に対応",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "会津藩",
+              "state": "同月に降伏に至る",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府",
+              "state": "東北諸藩の戦後処分へ進む",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 37.91428333333333,
+              "lon": 140.46767
+            },
+            "zoom": null,
+            "locationRefs": [
+              8,
+              105,
+              12,
+              "dir-JMH-043419-0011"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "白石市｜白石市の歴史",
+              "https://www.city.shiroishi.miyagi.jp/soshiki/30/55.html"
+            ],
+            [
+              "宮城県｜みやぎむかし今・明治",
+              "https://www.pref.miyagi.jp/site/profile/mukaima-meiji.html"
+            ],
+            [
+              "国立公文書館｜近代国家日本の登場・年表",
+              "https://www.archives.go.jp/exhibition/digital/modean_state/history.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-12",
+          "title": "仙台藩の減封と家臣団の危機",
+          "text": "戦後、仙台藩の領地は大幅に減らされ、石高は約六十二万石から二十八万石へと縮小します。これは地図上で領域が小さくなるだけではなく、従来の大名家や家臣団が経済的に維持されにくくなる変化でした。仙台藩には各地の館や要害などを基盤として領地を持った家臣もいました。領地の没収は、そうした家臣が生活を支える資源を失うことにもつながります。札幌市史は、仙台藩の処分と家臣団の北海道移住の関係を説明しています。現代の県境で減封前後の領地を表すことはできないので、郡や村単位の史料を確認してから歴史的な領域データを設定します。",
+          "subtitle": "戦後、仙台藩の領地は大幅に減らされ、石高は約六十二万石から二十八万石へと縮小します。これは地図上で領域が小さくなるだけではなく、従来の大名家や家臣団が経済的に維持されにくくなる変化でした。仙台藩には各地の館や要害などを基盤として領地を持った家臣もいました。領地の没収は、そうした家臣が生活を支える資源を失うことにもつながります。札幌市史は、仙台藩の処分と家臣団の北海道移住の関係を説明しています。現代の県境で減封前後の領地を表すことはできないので、郡や村単位の史料を確認してから歴史的な領域データを設定します。",
+          "sites": [
+            "仙台城",
+            "白石城",
+            "旗巻古戦場"
+          ],
+          "focus": [
+            8
+          ],
+          "relatedNames": [
+            "仙台城",
+            "白石城",
+            "旗巻古戦場"
+          ],
+          "locationRefs": [
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            },
+            {
+              "name": "白石城",
+              "id": 105,
+              "lat": 38.00259,
+              "lon": 140.61713,
+              "group": 2
+            },
+            {
+              "name": "旗巻古戦場",
+              "id": "dir-JMH-043419-0011",
+              "lat": null,
+              "lon": null
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868年末",
+            "actors": [
+              "伊達家｜大幅な減封を受ける",
+              "仙台藩の家臣団｜領地と禄を失う問題に直面",
+              "新政府｜敗戦諸藩の領地を処分する"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "伊達家",
+              "state": "大幅な減封を受ける",
+              "location": "仙台城",
+              "locationId": 8,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "仙台藩の家臣団",
+              "state": "領地と禄を失う問題に直面",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "新政府",
+              "state": "敗戦諸藩の領地を処分する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 38.127534999999995,
+              "lon": 140.736645
+            },
+            "zoom": null,
+            "locationRefs": [
+              8,
+              105,
+              "dir-JMH-043419-0011"
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "宮城県｜みやぎむかし今・明治",
+              "https://www.pref.miyagi.jp/site/profile/mukaima-meiji.html"
+            ],
+            [
+              "札幌市史デジタルアーカイブ｜戊辰戦争と仙台藩",
+              "https://adeac.jp/sapporo-lib/texthtml/d100020/mp000020-100020/ht510810"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-13",
+          "title": "亘理伊達家と北海道への移住",
+          "text": "仙台藩一門の亘理伊達家の当主、伊達邦成に注目しましょう。戦後の領地没収で亘理伊達家も経済的基盤を大きく失いました。邦成は北海道への移住と開拓を願い出て、1869年に有珠郡での開拓を認められます。翌年からの移住は、現在の北海道伊達市の歴史につながっています。地図上では宮城県南部から北海道南西部へと視点を移します。この移住は敗戦した家臣の生活再建であると同時に、明治政府の北海道政策に関わる出来事でもあります。北海道にはそれ以前からアイヌの人々が暮らしていたことを忘れてはいけません。移住者だけの歴史として土地の変化を描くのではなく、先住の人々の歴史や制度の変化も別の教材で取り上げる必要があります。",
+          "subtitle": "仙台藩一門の亘理伊達家の当主、伊達邦成に注目しましょう。戦後の領地没収で亘理伊達家も経済的基盤を大きく失いました。邦成は北海道への移住と開拓を願い出て、1869年に有珠郡での開拓を認められます。翌年からの移住は、現在の北海道伊達市の歴史につながっています。地図上では宮城県南部から北海道南西部へと視点を移します。この移住は敗戦した家臣の生活再建であると同時に、明治政府の北海道政策に関わる出来事でもあります。北海道にはそれ以前からアイヌの人々が暮らしていたことを忘れてはいけません。移住者だけの歴史として土地の変化を描くのではなく、先住の人々の歴史や制度の変化も別の教材で取り上げる必要があります。",
+          "sites": [
+            "仙台城",
+            "亘理",
+            "有珠郡",
+            "五稜郭"
+          ],
+          "focus": [
+            8,
+            2
+          ],
+          "relatedNames": [
+            "仙台城",
+            "亘理",
+            "有珠郡",
+            "五稜郭"
+          ],
+          "locationRefs": [
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            },
+            {
+              "name": "亘理",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "有珠郡",
+              "id": null,
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "五稜郭",
+              "id": 2,
+              "lat": 41.79694,
+              "lon": 140.75694,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1869～1870年",
+            "actors": [
+              "伊達邦成｜亘理伊達家の当主。北海道への移住を進める",
+              "亘理伊達家の家臣｜土地・禄の変化から移住する人々が生じる",
+              "明治政府｜移住・開拓を認める"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "伊達邦成",
+              "state": "亘理伊達家の当主。北海道への移住を進める",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "亘理伊達家の家臣",
+              "state": "土地・禄の変化から移住する人々が生じる",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "明治政府",
+              "state": "移住・開拓を認める",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "national",
+            "center": {
+              "lat": 40.02471,
+              "lon": 140.80655
+            },
+            "zoom": null,
+            "locationRefs": [
+              8,
+              2
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "伊達市噴火湾文化研究所｜近代",
+              "https://www.city.date.hokkaido.jp/funkawan/detail/00003175.html"
+            ],
+            [
+              "北海道伊達市｜まちの歴史",
+              "https://www.city.date.hokkaido.jp/hotnews/detail/00001367.html"
+            ],
+            [
+              "宮城県｜みやぎむかし今・明治",
+              "https://www.pref.miyagi.jp/site/profile/mukaima-meiji.html"
+            ],
+            [
+              "札幌市史デジタルアーカイブ｜戊辰戦争と仙台藩",
+              "https://adeac.jp/sapporo-lib/texthtml/d100020/mp000020-100020/ht510810"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-14",
+          "title": "相馬家と中村藩の戦後",
+          "text": "中村藩に視点を戻しましょう。途中で帰順したからといって、江戸時代の大名支配がそのまま続くことになったわけではありません。新政府は地方行政の制度を整え、明治2年の版籍奉還を経て、明治4年に廃藩置県を実施しました。南相馬市博物館の資料は、中村藩という名称自体の制度上の変化にも注目しています。相馬家が治めていた時代から、中村藩という新しい行政上の位置付け、そして県による統治へと移り変わったのです。戦争の勝者や敗者の区分だけでは、このような社会制度の変化を説明できません。城と藩主の関係が変わることは、地域で行政を担当していた家臣たちにも大きな意味を持ちました。",
+          "subtitle": "中村藩に視点を戻しましょう。途中で帰順したからといって、江戸時代の大名支配がそのまま続くことになったわけではありません。新政府は地方行政の制度を整え、明治2年の版籍奉還を経て、明治4年に廃藩置県を実施しました。南相馬市博物館の資料は、中村藩という名称自体の制度上の変化にも注目しています。相馬家が治めていた時代から、中村藩という新しい行政上の位置付け、そして県による統治へと移り変わったのです。戦争の勝者や敗者の区分だけでは、このような社会制度の変化を説明できません。城と藩主の関係が変わることは、地域で行政を担当していた家臣たちにも大きな意味を持ちました。",
+          "sites": [
+            "相馬中村城",
+            "江戸城"
+          ],
+          "focus": [
+            21
+          ],
+          "relatedNames": [
+            "相馬中村城",
+            "江戸城"
+          ],
+          "locationRefs": [
+            {
+              "name": "相馬中村城",
+              "id": "site-soma-nakamura",
+              "lat": 37.798046,
+              "lon": 140.914716
+            },
+            {
+              "name": "江戸城",
+              "id": 21,
+              "lat": 35.68832,
+              "lon": 139.75439,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1868～1871年",
+            "actors": [
+              "相馬家｜帰順後、新しい行政制度に対応する",
+              "中村藩の家臣｜戦後の藩政と制度の変化に対応する",
+              "明治政府｜府藩県体制から廃藩置県へ進める"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "相馬家",
+              "state": "帰順後、新しい行政制度に対応する",
+              "location": "相馬中村城",
+              "locationId": "site-soma-nakamura",
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "中村藩の家臣",
+              "state": "戦後の藩政と制度の変化に対応する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "明治政府",
+              "state": "府藩県体制から廃藩置県へ進める",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 36.743183,
+              "lon": 140.334553
+            },
+            "zoom": null,
+            "locationRefs": [
+              "site-soma-nakamura",
+              21
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "南相馬市博物館｜中村藩という名称",
+              "https://www.city.minamisoma.lg.jp/portal/sections/61/6150/61503/study/1/rekishi/komonnjyo/24991.html"
+            ],
+            [
+              "南相馬市博物館｜中村藩と近代のはじまり",
+              "https://www.city.minamisoma.lg.jp/portal/culture/museum/tenji/kikakuten_tokubetsuten/r3/16412.html"
+            ],
+            [
+              "国立公文書館｜近代国家日本の登場・年表",
+              "https://www.archives.go.jp/exhibition/digital/modean_state/history.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        },
+        {
+          "sceneId": "hata-15",
+          "title": "旗巻古戦場・相馬中村城・白石城から学ぶ",
+          "text": "最後に現在の旗巻古戦場、相馬中村城、白石城、仙台城を見比べます。それぞれの地点は同じ戦争に関係していても、役割は異なりました。白石城は政治的な連携の場、中村城は戦争中に立場の変化を迫られた大名家の本拠、旗巻峠は仙台藩の南方における抵抗の終盤を伝える場所です。そして仙台城は戦後に大幅な領地処分を受けた伊達家の中心でした。現地の記念碑や資料館を通じて、これらの出来事をつなぎ直すことができます。今回の結論は、戦況だけでなく政治的な帰順、領地の再編、家臣団の移住までが一続きの歴史だということです。戊辰戦争の次の教材へ進む際も、地域の戦争の終わりと全国の戦争の終わりを分けて考えてください。",
+          "subtitle": "最後に現在の旗巻古戦場、相馬中村城、白石城、仙台城を見比べます。それぞれの地点は同じ戦争に関係していても、役割は異なりました。白石城は政治的な連携の場、中村城は戦争中に立場の変化を迫られた大名家の本拠、旗巻峠は仙台藩の南方における抵抗の終盤を伝える場所です。そして仙台城は戦後に大幅な領地処分を受けた伊達家の中心でした。現地の記念碑や資料館を通じて、これらの出来事をつなぎ直すことができます。今回の結論は、戦況だけでなく政治的な帰順、領地の再編、家臣団の移住までが一続きの歴史だということです。戊辰戦争の次の教材へ進む際も、地域の戦争の終わりと全国の戦争の終わりを分けて考えてください。",
+          "sites": [
+            "旗巻古戦場",
+            "相馬中村城",
+            "白石城",
+            "仙台城"
+          ],
+          "focus": [
+            8
+          ],
+          "relatedNames": [
+            "旗巻古戦場",
+            "相馬中村城",
+            "白石城",
+            "仙台城"
+          ],
+          "locationRefs": [
+            {
+              "name": "旗巻古戦場",
+              "id": "dir-JMH-043419-0011",
+              "lat": null,
+              "lon": null
+            },
+            {
+              "name": "相馬中村城",
+              "id": "site-soma-nakamura",
+              "lat": 37.798046,
+              "lon": 140.914716
+            },
+            {
+              "name": "白石城",
+              "id": 105,
+              "lat": 38.00259,
+              "lon": 140.61713,
+              "group": 2
+            },
+            {
+              "name": "仙台城",
+              "id": 8,
+              "lat": 38.25248,
+              "lon": 140.85616,
+              "group": 1
+            }
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "現在",
+            "actors": [
+              "丸森町｜戦死塚や砲塁台跡を伝える",
+              "相馬・南相馬の博物館｜中村藩と地域の近代化を調査する",
+              "白石市｜同盟形成の歴史を伝える"
+            ],
+            "note": "記載した城・史跡は参照地点。軍勢の正確な座標・街道上の軌跡は未確定のため描画しない。"
+          },
+          "actorStates": [
+            {
+              "name": "丸森町",
+              "state": "戦死塚や砲塁台跡を伝える",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "相馬・南相馬の博物館",
+              "state": "中村藩と地域の近代化を調査する",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            },
+            {
+              "name": "白石市",
+              "state": "同盟形成の歴史を伝える",
+              "location": null,
+              "locationId": null,
+              "position": null,
+              "route": null,
+              "forceStrength": null,
+              "certainty": "documented event or educational summary; exact unit coordinates not established"
+            }
+          ],
+          "camera": {
+            "scope": "regional",
+            "center": {
+              "lat": 38.01770533333333,
+              "lon": 140.796002
+            },
+            "zoom": null,
+            "locationRefs": [
+              "dir-JMH-043419-0011",
+              "site-soma-nakamura",
+              105,
+              8
+            ],
+            "transition": "scene-boundary",
+            "status": "reference data only; not yet wired to main map camera"
+          },
+          "sources": [
+            [
+              "丸森町観光案内所｜旗巻古戦場跡",
+              "https://marumori.jp/spot/hatamaki-kosen-jyo-ato/"
+            ],
+            [
+              "南相馬市博物館｜中村藩と近代のはじまり",
+              "https://www.city.minamisoma.lg.jp/portal/culture/museum/tenji/kikakuten_tokubetsuten/r3/16412.html"
+            ],
+            [
+              "白石市｜白石市の歴史",
+              "https://www.city.shiroishi.miyagi.jp/soshiki/30/55.html"
+            ],
+            [
+              "宮城県｜みやぎむかし今・明治",
+              "https://www.pref.miyagi.jp/site/profile/mukaima-meiji.html"
+            ]
+          ],
+          "sourceStatus": "公的・地域資料に基づく初稿。個別史料の最終校閲は未完了",
+          "certainty": "史実の概略。厳密な進軍経路・兵力・支配境界は未設定",
+          "media": [],
+          "bgm": "auto",
+          "transition": "narration-end"
+        }
+      ],
+      "relatedLessonIds": [
+        "toba-fushimi",
+        "asahiyama"
+      ],
+      "characters": 3955,
+      "production": {
+        "script": "written",
+        "sourceLinks": "registered per scene",
+        "historicalReview": "initial cross-reference; final specialist review pending",
+        "locationData": "existing IDs and coordinates where identified; unresolved sites null",
+        "mapAnimation": "not implemented",
+        "unitRouteAnimation": "not implemented",
+        "imageRights": "no images included",
+        "captions": "same narration; existing player splits into pages",
+        "audio": "not generated",
+        "playback": "not tested",
+        "release": "not public"
+      }
+    }
+  ]
+}
