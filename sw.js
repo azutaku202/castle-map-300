@@ -1,9 +1,9 @@
 "use strict";
-const VERSION='10.1.61';
+const VERSION='10.1.62';
 const SCOPE=new URL(self.registration.scope),PREFIX='shiro-archive:'+SCOPE.href+':',CACHE=PREFIX+'v'+VERSION;
 const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./daily.css","./daily-data.js","./daily.js","./premium.css","./premium-data.js","./castle-directory-data.js","./premium.js","./online-map.js","./accuracy-data.js","./accuracy.js","./accuracy.css","./museum-data.js","./historic-spots.js","./museums.js","./museums.css","./startup-update.js","./guide-data.js","./visit-guide.js","./guide.js","./people.js","./guide.css","./wiki-live.js","./wiki-live.css","./source-refresh.js","./castle-game.js","./castle-game.css","./offline-detail.js","./shared-map.js","./terrain-overview.js","./terrain.js","./map-shoreline-z6.js","./map-shoreline-z8.js","./map-shoreline-z9.js","./map-ferry-overview.js","./map-cartography.js","./local-scorebook.js","./castle-medals.js","./trophy-collection.js","./trophy-collection.css","./castle-bgm.js","./power-regions.js","./power-province-geometry.json","./power-sengoku-model.json","./POWER-DATA-SOURCES.md","./POWER-MODEL-LICENSE.txt","./version.json"];
 const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js","daily.css","daily-data.js","daily.js","premium.css","premium-data.js","castle-directory-data.js","premium.js","online-map.js","accuracy-data.js","accuracy.js","accuracy.css","museum-data.js","historic-spots.js","museums.js","museums.css","startup-update.js","guide-data.js","visit-guide.js","guide.js","guide.css","wiki-live.js","wiki-live.css","source-refresh.js","people.js","castle-game.js","castle-game.css","offline-detail.js","terrain.js","terrain-overview.js","shared-map.js","map-shoreline-z6.js","map-shoreline-z8.js","map-shoreline-z9.js","map-ferry-overview.js","map-cartography.js","local-scorebook.js","castle-medals.js","trophy-collection.js","trophy-collection.css","castle-bgm.js","power-regions.js","power-province-geometry.json","power-sengoku-model.json","POWER-DATA-SOURCES.md","POWER-MODEL-LICENSE.txt"];
-const MANIFEST_SHA='8dc04106805aebee8f11b0cbf8e7782accf95191da1b7280835210803c2315d3';
+const MANIFEST_SHA='c689b1ca02273a39b121236f124068b2e11927830daa684e1de352abbf558c0e';
 const abs=f=>new URL(f,SCOPE).href;
 const UPDATE_POLICY=PREFIX+'update-policy-v1',POLICY_URL=abs('__castle_update_policy__'),APPROVAL_URL=abs('__castle_update_approval__');
 async function allowedInstall(){if(!self.registration.active||!await caches.has(UPDATE_POLICY))return true;const c=await caches.open(UPDATE_POLICY);if(!await c.match(POLICY_URL))return true;const r=await c.match(APPROVAL_URL);if(!r)return false;try{const a=await r.json();return a.version===VERSION&&Number.isFinite(a.until)&&a.until>Date.now()&&a.until<Date.now()+900000;}catch{return false;}}
@@ -15,14 +15,14 @@ async function net(url){return fetch(new Request(url,{cache:'reload',credentials
 async function reusableCaches(){
  const prefix=PREFIX+'v';
  const names=(await caches.keys()).filter(k=>k!==CACHE&&k.startsWith(prefix)&&/^\d+\.\d+\.\d+$/.test(k.slice(prefix.length))).sort((a,b)=>{const x=a.slice(prefix.length).split('.').map(Number),y=b.slice(prefix.length).split('.').map(Number);return y[0]-x[0]||y[1]-x[1]||y[2]-x[2]});
- return Promise.all(names.slice(0,2).map(k=>caches.open(k)));
+ return Promise.all(names.slice(0,2).map(async k=>{const cache=await caches.open(k);let assets=null;try{const r=await cache.match(manifestURL);assets=r?(await r.json()).assets:null;}catch{}return {cache,assets};}));
 }
 async function getReleaseAsset(oldCaches,n,a){
- for(const old of oldCaches){try{const r=await old.match(abs(n));if(r)return await verify(r,a.sha256,a.bytes)}catch{/* Only verified identical release bytes are reused. */}}
+ for(const old of oldCaches){try{const hint=old.assets?.[n];if(hint&&(hint.sha256!==a.sha256||hint.bytes!==a.bytes))continue;const r=await old.cache.match(abs(n));if(r)return await verify(r,a.sha256,a.bytes)}catch{/* Only verified identical release bytes are reused; metadata is only a hint. */}}
  return verify(await net(abs(n)),a.sha256,a.bytes);
 }
 function validateManifest(j){if(!j||j.version!==VERSION||JSON.stringify(j.files)!==JSON.stringify(FILES)||!j.assets||Object.keys(j.assets).length!==ASSET_NAMES.length)throw Error('Release mismatch');for(const n of ASSET_NAMES){const m=j.assets[n];if(!m||!Number.isSafeInteger(m.bytes)||m.bytes<1||m.bytes>20000000||!(/^[a-f0-9]{64}$/.test(m.sha256)))throw Error('Invalid asset metadata');}return j}
-async function fromCache(c){const m=await verify(await c.match(manifestURL),MANIFEST_SHA),j=validateManifest(await m.clone().json());for(const n of ASSET_NAMES)await verify(await c.match(abs(n)),j.assets[n].sha256,j.assets[n].bytes);await verify(await c.match(abs('./')),j.assets['index.html'].sha256,j.assets['index.html'].bytes);return j}
+async function fromCache(c){const m=await verify(await c.match(manifestURL),MANIFEST_SHA),j=validateManifest(await m.clone().json());for(let i=0;i<ASSET_NAMES.length;i+=8)await Promise.all(ASSET_NAMES.slice(i,i+8).map(async n=>verify(await c.match(abs(n)),j.assets[n].sha256,j.assets[n].bytes)));await verify(await c.match(abs('./')),j.assets['index.html'].sha256,j.assets['index.html'].bytes);return j}
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  if(!await allowedInstall())throw Error('Update not approved');
  const existed=await caches.has(CACHE),c=await caches.open(CACHE);
@@ -30,10 +30,10 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  if(existed){try{await fromCache(c);await self.skipWaiting();return}catch{}}
  try{
   const m=await net(manifestURL);if(!m||!m.ok||m.status!==200||m.type==='opaque')throw Error('Response missing or invalid');const manifestBytes=await m.arrayBuffer();if(await sha(manifestBytes)!==MANIFEST_SHA)throw Error('File integrity mismatch');const j=validateManifest(JSON.parse(new TextDecoder().decode(manifestBytes)));
-  const oldCaches=await reusableCaches();
+  const oldCaches=await reusableCaches();if(existed)oldCaches.unshift({cache:c,assets:null});
   let cursor=0,failed=false;
   const worker=async()=>{while(!failed&&cursor<ASSET_NAMES.length){const n=ASSET_NAMES[cursor++],a=j.assets[n];try{const r=await getReleaseAsset(oldCaches,n,a);if(n==='index.html')await c.put(abs('./'),r.clone());await c.put(abs(n),r)}catch(e){failed=true;throw e}}};
-  const results=await Promise.allSettled(Array.from({length:4},worker));const error=results.find(x=>x.status==='rejected');if(error)throw error.reason;
+  const results=await Promise.allSettled(Array.from({length:8},worker));const error=results.find(x=>x.status==='rejected');if(error)throw error.reason;
   // Commit marker last. No active worker can switch until all files have passed validation.
   await c.put(manifestURL,new Response(manifestBytes,{status:200,headers:m.headers}));await fromCache(c);
   await self.skipWaiting();
