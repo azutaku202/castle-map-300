@@ -28,6 +28,7 @@ jobs:
         with:
           node-version: '22'
       - run: node --check app.js
+      - run: node tools/biography-preview-studio.cjs --check
       - run: node zoku-lecture-regression.cjs
       - run: node tools/lecture-voice-build.cjs --selftest
       - run: node regression.cjs

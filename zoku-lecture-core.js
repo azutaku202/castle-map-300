@@ -36,9 +36,25 @@
  function cleanLists(value,keys){
   const valid=new Set(keys),seen=new Set(),out=[];
   for(const x of list(value).slice(0,100)){if(typeof x?.id!=="string"||!x.id||seen.has(x.id)||typeof x.name!=="string"||!x.name.trim())continue;seen.add(x.id);out.push({id:x.id,name:x.name.trim().slice(0,80),keys:[...new Set(list(x.keys).filter(k=>valid.has(k)))].slice(0,1000)});}
-  return out.length?out:[{id:"watch-later",name:"あとで見る",keys:[]}];
+  if(!out.some(x=>x.id==="watch-later"))out.unshift({id:"watch-later",name:"あとで見る",keys:[]});return out.slice(0,100);
  }
  function move(keys,index,delta){const out=keys.slice(),next=index+delta;if(index<0||index>=out.length||next<0||next>=out.length)return out;[out[index],out[next]]=[out[next],out[index]];return out;}
- function nextIndex(index,length,auto=true){return auto&&index>=0&&index+1<length?index+1:-1;}
- return {build,cleanLists,move,nextIndex,normalize};
+ function nextIndex(index,length,auto=true,repeat=false){return !auto||index<0||!length?-1:index+1<length?index+1:repeat?0:-1;}
+
+ function cleanQueue(raw,validKeys){
+  if(!raw||typeof raw.name!=="string"||!raw.name.trim()||!Array.isArray(raw.keys)||!Number.isInteger(raw.index)||raw.index<0||raw.index>=raw.keys.length||raw.done)return null;
+  const valid=new Set(validKeys),current=raw.keys[raw.index],keys=[...new Set(raw.keys.filter(k=>valid.has(k)))].slice(0,1000),index=keys.indexOf(current);
+  if(index<0)return null;return {name:raw.name.trim().slice(0,100),keys,index,auto:raw.auto!==false,repeat:raw.repeat===true,updated:Number.isFinite(raw.updated)?raw.updated:0};
+ }
+ function shuffle(keys,random=Math.random){const out=keys.slice();for(let i=out.length-1;i>0;i--){const j=Math.max(0,Math.min(i,Math.floor(random()*(i+1))));[out[i],out[j]]=[out[j],out[i]]}return out;}
+ function stateOf(raw,stamp,count,complete){
+  if(!raw||raw.stamp!==stamp||!Number.isInteger(raw.pos)||raw.pos<0||raw.pos>=count||!Number.isFinite(raw.fraction)||raw.fraction<0||raw.fraction>=1)raw=null;
+  const watched=complete?.stamp===stamp||raw?.done===true,progress=raw?Math.max(0,Math.min(1,(raw.pos+raw.fraction)/Math.max(1,count))):0,updated=Math.max(Number(raw?.updated)||0,complete?.stamp===stamp?Number(complete.updated)||0:0);
+  return {kind:watched?"done":progress>0?"progress":"new",progress:watched?1:progress,updated};
+ }
+ function selectCatalog(items,{query="",kind="all",state="all"}={},getState=()=>({kind:"new"})){
+  const normalize=x=>String(x??"").normalize("NFKC").toLowerCase().replace(/[ヶケ]/g,"ケ").replace(/\s+/g," ").trim(),terms=normalize(query).split(" ").filter(Boolean);
+  return items.filter(x=>(kind==="all"||kind===x.kind)&&(state==="all"||getState(x).kind===state)&&terms.every(t=>normalize([x.name,x.title,x.area,x.searchText,x.key].filter(Boolean).join(" ")).includes(t)));
+ }
+ return {build,cleanLists,move,nextIndex,normalize,cleanQueue,shuffle,stateOf,selectCatalog};
 });

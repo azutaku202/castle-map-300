@@ -5,17 +5,17 @@ function compilePreviews(docs){
  for(const {file,doc} of docs){
   if(doc.schema!==1||!Array.isArray(doc.episodes))throw Error('Invalid preview source '+file);
   for(const p of doc.episodes){
-   if(!/^[a-z0-9-]+$/.test(p.id)||p.key!=='person-'+p.id||out[p.id]||!p.name||!Array.isArray(p.scenes)||!p.scenes.length)throw Error('Invalid preview '+p.id);
+   if(!/^[a-z0-9-]+$/.test(p.id)||p.key!=='person-'+p.id||out[p.id]&&p.replaces!==out[p.id].sourceFile+'#'+p.id||!p.name||!Array.isArray(p.scenes)||!p.scenes.length)throw Error('Invalid preview '+p.id);
    const refs=(p.sourceUrls||[]).filter(x=>safe(x.url)).map(x=>[x.label||'背景資料',x.url]);if(!refs.length)throw Error('Missing reference '+p.id);
-   const sites=uniq(p.sites||[]),related=uniq(p.related||[]);
+   const extended=!!out[p.id];const sites=uniq(p.sites||[]),related=uniq(p.related||[]);
    const frames=p.scenes.map((s,i)=>{
     if(typeof s.narration!=='string'||!s.narration.trim()||typeof s.title!=='string'||!s.sources?.length||s.sources.some(x=>!safe(x.url)))throw Error('Invalid scene '+p.id+':'+i);
     const match=n=>s.narration.includes(n)||s.visualPlan?.includes(n),local=sites.filter(match),dates=uniq([...s.narration.matchAll(/(?:^|[^0-9])([1-9][0-9]{2,3})年/g)].map(m=>Number(m[1]))),labels=uniq([...dates.map(y=>y+'年'),...related.filter(match),...local]);
-    return {title:s.title,text:s.narration,sources:s.sources.map(x=>[x.label||'背景資料',x.url]),sites:local.length?local:(i===0?sites:[]),visual:'location',dateEvents:dates,mapEvents:[],studyCard:labels.length?{type:'biography',labels,keywords:labels.map(x=>[x]),layout:'cards'}:null};
+    return {title:s.title,text:s.narration,sources:s.sources.map(x=>[x.label||'背景資料',x.url]),sites:local.length?local:(i===0?sites:[]),visual:i===4&&local.length?'photo':'location',dateEvents:dates,mapEvents:/戦国|安土桃山/.test(p.category||'')?dates.filter(y=>y>=1467&&y<=1615):[],visualPlan:s.visualPlan||'',studyCard:labels.length?{type:'biography',labels,keywords:labels.map(x=>[x]),layout:'cards'}:null};
    });
    const chars=frames.reduce((n,f)=>n+Array.from(f.text).length,0);if(chars!==p.characters)throw Error('Preview narration length '+p.id);
    const aliases=uniq([p.name.replace(/[（(].*$/,''),...(p.name.match(/[（(]([^）)]+)[）)]/)?.[1]||'').split('・')]).filter(x=>x&&x!==p.name);
-   out[p.id]={id:p.id,name:p.name,aliases,category:p.category||'時代・人物',life:p.life,title:p.title,sites,related,refs,research:p.individualResearch&&safe(p.individualResearch.url)?[p.individualResearch.label||'個別調査先',p.individualResearch.url]:null,frames,characters:chars,sourceFile:file,status:p.status||'claim-level review pending'};
+   out[p.id]={id:p.id,name:p.name,aliases,category:p.category||'時代・人物',life:p.life,title:p.title,sites,related,refs,research:p.individualResearch&&safe(p.individualResearch.url)?[p.individualResearch.label||'個別調査先',p.individualResearch.url]:null,frames,characters:chars,sourceFile:file,extended,readingCandidates:p.readingDictionary||{},status:p.status||'claim-level review pending'};
   }
  }
  return out;
