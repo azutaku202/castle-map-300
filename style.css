@@ -807,3 +807,76 @@ dialog .detail-note,dialog .muted,dialog .museum-sub,dialog .museum-summary,dial
 .hl-castle-videos .hl-castle-video-secondary{display:inline-flex;align-items:center;min-height:40px;margin:8px 8px 0 0;padding:6px 10px;background:var(--surface,var(--paper));color:var(--text);font-size:13px;font-weight:650;text-align:left;white-space:normal}
 .hl-castle-video-more{margin:9px 0;color:var(--text)}
 .hl-castle-video-more>summary{cursor:pointer;padding:9px 2px;font-size:14px;font-weight:650}
+
+/* Responsive minimal workspace: preserve the existing navigation and actions. */
+#app>header .castle-brand-kicker,#app:not(.full-map)>header #mode-hub-open{display:none}
+#app>header .castle-brand{font-size:19px;letter-spacing:-.025em}
+#app>header .castle-brand-icon{width:23px;height:23px}
+#app>header #unified-sync-open{background:var(--surface,var(--paper))!important;color:var(--text)!important;border-color:var(--line)!important;font-weight:650}
+#app .searchbar{border-radius:10px;box-shadow:0 1px 4px #0001}
+#app .controls button{border-radius:9px;box-shadow:0 1px 4px #0001}
+#app:not(.full-map) #map-selection-card{border-radius:12px;box-shadow:0 2px 8px #0002}
+#map-selection-card #location{display:block;overflow-wrap:anywhere}
+#map-selection-card h2{white-space:normal;overflow-wrap:anywhere}
+#mode-hub .mode-feature{display:none} /* The same save action remains in #info-sync-quick. */
+#mode-hub .mode-grid{gap:0;border:1px solid var(--line);border-radius:11px;overflow:hidden;background:var(--surface,var(--paper));grid-template-columns:1fr}
+#mode-hub .mode-card{grid-template-columns:32px minmax(0,1fr) auto;border:0;border-bottom:1px solid var(--line);border-radius:0;min-height:58px;box-shadow:none;padding:10px 12px;gap:11px;align-items:center}
+#mode-hub .mode-card:last-child{border-bottom:0}
+#mode-hub .mode-card:focus-visible{outline-offset:-3px}
+#mode-hub .mode-emblem{width:30px;height:30px;border:0;border-radius:7px;box-shadow:none;background:var(--paper);color:var(--text);font-size:15px}
+#mode-hub .mode-copy{gap:2px}
+#mode-hub .mode-copy small{font-size:12px;line-height:1.4}
+#mode-hub .mode-arrow{display:block;font-size:18px}
+#mode-hub .mode-hub-head p{display:none}
+#mode-hub .mode-group h3{font-size:13px;font-weight:650;color:var(--muted)}
+#app:not(.full-map) #primary-nav [aria-current=page]::after{display:none}
+@media(max-width:620px){
+ #app>header .castle-brand{font-size:17px;gap:5px}
+ #app>header .castle-brand-icon{width:21px;height:21px}
+ #app>header .topbuttons{gap:4px}
+ #app>header #unified-sync-open{padding-inline:7px;white-space:nowrap}
+ #app>header .map-header-nav{margin-top:4px}
+ #app>header .regions button{min-height:34px;padding-block:5px}
+ #app .searchbar input{min-width:0}
+ #app:not(.full-map) #primary-nav{gap:2px;padding-top:3px}
+ #app:not(.full-map) #primary-nav button{border-radius:8px}
+}
+@media(min-width:900px) and (min-height:481px){
+ :root{--castle-desktop-sidebar:190px}
+ #app:not(.full-map){display:grid;grid-template-columns:var(--castle-desktop-sidebar) minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) auto auto;max-width:none}
+ #app:not(.full-map)>#startup-update{grid-column:2;grid-row:1;min-width:0}
+ #app:not(.full-map)>header{grid-column:2;grid-row:2;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:9px 14px;min-width:0}
+ #app:not(.full-map)>header .top{display:contents}
+ #app:not(.full-map)>header .top>div:first-child{grid-column:1;grid-row:1}
+ #app:not(.full-map)>header .topbuttons{grid-column:3;grid-row:1}
+ #app:not(.full-map)>header .map-header-nav{grid-column:2;grid-row:1;margin:0;min-width:0;justify-content:center}
+ #app:not(.full-map)>header .regions{max-width:300px;width:100%}
+ #app:not(.full-map)>header .regions button{min-height:34px;padding:5px 7px;font-size:13px}
+ #app:not(.full-map)>header .regions small{font-size:11px}
+ #app:not(.full-map)>#maparea{grid-column:2;grid-row:3;min-width:0;min-height:0}
+ #app:not(.full-map)>#map-footer{grid-column:2;grid-row:4;min-width:0}
+ #app:not(.full-map)>#sheet{grid-column:2;grid-row:5;min-width:0}
+ #app:not(.full-map)>#primary-nav{grid-column:1;grid-row:1/6;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:4px;min-width:0;padding:17px 10px;border-top:0;border-right:1px solid var(--line);background:var(--paper);overflow:auto}
+ #app:not(.full-map)>#primary-nav::before{content:"城郭マップ";font-size:12px;font-weight:700;color:var(--muted);padding:7px 10px 10px}
+ #app:not(.full-map)>#primary-nav button{flex:none;min-height:42px;flex-direction:row;justify-content:flex-start;gap:11px;padding:8px 11px;text-align:left;font-size:14px;border-radius:8px}
+ #app:not(.full-map)>#primary-nav svg{width:20px;height:20px;flex:none}
+ #app:not(.full-map)>#primary-nav [aria-current=page]{background:var(--surface,var(--paper));color:var(--accent);box-shadow:inset 3px 0 var(--accent)}
+ #app:not(.full-map)>#primary-nav button:hover{background:var(--surface,var(--paper))}
+ #app:not(.full-map) .floating{width:min(460px,calc(100% - 65px));max-width:460px;left:14px;right:auto;top:14px}
+ #app:not(.full-map) .controls{grid-template-columns:40px;gap:5px;right:12px;bottom:12px}
+ #app:not(.full-map) .controls button{width:40px;height:40px;min-height:40px;padding:4px}
+ #app:not(.full-map) #map-selection-card{left:auto;right:62px;bottom:12px;width:min(330px,calc(100% - 80px));max-width:none;max-height:45%;padding:13px}
+ #app:not(.full-map) #map-selection-card h2{font-size:20px}
+ #app:not(.full-map) #map-selection-card .actions{display:flex;flex-wrap:wrap;gap:6px}
+ #app:not(.full-map) #map-selection-card #detail-open{flex:1 1 100%}
+ #app[data-primary-page]:not([data-primary-page=map])>#primary-nav{position:fixed;inset:0 auto 0 0;width:var(--castle-desktop-sidebar);height:auto;display:flex!important}
+ dialog[data-primary-screen][open]{inset:0 0 0 var(--castle-desktop-sidebar);width:auto;min-width:0;max-width:none;height:auto;max-height:none;padding-inline:clamp(16px,3vw,40px)}
+ dialog#history-library-dialog[data-primary-screen][open],dialog#mode-hub[data-primary-screen][open]{padding:0}
+ dialog#mode-hub[data-primary-screen][open] .mode-hub-body{max-width:850px}
+ #mode-hub .mode-hub-head{padding:15px 22px}
+ #mode-hub .mode-hub-body{padding:12px 22px 24px}
+ #mode-hub .mode-grid{grid-template-columns:1fr}
+ #mode-hub .mode-card{min-height:58px}
+}
+@media(min-width:1200px) and (min-height:481px){:root{--castle-desktop-sidebar:220px}}
+@media(prefers-reduced-motion:reduce){#primary-nav button,#mode-hub .mode-card,#map-selection-card{animation:none!important;transition:none!important}}
