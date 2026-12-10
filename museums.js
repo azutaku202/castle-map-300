@@ -55,6 +55,7 @@ function detail(m){
  else if((m.temporary||[]).some(t=>t.kind==='closure'&&t.precision!=='day'&&t.end<today()))root.append(el('p','以前の休館予定期間は過ぎています。再開状況は公式情報をご確認ください。','detail-note'));
  if(m.verification==='directory')root.append(el('p','公的台帳・公開資料に掲載された地点。一般公開・個別展示・利用条件は未確認。','museum-notices'));
  guide.detailTask(errors,'概要',()=>guide.visitGuideCard(root,m,true,'quick'));
+ const photo=el('div',null,'ed-photo-host');root.append(photo);window.CASTLE_WIKI_LIVE?.preview?.(photo,m);const modes=[];if(!m.exhibits||m.verification==='directory')modes.push('overview','history','museum');if(!m.hours||!m.closed||!m.fee||!m.address)modes.push('traffic');if(modes.length){const supplemental=el('section',null,'guide-auto-reference');root.append(supplemental);window.CASTLE_WIKI_LIVE?.mountAutoReference?.(supplemental,m,modes);}
  guide.visitFold(root,'展示・見どころ',body=>{
  if(m.relation&&m.verification!=='directory')body.append(el('p',m.relation,'museum-detail-relation'));
  if(m.exhibits){const card=el('section',undefined,'museum-detail-card');card.append(el('h3',isHistoric(m)?'歴史・見どころ':'展示・見どころ'),el('p',m.exhibits));body.append(card);}else body.append(el('p','個別の見どころ・展示内容は未収録です。','detail-note'));});
