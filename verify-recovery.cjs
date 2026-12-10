@@ -1,0 +1,26 @@
+'use strict';
+const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict'),cp=require('node:child_process');
+const digest=b=>crypto.createHash('sha256').update(b).digest('hex');
+const raw=fs.readFileSync('version.json'),m=JSON.parse(raw),sw=fs.readFileSync('sw.js','utf8'),app=fs.readFileSync('app.js','utf8'),index=fs.readFileSync('index.html','utf8');
+assert(sw.includes("VERSION='"+m.version+"'"));assert(app.includes("VERSION='"+m.version+"'"));assert(index.includes('name="castle-version" content="'+m.version+'"'));assert(sw.includes("MANIFEST_SHA='"+digest(raw)+"'"));
+for(const [p,a] of Object.entries(m.assets)){const b=fs.readFileSync(p);assert.equal(b.length,a.bytes,p+' length');assert.equal(digest(b),a.sha256,p+' digest');}
+for(const p of ['guide.js','visit-guide.js','castle-bgm.js','wiki-live.js','source-refresh.js','startup-update.js','app.js','sw.js'])cp.execFileSync(process.execPath,['--check',p]);
+const bgm=require('./castle-bgm.js'),none=new Map(),available=new Map([['morning',true]]);
+assert.equal(bgm.selectMusic('morning',none,'auto',null,'pending'),bgm.BUILTIN);
+assert.equal(bgm.selectMusic('morning',none,'auto',null,'accepted'),bgm.BUILTIN);
+assert.equal(bgm.selectMusic('morning',available,'auto',null,'accepted'),'morning');
+assert.equal(bgm.selectMusic('morning',none,'auto',null,'declined'),null);
+assert.equal(bgm.selectMusic('morning',none,'auto',{active:true,playing:false},'accepted'),null);
+assert.equal(bgm.selectMusic(null,none,'game',null,'accepted'),null);
+const bear=require('./visit-guide.js'),date=new Date().toISOString().slice(0,10);
+assert(bear.setBearFeed({schema:1,generated:date,areas:{'秋田県':{checked:date,latest:date,name:'fixture',source:'https://www.pref.akita.lg.jp/',points:[[39700,140100,date]]}}}));
+assert.equal(bear.bearStatus({area:'秋田県',name:'fixture',lat:39.7,lon:140.1}).status,'reported');
+assert.equal(bear.bearStatus({area:'秋田県',name:'fixture',lat:39.9,lon:140.1}).status,'no_record');
+assert(bear.bearStatus({area:'東京都',name:'fixture',lat:35.7,lon:139.7}).label.includes('未収録'));
+assert.equal(bear.bearStatus({area:'秋田県',name:'角館城',lat:39.7,lon:140.1}).status,'closure_notice');
+const watch=JSON.parse(fs.readFileSync('research-watch.json','utf8'));assert(watch.checkedAt);assert.equal(Object.keys(watch.castles).length,300);
+const guide=fs.readFileSync('guide.js','utf8'),overview=guide.slice(guide.indexOf('function overview(root'),guide.indexOf('function traffic(root'));
+assert(overview.indexOf('城の基本情報')<overview.indexOf('見学・安全情報'));
+assert(overview.indexOf("'hist','歴史を読む'")<overview.indexOf("'traffic','行き方・見学'"));
+assert(guide.includes("const guideLanding=key=>key==='traffic'?'sights':key;"));
+console.log('PASS: '+Object.keys(m.assets).length+' asset digests, release metadata, JS syntax, audio fallback, bear coverage, source watch and castle-first order');
