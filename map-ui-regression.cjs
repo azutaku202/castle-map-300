@@ -77,7 +77,7 @@ async function checkMap(){
 
   study.querySelector('.hl-study-home .hl-study-primary').click();
   check(study.querySelector('.hl-study-title h2')?.textContent==='歴史とは何を学ぶこと？','first lesson');
-  check(CASTLE_HISTORY_LIBRARY.courseInfo().stories===45&&CASTLE_HISTORY_LIBRARY.courseInfo().storyCoverage===32,'historical story coverage');
+  check(CASTLE_HISTORY_LIBRARY.courseInfo().stories>=54&&CASTLE_HISTORY_LIBRARY.courseInfo().storyCoverage===32,'historical story coverage');
   check(study.querySelector('.hl-story-card h4')?.textContent.includes('史実とは限らない'),'history episode rendered');
   check(study.querySelector('.hl-story-source a')?.href.startsWith('https://collection.shozokan.nich.go.jp/'),'specific source available');
   check(!study.querySelector('.hl-story-source').open,'source details collapsed');
