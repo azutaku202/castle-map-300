@@ -372,6 +372,8 @@ function draw(v){
  if(s?.slope!=null)line+=' ／ 中心の推定傾斜 '+Math.round(s.slope)+'°';
  if(s&&span(s.z)*v.scale/N>3)line+=' ／ 元解像度以上に拡大中';
  if($('terrain-readout').textContent!==line)$('terrain-readout').textContent=line;
+ const compact=s?'中心標高 約 '+Math.round(s.h).toLocaleString('ja-JP')+'m':showBase?'概観のみ・標高未収録':'標高未収録';
+ if($('terrain-compact-readout').textContent!==compact)$('terrain-compact-readout').textContent=compact;
  const kinds=[...new Set(displayed.flatMap(t=>t.codes?SOURCE_KEYS.filter((_,i)=>t.codes.includes(i+1)).map(k=>SRC[k]):[SRC[t.source]]))],steps=[...new Set(displayed.map(t=>visibleStep(t,v)).filter(Boolean))].sort((a,b)=>a-b);
  let label=displayed.length?'数値地形：'+kinds.join(' / ')+'。'+(steps.length?'等高線 '+steps.join(' / ')+'m。':'')+(kinds.includes('DEMGM')?'DEMGMは500m級の概観用。':''):'数値標高地形は未保存。';
  if(showBase)label+=' NOAA/NCEI ETOPO1の縮小概観画像を併用（数値標高ではない）。';
@@ -403,9 +405,10 @@ function init(b){
  const modeSelect=el('select',null,{id:'terrain-display-mode','aria-label':'地形表示モード'});for(const [value,label] of [['elevation','標高・起伏'],['shade','陰影のみ'],['slope','傾斜角']])modeSelect.append(el('option',label,{value}));modeSelect.value=mode;modeSelect.onchange=()=>setMode(modeSelect.value);
  row.append(modeSelect,settings);
  const details=el('details',null,{id:'terrain-profile'});details.append(el('summary','城周辺の標高断面図'),el('div',null,{id:'terrain-profile-graph'}));details.addEventListener('toggle',()=>hooks?.redraw());
- info.append(row,legend,el('p','',{id:'terrain-readout'}),el('p','',{id:'terrain-coverage'}),details,el('a','出典：国土地理院・標高タイル（加工）',{href:'https://maps.gsi.go.jp/development/ichiran.html',target:'_blank',rel:'noopener noreferrer'}),el('a',' ／ NOAA/NCEI ETOPO1（縮小・再投影）',{id:'terrain-noaa',href:'https://doi.org/10.7289/V5C8276M',target:'_blank',rel:'noopener noreferrer'}));
+ const infoDetails=el('details',null,{id:'terrain-info-details'}),infoSummary=el('summary','地形情報 ');infoSummary.append(el('span','',{id:'terrain-compact-readout'}));infoDetails.append(infoSummary);infoDetails.addEventListener('toggle',()=>{if(infoDetails.open)hooks?.redraw()});
+ infoDetails.append(row,legend,el('p','',{id:'terrain-readout'}),el('p','',{id:'terrain-coverage'}),details,el('a','出典：国土地理院・標高タイル（加工）',{href:'https://maps.gsi.go.jp/development/ichiran.html',target:'_blank',rel:'noopener noreferrer'}),el('a',' ／ NOAA/NCEI ETOPO1（縮小・再投影）',{id:'terrain-noaa',href:'https://doi.org/10.7289/V5C8276M',target:'_blank',rel:'noopener noreferrer'}));
 
- $('map-footer').after(info);renderLegend();
+ info.append(infoDetails);$('map-footer').after(info);renderLegend();
  panel=el('section',null,{id:'terrain-panel',class:'v5-settings'});
  panel.append(el('h3','地形のオフライン保存'),el('p','日本は利用可能なDEM1A（1m級）・DEM5A/B/C（5m級）・DEM10B（10m級）を優先順に使用し、欠測だけを補います。元モデルの格子間隔と実際の表示画素間隔は別です。欧州はDEMGM（500m級）の概観用。保存前でもNOAA ETOPO1の概観画像を表示できますが、数値標高は読み取りません。'));
  const select=el('select',null,{id:'terrain-target','aria-label':'地形を保存する範囲'});select.append(el('option','現在の地図範囲（表示縮尺に合わせる）',{value:'view'}),el('option','日本・欧州の広域地形をまとめて保存',{value:'overview'}),el('option','城の周辺（5m級優先）',{id:'terrain-castle-option',value:'castle'}),el('option','城の中心付近（1m級を優先・日本のみ）',{id:'terrain-castle-high',value:'castle1'}));select.onchange=controls;
