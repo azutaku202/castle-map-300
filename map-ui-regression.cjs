@@ -19,10 +19,15 @@ async function checkMap(){
   check(study.querySelector('.hl-study-home .hl-study-primary')?.textContent==='最初から学ぶ','first start');
   study.querySelector('.hl-study-home .hl-study-primary').click();
   check(study.querySelector('.hl-study-title h2')?.textContent==='歴史とは何を学ぶこと？','first lesson');
+  check(CASTLE_HISTORY_LIBRARY.courseInfo().stories===45&&CASTLE_HISTORY_LIBRARY.courseInfo().storyCoverage===32,'historical story coverage');
+  check(study.querySelector('.hl-story-card h4')?.textContent.includes('史実とは限らない'),'history episode rendered');
+  check(study.querySelector('.hl-story-source a')?.href.startsWith('https://collection.shozokan.nich.go.jp/'),'specific source available');
+  check(!study.querySelector('.hl-story-source').open,'source details collapsed');
+
   study.querySelectorAll('.hl-study-choices button')[0].click();check(study.querySelector('.hl-study-feedback').textContent.includes('もう一度'),'wrong answer feedback');
   study.querySelectorAll('.hl-study-choices button')[1].click();check(study.querySelector('.hl-study-feedback').textContent.includes('正解'),'correct answer feedback');
   check(CASTLE_HISTORY_LIBRARY.courseInfo().correct===1,'quiz progress');
-  study.querySelector('.hl-study-bottom .hl-study-primary').click();check(study.querySelector('.hl-study-title h2')?.textContent==='人々が日本列島に暮らし始める','next lesson');
+  study.querySelector('.hl-study-bottom .hl-study-primary').click();check(study.querySelector('.hl-study-title h2')?.textContent==='人々が日本列島に暮らし始める','next lesson');check(study.querySelector('.hl-story-card h4').textContent.includes('納豆'),'specific historical episode follows lesson');
   check(study.querySelector('.hl-body').scrollWidth<=study.querySelector('.hl-body').clientWidth+3,'lesson fits mobile');
   check(JSON.parse(localStorage.getItem('castle-history-classroom-v1')).last==='paleolithic','saved resume location');study.close();
   await CASTLE_HISTORY_LIBRARY.open('course');check(study.querySelector('.hl-study-home .hl-study-primary').textContent.includes('人々が日本列島'),'resume lesson');study.close();
