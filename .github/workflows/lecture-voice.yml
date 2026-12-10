@@ -36,6 +36,15 @@ jobs:
             git fetch --depth=1 origin castle-lecture-audio-v1
             git worktree add --detach "$RUNNER_TEMP/voice-previous" FETCH_HEAD
           fi
+      - name: Install and verify audio encoding tools
+        shell: bash
+        run: |
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffmpeg -version
+          ffprobe -version
       - name: Start local VOICEVOX CPU engine
         run: |
           docker pull voicevox/voicevox_engine:cpu-latest
