@@ -509,12 +509,20 @@ async function runTravelInfoSteps(steps,signal,report){
 // Only automatic and visible-detail lookups stop when hidden. An explicitly approved batch continues while the page is alive.
 function explicitPrepAllowed(n){return photoAllowed(true,'manual',n,false);}
 function travelPrepNetwork(n){const c=n.connection||n.mozConnection||n.webkitConnection;if(n.onLine===false)return {allow:false,text:'オフライン：保存済み情報は利用できます'};if(c?.saveData||c?.type==='cellular')return {allow:false,text:'モバイル通信・節約設定：新規取得を停止'};if(c?.type==='wifi'||c?.type==='ethernet')return {allow:true,text:'Wi-Fi・有線接続：保存できます'};return {allow:true,text:'接続中：Wi-Fiか確認してから保存してください'};}
+function travelPrepProgress(target,infoTotal,infoDone,firstChecked,scanned,done){
+ const safe=(v,max)=>Math.max(0,Math.min(max,Number.isFinite(v)?v:0));
+ target=Math.max(0,Number.isFinite(target)?Math.floor(target):0);infoTotal=Math.max(0,Number.isFinite(infoTotal)?infoTotal:0);
+ const total=Math.max(1,3*target+infoTotal);
+ const completed=safe(infoDone,infoTotal)+safe(firstChecked,target)+safe(scanned,target)+safe(done,target);
+ const value=Math.min(total,completed);
+ return {total,value,percent:Math.floor(value/total*10000)/100};
+}
 function travelPrepCounts(target,done,saved,existing,missing,failed){return {target,done,saved,existing,missing,failed,complete:done===target&&missing===0&&failed===0&&saved+existing===target};}
 function validPrepReceipt(x){return !!x&&Number.isFinite(x.at)&&x.at>0&&x.at<=Date.now()+60000&&typeof x.message==='string'&&x.message.length<=300&&['research','sources','photos'].every(k=>typeof x[k]==='string'&&x[k].length<=700)&&['history','update'].every(k=>x[k]===undefined||typeof x[k]==='string'&&x[k].length<=700);}
 let travelInfoSteps=()=>[],travelPrepStatus=async()=>null,refreshTravelPrep=()=>{},startUnifiedUpdate=()=>{pendingUnified=true;},pendingUnified=false;
 function initOfflinePhotoPanel(){
  const $=id=>document.getElementById(id),root=$('offline-photo-panel');if(!root||root.dataset.ready)return;root.dataset.ready='1';
- const scope=$('offline-photo-scope'),area=$('offline-photo-area'),go=$('offline-photo-go'),stop=$('offline-photo-stop'),status=$('offline-photo-summary'),result=$('offline-photo-result'),bar=$('offline-photo-progress');let job=null,resumeApproved=false,starting=false;
+ const scope=$('offline-photo-scope'),area=$('offline-photo-area'),go=$('offline-photo-go'),stop=$('offline-photo-stop'),status=$('offline-photo-summary'),result=$('offline-photo-result'),bar=$('offline-photo-progress'),phaseBar=$('prep-phase-progress'),progressPanel=$('prep-progress-panel'),progressLabel=$('prep-progress-label'),phaseLabel=$('prep-phase-label');let job=null,resumeApproved=false,starting=false;
  const main=window.CASTLES||[],extra=[...(window.CASTLE_PREMIUM_DATA||[]),...(window.CASTLE_DIRECTORY_DATA||[])];
  for(const name of [...new Set([...main,...extra].filter(c=>c.group!==3&&c.area).map(c=>c.area))].sort((a,b)=>a.localeCompare(b,'ja'))){const o=el('option',name);o.value=name;area.append(o);}
  const related=$('travel-prep-related'),depth=$('offline-photo-depth'),mapInclude=$('travel-prep-maps-include'),oldInclude=$('travel-prep-old-include');
@@ -535,25 +543,26 @@ function initOfflinePhotoPanel(){
  async function refreshReadiness(){updateNetwork();try{const x=await travelPrepStatus();if(x){$('travel-prep-app').textContent='アプリ本体：'+(x.app||'未確認');$('travel-prep-freshness').textContent='配信情報：'+pretty(x.research?.publishedAt)+' ／ 最終一括情報確認：'+pretty(x.research?.lastOK)+' ／ 公式出典収集：'+pretty(x.sources?.checkedAt);if(x.sources?.totals){const n=x.sources.totals;$('travel-prep-freshness').textContent+='（取得失敗 '+(n.unavailable||0)+'件、変更 '+(n.changed||0)+'件）';}}}catch{$('travel-prep-app').textContent='アプリ保存状況を確認できません。';}
  try{const e=await navigator.storage?.estimate?.();if(e&&Number.isFinite(e.quota)&&Number.isFinite(e.usage)){const mb=n=>(n/1048576).toFixed(1)+' MB';$('travel-prep-capacity').textContent='ブラウザの使用量：'+mb(e.usage)+' ／ 推定残り '+mb(Math.max(0,e.quota-e.usage))+'（端末全体の空き容量とは異なります）';}else $('travel-prep-capacity').textContent='この端末では保存容量の推定値を取得できません。';}catch{$('travel-prep-capacity').textContent='保存容量を確認できません。';}}
  const previous=readReceipt();if(previous){$('prep-live-status').textContent='前回：'+pretty(previous.at);$('travel-prep-last').textContent='前回の一括保存：'+pretty(previous.at)+' ／ '+previous.message;for(const k of ['research','sources','photos','history','update'])if(previous[k])$('travel-prep-'+k).textContent='前回：'+previous[k];}
- async function refresh(){const token=++refreshGeneration,selected=pool();$('offline-photo-area-label').hidden=scope.value!=='area';$('travel-prep-photo-controls').hidden=!include.checked&&!historyInclude.checked;$('offline-photo-target').textContent=selected.length+'地点を対象に更新'+(include.checked?'（写真・資料を保存）':'');updateNetwork();if(!include.checked)return;status.textContent='写真の保存記録を確認中…';try{const s=await caches.open(archiveName),keys=new Set((await s.keys()).map(r=>r.url));if(token!==refreshGeneration)return;missingRows=selected.filter(c=>!keys.has(imageKey(c)));const n=selected.length-missingRows.length;const gallery=[...keys].filter(k=>k.startsWith(new URL('__castle_saved_gallery__/',archiveBase).href)).length;status.textContent='写真保存済み '+n+' / '+selected.length+'地点';$('prep-stored-detail').textContent='追加写真・案内図・歴史資料画像：端末全体で '+gallery+'枚';shown=60;drawMissing();}catch{if(token===refreshGeneration){status.textContent='写真の保存状況を確認できません。';missingRows=[];$('travel-prep-missing-count').textContent='保存状態は未確認です。';$('travel-prep-missing-list').replaceChildren();$('travel-prep-missing-more').hidden=true;}}}
+ async function refresh(){if(job||starting)return;const token=++refreshGeneration,selected=pool();$('offline-photo-area-label').hidden=scope.value!=='area';$('travel-prep-photo-controls').hidden=!include.checked&&!historyInclude.checked;$('offline-photo-target').textContent=selected.length+'地点を対象に更新'+(include.checked?'（写真・資料を保存）':'');updateNetwork();if(!include.checked)return;status.textContent='写真の保存記録を確認中…';try{const s=await caches.open(archiveName),keys=new Set((await s.keys()).map(r=>r.url));if(token!==refreshGeneration||job||starting)return;missingRows=selected.filter(c=>!keys.has(imageKey(c)));const n=selected.length-missingRows.length;const gallery=[...keys].filter(k=>k.startsWith(new URL('__castle_saved_gallery__/',archiveBase).href)).length;status.textContent='写真保存済み '+n+' / '+selected.length+'地点';$('prep-stored-detail').textContent='追加写真・案内図・歴史資料画像：端末全体で '+gallery+'枚';shown=60;drawMissing();}catch{if(token===refreshGeneration){status.textContent='写真の保存状況を確認できません。';missingRows=[];$('travel-prep-missing-count').textContent='保存状態は未確認です。';$('travel-prep-missing-list').replaceChildren();$('travel-prep-missing-more').hidden=true;}}}
  function busy(on){scope.disabled=on;area.disabled=on;include.disabled=on;historyInclude.disabled=on;related.disabled=on;depth.disabled=on;mapInclude.disabled=on;oldInclude.disabled=on;stop.hidden=!on;updateNetwork();}
  go.onclick=async()=>{
-  if(job||starting)return;starting=true;let owned=null;go.disabled=true;result.textContent='';bar.hidden=false;bar.removeAttribute('value');$('prep-live-status').textContent='更新・保存を開始しています…';try{await new Promise(r=>setTimeout(r,0));if(autoPhotoController){autoPhotoController.abort();for(let i=0;i<40&&photoBusy;i++)await new Promise(r=>setTimeout(r,100));}if(job)return;if(photoBusy){result.textContent='別の写真取得が終了していません。再試行できます。';$('prep-live-status').textContent='写真取得の終了待ち';return;}
+  if(job||starting)return;starting=true;++refreshGeneration;let owned=null;go.disabled=true;result.textContent='';progressPanel.hidden=false;bar.hidden=false;bar.removeAttribute('value');phaseBar.removeAttribute('value');progressLabel.textContent='全体の進捗：準備中';phaseLabel.textContent='保存領域・通信状態を確認中';$('prep-live-status').textContent='更新・保存を開始しています…';try{await new Promise(r=>setTimeout(r,0));if(autoPhotoController){autoPhotoController.abort();for(let i=0;i<40&&photoBusy;i++)await new Promise(r=>setTimeout(r,100));}if(job)return;if(photoBusy){result.textContent='別の写真取得が終了していません。再試行できます。';$('prep-live-status').textContent='写真取得の終了待ち';return;}
   if(!explicitPrepAllowed(navigator)){result.textContent='通信状態・データ節約設定を確認してください。Wi-Fi推奨です。';$('prep-live-status').textContent='通信条件により停止';return;}
   const selected=pool(),targets=include.checked?selected:[],wanted=Number(depth.value)||1,mapsOn=include.checked&&mapInclude.checked,oldOn=include.checked&&oldInclude.checked;poolIds=new Set(selected.map(c=>String(c.id)));const historyKeys=historyInclude.checked?historySelection():new Set();
   // The labeled action is approval; a second native confirm can be suppressed in a PWA.
   resumeApproved=false;
-  savePrefs();const ctrl=new AbortController();job=owned=ctrl;photoBusy=true;busy(true);bar.hidden=false;bar.max=3+2*targets.length+(historyInclude.checked?1:0);bar.value=0;
-  let done=0,saved=0,existing=0,missing=0,failed=0,errors=0,info=[],reload=false,reloadVersion='',galleryIncomplete=false,scanned=0,haltReason='',appStage='アプリ確認中',photoStage=targets.length?'保存済み写真を確認中':'写真は省略';
+  savePrefs();const ctrl=new AbortController();job=owned=ctrl;photoBusy=true;busy(true);bar.hidden=false;bar.max=3+3*targets.length+(historyInclude.checked?1:0);bar.value=0;
+  let done=0,saved=0,existing=0,missing=0,failed=0,errors=0,info=[],reload=false,reloadVersion='',galleryIncomplete=false,scanned=0,firstChecked=0,firstBatchReady=0,phase='prepare',phaseDone=0,phaseTotal=0,phaseName='準備',haltReason='',appStage='アプリ確認中',photoStage=targets.length?'保存済み写真を確認中':'写真は省略';
   $('travel-prep-research').textContent='取得中';$('travel-prep-sources').textContent='取得中';$('travel-prep-update').textContent='確認中';$('travel-prep-history').textContent=historyInclude.checked?'取得中':'今回は省略';$('travel-prep-photos').textContent=targets.length?'取得中':'今回は省略';$('offline-photo-include').disabled=true;
   const cancel=()=>ctrl.abort('通信切断・通信条件変更');
   window.addEventListener('offline',cancel,{once:true,signal:ctrl.signal});
   const conn=navigator.connection||navigator.mozConnection||navigator.webkitConnection;conn?.addEventListener?.('change',()=>{if(!explicitPrepAllowed(navigator))cancel();},{signal:ctrl.signal});
   try{
-   const steps=travelInfoSteps(),historyOn=historyInclude.checked;let stepDone=0;bar.max=Math.max(1,steps.length+2*targets.length+(historyOn?1:0));
-   const progress=()=>bar.value=Math.min(bar.max,stepDone+scanned+done);
-   const report=(id,message,finished)=>{const row=$('travel-prep-'+id);if(row)row.textContent=message;if(id==='update')appStage=message;if(finished){stepDone++;progress();}};
-   result.textContent='';$('prep-live-status').textContent='代表写真を優先して取得中…';const startedAt=Date.now(),startStats=window.CASTLE_MEDIA_NETWORK.stats();let savedLive=0,lastPaint=0,storedReady=false;const targetIds=new Set(targets.map(photoIdentity)),storedIds=new Set(),freshIds=new Set();const live=()=>{const now=Date.now();if(now-lastPaint<250)return;lastPaint=now;const stats=window.CASTLE_MEDIA_NETWORK.stats(),seconds=Math.max(1,(now-startedAt)/1000);$('prep-live-status').textContent=appStage+' ／ '+photoStage+' '+scanned+'/'+targets.length+'照合・'+done+'/'+targets.length+'処理 ／ 新規画像 '+savedLive+'枚 ／ '+((stats.bytes-startStats.bytes)/1048576).toFixed(1)+' MB'+(seconds>=10?' ／ '+Math.round(savedLive*60/seconds)+'枚/分':'');$('prep-transfer-detail').textContent='API '+(stats.api-startStats.api)+'回 ／ 画像通信 '+(stats.image-startStats.image)+'回 ／ 待ち '+stats.queued+'件 ／ 重複照合省略 '+(stats.merged-startStats.merged)+'件';if(storedReady)status.textContent='写真保存済み '+storedIds.size.toLocaleString('ja-JP')+' / '+targets.length.toLocaleString('ja-JP')+'地点（新規 '+freshIds.size+'地点）';if(haltReason)$('prep-live-status').textContent+=' ／ '+haltReason;};document.addEventListener('castle-guide-photo-saved',e=>{const id=e.detail?.id;if(!targetIds.has(id))return;savedLive++;if(e.detail?.representative){if(!storedIds.has(id))freshIds.add(id);storedIds.add(id);}lastPaint=0;live();},{signal:ctrl.signal});const ticker=setInterval(live,1000);ctrl.signal.addEventListener('abort',()=>clearInterval(ticker),{once:true});
+   const steps=travelInfoSteps(),historyOn=historyInclude.checked,infoTotal=steps.length+(historyOn?1:0),stepProgress=new Map();
+   const setPhase=(kind,name,n=0,max=0)=>{phase=kind;phaseName=name;phaseDone=n;phaseTotal=max;};
+   const progress=()=>{const q=travelPrepProgress(targets.length,infoTotal,[...stepProgress.values()].reduce((a,b)=>a+b,0),firstChecked+firstBatchReady,scanned,done);bar.max=q.total;bar.value=q.value;progressLabel.textContent='全体の処理進捗：'+q.percent.toFixed(2)+'%（成功・未照合・失敗を含む）';if(phaseTotal>0){phaseBar.max=phaseTotal;phaseBar.value=Math.min(phaseTotal,phaseDone);phaseLabel.textContent=phaseName+'：'+phaseDone+' / '+phaseTotal;}else{phaseBar.removeAttribute('value');phaseLabel.textContent=phaseName+'…';}};
+   const report=(id,message,finished)=>{const row=$('travel-prep-'+id);if(row)row.textContent=message;if(id==='update')appStage=message;if(finished)stepProgress.set(id,1);else if(id==='history'){const m=String(message).match(/歴史資料\s+(\d+)\/(\d+)件/);if(m&&Number(m[2])>0)stepProgress.set(id,Math.min(1,Number(m[1])/Number(m[2])));}progress();};
+   result.textContent='';$('prep-live-status').textContent='代表写真を優先して取得中…';const startedAt=Date.now(),startStats=window.CASTLE_MEDIA_NETWORK.stats();let savedLive=0,lastPaint=0,storedReady=false;const targetIds=new Set(targets.map(photoIdentity)),storedIds=new Set(),freshIds=new Set();const live=()=>{const now=Date.now();if(now-lastPaint<250)return;lastPaint=now;progress();const stats=window.CASTLE_MEDIA_NETWORK.stats(),seconds=Math.max(1,(now-startedAt)/1000);$('prep-live-status').textContent=appStage+' ／ '+photoStage+' ／ 先行確認 '+Math.min(targets.length,firstChecked+firstBatchReady)+'/'+targets.length+'・詳細確認 '+scanned+'/'+targets.length+'・詳細処理 '+done+'/'+targets.length+' ／ 新規画像 '+savedLive+'枚 ／ '+((stats.bytes-startStats.bytes)/1048576).toFixed(1)+' MB'+(seconds>=10?' ／ '+Math.round(savedLive*60/seconds)+'枚/分':'');$('prep-transfer-detail').textContent='API '+(stats.api-startStats.api)+'回 ／ 画像通信 '+(stats.image-startStats.image)+'回 ／ 待ち '+stats.queued+'件 ／ 重複照合省略 '+(stats.merged-startStats.merged)+'件';if(storedReady)status.textContent='写真保存済み '+storedIds.size.toLocaleString('ja-JP')+' / '+targets.length.toLocaleString('ja-JP')+'地点（新規 '+freshIds.size+'地点）';if(haltReason)$('prep-live-status').textContent+=' ／ '+haltReason;};document.addEventListener('castle-guide-photo-saved',e=>{const id=e.detail?.id;if(!targetIds.has(id))return;savedLive++;if(e.detail?.representative){if(!storedIds.has(id))freshIds.add(id);storedIds.add(id);}lastPaint=0;live();},{signal:ctrl.signal});const ticker=setInterval(live,1000);ctrl.signal.addEventListener('abort',()=>clearInterval(ticker),{once:true});
    // App installation, information and media run independently; no waiting on a service worker.
    const tasks=[...steps];
    if(historyOn)tasks.push({id:'history',run:(signal,onProgress)=>window.CASTLE_HISTORY_LIBRARY?.syncPack({keys:historyKeys,signal,onProgress,limit:200})});
@@ -563,33 +572,34 @@ function initOfflinePhotoPanel(){
    updateTask.then(rows=>{const x=rows.find(r=>r.ok&&r.reload&&r.version);if(!x||ctrl.signal.aborted)return;reload=true;reloadVersion=x.version;result.textContent='新版を適用しています。保存済みデータは維持し、残りの取得は新版で続けます。';$('prep-live-status').textContent='新版に切り替え中';try{sessionStorage.setItem('castle-unified-sync-return',JSON.stringify({version:x.version,until:Date.now()+120000}));}catch{}ctrl.abort('新版の適用');location.replace('./');}).catch(()=>{});
    const otherTasks=tasks.filter(s=>s.id!=='update');const infoTask=Promise.all([updateTask,runTravelInfoSteps(otherTasks,ctrl.signal,report)]).then(rows=>rows.flat());
    const photoTask=(async()=>{
-    if(!targets.length)return;
+    if(!targets.length){setPhase('info','最新情報・歴史資料を取得中');return;}
+    setPhase('prepare','保存領域の確認');
     const store=await prepWait(caches.open(archiveName),ctrl.signal,15000),state=await prepWait(readState(store),ctrl.signal,15000),keys=await prepWait(store.keys(),ctrl.signal,15000),keySet=new Set(keys.map(r=>r.url)),gIndex=galleryIndex(keys),now=Date.now();let halt=false,extraSaved=0,extraShort=0,deferred=0,mapSaved=0,mapMissing=0,mapCovered=0,oldSaved=0,oldDated=0,oldCandidate=0,oldMissing=0,checkpoint=Promise.resolve(),lastCheckpoint=Date.now();const saveCheckpoint=()=>{lastCheckpoint=Date.now();checkpoint=checkpoint.then(()=>prepWait(saveState(store,state),ctrl.signal,15000)).catch(()=>{});return checkpoint;};state.oldChecks=state.oldChecks&&typeof state.oldChecks==='object'?state.oldChecks:{};state.mapChecks=state.mapChecks&&typeof state.mapChecks==='object'?state.mapChecks:{};
     for(const c of targets)if(keySet.has(imageKey(c)))storedIds.add(photoIdentity(c));storedReady=true;lastPaint=0;live();
     const reportPhotos=()=>{$('travel-prep-photos').textContent=done+' / '+targets.length+'地点：代表 新規 '+saved+'・既存 '+existing+'・未照合 '+missing+'・失敗 '+failed+'／追加画像 '+extraSaved+'枚・不足 '+extraShort+'地点'+(deferred?'／再照合待ち '+deferred:'')+(mapsOn?'／案内図 新規 '+mapSaved+'枚・保存あり '+mapCovered+'地点・未確認 '+mapMissing:'')+(oldOn?'／昔の資料 新規 '+oldSaved+'枚・年代あり '+oldDated+'地点・候補 '+oldCandidate+'地点・未確認 '+oldMissing:'');live();};
     // Save vetted representatives immediately, then scan and download one small group at a time.
     photoStage='確認済みの代表写真を先行保存';lastPaint=0;live();
-    const curated=targets.filter(c=>!keySet.has(imageKey(c))&&curatedPhoto(c));
-    for(let i=0;i<curated.length&&!ctrl.signal.aborted;i+=2){const rows=curated.slice(i,i+2);await Promise.allSettled(rows.map(async c=>{const v=curatedPhoto(c);if(await storePhotoRecord(c,v.f,v.kind,store,ctrl.signal,true)){keySet.add(imageKey(c));delete state.attempts[photoIdentity(c)];}}));}
+    const curated=targets.filter(c=>!keySet.has(imageKey(c))&&curatedPhoto(c));if(curated.length)setPhase('curated','確認済み写真の先行保存',0,curated.length);
+    for(let i=0;i<curated.length&&!ctrl.signal.aborted;i+=2){const rows=curated.slice(i,i+2);await Promise.allSettled(rows.map(async c=>{const v=curatedPhoto(c);if(await storePhotoRecord(c,v.f,v.kind,store,ctrl.signal,true)){keySet.add(imageKey(c));delete state.attempts[photoIdentity(c)];}}));phaseDone=Math.min(curated.length,i+rows.length);lastPaint=0;live();}
     // First collect one verified representative for each selected site. Expensive galleries
     // are a separate pass so they cannot prevent hundreds of easy photos from saving.
-    let firstChecked=0,firstFailures=0,lastFirstError='';
+    let firstFailures=0,lastFirstError='';
     foregroundMedia.add(ctrl.signal);
     try{
      for(let start=0;start<targets.length&&!ctrl.signal.aborted&&!halt;start+=24){
-      const rows=targets.slice(start,start+24),todo=rows.filter(c=>!keySet.has(imageKey(c)));
+      const rows=targets.slice(start,start+24),todo=rows.filter(c=>!keySet.has(imageKey(c))),batchIds=new Set(rows.filter(c=>keySet.has(imageKey(c))).map(photoIdentity));firstBatchReady=batchIds.size;setPhase('first','代表写真：今回の照合・保存',firstBatchReady,rows.length);
       photoStage='代表写真を優先取得 '+firstChecked+'/'+targets.length;lastPaint=0;live();
       if(todo.length){
        try{
         const out=await quickRepresentativeBatch(todo,ctrl.signal,async(c,f,kind)=>{
          const written=await storePhotoRecord(c,f,kind,store,ctrl.signal,true);
          if(!written&&!await readSavedPhoto(c,store))return false;
-         keySet.add(imageKey(c));storedIds.add(photoIdentity(c));delete state.attempts[photoIdentity(c)];lastPaint=0;live();return true;
+         keySet.add(imageKey(c));storedIds.add(photoIdentity(c));batchIds.add(photoIdentity(c));firstBatchReady=batchIds.size;phaseDone=firstBatchReady;delete state.attempts[photoIdentity(c)];lastPaint=0;live();return true;
         });
         if(out.warnings.length){lastFirstError=out.warnings[out.warnings.length-1];firstFailures+=out.warnings.length;}else firstFailures=0;
        }catch(e){if(ctrl.signal.aborted)break;lastFirstError=String(e?.message||e).slice(0,120);firstFailures++;if(photoRateLimited(e)||/quota/i.test(String(e?.name)+' '+lastFirstError)||firstFailures>=5){halt=true;haltReason='代表写真の取得を停止：'+lastFirstError;}}
       }
-      firstChecked+=rows.length;photoStage='代表写真の優先照合 '+firstChecked+'/'+targets.length+(lastFirstError?' ／ 直近の失敗：'+lastFirstError:'');lastPaint=0;live();
+      if(ctrl.signal.aborted)break;firstChecked+=rows.length;firstBatchReady=0;phaseDone=rows.length;photoStage='代表写真の優先照合 '+firstChecked+'/'+targets.length+(lastFirstError?' ／ 直近の失敗：'+lastFirstError:'');lastPaint=0;live();
       if(firstChecked>=120)foregroundMedia.delete(ctrl.signal);
       if(firstChecked%120===0)await saveCheckpoint();
      }
@@ -597,7 +607,7 @@ function initOfflinePhotoPanel(){
     await saveCheckpoint();
     // Deep collection remains enabled at the original chosen quality.
     for(let groupStart=0;groupStart<targets.length&&!halt&&!ctrl.signal.aborted;groupStart+=24){
-    const group=targets.slice(groupStart,groupStart+24),pending=[];photoStage='保存済み写真を確認中';
+    const group=targets.slice(groupStart,groupStart+24),pending=[];photoStage='保存済み写真を確認中';setPhase('scan','詳細確認：今回の地点',0,group.length);
     for(let offset=0;offset<group.length&&!ctrl.signal.aborted;offset+=8){
      const checks=await prepWait(Promise.all(group.slice(offset,offset+8).map(async c=>{
       const id=photoIdentity(c),rep=keySet.has(imageKey(c))?await readSavedPhoto(c,store):null;
@@ -613,11 +623,11 @@ function initOfflinePhotoPanel(){
       return {c,has:!!rep,photoReady,mapReady,oldReady,photoDeferred,maps:maps.length,olds:olds.length,dated:dated.length};
      })),ctrl.signal,30000);
      for(const x of checks){if(x.mapReady&&x.oldReady&&(x.photoReady||x.photoDeferred)){if(x.has){if(freshIds.has(photoIdentity(x.c)))saved++;else existing++;if(!x.photoReady)extraShort++;}else missing++;if(!x.photoReady)deferred++;if(mapsOn){if(x.maps)mapCovered++;else mapMissing++;}if(oldOn){if(x.dated)oldDated++;else if(x.olds)oldCandidate++;else oldMissing++;}done++;}else pending.push(x.c);}
-     scanned+=checks.length;progress();live();if(offset%64===0)await new Promise(r=>setTimeout(r,0));
+     scanned+=checks.length;phaseDone+=checks.length;progress();live();if(offset%64===0)await new Promise(r=>setTimeout(r,0));
     }
     photoStage='追加写真・案内図・古写真を取得中';progress();reportPhotos();
     for(let offset=0;offset<pending.length&&!halt&&!ctrl.signal.aborted;offset+=40){
-     const batch=pending.slice(offset,offset+40);let seeds=new Map();
+     const batch=pending.slice(offset,offset+40);let seeds=new Map();setPhase('deep','追加写真・古写真・案内図：今回の地点',0,batch.length);lastPaint=0;live();
      try{seeds=await prefetchPhotoBatch(batch,ctrl.signal,c=>!keySet.has(imageKey(c))&&!(Number.isFinite(state.attempts[photoIdentity(c)])&&now-state.attempts[photoIdentity(c)]<RETRY));}catch(e){if(ctrl.signal.aborted)break;if(/429|503|maxlag|ratelimited/i.test(String(e?.message))){halt=true;haltReason='提供元の通信制限：'+String(e?.message||e).slice(0,90);break;}}
      let cursor=0;
      const work=async()=>{while(!halt&&!ctrl.signal.aborted&&cursor<batch.length&&explicitPrepAllowed(navigator)){
@@ -641,23 +651,24 @@ function initOfflinePhotoPanel(){
        const settled=await Promise.allSettled(jobs),failure=settled.find(x=>x.status==='rejected');if(failure)throw failure.reason;
        errors=0;
       }catch(e){if(ctrl.signal.aborted)return;if(counted)extraShort++;else failed++;errors++;if(/quota|429|503|maxlag|ratelimited/i.test(String(e?.name)+' '+String(e?.message))||errors>=5){halt=true;haltReason='取得を停止：'+String(e?.message||e).slice(0,100);}}
-      done++;progress();reportPhotos();if(done%5===0||Date.now()-lastCheckpoint>3000)saveCheckpoint();
+      done++;phaseDone++;progress();reportPhotos();if(done%5===0||Date.now()-lastCheckpoint>3000)saveCheckpoint();
      }};
      await Promise.all(Array.from({length:6},work));await saveCheckpoint();
     }
     }
     await saveCheckpoint();galleryIncomplete=extraShort>0||mapMissing>0||oldMissing>0||oldCandidate>0;reportPhotos();if(done<targets.length)$('travel-prep-photos').textContent+='（未処理 '+(targets.length-done)+'地点、次回続きから）';if(haltReason)$('travel-prep-photos').textContent+=' ／ '+haltReason;
    })();
-   const settled=await Promise.allSettled([infoTask,photoTask]);info=settled[0].status==='fulfilled'?settled[0].value:[];if(settled[1].status==='rejected')$('travel-prep-photos').textContent=(ctrl.signal.aborted?'中止：':'写真の保存に失敗：'+String(settled[1].reason?.message||settled[1].reason).slice(0,100)+'。')+'保存済みは維持。';
+   const settled=await Promise.allSettled([infoTask,photoTask.then(x=>{setPhase('info','残りの情報取得');progress();return x;})]);info=settled[0].status==='fulfilled'?settled[0].value:[];if(settled[1].status==='rejected')$('travel-prep-photos').textContent=(ctrl.signal.aborted?'中止：':'写真の保存に失敗：'+String(settled[1].reason?.message||settled[1].reason).slice(0,100)+'。')+'保存済みは維持。';
    const updated=info.find(x=>x.id==='update'&&x.ok&&x.reload);reload=!!updated;reloadVersion=updated?.version||'';
    const infoOK=info.length===tasks.length&&steps.length===3&&info.every(x=>x.ok);
    const photoOK=settled[1].status==='fulfilled'&&travelPrepCounts(targets.length,done,saved,existing,missing,failed).complete&&!galleryIncomplete;
    result.textContent=ctrl.signal.aborted?'中断：'+(typeof ctrl.signal.reason==='string'?ctrl.signal.reason:'停止しました')+'。取得済み情報は端末に保持しています。':infoOK&&photoOK?'選択した更新・保存を確認しました。':(haltReason?haltReason+'。':'')+'一部未取得・未照合の項目があります。各項目の結果を確認してください。';
+   progress();phaseBar.max=1;phaseBar.value=infoOK&&photoOK?1:0;phaseLabel.textContent=ctrl.signal.aborted?'中断・保存済みデータは保持':infoOK&&photoOK?'すべての取得・保存を確認':'処理終了・未取得項目あり';
    if(reload&&!ctrl.signal.aborted)result.textContent+=' 新版は保存済みです。アプリを開き直すと適用されます。';$('prep-live-status').textContent=ctrl.signal.aborted?'中断・保存済みデータを保持':infoOK&&photoOK?'更新・保存完了':'取得結果は詳細で確認できます';
 
-  }catch(e){result.textContent='更新・保存を続行できません：'+String(e?.message||e).slice(0,140)+'。保存済みデータは維持します。';$('prep-live-status').textContent='処理を停止しました。再試行できます。';}
+  }catch(e){result.textContent='更新・保存を続行できません：'+String(e?.message||e).slice(0,140)+'。保存済みデータは維持します。';$('prep-live-status').textContent='処理を停止しました。再試行できます。';phaseBar.max=1;phaseBar.value=0;phaseLabel.textContent='処理停止';}
   finally{receipt();ctrl.abort();job=null;photoBusy=false;busy(false);}
- }catch(e){result.textContent='開始できません：'+String(e?.message||e).slice(0,140)+'。再試行できます。';$('prep-live-status').textContent='開始エラー';}finally{if(owned&&job===owned){owned.abort();job=null;photoBusy=false;busy(false);}starting=false;if(!job){if(!owned)bar.hidden=true;updateNetwork();Promise.allSettled([refresh(),refreshReadiness(),initPhotoStatus()]);}}
+ }catch(e){result.textContent='開始できません：'+String(e?.message||e).slice(0,140)+'。再試行できます。';$('prep-live-status').textContent='開始エラー';}finally{if(owned&&job===owned){owned.abort();job=null;photoBusy=false;busy(false);}starting=false;if(!job){if(!owned){bar.hidden=true;progressPanel.hidden=true;}updateNetwork();Promise.allSettled([refresh(),refreshReadiness(),initPhotoStatus()]);}}
  };
  stop.onclick=()=>job?.abort('利用者が中止');scope.onchange=area.onchange=include.onchange=historyInclude.onchange=related.onchange=depth.onchange=mapInclude.onchange=oldInclude.onchange=()=>{savePrefs();refresh();};$('offline-photo-check').onclick=()=>{refresh();refreshReadiness();};refreshTravelPrep=()=>{refresh();refreshReadiness();};for(const ev of ['online','offline'])window.addEventListener(ev,updateNetwork);(navigator.connection||navigator.mozConnection||navigator.webkitConnection)?.addEventListener?.('change',updateNetwork);
  // Switching tabs or closing the dialog must not cancel a user-approved download.

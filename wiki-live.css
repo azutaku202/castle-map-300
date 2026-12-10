@@ -58,3 +58,6 @@
 
 /* Preview loading, error recovery and local-image visibility. */
 .ed-photo-area .wiki-photo-image{display:block;min-width:0}.ed-photo-area .wiki-photo img{display:block;max-width:100%;width:100%;height:auto;min-height:1px;object-fit:contain}.ed-photo-area .wiki-image-error{display:block;padding:14px;line-height:1.6;background:var(--surface);border-radius:10px}.ed-photo-preview .ed-note{display:block;margin:6px 0;overflow-wrap:anywhere}.ed-photo-preview>.wiki-btn:not([hidden]){display:block;width:100%;min-height:44px;margin-top:6px}.ed-photo-preview>[hidden]{display:none!important}
+
+/* Actual work progress, with a second gauge for small active batches. */
+#travel-prep-dialog .prep-progress-panel{margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--text)}#travel-prep-dialog .prep-progress-label{font-size:.85rem;font-weight:700;margin:0 0 5px;font-variant-numeric:tabular-nums}#travel-prep-dialog #offline-photo-progress,#travel-prep-dialog #prep-phase-progress{display:block;width:100%;height:14px;accent-color:var(--accent);margin:0 0 10px}#travel-prep-dialog .prep-progress-note{font-size:.75rem;line-height:1.4;margin:0;color:var(--muted)}#travel-prep-dialog .prep-progress-panel[hidden],#travel-prep-dialog progress[hidden]{display:none!important}
