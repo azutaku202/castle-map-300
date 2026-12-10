@@ -5,9 +5,16 @@ on:
     paths:
       - app.js
       - tools/lecture-voice-build.cjs
+      - tools/lecture-voice-run.cjs
       - tools/lecture-voice-publish.cjs
       - .github/workflows/lecture-voice-alternates.yml
   workflow_dispatch:
+    inputs:
+      narrators:
+        description: 'Optional comma-separated approved narrator IDs; empty = every alternate'
+        required: false
+        type: string
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -26,6 +33,8 @@ jobs:
           node-version: '22'
       - name: Include every reviewed alternate narrator
         id: matrix
+        env:
+          VOICE_NARRATOR_FILTER: ${{ inputs.narrators || '' }}
         run: echo "matrix=$(node tools/lecture-voice-build.cjs --plan-alternates)" >> "$GITHUB_OUTPUT"
   render:
     needs: plan
@@ -85,15 +94,9 @@ jobs:
           VOICE_PART: ${{ matrix.part }}
         run: |
           set -euo pipefail
-          count=$(node -e 'const {inventory}=require("./tools/lecture-voice-build.cjs"); console.log(Math.ceil(inventory().filter((_,i)=>i%2===Number(process.env.VOICE_PART)).length/Number(process.env.VOICE_BATCH_SIZE)))')
-          for ((batch=0; batch<count; batch++)); do
-            export VOICE_BATCH_INDEX="$batch"
-            missing=$(node tools/lecture-voice-build.cjs --missing-prior "$VOICE_PREVIOUS" "$VOICE_PART" 2)
-            if [ "$missing" -eq 0 ]; then continue; fi
-            node tools/lecture-voice-build.cjs "$RUNNER_TEMP/voice-output" "$VOICE_PART" 2
-            node tools/lecture-voice-publish.cjs "$RUNNER_TEMP/voice-output/packs" "$VOICE_PART" 2
-          done
+          node tools/lecture-voice-run.cjs "$RUNNER_TEMP/voice-output" "$VOICE_PART" 2
       - name: Verify exact current published inventory
+        if: always() && steps.coverage.outcome == 'success'
         shell: bash
         run: |
           set -euo pipefail
