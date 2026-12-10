@@ -1,127 +1,56 @@
 {
-  "base": "580af8c32e018b95c291ec9f7e2c0141f84faa2d",
-  "version": "10.2.34",
-  "authored": 72,
-  "figures": 72,
-  "atlas": 19,
-  "scenes": 910,
-  "lectures": 179,
-  "cues": 2735,
-  "sourceBatches": [
-    "lecture-support/authored-candidate.json",
-    "lecture-support/editorial-batch-001-007.json",
-    "lecture-support/editorial-batch-008-013.json",
-    "lecture-support/editorial-batch-015-023.json",
-    "lecture-support/editorial-batch-015-024.json",
-    "lecture-support/editorial-batch-024-030.json",
-    "lecture-support/editorial-batch-025-035.json",
-    "lecture-support/editorial-batch-026-030.json",
-    "lecture-support/editorial-batch-032-037.json",
-    "lecture-support/editorial-batch-036-040.json",
-    "lecture-support/editorial-batch-041-045.json",
-    "lecture-support/editorial-batch-041-048.json",
-    "lecture-support/editorial-batch-046-052.json",
-    "lecture-support/editorial-batch-major-006.json",
-    "lecture-support/expanded-scripts.json",
-    "lecture-support/editorial-batch-049-058.json",
-    "lecture-support/editorial-batch-053-058.json",
-    "lecture-support/editorial-batch-chugoku-005.json"
-  ],
-  "sourceCommit": "580af8c32e018b95c291ec9f7e2c0141f84faa2d",
+  "base": "ff7ca072a46802eaa3a3183daaba51ae65f3310e",
+  "version": "10.2.38",
+  "authored": 100,
+  "scenes": 600,
+  "atlas": 29,
   "estimatedSeconds": [
     224,
-    345
+    301
   ],
   "durationReview": [
-    [
-      24,
-      232
-    ],
-    [
-      25,
-      233
-    ],
-    [
-      26,
-      234
-    ],
-    [
-      27,
-      224
-    ],
-    [
-      28,
-      229
-    ],
-    [
-      29,
-      232
-    ],
-    [
-      30,
-      232
-    ],
-    [
-      33,
-      231
-    ],
-    [
-      34,
-      230
-    ],
-    [
-      36,
-      239
-    ],
-    [
-      37,
-      229
-    ],
-    [
-      38,
-      234
-    ],
-    [
-      39,
-      236
-    ],
-    [
-      40,
-      232
-    ],
-    [
-      43,
-      239
-    ],
-    [
-      44,
-      236
-    ],
-    [
-      46,
-      235
-    ],
-    [
-      49,
-      230
-    ],
-    [
-      50,
-      227
-    ],
-    [
-      57,
-      236
-    ],
-    [
-      59,
-      237
-    ],
-    [
-      68,
-      239
-    ]
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40,
+    43,
+    44,
+    46,
+    49,
+    50,
+    57,
+    59,
+    68,
+    72,
+    74,
+    76,
+    78,
+    79,
+    81
   ],
-  "selectionPolicy": "prefer source-reviewed candidate (current notices separated), then source-reviewed, then source-informed; ties prefer more references then longer text. Originals retained.; later additions preserve the verified release narration for overlapping castles, new castles prefer source-reviewed status, reference count and length.",
-  "alternatives": 28
+  "voiceInventory": 179,
+  "changedVoiceSignatureInputs": 28,
+  "filmMode": "automatic scene selection, progress, year labels, optional all-materials mode, reduced-motion support",
+  "validation": [
+    "100 detailed scripts compiled; all 29 atlas diagrams mounted",
+    "72 existing active entries unchanged; 28 changed narration inputs",
+    "caption and reading-dictionary inventory checks passed",
+    "JavaScript syntax and original manifest checked; new release integrity recalculated"
+  ],
+  "unverified": [
+    "actual device/browser playback",
+    "28 new audio files and measured lengths",
+    "individual historical final review",
+    "continued 100 castles"
+  ]
 }
