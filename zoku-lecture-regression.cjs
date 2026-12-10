@@ -41,3 +41,5 @@ for(const x of secondPack.castles){const c=compiledCastles[x.number];assert.equa
 const odawara=compiled.find(x=>x.id==="odawara-1590");assert.equal(odawara.frames.map(f=>f.text).join(""),secondPack.additionalBattleDrafts.find(x=>x.id==="odawara-1590").frames.map(f=>f.text).join(""));
 assert.equal(secondAudit.counts.adopted,22);assert.equal(secondAudit.conversationRecovery.boshin.reported,66);assert.equal(secondAudit.conversationRecovery.general.reported,51);
 console.log("PASS: second compilation: 21 castle drafts and Odawara full narration retained");
+
+const wave=JSON.parse(fs.readFileSync('lecture-support/longform-wave-001.json','utf8'));for(const e of wave.episodes){const b=compiled.find(x=>x.id===e.id);assert.equal(b.frames.map(f=>f.text).join(''),e.frames.map(f=>f.text).join(''));assert.ok(b.frames.reduce((n,f)=>n+Array.from(f.text).length,0)>=4000);assert.equal(b.editorialStatus,'source-informed-longform-draft');}console.log('PASS: independently authored longform battle scripts installed');
