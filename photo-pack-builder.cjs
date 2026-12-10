@@ -25,21 +25,21 @@ global.__CASTLE_PACK_BUILD__=true;require('./wiki-live.js');const api=CASTLE_PHO
 const targets=[...new Map([...api.selectPhotoPack(CASTLES,[...CASTLE_PREMIUM_DATA,...CASTLE_DIRECTORY_DATA],'all','',api.photoIdentity),...CASTLE_MUSEUM_LAYER.catalogue().filter(c=>c?.id!=null&&c.name)].map(c=>[api.photoIdentity(c),c])).values()];
 const filename=path.join(output,'index.json'),stateFile=path.join(output,'builder-state.json');
 fs.mkdirSync(output,{recursive:true});let index=fs.existsSync(filename)?JSON.parse(fs.readFileSync(filename,'utf8')):{schema:1,packs:[]},state=fs.existsSync(stateFile)?JSON.parse(fs.readFileSync(stateFile,'utf8')):{checked:{}};
-if(state.revision!==4){state.checked={};state.alternateChecked={};state.galleryChecked={};state.revision=4;}state.alternateChecked=state.alternateChecked||{};state.galleryChecked=state.galleryChecked||{};const covered=verifyIndex(index,output);let total=index.packs.reduce((n,p)=>n+p.bytes,0),buffer=[],size=2,saved=0,processed=0;
+if(state.revision!==5){state.checked={};state.alternateChecked={};state.galleryChecked={};state.revision=5;}state.alternateChecked=state.alternateChecked||{};state.galleryChecked=state.galleryChecked||{};verifyIndex(index,output);const targetById=new Map(targets.map(c=>[api.photoIdentity(c),c])),covered=new Set();for(const p of index.packs){for(const row of JSON.parse(fs.readFileSync(path.join(output,p.path),'utf8'))){const c=targetById.get(row.id);if(c&&row.representative===true&&api.validRepresentative(c,row))covered.add(row.id);}}let total=index.packs.reduce((n,p)=>n+p.bytes,0),buffer=[],size=2,saved=0,processed=0;
 const saveIndex=()=>{index.updatedAt=new Date().toISOString();index.target=targets.length;index.covered=covered.size;atomic(filename,encode(index));atomic(stateFile,encode(state));};
-function flush(){if(!buffer.length){saveIndex();return;}const x=shard(buffer);if(total+x.b.length>MAX_TOTAL)throw Error('Publisher storage budget reached');atomic(path.join(output,x.info.path),x.b);index.packs.push(x.info);total+=x.b.length;for(const id of x.info.ids)covered.add(id);buffer=[];size=2;saveIndex();}
+function flush(){if(!buffer.length){saveIndex();return;}const x=shard(buffer);if(total+x.b.length>MAX_TOTAL)throw Error('Publisher storage budget reached');atomic(path.join(output,x.info.path),x.b);index.packs.push(x.info);total+=x.b.length;for(const row of buffer)if(row.representative===true)covered.add(row.id);buffer=[];size=2;saveIndex();}
 function appendRecord(x){const n=encode(x).length+1;if(size+n>MAX_SHARD||buffer.length>=100)flush();if(total+size+n>MAX_TOTAL)throw Error('Publisher storage budget reached');buffer.push(x);size+=n;saved++;return true;}
 async function add(c,f,kind,signal){
  const id=api.photoIdentity(c);if(covered.has(id)||buffer.some(r=>r.id===id))return true;
  const data=await api.thumbnailData(f,signal),x={id,at:Date.now(),kind,representative:true,f:{...f,data}};
- if(!api.validSavedPhoto(c,x))throw Error('Invalid or unlicensed photo');
+ if(!api.validRepresentative(c,x))throw Error('Invalid, unrelated or unlicensed photo');
  return appendRecord(x);
 }
 function due(st,id,now,age){return !Number.isFinite(st[id])||now-st[id]>=age;}
 function ordered(list,st){return list.sort((a,b)=>(Number(st[api.photoIdentity(a)])||0)-(Number(st[api.photoIdentity(b)])||0));}
 function recordsFor(ids){const records=new Map();for(const p of index.packs){if(!p.ids.some(id=>ids.has(id)))continue;for(const row of JSON.parse(fs.readFileSync(path.join(output,p.path),'utf8'))){if(!ids.has(row.id))continue;const list=records.get(row.id)||[];list.push(row);records.set(row.id,list);}}return records;}
 async function gatherGallery(c,rows,signal){
- const cache=new Map(),id=api.photoIdentity(c),rep=rows.find(x=>x.representative===true);if(!rep)return false;
+ const cache=new Map(),id=api.photoIdentity(c),rep=rows.find(x=>x.representative===true&&api.validRepresentative(c,x));if(!rep)return false;
  for(const row of rows)cache.set(row.representative?api.imageKey(c):api.galleryKey(c,row.f),row);
  const store={match:async key=>{const x=cache.get(String(key));return x?new Response(JSON.stringify(x)):undefined;},put:async(key,response)=>{const x=await response.json();if(!api.validSavedPhoto(c,x))throw Error('Invalid gallery record');if(cache.has(String(key)))return;const row={...x,representative:false};appendRecord(row);cache.set(String(key),row);}};
  const seed=(await api.prefetchPhotoBatch([c],signal,()=>false)).get(id);if(!seed?.p)return false;
@@ -52,7 +52,7 @@ async function gatherGallery(c,rows,signal){
  console.log('Pack coverage',covered.size,'of',targets.length,'; selected',queue.length);
  for(let i=0;i<queue.length&&!blocked&&requests<170&&total<MAX_TOTAL;i+=20){
   const batch=queue.slice(i,i+20),ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),180000);
-  try{const r=await api.quickRepresentativeBatch(batch,ctrl.signal,(c,f,kind)=>add(c,f,kind,ctrl.signal),s=>console.log(s));if(!ctrl.signal.aborted&&!blocked)for(const c of batch)state.checked[api.photoIdentity(c)]=Date.now();if(r.warnings.length)console.log('Warnings',r.warnings.slice(0,4));processed+=batch.length;}
+  try{const r=await api.quickRepresentativeBatch(batch,ctrl.signal,(c,f,kind)=>add(c,f,kind,ctrl.signal),s=>console.log(s));if(!ctrl.signal.aborted&&!blocked&&!r.warnings.length)for(const c of batch)state.checked[api.photoIdentity(c)]=Date.now();if(r.warnings.length)console.log('Warnings',r.warnings.slice(0,4));processed+=batch.length;}
   catch(e){console.log('Batch incomplete:',String(e?.message||e));if(api.photoRateLimited(e)||/budget/i.test(String(e)))blocked=true;}finally{clearTimeout(timer);ctrl.abort();flush();}
  }
  const alternate=ordered(targets.filter(c=>!covered.has(api.photoIdentity(c))&&Number.isFinite(state.checked[api.photoIdentity(c)])&&due(state.alternateChecked,api.photoIdentity(c),now,86400000)),state.alternateChecked).slice(0,30);
