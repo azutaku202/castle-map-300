@@ -5,6 +5,7 @@ on:
     paths:
       - app.js
       - tools/lecture-voice-build.cjs
+      - tools/lecture-voice-publish.cjs
       - tools/castle-lecture-studio.cjs
       - tools/biography-lecture-studio.cjs
       - tools/castle-lecture-seeds.json
@@ -72,6 +73,9 @@ jobs:
           path: ${{ runner.temp }}/voice-output/packs/*.json
           if-no-files-found: error
           retention-days: 2
+      - name: Publish completed partition immediately
+        continue-on-error: true
+        run: node tools/lecture-voice-publish.cjs "$RUNNER_TEMP/voice-output/packs" "${{ matrix.part }}" 8
   publish:
     needs: render
     runs-on: ubuntu-latest
@@ -128,7 +132,8 @@ jobs:
           cp "$RUNNER_TEMP/voice-index.json" "$p/index.json"
           cp "$RUNNER_TEMP/duration-audit.json" "$p/duration-audit.json"
           printf '%s\n' 'VOICEVOX:ずんだもん（ノーマル）' '音源利用規約 https://www.zunko.jp/con_ongen_kiyaku.html' 'VOICEVOX https://voicevox.hiroshiba.jp/' > "$p/VOICE-CREDIT.txt"
-          git -C "$p" add packs index.json duration-audit.json VOICE-CREDIT.txt
+          node tools/lecture-voice-publish.cjs --catalog "$p"
+          git -C "$p" add packs index.json duration-audit.json VOICE-CREDIT.txt availability.json
           if ! git -C "$p" diff --cached --quiet; then
             git -C "$p" commit -m 'Publish verified Zundamon lecture audio packs'
             git -C "$p" push origin HEAD:refs/heads/castle-lecture-audio-v1

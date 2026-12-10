@@ -695,3 +695,17 @@ dialog[data-primary-screen][open]>.dialog-title{position:sticky;top:0;background
 #history-library-dialog .hl-player-controls .hl-player-time{grid-column:1/-1;text-align:right;margin:0;font-variant-numeric:tabular-nums;font-size:14px}
 #history-library-dialog .hl-player-controls input[type=range]{grid-column:1/-1;width:100%;min-height:38px;margin:0}
 @media(max-width:400px){#history-library-dialog .hl-player-controls{grid-template-columns:repeat(4,minmax(0,1fr))}#history-library-dialog .hl-player-controls button:first-child{grid-column:1/-1;min-height:48px;font-size:16px}}
+
+/* Unified voice and offline lesson manager. */
+#history-library-dialog .hl-voice-manager{min-width:0;display:grid;gap:10px}
+#history-library-dialog .hl-voice-summary{display:grid;gap:4px;padding:12px;border:1px solid #b2c2d2;border-radius:10px;background:#edf3f8;color:#243b51;font-size:14px}
+#history-library-dialog .hl-voice-summary strong{font-size:18px}
+#history-library-dialog .hl-voice-manager-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#history-library-dialog .hl-voice-manager-controls input[type=search]{grid-column:1/-1}
+#history-library-dialog .hl-voice-manager-controls button,#history-library-dialog .hl-voice-manager-controls select,#history-library-dialog .hl-voice-manager-controls input{min-width:0;min-height:44px;box-sizing:border-box}
+#history-library-dialog .hl-voice-manager progress{width:100%;height:16px}
+#history-library-dialog .hl-voice-rows{display:grid;gap:5px}
+#history-library-dialog .hl-voice-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,.9fr);align-items:center;gap:8px;border-bottom:1px solid #d3dee8;padding:6px 0}
+#history-library-dialog .hl-voice-title{text-align:left;white-space:normal;overflow-wrap:anywhere;min-height:44px}
+#history-library-dialog .hl-voice-state{font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+@media(max-width:400px){#history-library-dialog .hl-voice-row{grid-template-columns:minmax(0,1fr)}#history-library-dialog .hl-voice-state{padding:0 6px 5px}}
