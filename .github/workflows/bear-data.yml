@@ -2,7 +2,7 @@ name: Collect official bear observations
 on:
   push:
     branches: [main]
-    paths: ['bear-data-collector.cjs', '.github/workflows/bear-data.yml']
+    paths: ['bear-data-collector.cjs', 'bear-range-import.py', '.github/workflows/bear-data.yml']
   workflow_dispatch:
   schedule:
     - cron: '25 0,12 * * *'
@@ -18,7 +18,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: bear-data-collector.cjs
+          sparse-checkout: |
+            bear-data-collector.cjs
+            bear-range-import.py
           sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
@@ -27,6 +29,8 @@ jobs:
         run: |
           node bear-data-collector.cjs --selftest
           curl -fsSL --max-time 30 https://raw.githubusercontent.com/azutaku202/castle-map-300/castle-bear-data-v1/bear-data.json -o bear-data.json || rm -f bear-data.json
+          python3 bear-range-import.py "$RUNNER_TEMP/bear-range.csv" || rm -f "$RUNNER_TEMP/bear-range.csv"
+          if [ -f "$RUNNER_TEMP/bear-range.csv" ]; then export BEAR_RANGE_CSV="$RUNNER_TEMP/bear-range.csv"; fi
           node bear-data-collector.cjs bear-data.json
       - name: Publish independent lightweight feed
         uses: actions/github-script@v7
