@@ -5,7 +5,7 @@ const EXTRA_CATALOG=[...(window.CASTLE_PREMIUM_DATA||[]),...(window.CASTLE_DIREC
 const validExtra=c=>Number.isFinite(c.lat)&&Number.isFinite(c.lon);
 const EUROPE_LOCALITIES=["イニシュモア島","ウィンザー","ウォリック","エディンバラ","カーフィリー","カナーヴォン","コンウィ","ドーヴァー","ハーレック","ロンドン","ヨーク","フェラーラ","アンドリア","ナポリ","ヴェローナ","ローマ","イーモラ","ミラノ","サン・レーオ","アッシジ","ポルトヴェネレ","エルバ島ポルトフェッラーイオ","タリン","ハイデンライヒシュタイン","フォルヒテンシュタイン","ヴェルフェン","ザルツブルク","ラウンスドルフ","マーストリヒト","ナフプリオ周辺","ナフプリオ","ミキネス","ロドス島リンドス","ミストラ（スパルタ近郊）","ロドス島ロードス","パトモス島","ドゥブロヴニク","サンマリノ市","ヴェトー","ベリンツォーナ","マリエフレッド","グラナダ","コカ","シグエンサ","セゴビア","ベルモンテ（クエンカ県）","アビラ","コルドバ","トレド","スピシュスケー・ポドフラジエ","リュブリャナ","ベオグラード","プラハ","チェスキー・クルムロフ","ヘルシンゲル","ヒレレズ","アイゼナハ","コーブルク","ハイデルベルク","カウプ","ヴィーアシェム","ブラウバッハ","コッヘム","バート・ホンブルク","ニュルンベルク","ローテンブルク","イスタンブール","オスロ","ブダペスト","ヘルシンキ","アンジェ","アンボワーズ","ヴィトレ","レ・ザンドリ","シノン","タラスコン","マルセイユ沖イフ島","フジェール","モン・サン・ミシェル","エグ・モルト","カルカソンヌ","ヴィディン","ニャスヴィシュ","ディナン","ゲント","マルボルク","リスボン","シントラ","オビドス","バレッタ","リガ","ヴィリニュス","ファドゥーツ","フネドアラ","ブラン","ヴィアンデン","ルクセンブルク市","カザン","ヴェリーキー・ノヴゴロド","モスクワ"];
 const placeJP=c=>c.group===3?(EUROPE_LOCALITIES[c.id-201]||c.name):c.place;
-const VERSION='10.1.58';
+const VERSION='10.1.59';
 const FEATURES={prefFill:'訪問済み都道府県を塗りつぶす',prefAuto:'城の訪問記録から都道府県を自動判定',accessInfo:'公式案内・交通評価を表示',accessColors:'アクセス評価でピンを色分け',cluster:'密集ピンをまとめる（文字なし）',favoriteRings:'お気に入りを強調',rememberMap:'前回の地図位置を記憶',visitHistory:'再訪問・日付履歴',fieldInfo:'登城口・スタンプ・御城印情報',photos:'写真の縮小保存',historyMore:'歴史・文化財調査の案内',tripPlans:'旅行コース・予算・持ち物',extraStats:'訪問統計・カレンダー',record:'城巡り記録（御城印・スタンプ・メモ・予定）',nearby:'近くの名城（直線距離）',facilities:'関連資料館・博物館',materials:'歴史資料・発掘報告書',prep:'登城前の公式情報確認',journal:'達成率・記録一覧・訪問計画',largePins:'大きなピン',doubleZoom:'ダブルタップ・ダブルクリック拡大',countryBorders:'国境を表示',prefBorders:'都道府県境を表示',showScale:'縮尺を表示',visitColors:'訪問済みの色分け',directDetail:'城をタップして直接詳細を開く',hideFiltersFull:'全画面時は絞り込みボタンを省略',startFull:'起動時から全画面',hideSearchFull:'全画面時は検索欄も隠す',strongBorders:'境界線を濃くする',visitTicks:'訪問済みのチェックマーク',contrastMap:'海と陸の色をはっきりさせる',motionEffects:'アニメーション・御城印風の演出'};const PREF='shiro.archive.options.v4';let prefs={prefFill:true,prefAuto:true,accessInfo:true,accessColors:false,cluster:false,favoriteRings:true,rememberMap:true,visitHistory:true,fieldInfo:true,photos:false,historyMore:true,tripPlans:true,extraStats:true,record:true,nearby:true,facilities:true,materials:true,prep:true,journal:true,largePins:false,doubleZoom:true,countryBorders:true,prefBorders:true,showScale:true,visitColors:true,directDetail:false,hideFiltersFull:true,startFull:false,hideSearchFull:false,strongBorders:false,visitTicks:true,contrastMap:false,motionEffects:true};let filters={favorite:false,plan:false,noStamp:false,noGojoin:false,area:'',kind:'',access:''};let detailId=null;
 const DEFAULT_PREFS={...prefs};
 const PREF_NAMES=["北海道","青森県","岩手県","宮城県","秋田県","山形県","福島県","茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県","新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県","三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県","鳥取県","島根県","岡山県","広島県","山口県","徳島県","香川県","愛媛県","高知県","福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県","沖縄県"];const RESEARCH=window.CASTLE_RESEARCH||{};
@@ -691,8 +691,8 @@ initModeHub($,clearGesture,dismissMapSearch,setMapTools);
  const K={castle:"城郭",battle:"古戦場",historic:"史跡",museum:"資料館"},WP={ja:"https://ja.wikipedia.org",en:"https://en.wikipedia.org"},base=new URL("./",location.href),prefix=new URL("__castle_history_article__/",base).href,cacheName="castle-history-library-v1:"+base.href,MAX=100000,MAXTOTAL=80*1024*1024,BATCH=40,MAX_BATCH=200;
  let batchSizes=null,batchTotal=0;let rows=[],byKey=new Map(),saved=new Set(),store=null,opening=null,mode="course",current=null,limit=60,busy=false,ctrl=null;
  let marks=new Set();try{marks=new Set(JSON.parse(localStorage.getItem("castle-history-marks")||"[]"));}catch{}
- const d=el("dialog",null,"history-library");d.id="history-library-dialog";d.setAttribute("aria-label","歴史を深く学ぶ");const head=el("header",null,"hl-head");head.append(el("h2","歴史を深く学ぶ"),btn("閉じる",()=>d.close()));const nav=el("nav",null,"hl-nav"),status=el("p","","hl-note"),body=el("div",null,"hl-body");status.setAttribute("role","status");d.append(head,nav,status,body);document.body.append(d);
- const tabs={course:"通史講座",library:"歴史資料",saved:"保存済み",audit:"情報の充実度"},buttons={};for(const [k,t] of Object.entries(tabs)){buttons[k]=btn(t,()=>switchTo(k));nav.append(buttons[k]);}
+ const d=el("dialog",null,"history-library");d.id="history-library-dialog";d.setAttribute("aria-label","歴史の学習室");const head=el("header",null,"hl-head");head.append(el("h2","歴史の学習室"),btn("閉じる",()=>d.close()));const nav=el("nav",null,"hl-nav"),status=el("p","","hl-note"),body=el("div",null,"hl-body");status.setAttribute("role","status");d.append(head,nav,status,body);document.body.append(d);
+ const tabs={course:"学ぶ",library:"史跡・資料",saved:"保存済み",audit:"収録状況"},buttons={};for(const [k,t] of Object.entries(tabs)){buttons[k]=btn(t,()=>switchTo(k));nav.append(buttons[k]);}
  const q=el("input");q.type="search";q.placeholder="城名・人物・歴史用語";q.setAttribute("aria-label","歴史資料検索");q.maxLength=120;
  const region=el("select"),kind=el("select"),quality=el("select");region.setAttribute("aria-label","地域");kind.setAttribute("aria-label","種類");quality.setAttribute("aria-label","情報充実度");kind.append(opt("","全種類"),...Object.entries(K).map(([k,t])=>opt(k,t)));quality.append(opt("","すべて"),opt("sourced","出典付き歴史解説"),opt("missing","歴史解説・出典不足"),opt("mark","しおり"));
  const say=t=>status.textContent=t,online=()=>navigator.onLine!==false,keyURL=k=>prefix+encodeURIComponent(k);
@@ -780,13 +780,36 @@ initModeHub($,clearGesture,dismissMapSearch,setMapTools);
  function renderList(){current=null;body.replaceChildren();const filters=el("div",null,"hl-filter");filters.append(q,region,kind,quality);body.append(filters);const rs=filtered();body.append(el("p",rs.length.toLocaleString("ja-JP")+"件 ／ 出典付き解説 "+rs.filter(r=>r.history&&r.historySource).length+"件 ／ 本文保存 "+rs.filter(r=>saved.has(r.key)).length+"件","hl-note"));
  if(mode==="library"){const actions=el("div",null,"hl-actions"),queue=rs.filter(r=>r.qid&&!saved.has(r.key));actions.append(net("選択範囲の参考記事を一括保存（最大40件）",async()=>{const keys=new Set(filtered().map(r=>r.key));if(!confirm("照合済み候補から最大40件の本文を取得します。Wi-Fi接続を確認してください。"))return;const result=await syncPack({keys,onProgress:say});say(result.status);}),stop(),el("p","登録識別子付き未保存候補："+queue.length+"件。識別子なしは個別照合。端末保存上限80MB。","hl-note"));body.append(actions);}
  const list=el("div",null,"hl-list");for(const r of rs.slice(0,limit)){const b=btn("",()=>detail(r.key),"hl-row");b.append(el("strong",r.name),el("span",r.area+"・"+K[r.kind]),el("small",(r.history&&r.historySource?"出典付き歴史解説":r.history?"出典未確認の解説":r.kind==="museum"?"施設情報":"台帳情報")+(saved.has(r.key)?" ／ 本文保存済み":"")));list.append(b);}if(!rs.length)list.append(el("p","一致する地点なし。検索条件を変更してください。"));if(rs.length>limit)list.append(btn("さらに表示",()=>{limit+=60;renderList();}));body.append(list);refresh();}
- function course(){body.replaceChildren(el("p","教科書の時代の流れから、城・史跡・人物の個別資料につなげます。全講座は同梱、通信不要。","hl-note"));for(const [i,L] of lessons.entries()){const a=el("details",null,"hl-section");a.append(el("summary",(i+1)+". "+L[0]+" — "+L[1]),el("p",L[2]),el("p",L[3]));const b=el("details");b.append(el("summary","理解度チェック："+L[4]),el("p",L[5]));a.append(b);const actions=el("div",null,"hl-actions");for(const k of L[6])actions.append(btn(k,()=>{q.value=k;region.value="";kind.value="";quality.value="";switchTo("library");}));a.append(actions,link("参考：国立歴史民俗博物館の総合展示","https://www.rekihaku.ac.jp/exhibitions/"));body.append(a);}body.append(el("p","講座は一般学習用の書き下ろし概説です。個別の史実は各地点の資料・出典で確認してください。","hl-note"));}
+
+ const COURSE_GROUPS=["歴史の入り口","原始・古代","武士の時代","戦国・天下統一","江戸時代","近代・現代"],COURSE_REFS=[["国立歴史民俗博物館・総合展示","https://www.rekihaku.ac.jp/exhibitions/"],["国立歴史民俗博物館・先史・古代","https://www.rekihaku.ac.jp/exhibitions/room1/"],["国立歴史民俗博物館・中世","https://www.rekihaku.ac.jp/exhibitions/room2/"],["国立歴史民俗博物館・近世","https://www.rekihaku.ac.jp/exhibitions/room3/"],["国立公文書館・デジタル展示一覧","https://www.archives.go.jp/exhibition/past.html"],["国立公文書館・徳川家康関係資料","https://www.archives.go.jp/exhibition/digital/ieyasu/data.html"],["国立歴史民俗博物館・近代","https://www.rekihaku.ac.jp/exhibitions/room5/"],["国立歴史民俗博物館・現代","https://www.rekihaku.ac.jp/exhibitions/room6/"],["国立国会図書館・近代日本人の肖像","https://www.ndl.go.jp/portrait/index.html"],["国立国会図書館・日本国憲法の制定年表","https://www.ndl.go.jp/constitution/etc/history.html"]],COURSE_KEY="castle-history-classroom-v1";
+ function courseProgress(raw,list){const ids=new Set(list.map(l=>l.id));return {read:[...new Set(Array.isArray(raw?.read)?raw.read.filter(x=>ids.has(x)):[])],correct:[...new Set(Array.isArray(raw?.correct)?raw.correct.filter(x=>ids.has(x)):[])],last:ids.has(raw?.last)?raw.last:""};}
+ function courseResume(p,list){return list.find(l=>l.id===p.last&&!p.read.includes(l.id))||list.find(l=>!p.read.includes(l.id))||list.find(l=>l.id===p.last)||list[0];}
+ let study=courseProgress(null,lessons),studyNotice="";try{study=courseProgress(JSON.parse(localStorage.getItem(COURSE_KEY)||"null"),lessons);}catch{}
+ function saveStudy(){try{localStorage.setItem(COURSE_KEY,JSON.stringify(study));studyNotice="";}catch{studyNotice="端末に進捗を保存できません。現在の画面内で学習を続けられます。";}}
+ function markStudy(id,correct=false){if(!study.read.includes(id))study.read.push(id);if(correct&&!study.correct.includes(id))study.correct.push(id);saveStudy();}
+ function studyHeading(){const p=el("progress");p.max=lessons.length;p.value=study.read.length;p.setAttribute("aria-label","講座の読了進捗");const line=el("div",null,"hl-study-progress");line.append(el("strong","学習進捗 "+study.read.length+" / "+lessons.length+" 講座"),el("small","確認問題 正解 "+study.correct.length+" / "+lessons.length),p);if(studyNotice)line.append(el("p",studyNotice,"hl-note"));return line;}
+ function studySearch(name){q.value=name;region.value="";kind.value="";quality.value="";switchTo("library");const exact=rows.filter(r=>norm(r.name)===norm(name));if(exact.length===1)detail(exact[0].key);}
+ function studyLesson(id){const i=lessons.findIndex(l=>l.id===id),L=lessons[i];if(!L)return course();study.last=id;saveStudy();body.replaceChildren();const top=el("div",null,"hl-study-top");top.append(btn("‹ 講座一覧",course),el("span",(i+1)+" / "+lessons.length+" 講座"));body.append(top);
+  const head=el("section",null,"hl-study-title");head.append(el("p",COURSE_GROUPS[L.unit]+" ／ "+L.period,"hl-note"),el("h2",L.title));body.append(head);
+  const section=(name,t)=>{const b=el("section",null,"hl-study-reading");b.append(el("h3",name),el("p",t));body.append(b);};
+  section("まず知る",L.overview);section("なぜ変わった？",L.change);section("史跡・城を訪れるとき",L.visit);
+  const terms=el("details",null,"hl-section hl-study-fold");terms.append(el("summary","用語を確認する"));const dl=el("dl");for(const [name,t] of L.terms)dl.append(el("dt",name),el("dd",t));terms.append(dl);body.append(terms);
+  const quiz=el("section",null,"hl-study-quiz");quiz.append(el("h3","確認問題"),el("p",L.question));const feedback=el("p",study.correct.includes(id)?"正解済み。復習できます。":"","hl-study-feedback");feedback.setAttribute("role","status");const options=el("div",null,"hl-study-choices");
+  L.choices.forEach((t,k)=>{const b=btn(t,()=>{for(const n of options.children){n.removeAttribute("aria-pressed");n.classList.remove("hl-quiz-correct","hl-quiz-retry");}b.setAttribute("aria-pressed","true");if(k===L.answer){b.classList.add("hl-quiz-correct");markStudy(id,true);feedback.textContent="正解。"+L.explain;}else{b.classList.add("hl-quiz-retry");feedback.textContent="もう一度考えてみよう。上の説明を読み返してみてください。";}});options.append(b);});quiz.append(options,feedback);body.append(quiz);
+  const nav=el("div",null,"hl-study-bottom");if(i>0)nav.append(btn("前の講座",()=>studyLesson(lessons[i-1].id)));nav.append(btn(i===lessons.length-1?"読了・一覧に戻る":"読了・次の講座へ",()=>{markStudy(id);if(i+1<lessons.length)studyLesson(lessons[i+1].id);else course();},"hl-study-primary"));body.append(nav);
+  const related=el("details",null,"hl-section hl-study-fold");related.append(el("summary","関連する城・史跡・人物を調べる"));const sites=el("div",null,"hl-actions");for(const name of L.sites)sites.append(btn(name,()=>studySearch(name)));related.append(sites);if(L.people.length){const people=el("div",null,"hl-actions");for(const name of L.people)people.append(btn(name,()=>{if(window.CASTLE_PEOPLE?.open)window.CASTLE_PEOPLE.open(name);else studySearch(name);}));related.append(el("p","関係人物","hl-note"),people);}
+  if(window.CASTLE_GUIDE?.openAtlas)related.append(btn("歴史年表・勢力地図",()=>window.CASTLE_GUIDE.openAtlas()));body.append(related);
+  const source=el("details",null,"hl-section hl-study-fold");source.append(el("summary","学習の参考資料（通信時）"),el("p","講座は基本事項の書き下ろし概説です。展示・史料の詳細や研究上の論点は原典を確認してください。","hl-note"));for(const n of L.sources){const [title,url]=COURSE_REFS[n],p=el("p");p.append(link(title,url));source.append(p);}body.append(source);body.scrollTop=0;
+ }
+ function course(){current=null;body.replaceChildren();const intro=el("section",null,"hl-study-home");intro.append(el("h2","日本の歴史を最初から"),el("p","年号を暗記する前に、出来事がつながる理由を知る。旧石器時代から現代まで、1講座ずつ学べます。","hl-note"),studyHeading());const next=courseResume(study,lessons);if(next)intro.append(btn(study.read.length===lessons.length?"復習する： "+next.title:study.last||study.read.length?"続きから： "+next.title:"最初から学ぶ",()=>studyLesson(next.id),"hl-study-primary"));intro.append(el("p","全講座・確認問題は通信不要。途中からでも自由に読めます。","hl-note"));body.append(intro);
+  const list=el("section",null,"hl-study-list");list.append(el("h3","時代から選ぶ"));for(const [u,title] of COURSE_GROUPS.entries()){const group=lessons.filter(l=>l.unit===u);if(!group.length)continue;const fold=el("details",null,"hl-section hl-study-fold");fold.append(el("summary",title+"　"+group.filter(l=>study.read.includes(l.id)).length+"/"+group.length));for(const L of group){const b=btn("",()=>studyLesson(L.id),"hl-study-row");b.append(el("span",L.period),el("strong",L.title),el("small",study.read.includes(L.id)?(study.correct.includes(L.id)?"読了・正解":"読了"):"未読"));fold.append(b);}list.append(fold);}body.append(list);body.scrollTop=0;}
+
  function report(){return {schema:1,total:rows.length,records:rows.map(r=>({key:r.key,name:r.name,area:r.area,kind:r.kind,gaps:r.gaps,historySource:r.historySource,timelineSource:r.timelineSource,sources:r.sources,qid:r.qid,savedReference:saved.has(r.key)}))};}
  function audit(){body.replaceChildren(el("h3","実データから不足項目を集計"),el("p","個別解説・年表・出典・訪問情報等を区別します。台帳登録やWikipedia保存を公式確認済みとは数えません。","hl-note"));const metrics=el("div",null,"hl-metrics");for(const [k,t] of Object.entries(K)){const rs=rows.filter(r=>r.kind===k),a=el("div",null,"hl-section");a.append(el("strong",t+" "+rs.length+"件"),el("p","不足項目あり "+rs.filter(r=>r.gaps.length).length+"件"));metrics.append(a);}body.append(metrics);const map=new Map();for(const r of rows)for(const g of r.gaps)map.set(g,(map.get(g)||0)+1);const a=el("section",null,"hl-section");a.append(el("h3","不足項目別"));for(const [k,v] of [...map].sort((x,y)=>y[1]-x[1]))a.append(el("p",k+"："+v+"件"));body.append(a,btn("全件の不足情報リストをJSON出力",()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(report(),null,2)],{type:"application/json"}));const x=el("a");x.href=u;x.download="castle-history-audit.json";document.body.append(x);x.click();x.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);}),btn("歴史情報が不足する地点を探す",()=>{q.value="";region.value="";kind.value="";quality.value="missing";switchTo("library");}));}
  function switchTo(k){mode=k;current=null;limit=60;for(const [a,b] of Object.entries(buttons))b.setAttribute("aria-pressed",String(a===k));if(k==="course")course();else if(k==="audit")audit();else renderList();body.scrollTop=0;}
  for(const n of [q,region,kind,quality])n.addEventListener(n===q?"input":"change",()=>{limit=60;let pos=null;try{pos=q.selectionStart}catch{}renderList();if(n===q){q.focus();try{if(pos!==null)q.setSelectionRange(pos,pos)}catch{}}});
- async function open(k="course"){initRows();if(!d.open)d.showModal();switchTo(k);say("同梱資料 "+rows.length+"件。通信なしで閲覧可能。");const ok=await load();if(d.open){say("同梱資料 "+rows.length+"件 ／ 保存記事 "+saved.size+"件"+(ok?"":"（追加保存領域を利用できません）"));if(!current&&["library","saved"].includes(mode))renderList();}}
- d.addEventListener("close",()=>ctrl?.abort());window.addEventListener("online",refresh);window.addEventListener("offline",refresh);$("history-library-open")?.addEventListener("click",()=>open("course"));$("history-library-prep")?.addEventListener("click",()=>{if($("travel-prep-dialog")?.open)$("travel-prep-dialog").close();if($("options")?.open)$("options").close();open("library");});window.CASTLE_HISTORY_LIBRARY={open,collect:()=>collect(window),gaps,syncPack,openSite:async(id,kind="castle")=>{await open("library");const key=kind+":"+String(id);if(byKey.has(key))await detail(key);else say("この地点の個別資料は歴史資料一覧から検索してください。");}};
+ async function open(k="course"){initRows();if(!d.open)d.showModal();switchTo(k);say(k==="course"?"オフラインで学べる日本史講座":"同梱資料 "+rows.length+"件。通信なしで閲覧可能。");const ok=await load();if(d.open){say(mode==="course"?"オフラインで学べる日本史講座":"同梱資料 "+rows.length+"件 ／ 保存記事 "+saved.size+"件"+(ok?"":"（追加保存領域を利用できません）"));if(!current&&["library","saved"].includes(mode))renderList();}}
+ d.addEventListener("close",()=>ctrl?.abort());window.addEventListener("online",refresh);window.addEventListener("offline",refresh);$("history-library-open")?.addEventListener("click",()=>open("course"));$("history-library-prep")?.addEventListener("click",()=>{if($("travel-prep-dialog")?.open)$("travel-prep-dialog").close();if($("options")?.open)$("options").close();open("library");});window.CASTLE_HISTORY_LIBRARY={open,collect:()=>collect(window),gaps,syncPack,courseInfo:()=>({total:lessons.length,read:study.read.length,correct:study.correct.length}),openSite:async(id,kind="castle")=>{await open("library");const key=kind+":"+String(id);if(byKey.has(key))await detail(key);else say("この地点の個別資料は歴史資料一覧から検索してください。");}};
 })(function collect(w){
  const out=[],seen=new Set(),s=v=>typeof v==="string"?v.trim():"",arr=v=>Array.isArray(v)?v.map(x=>typeof x==="string"?x:s(x?.name)).filter(Boolean):s(v)?[s(v)]:[],uniq=a=>[...new Set(a.filter(Boolean))],url=v=>typeof v==="string"&&/^https:\/\/[^/\s?#]+(?:[/?#]|$)/i.test(v)?v:"",real=v=>s(v)&&!/(個別あらすじ未調査|個別の出来事・人物・年代はまだ確認|^未調査$|^未確認$|^未収録$)/.test(v);
  function add(list,kind){for(const c of list||[]){if(!c?.name||c.id==null)continue;const id=String(c.id),key=kind+":"+id;if(seen.has(key))continue;seen.add(key);const g=w.CASTLE_GUIDE_ADDITIONS?.[id]||{},r=w.CASTLE_RESEARCH?.[id]||{},hist=[g,r,c].filter(x=>real(x.history)),h=hist.find(x=>url(x.historySource))||hist[0]||{},t=[g,r,c].find(x=>Array.isArray(x.timeline)&&x.timeline.some(y=>Array.isArray(y)&&s(y[0])&&s(y[1])))||{};
@@ -794,4 +817,1264 @@ initModeHub($,clearGesture,dismissMapSearch,setMapTools);
  const loc=Number.isFinite(c.lat)&&Number.isFinite(c.lon)&&Math.abs(c.lat)<=90&&Math.abs(c.lon)<=180;
  out.push({id,key,kind,name:s(c.name),area:s(c.area)||"地域不明",address:s(g.address)||s(r.address)||s(c.address)||s(c.place),era:s(c.era)||s(g.era),designation:s(c.designation)||s(c.kind)||s(c.siteCategory),history:s(h.history),historySource:url(h.historySource),timeline:(t.timeline||[]).filter(x=>Array.isArray(x)&&s(x[0])&&s(x[1])),timelineSource:url(t.timelineSource)||url(t.historySource),people:uniq([...arr(c.owners),...arr(g.owners),...arr(r.owners),...arr(c.people)]),related:uniq([...arr(c.castles),...arr(c.aliases)]),highlights:s(g.highlights)||s(r.highlights)||s(c.highlights),exhibits:s(c.exhibits),visit:s(g.visitStatus)||s(r.route)||s(g.route),hours:s(c.hours)||s(r.hours)||s(g.hours),closed:s(c.closed)||s(r.closed)||s(g.closed),fee:s(c.fee)||s(r.fee)||s(g.fee),qid,lat:loc?c.lat:null,lon:loc?c.lon:null,checked:s(g.checked)||s(r.checked)||s(c.checked),sources:uniq([h.historySource,t.timelineSource,c.official,c.source,c.positionSource,g.historySource,g.accessSource,r.historySource,r.accessSource,...arr(c.sources)].map(url))});}}
  add(w.CASTLES,"castle");add(w.CASTLE_PREMIUM_DATA,"castle");add(w.CASTLE_DIRECTORY_DATA,"castle");add(w.CASTLE_BATTLE_DIRECTORY,"battle");add(w.CASTLE_HISTORIC_SPOTS,"historic");add(w.CASTLE_MUSEUMS,"museum");return out;
-},function gaps(r){const a=[];if(r.kind==="museum"){if(!r.exhibits||/個別展示・公開条件/.test(r.exhibits))a.push("展示内容");if(!r.hours)a.push("開館時間");if(!r.closed)a.push("休館日");if(!r.fee)a.push("料金");}else{if(!r.history)a.push("個別歴史解説");else if(!r.historySource)a.push("歴史の出典");if(!r.timeline.length)a.push("個別年表");else if(!r.timelineSource)a.push("年表の出典");if(r.kind==="castle"&&!r.people.length)a.push("城主・関係人物");if(r.kind==="castle"&&!r.highlights)a.push("見どころ");if(!r.visit)a.push("訪問案内");}if(!r.sources.length)a.push("出典");if(r.lat===null)a.push("代表座標");return a;},[["史料を読む","史実と伝承を区別する","同時代の手紙、日記、命令書は出来事に近い時期の史料である。後世の軍記物や地誌も重要だが、書かれた時期や目的を確認し、当時の記録や考古資料と突き合わせる。","発掘調査では堀の断面、土層、瓦、陶磁器などから築造・改修の順序を考える。出土品の年代だけで築城年を断定することはできない。現地では現存遺構・復元建物・後世の記念碑を区別して観察しよう。","後世の軍記物だけで戦国時代の出来事を確定できるか。","できない。成立時期や著者の意図を確認し、複数の根拠を照合する。",["発掘","史跡"]],["先史・古墳時代","集落・稲作・地域の権力","縄文時代の生活は地域ごとに多様だった。弥生時代に水田稲作が広がると、土地・水の管理や集落間の関係が変化した。環濠の機能は防御だけに限らない。","大型古墳の築造には多くの人や資材を動員する組織が必要だった。墳丘の形や副葬品から地域の首長とヤマト政権の関係を検討できる。復元住居と発掘された柱穴・遺物を区別する。","古墳の大きさだけで被葬者の名前は特定できるか。","名前を特定するには文字資料など別の根拠が必要。",["吉野ヶ里","古墳","登呂"]],["古代国家と城柵","都・地方行政・対外防衛","7〜8世紀に律令制が整い、国府・郡家などを通じて地方行政が行われた。道路・駅制は情報や物資を運ぶ機能も担った。","663年の白村江の戦い後、北部九州などで防衛施設が整備された。東北の城柵には行政・軍事・交易の役割があり、戦国大名の城とは築造主体・目的が異なる。","古代の城柵は軍事施設だけか。","行政などの機能もあり、個々の施設の役割は異なる。",["多賀城","大野城","水城","大宰府"]],["武士の登場と鎌倉幕府","武家館と土地の支配","平安時代後期、地方の武士は土地・交通路の支配を通じて勢力を伸ばした。武家の居館は居住、政務、家臣との関係を維持する拠点でもあった。","源頼朝は東国を基盤に武家政権を形成した。守護・地頭を通じ武士の支配が広がる一方、朝廷や荘園領主の権利は残った。武家館では堀・土塁と周囲の街道や寺院の関係を見よう。","幕府成立後、朝廷の権力は消滅したか。","消滅していない。朝廷と幕府の権限が重なり合う支配が続いた。",["鎌倉","足利氏館","武家館"]],["室町・戦国時代","山城と地域勢力","室町幕府の統治のもとで守護が地方支配を担った。応仁・文明の乱の前後から地域の政治秩序が変化し、守護代や国衆などが競合した。地域によって過程は異なる。","山城では曲輪、堀切、竪堀、土塁が地形と結び付く。防御だけでなく、水・街道・集落・兵站も重要である。城主交代に伴う改修があるため、現在の縄張りのすべてを初代城主に帰属させない。","険しい山にある城ほど必ず強いか。","水・交通路・兵站・曲輪の構成なども関係する。",["金山城","箕輪城","小谷城","春日山城"]],["織豊政権","城郭の変化と城下町","16世紀後半の統一事業に伴い、城は軍事拠点に加えて政治的権威や領国経営を表す場として発展した。石垣、瓦葺き建物、天守が広がったが、時期と地域によって差がある。","城下町には武家屋敷、商人・職人の町、寺院、街道や水路が配置された。現在の天守が当時の建築、後世の復元、外観再現のいずれかを確認する。","築城年と今の天守の建築年は同じか。","改修や建替え、復元があるため一致するとは限らない。",["安土城","大阪城","姫路城","聚楽第"]],["江戸時代","幕藩体制と城下町の生活","1603年に徳川家康が征夷大将軍となった。幕府は大名統制の制度を整え、大名は領内の行政・財政を担った。1615年の一国一城令には例外や運用の差がある。","参勤交代、街道、海上輸送で人・物・情報が動いた。城下町の堀、街路、武家屋敷跡、港は町の歴史を知る手掛かりになる。現代の街路がすべて江戸期に由来するとは限らないので古地図と比べよう。","一国一城令で全国が一律に一国一城になったか。","例外や領国ごとの運用があった。",["江戸城","彦根城","松本城","高松城"]],["幕末・明治維新","外交と近代国家への転換","19世紀、欧米諸国の接近で幕府は沿岸防備や外交制度の見直しを迫られた。台場や西洋式要塞はこの時代の技術・防衛構想を示す。","大政奉還・王政復古の後、新政府と旧幕府側の対立は戊辰戦争に発展した。廃藩置県後、城は軍用地や公園、学校などに転用された例がある。城跡は近代都市形成の歴史も伝える。","五稜郭を戦国時代の山城と同じ視点だけで理解できるか。","幕末の対外関係、西洋式築城技術、箱館戦争の背景が必要。",["五稜郭","品川台場","会津若松","西南戦争"]],["近現代と文化財保護","残された歴史を未来へ","近代の制度整備、交通網の発達、都市の拡大、戦争は城跡や生活環境を大きく変えた。近代建築、産業遺産、戦争遺跡も歴史を考える資料である。","指定文化財であることと自由に見学できることは別である。保存のための制限、私有地、修復工事を確認し、遺構や出土品を傷つけない。新史料や発掘によって説明が更新されることにも注意する。","文化財なら必ず入れるか。","所有者や公開条件を確認する必要がある。",["資料館","博物館","戦争遺跡"]]]);
+},function gaps(r){const a=[];if(r.kind==="museum"){if(!r.exhibits||/個別展示・公開条件/.test(r.exhibits))a.push("展示内容");if(!r.hours)a.push("開館時間");if(!r.closed)a.push("休館日");if(!r.fee)a.push("料金");}else{if(!r.history)a.push("個別歴史解説");else if(!r.historySource)a.push("歴史の出典");if(!r.timeline.length)a.push("個別年表");else if(!r.timelineSource)a.push("年表の出典");if(r.kind==="castle"&&!r.people.length)a.push("城主・関係人物");if(r.kind==="castle"&&!r.highlights)a.push("見どころ");if(!r.visit)a.push("訪問案内");}if(!r.sources.length)a.push("出典");if(r.lat===null)a.push("代表座標");return a;},[
+ {
+  "id": "method",
+  "unit": 0,
+  "period": "入門",
+  "title": "歴史とは何を学ぶこと？",
+  "overview": "歴史は昔の出来事を暗記するだけでなく、なぜ社会が変わったかを考える学問です。年表は出来事の順序や関係を理解するための道具です。",
+  "change": "手紙・日記・法令などと、発掘された遺物・遺構を照らし合わせます。同時代の記録でも書き手の立場に注意が必要です。後世の軍記物や伝説は当時の記録と区別しましょう。",
+  "visit": "城跡で現存する石垣、復元建物、後世の記念碑を区別してみよう。",
+  "sites": [
+   "国立歴史民俗博物館",
+   "江戸城"
+  ],
+  "people": [],
+  "terms": [
+   [
+    "史料",
+    "過去を研究する根拠となる資料。"
+   ],
+   [
+    "遺構",
+    "過去の建物や堀などの痕跡。"
+   ]
+  ],
+  "question": "後世の軍記物だけで史実を確定できる？",
+  "choices": [
+   "できる",
+   "他の史料や遺物との照合が必要",
+   "有名な話なら正しい"
+  ],
+  "answer": 1,
+  "explain": "成立時期・目的を確認し、複数の根拠を比較します。",
+  "sources": [
+   0
+  ]
+ },
+ {
+  "id": "paleolithic",
+  "unit": 1,
+  "period": "旧石器時代",
+  "title": "人々が日本列島に暮らし始める",
+  "overview": "日本列島には数万年前から人が暮らしていました。石を打ち欠いた道具などを使い、狩猟や採集で食料を得ていました。氷期の気候や海岸線は現在と異なります。",
+  "change": "人々は資源の分布に合わせて移動しました。文字記録のない時代なので、石器の形、出土した地層、石材の産地から行動を考えます。",
+  "visit": "石器や地層を観察し、現在の国境・県境を当時の生活にそのまま当てはめないようにしよう。",
+  "sites": [
+   "岩宿遺跡",
+   "岩宿博物館"
+  ],
+  "people": [],
+  "terms": [
+   [
+    "打製石器",
+    "石を打ち欠いて作った道具。"
+   ],
+   [
+    "地層",
+    "土や堆積物が重なった層。"
+   ]
+  ],
+  "question": "旧石器時代を主に知る資料は？",
+  "choices": [
+   "新聞",
+   "江戸時代の地図",
+   "石器や発掘資料"
+  ],
+  "answer": 2,
+  "explain": "文字資料のない時代には考古資料が重要です。",
+  "sources": [
+   1
+  ]
+ },
+ {
+  "id": "jomon",
+  "unit": 1,
+  "period": "縄文時代",
+  "title": "土器と集落の時代",
+  "overview": "土器が使われ、狩猟・漁労・採集などを組み合わせた生活が営まれました。住居跡、貝塚、大きな集落も残っています。",
+  "change": "土器は食物の調理や保存に役立ちました。資源を交換する地域間の交流もありました。生活の形は時期や場所で異なり、全国一様ではありません。",
+  "visit": "復元された竪穴建物と、実際の柱穴・出土土器を見比べよう。",
+  "sites": [
+   "三内丸山遺跡",
+   "大森貝塚"
+  ],
+  "people": [],
+  "terms": [
+   [
+    "貝塚",
+    "貝殻などが積もった生活の痕跡。"
+   ],
+   [
+    "土偶",
+    "土で作った人などの形の造形物。用途には諸説がある。"
+   ]
+  ],
+  "question": "縄文時代の暮らしは全国一様だった？",
+  "choices": [
+   "いいえ、地域や時期で異なる",
+   "すべて稲作中心",
+   "すべて同じ集落"
+  ],
+  "answer": 0,
+  "explain": "環境と利用できる資源によって暮らしも異なりました。",
+  "sources": [
+   1
+  ]
+ },
+ {
+  "id": "yayoi",
+  "unit": 1,
+  "period": "弥生時代",
+  "title": "稲作が社会を変える",
+  "overview": "水田稲作や金属器が各地に広まりました。収穫物の蓄え、用水管理、集落間の関係が変化し、地域の政治的なまとまりも発展しました。",
+  "change": "土地や水を共同で使うための調整が必要になりました。環濠には区画や防御など複数の機能が考えられます。中国の史書に記された邪馬台国の所在地には議論があります。",
+  "visit": "環濠と高床倉庫は、後世の城郭との共通点・相違点を考える材料になる。",
+  "sites": [
+   "吉野ヶ里",
+   "登呂遺跡",
+   "板付遺跡"
+  ],
+  "people": [
+   "卑弥呼"
+  ],
+  "terms": [
+   [
+    "水田稲作",
+    "水を張った田で稲を育てる農業。"
+   ],
+   [
+    "環濠集落",
+    "周囲を溝で囲んだ集落。"
+   ]
+  ],
+  "question": "稲作の普及で重要になったのは？",
+  "choices": [
+   "天守の建設",
+   "土地・水・収穫物の管理",
+   "鉄道の建設"
+  ],
+  "answer": 1,
+  "explain": "農耕は資源の管理と社会の関係に影響しました。",
+  "sources": [
+   1
+  ]
+ },
+ {
+  "id": "kofun",
+  "unit": 1,
+  "period": "古墳時代",
+  "title": "古墳とヤマト政権",
+  "overview": "各地で古墳が築かれました。大型の前方後円墳や埴輪・鏡などの出土資料は、地域の有力者やその関係を考える手掛かりです。",
+  "change": "大規模な墳墓の建設には人員・資材を組織する力が必要でした。ヤマト政権は各地の有力者との関係を通じて勢力を拡大し、朝鮮半島との交流もありました。",
+  "visit": "古墳の大きさだけで被葬者の個人名は特定できない。年代・出土資料を確認しよう。",
+  "sites": [
+   "百舌鳥古墳群",
+   "古市古墳群",
+   "埼玉古墳群"
+  ],
+  "people": [],
+  "terms": [
+   [
+    "古墳",
+    "有力者などのために築かれた墳墓。"
+   ],
+   [
+    "埴輪",
+    "古墳の周囲などに並べられた焼き物。"
+   ]
+  ],
+  "question": "大型古墳から何が考えられる？",
+  "choices": [
+   "氏名が必ず分かる",
+   "天守があった",
+   "人・資材を動員する組織力"
+  ],
+  "answer": 2,
+  "explain": "個人名の特定には別の根拠が必要です。",
+  "sources": [
+   1
+  ]
+ },
+ {
+  "id": "asuka",
+  "unit": 1,
+  "period": "飛鳥時代",
+  "title": "国家の仕組みを整える",
+  "overview": "仏教が伝わり寺院が造営されました。豪族間の対立のなかで国家制度を整える動きが進み、645年の乙巳の変以後に改革が展開しました。",
+  "change": "唐や朝鮮半島諸国との外交を背景に、税・土地・役人の制度が見直されました。663年の白村江の戦いの敗戦後、九州などで防衛施設が整備されました。",
+  "visit": "大野城や水城の築造目的を、戦国大名の城との違いから考えよう。",
+  "sites": [
+   "飛鳥",
+   "大野城",
+   "水城",
+   "大宰府"
+  ],
+  "people": [
+   "中大兄皇子",
+   "中臣鎌足"
+  ],
+  "terms": [
+   [
+    "豪族",
+    "地域で力を持った有力な一族。"
+   ],
+   [
+    "白村江の戦い",
+    "663年、倭・百済復興勢力が唐・新羅側に敗れた戦い。"
+   ]
+  ],
+  "question": "大野城や水城が整備された背景は？",
+  "choices": [
+   "対外防衛",
+   "参勤交代",
+   "鉄道開通"
+  ],
+  "answer": 0,
+  "explain": "白村江の戦い後の防衛強化が重要な背景です。",
+  "sources": [
+   1
+  ]
+ },
+ {
+  "id": "nara",
+  "unit": 1,
+  "period": "710～794年",
+  "title": "奈良の都と律令国家",
+  "overview": "710年に平城京へ都が移りました。律令に基づく行政制度が整備され、役所・戸籍・税などを通じて人や物を把握しました。",
+  "change": "地方の役所や道路が中央と地方を結び、国分寺などが造営されました。税や労役の負担は生活に影響し、土地制度も変化しました。",
+  "visit": "多賀城などの城柵は軍事だけでなく行政にも関わった。天守のある近世城郭と混同しない。",
+  "sites": [
+   "平城宮跡",
+   "多賀城",
+   "大宰府",
+   "国分寺"
+  ],
+  "people": [
+   "聖武天皇"
+  ],
+  "terms": [
+   [
+    "律令",
+    "刑罰や行政に関わる法体系。"
+   ],
+   [
+    "国府",
+    "地方の国を治める役所。"
+   ]
+  ],
+  "question": "古代の城柵は軍事だけの施設？",
+  "choices": [
+   "はい",
+   "いいえ、行政などの役割もあった",
+   "観光施設だった"
+  ],
+  "answer": 1,
+  "explain": "城柵には施設によって複数の機能がありました。",
+  "sources": [
+   1
+  ]
+ },
+ {
+  "id": "heian",
+  "unit": 1,
+  "period": "794～12世紀末",
+  "title": "平安時代の貴族と武士",
+  "overview": "794年に平安京へ都が移りました。藤原氏の摂関政治や院政が展開し、仮名文字による文学などの文化も発展しました。",
+  "change": "荘園などの土地支配が複雑化し、地方の治安や領地をめぐる争いで武士の集団が成長しました。武士の台頭は一つの出来事で突然始まったものではありません。",
+  "visit": "都の邸宅・寺社と、地方の武家館・城柵の跡を比較しよう。",
+  "sites": [
+   "平安京",
+   "平泉",
+   "志波城"
+  ],
+  "people": [
+   "藤原道長",
+   "紫式部",
+   "平清盛"
+  ],
+  "terms": [
+   [
+    "荘園",
+    "公的な土地制度と異なる形で支配された領地など。"
+   ],
+   [
+    "院政",
+    "退位した天皇が政治を行う仕組み。"
+   ]
+  ],
+  "question": "武士の成長に関係したのは？",
+  "choices": [
+   "全国の城の廃止",
+   "仮名文字だけ",
+   "地方の土地支配と治安の変化"
+  ],
+  "answer": 2,
+  "explain": "土地支配と武力・治安に関わる役割が重要でした。",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "kamakura",
+  "unit": 2,
+  "period": "12世紀末～1333年",
+  "title": "鎌倉幕府と武士の政治",
+  "overview": "源頼朝は東国を基盤に鎌倉の武家政権を形成しました。1185年以後の守護・地頭の設置や1192年の将軍就任など、成立は複数の段階を経ました。",
+  "change": "御家人と幕府には奉仕と恩賞の関係があり、所領争いを裁く仕組みが整いました。朝廷や寺社などの権利も残りました。",
+  "visit": "武家館の堀・土塁や鎌倉の地形から政治拠点の特徴を考えよう。",
+  "sites": [
+   "鎌倉",
+   "足利氏館"
+  ],
+  "people": [
+   "源頼朝",
+   "北条政子",
+   "北条泰時"
+  ],
+  "terms": [
+   [
+    "御家人",
+    "鎌倉幕府と主従関係を結んだ武士。"
+   ],
+   [
+    "守護・地頭",
+    "軍事警察や土地管理などに関わる役職。"
+   ]
+  ],
+  "question": "幕府成立で朝廷は消滅した？",
+  "choices": [
+   "いいえ",
+   "はい",
+   "全国が直ちに直轄領となった"
+  ],
+  "answer": 0,
+  "explain": "複数の支配権が重なっていました。",
+  "sources": [
+   2
+  ]
+ },
+ {
+  "id": "mongol",
+  "unit": 2,
+  "period": "13世紀後半",
+  "title": "元寇と鎌倉幕府の課題",
+  "overview": "元などによる日本への侵攻が1274年と1281年に起こりました。九州北部を中心に防衛体制が整えられました。",
+  "change": "防衛費や恩賞、所領問題が幕府の課題となりました。鎌倉幕府の滅亡は元寇だけでなく、政治対立や経済的な問題も関係します。",
+  "visit": "元寇防塁の遺構から、当時の東アジアの情勢と防衛施設の関係を考えよう。",
+  "sites": [
+   "元寇防塁",
+   "博多",
+   "鷹島"
+  ],
+  "people": [
+   "北条時宗"
+  ],
+  "terms": [
+   [
+    "元寇",
+    "元などによる二度の日本への侵攻。"
+   ],
+   [
+    "防塁",
+    "侵入を防ぐため築いた防御施設。"
+   ]
+  ],
+  "question": "幕府弱体化をどう説明する？",
+  "choices": [
+   "天守がなかったから",
+   "複数の政治・経済的要因",
+   "元寇だけが原因"
+  ],
+  "answer": 1,
+  "explain": "歴史上の大きな変化には複数の要因があります。",
+  "sources": [
+   2
+  ]
+ },
+ {
+  "id": "nanbokucho",
+  "unit": 2,
+  "period": "1333～1392年",
+  "title": "南北朝と武家政権の再編",
+  "overview": "1333年に鎌倉幕府が滅亡し、後醍醐天皇による建武の新政が始まりました。足利尊氏が新たな武家政権を築き、南北二つの朝廷が並立しました。",
+  "change": "各地の武士が所領や政治的立場をめぐって争い、守護の勢力も変わりました。1392年に南北朝は合一しました。",
+  "visit": "山城、居館、吉野などの史跡をつなぎ、地域ごとの動きを見よう。",
+  "sites": [
+   "吉野",
+   "千早城",
+   "赤坂城",
+   "足利氏館"
+  ],
+  "people": [
+   "後醍醐天皇",
+   "足利尊氏",
+   "楠木正成"
+  ],
+  "terms": [
+   [
+    "建武の新政",
+    "後醍醐天皇が進めた政治。"
+   ],
+   [
+    "南北朝",
+    "京都と吉野の朝廷が並立した時期。"
+   ]
+  ],
+  "question": "南北朝時代の特徴は？",
+  "choices": [
+   "江戸幕府の成立",
+   "朝廷が一つのまま",
+   "二つの朝廷と武士の対立"
+  ],
+  "answer": 2,
+  "explain": "朝廷の分裂と各地の武士の政治的選択が特徴です。",
+  "sources": [
+   2
+  ]
+ },
+ {
+  "id": "muromachi",
+  "unit": 2,
+  "period": "室町時代",
+  "title": "守護大名と都市文化",
+  "overview": "室町幕府は京都を中心に守護を通じて政治を行いました。明との勘合貿易が始まり、商業や都市文化も発展しました。",
+  "change": "守護・守護代・地域の武士が勢力を伸ばし、村落では自治や共同の活動が発達しました。能や茶の湯なども政治・社会と関係します。",
+  "visit": "守護の居館、町の遺跡、京都の文化財から戦い以外の中世社会も学ぼう。",
+  "sites": [
+   "花の御所",
+   "一乗谷朝倉氏遺跡"
+  ],
+  "people": [
+   "足利義満",
+   "足利義政"
+  ],
+  "terms": [
+   [
+    "守護大名",
+    "守護職を基盤に地域支配を強めた武士。"
+   ],
+   [
+    "勘合貿易",
+    "勘合という照合符を使った日明貿易。"
+   ]
+  ],
+  "question": "室町時代を理解するには？",
+  "choices": [
+   "政治・商業・文化・地方社会を見る",
+   "戦いだけ見る",
+   "天守の数だけ調べる"
+  ],
+  "answer": 0,
+  "explain": "さまざまな立場の人々が社会を形作りました。",
+  "sources": [
+   2
+  ]
+ },
+ {
+  "id": "onin",
+  "unit": 3,
+  "period": "1467～16世紀",
+  "title": "応仁の乱から戦国へ",
+  "overview": "1467年に応仁・文明の乱が始まりました。将軍家や有力大名の対立を背景に、京都を中心に戦乱が広がりました。",
+  "change": "幕府は乱後も存続しましたが、地方の政治秩序は変わりました。戦国時代への移行の時期や経過は地域によって異なります。",
+  "visit": "山城の曲輪や堀切・土塁に注目し、地域の勢力関係を考えよう。",
+  "sites": [
+   "金山城",
+   "箕輪城",
+   "小谷城"
+  ],
+  "people": [
+   "細川勝元",
+   "山名宗全"
+  ],
+  "terms": [
+   [
+    "国衆",
+    "地域に領地と勢力を持つ武士など。"
+   ],
+   [
+    "曲輪",
+    "堀や土塁などで区画された城内の場所。"
+   ]
+  ],
+  "question": "応仁の乱が終わると幕府は直ちに滅亡した？",
+  "choices": [
+   "はい",
+   "いいえ",
+   "江戸幕府が成立した"
+  ],
+  "answer": 1,
+  "explain": "室町幕府は1573年まで存続しました。",
+  "sources": [
+   2
+  ]
+ },
+ {
+  "id": "sengoku",
+  "unit": 3,
+  "period": "15～16世紀",
+  "title": "戦国大名と領国経営",
+  "overview": "戦国大名は軍事だけでなく、領地の調査・法令・家臣の統制・市場や道路などを通じて地域を治めました。",
+  "change": "城の強さは地形だけでなく水・交通・物資・家臣の協力にも左右されます。同盟や交渉も重要です。後世に描かれた武将像と実際の文書を区別します。",
+  "visit": "山城の縄張り、山麓の館、街道や城下町を一体として見ると領国経営が分かる。",
+  "sites": [
+   "武田氏館",
+   "春日山城",
+   "小田原城",
+   "一乗谷朝倉氏遺跡"
+  ],
+  "people": [
+   "武田信玄",
+   "上杉謙信",
+   "北条氏康"
+  ],
+  "terms": [
+   [
+    "分国法",
+    "大名が領国統治のために定めた法令。"
+   ],
+   [
+    "検地",
+    "土地の面積や収穫力などを調べること。"
+   ]
+  ],
+  "question": "大名の強さは何に左右される？",
+  "choices": [
+   "城の高さだけ",
+   "武将の伝説だけ",
+   "軍事・財政・政治・交通など"
+  ],
+  "answer": 2,
+  "explain": "領国経営や補給、交渉も欠かせません。",
+  "sources": [
+   2
+  ]
+ },
+ {
+  "id": "world_trade",
+  "unit": 3,
+  "period": "15～16世紀",
+  "title": "世界との交流と鉄砲",
+  "overview": "大航海時代には海上交易網が拡大し、日本にもヨーロッパの商人や宣教師が来ました。鉄砲伝来は一般に1543年とされますが、細部には検討すべき点もあります。",
+  "change": "武器だけでなく交易品、人、知識、宗教も移動しました。日本国内で鉄砲の製造が行われ、港町や大名の外交が重要になりました。",
+  "visit": "港町や交易資料から、海外との交流が政治と経済にどう影響したかを考えよう。",
+  "sites": [
+   "堺",
+   "平戸城",
+   "長崎",
+   "種子島"
+  ],
+  "people": [
+   "大友宗麟",
+   "織田信長"
+  ],
+  "terms": [
+   [
+    "南蛮貿易",
+    "主にポルトガル・スペイン方面との交易。"
+   ],
+   [
+    "港町",
+    "海上交通や交易によって発達する町。"
+   ]
+  ],
+  "question": "海外交流で変わったのは武器だけ？",
+  "choices": [
+   "いいえ、経済・文化にも影響",
+   "はい",
+   "社会には無関係"
+  ],
+  "answer": 0,
+  "explain": "人・物・知識の移動は社会全体に関わりました。",
+  "sources": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "nobunaga",
+  "unit": 3,
+  "period": "1560～1582年",
+  "title": "織田信長と統一への道",
+  "overview": "織田信長は尾張を基盤に勢力を伸ばし、1568年に足利義昭を奉じて上洛しました。1573年に義昭を追放し、室町幕府の終焉につながりました。",
+  "change": "大名や寺社などとの対立・交渉を通じて支配を広げ、安土城を築きました。1582年に本能寺の変で死去し、全国統一は完成しませんでした。",
+  "visit": "清洲城・岐阜城・安土城を比較し、信長の政治拠点の変化を学ぼう。",
+  "sites": [
+   "清洲城",
+   "岐阜城",
+   "安土城",
+   "本能寺"
+  ],
+  "people": [
+   "織田信長",
+   "足利義昭",
+   "明智光秀"
+  ],
+  "terms": [
+   [
+    "上洛",
+    "京都へ行くこと。"
+   ],
+   [
+    "天守",
+    "城郭の中心的な高層建築。"
+   ]
+  ],
+  "question": "信長は生前に全国統一を完成させた？",
+  "choices": [
+   "はい",
+   "いいえ",
+   "江戸幕府を開いた"
+  ],
+  "answer": 1,
+  "explain": "本能寺の変後、秀吉が統一事業を進めました。",
+  "sources": [
+   2
+  ]
+ },
+ {
+  "id": "hideyoshi",
+  "unit": 3,
+  "period": "1582～1598年",
+  "title": "豊臣秀吉と全国統一",
+  "overview": "本能寺の変後、秀吉は勢力を伸ばし、1585年に関白となりました。1590年に小田原の北条氏を降し、全国規模の統一を進めました。",
+  "change": "太閤検地や刀狩などで土地・身分制度を変えました。城下町の整備も進みました。1592・1597年の朝鮮侵略は現地に大きな被害を与え、豊臣政権にも影響しました。",
+  "visit": "大坂城・伏見城・名護屋城から政治と軍事の関係を考え、現存建物の年代も確認しよう。",
+  "sites": [
+   "大阪城",
+   "小田原城",
+   "伏見城",
+   "名護屋城"
+  ],
+  "people": [
+   "豊臣秀吉",
+   "北条氏直"
+  ],
+  "terms": [
+   [
+    "太閤検地",
+    "秀吉政権が進めた土地調査。"
+   ],
+   [
+    "刀狩",
+    "農民などから武器を取り上げる政策。"
+   ]
+  ],
+  "question": "秀吉の統一を示す出来事は？",
+  "choices": [
+   "大政奉還",
+   "廃藩置県",
+   "1590年の小田原征伐"
+  ],
+  "answer": 2,
+  "explain": "北条氏降伏と奥羽の仕置などで統一が進みました。",
+  "sources": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "ieyasu",
+  "unit": 3,
+  "period": "1600～1615年",
+  "title": "関ヶ原から江戸幕府へ",
+  "overview": "秀吉死後の政権内対立から1600年に関ヶ原の戦いが起こり、家康側が勝利しました。1603年に家康が征夷大将軍となり、1614～1615年の大坂の陣で豊臣氏が滅亡しました。",
+  "change": "大名の領地配置を組み替え、法令により大名・朝廷との関係を整えました。幕府の制度は後の将軍の時代にも整備されました。",
+  "visit": "関ヶ原・江戸城・二条城・大坂城をつないで政治の中心の移り変わりを見よう。",
+  "sites": [
+   "関ヶ原",
+   "江戸城",
+   "二条城",
+   "大阪城"
+  ],
+  "people": [
+   "徳川家康",
+   "石田三成",
+   "徳川秀忠",
+   "豊臣秀頼"
+  ],
+  "terms": [
+   [
+    "幕府",
+    "将軍を中心とした武家政権。"
+   ],
+   [
+    "大名配置",
+    "大名の領地の配置を決める仕組み。"
+   ]
+  ],
+  "question": "江戸幕府の成立年は？",
+  "choices": [
+   "1603年",
+   "1590年",
+   "1868年"
+  ],
+  "answer": 0,
+  "explain": "1603年の家康の将軍就任を成立年と扱います。",
+  "sources": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "bakuhan",
+  "unit": 4,
+  "period": "17世紀",
+  "title": "幕藩体制と城下町",
+  "overview": "幕府は将軍を中心とし、大名は領内の行政・財政を担いました。武家諸法度や参勤交代などが整備され、城の新築・修築には制約が設けられました。",
+  "change": "1615年のいわゆる一国一城令には例外や運用の差があります。参勤交代は大名統制と同時に街道・宿場・物流の発達にも関係しました。",
+  "visit": "城と武家屋敷、商家、寺町、堀の位置関係から城下町を理解しよう。",
+  "sites": [
+   "江戸城",
+   "姫路城",
+   "彦根城",
+   "金沢城"
+  ],
+  "people": [
+   "徳川家光"
+  ],
+  "terms": [
+   [
+    "幕藩体制",
+    "幕府と大名の領国支配を組み合わせた仕組み。"
+   ],
+   [
+    "参勤交代",
+    "大名が規則に従い江戸と領国を往復する制度。"
+   ]
+  ],
+  "question": "一国一城令の運用は？",
+  "choices": [
+   "例外は一切ない",
+   "例外や地域差があった",
+   "全城が同年に壊された"
+  ],
+  "answer": 1,
+  "explain": "法令と各地域での運用は区別する必要があります。",
+  "sources": [
+   3,
+   5
+  ]
+ },
+ {
+  "id": "edo_exchange",
+  "unit": 4,
+  "period": "17～19世紀",
+  "title": "江戸時代の海外交流",
+  "overview": "幕府は海外渡航や布教などを制限し、外交・貿易を管理しました。長崎・対馬・琉球・松前などを通じた対外関係は続きました。",
+  "change": "いわゆる鎖国は完全な孤立ではありません。琉球王国やアイヌの人々には独自の歴史があり、支配・交易上の制約もありました。",
+  "visit": "出島・対馬・松前・首里の資料から交流の多様性を考えよう。",
+  "sites": [
+   "出島",
+   "金石城",
+   "松前城",
+   "首里城"
+  ],
+  "people": [],
+  "terms": [
+   [
+    "出島",
+    "長崎でオランダ商館などが置かれた人工島。"
+   ],
+   [
+    "琉球王国",
+    "琉球諸島を中心に外交・交易を行った王国。"
+   ]
+  ],
+  "question": "江戸期の海外交流は完全に断絶した？",
+  "choices": [
+   "はい",
+   "外国船は一切来ない",
+   "いいえ、管理された交流が続いた"
+  ],
+  "answer": 2,
+  "explain": "交流には制約があっても対外関係は継続しました。",
+  "sources": [
+   3
+  ]
+ },
+ {
+  "id": "edo_life",
+  "unit": 4,
+  "period": "17～19世紀",
+  "title": "町人・農民の生活と文化",
+  "overview": "都市が発展し、街道・海運で物資が流通しました。村の農業・手工業、都市の商人や職人の仕事が社会を支えました。",
+  "change": "貨幣経済や商品作物の発達は武士の財政や農村にも影響しました。出版、浮世絵、歌舞伎などの文化に加え、災害・飢饉・格差にも注目します。",
+  "visit": "城下町の街路、蔵、用水、古地図を見て人々の暮らしを想像しよう。",
+  "sites": [
+   "川越城",
+   "高松城",
+   "佐原",
+   "江戸東京博物館"
+  ],
+  "people": [],
+  "terms": [
+   [
+    "城下町",
+    "城を拠点として発達した町。"
+   ],
+   [
+    "浮世絵",
+    "江戸期に発展した風俗画などの絵画・版画。"
+   ]
+  ],
+  "question": "江戸時代を知る資料は武士の文書だけ？",
+  "choices": [
+   "いいえ、生活道具や町の資料も重要",
+   "はい",
+   "天守の写真だけでよい"
+  ],
+  "answer": 0,
+  "explain": "庶民の暮らしもさまざまな資料から考えられます。",
+  "sources": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "edo_reform",
+  "unit": 4,
+  "period": "18～19世紀前半",
+  "title": "改革と社会の課題",
+  "overview": "幕府や諸藩は財政問題や社会変化に対応しようとしました。享保・寛政・天保の改革は時期も政策も異なります。",
+  "change": "物価・飢饉・財政難などを背景に倹約や行政、農政が見直されました。改革の成果と負担は異なり、百姓一揆や打ちこわしの背景も考えます。",
+  "visit": "藩校や代官所・陣屋などは、領内の教育や行政を知る手掛かりになる。",
+  "sites": [
+   "弘道館",
+   "日新館",
+   "陣屋"
+  ],
+  "people": [
+   "徳川吉宗",
+   "松平定信",
+   "水野忠邦"
+  ],
+  "terms": [
+   [
+    "藩校",
+    "諸藩が設けた教育機関。"
+   ],
+   [
+    "百姓一揆",
+    "村の人々が要求などのために行った集団行動。"
+   ]
+  ],
+  "question": "改革を学ぶとき大切なことは？",
+  "choices": [
+   "すべて同じ政策と考える",
+   "背景・目的・影響を区別する",
+   "年号だけを見る"
+  ],
+  "answer": 1,
+  "explain": "改革ごとに背景・手段・社会への影響が異なります。",
+  "sources": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "bakumatsu",
+  "unit": 4,
+  "period": "1853～1867年",
+  "title": "開国と幕末",
+  "overview": "1853年にペリーが来航し、1854年の日米和親条約、1858年の日米修好通商条約などで対外関係が変わりました。",
+  "change": "通商、物価変動、防備、朝廷・幕府・諸藩の関係が政治対立を激しくしました。1867年の大政奉還へ至りました。",
+  "visit": "品川台場や五稜郭から、対外情勢と築城技術の変化を理解しよう。",
+  "sites": [
+   "品川台場",
+   "五稜郭",
+   "下田",
+   "韮山反射炉"
+  ],
+  "people": [
+   "徳川慶喜",
+   "井伊直弼",
+   "坂本龍馬"
+  ],
+  "terms": [
+   [
+    "開国",
+    "外交・通商制度が大きく変化した過程。"
+   ],
+   [
+    "大政奉還",
+    "1867年、徳川慶喜が政権を朝廷に返上したこと。"
+   ]
+  ],
+  "question": "幕末に台場が築かれた主な背景は？",
+  "choices": [
+   "参勤交代",
+   "古墳建設",
+   "外国船への沿岸防備"
+  ],
+  "answer": 2,
+  "explain": "対外関係の変化に伴う防備強化が背景でした。",
+  "sources": [
+   3,
+   4
+  ]
+ },
+ {
+  "id": "restoration",
+  "unit": 5,
+  "period": "1867～1877年",
+  "title": "明治維新と新政府",
+  "overview": "大政奉還・王政復古の後、新政府側と旧幕府側などの対立が戊辰戦争に発展しました。1868年に明治と改元され、戦争は1869年まで続きました。",
+  "change": "1869年の版籍奉還、1871年の廃藩置県などで政治の仕組みを再編しました。身分・税制・軍制の変化に抵抗も起こり、1877年には西南戦争が起きました。",
+  "visit": "会津若松城、五稜郭、熊本城から近代への転換を考えよう。",
+  "sites": [
+   "会津若松城",
+   "五稜郭",
+   "熊本城",
+   "鹿児島城"
+  ],
+  "people": [
+   "徳川慶喜",
+   "西郷隆盛",
+   "大久保利通"
+  ],
+  "terms": [
+   [
+    "廃藩置県",
+    "1871年、藩を廃止し府県を置いた改革。"
+   ],
+   [
+    "戊辰戦争",
+    "新政府側と旧幕府側などによる内戦。"
+   ]
+  ],
+  "question": "廃藩置県は何を変えた？",
+  "choices": [
+   "藩を廃止し地方行政を再編",
+   "鎌倉幕府を設置",
+   "参勤交代を開始"
+  ],
+  "answer": 0,
+  "explain": "中央政府の下で地方行政を再編しました。",
+  "sources": [
+   4,
+   6,
+   8
+  ]
+ },
+ {
+  "id": "meiji_state",
+  "unit": 5,
+  "period": "1870年代～1890年",
+  "title": "近代国家と憲法",
+  "overview": "明治政府は地租改正・徴兵制・学制などを導入しました。自由民権運動を経て1889年に大日本帝国憲法が公布され、1890年に帝国議会が開かれました。",
+  "change": "制度整備は新しい負担も生み、政治参加には制限がありました。北海道の開拓や1879年の琉球処分も、アイヌ・琉球の人々の歴史と権利に関わります。",
+  "visit": "旧役所や学校、議会関係資料から制度が社会を変えた過程を学ぼう。",
+  "sites": [
+   "旧道庁",
+   "開拓の村",
+   "首里城",
+   "国会議事堂"
+  ],
+  "people": [
+   "伊藤博文",
+   "板垣退助",
+   "福沢諭吉"
+  ],
+  "terms": [
+   [
+    "自由民権運動",
+    "国会開設や政治参加などを求めた運動。"
+   ],
+   [
+    "地租改正",
+    "地価を基準とする金納の地租への改革。"
+   ]
+  ],
+  "question": "帝国議会が開かれた年は？",
+  "choices": [
+   "1868年",
+   "1890年",
+   "1947年"
+  ],
+  "answer": 1,
+  "explain": "憲法公布の翌年に開かれました。",
+  "sources": [
+   4,
+   6,
+   8
+  ]
+ },
+ {
+  "id": "industry",
+  "unit": 5,
+  "period": "19世紀後半～20世紀初頭",
+  "title": "産業革命と暮らし",
+  "overview": "鉄道・郵便・工場・電信などが整備され、製糸・紡績などの工業の発展が都市と働き方を変えました。",
+  "change": "経済発展は生活を便利にする一方、長時間労働・公害・貧困などの問題を生みました。城跡が学校・公園・官公庁・軍用地などへ転用された例もあります。",
+  "visit": "富岡製糸場や鉄道施設、城下町の古写真から近代化による変化を見よう。",
+  "sites": [
+   "富岡製糸場",
+   "旧新橋停車場",
+   "東京駅",
+   "江戸城"
+  ],
+  "people": [
+   "渋沢栄一"
+  ],
+  "terms": [
+   [
+    "産業革命",
+    "機械化や工場制を通じた生産と社会の変化。"
+   ],
+   [
+    "近代化",
+    "制度・産業・社会が変化する過程。"
+   ]
+  ],
+  "question": "工業化は何をもたらした？",
+  "choices": [
+   "良いことだけ",
+   "工場の消滅",
+   "経済発展と社会問題"
+  ],
+  "answer": 2,
+  "explain": "変化には利益と負担の両面があります。",
+  "sources": [
+   4,
+   6,
+   8
+  ]
+ },
+ {
+  "id": "imperial",
+  "unit": 5,
+  "period": "1894～1910年代",
+  "title": "戦争と帝国の拡大",
+  "overview": "日本は日清戦争（1894～95年）、日露戦争（1904～05年）を経て東アジアでの勢力を拡大しました。日清戦争後に台湾を領有し、1910年に韓国を併合しました。",
+  "change": "列強の帝国主義的競争が背景にあり、植民地支配は現地の政治・生活・権利を大きく変え、抵抗も生みました。国内にも戦争の負担と政治的対立がありました。",
+  "visit": "条約・公文書、新聞、支配された地域の記録を複数の立場から読み比べよう。",
+  "sites": [
+   "日清戦争",
+   "日露戦争",
+   "近代史資料館"
+  ],
+  "people": [
+   "陸奥宗光",
+   "小村寿太郎"
+  ],
+  "terms": [
+   [
+    "帝国主義",
+    "他地域への支配や影響を拡大する動き。"
+   ],
+   [
+    "植民地支配",
+    "他地域の政治・社会を支配する体制。"
+   ]
+  ],
+  "question": "帝国拡大を理解するには？",
+  "choices": [
+   "支配された人々の経験も考える",
+   "戦勝記録だけを見る",
+   "地図だけで判断"
+  ],
+  "answer": 0,
+  "explain": "立場の異なる資料を照合して社会への影響を考えます。",
+  "sources": [
+   4,
+   6,
+   8
+  ]
+ },
+ {
+  "id": "taisho",
+  "unit": 5,
+  "period": "1910～1920年代",
+  "title": "大正期の政治と社会",
+  "overview": "第一次世界大戦が1914年に始まり、日本も参戦しました。産業が成長する一方、1918年に米騒動が起きました。政党政治や権利を求める運動が発展しました。",
+  "change": "1925年の普通選挙法で一定年齢以上の男子に選挙権が広がる一方、治安維持法も成立しました。1923年の関東大震災も都市社会に大きな影響を与えました。",
+  "visit": "新聞・選挙資料・震災前後の地図で政治と社会の変化を考えよう。",
+  "sites": [
+   "関東大震災",
+   "復興記念館",
+   "国会議事堂"
+  ],
+  "people": [
+   "原敬",
+   "平塚らいてう"
+  ],
+  "terms": [
+   [
+    "普通選挙法",
+    "1925年、男子の衆議院議員選挙権の財産資格を撤廃した法改正。"
+   ],
+   [
+    "治安維持法",
+    "思想や運動の取締りに用いられた1925年成立の法律。"
+   ]
+  ],
+  "question": "1925年に女性にも選挙権が認められた？",
+  "choices": [
+   "はい",
+   "いいえ、当時は男子に限定",
+   "選挙制度が廃止された"
+  ],
+  "answer": 1,
+  "explain": "女性の国政選挙権は第二次世界大戦後に認められました。",
+  "sources": [
+   4,
+   6,
+   8
+  ]
+ },
+ {
+  "id": "war",
+  "unit": 5,
+  "period": "1930～1945年",
+  "title": "戦争への道と市民生活",
+  "overview": "世界恐慌後の経済問題や国際関係の悪化のなかで1931年に満州事変が起き、1937年から日中戦争が全面化しました。1941年には米英などとの戦争に入りました。",
+  "change": "軍事・政治の統制が強まり、人々の生活・物資が動員されました。日本の侵略・占領下の人々や国内の市民が甚大な被害を受け、空襲・疎開・原爆投下なども生活を変えました。",
+  "visit": "戦争遺跡、生活資料、被害者の証言を成立時期や立場に注意して学ぼう。",
+  "sites": [
+   "広島平和記念資料館",
+   "長崎原爆資料館",
+   "昭和館"
+  ],
+  "people": [],
+  "terms": [
+   [
+    "総力戦",
+    "経済・労働・生活など社会全体を動員する戦争。"
+   ],
+   [
+    "疎開",
+    "戦災などを避けるため人や物を移すこと。"
+   ]
+  ],
+  "question": "戦争の歴史は戦闘だけで理解できる？",
+  "choices": [
+   "できる",
+   "軍人の記録だけで十分",
+   "市民生活や被害、占領地の経験も重要"
+  ],
+  "answer": 2,
+  "explain": "政治・経済・暮らし・被害を含む複数の側面を学びます。",
+  "sources": [
+   4,
+   6,
+   7
+  ]
+ },
+ {
+  "id": "postwar",
+  "unit": 5,
+  "period": "1945～1950年代",
+  "title": "敗戦から戦後日本へ",
+  "overview": "1945年に日本はポツダム宣言を受諾し、連合国の占領下に入りました。1946年11月3日に日本国憲法が公布され、1947年5月3日に施行されました。",
+  "change": "国民主権・基本的人権・平和主義を柱とする憲法や農地・教育・労働制度の改革が社会を変えました。1952年に講和条約が発効しましたが、沖縄などの扱いは異なりました。",
+  "visit": "占領期の公文書や復興写真から制度と暮らしの変化を学ぼう。",
+  "sites": [
+   "国立公文書館",
+   "昭和館",
+   "憲政記念館"
+  ],
+  "people": [
+   "吉田茂"
+  ],
+  "terms": [
+   [
+    "公布",
+    "法律などを公に知らせること。"
+   ],
+   [
+    "施行",
+    "法律などが実際に効力を持つこと。"
+   ]
+  ],
+  "question": "日本国憲法の施行日は？",
+  "choices": [
+   "1947年5月3日",
+   "1946年11月3日",
+   "1952年4月28日"
+  ],
+  "answer": 0,
+  "explain": "公布は1946年11月3日、施行は翌年5月3日です。",
+  "sources": [
+   7,
+   9
+  ]
+ },
+ {
+  "id": "growth",
+  "unit": 5,
+  "period": "1950～1970年代",
+  "title": "高度経済成長と環境",
+  "overview": "戦後の復興を経て産業・都市が成長し、家電や交通網が広がりました。1964年の東海道新幹線開業や東京オリンピックは変化を象徴します。",
+  "change": "生活水準の向上と同時に、過疎化・住宅不足・公害などの課題も生まれました。1972年には沖縄が日本に復帰し、1973年の石油危機は成長のあり方を変える契機となりました。",
+  "visit": "昔と今の街並みや交通施設を比較し、都市開発と文化財保護の関係を考えよう。",
+  "sites": [
+   "東京駅",
+   "沖縄県",
+   "昭和館"
+  ],
+  "people": [],
+  "terms": [
+   [
+    "高度経済成長",
+    "戦後の一定期間に経済規模が急速に拡大したこと。"
+   ],
+   [
+    "公害",
+    "事業活動などによる環境汚染・健康被害。"
+   ]
+  ],
+  "question": "高度成長の評価で大切なのは？",
+  "choices": [
+   "経済指標だけ",
+   "生活の改善と環境・社会問題の双方",
+   "公害は無関係"
+  ],
+  "answer": 1,
+  "explain": "経済と環境・社会の両方を見ます。",
+  "sources": [
+   4,
+   7
+  ]
+ },
+ {
+  "id": "today",
+  "unit": 5,
+  "period": "1970年代後半～現代",
+  "title": "現代につながる歴史",
+  "overview": "産業構造・情報通信・国際関係・人口構成が変化しました。1980年代後半の資産価格上昇とその後の低迷、災害からの復興、少子高齢化などは現在につながります。",
+  "change": "文化財保護は開発・観光・地域生活とも関わります。過去の保存や復元の判断も歴史の一部です。近年の出来事には評価が定まっていないものもあります。",
+  "visit": "現存・復元・模擬建築を区別し、古写真や発掘資料で歴史の変化を確かめよう。",
+  "sites": [
+   "資料館",
+   "城跡",
+   "国立歴史民俗博物館"
+  ],
+  "people": [],
+  "terms": [
+   [
+    "文化財保護",
+    "価値のある物や場所を保存し活用すること。"
+   ],
+   [
+    "復元",
+    "史料や遺構などを根拠に過去の姿を再現すること。"
+   ]
+  ],
+  "question": "現在の写真だけで築城時の姿が確定する？",
+  "choices": [
+   "できる",
+   "天守があれば当時のまま",
+   "できない。改修・復元を調べる"
+  ],
+  "answer": 2,
+  "explain": "今の姿は長い時間の変化の結果です。",
+  "sources": [
+   0,
+   4
+  ]
+ }
+]);
