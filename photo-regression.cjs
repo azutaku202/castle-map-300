@@ -1,0 +1,25 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const code=fs.readFileSync(__dirname+'/wiki-live.js','utf8');
+new vm.Script(code);
+const slice=(a,b)=>{const i=code.indexOf(a),j=code.indexOf(b,i+a.length);assert(i>=0&&j>i,a);return code.slice(i,j);};
+const secure=(raw,hosts)=>{try{const u=new URL(raw);return u.protocol==='https:'&&hosts.includes(u.hostname)&&!u.username&&!u.password&&!u.port?u.href:null;}catch{return null;}};
+(async()=>{
+ const urls=vm.runInNewContext(slice('function photoURLs(','function photoRateLimited(')+'\nphotoURLs',{URL,secure});
+ const src='https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/A.jpg/320px-A.jpg',original='https://upload.wikimedia.org/wikipedia/commons/a/ab/A.jpg';
+ assert.equal(urls({src,original})[0],src);assert(urls({src,original}).includes(original));assert(urls({src,original}).some(s=>s.includes('/250px-')));
+ assert.equal(urls({src:'https://evil.example/a.jpg'}).length,0);
+ assert.equal(urls({src:'https://upload.wikimedia.org/wikipedia/en/A.jpg'}).length,0);
+ const c={id:1},d={id:2},e={id:3},coverage=vm.runInNewContext(slice('async function photoCoverage(','async function photoCount(')+'\nphotoCoverage',{imageKey:x=>String(x.id),readSavedPhoto:async x=>x.id===1?{f:{}}:null});
+ assert.equal([...(await coverage([c,d,e],{},new Set(['1','2'])))].join(','),'1');
+ let calls=0,release;const transfer=vm.runInNewContext(slice('const imageTransfers=','async function thumbnailData(')+'\n({thumbnailTransfer,imageTransfers})',{mapLike:()=>false,historicalKind:()=>'',MAX_MAP_IMAGE:2400000,MAX_IMAGE:900000,mediaRun:run=>run(),thumbnailRaw:()=>{calls++;return new Promise(r=>release=r);}});
+ const signal=new AbortController().signal,f={src};const a=transfer.thumbnailTransfer(f,signal),b=transfer.thumbnailTransfer(f,signal);assert.equal(calls,1);release('data');assert.equal(await a,'data');assert.equal(await b,'data');assert.equal(transfer.imageTransfers.size,0);const third=transfer.thumbnailTransfer(f,signal);assert.equal(calls,2);release('new');assert.equal(await third,'new');
+ let attempted=[],rateLimited=false,last=null;const p={qid:'Q1'},good={page:'good'},bad={page:'bad'};
+ const context={fatalPhotoError:(e,s)=>s.aborted||/429|quota/i.test(String(e)),storePhotoRecord:async(c,f)=>{attempted.push(f.page);if(f.page==='bad')throw Error(rateLimited?'429':'decode failed');last={f};return true;},readSavedPhoto:async()=>last,strongMatch:x=>x===p,resolve:async()=>({chosen:p}),morePhotos:async()=>[bad,good],articleState:()=>({}),mapLike:()=>false,historicalKind:()=>''};
+ const store=vm.runInNewContext(slice('async function storeRepresentative(','// Visible photos share the bounded network queue')+'\nstoreRepresentative',context);
+ const result=await store(c,{f:bad,p},{},signal);assert.equal(result.record.f.page,'good');assert.equal(attempted.join(','),'bad,good');
+ rateLimited=true;attempted=[];await assert.rejects(store(c,{f:bad,p},{},signal),/429/);assert.equal(attempted.join(','),'bad');
+ let extra=[];const add=vm.runInNewContext(slice('async function saveExtraPhotos(','// Share the article/category inventory')+'\nsaveExtraPhotos',{strongMatch:()=>true,mapLike:()=>false,historicalKind:()=>'',historicalHint:()=>false,articleMedia:async()=>[bad,good,{page:'third'}],morePhotos:async()=>[],articleState:()=>({}),storePhotoRecord:async(c,f)=>{extra.push(f.page);if(f.page==='bad')throw Error('decode');return true;},fatalPhotoError:()=>false});
+ const r=await add(c,{f:{page:'representative'}},[],{},signal,3,{p});assert.equal(r.count,3);assert.equal(r.added,2);assert.equal(extra.join(','),'bad,good,third');
+ console.log('PASS: exact URLs, verified cache coverage, in-flight deduplication and release, representative and gallery fallback, no rate-limit bypass');
+})().catch(e=>{console.error(e);process.exitCode=1;});
