@@ -186,7 +186,7 @@ def run():
     for m in standalone.values():
         for u in m['sources']: urls.setdefault(u,set()).add(m['name'])
     def collect(entries):
-        return collect_sources(entries,old,check,workers=12)
+        return collect_sources(entries,old,check,workers=18)
     results=collect(urls);index={x['url']:x for x in results};version=read('version.json',{})['version'];output={}
     # One extra level; at most three newly found pages per castle, deduplicated globally.
     # Candidate pages must come from one of its already registered public sources.
