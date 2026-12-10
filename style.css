@@ -758,3 +758,6 @@ dialog[data-primary-screen][open]>.dialog-title{position:sticky;top:0;background
 #history-library-dialog .hl-related-video-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:6px}
 #history-library-dialog .hl-related-video-list button{min-height:44px;text-align:left;white-space:normal;overflow-wrap:anywhere}
 @media(max-width:600px){#history-library-dialog .hl-battle-actors{grid-template-columns:1fr}#history-library-dialog .hl-battle-actor{padding:7px 10px}#history-library-dialog .hl-battle-scene .hl-lecture-geo svg{max-height:200px}}
+
+/* Lecture catalogue: responsive and theme-aware */
+.hl-catalog-head{display:grid;gap:.55rem;margin-block:.75rem 1rem}.hl-catalog-head progress{width:100%;height:12px}.hl-catalog-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;margin-block:.65rem}.hl-catalog-filters input{grid-column:1/-1;min-width:0;width:100%}.hl-catalog-filters select{width:100%;min-width:0}.hl-catalog-card{display:flex;flex-direction:column;gap:.25rem;min-width:0}.hl-catalog-card>.hl-100-card{flex:1;min-height:7rem}.hl-catalog-card>button{overflow-wrap:anywhere}.hl-catalog-card>button:last-child{font-size:.88rem;min-height:36px}@media(max-width:480px){.hl-catalog-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.hl-catalog-filters select:last-child{grid-column:1/-1}}
