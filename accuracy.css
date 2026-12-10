@@ -16,3 +16,24 @@
 .accuracy-supplement{border-top:1px solid var(--line,#d8e0da);padding:12px 0;margin-top:12px}.accuracy-supplement h3{font-size:15px;margin:12px 0 8px}.accuracy-supplement p{font-size:13px;line-height:1.6;margin:5px 0}.accuracy-supplement a{display:block;overflow-wrap:anywhere;margin:7px 0}#outline-retry{min-height:32px;margin-top:6px;font-size:12px}#outline-retry[hidden]{display:none}
 
 #accuracy-panel a,.accuracy-supplement a{color:var(--accent,#285c49);text-underline-offset:2px}#accuracy-history{line-height:1.7}
+
+/* Distinct fills and patterns; current and historical polygons use source coordinates. */
+.outline-key-site,.outline-key-current,.outline-key-past{display:inline-block;box-sizing:border-box;width:22px;height:12px;vertical-align:middle;margin-right:5px;border-radius:2px}
+.outline-key-site{border:2px solid #1465b3;background:#3c96ec33}
+.outline-key-current{border:2px solid #0b665a;background:#32a18d55}
+.outline-key-past{border:2px dashed #b64c0d;background:repeating-linear-gradient(125deg,#e6954f33 0 4px,#be5b1870 4px 6px)}
+#castle-outline-key label{display:flex;gap:5px;align-items:center;font-size:12px}
+#castle-outline-key small{flex:1 0 100%;font-size:10px}
+#history-library-dialog .hl-extent{padding:9px 10px 10px;border-top:1px solid #b9cbd4;display:grid;gap:8px;background:#f7fafb;color:#172435}
+#history-library-dialog .hl-extent-head{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;align-items:center}
+#history-library-dialog .hl-extent-controls{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+#history-library-dialog .hl-extent-controls button{min-height:32px;font-size:12px;padding:4px 8px;background:#fff;color:#172435;border:1px solid #8fa9bc;border-radius:7px}
+#history-library-dialog .hl-extent-controls button[aria-pressed="true"]{background:#183e65;color:#fff;border-color:#183e65}
+#history-library-dialog .hl-extent-controls select{min-width:0;max-width:100%;font-size:13px;color:#172435;background:#fff;border:1px solid #8fa9bc;border-radius:7px;padding:5px}
+#history-library-dialog .hl-extent-key{display:flex;gap:8px 12px;flex-wrap:wrap;font-size:12px;color:#263e50}
+#history-library-dialog .hl-extent-status,#history-library-dialog .hl-extent-sources{font-size:12px;line-height:1.5;color:#40546a;overflow-wrap:anywhere;margin:0}
+#history-library-dialog .hl-extent-sources a{color:#14548c;text-decoration:underline}
+#history-library-dialog .hl-extent-map{background:#fff;border:1px solid #afc3cd;border-radius:8px;overflow:hidden}
+#history-library-dialog .hl-extent-map svg{max-height:300px}
+#history-library-dialog .hl-extent-map[hidden]{display:none}
+@media(max-width:600px){#history-library-dialog .hl-extent-map svg{max-height:250px}#history-library-dialog .hl-extent-controls button{min-height:36px}}
