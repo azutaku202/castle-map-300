@@ -967,11 +967,26 @@ const BEAR_REPORTS=[
  {area:'秋田県',names:['角館城','角館城跡','角館城址','古城山','古城山公園','角館城址 古城山（ふるしろやま）'],status:'closure_notice',label:'クマ出没による立入禁止案内あり',text:'仙北市は2026年5月15日から古城山公園全域を当面の間立入禁止と案内。観光協会にも同じ案内あり。解除を公式に確認できるまで入らないでください。',sources:['https://www.city.semboku.akita.jp/news_topics/whatsnew.php?id=4988','https://tazawako-kakunodate.com/spots/14757/']},
  {area:'秋田県',names:['秋田城','秋田城跡','秋田城跡歴史資料館'],status:'management_notice',label:'クマ目撃情報に伴う対応案内あり',text:'秋田市が資料館・史跡公園のクマ対応を掲載。個別の目撃日時・場所はこの案内からは確定できません。公開・ガイド・押印の最新情報を確認してください。',sources:['https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1003616/index.html','https://www.city.akita.lg.jp/bosai-kinkyu/1048862/1048887.html']}
 ];
+
+/* Positive matches only: absence from the snapshot is not evidence of safety. */
+const bearFeed=(()=>{
+ const url='https://raw.githubusercontent.com/azutaku202/castle-map-300/main/bear-status-snapshot.json',key='castle-bear-snapshot-v1';
+ let snapshot=null,busy=null;
+ const day=()=>new Date(Date.now()+9*3600000).toISOString().slice(0,10),date=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s));
+ const identity=c=>[String(c.area||''),String(c.name||''),String(c.id??'')].join('|');
+ function valid(x){return x?.schema===1&&typeof x.reports==='object'&&x.reports!==null&&!Array.isArray(x.reports)&&Object.keys(x.reports).length<=3000&&Object.entries(x.reports).every(([k,r])=>r&&k===identity(r)&&r.area==='秋田県'&&typeof r.name==='string'&&r.name.length<=200&&date(r.date)&&r.date<=day()&&Number.isSafeInteger(r.count)&&r.count>0&&r.count<100000&&r.radiusKm===2&&r.windowDays===90&&Number.isFinite(r.distanceKm)&&r.distanceKm>=0&&r.distanceKm<=2&&r.source==='https://ckan.pref.akita.lg.jp/dataset/050008_shizenhogoka_003'&&typeof r.checkedAt==='string'&&Number.isFinite(Date.parse(r.checkedAt))&&Date.parse(r.checkedAt)<=Date.now()+300000);}
+ function lookup(c){const r=snapshot?.reports?.[identity(c)];if(!r)return null;const age=(Date.parse(day())-Date.parse(r.date))/86400000;if(age<0||age>90)return null;return r;}
+ if(typeof window!=='undefined')try{const raw=localStorage.getItem(key);if(raw&&raw.length<512000){const x=JSON.parse(raw);if(valid(x))snapshot=x;}}catch{}
+ async function sync(signal){if(typeof window==='undefined'||navigator.onLine===false||document.hidden||signal?.aborted)return false;if(busy)return busy;busy=(async()=>{const ctrl=new AbortController(),stop=()=>ctrl.abort(),timer=setTimeout(stop,15000);signal?.addEventListener('abort',stop,{once:true});if(signal?.aborted)stop();try{const res=await fetch(url,{cache:'no-store',credentials:'omit',redirect:'error',signal:ctrl.signal});if(!res.ok||Number(res.headers.get('content-length'))>512000)return false;const reader=res.body.getReader(),decoder=new TextDecoder('utf-8',{fatal:true});let bytes=0,raw='';try{while(true){const {done,value}=await reader.read();if(done)break;bytes+=value.byteLength;if(bytes>512000)return false;raw+=decoder.decode(value,{stream:true});}raw+=decoder.decode();}finally{await reader.cancel().catch(()=>{});reader.releaseLock();}const x=JSON.parse(raw);if(!valid(x)||!x.checkedAt||!Number.isFinite(Date.parse(x.checkedAt))||Date.parse(x.checkedAt)>Date.now()+300000||(snapshot?.checkedAt&&Date.parse(x.checkedAt)<Date.parse(snapshot.checkedAt)))return false;snapshot=x;try{localStorage.setItem(key,raw);}catch{}return true;}catch{return false;}finally{clearTimeout(timer);signal?.removeEventListener('abort',stop);}})();try{return await busy;}finally{busy=null;}}
+ return {lookup,sync,valid};
+})();
+
 function bearStatus(c={},terrain=''){
  const area=String(c.area||''),eu=c.group===3||c.region==='eu',name=String(c.name||'').trim();
  const base={siteConfirmed:false,checked:'2026-12-10',sources:[BEAR_RANGE,BEAR_NOTICES],guidance:'最新の出没・立入情報を確認。山林では単独行動や薄暗い時間帯を避け、音で存在を知らせる。出会ったら近づかず刺激せず、走らず静かに距離を取る。'};
  const hit=!eu&&BEAR_REPORTS.find(x=>x.area===area&&x.names.includes(name));
  if(hit)return {...base,...hit,siteConfirmed:true,sources:[...hit.sources,BEAR_NOTICES]};
+ const nearby=!eu&&bearFeed.lookup(c);if(nearby)return {...base,status:'nearby_report',label:'周辺で出没報告あり',checked:nearby.checkedAt.slice(0,10),text:'城・施設の代表地点から直線約2km以内、過去90日間に公表された報告。最新報告日：'+nearby.date+'。取得時点の件数：'+nearby.count+'件（秋田県クマダス、CC BY 4.0）。現在の出没や登城路の安全を示すものではありません。',sources:[nearby.source,BEAR_NOTICES]};
  if(eu)return {...base,status:'regional',label:'欧州の分布資料あり・地点の出没未照合',text:'ヒグマは欧州の一部地域に分布します。個別地点での生息・目撃は未確認です。現地当局の案内を確認してください。',sources:[BEAR_EU]};
  if(/^(福岡県|佐賀県|長崎県|熊本県|大分県|宮崎県|鹿児島県|沖縄県)$/.test(area))return {...base,status:'outside_regular_range',label:'野生のクマの通常分布域外',text:'環境省の国内分布説明では九州・沖縄は通常分布域に含まれません。この地点の安全を保証するものではありません。'};
  if(area==='北海道')return {...base,status:'regional',label:'ヒグマ分布地域・地点の出没未照合',text:'北海道にはヒグマが分布します。城・史跡周辺の個別目撃情報は未照合。出発前に確認してください。'};
@@ -1066,5 +1081,5 @@ function makeVisitGuide(input){
 
  return {id:String(c.id??''),name:tidy(c.name),area:tidy(c.area),bear:bearStatus(c,terrainGeneral),fields,transit,coverage:{sourced:fields.filter(f=>f.status==='sourced').length,reference:fields.filter(f=>f.status==='reference').length,guidance:fields.filter(f=>f.status==='guidance').length,missing:fields.filter(f=>f.status==='missing').length,notApplicable:fields.filter(f=>f.status==='not_applicable').length}};
 }
-if(typeof window!=='undefined')window.CASTLE_VISIT_GUIDE={build:makeVisitGuide,routeTextParts,compactVisit,bearStatus};
+if(typeof window!=='undefined')window.CASTLE_VISIT_GUIDE={build:makeVisitGuide,routeTextParts,compactVisit,bearStatus,syncBear:bearFeed.sync};
 if(typeof module!=='undefined'&&module.exports)module.exports={build:makeVisitGuide,routeTextParts,compactVisit,bearStatus};
