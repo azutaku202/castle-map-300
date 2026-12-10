@@ -6,7 +6,7 @@ function newer(a,b){if(!valid(a)||!valid(b))return false;const x=a.split('.').ma
 // The release manifest is small. Information packs retain their separate Wi-Fi preference.
 function autoAllowed(nav=navigator,on=enabled){return on!==false&&nav.onLine!==false}
 function status(t){const x=$('startup-update-status');if(x)x.textContent=t+(lastOK?' ／ 最終成功：'+new Date(lastOK).toLocaleString('ja-JP'):'')}
-function display(){const root=$('startup-update');if(!root)return;const show=newer(latest,version)&&dismissed!==latest;root.hidden=!show;if(show){$('startup-update-title').textContent='アップデートがあります';$('startup-update-message').textContent='Ver.'+version+' → Ver.'+latest+'（アプリ・写真・資料・案内図を一括更新）'}}
+function display(){const root=$('startup-update');if(!root)return;const show=newer(latest,version)&&dismissed!==latest;root.hidden=!show;if(show){$('startup-update-title').textContent='アップデートがあります';$('startup-update-message').textContent='Ver.'+version+' → Ver.'+latest+'（アプリ本体を先に更新）'}}
 async function check(force=false,manual=false){
  if(busy)return false;
  if(!isSecureContext||location.protocol==='file:'){status('公開HTTPS版で確認できます。');return false}
@@ -31,7 +31,7 @@ async function check(force=false,manual=false){
 function init(v){if(ready)return;ready=true;version=v;try{enabled=localStorage.getItem(KEY)!=='off'}catch{}
  const toggle=$('startup-update-auto');if(toggle){toggle.checked=enabled;toggle.onchange=()=>{enabled=toggle.checked;try{localStorage.setItem(KEY,enabled?'on':'off')}catch{}if(enabled)check(true);else status('自動確認はオフ')}}
  const local=$('version-display');if(local)local.textContent='Ver.'+version;
- $('startup-update-go').onclick=()=>{if(!newer(latest,version))return;if(window.CASTLE_WIKI_LIVE?.startUnifiedUpdate){window.CASTLE_WIKI_LIVE.startUnifiedUpdate();return;}if(confirm('未保存の編集がないことを確認して、更新を開始しますか？ 保存済みの記録は維持します。'))location.assign('./update.html?start=1')};
+ $('startup-update-go').onclick=()=>{if(!newer(latest,version))return;location.assign('./recover.html')};
  $('startup-update-later').onclick=()=>{dismissed=latest;display();status('Ver.'+latest+' はあとで更新できます。')};
  const manual=$('startup-update-recheck');if(manual)manual.onclick=()=>check(true,true);
  window.addEventListener('online',()=>check(true));window.addEventListener('pageshow',()=>check());window.addEventListener('focus',()=>check());document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});

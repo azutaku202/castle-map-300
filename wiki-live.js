@@ -518,7 +518,11 @@ function initOfflinePhotoPanel(){
    // App installation, information and media run independently; no waiting on a service worker.
    const tasks=[...steps];
    if(historyOn)tasks.push({id:'history',run:(signal,onProgress)=>window.CASTLE_HISTORY_LIBRARY?.syncPack({keys:historyKeys,signal,onProgress,limit:200})});
-   const infoTask=runTravelInfoSteps(tasks,ctrl.signal,report);
+   // Install first when a newer version exists, and resume the selected bulk job under the new code.
+   const updateStep=tasks.find(s=>s.id==='update');
+   const updateTask=updateStep?runTravelInfoSteps([updateStep],ctrl.signal,report):Promise.resolve([]);
+   updateTask.then(rows=>{const x=rows.find(r=>r.ok&&r.reload&&r.version);if(!x||ctrl.signal.aborted)return;reload=true;reloadVersion=x.version;result.textContent='新版を適用しています。保存済みデータは維持し、残りの取得は新版で続けます。';$('prep-live-status').textContent='新版に切り替え中';try{sessionStorage.setItem('castle-unified-sync-return',JSON.stringify({version:x.version,until:Date.now()+120000}));}catch{}ctrl.abort('新版の適用');location.replace('./');}).catch(()=>{});
+   const otherTasks=tasks.filter(s=>s.id!=='update');const infoTask=Promise.all([updateTask,runTravelInfoSteps(otherTasks,ctrl.signal,report)]).then(rows=>rows.flat());
    const photoTask=(async()=>{
     if(!targets.length)return;
     const store=await prepWait(caches.open(archiveName),ctrl.signal,15000),state=await prepWait(readState(store),ctrl.signal,15000),keys=await prepWait(store.keys(),ctrl.signal,15000),keySet=new Set(keys.map(r=>r.url)),gIndex=galleryIndex(keys),now=Date.now();let halt=false,extraSaved=0,extraShort=0,deferred=0,mapSaved=0,mapMissing=0,mapCovered=0,oldSaved=0,oldDated=0,oldCandidate=0,oldMissing=0,checkpoint=Promise.resolve(),lastCheckpoint=Date.now();const saveCheckpoint=()=>{lastCheckpoint=Date.now();checkpoint=checkpoint.then(()=>prepWait(saveState(store,state),ctrl.signal,15000)).catch(()=>{});return checkpoint;};state.oldChecks=state.oldChecks&&typeof state.oldChecks==='object'?state.oldChecks:{};state.mapChecks=state.mapChecks&&typeof state.mapChecks==='object'?state.mapChecks:{};
