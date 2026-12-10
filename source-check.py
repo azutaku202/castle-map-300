@@ -1,7 +1,7 @@
 """Re-read public source pages, respecting robots, and preserve the last good baseline.
 Machine observations are not a reviewed opening-hours/timetable update.
 """
-import concurrent.futures, datetime, hashlib, html.parser, ipaddress, json, pathlib, re, socket, threading, time, urllib.error, urllib.parse, urllib.request, urllib.robotparser
+import codecs, concurrent.futures, datetime, email.utils, hashlib, html.parser, ipaddress, json, pathlib, re, socket, threading, time, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from source_scheduler import collect_sources
 ROOT=pathlib.Path(__file__).resolve().parent
 UA='CastleArchiveSourceCheck/1.1 (+https://github.com/azutaku202/castle-map-300)'
@@ -24,37 +24,83 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 OPENER=urllib.request.build_opener(NoRedirect())
 def host_lock(host):
     with master: return locks.setdefault(host,threading.Lock())
+def encoded_url(url):
+    u=urllib.parse.urlsplit(url)
+    return urllib.parse.urlunsplit((u.scheme,u.netloc,urllib.parse.quote(u.path,safe="/%:@!$&'()*+,;=-._~"),urllib.parse.quote(u.query,safe="/%?:@!$&'()*+,;=-._~"),''))
+def retry_wait(error,attempt):
+    if isinstance(error,urllib.error.HTTPError):
+        if error.code not in (429,500,502,503,504): return None
+        value=error.headers.get('Retry-After')
+        if value:
+            try: seconds=float(value)
+            except (ValueError,TypeError):
+                try: seconds=(email.utils.parsedate_to_datetime(value)-datetime.datetime.now(datetime.timezone.utc)).total_seconds()
+                except (ValueError,TypeError,OverflowError): return None
+            if not 0<=seconds<=8: return None
+            return max(1,seconds)
+    elif not isinstance(error,(urllib.error.URLError,TimeoutError,ConnectionError)): return None
+    return 2**attempt
+def fetch_robots(origin):
+    url=origin+'/robots.txt'
+    for _ in range(5):
+        public_url(url)
+        try:
+            with OPENER.open(urllib.request.Request(encoded_url(url),headers={'User-Agent':UA}),timeout=8) as r:
+                raw=r.read(200_001)
+                if len(raw)>200_000: raise ValueError('robots size limit')
+                if 'html' in r.headers.get('Content-Type','').lower() or re.search(br'<\s*(?:!doctype|html|head|body)\b',raw[:1024],re.I): raise ValueError('robots response is HTML')
+                return raw.decode('utf-8-sig','replace').splitlines()
+        except urllib.error.HTTPError as e:
+            if e.code in (404,410): return []
+            if e.code in (301,302,303,307,308) and e.headers.get('Location'):
+                url=urllib.parse.urljoin(url,e.headers['Location']);continue
+            if e.code in (401,403): raise PermissionError('robots access denied (HTTP '+str(e.code)+')')
+            raise
+    raise ValueError('robots redirect limit')
 def robots_allowed(u,url):
     origin='https://'+u.netloc
-    if origin not in robots:
+    previous=robots.get(origin)
+    if previous is None or time.monotonic()-previous[0]>(300 if previous[1] is None else 86400):
         parser=urllib.robotparser.RobotFileParser();parser.set_url(origin+'/robots.txt')
         try:
-            with OPENER.open(urllib.request.Request(origin+'/robots.txt',headers={'User-Agent':UA}),timeout=8) as r: parser.parse(r.read(200_000).decode('utf-8','replace').splitlines())
-        except urllib.error.HTTPError as e:
-            if e.code in (404,410): parser.parse([])
-            else: robots[origin]=False;return False
-        except Exception: robots[origin]=False;return False
-        robots[origin]=parser
-    parser=robots[origin];return bool(parser and parser.can_fetch(UA,url))
+            for attempt in range(2):
+                try: parser.parse(fetch_robots(origin));break
+                except (urllib.error.URLError,TimeoutError,ConnectionError) as e:
+                    wait=retry_wait(e,attempt)
+                    if attempt or wait is None: raise
+                    time.sleep(wait)
+            previous=(time.monotonic(),parser,'')
+        except Exception as e:
+            previous=(time.monotonic(),None,str(e)[:100])
+        robots[origin]=previous
+    if previous[1] is None: raise ValueError('robots unavailable: '+previous[2])
+    if not previous[1].can_fetch(UA,encoded_url(url)): raise PermissionError('robots disallow')
+    return previous[1]
 def retrieve(url,headers):
     for _ in range(5):
-        u=public_url(url)
+        u=public_url(url);url=encoded_url(url)
         if u.hostname=='timetables.jreast.co.jp': raise ValueError('Manual review only; automated timetable retrieval disabled')
         with host_lock(u.hostname):
-            if not robots_allowed(u,url): raise ValueError('robots or robots unavailable')
-            delay=robots['https://'+u.netloc].crawl_delay(UA) or 1
+            parser=robots_allowed(u,url)
+            delay=parser.crawl_delay(UA) or 1
             if delay>10: raise ValueError('crawl delay exceeds checker limit')
-            time.sleep(max(1,delay))
-            try:
-                with OPENER.open(urllib.request.Request(url,headers=headers),timeout=15) as r:
-                    raw=r.read(MAX+1)
-                    if len(raw)>MAX: raise ValueError('size limit')
-                    return r.status,raw,r.headers,url
-            except urllib.error.HTTPError as e:
-                if e.code==304: return 304,b'',e.headers,url
-                if e.code in (301,302,303,307,308) and e.headers.get('Location'):
-                    url=urllib.parse.urljoin(url,e.headers['Location']);headers={'User-Agent':UA,'Accept':'text/html,application/pdf,application/json'};continue
-                raise
+            redirected=False
+            for attempt in range(2):
+                time.sleep(max(1,delay))
+                try:
+                    with OPENER.open(urllib.request.Request(url,headers=headers),timeout=15) as r:
+                        raw=r.read(MAX+1)
+                        if len(raw)>MAX: raise ValueError('size limit')
+                        return r.status,raw,r.headers,url
+                except (urllib.error.HTTPError,urllib.error.URLError,TimeoutError,ConnectionError) as e:
+                    if isinstance(e,urllib.error.HTTPError):
+                        if e.code==304: return 304,b'',e.headers,url
+                        if e.code in (301,302,303,307,308) and e.headers.get('Location'):
+                            url=urllib.parse.urljoin(url,e.headers['Location']);headers={'User-Agent':UA,'Accept':'text/html,application/pdf,application/json'};redirected=True;break
+                    wait=retry_wait(e,attempt)
+                    if attempt or wait is None: raise
+                    time.sleep(wait)
+            if not redirected: raise ValueError('retry limit')
     raise ValueError('redirect limit')
 class Page(html.parser.HTMLParser):
     def __init__(self): super().__init__(convert_charrefs=True);self.skip=0;self.text=[];self.ld=False;self.ldbuf=[];self.docs=[];self.anchors=[];self.anchor=None;self.blocks=[];self.block=[];self.title=[];self.in_title=False
@@ -166,7 +212,10 @@ def check(item,old):
         if code!=200: raise ValueError('unexpected response')
         content=h.get('Content-Type','').lower();facts=[];observed={}
         if 'html' in content:
-            p=Page();p.feed(raw.decode(h.get_content_charset() or 'utf-8','replace'));visible=' '.join(' '.join(p.text).split())
+            charset=h.get_content_charset() or 'utf-8'
+            try: codecs.lookup(charset)
+            except LookupError: charset='utf-8'
+            p=Page();p.feed(raw.decode(charset,'replace'));visible=' '.join(' '.join(p.text).split())
             if len(visible)<60: raise ValueError('insufficient page text')
             facts=facts_from(p.docs,names);observed=observe(p,final);digest=hashlib.sha256((visible+'\n'+json.dumps(facts,ensure_ascii=False,sort_keys=True)).encode()).hexdigest()
         elif 'pdf' in content or raw.startswith(b'%PDF'): digest=hashlib.sha256(raw).hexdigest()
@@ -217,7 +266,7 @@ def run():
         links=[];discoveries=[];seen=set()
         for s in c['sources']:
             x=index[s['url']];matched=[f for f in x.get('facts',[]) if norm(f['name']) in {norm(n) for n in s['facilities']}]
-            links.append({'url':s['url'],'kinds':s['kinds'],'state':x['state'],'checkedAt':x['checkedAt'],'lastSuccess':x.get('lastSuccess'),'changedAt':x.get('changedAt'),'lastModified':x.get('lastModified',''),'facts':matched})
+            links.append({'url':s['url'],'kinds':s['kinds'],'state':x['state'],'checkedAt':x['checkedAt'],'lastSuccess':x.get('lastSuccess'),'changedAt':x.get('changedAt'),'lastModified':x.get('lastModified',''),'facts':matched,'error':x.get('error','')[:120]})
             if c.get('needs',{}).get('walk',True):
                 for item in x.get('observed',{}).get('walking',[]):
                     key=(s['url'],item['minutes'],item['label'])
@@ -236,5 +285,10 @@ def run():
     museum_reviews={id:{'name':m['name'],'links':[{'url':u,'state':index[u]['state'],'checkedAt':index[u]['checkedAt'],'lastSuccess':index[u].get('lastSuccess')} for u in m['sources']]} for id,m in standalone.items()}
     stamp=now();save('source-fingerprints.json',{'schema':1,'checkedAt':stamp,'sources':index});save('source-refresh.json',{'schema':1,'version':version,'checkedAt':stamp,'castles':output,'standaloneMuseums':museum_reviews,'totals':{k:sum(x['state']==k for x in results) for k in ('baseline','unchanged','changed','unavailable','link_only')}})
     save('source-review-queue.json',{'schema':1,'checkedAt':stamp,'version':version,'castles':{id:{'name':registry[id]['name'],'review':row['review'],'candidates':row['discoveries'],'changedSources':[x['url'] for x in row['links'] if x['state']=='changed'],'unavailableSources':[x['url'] for x in row['links'] if x['state']=='unavailable'],'manualReviewSources':[x['url'] for x in row['links'] if x['state']=='link_only']} for id,row in output.items()}})
+    watch={}
+    for id,row in output.items():
+        if not id.isdigit() or not 1<=int(id)<=300: continue
+        links=row['links'];watch[id]={'checked':len(links),'changed':sum(x['state']=='changed' for x in links),'unavailable':sum(x['state']=='unavailable' for x in links),'baseline':sum(x['state']=='baseline' for x in links),'links':list(dict.fromkeys(x['url'] for x in links if x['state']=='changed'))[:100]}
+    save('research-watch.json',{'schema':1,'checkedAt':stamp,'castles':watch})
     print('Sources:',len(results),'Castles:',len(output),'Newly followed URLs:',len(pending),'Candidate-bearing castles:',sum(bool(c['discoveries']) for c in output.values()))
 if __name__=='__main__': run()
