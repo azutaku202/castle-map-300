@@ -386,3 +386,8 @@
 @media(max-width:390px){.detail-fullscreen>.guide-subnav{grid-template-columns:repeat(2,minmax(0,1fr))!important}.detail-shortcuts small{font-size:10px}.detail-shortcuts strong{font-size:13px}}
 
 .bear-mini{display:flex;align-items:center;gap:5px 10px;flex-wrap:wrap;min-width:0;padding:7px 10px;margin:0 0 8px;border:1px solid var(--line);border-radius:9px;background:var(--surface,var(--paper));font-size:13px}.bear-mini strong{font-size:13px}.bear-mini small{color:var(--muted);font-size:11px}.bear-mini a{margin-left:auto;font-size:11px}.bear-mini[data-bear-status=reported],.bear-mini[data-bear-status=historical_report],.bear-mini[data-bear-status=management_notice],.bear-mini[data-bear-status=closure_notice]{border-left:4px solid #b96a28}.bear-mini[data-bear-status=closure_notice]{border-left-color:#b93936}
+
+/* Castle-first detail order; preserve the beginner, intermediate and advanced tabs. */
+.bear-mini[hidden],.detail-alerts:has(> .bear-mini[hidden]:only-child){display:none!important}
+.bear-mini .bear-detail-text{flex-basis:100%;margin:0;line-height:1.6;overflow-wrap:anywhere}
+.bear-mini[data-bear-priority=false] a{margin-left:0}
