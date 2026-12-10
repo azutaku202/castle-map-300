@@ -76,8 +76,8 @@ const rawCategory=sites.commonswiki?.title;const categoryClaim=(ent.claims?.P373
 async function readFileList(s,signal){if(s.sourceEnded){if(s.sourceIndex===0&&!s.supplemented)await supplementSources(s,signal);s.sourceIndex++;s.sourceEnded=false;s.started=false;s.cont=null;}const src=s.sources[s.sourceIndex];if(!src){s.done=true;return;}
 let j;if(src.type==='article'){j=await api(WP[src.lang],{action:'query',prop:'images',pageids:src.pageid,imlimit:50,...(s.cont||{})},signal);if(!s.started)queueFile(s,src.primary);for(const x of j.query?.pages?.[0]?.images||[])queueFile(s,x.title);}else{j=await api(COMMONS,{action:'query',list:'categorymembers',cmtitle:src.title,cmnamespace:6,cmtype:'file',cmlimit:50,...(s.cont||{})},signal);for(const x of j.query?.categorymembers||[])queueFile(s,x.title);}s.started=true;s.cont=j.continue||null;s.sourceEnded=!s.cont;if(s.sourceEnded&&s.supplemented&&s.sourceIndex>=s.sources.length-1)s.done=true;}
 async function morePhotos(s,signal,count=12){let rounds=0,added=0;while(added<count&&rounds<7&&s.shown.size<72){if(!s.queue.length){if(s.done)break;await readFileList(s,signal);if(!s.queue.length){rounds++;continue;}}
-const batch=s.queue.splice(0,Math.min(12,72-s.shown.size,Math.max(4,count-added)));let j;try{j=await api(COMMONS,{action:'query',prop:'imageinfo',titles:batch.join('|'),redirects:1,iiprop:'url|size|mime|thumbmime|extmetadata',iiurlwidth:500,iiextmetadatafilter:'Artist|Credit|Attribution|AttributionRequired|LicenseShortName|LicenseUrl|ImageDescription|DateTimeOriginal|NonFree|Restrictions',iiextmetadatalanguage:'en'},signal);}catch(e){s.queue.unshift(...batch);throw e;}
-for(const raw of j.query?.pages||[]){const f=extractPhoto(raw);if(!f||s.shown.has(f.page))continue;s.shown.set(f.page,f);added++;}rounds++;}return [...s.shown.values()];}
+const batch=s.queue.splice(0,Math.min(12,72-s.shown.size,Math.max(4,count-added)));let files;try{files=await inventoryMetadata(batch.map(title=>({title,context:''})),signal,500);}catch(e){s.queue.unshift(...batch);throw e;}
+for(const f of files){if(s.shown.has(f.page))continue;s.shown.set(f.page,f);added++;}rounds++;}return [...s.shown.values()];}
 function openSavedImage(f){
  const d=el('dialog',null,'wiki-image-dialog'),top=el('div',null,'wiki-image-dialog-head'),image=el('img'),close=btn('閉じる',()=>d.close());d.setAttribute('aria-label',f.title);top.append(el('strong',f.title),close);image.src=f.src;image.alt=f.title;
  d.append(top,image,el('p',[f.author,f.license].filter(Boolean).join(' ／ '),'guide-note'));addLink(d,'原典を見る（通信時） ↗',f.page);document.body.append(d);d.addEventListener('close',()=>d.remove(),{once:true});if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');
@@ -193,7 +193,7 @@ function selectPhotoPack(main,extra,scope,area,identity){
 function mediaFileTitle(name){if(typeof name!=='string'||!name)return '';const title='File:'+name.replace(/^(?:File|Image|ファイル|画像):/i,'');return title.length<=240&&!title.includes('|')&&(/\.(?:jpe?g|png|webp)$/i.test(title)||/\.svg$/i.test(title)&&mapLike(title))&&!rejectName.test(title.replace(/_/g,' '))?title:'';}
 const fileKey=t=>normalized(String(t||'').replace(/_/g,' ').replace(/^(?:File|Image|ファイル|画像):/i,''));
 function packedQueries(values,max=40,cap=6200){const out=[];let group=[],size=0;for(const value of values){const bytes=encodeURIComponent(value).length+3;if(group.length&&(group.length>=max||size+bytes>cap)){out.push(group);group=[];size=0;}group.push(value);size+=bytes;}if(group.length)out.push(group);return out;}
-async function prefetchPhotoBatch(rows,signal){
+async function prefetchPhotoBatch(rows,signal,needRepresentative=()=>true){
  const result=new Map(rows.map(c=>[photoIdentity(c),{entity:null,p:null,f:null,kind:'照合済み記事・関連資料の画像'}]));
  if(!rows.length)return result;
  const ids=[...new Set(rows.map(qid).filter(Boolean))],entities={};
@@ -203,10 +203,11 @@ async function prefetchPhotoBatch(rows,signal){
   const pending=rows.filter(c=>!result.get(photoIdentity(c)).p&&(lang==='ja'||c.group===3||entities[qid(c)]?.sitelinks?.enwiki?.title));
   const titles=[...new Set(pending.map(c=>entities[qid(c)]?.sitelinks?.[lang+'wiki']?.title||(lang==='ja'?c.name:String(c.place||'').split(',')[0].trim())).filter(x=>x&&!x.includes('|')))];
   for(const batch of packedQueries(titles,40)){
-   const j=await api(WP[lang],{action:'query',prop:'info|pageprops|coordinates|pageimages|revisions|images',redirects:1,ppprop:'wikibase_item|disambiguation',colimit:1,piprop:'name',pilicense:'free',rvprop:'ids|timestamp',imlimit:500,titles:batch.join('|')},signal);
-   for(const c of pending){const seed=result.get(photoIdentity(c));if(seed.p)continue;for(const raw of j.query?.pages||[]){const p=articleFrom(raw,lang,c);if(!p||!strongMatch(p,c))continue;
-    // A continuation may leave later pages incomplete. Only mark a list complete when the response is complete.
-    if(!j.continue)p.articleNames=[...new Set([p.primary,...(raw.images||[]).map(x=>x.title)].map(mediaFileTitle).filter(Boolean))];
+   const params={action:'query',prop:'info|pageprops|coordinates|pageimages|revisions|images',redirects:1,ppprop:'wikibase_item|disambiguation',colimit:1,piprop:'name',pilicense:'free',rvprop:'ids|timestamp',imlimit:500,titles:batch.join('|')},rawPages=new Map();let cont=null;
+   for(let round=0;round<4;round++){const j=await api(WP[lang],{...params,...(cont||{})},signal);for(const raw of j.query?.pages||[]){const key=raw.pageid||raw.title,prior=rawPages.get(key);rawPages.set(key,prior?{...prior,...raw,images:[...(prior.images||[]),...(raw.images||[])]}:raw);}cont=j.continue||null;if(!cont)break;}
+   for(const c of pending){const seed=result.get(photoIdentity(c));if(seed.p)continue;for(const raw of rawPages.values()){const p=articleFrom(raw,lang,c);if(!p||!strongMatch(p,c))continue;
+    // Incomplete inventory falls back to the original per-page lookup rather than treating it as complete.
+    if(!cont)p.articleNames=[...new Set([p.primary,...(raw.images||[]).map(x=>x.title)].map(mediaFileTitle).filter(Boolean))];
     const e=entities[p.qid];if(e&&!e.missing)p.commonsEntity=e;
     seed.p=p;break;
    }}
@@ -214,7 +215,7 @@ async function prefetchPhotoBatch(rows,signal){
  }
  const requests=[],perSite=new Map();
  for(const c of rows){
-  const seed=result.get(photoIdentity(c)),ent=seed.entity,fromEntity=validPhotoEntity(c,ent,normalized,distance,qid)?claimPhotoNames(ent).map(mediaFileTitle).filter(Boolean):[];
+  if(!needRepresentative(c))continue;const seed=result.get(photoIdentity(c)),ent=seed.entity,fromEntity=validPhotoEntity(c,ent,normalized,distance,qid)?claimPhotoNames(ent).map(mediaFileTitle).filter(Boolean):[];
   const names=[...new Set([...fromEntity,mediaFileTitle(seed.p?.primary)].filter(t=>t&&!mapLike(t)))];perSite.set(photoIdentity(c),{names,fromEntity});requests.push(...names);
  }
  // One grouped imageinfo query for multiple representative files, including fallback P18 values.
@@ -438,23 +439,27 @@ function initOfflinePhotoPanel(){
     progress();reportPhotos();
     for(let offset=0;offset<pending.length&&!halt&&!ctrl.signal.aborted;offset+=40){
      const batch=pending.slice(offset,offset+40);let seeds=new Map();
-     try{seeds=await prefetchPhotoBatch(batch,ctrl.signal);}catch(e){if(ctrl.signal.aborted)break;if(/429|503|maxlag/i.test(String(e?.message))){halt=true;break;}}
+     try{seeds=await prefetchPhotoBatch(batch,ctrl.signal,c=>!keySet.has(imageKey(c))&&!(Number.isFinite(state.attempts[photoIdentity(c)])&&now-state.attempts[photoIdentity(c)]<RETRY));}catch(e){if(ctrl.signal.aborted)break;if(/429|503|maxlag|ratelimited/i.test(String(e?.message))){halt=true;break;}}
      let cursor=0;
      const work=async()=>{while(!halt&&!ctrl.signal.aborted&&cursor<batch.length&&photoAllowed(true,photoMode(),navigator,document.hidden)){
       const c=batch[cursor++],id=photoIdentity(c);let rep=null,counted=false;
       try{
        rep=await readSavedPhoto(c,store);if(rep){existing++;counted=true;}
        else if(Number.isFinite(state.attempts[id])&&now-state.attempts[id]<RETRY){missing++;deferred++;}
-       else{const seed=seeds.get(id);const v=seed?.f?seed:await representativePhoto(c,ctrl.signal,true,seed);if(ctrl.signal.aborted)return;if(v?.f){await storePhotoRecord(c,v.f,v.kind||'照合済み資料画像',store,ctrl.signal,true);rep={f:v.f};saved++;counted=true;}else{missing++;state.attempts[id]=Date.now();}}
+       else{const seed=seeds.get(id);const v=seed?.f?seed:await representativePhoto(c,ctrl.signal,true,seed);if(ctrl.signal.aborted)return;if(v?.f){if(v.p&&seed)seed.p=v.p;await storePhotoRecord(c,v.f,v.kind||'照合済み資料画像',store,ctrl.signal,true);rep={f:v.f};saved++;counted=true;}else{missing++;state.attempts[id]=Date.now();}}
        const known=mapsOn||oldOn||wanted>1?await readGallery(c,store,gIndex.get(galleryPrefix(c))||[]):[];const seed=seeds.get(id)||{},needMaps=mapsOn&&known.filter(mapLike).length<2&&!(state.mapChecks[id]?.at&&now-state.mapChecks[id].at<RETRY),needOld=oldOn&&known.filter(f=>historicalKind(f)==='dated').length<2&&!(state.oldChecks[id]?.at&&now-state.oldChecks[id].at<RETRY),needExtra=rep&&wanted>1&&new Set([rep.f.page,...known.filter(f=>!mapLike(f)&&!historicalKind(f)).map(f=>f.page)]).size<wanted;if(needMaps||needOld||needExtra)seed.resolvedArticle=seed.p||(await resolve(c,ctrl.signal,true)).chosen;else seed.resolvedArticle=null;
-       const check=state.mapChecks[id];if(mapsOn){
-        const have=known.filter(mapLike).map(f=>f.page);
-        if(have.length>=2||check?.at&&now-check.at<RETRY){if(have.length)mapCovered++;else mapMissing++;}
-        else try{const x=await saveGuideMaps(c,known,store,ctrl.signal,seed);mapSaved+=x.added;state.mapChecks[id]={at:Date.now(),pages:x.pages};if(x.pages.length)mapCovered++;else mapMissing++;}catch(e){mapMissing++;if(/quota|429|503|maxlag|ratelimited/i.test(String(e?.name)+' '+String(e?.message)))throw e;}
+       // Independent image categories can share inventory and metadata in the same batch.
+       const jobs=[];
+       if(mapsOn){const have=known.filter(mapLike).map(f=>f.page);
+        if(!needMaps){if(have.length)mapCovered++;else mapMissing++;}
+        else jobs.push((async()=>{try{const x=await saveGuideMaps(c,known,store,ctrl.signal,seed);mapSaved+=x.added;state.mapChecks[id]={at:Date.now(),pages:x.pages};if(x.pages.length)mapCovered++;else mapMissing++;}catch(e){mapMissing++;if(/quota|429|503|maxlag|ratelimited/i.test(String(e?.name)+' '+String(e?.message)))throw e;}})());
        }
-       if(oldOn){const knownOld=known.filter(f=>historicalKind(f)),dated=knownOld.filter(f=>historicalKind(f)==='dated');if(!needOld){if(dated.length)oldDated++;else if(knownOld.length)oldCandidate++;else oldMissing++;}else try{const x=await saveHistoricPhotos(c,known,store,ctrl.signal,seed);oldSaved+=x.added;state.oldChecks[id]={at:Date.now(),pages:x.pages,dated:x.dated};if(x.dated.length)oldDated++;else if(x.pages.length)oldCandidate++;else oldMissing++;}catch(e){oldMissing++;if(/quota|429|503|maxlag|ratelimited/i.test(String(e?.name)+' '+String(e?.message)))throw e;}}
-       if(rep&&wanted>1){const x=await saveExtraPhotos(c,rep,known,store,ctrl.signal,wanted,seed);extraSaved+=x.added;if(x.count<wanted){extraShort++;state.attempts[id]=Date.now();}else delete state.attempts[id];}
-       else if(rep)delete state.attempts[id];
+       if(oldOn){const knownOld=known.filter(f=>historicalKind(f)),dated=knownOld.filter(f=>historicalKind(f)==='dated');
+        if(!needOld){if(dated.length)oldDated++;else if(knownOld.length)oldCandidate++;else oldMissing++;}
+        else jobs.push((async()=>{try{const x=await saveHistoricPhotos(c,known,store,ctrl.signal,seed);oldSaved+=x.added;state.oldChecks[id]={at:Date.now(),pages:x.pages,dated:x.dated};if(x.dated.length)oldDated++;else if(x.pages.length)oldCandidate++;else oldMissing++;}catch(e){oldMissing++;if(/quota|429|503|maxlag|ratelimited/i.test(String(e?.name)+' '+String(e?.message)))throw e;}})());
+       }
+       if(rep&&wanted>1)jobs.push((async()=>{const x=await saveExtraPhotos(c,rep,known,store,ctrl.signal,wanted,seed);extraSaved+=x.added;if(x.count<wanted){extraShort++;state.attempts[id]=Date.now();}else delete state.attempts[id];})());else if(rep)delete state.attempts[id];
+       const settled=await Promise.allSettled(jobs),failure=settled.find(x=>x.status==='rejected');if(failure)throw failure.reason;
        errors=0;
       }catch(e){if(ctrl.signal.aborted)return;if(counted)extraShort++;else failed++;errors++;if(/quota|429|503|maxlag|ratelimited/i.test(String(e?.name)+' '+String(e?.message))||errors>=5)halt=true;}
       done++;progress();reportPhotos();
