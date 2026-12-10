@@ -37,3 +37,24 @@
 #history-library-dialog .hl-extent-map svg{max-height:300px}
 #history-library-dialog .hl-extent-map[hidden]{display:none}
 @media(max-width:600px){#history-library-dialog .hl-extent-map svg{max-height:250px}#history-library-dialog .hl-extent-controls button{min-height:36px}}
+
+#history-library-dialog .hl-broadcast-bar{display:flex;flex-wrap:wrap;align-items:center;gap:7px 12px;padding:7px 10px;background:#20394d;color:#fff;font-size:13px;border-radius:7px;margin:4px 0}
+#history-library-dialog .hl-broadcast-mode{font-size:11px;letter-spacing:.04em;color:#e1eff9}
+#history-library-dialog .hl-broadcast-previous{display:block;font-size:11px;color:#53657b;line-height:1.5}
+#history-library-dialog .hl-battle-actor.is-narrated{outline:2px solid #bc7e22;outline-offset:-2px;background:#fff8e9;color:#172435}
+#history-library-dialog .hl-map-study-controls{display:flex;align-items:center;gap:5px;flex-wrap:wrap;padding:5px 8px}
+#history-library-dialog .hl-map-study-controls button,#history-library-dialog .hl-map-study-controls select{font-size:12px;min-height:32px;color:#172435;background:#fff;border:1px solid #8fa9bc;border-radius:6px;padding:4px 7px}
+#history-library-dialog .hl-map-study-controls button[aria-pressed="true"]{background:#183e65;color:#fff}
+#history-library-dialog .hl-map-study-wrap{position:relative;overflow:hidden}
+#history-library-dialog .hl-map-study-wrap svg{touch-action:none;cursor:grab;display:block;max-height:min(50dvh,400px)}
+#history-library-dialog .hl-map-study-wrap svg:active{cursor:grabbing}
+#history-library-dialog .hl-map-live-scale,#history-library-dialog .hl-map-live-north{position:absolute;bottom:6px;left:7px;padding:3px 6px;font-size:12px;background:#fffffff0;color:#21384d;border-radius:4px;pointer-events:none}
+#history-library-dialog .hl-map-live-scale:after{content:"";display:block;width:var(--bar-width,35px);height:3px;background:#21384d;margin-top:3px}
+#history-library-dialog .hl-map-live-north{top:6px;bottom:auto;right:7px;left:auto;font-weight:700}
+#history-library-dialog .hl-map-study-legend{padding:5px 8px;display:flex;flex-wrap:wrap;gap:7px 12px;font-size:11px;line-height:1.5;color:#354c5d}
+#history-library-dialog .hl-map-move-list{font-size:12px;padding:6px 10px;color:#354c5d}
+#history-library-dialog .hl-map-move-list a{color:#14548c;text-decoration:underline}
+#history-library-dialog [data-lecture-location].is-narrated circle:first-child{fill:#d48b29;opacity:.55;r:18}
+#history-library-dialog [data-lecture-location].is-narrated text{fill:#9a4a0c;font-weight:800}
+#history-library-dialog .hl-broadcast-player .hl-battle-scene .hl-map-study-wrap svg{max-height:min(48dvh,380px)}
+@media(max-width:600px){#history-library-dialog .hl-map-study-controls button{min-height:36px}#history-library-dialog .hl-broadcast-player .hl-battle-scene .hl-map-study-wrap svg{max-height:260px}}
