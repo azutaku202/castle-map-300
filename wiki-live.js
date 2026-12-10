@@ -583,7 +583,7 @@ async function runTravelInfoSteps(steps,signal,report){
  return Promise.all(steps.map(async step=>{
   if(signal?.aborted)return {id:step.id,ok:false,status:'中止'};
   report(step.id,'取得中…',false);
-  let result;const local=new AbortController(),cancel=()=>local.abort();signal?.addEventListener('abort',cancel,{once:true});if(signal?.aborted)cancel();try{const limit=step.id==='update'?125000:step.id==='history'?0:35000;result=await prepWait(Promise.resolve().then(()=>step.run(local.signal,message=>{if(!local.signal.aborted)report(step.id,message,false);})),local.signal,limit);}catch(e){result={ok:false,status:signal?.aborted?'中止':'取得に失敗：'+String(e?.message||e).slice(0,100)+'。保存済み情報を維持。'};}finally{local.abort();signal?.removeEventListener('abort',cancel);}
+  let result;const local=new AbortController(),cancel=()=>local.abort();signal?.addEventListener('abort',cancel,{once:true});if(signal?.aborted)cancel();try{const limit=step.id==='update'||step.id==='offline-info'?125000:step.id==='history'?0:35000;result=await prepWait(Promise.resolve().then(()=>step.run(local.signal,message=>{if(!local.signal.aborted)report(step.id,message,false);})),local.signal,limit);}catch(e){result={ok:false,status:signal?.aborted?'中止':'取得に失敗：'+String(e?.message||e).slice(0,100)+'。保存済み情報を維持。'};}finally{local.abort();signal?.removeEventListener('abort',cancel);}
   const row={id:step.id,ok:result?.ok===true,status:result?.status||'結果を確認できませんでした。',reload:result?.reload===true};
   if(result?.date)row.date=result.date;if(typeof result?.version==='string')row.version=result.version;report(row.id,row.status,true);return row;
  }));
@@ -762,7 +762,7 @@ function initOfflinePhotoPanel(){
    })();
    const settled=await Promise.allSettled([infoTask,photoTask.then(x=>{setPhase('info','残りの情報取得');progress();return x;})]);info=settled[0].status==='fulfilled'?settled[0].value:[];if(settled[1].status==='rejected')$('travel-prep-photos').textContent=(ctrl.signal.aborted?'中止：':'写真の保存に失敗：'+String(settled[1].reason?.message||settled[1].reason).slice(0,100)+'。')+'保存済みは維持。';
    const updated=info.find(x=>x.id==='update'&&x.ok&&x.reload);reload=!!updated;reloadVersion=updated?.version||'';
-   const infoOK=info.length===tasks.length&&steps.length===3&&info.every(x=>x.ok);
+   const infoOK=info.length===tasks.length&&steps.length===4&&info.every(x=>x.ok);
    const photoOK=settled[1].status==='fulfilled'&&travelPrepCounts(targets.length,done,saved,existing,missing,failed).complete&&!galleryIncomplete;
    result.textContent=ctrl.signal.aborted?'中断：'+(typeof ctrl.signal.reason==='string'?ctrl.signal.reason:'停止しました')+'。取得済み情報は端末に保持しています。':infoOK&&photoOK?'選択した更新・保存を確認しました。':(haltReason?haltReason+'。':'')+'一部未取得・未照合の項目があります。'+(packNotice?' '+packNotice:'')+' 各項目の結果を確認してください。';
    progress();phaseBar.max=1;phaseBar.value=infoOK&&photoOK?1:0;phaseLabel.textContent=ctrl.signal.aborted?'中断・保存済みデータは保持':infoOK&&photoOK?'すべての取得・保存を確認':'処理終了・未取得項目あり';

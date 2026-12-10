@@ -37,3 +37,85 @@
  function init(v){version=v;const btn=$('source-refresh-now');if(btn)btn.onclick=()=>check(true);$('info-sync-mode')?.addEventListener('change',()=>check());window.addEventListener('online',()=>{last=0;check()});document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});(navigator.connection||navigator.mozConnection||navigator.webkitConnection)?.addEventListener?.('change',()=>check());setInterval(()=>check(),60000);fromCache().then(()=>check());}
  window.CASTLE_SOURCE_REFRESH={init,check,render,mountVisible,valid,getState:()=>({checkedAt:snapshot?.checkedAt||null,version:snapshot?.version||null,totals:snapshot?.totals||null,busy})};
 })();
+
+/* All-catalogue research data. Immutable content-addressed shards, independent of
+ * app versions. No network access is required to read the installed snapshot. */
+(()=>{
+ const ROOT='https://raw.githubusercontent.com/azutaku202/castle-map-300/castle-information-packs-v1/',INDEX=ROOT+'index.json',CACHE='castle-offline-research-v1:'+new URL('./',location.href).href,N=32,LIMIT=3000000;
+ const states={baseline:'初回取得',unchanged:'変更なし',changed:'変更を検出・要確認',unavailable:'最新取得失敗',link_only:'手動確認専用',pending:'未取得'};
+ const kinds={safety:'熊・安全・規制',visit:'公式訪問案内',access:'交通・登城',museum:'資料館',timetable:'時刻表',history:'歴史',history_reference:'歴史資料候補',reference:'関連資料',position:'位置の出典'};
+ const norm=s=>String(s??'').normalize('NFKC').trim(),str=(s,n=300)=>typeof s==='string'&&s.length<=n,object=x=>x&&typeof x==='object'&&!Array.isArray(x),array=(x,n,fn)=>Array.isArray(x)&&x.length<=n&&x.every(fn);
+ const safe=u=>{try{const v=new URL(u);return str(u,1600)&&v.protocol==='https:'&&!v.username&&!v.password&&!v.port}catch{return false}};
+ const date=s=>s===null||typeof s==='string'&&Number.isFinite(Date.parse(s))&&Date.parse(s)<=Date.now()+300000;
+ const count=n=>Number.isSafeInteger(n)&&n>=0&&n<=100000;
+ const hex=s=>typeof s==='string'&&/^[a-f0-9]{64}$/.test(s);
+ function manifestValid(m){return object(m)&&m.schema===1&&m.buckets===N&&typeof m.generatedAt==='string'&&date(m.generatedAt)&&object(m.counts)&&['sites','sourceLinked','observed','structuredCandidates','historicalReferences'].every(k=>count(m.counts[k])&&m.counts[k]<=m.counts.sites)&&m.counts.sites>=300&&Array.isArray(m.shards)&&m.shards.length===N&&m.shards.every((p,i)=>object(p)&&p.bucket===i&&hex(p.sha256)&&p.path==='packs/'+p.sha256+'.json'&&Number.isSafeInteger(p.bytes)&&p.bytes>=2&&p.bytes<=LIMIT&&count(p.count))&&m.shards.reduce((n,p)=>n+p.count,0)===m.counts.sites;}
+ const factValid=f=>object(f)&&Object.keys(f).every(k=>['address','hours','specs'].includes(k))&&(!f.address||str(f.address,300))&&(!f.hours||array(f.hours,14,x=>str(x,100)))&&(!f.specs||array(f.specs,14,x=>object(x)&&Object.entries(x).every(([k,v])=>['dayOfWeek','opens','closes','validFrom','validThrough'].includes(k)&&(str(v,100)||array(v,7,z=>str(z,100))))));
+ const sourceValid=s=>object(s)&&safe(s.url)&&array(s.kinds,12,k=>Object.hasOwn(kinds,k))&&Object.hasOwn(states,s.state)&&date(s.checkedAt)&&date(s.lastSuccess)&&array(s.facts,3,factValid);
+ const referenceValid=r=>r===null||object(r)&&r.kind==='national_reference'&&/^https:\/\/kunishitei\.bunka\.go\.jp\/heritage\/detail\/\d+\/\d+\/?$/.test(r.url)&&r.policy==='https://kunishitei.bunka.go.jp/top/policy'&&str(r.credit,200)&&hex(r.digest)&&array(r.paragraphs,5,x=>str(x,900));
+ const rowValid=r=>object(r)&&str(r.name,500)&&str(r.area,200)&&array(r.sources,24,sourceValid)&&array(r.candidates,8,x=>object(x)&&['safety','museum','access','timetable'].includes(x.kind)&&str(x.label,100)&&safe(x.url)&&safe(x.from))&&referenceValid(r.reference);
+ const hash=async data=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),x=>x.toString(16).padStart(2,'0')).join('');
+ let current=null,loading=null,running=null,lastAttempt=0;
+ const memo=new Map(),listeners=new Set();
+ function notify(){for(const fn of [...listeners])try{fn()}catch{}}
+ async function init(){if(loading)return loading;loading=(async()=>{try{const s=await caches.open(CACHE),r=await s.match(INDEX);if(r){const j=await r.json();if(manifestValid(j))current=j;}}catch{}return current;})();return loading;}
+ function networkOK(manual){if(navigator.onLine===false)return false;const n=navigator.connection||navigator.mozConnection||navigator.webkitConnection;return !n?.saveData&&n?.type!=='cellular'&&(manual||n?.type==='wifi'||n?.type==='ethernet');}
+ async function readBounded(url,signal,max){const r=await fetch(url,{cache:url===INDEX?'no-store':'force-cache',credentials:'omit',redirect:'error',signal});if(!r.ok)throw Error('HTTP '+r.status);const size=Number(r.headers.get('content-length'));if(size>max)throw Error('配信サイズ超過');
+  const reader=r.body?.getReader();if(!reader){const b=new Uint8Array(await r.arrayBuffer());if(b.length>max)throw Error('配信サイズ超過');return b;}
+  const chunks=[];let n=0;try{for(;;){const {done,value}=await reader.read();if(done)break;n+=value.byteLength;if(n>max)throw Error('配信サイズ超過');chunks.push(value);}}finally{try{await reader.cancel()}catch{}}
+  const out=new Uint8Array(n);let offset=0;for(const x of chunks){out.set(x,offset);offset+=x.length;}return out;
+ }
+ async function verify(data,p){if(data.byteLength!==p.bytes||await hash(data)!==p.sha256)throw Error('情報パックの整合性エラー');const j=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(data));if(!object(j)||j.schema!==1||j.bucket!==p.bucket||!object(j.rows)||Object.keys(j.rows).length!==p.count||!Object.entries(j.rows).every(([id,r])=>/^(castle|facility):.{1,500}$/.test(id)&&rowValid(r)))throw Error('情報パックの形式エラー');return j.rows;}
+ async function check(manual=false,signal,report=()=>{}){
+  if(running)return running;
+  if(!networkOK(manual))return {ok:false,status:'通信条件により保留。保存済み情報は閲覧できます。'};
+  lastAttempt=Date.now();const ctrl=new AbortController(),cancel=()=>ctrl.abort(),timer=setTimeout(cancel,115000);
+  if(signal?.aborted)cancel();else signal?.addEventListener('abort',cancel,{once:true});
+  running=(async()=>{try{
+   await init();report('全地点情報パックの配信確認中…');
+   const data=await readBounded(INDEX,ctrl.signal,150000),m=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(data));
+   if(!manifestValid(m))throw Error('配信情報が不正です');
+   if(current&&Date.parse(m.generatedAt)<Date.parse(current.generatedAt))throw Error('古い配信情報');
+   const store=await caches.open(CACHE);let cursor=0,done=0,reused=0,bytes=0;
+   const worker=async()=>{while(cursor<m.shards.length){if(ctrl.signal.aborted)throw Error('中止');const p=m.shards[cursor++],url=ROOT+p.path;let valid=false;
+    try{const r=await store.match(url);if(r){await verify(new Uint8Array(await r.arrayBuffer()),p);valid=true;reused++;}}catch{}
+    if(!valid){const b=await readBounded(url,ctrl.signal,p.bytes);await verify(b,p);if(ctrl.signal.aborted)throw Error('中止');await store.put(url,new Response(b,{headers:{'Content-Type':'application/json'}}));bytes+=b.byteLength;}
+    done++;report('情報パック '+done+'/'+N+'（再利用 '+reused+'、新規 '+(bytes/1048576).toFixed(1)+'MB）');
+   }};
+   await Promise.allSettled(Array.from({length:4},worker)).then(results=>{const e=results.find(x=>x.status==='rejected');if(e)throw e.reason;});
+   if(ctrl.signal.aborted||done!==N)throw Error('中止');
+   // Activate only a fully verified index; previous successful data survives failures.
+   await store.put(INDEX,new Response(data,{headers:{'Content-Type':'application/json'}}));current=m;memo.clear();notify();
+   // Delete only obsolete data in this dedicated cache, never user records or maps.
+   const keep=new Set([INDEX,...m.shards.map(p=>ROOT+p.path)]);for(const req of await store.keys())if(req.url.startsWith(ROOT+'packs/')&&!keep.has(req.url))await store.delete(req);
+   const c=m.counts;return {ok:true,status:'全'+c.sites+'地点の台帳を保存。出典取得済み '+c.observed+'地点、歴史参考資料 '+c.historicalReferences+'地点。未取得の出典は未取得のまま表示。',date:m.generatedAt};
+  }catch(e){return {ok:false,status:'全地点情報パック：'+String(e?.message||e).slice(0,120)+'。前回の情報を維持。'};}finally{clearTimeout(timer);signal?.removeEventListener('abort',cancel);}})();
+  try{return await running}finally{running=null;}
+ }
+ async function get(c,facility=false){await init();const m=current;if(!m||!c||c.id==null)return null;const id=(facility?'facility:':'castle:')+c.id,i=parseInt((await hash(new TextEncoder().encode(id))).slice(0,2),16)%N,p=m.shards[i];let rows=memo.get(p.sha256);
+  if(!rows){try{const cache=await caches.open(CACHE),r=await cache.match(ROOT+p.path);if(!r)return null;rows=await verify(new Uint8Array(await r.arrayBuffer()),p);memo.set(p.sha256,rows);if(memo.size>8)memo.delete(memo.keys().next().value);}catch{return null;}}
+  const row=rows[id];return row&&norm(row.name)===norm(c.name)&&norm(row.area)===norm(c.area)?row:null;
+ }
+ const el=(t,v)=>{const n=document.createElement(t);if(v!=null)n.textContent=v;return n};
+ function link(root,text,url){if(!safe(url))return;const a=el('a',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';root.append(a);}
+ function mount(root,c,facility=false){
+  const section=el('details');section.className='offline-research-card';section.append(el('summary','事前収集した資料・公式案内（オフライン対応）'));const body=el('div');section.append(body);root.append(section);
+  let generation=0;const render=async()=>{const token=++generation;let row;try{row=await get(c,facility)}catch{}if(token!==generation||!section.isConnected)return;body.replaceChildren();
+   if(!row){body.append(el('p','この地点の配信データは未保存です。一括更新・保存で取得できます。同梱の案内はそのまま使えます。'));return;}
+   const known=row.sources.filter(s=>s.lastSuccess).length;
+   body.append(el('p','登録出典 '+row.sources.length+'件・取得成功 '+known+'件。保存時点の資料です。最新の営業時間・熊の出没・規制を保証しません。'));
+   if(row.reference){const r=row.reference,box=el('section');box.append(el('h4','歴史の原資料（参考・編集確認前）'),el('p','公式の個別資料を抽出・整形した参考資料です。確定解説とは分けています。'));for(const p of r.paragraphs)box.append(el('p',p));link(box,'出典：'+r.credit,r.url);link(box,'利用規約',r.policy);body.append(box);}
+   for(const s of row.sources){const box=el('section');box.append(el('strong',s.kinds.map(k=>kinds[k]).join('・')+'｜'+states[s.state]),el('p','確認 '+(s.checkedAt?new Date(s.checkedAt).toLocaleString('ja-JP'):'未取得')+'／最終成功 '+(s.lastSuccess?new Date(s.lastSuccess).toLocaleString('ja-JP'):'なし')));link(box,'公式・原資料へのリンク',s.url);
+    for(const f of s.facts){box.append(el('small','名称が一致した構造化情報の候補（未確認）'));if(f.address)box.append(el('p','住所候補：'+f.address));for(const h of f.hours||[])box.append(el('p','公開時間候補：'+h));for(const h of f.specs||[])box.append(el('p',[].concat(h.dayOfWeek||[]).map(v=>v.split('/').pop()).join('・')+' '+(h.opens||'')+'〜'+(h.closes||'')+(h.validFrom?'（'+h.validFrom+'〜'+(h.validThrough||'')+'）':'')));}
+    body.append(box);
+   }
+   if(row.candidates.length){const list=el('section');list.append(el('h4','追加の公式案内候補（未照合）'));for(const x of row.candidates){link(list,kinds[x.kind]+'：'+x.label,x.url);list.append(el('br'));}body.append(list);}
+  };
+  section.addEventListener('toggle',()=>{if(section.open)render()});
+  // No per-site network request: a visible detail re-renders from the installed snapshot.
+  const refresh=()=>{if(!section.isConnected){listeners.delete(refresh);return;}if(section.open)render();};listeners.add(refresh);
+  if(listeners.size>128){for(const f of [...listeners])try{f()}catch{}}
+ }
+ function start(){init();const auto=()=>{if(!document.hidden&&document.getElementById('info-sync-mode')?.value==='wifi'&&networkOK(false)&&Date.now()-lastAttempt>6*3600000&&(!current||Date.now()-Date.parse(current.generatedAt)>6*3600000))check(false).catch(()=>{});};window.addEventListener('online',auto);document.addEventListener('visibilitychange',auto);document.getElementById('info-sync-mode')?.addEventListener('change',auto);init().then(auto);}
+ window.CASTLE_OFFLINE_RESEARCH={start,check,get,mount,getState:()=>current?.counts||null,manifestValid};
+})();

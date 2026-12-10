@@ -403,7 +403,7 @@ function sharedVisit(root,c,facility=false,expanded=false){
  row(rest,'所在地',a.address||d.address||c.address||c.area);row(rest,'初めての見学方法',review.tip||review.reason);
  for(const k of ['station','remains','school']){const x=fieldBy(k);if(x)row(rest,x.label,x.value);}
  if(!facility){const h=history(c),list=facilities(c);row(rest,'城主・勢力',h.owners||h.catalog?.founder);row(rest,'築城・改修',h.catalog?.years);row(rest,'関連資料館',list.length?list.slice(0,5).map(x=>x.name).join('・')+(list.length>5?' ほか':''):'収録なし');}else row(rest,'展示・見どころ',c.exhibits);
- extra.append(rest);const cited=model.fields.flatMap(x=>x.sources.map(u=>[x.label,u]));sourceList(extra,cited);card.append(extra);root.append(card);
+ extra.append(rest);const cited=model.fields.flatMap(x=>x.sources.map(u=>[x.label,u]));sourceList(extra,cited);card.append(extra);root.append(card);window.CASTLE_OFFLINE_RESEARCH?.mount(card,c,facility);
 }
 function levelLinks(root,items,select){const box=el('div',null,'level-links guide-purpose-grid');for(const [key,title,sub] of items){const b=button('',()=>select(key));b.append(el('strong',title),el('small',sub));box.append(b);}root.append(box);}
 function intermediate(root,c,select){

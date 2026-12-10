@@ -135,7 +135,7 @@ def local_candidate(base,href):
 def observe(p,final):
     p.flush();out=[];seen=set()
     for href,label in p.anchors:
-        kind='museum' if MUSEUM.search(label) else 'timetable' if SCHEDULE.search(label) else 'access' if ACCESS.search(label) else None
+        kind='safety' if re.search(r'クマ|熊出没|熊の出没|通行止め|立入禁止|立ち入り禁止|closed due to|bear sighting',label,re.I) else 'museum' if MUSEUM.search(label) else 'timetable' if SCHEDULE.search(label) else 'access' if ACCESS.search(label) else None
         u=local_candidate(final,href)
         if not kind or not u or u==final or u in seen:continue
         seen.add(u);out.append({'kind':kind,'url':u,'label':label})
