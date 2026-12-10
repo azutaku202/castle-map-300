@@ -2,72 +2,79 @@
   "date": "2026-12-10",
   "scope": "BATTLE_LECTURES, BIOGRAPHY_LECTURES, BIOGRAPHY_PREVIEW",
   "baseVersion": "10.2.56",
-  "draftVersion": "10.2.57",
+  "draftVersion": "10.2.58",
   "unit": "non-whitespace Unicode code points in actual frame.text only",
   "minimum": 4000,
   "importantPreferred": 8000,
   "changed": [
     {
-      "id": "odawara-1590",
-      "old": 3614,
-      "count": 4508,
-      "added": 894,
-      "targetSeconds": 1041
+      "id": "sekigahara",
+      "name": "関ヶ原の戦い",
+      "kind": "battle",
+      "old": 4535,
+      "characters": 5387,
+      "frames": 23
     },
     {
-      "id": "hatamaki",
-      "old": 3955,
-      "count": 4355,
-      "added": 400,
-      "targetSeconds": 1005
+      "id": "shizugatake",
+      "name": "賤ヶ岳の戦い",
+      "kind": "battle",
+      "old": 4858,
+      "characters": 5302,
+      "frames": 22
     },
     {
-      "id": "toba-fushimi",
-      "old": 3546,
-      "count": 4393,
-      "added": 847,
-      "targetSeconds": 1014
+      "id": "ueda-1600",
+      "name": "第二次上田合戦｜真田家の分裂と上田城のその後",
+      "kind": "battle",
+      "old": 2566,
+      "characters": 4016,
+      "frames": 14
     },
     {
-      "id": "aizu-war",
-      "old": 2855,
-      "count": 4227,
-      "added": 1372,
-      "targetSeconds": 976
+      "id": "dewa-1600",
+      "name": "慶長出羽合戦｜長谷堂城と上杉・最上・伊達",
+      "kind": "battle",
+      "old": 2359,
+      "characters": 2666,
+      "frames": 9
     },
     {
-      "id": "hakodate-war",
-      "old": 3074,
-      "count": 4310,
-      "added": 1236,
-      "targetSeconds": 995
+      "id": "otsu-1600",
+      "name": "大津城の戦い｜京極高次・お初と琵琶湖の政治",
+      "kind": "battle",
+      "old": 2347,
+      "characters": 2633,
+      "frames": 9
     },
     {
-      "id": "matsudaira-katamori",
-      "old": 3745,
-      "count": 4169,
-      "added": 424,
-      "targetSeconds": 963
+      "id": "yashima-genpei",
+      "name": "屋島の戦い｜平氏の海上拠点と源氏の西国進出",
+      "kind": "battle",
+      "old": null,
+      "characters": 4413,
+      "frames": 16
     },
     {
-      "id": "enomoto",
-      "old": 3783,
-      "count": 4322,
-      "added": 539,
-      "targetSeconds": 998
+      "id": "ieyasu",
+      "name": "徳川家康",
+      "kind": "person",
+      "old": null,
+      "characters": 5918,
+      "frames": 22
     }
   ],
   "summary": {
-    "total": 229,
-    "minimumMet": 10,
-    "remaining": 219,
+    "total": 231,
+    "minimumMet": 13,
+    "remaining": 218,
     "preferred8000Met": 0
   },
   "limitations": [
-    "This is an initial partial expansion, not all scripts.",
-    "No new troop-route geometry or AI illustrations.",
-    "Source-informed but final individual historical review and browser/audio testing pending.",
-    "Target duration estimated at 260 characters/minute, not measured."
+    "Scope of count: explicit battle and biography script sets only; other course/castle videos use the same player but are not counted here.",
+    "Partial individual script expansion, not all scripts.",
+    "No AI images or unverified geometry.",
+    "Source references retained from existing drafts; claim-level historical review, generated audio and actual browser playback pending."
   ],
   "inventory": [
     {
@@ -108,7 +115,7 @@
       "id": "sekigahara",
       "name": "関ヶ原の戦い",
       "before": 4535,
-      "characters": 4535,
+      "characters": 5387,
       "minimum": 4000,
       "minimumMet": true,
       "preferred8000Met": false,
@@ -141,7 +148,7 @@
       "id": "shizugatake",
       "name": "賤ヶ岳の戦い",
       "before": 4858,
-      "characters": 4858,
+      "characters": 5302,
       "minimum": 4000,
       "minimumMet": true,
       "preferred8000Met": false,
@@ -328,9 +335,9 @@
       "id": "ueda-1600",
       "name": "第二次上田合戦｜真田家の分裂と上田城のその後",
       "before": 2566,
-      "characters": 2566,
+      "characters": 4016,
       "minimum": 4000,
-      "minimumMet": false,
+      "minimumMet": true,
       "preferred8000Met": false,
       "review": "not_final_reviewed"
     },
@@ -339,7 +346,7 @@
       "id": "dewa-1600",
       "name": "慶長出羽合戦｜長谷堂城と上杉・最上・伊達",
       "before": 2359,
-      "characters": 2359,
+      "characters": 2666,
       "minimum": 4000,
       "minimumMet": false,
       "preferred8000Met": false,
@@ -350,7 +357,7 @@
       "id": "otsu-1600",
       "name": "大津城の戦い｜京極高次・お初と琵琶湖の政治",
       "before": 2347,
-      "characters": 2347,
+      "characters": 2633,
       "minimum": 4000,
       "minimumMet": false,
       "preferred8000Met": false,
@@ -395,6 +402,17 @@
       "name": "箱館戦争―榎本艦隊と五稜郭、明治の外交へ",
       "before": 3074,
       "characters": 4310,
+      "minimum": 4000,
+      "minimumMet": true,
+      "preferred8000Met": false,
+      "review": "not_final_reviewed"
+    },
+    {
+      "kind": "battle",
+      "id": "yashima-genpei",
+      "name": "屋島の戦い｜平氏の海上拠点と源氏の西国進出",
+      "before": null,
+      "characters": 4413,
       "minimum": 4000,
       "minimumMet": true,
       "preferred8000Met": false,
@@ -584,6 +602,17 @@
       "characters": 902,
       "minimum": 4000,
       "minimumMet": false,
+      "preferred8000Met": false,
+      "review": "not_final_reviewed"
+    },
+    {
+      "kind": "person",
+      "id": "ieyasu",
+      "name": "徳川家康",
+      "before": null,
+      "characters": 5918,
+      "minimum": 4000,
+      "minimumMet": true,
       "preferred8000Met": false,
       "review": "not_final_reviewed"
     },
@@ -2589,5 +2618,162 @@
       "preferred8000Met": false,
       "review": "not_final_reviewed"
     }
-  ]
+  ],
+  "previousChanged": [
+    {
+      "id": "odawara-1590",
+      "old": 3614,
+      "count": 4508,
+      "added": 894,
+      "targetSeconds": 1041
+    },
+    {
+      "id": "hatamaki",
+      "old": 3955,
+      "count": 4355,
+      "added": 400,
+      "targetSeconds": 1005
+    },
+    {
+      "id": "toba-fushimi",
+      "old": 3546,
+      "count": 4393,
+      "added": 847,
+      "targetSeconds": 1014
+    },
+    {
+      "id": "aizu-war",
+      "old": 2855,
+      "count": 4227,
+      "added": 1372,
+      "targetSeconds": 976
+    },
+    {
+      "id": "hakodate-war",
+      "old": 3074,
+      "count": 4310,
+      "added": 1236,
+      "targetSeconds": 995
+    },
+    {
+      "id": "matsudaira-katamori",
+      "old": 3745,
+      "count": 4169,
+      "added": 424,
+      "targetSeconds": 963
+    },
+    {
+      "id": "enomoto",
+      "old": 3783,
+      "count": 4322,
+      "added": 539,
+      "targetSeconds": 998
+    }
+  ],
+  "provenance": [
+    {
+      "id": "yashima-genpei",
+      "kind": "battle",
+      "source": "https://github.com/azutaku202/castle-map-300/blob/history-famous-battles-biographies-20261210/history-longform-authoring.json",
+      "detail": "16場面の長編実況を採用。既存の屋島・屋島寺を関連地点とする。"
+    },
+    {
+      "id": "ieyasu",
+      "kind": "person",
+      "source": "https://github.com/azutaku202/castle-map-300/blob/history-famous-battles-biographies-20261210/history-longform-authoring.json",
+      "detail": "22場面を採用。元の人物ID・別名・関連史跡・逸話を保持。"
+    },
+    {
+      "id": "sekigahara",
+      "kind": "battle",
+      "source": "https://github.com/azutaku202/castle-map-300/blob/history/expanded-battle-scripts-20261210/lecture-support/battle-narrative-depth-20261210.json",
+      "detail": "前田利家の死と政治の変化"
+    },
+    {
+      "id": "sekigahara",
+      "kind": "battle",
+      "source": "https://github.com/azutaku202/castle-map-300/blob/history/deep-battle-20261210/lecture-support/deep-battle-20261210.json",
+      "detail": "田辺城と細川幽斎"
+    },
+    {
+      "id": "sekigahara",
+      "kind": "battle",
+      "source": "https://github.com/azutaku202/castle-map-300/blob/history/expanded-battle-scripts-20261210/lecture-support/battle-narrative-depth-20261210.json",
+      "detail": "北陸方面・浅井畷"
+    },
+    {
+      "id": "sekigahara",
+      "kind": "battle",
+      "source": "https://github.com/azutaku202/castle-map-300/blob/history/expanded-battle-scripts-20261210/lecture-support/battle-narrative-depth-20261210.json",
+      "detail": "伊勢方面・安濃津城"
+    },
+    {
+      "id": "shizugatake",
+      "kind": "battle",
+      "source": "https://github.com/azutaku202/castle-map-300/blob/history/expanded-battle-scripts-20261210/lecture-support/battle-narrative-depth-20261210.json",
+      "detail": "中川清秀と高山右近"
+    },
+    {
+      "id": "shizugatake",
+      "kind": "battle",
+      "source": "https://github.com/azutaku202/castle-map-300/blob/history/deep-battle-20261210/lecture-support/deep-battle-20261210.json",
+      "detail": "寺社と住民への戦後処理"
+    },
+    {
+      "id": "ueda-1600",
+      "kind": "battle",
+      "source": "既存教材の出典を参照した新規実況増補",
+      "detail": "武田家滅亡｜真田の周囲で支配が変わる"
+    },
+    {
+      "id": "ueda-1600",
+      "kind": "battle",
+      "source": "既存教材の出典を参照した新規実況増補",
+      "detail": "第一次合戦｜敵味方が入れ替わる"
+    },
+    {
+      "id": "ueda-1600",
+      "kind": "battle",
+      "source": "既存教材の出典を参照した新規実況増補",
+      "detail": "全国戦況｜上田と美濃は別の戦線"
+    },
+    {
+      "id": "ueda-1600",
+      "kind": "battle",
+      "source": "既存教材の出典を参照した新規実況増補",
+      "detail": "配流から大坂の陣｜親子のその後"
+    },
+    {
+      "id": "ueda-1600",
+      "kind": "battle",
+      "source": "既存教材の出典を参照した新規実況増補",
+      "detail": "復興後の城郭｜現在と真田時代を分ける"
+    },
+    {
+      "id": "otsu-1600",
+      "kind": "battle",
+      "source": "既存教材の出典を参照した新規実況増補",
+      "detail": "戦後の実況｜城を失った大津はどうなる"
+    },
+    {
+      "id": "dewa-1600",
+      "kind": "battle",
+      "source": "既存教材の出典を参照した新規実況増補",
+      "detail": "戦後の東北｜勝者と敗者の領国"
+    }
+  ],
+  "commentary": {
+    "scope": "全教材共通プレイヤー",
+    "implemented": [
+      "場面の日付または未登録表示",
+      "既存地図優先・人物と陣営の既存場面情報",
+      "既存の字幕・音声・場面移動・出典",
+      "本文実文字数と未完成表示"
+    ],
+    "notImplemented": [
+      "全台本の個別実況口調への全面改稿",
+      "史料確認済み精密部隊移動線・歴史的城域ポリゴン",
+      "実機検証・増補分の音声生成"
+    ]
+  }
 }
