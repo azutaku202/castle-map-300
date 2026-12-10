@@ -5,6 +5,8 @@ on:
     paths:
       - app.js
       - tools/lecture-voice-build.cjs
+      - tools/castle-lecture-studio.cjs
+      - tools/castle-lecture-seeds.json
       - .github/workflows/lecture-voice.yml
   workflow_dispatch:
 permissions:
@@ -28,7 +30,9 @@ jobs:
         with:
           node-version: '22'
       - name: Audit all lecture scripts
-        run: node tools/lecture-voice-build.cjs --selftest
+        run: |
+          node tools/castle-lecture-studio.cjs --check
+          node tools/lecture-voice-build.cjs --selftest
       - name: Reuse exact versions of existing audio
         shell: bash
         run: |
@@ -36,6 +40,14 @@ jobs:
             git fetch --depth=1 origin castle-lecture-audio-v1
             git worktree add --detach "$RUNNER_TEMP/voice-previous" FETCH_HEAD
           fi
+      - name: Install missing audio encoding tools
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+          ffmpeg -version
+          ffprobe -version
       - name: Start local VOICEVOX CPU engine
         run: |
           docker pull voicevox/voicevox_engine:cpu-latest
@@ -83,16 +95,19 @@ jobs:
           const fs=require('fs'),crypto=require('crypto'),path=require('path');
           const a=inventory(),root=path.join(process.env.RUNNER_TEMP,'voice-packs');
           const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
-          let count=0,clips=0;
+          let count=0,clips=0;const durations=[];
           for(const x of a){
             const file=path.join(root,x.key+'-'+x.signature+'.json');
             const raw=fs.readFileSync(file,'utf8'),p=JSON.parse(raw);
-            if(Buffer.byteLength(raw)>12*1024*1024||p.schema!==1||p.profile!=='voicevox-zundamon-normal-v1'||p.credit!=='VOICEVOX:ずんだもん'||p.key!==x.key||p.signature!==x.signature||p.clips.length!==x.texts.length||!p.clips.every(c=>Number.isFinite(c.durationMs)&&c.durationMs>=100&&c.durationMs<=120000&&sha(Buffer.from(c.data,'base64'))===c.sha256))throw Error('Bad voice pack '+x.key);
+            if(Buffer.byteLength(raw)>12*1024*1024||p.schema!==1||p.profile!=='voicevox-zundamon-normal-v2'||p.credit!=='VOICEVOX:ずんだもん'||p.key!==x.key||p.signature!==x.signature||p.clips.length!==x.texts.length||!p.clips.every(c=>Number.isFinite(c.durationMs)&&c.durationMs>=100&&c.durationMs<=120000&&sha(Buffer.from(c.data,'base64'))===c.sha256))throw Error('Bad voice pack '+x.key);
+            const seconds=Math.round(p.clips.reduce((s,c)=>s+c.durationMs,0)/100)/10;
+            durations.push({key:x.key,name:x.name,seconds,targetSeconds:x.targetSeconds||null,needsDurationReview:!!x.targetSeconds&&(seconds<240||seconds>360)});
             count++;clips+=p.clips.length;
           }
           if(count!==162)throw Error('Incomplete lecture set');
-          fs.writeFileSync(path.join(process.env.RUNNER_TEMP,'voice-index.json'),JSON.stringify({schema:1,credit:'VOICEVOX:ずんだもん',profile:'voicevox-zundamon-normal-v1',lectures:count,clips,packs:a.map(x=>({key:x.key,signature:x.signature,name:x.name,cues:x.texts.length}))}));
-          console.log({count,clips});
+          fs.writeFileSync(path.join(process.env.RUNNER_TEMP,'voice-index.json'),JSON.stringify({schema:1,credit:'VOICEVOX:ずんだもん',profile:'voicevox-zundamon-normal-v2',lectures:count,clips,packs:a.map(x=>({key:x.key,signature:x.signature,name:x.name,cues:x.texts.length}))}));
+          fs.writeFileSync(path.join(process.env.RUNNER_TEMP,'duration-audit.json'),JSON.stringify({targetSeconds:300,lectures:durations,review:durations.filter(d=>d.needsDurationReview)},null,2));
+          console.log({count,clips,durationReview:durations.filter(d=>d.needsDurationReview)});
           NODE
       - name: Publish validated data packs separately from the app
         shell: bash
@@ -110,8 +125,9 @@ jobs:
           mkdir -p "$p/packs"
           cp "$RUNNER_TEMP"/voice-packs/*.json "$p/packs/"
           cp "$RUNNER_TEMP/voice-index.json" "$p/index.json"
+          cp "$RUNNER_TEMP/duration-audit.json" "$p/duration-audit.json"
           printf '%s\n' 'VOICEVOX:ずんだもん（ノーマル）' '音源利用規約 https://www.zunko.jp/con_ongen_kiyaku.html' 'VOICEVOX https://voicevox.hiroshiba.jp/' > "$p/VOICE-CREDIT.txt"
-          git -C "$p" add packs index.json VOICE-CREDIT.txt
+          git -C "$p" add packs index.json duration-audit.json VOICE-CREDIT.txt
           if ! git -C "$p" diff --cached --quiet; then
             git -C "$p" commit -m 'Publish verified Zundamon lecture audio packs'
             git -C "$p" push origin HEAD:refs/heads/castle-lecture-audio-v1
