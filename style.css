@@ -761,3 +761,32 @@ dialog[data-primary-screen][open]>.dialog-title{position:sticky;top:0;background
 
 /* Lecture catalogue: responsive and theme-aware */
 .hl-catalog-head{display:grid;gap:.55rem;margin-block:.75rem 1rem}.hl-catalog-head progress{width:100%;height:12px}.hl-catalog-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;margin-block:.65rem}.hl-catalog-filters input{grid-column:1/-1;min-width:0;width:100%}.hl-catalog-filters select{width:100%;min-width:0}.hl-catalog-card{display:flex;flex-direction:column;gap:.25rem;min-width:0}.hl-catalog-card>.hl-100-card{flex:1;min-height:7rem}.hl-catalog-card>button{overflow-wrap:anywhere}.hl-catalog-card>button:last-child{font-size:.88rem;min-height:36px}@media(max-width:480px){.hl-catalog-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.hl-catalog-filters select:last-child{grid-column:1/-1}}
+
+/* 10.2.51: responsive camera and mobile legibility. */
+#atlas.map-camera-preview,#castle-shared-canvas.map-camera-preview{transform-origin:0 0;will-change:transform;transition:none!important}
+#app>header #unified-sync-open,#app #full-sync-open{background:#614729!important;color:#fff!important;border-color:#614729!important;text-shadow:none!important;opacity:1!important;font-size:13px;font-weight:750;line-height:1.3}
+:root.dark-theme #app>header #unified-sync-open,:root.dark-theme #app #full-sync-open{background:#c8e6d2!important;color:#18352a!important;border-color:#c8e6d2!important}
+#app #startup-update-title,#app #startup-update-message{color:var(--text);opacity:1;text-shadow:none;filter:none}
+#app #startup-update-title{font-size:14px;font-weight:750;line-height:1.35}
+#app #startup-update-message{font-size:12px;line-height:1.45}
+#app #startup-update button{font-size:13px;font-weight:750;min-height:40px}
+#app #startup-update-go{background:#614729!important;color:white!important;border-color:#614729!important}
+#app .searchbar input{font-size:16px;font-weight:550;color:var(--text)}
+#app .searchbar input::placeholder{color:var(--text);opacity:.82}
+#app .searchbar button{font-size:13px;font-weight:750}
+#app .regions button{font-size:15px;line-height:1.35}
+#app .regions small{font-size:12px}
+#app #primary-nav button{font-size:12px;line-height:1.35;font-weight:700}
+#app #map-footer,#app.full-map>#map-footer{font-size:11px;line-height:1.35;color:var(--text);gap:3px 6px}
+#app #map-footer:not(.map-info-expanded)>#coverage393{font-size:11px}
+#app #map-footer:not(.map-info-expanded)>a[href*="openstreetmap.org/copyright"]{font-size:10px;white-space:normal;line-height:1.3;max-width:43%;flex-shrink:1}
+#app #map-footer #map-info-toggle,#app #map-footer #terrain-toggle{min-height:30px;font-size:11px;line-height:1.2;padding:4px 5px;color:var(--text)}
+#app #map-footer .scale{font-size:10px}
+#app #map-footer.map-info-expanded>.credit,#app #map-footer.map-info-expanded>a,#app #map-footer.map-info-expanded>span{font-size:12px;line-height:1.5}
+#app #count,#app #terrain-summary,#app #terrain-status{font-size:12px;color:var(--text);line-height:1.45}
+dialog .detail-note,dialog .muted,dialog .museum-sub,dialog .museum-summary,dialog .guide-facts dd{font-size:14px;line-height:1.65;color:var(--text)}
+#history-library-dialog .hl-note,#history-library-dialog .hl-voice-credit{font-size:13px;line-height:1.65;color:var(--hl-muted,#40546a)}
+#history-library-dialog .hl-study-reading p{font-size:16px;line-height:1.8}
+#atlas #labels text,#atlas .territory-reference-label{font-weight:700;paint-order:stroke;stroke-width:3px;stroke-linejoin:round}
+@media(max-width:360px){#app>header #unified-sync-open{font-size:12px;padding-inline:5px}#app #primary-nav button{font-size:11px}#app .regions button{font-size:14px}#app #map-footer:not(.map-info-expanded)>#coverage393{font-size:10px}}
+@media(max-height:480px){#app #primary-nav button{min-height:34px}#app #map-footer #map-info-toggle,#app #map-footer #terrain-toggle{min-height:24px}}

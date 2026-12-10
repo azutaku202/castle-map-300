@@ -668,7 +668,7 @@ function renderShared(v){
    if(v.region==='jp'){clipDomestic(ctx,view.screen);if(nativeCoast){const items=window.MAP_CARTOGRAPHY.draw(ctx,view);window.MAP_CARTOGRAPHY.svgMask(view,items)}else window.MAP_CARTOGRAPHY.clearMask();}else window.MAP_CARTOGRAPHY.clearMask();
    if(active)draw(ctx,view);else status.textContent='全国共通の日本地図・湖・航路を同梱表示中。道路の詳細地図は未保存です。';
   }finally{ctx.restore()}
-  if(v.region==='jp'){const view={a,b,res,w:v.width,h:v.height,screen:p=>[(p[0]-a[0])/res,(b[1]-p[1])/res]};window.MAP_CARTOGRAPHY.drawFerries(ctx,view,paintFerryWater);const pins=Array.from(document.querySelectorAll('#pins .pin')).map(n=>{const m=(n.getAttribute('transform')||'').match(/translate\(([-\d.]+)[ ,]+([-\d.]+)\)/);return m?[+m[1],+m[2]]:null}).filter(Boolean);window.MAP_CARTOGRAPHY.majorLabels(ctx,view,pins)}else paintFerries(ctx);lastPaintKey=paintKey;if(problem)status.textContent=problem;
+  if(v.region==='jp'){const view={a,b,res,w:v.width,h:v.height,screen:p=>[(p[0]-a[0])/res,(b[1]-p[1])/res]};if(!window.MAP_CARTOGRAPHY.isOverview(view))window.MAP_CARTOGRAPHY.drawFerries(ctx,view,paintFerryWater);const pins=Array.from(document.querySelectorAll('#pins .pin')).map(n=>{const m=(n.getAttribute('transform')||'').match(/translate\(([-\d.]+)[ ,]+([-\d.]+)\)/);return m?[+m[1],+m[2]]:null}).filter(Boolean);window.MAP_CARTOGRAPHY.majorLabels(ctx,view,pins)}else paintFerries(ctx);lastPaintKey=paintKey;if(problem)status.textContent=problem;
  }catch(e){hide();status.textContent='詳細地図を描画できません：'+e.message+'。概略地図を表示しています。'}
 }
 function requestTile(rec,z,x,y,k){if(cache.has(k)){const value=cache.get(k);cache.delete(k);cache.set(k,value);return}if(pending.has(k))return;pending.add(k);queue.push({rec,z,x,y,k})}
