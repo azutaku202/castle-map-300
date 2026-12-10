@@ -61,7 +61,7 @@ function start({baseline,onApply,onWatch,onStatus,onAllowed}){
   busy=true;lastAttempt=now;status='公開されている最新情報を確認中…';report();let changed=false,watchError=false;
   if(!skipPhotos)try{Promise.resolve(onAllowed?.({manual,mode})).catch(()=>{})}catch{}
   try{
-   const meta=parse(decode(await fetchFile('research-feed-meta.json',4096,signal)),validMeta);
+   const watchTask=fetchFile('research-watch.json',MAX,signal).then(v=>({v}),error=>({error}));const meta=parse(decode(await fetchFile('research-feed-meta.json',4096,signal)),validMeta);
    if(meta.revision<feed.revision)throw Error('配信版が古いため保存済み情報を維持します');
    if(meta.revision>feed.revision){
     const bytes=await fetchFile('research-feed.json',MAX,signal);
@@ -71,7 +71,7 @@ function start({baseline,onApply,onWatch,onStatus,onAllowed}){
     // Commit to a dedicated storage key before making the data visible. Never touch visit records.
     if(signal?.aborted)throw Error('中止');write('feed',raw);feed=candidate;onApply(candidate.castles);changed=true;
    }
-   try{const raw=decode(await fetchFile('research-watch.json',MAX,signal)),w=parse(raw,validWatch);if(signal?.aborted)throw Error('中止');if(!watch?.checkedAt||w.checkedAt&&w.checkedAt>=watch.checkedAt){write('watch',raw);watch=w;onWatch(w);}else watchError=true;}catch{watchError=true;}
+   try{const watched=await watchTask;if(watched.error)throw watched.error;const raw=decode(watched.v),w=parse(raw,validWatch);if(signal?.aborted)throw Error('中止');if(!watch?.checkedAt||w.checkedAt&&w.checkedAt>=watch.checkedAt){write('watch',raw);watch=w;onWatch(w);}else watchError=true;}catch{watchError=true;}
    if(!watchError&&!signal?.aborted){lastOK=Date.now();try{write('lastOK',String(lastOK))}catch{}}
    status=(changed?'確認済みの新しい情報を保存しました。':'公開済み情報は最新です。')+(watchError?' 公式ページの監視結果は取得できませんでした。':'');
    return {ok:!watchError&&!signal?.aborted,status:signal?.aborted?'中止：取得済み情報は保持。':status,date:feed.publishedAt,watchAt:watch?.checkedAt||null};
