@@ -359,8 +359,9 @@ async function saveOneRepresentative(c,signal,force=false){
  if(!photoAllowed(true,photoMode(),navigator,document.hidden))throw Error('Network unavailable');
  let store=null;try{store=await caches.open(archiveName);}catch{}
  if(!force&&store){const x=await readSavedPhoto(c,store);if(x)return {status:'saved',record:x};}
- const v=await representativePhoto(c,signal);if(signal.aborted)throw Error('Cancelled');if(!v?.f)return {status:'missing'};
+ if(force)previewCache.delete(keyOf(c)+':'+(qid(c)||c.name));const v=await representativePhoto(c,signal);if(signal.aborted)throw Error('Cancelled');if(!v?.f)return {status:'missing'};
  const kind=v.kind||'照合済み資料画像';
+ if(force){imageTransfers.delete(v.f.src);if(v.f.original)imageTransfers.delete(v.f.original);}
  if(store){try{await storePhotoRecord(c,v.f,kind,store,signal,true,force);const x=await readSavedPhoto(c,store);if(x){initPhotoStatus().catch(()=>{});return {status:'saved',record:x};}}catch(e){if(signal.aborted||/429|503|maxlag|ratelimited/i.test(String(e?.message)))throw e;}}
  return {status:'online',record:{kind,f:v.f}};
 }
