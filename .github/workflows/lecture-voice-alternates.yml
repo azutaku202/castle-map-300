@@ -1,0 +1,64 @@
+name: Build alternate castle lecture narrators (VOICEVOX)
+on:
+  push:
+    branches: [main]
+    paths:
+      - app.js
+      - tools/lecture-voice-build.cjs
+      - tools/lecture-voice-publish.cjs
+      - .github/workflows/lecture-voice-alternates.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: castle-lecture-voice-alternates
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.repository == 'azutaku202/castle-map-300' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        narrator: [metan, tsumugi, himari, kuro, sora]
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      VOICE_NARRATOR: ${{ matrix.narrator }}
+      VOICE_PREVIOUS: ${{ runner.temp }}/voice-previous
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate the selected narrator's inventory
+        run: node tools/lecture-voice-build.cjs --selftest
+      - name: Reuse existing recordings for this narrator
+        shell: bash
+        run: |
+          branch="castle-lecture-audio-${VOICE_NARRATOR}-v1"
+          if git ls-remote --exit-code --heads origin "$branch"; then
+            git fetch --depth=1 origin "$branch"
+            git worktree add --detach "$VOICE_PREVIOUS" FETCH_HEAD
+          fi
+      - name: Verify audio encoder and decoder
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+      - name: Start local VOICEVOX CPU engine
+        run: |
+          docker pull voicevox/voicevox_engine:cpu-latest
+          docker run -d --name voicevox -p '127.0.0.1:50021:50021' voicevox/voicevox_engine:cpu-latest
+          for i in $(seq 1 120); do
+            if curl -fsS http://127.0.0.1:50021/version; then exit 0; fi
+            sleep 3
+          done
+          docker logs --tail 100 voicevox
+          exit 1
+      - name: Generate and measure the selected narrator's audio
+        run: node tools/lecture-voice-build.cjs "$RUNNER_TEMP/voice-output" "${{ matrix.part }}" 8
+      - name: Publish verified recordings independently of other narrators
+        run: node tools/lecture-voice-publish.cjs "$RUNNER_TEMP/voice-output/packs" "${{ matrix.part }}" 8
