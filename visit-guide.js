@@ -981,9 +981,10 @@ function localBearReport(c,now=Date.now()){
  const a=bearFeed?.areas?.[c.area];if(!a||!Number.isFinite(c.lat)||!Number.isFinite(c.lon))return null;
  let latest='',nearest=Infinity;const lonFactor=111.2*Math.cos(c.lat*Math.PI/180);
  for(const [y,x,date] of a.points){const age=(now-Date.parse(date))/BEAR_DAY;if(age>366||age< -1||Math.abs(y/1000-c.lat)>0.06)continue;const km=Math.hypot((y/1000-c.lat)*111.2,(x/1000-c.lon)*lonFactor);if(km<=5.1){if(date>latest){latest=date;nearest=km;}else if(date===latest)nearest=Math.min(nearest,km);}}
- const base={checked:a.checked,sources:[a.source,BEAR_NOTICES],sourceName:a.name,sourceLatest:a.latest,siteConfirmed:false};
- if(latest){const recent=(now-Date.parse(latest))/BEAR_DAY<=90;return {...base,status:recent?'reported':'historical_report',label:recent?'周辺で出没報告あり':'過去1年に出没報告あり',text:'代表地点から約5km圏・最終報告 '+latest+'（約'+nearest.toFixed(1)+'km）',latest};}
- if(now-Date.parse(a.checked)<=45*BEAR_DAY&&now-Date.parse(a.latest)<=45*BEAR_DAY)return {...base,status:'no_record',label:'周辺の報告なし（収録分）',text:'約5km圏・収録報告なし。出没しないことを保証しません。'};
+ const sourceStale=now-Date.parse(a.checked)>45*BEAR_DAY||now-Date.parse(a.latest)>45*BEAR_DAY;
+ const base={checked:a.checked,sources:[a.source,BEAR_NOTICES],sourceName:a.name,sourceLatest:a.latest,siteConfirmed:false,sourceStale};
+ if(latest){const recent=(now-Date.parse(latest))/BEAR_DAY<=90;return {...base,status:recent?'reported':'historical_report',label:recent?'過去90日以内に周辺出没報告あり':'過去1年に周辺出没報告あり',text:'代表地点から約5km圏・最終報告 '+latest+'（約'+nearest.toFixed(1)+'km）',latest};}
+ if(now-Date.parse(a.checked)<=45*BEAR_DAY&&now-Date.parse(a.latest)<=45*BEAR_DAY)return {...base,status:'no_record',label:'収録範囲内の周辺報告なし',text:'代表地点から約5km圏の収録報告なし。未報告・未収録の事例があり得ます。安全を保証しません。'};
  return {...base,status:'regional',label:'最新情報未確認',text:'収録情報の最新日 '+a.latest};
 }
 function bearStatus(c={},terrain=''){
@@ -991,12 +992,12 @@ function bearStatus(c={},terrain=''){
  const base={siteConfirmed:false,checked:null,sources:[BEAR_NOTICES,BEAR_RANGE],guidance:'冬も出没することがあります。現地の出没情報・立入規制を確認してください。'};
  const hit=!eu&&BEAR_REPORTS.find(x=>x.area===area&&x.names.includes(name)),local=!eu&&localBearReport(c);
  if(hit&&hit.status==='closure_notice')return {...base,...hit,label:'立入禁止案内あり（解除要確認）',siteConfirmed:true,sources:[...hit.sources,BEAR_NOTICES]};
- if(local&&local.status==='reported')return {...base,...local};
+ if(local&&local.status==='reported')return {...base,...local,...(hit?{siteNotice:hit.text,sources:[...new Set([...local.sources,...hit.sources])]}:{})};
  if(hit)return {...base,...hit,label:hit.status==='reported'?'過去に出没報告あり':'クマ対応案内あり',siteConfirmed:true,sources:[...hit.sources,BEAR_NOTICES]};
  if(eu)return {...base,status:'regional',label:'出没情報未確認',text:'欧州の分布資料。',sources:[BEAR_EU]};
  if(/^(福岡県|佐賀県|長崎県|熊本県|大分県|宮崎県|鹿児島県|沖縄県)$/.test(area))return {...base,status:'outside_regular_range',label:'通常分布域外',text:'環境省の国内分布説明。安全を保証しません。'};
  if(local)return {...base,...local};
- if(/^(北海道|東京都|大阪府|京都府|.{1,4}県)$/.test(area))return {...base,status:'regional',label:'出没情報未確認',text:'地点別の公的収録情報なし。'};
+ if(/^(北海道|東京都|大阪府|京都府|.{1,4}県)$/.test(area))return {...base,status:'regional',label:'出没情報未収録・安全未確認',text:bearFeed?'現在の出没データは全国'+Object.keys(bearFeed.areas).length+'/47都道府県を収録。'+area+'の地点別データは未収録、または座標が未確認です。自治体の最新情報を確認してください。':'出没データは未取得です。自治体の最新情報を確認してください。'};
  return {...base,status:'unknown',label:'出没情報未確認',text:'個別情報不足。'};
 }
 async function syncBearReports({manual=false,signal}={}){
