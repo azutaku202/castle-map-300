@@ -1,9 +1,9 @@
 "use strict";
-const VERSION='10.2.4';
+const VERSION='10.2.5';
 const SCOPE=new URL(self.registration.scope),PREFIX='shiro-archive:'+SCOPE.href+':',CACHE=PREFIX+'v'+VERSION;
 const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./daily.css","./daily-data.js","./daily.js","./premium.css","./premium-data.js","./castle-directory-data.js","./premium.js","./online-map.js","./accuracy-data.js","./accuracy.js","./accuracy.css","./museum-data.js","./historic-spots.js","./museums.js","./museums.css","./startup-update.js","./guide-data.js","./visit-guide.js","./guide.js","./people.js","./guide.css","./wiki-live.js","./wiki-live.css","./source-refresh.js","./castle-game.js","./castle-game.css","./offline-detail.js","./shared-map.js","./terrain-overview.js","./terrain.js","./map-shoreline-z6.js","./map-shoreline-z8.js","./map-shoreline-z9.js","./map-ferry-overview.js","./map-cartography.js","./local-scorebook.js","./castle-medals.js","./trophy-collection.js","./trophy-collection.css","./castle-bgm.js","./power-regions.js","./power-province-geometry.json","./power-sengoku-model.json","./POWER-DATA-SOURCES.md","./POWER-MODEL-LICENSE.txt","./version.json"];
 const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js","daily.css","daily-data.js","daily.js","premium.css","premium-data.js","castle-directory-data.js","premium.js","online-map.js","accuracy-data.js","accuracy.js","accuracy.css","museum-data.js","historic-spots.js","museums.js","museums.css","startup-update.js","guide-data.js","visit-guide.js","guide.js","guide.css","wiki-live.js","wiki-live.css","source-refresh.js","people.js","castle-game.js","castle-game.css","offline-detail.js","terrain.js","terrain-overview.js","shared-map.js","map-shoreline-z6.js","map-shoreline-z8.js","map-shoreline-z9.js","map-ferry-overview.js","map-cartography.js","local-scorebook.js","castle-medals.js","trophy-collection.js","trophy-collection.css","castle-bgm.js","power-regions.js","power-province-geometry.json","power-sengoku-model.json","POWER-DATA-SOURCES.md","POWER-MODEL-LICENSE.txt"];
-const MANIFEST_SHA='5254ee5b168a5e25b76813124b3b2396976d03398c1f9b4a155f30cd3fb1eed6';
+const MANIFEST_SHA='d1904c21c0b3988c241beb8e2882c03b14500087c4042b61f0624cb5ed57119b';
 const abs=f=>new URL(f,SCOPE).href;
 const UPDATE_POLICY=PREFIX+'update-policy-v1',POLICY_URL=abs('__castle_update_policy__'),APPROVAL_URL=abs('__castle_update_approval__');
 async function allowedInstall(){if(!self.registration.active||!await caches.has(UPDATE_POLICY))return true;const c=await caches.open(UPDATE_POLICY);if(!await c.match(POLICY_URL))return true;const r=await c.match(APPROVAL_URL);if(!r)return false;try{const a=await r.json();return a.version===VERSION&&Number.isFinite(a.until)&&a.until>Date.now()&&a.until<Date.now()+900000;}catch{return false;}}
@@ -68,7 +68,25 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
  // The updater reports completion only after cleanup has been attempted.
  await self.clients.claim();
 })()));
-self.addEventListener('message',e=>{if(e.data?.type==='CASTLE_VERSION'&&typeof e.source?.url==='string'&&e.source.url.startsWith(SCOPE.href))e.ports[0]?.postMessage({version:VERSION,total:FILES.length});});
+// Explicit, non-destructive verification of the active release. Missing or corrupt assets
+// are repaired only if they match this worker's signed-by-hash release manifest.
+let repairing=null;
+async function repairRelease(){
+ if(repairing)return repairing;
+ repairing=(async()=>{let repaired=0;try{
+  const c=await caches.open(CACHE);let m=await c.match(manifestURL),manifestChanged=false;
+  try{await verify(m,MANIFEST_SHA);}catch{m=await verify(await net(manifestURL),MANIFEST_SHA);manifestChanged=true;}
+  const j=validateManifest(await m.clone().json());
+  for(let i=0;i<ASSET_NAMES.length;i+=4){const settled=await Promise.allSettled(ASSET_NAMES.slice(i,i+4).map(async n=>{
+   const url=abs(n),a=j.assets[n];try{await verify(await c.match(url),a.sha256,a.bytes);}catch{const r=await verify(await net(url),a.sha256,a.bytes);await c.put(url,r);repaired++;}
+  }));const failed=settled.find(x=>x.status==='rejected');if(failed)throw failed.reason;}
+  const root=abs('./'),asset=j.assets['index.html'];try{await verify(await c.match(root),asset.sha256,asset.bytes);}catch{await c.put(root,await verify(await c.match(abs('index.html')),asset.sha256,asset.bytes));repaired++;}
+  if(manifestChanged){await c.put(manifestURL,m);repaired++;}
+  return {ok:true,version:VERSION,repaired};
+ }catch{return {ok:false,version:VERSION,repaired};}})();
+ try{return await repairing;}finally{repairing=null;}
+}
+self.addEventListener('message',e=>{if(typeof e.source?.url!=='string'||!e.source.url.startsWith(SCOPE.href)||!e.ports?.[0])return;if(e.data?.type==='CASTLE_VERSION')e.ports[0].postMessage({version:VERSION,total:FILES.length});else if(e.data?.type==='CASTLE_REPAIR_RELEASE')e.waitUntil(repairRelease().then(result=>e.ports[0].postMessage(result)));});
 self.addEventListener('fetch',e=>{
  const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);if(u.origin!==SCOPE.origin||!u.href.startsWith(SCOPE.href))return;
  if(u.pathname===new URL(manifestURL).pathname){e.respondWith(fetch(r,{cache:'no-store'}));return;}
