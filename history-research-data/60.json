@@ -770,57 +770,53 @@
   },
   "facility:nihonisan-2335": {
     "area": "岡山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2335",
-    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "lastChecked": "2026-12-10T05:15:21+00:00",
     "name": "高梁川東西用水取配水施設",
-    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "nextCheck": "2026-12-14T05:15:21+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3266/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3266/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-2768": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2768",
-    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "lastChecked": "2026-12-10T05:15:22+00:00",
     "name": "獅子の子落とし",
-    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "nextCheck": "2026-12-14T05:15:22+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3761/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3761/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-35": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-35",
-    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "lastChecked": "2026-12-10T05:15:24+00:00",
     "name": "前田利長墓所",
-    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "nextCheck": "2026-12-14T05:15:24+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/262/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/262/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E5%88%A9%E9%95%B7%E5%A2%93%E6%89%80",
         "credit": "日本語版Wikipedia「前田利長墓所」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -852,6 +848,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111488688"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/262/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/262/"
       }
     ],
     "status": "licensed_candidate",

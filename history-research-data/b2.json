@@ -1117,38 +1117,33 @@
   },
   "facility:nihonisan-1331": {
     "area": "和歌山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-1331",
-    "lastChecked": "2026-12-09T14:42:23+00:00",
+    "lastChecked": "2026-12-10T05:15:20+00:00",
     "name": "太地角右衛門の墓",
-    "nextCheck": "2026-12-09T15:42:23+00:00",
+    "nextCheck": "2026-12-14T05:15:20+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5739/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5739/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-2224": {
     "area": "奈良県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2224",
-    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "lastChecked": "2026-12-10T05:15:21+00:00",
     "name": "飛鳥寺",
-    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "nextCheck": "2026-12-14T05:15:21+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3155/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3155/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%AF%BA",
         "credit": "日本語版Wikipedia「飛鳥寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -1169,6 +1164,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111816003"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3155/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3155/"
       }
     ],
     "status": "licensed_candidate",
@@ -1177,59 +1179,62 @@
   },
   "facility:nihonisan-3132": {
     "area": "宮城県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3132",
-    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "lastChecked": "2026-12-10T05:15:23+00:00",
     "name": "田束山経塚群",
-    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "nextCheck": "2026-12-14T05:15:23+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4123/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4123/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-3587": {
     "area": "香川県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3587",
-    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "lastChecked": "2026-12-10T05:15:24+00:00",
     "name": "醤油蔵と石道具の街並み（醤の郷）",
-    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "nextCheck": "2026-12-14T05:15:24+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4568/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4568/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-4346": {
     "area": "和歌山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4346",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:26+00:00",
     "name": "閼伽井跡",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:26+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5307/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5307/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

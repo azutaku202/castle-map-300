@@ -651,19 +651,13 @@
   },
   "facility:guide-Q10855542-6333": {
     "area": "三重県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:guide-Q10855542-6333",
-    "lastChecked": "2026-12-09T14:45:57+00:00",
+    "lastChecked": "2026-12-10T05:15:22+00:00",
     "name": "桑名市博物館",
-    "nextCheck": "2026-12-09T15:45:57+00:00",
+    "nextCheck": "2026-12-14T05:15:22+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=mica_col07&pkey=0000000001",
-        "status": "unavailable",
-        "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=mica_col07&pkey=0000000001"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A1%91%E5%90%8D%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8",
         "credit": "日本語版Wikipedia「桑名市博物館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -688,6 +682,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=107584644"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=mica_col07&pkey=0000000001",
+        "status": "access_restricted",
+        "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=mica_col07&pkey=0000000001"
       }
     ],
     "status": "licensed_candidate",
@@ -819,14 +820,15 @@
   },
   "facility:municipal-JMH-112071-0042": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112071-0042",
-    "lastChecked": "2026-12-09T14:45:32+00:00",
+    "lastChecked": "2026-12-10T05:15:12+00:00",
     "name": "太田部塚山古墳群",
-    "nextCheck": "2026-12-09T15:45:32+00:00",
+    "nextCheck": "2026-12-10T06:15:12+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "HTTPError: HTTP Error 404: Not Found",
         "requestedUrl": "https://www.city.chichibu.lg.jp/secure/6008/R5%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
         "status": "unavailable",
@@ -838,95 +840,93 @@
   },
   "facility:nihonisan-1058": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-1058",
-    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "lastChecked": "2026-12-10T05:15:18+00:00",
     "name": "吉野屋遺跡出土品",
-    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "nextCheck": "2026-12-14T05:15:18+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1921/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1921/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-1426": {
     "area": "広島県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-1426",
-    "lastChecked": "2026-12-09T14:42:23+00:00",
+    "lastChecked": "2026-12-10T05:15:20+00:00",
     "name": "呉市入船山記念館休憩所（旧東郷家住宅離れ）",
-    "nextCheck": "2026-12-09T15:42:23+00:00",
+    "nextCheck": "2026-12-14T05:15:20+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2401/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2401/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-2739": {
     "area": "栃木県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2739",
-    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "lastChecked": "2026-12-10T05:15:22+00:00",
     "name": "那須野が原博物館収蔵資料",
-    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "nextCheck": "2026-12-14T05:15:22+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3732/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3732/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-279": {
     "area": "兵庫県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-279",
-    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "lastChecked": "2026-12-10T05:15:22+00:00",
     "name": "旧安間家住宅（現武家屋敷安間家史料館）",
-    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "nextCheck": "2026-12-14T05:15:22+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/886/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/886/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-3015": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3015",
-    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "lastChecked": "2026-12-10T05:15:23+00:00",
     "name": "長安寺",
-    "nextCheck": "2026-12-09T15:43:09+00:00",
+    "nextCheck": "2026-12-14T05:15:23+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4008/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4008/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%AE%89%E5%AF%BA_%28%E8%B1%8A%E5%BE%8C%E9%AB%98%E7%94%B0%E5%B8%82%29",
         "credit": "日本語版Wikipedia「長安寺 (豊後高田市)」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -964,6 +964,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=102859370"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4008/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4008/"
       }
     ],
     "status": "licensed_candidate",
@@ -972,97 +979,102 @@
   },
   "facility:nihonisan-3286": {
     "area": "三重県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3286",
-    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "lastChecked": "2026-12-10T05:15:23+00:00",
     "name": "監的硝",
-    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "nextCheck": "2026-12-14T05:15:23+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4274/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4274/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-3660": {
     "area": "鹿児島県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3660",
-    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "lastChecked": "2026-12-10T05:15:24+00:00",
     "name": "天保年間鹿児島城下絵図",
-    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "nextCheck": "2026-12-14T05:15:24+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4637/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4637/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-4297": {
     "area": "大阪府",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4297",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:26+00:00",
     "name": "竜王社",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:26+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5258/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5258/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-515": {
     "area": "福岡県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-515",
-    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "lastChecked": "2026-12-10T05:15:27+00:00",
     "name": "南館跡",
-    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "nextCheck": "2026-12-14T05:15:27+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1387/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1387/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-632": {
     "area": "宮城県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-632",
-    "lastChecked": "2026-12-09T14:44:40+00:00",
+    "lastChecked": "2026-12-10T05:15:27+00:00",
     "name": "観瀾亭及び障壁画",
-    "nextCheck": "2026-12-09T15:44:40+00:00",
+    "nextCheck": "2026-12-14T05:15:27+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1495/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1495/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

@@ -1,19 +1,13 @@
 {
   "castle:152": {
     "area": "三重県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:152",
-    "lastChecked": "2026-12-09T14:45:06+00:00",
+    "lastChecked": "2026-12-10T05:15:19+00:00",
     "name": "津城",
-    "nextCheck": "2026-12-09T15:45:06+00:00",
+    "nextCheck": "2026-12-14T05:15:19+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=cult_col01&pkey=0000000704",
-        "status": "unavailable",
-        "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=cult_col01&pkey=0000000704"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%9F%8E",
         "credit": "日本語版Wikipedia「津城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -60,6 +54,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=106212527"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=cult_col01&pkey=0000000704",
+        "status": "access_restricted",
+        "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=cult_col01&pkey=0000000704"
       }
     ],
     "status": "licensed_candidate",
@@ -719,114 +720,113 @@
   },
   "facility:nihonisan-1095": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-1095",
-    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "lastChecked": "2026-12-10T05:15:19+00:00",
     "name": "大沢谷内遺跡",
-    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "nextCheck": "2026-12-14T05:15:19+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1958/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1958/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-1494": {
     "area": "京都府",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-1494",
-    "lastChecked": "2026-12-09T14:42:23+00:00",
+    "lastChecked": "2026-12-10T05:15:20+00:00",
     "name": "市道北吸・桃山線　北吸トンネル（旧軍港引込線北吸隧道）",
-    "nextCheck": "2026-12-09T15:42:23+00:00",
+    "nextCheck": "2026-12-14T05:15:20+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2469/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2469/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-2063": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2063",
-    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "lastChecked": "2026-12-10T05:15:21+00:00",
     "name": "牧野本店店蔵・主屋・土蔵・足袋とくらしの博物館",
-    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "nextCheck": "2026-12-14T05:15:21+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2994/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2994/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-22": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-22",
-    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "lastChecked": "2026-12-10T05:15:21+00:00",
     "name": "中之条町六合赤岩伝統的建造物群保存地区",
-    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "nextCheck": "2026-12-14T05:15:21+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/235/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/235/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-3202": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3202",
-    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "lastChecked": "2026-12-10T05:15:23+00:00",
     "name": "田山花袋関連資料(田山花袋記念文学館)",
-    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "nextCheck": "2026-12-14T05:15:23+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4190/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4190/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-4013": {
     "area": "滋賀県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4013",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:25+00:00",
     "name": "中ノ郷駅跡",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:25+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4980/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4980/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E3%83%8E%E9%83%B7%E9%A7%85",
         "credit": "日本語版Wikipedia「中ノ郷駅」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -856,6 +856,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=109359124"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4980/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4980/"
       }
     ],
     "status": "licensed_candidate",
@@ -864,21 +871,22 @@
   },
   "facility:nihonisan-4032": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4032",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:25+00:00",
     "name": "シベリア経由欧亜連絡切符",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:25+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4999/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4999/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

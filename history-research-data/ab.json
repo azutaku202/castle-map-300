@@ -791,40 +791,42 @@
   },
   "facility:nihonisan-2": {
     "area": "茨城県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2",
-    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "lastChecked": "2026-12-10T05:15:20+00:00",
     "name": "常磐公園（偕楽園）",
-    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "nextCheck": "2026-12-14T05:15:20+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-513": {
     "area": "福岡県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-513",
-    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "lastChecked": "2026-12-10T05:15:27+00:00",
     "name": "軍団印出土地[遠賀団印]",
-    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "nextCheck": "2026-12-14T05:15:27+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1385/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1385/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

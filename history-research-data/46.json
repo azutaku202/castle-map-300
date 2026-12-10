@@ -675,14 +675,15 @@
   },
   "facility:municipal-JMH-252018-0011": {
     "area": "滋賀県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-252018-0011",
-    "lastChecked": "2026-12-09T14:45:25+00:00",
+    "lastChecked": "2026-12-10T05:15:11+00:00",
     "name": "竜ケ岡俳人墓地",
-    "nextCheck": "2026-12-09T15:45:25+00:00",
+    "nextCheck": "2026-12-10T06:15:11+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "HTTPError: HTTP Error 404: Not Found",
         "requestedUrl": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx",
         "status": "unavailable",
@@ -694,76 +695,73 @@
   },
   "facility:nihonisan-1233": {
     "area": "兵庫県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-1233",
-    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "lastChecked": "2026-12-10T05:15:20+00:00",
     "name": "下内膳遺跡",
-    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "nextCheck": "2026-12-14T05:15:20+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2098/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2098/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-3185": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3185",
-    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "lastChecked": "2026-12-10T05:15:23+00:00",
     "name": "善導寺(榊原康政の墓)",
-    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "nextCheck": "2026-12-14T05:15:23+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4173/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4173/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-3737": {
     "area": "鹿児島県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3737",
-    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "lastChecked": "2026-12-10T05:15:24+00:00",
     "name": "蒲生御仮屋門",
-    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "nextCheck": "2026-12-14T05:15:24+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4714/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4714/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-4446": {
     "area": "岡山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4446",
-    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "lastChecked": "2026-12-10T05:15:26+00:00",
     "name": "ベンガラ館",
-    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "nextCheck": "2026-12-14T05:15:26+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5407/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5407/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%B3%E3%82%AC%E3%83%A9%E9%A4%A8",
         "credit": "日本語版Wikipedia「ベンガラ館」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -795,6 +793,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=103189102"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5407/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5407/"
       }
     ],
     "status": "licensed_candidate",

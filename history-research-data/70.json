@@ -168,14 +168,15 @@
   },
   "castle:dir-JMH-372021-0086": {
     "area": "香川県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-372021-0086",
-    "lastChecked": "2026-12-09T14:46:58+00:00",
+    "lastChecked": "2026-12-10T05:15:14+00:00",
     "name": "栗隈城跡（湯舟城跡）",
-    "nextCheck": "2026-12-09T15:46:58+00:00",
+    "nextCheck": "2026-12-10T06:15:14+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "HTTPError: HTTP Error 404: Not Found",
         "requestedUrl": "https://www.city.marugame.lg.jp/uploaded/attachment/8434.pdf",
         "status": "unavailable",
@@ -1084,21 +1085,22 @@
   },
   "facility:nihonisan-2504": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2504",
-    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "lastChecked": "2026-12-10T05:15:21+00:00",
     "name": "菊池川流域の装飾古墳群　大坊（だいぼう）古墳",
-    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "nextCheck": "2026-12-14T05:15:21+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3497/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3497/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:reg-20261209-mishima-local": {

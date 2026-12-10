@@ -417,14 +417,15 @@
   },
   "castle:dir-municipal-JMH-112127-0086": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-municipal-JMH-112127-0086",
-    "lastChecked": "2026-12-09T14:46:02+00:00",
+    "lastChecked": "2026-12-10T05:15:11+00:00",
     "name": "野本館跡",
-    "nextCheck": "2026-12-09T15:46:02+00:00",
+    "nextCheck": "2026-12-10T06:15:11+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: size limit",
         "requestedUrl": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/6579.pdf",
         "status": "unavailable",
@@ -737,76 +738,73 @@
   },
   "facility:nihonisan-344": {
     "area": "鳥取県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-344",
-    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "lastChecked": "2026-12-10T05:15:24+00:00",
     "name": "木屋旅館（三朝温泉）",
-    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "nextCheck": "2026-12-14T05:15:24+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1040/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1040/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-3491": {
     "area": "兵庫県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3491",
-    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "lastChecked": "2026-12-10T05:15:24+00:00",
     "name": "新温泉町浜坂味原川地区",
-    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "nextCheck": "2026-12-14T05:15:24+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4472/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4472/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-4360": {
     "area": "和歌山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4360",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:26+00:00",
     "name": "根來寺伽藍古絵図",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:26+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5321/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5321/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-485": {
     "area": "香川県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-485",
-    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "lastChecked": "2026-12-10T05:15:27+00:00",
     "name": "屋島寺",
-    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "nextCheck": "2026-12-14T05:15:27+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1357/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1357/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%B3%B6%E5%AF%BA",
         "credit": "日本語版Wikipedia「屋島寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -842,6 +840,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110507993"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1357/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1357/"
       }
     ],
     "status": "licensed_candidate",
@@ -850,21 +855,22 @@
   },
   "facility:nihonisan-511": {
     "area": "福岡県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-511",
-    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "lastChecked": "2026-12-10T05:15:27+00:00",
     "name": "官道[水城東門ルート]",
-    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "nextCheck": "2026-12-14T05:15:27+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1383/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1383/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

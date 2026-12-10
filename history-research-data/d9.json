@@ -802,14 +802,15 @@
   },
   "facility:municipal-JMH-212024-0137": {
     "area": "岐阜県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-212024-0137",
-    "lastChecked": "2026-12-09T14:46:45+00:00",
+    "lastChecked": "2026-12-10T05:15:12+00:00",
     "name": "芭蕉・木因遺跡",
-    "nextCheck": "2026-12-09T15:46:45+00:00",
+    "nextCheck": "2026-12-10T06:15:12+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "HTTPError: HTTP Error 404: Not Found",
         "requestedUrl": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000012/12659/shiteibunnkazai20250226.pdf",
         "status": "unavailable",
@@ -821,57 +822,53 @@
   },
   "facility:nihonisan-2776": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2776",
-    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "lastChecked": "2026-12-10T05:15:22+00:00",
     "name": "浄蓮寺の翁塚と黒髪庵",
-    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "nextCheck": "2026-12-14T05:15:22+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3769/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3769/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-3577": {
     "area": "香川県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3577",
-    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "lastChecked": "2026-12-10T05:15:24+00:00",
     "name": "大坂城石垣石切北山・とびがらす・宮ノ上丁場跡",
-    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "nextCheck": "2026-12-14T05:15:24+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4558/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4558/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-4029": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4029",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:25+00:00",
     "name": "今庄宿",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:25+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4996/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4996/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%BA%84%E5%AE%BF",
         "credit": "日本語版Wikipedia「今庄宿」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -904,6 +901,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=109766479"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4996/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4996/"
       }
     ],
     "status": "licensed_candidate",
@@ -912,19 +916,13 @@
   },
   "facility:nihonisan-4127": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4127",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:25+00:00",
     "name": "由比宿",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:25+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5093/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5093/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E7%94%B1%E6%AF%94%E5%AE%BF",
         "credit": "日本語版Wikipedia「由比宿」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -944,6 +942,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110013924"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5093/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5093/"
       }
     ],
     "status": "licensed_candidate",
@@ -952,21 +957,22 @@
   },
   "facility:nihonisan-4361": {
     "area": "和歌山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4361",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:26+00:00",
     "name": "中津川行者堂",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:26+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5322/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5322/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:reg-20261209-arima-taiko": {

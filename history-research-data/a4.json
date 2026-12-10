@@ -21,19 +21,13 @@
   },
   "castle:dir-JMH-112127-0040": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-112127-0040",
-    "lastChecked": "2026-12-09T14:45:34+00:00",
+    "lastChecked": "2026-12-10T05:15:11+00:00",
     "name": "松山陣屋跡",
-    "nextCheck": "2026-12-09T15:45:34+00:00",
+    "nextCheck": "2026-12-10T06:15:11+00:00",
     "observations": [
-      {
-        "reason": "ValueError: size limit",
-        "requestedUrl": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/6579.pdf",
-        "status": "unavailable",
-        "url": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/6579.pdf"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E9%99%A3%E5%B1%8B",
         "credit": "日本語版Wikipedia「松山陣屋」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -76,6 +70,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=102327746"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/6579.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/6579.pdf"
       }
     ],
     "status": "licensed_candidate",
@@ -618,38 +619,33 @@
   },
   "facility:nihonisan-4313": {
     "area": "大阪府",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4313",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:26+00:00",
     "name": "南葛城山鏡宿　安楽行品光滝寺仏徳多和　安楽行品",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:26+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5274/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5274/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-4385": {
     "area": "奈良県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4385",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:26+00:00",
     "name": "吉祥草寺",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:26+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5346/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5346/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%A5%A5%E8%8D%89%E5%AF%BA",
         "credit": "日本語版Wikipedia「吉祥草寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -686,6 +682,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=109266308"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5346/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5346/"
       }
     ],
     "status": "licensed_candidate",
@@ -694,19 +697,13 @@
   },
   "facility:nihonisan-554": {
     "area": "長崎県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-554",
-    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "lastChecked": "2026-12-10T05:15:27+00:00",
     "name": "カラカミ遺跡",
-    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "nextCheck": "2026-12-14T05:15:27+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1417/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1417/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A9%E3%82%AB%E3%83%9F%E9%81%BA%E8%B7%A1",
         "credit": "日本語版Wikipedia「カラカミ遺跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -733,6 +730,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=109215176"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1417/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1417/"
       }
     ],
     "status": "licensed_candidate",

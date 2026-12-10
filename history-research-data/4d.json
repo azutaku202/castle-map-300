@@ -68,14 +68,15 @@
   },
   "castle:dir-JMH-281000-0098": {
     "area": "兵庫県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-281000-0098",
-    "lastChecked": "2026-12-09T14:45:41+00:00",
+    "lastChecked": "2026-12-10T05:15:23+00:00",
     "name": "端谷城址",
-    "nextCheck": "2026-12-09T15:45:41+00:00",
+    "nextCheck": "2026-12-10T06:15:23+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: size limit",
         "requestedUrl": "https://www.city.kobe.lg.jp/documents/55175/tiikikeikaku.pdf",
         "status": "unavailable",
@@ -424,59 +425,62 @@
   },
   "facility:nihonisan-120": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-120",
-    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "lastChecked": "2026-12-10T05:15:20+00:00",
     "name": "旧料亭蓬嶋楼",
-    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "nextCheck": "2026-12-14T05:15:20+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/593/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/593/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-2900": {
     "area": "神奈川県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2900",
-    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "lastChecked": "2026-12-10T05:15:22+00:00",
     "name": "畑宿一里塚",
-    "nextCheck": "2026-12-09T15:43:09+00:00",
+    "nextCheck": "2026-12-14T05:15:22+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3893/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3893/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-3670": {
     "area": "鹿児島県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3670",
-    "lastChecked": "2026-12-09T14:43:10+00:00",
+    "lastChecked": "2026-12-10T05:15:24+00:00",
     "name": "旧竹添家住宅",
-    "nextCheck": "2026-12-09T15:43:10+00:00",
+    "nextCheck": "2026-12-14T05:15:24+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4647/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4647/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

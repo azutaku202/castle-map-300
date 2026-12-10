@@ -99,14 +99,15 @@
   },
   "castle:dir-JMH-332038-0108": {
     "area": "岡山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-332038-0108",
-    "lastChecked": "2026-12-09T14:47:11+00:00",
+    "lastChecked": "2026-12-10T05:15:18+00:00",
     "name": "医王山城跡",
-    "nextCheck": "2026-12-09T15:47:11+00:00",
+    "nextCheck": "2026-12-10T06:15:18+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: size limit",
         "requestedUrl": "https://www.city.tsuyama.lg.jp/common/photo/free/files/13462/202007311642500301418.pdf",
         "status": "unavailable",
@@ -118,14 +119,15 @@
   },
   "castle:dir-JMH-352012-0029": {
     "area": "山口県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-352012-0029",
-    "lastChecked": "2026-12-09T14:47:04+00:00",
+    "lastChecked": "2026-12-10T05:15:12+00:00",
     "name": "涌田青井の台場",
-    "nextCheck": "2026-12-09T15:47:04+00:00",
+    "nextCheck": "2026-12-10T06:15:12+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: size limit",
         "requestedUrl": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/71585.pdf",
         "status": "unavailable",
@@ -651,9 +653,11 @@
   },
   "facility:bunka-102-3574": {
     "area": "熊本県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-102-3574",
+    "lastChecked": "2026-12-10T05:15:19+00:00",
     "name": "八千代座",
+    "nextCheck": "2026-12-12T05:15:19+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%8D%83%E4%BB%A3%E5%BA%A7",
@@ -674,6 +678,42 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=105780561"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "八千代座は、江戸時代の伝統を受け継いだ本格的な芝居小屋で、全体に保存も良く、この種の建築が少なくなった現在、貴重な遺構である。"
+        ],
+        "digest": "53a6867599057994cebd097b500f3fc71af5955272e1a8ef7687569ccc186e71",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "山鹿市の町なかにある劇場で、劇場建設組合を設立し、資金を集めて建築された。",
+          "建物は規模の大きな二階建で、内外とも和風の意匠によっているが、小屋は木造の洋小屋となっている。",
+          "また建設当時の文書類も受け継がれており、建築事情が知られる。",
+          "八千代座は、江戸時代の伝統を受け継いだ本格的な芝居小屋で、全体に保存も良く、この種の建築が少なくなった現在、貴重な遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "建物は規模の大きな二階建で、内外とも和風の意匠によっているが、小屋は木造の洋小屋となっている。",
+          "八千代座は、江戸時代の伝統を受け継いだ本格的な芝居小屋で、全体に保存も良く、この種の建築が少なくなった現在、貴重な遺構である。"
+        ],
+        "officialFields": {
+          "date": "明治43",
+          "era": "明治",
+          "structure": "桁行35.3m、梁間30.6m、二階建、入母屋造、妻入、正面庇、 庇上両端二階付、入母屋造、客席・左右両面二段庇、 舞台及び楽屋廻り三面下屋付、奈落を含む、桟瓦葺、便所及び渡廊下附属",
+          "year": "1910"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3574",
+        "schoolConnections": [
+          {
+            "evidence": "八千代座は、江戸時代の伝統を受け継いだ本格的な芝居小屋で、全体に保存も良く、この種の建築が少なくなった現在、貴重な遺構である。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3574"
       }
     ],
     "status": "licensed_candidate",
@@ -1035,19 +1075,13 @@
   },
   "facility:nihonisan-2222": {
     "area": "奈良県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2222",
-    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "lastChecked": "2026-12-10T05:15:21+00:00",
     "name": "橘寺",
-    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "nextCheck": "2026-12-14T05:15:21+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3153/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3153/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A9%98%E5%AF%BA",
         "credit": "日本語版Wikipedia「橘寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -1081,6 +1115,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111566547"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3153/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3153/"
       }
     ],
     "status": "licensed_candidate",
@@ -1089,21 +1130,22 @@
   },
   "facility:nihonisan-2350": {
     "area": "福井県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2350",
-    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "lastChecked": "2026-12-10T05:15:21+00:00",
     "name": "劔神社本殿",
-    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "nextCheck": "2026-12-14T05:15:21+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3281/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3281/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

@@ -723,19 +723,13 @@
   },
   "facility:m84-tochigi-yamagata": {
     "area": "栃木県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:m84-tochigi-yamagata",
-    "lastChecked": "2026-12-09T14:39:16+00:00",
+    "lastChecked": "2026-12-10T05:15:11+00:00",
     "name": "山縣有朋記念館",
-    "nextCheck": "2026-12-09T15:39:16+00:00",
+    "nextCheck": "2026-12-14T05:15:11+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3726/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3726/"
-      },
       {
         "discovered": [],
         "requestedUrl": "https://museum.bunka.go.jp/guide/",
@@ -747,9 +741,16 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%B1%B1%E7%B8%A3%E6%9C%89%E6%9C%8B%E8%A8%98%E5%BF%B5%E9%A4%A8%22+%E6%A0%83%E6%9C%A8%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3726/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3726/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:m84-tokyo-seikado": {
@@ -792,19 +793,13 @@
   },
   "facility:nihonisan-1150": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-1150",
-    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "lastChecked": "2026-12-10T05:15:20+00:00",
     "name": "福島関所跡",
-    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "nextCheck": "2026-12-14T05:15:20+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2013/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2013/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B3%B6%E9%96%A2%E6%89%80",
         "credit": "日本語版Wikipedia「福島関所」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -824,6 +819,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=107687023"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2013/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2013/"
       }
     ],
     "status": "licensed_candidate",
@@ -832,38 +834,33 @@
   },
   "facility:nihonisan-2743": {
     "area": "栃木県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2743",
-    "lastChecked": "2026-12-09T14:42:28+00:00",
+    "lastChecked": "2026-12-10T05:15:22+00:00",
     "name": "烏ヶ森の丘",
-    "nextCheck": "2026-12-09T15:42:28+00:00",
+    "nextCheck": "2026-12-14T05:15:22+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3736/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/3736/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-4144": {
     "area": "静岡県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4144",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:25+00:00",
     "name": "蔦の細道",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:25+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5110/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5110/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E8%94%A6%E3%81%AE%E7%B4%B0%E9%81%93",
         "credit": "日本語版Wikipedia「蔦の細道」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -900,6 +897,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=103032662"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5110/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5110/"
       }
     ],
     "status": "licensed_candidate",
@@ -908,21 +912,22 @@
   },
   "facility:nihonisan-4350": {
     "area": "和歌山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4350",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:26+00:00",
     "name": "阿字ヶ峰行者堂",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:26+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5311/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5311/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

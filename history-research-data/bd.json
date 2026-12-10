@@ -242,19 +242,13 @@
   },
   "castle:dir-JMH-232076-0059": {
     "area": "愛知県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-232076-0059",
-    "lastChecked": "2026-12-09T14:45:27+00:00",
+    "lastChecked": "2026-12-10T05:15:12+00:00",
     "name": "丹野城跡",
-    "nextCheck": "2026-12-09T15:45:27+00:00",
+    "nextCheck": "2026-12-14T05:15:12+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://www.city.toyokawa.lg.jp/material/files/group/47/shiteibunkazaiichiran20260423.pdf",
-        "status": "unavailable",
-        "url": "https://www.city.toyokawa.lg.jp/material/files/group/47/shiteibunkazaiichiran20260423.pdf"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E9%87%8E%E5%9F%8E",
         "credit": "日本語版Wikipedia「丹野城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -281,6 +275,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=109953861"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://www.city.toyokawa.lg.jp/material/files/group/47/shiteibunkazaiichiran20260423.pdf",
+        "status": "access_restricted",
+        "url": "https://www.city.toyokawa.lg.jp/material/files/group/47/shiteibunkazaiichiran20260423.pdf"
       }
     ],
     "status": "licensed_candidate",
@@ -907,40 +908,42 @@
   },
   "facility:nihonisan-3916": {
     "area": "栃木県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3916",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:25+00:00",
     "name": "益子参考館登り窯",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:25+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4884/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4884/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-47": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-47",
-    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "lastChecked": "2026-12-10T05:15:27+00:00",
     "name": "土蔵造りのまち資料館（旧室崎家住宅）",
-    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "nextCheck": "2026-12-14T05:15:27+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/286/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/286/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

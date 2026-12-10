@@ -1181,14 +1181,15 @@
   },
   "facility:municipal-JMH-252018-0037": {
     "area": "滋賀県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-252018-0037",
-    "lastChecked": "2026-12-09T14:45:43+00:00",
+    "lastChecked": "2026-12-10T05:15:11+00:00",
     "name": "西羅一号古墳",
-    "nextCheck": "2026-12-09T15:45:43+00:00",
+    "nextCheck": "2026-12-10T06:15:11+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "HTTPError: HTTP Error 404: Not Found",
         "requestedUrl": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx",
         "status": "unavailable",
@@ -1200,38 +1201,33 @@
   },
   "facility:nihonisan-1094": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-1094",
-    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "lastChecked": "2026-12-10T05:15:19+00:00",
     "name": "新津石油遺産（煮坪など）",
-    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "nextCheck": "2026-12-14T05:15:19+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1957/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1957/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-3007": {
     "area": "大分県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-3007",
-    "lastChecked": "2026-12-09T14:43:09+00:00",
+    "lastChecked": "2026-12-10T05:15:23+00:00",
     "name": "鍋山磨崖仏",
-    "nextCheck": "2026-12-09T15:43:09+00:00",
+    "nextCheck": "2026-12-14T05:15:23+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4000/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4000/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E9%8D%8B%E5%B1%B1%E7%A3%A8%E5%B4%96%E4%BB%8F",
         "credit": "日本語版Wikipedia「鍋山磨崖仏」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -1258,6 +1254,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110035000"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4000/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4000/"
       }
     ],
     "status": "licensed_candidate",
@@ -1266,38 +1269,33 @@
   },
   "facility:nihonisan-4212": {
     "area": "和歌山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4212",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:25+00:00",
     "name": "不動坂口女人堂",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:25+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5175/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5175/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-4405": {
     "area": "島根県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4405",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:26+00:00",
     "name": "三宅御土居跡",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:26+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5366/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5366/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%AE%85%E5%BE%A1%E5%9C%9F%E5%B1%85%E8%B7%A1",
         "credit": "日本語版Wikipedia「三宅御土居跡」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -1337,6 +1335,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=109929645"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5366/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5366/"
       }
     ],
     "status": "licensed_candidate",
@@ -1345,21 +1350,22 @@
   },
   "facility:nihonisan-588": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-588",
-    "lastChecked": "2026-12-09T14:44:36+00:00",
+    "lastChecked": "2026-12-10T05:15:27+00:00",
     "name": "山上八幡神社",
-    "nextCheck": "2026-12-09T15:44:36+00:00",
+    "nextCheck": "2026-12-14T05:15:27+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1451/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1451/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-695": {

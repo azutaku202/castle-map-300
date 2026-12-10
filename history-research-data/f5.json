@@ -221,19 +221,13 @@
   },
   "castle:dir-JMH-432059-0001": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-432059-0001",
-    "lastChecked": "2026-12-09T14:48:53+00:00",
+    "lastChecked": "2026-12-10T05:15:21+00:00",
     "name": "水俣城址",
-    "nextCheck": "2026-12-09T15:48:53+00:00",
+    "nextCheck": "2026-12-10T06:15:21+00:00",
     "observations": [
-      {
-        "reason": "HTTPError: HTTP Error 406: Not Acceptable",
-        "requestedUrl": "https://www.city.minamata.lg.jp/kiji0034012/3_4012_up_4pr1h6bn.pdf",
-        "status": "unavailable",
-        "url": "https://www.city.minamata.lg.jp/kiji0034012/3_4012_up_4pr1h6bn.pdf"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E4%BF%A3%E5%9F%8E",
         "credit": "日本語版Wikipedia「水俣城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -273,6 +267,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111673627"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 406: Not Acceptable",
+        "requestedUrl": "https://www.city.minamata.lg.jp/kiji0034012/3_4012_up_4pr1h6bn.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.minamata.lg.jp/kiji0034012/3_4012_up_4pr1h6bn.pdf"
       }
     ],
     "status": "licensed_candidate",
@@ -728,40 +729,42 @@
   },
   "facility:nihonisan-1049": {
     "area": "新潟県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-1049",
-    "lastChecked": "2026-12-09T14:42:22+00:00",
+    "lastChecked": "2026-12-10T05:15:17+00:00",
     "name": "幅上遺跡出土品",
-    "nextCheck": "2026-12-09T15:42:22+00:00",
+    "nextCheck": "2026-12-14T05:15:17+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1912/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1912/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-1345": {
     "area": "鳥取県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-1345",
-    "lastChecked": "2026-12-09T14:42:23+00:00",
+    "lastChecked": "2026-12-10T05:15:20+00:00",
     "name": "大神山神社奥宮",
-    "nextCheck": "2026-12-09T15:42:23+00:00",
+    "nextCheck": "2026-12-14T05:15:20+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2200/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2200/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

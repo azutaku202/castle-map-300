@@ -855,14 +855,15 @@
   },
   "facility:hk-20261209-nibutani": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:hk-20261209-nibutani",
-    "lastChecked": "2026-12-09T14:45:51+00:00",
+    "lastChecked": "2026-12-10T05:15:10+00:00",
     "name": "平取町立二風谷アイヌ文化博物館",
-    "nextCheck": "2026-12-09T15:45:51+00:00",
+    "nextCheck": "2026-12-10T06:15:10+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: crawl delay exceeds checker limit",
         "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
         "status": "unavailable",
@@ -994,19 +995,13 @@
   },
   "facility:municipal-JMH-252018-0008": {
     "area": "滋賀県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-252018-0008",
-    "lastChecked": "2026-12-09T14:45:08+00:00",
+    "lastChecked": "2026-12-10T05:15:11+00:00",
     "name": "石山貝塚",
-    "nextCheck": "2026-12-09T15:45:08+00:00",
+    "nextCheck": "2026-12-10T06:15:11+00:00",
     "observations": [
-      {
-        "reason": "HTTPError: HTTP Error 404: Not Found",
-        "requestedUrl": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx",
-        "status": "unavailable",
-        "url": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B1%B1%E8%B2%9D%E5%A1%9A",
         "credit": "日本語版Wikipedia「石山貝塚」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -1038,6 +1033,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111483764"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx",
+        "status": "unavailable",
+        "url": "https://www.city.otsu.lg.jp/material/files/group/67/20250601_cultural_property.xlsx"
       }
     ],
     "status": "licensed_candidate",
@@ -1046,40 +1048,42 @@
   },
   "facility:nihonisan-2041": {
     "area": "山形県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-2041",
-    "lastChecked": "2026-12-09T14:42:27+00:00",
+    "lastChecked": "2026-12-10T05:15:20+00:00",
     "name": "風間家旧別邸　表門",
-    "nextCheck": "2026-12-09T15:42:27+00:00",
+    "nextCheck": "2026-12-14T05:15:20+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2972/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2972/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-4399": {
     "area": "島根県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4399",
-    "lastChecked": "2026-12-09T14:43:11+00:00",
+    "lastChecked": "2026-12-10T05:15:26+00:00",
     "name": "益田市立歴史民俗資料館（旧美濃郡役所）",
-    "nextCheck": "2026-12-09T15:43:11+00:00",
+    "nextCheck": "2026-12-14T05:15:26+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5360/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5360/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

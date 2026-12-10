@@ -54,19 +54,13 @@
   },
   "castle:Q11563138": {
     "area": "秋田県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:Q11563138",
-    "lastChecked": "2026-12-09T14:47:16+00:00",
+    "lastChecked": "2026-12-10T05:15:14+00:00",
     "name": "湊城",
-    "nextCheck": "2026-12-09T15:47:16+00:00",
+    "nextCheck": "2026-12-10T06:15:14+00:00",
     "observations": [
-      {
-        "reason": "HTTPError: HTTP Error 503: Service Unavailable",
-        "requestedUrl": "https://common3.pref.akita.lg.jp/heritage-map/ruins/detail.html?ruins_id=2340",
-        "status": "unavailable",
-        "url": "https://common3.pref.akita.lg.jp/heritage-map/ruins/detail.html?ruins_id=2340"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B9%8A%E5%9F%8E",
         "credit": "日本語版Wikipedia「湊城」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -102,6 +96,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110000078"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 503: Service Unavailable",
+        "requestedUrl": "https://common3.pref.akita.lg.jp/heritage-map/ruins/detail.html?ruins_id=2340",
+        "status": "unavailable",
+        "url": "https://common3.pref.akita.lg.jp/heritage-map/ruins/detail.html?ruins_id=2340"
       }
     ],
     "status": "licensed_candidate",
@@ -110,21 +111,22 @@
   },
   "castle:dir-JMH-072117-0033": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-072117-0033",
-    "lastChecked": "2026-12-09T14:45:32+00:00",
+    "lastChecked": "2026-12-10T05:15:11+00:00",
     "name": "岡陣屋跡",
-    "nextCheck": "2026-12-09T15:45:32+00:00",
+    "nextCheck": "2026-12-14T05:15:11+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://www.city.fukushima-date.lg.jp/soshiki/87/17882.html",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://www.city.fukushima-date.lg.jp/soshiki/87/17882.html"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "castle:dir-JMH-172049-0006": {
@@ -1058,14 +1060,15 @@
   },
   "facility:municipal-JMH-112071-0001": {
     "area": "埼玉県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112071-0001",
-    "lastChecked": "2026-12-09T14:44:59+00:00",
+    "lastChecked": "2026-12-10T05:15:12+00:00",
     "name": "丹中中村氏の墓",
-    "nextCheck": "2026-12-09T15:44:59+00:00",
+    "nextCheck": "2026-12-10T06:15:12+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "HTTPError: HTTP Error 404: Not Found",
         "requestedUrl": "https://www.city.chichibu.lg.jp/secure/6008/R5%E6%8C%87%E5%AE%9A%E7%AD%89%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
         "status": "unavailable",
@@ -1096,21 +1099,22 @@
   },
   "facility:nihonisan-4518": {
     "area": "熊本県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-4518",
-    "lastChecked": "2026-12-09T14:43:12+00:00",
+    "lastChecked": "2026-12-10T05:15:27+00:00",
     "name": "八代城跡(八代城跡群)",
-    "nextCheck": "2026-12-09T15:43:12+00:00",
+    "nextCheck": "2026-12-14T05:15:27+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5479/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5479/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-858": {
