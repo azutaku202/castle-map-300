@@ -17,6 +17,20 @@ async function checkMap(){
   $('mode-hub-open').click();$('history-library-open').click();const study=$('history-library-dialog');
   check(study.open&&!$('mode-hub').open,'history classroom opens independently');
   check(study.querySelector('.hl-study-home .hl-study-primary')?.textContent==='最初から学ぶ','first start');
+  check(CASTLE_HISTORY_LIBRARY.courseInfo().personCount===21,'person biographies count');
+  study.querySelector('.hl-person-entry').click();
+  check(study.querySelectorAll('.hl-person-result').length===21,'biography shelf opens');
+  const personQuery=study.querySelector('input[aria-label="人物伝を検索"]');personQuery.value='真田幸村';personQuery.dispatchEvent(new Event('input',{bubbles:true}));
+  check(study.querySelectorAll('.hl-person-result').length===1,'alias search exact match');
+  study.querySelector('.hl-person-result').click();
+  check(study.querySelector('.hl-person-head h2').textContent==='真田信繁','canonical name used');
+  check(study.querySelectorAll('.hl-person-chapter').length===4,'life chronology');
+  check(study.querySelector('.hl-body').scrollWidth<=study.querySelector('.hl-body').clientWidth+3,'person view fits mobile');
+  await CASTLE_HISTORY_LIBRARY.openPerson('徳川家康');
+  check(study.querySelector('.hl-person-head h2').textContent==='徳川家康','person entry API');
+  check(study.querySelectorAll('.hl-person-episode').length===2,'person-specific episode linkage');
+  await CASTLE_HISTORY_LIBRARY.open('course');
+
   study.querySelector('.hl-study-home .hl-study-primary').click();
   check(study.querySelector('.hl-study-title h2')?.textContent==='歴史とは何を学ぶこと？','first lesson');
   check(CASTLE_HISTORY_LIBRARY.courseInfo().stories===45&&CASTLE_HISTORY_LIBRARY.courseInfo().storyCoverage===32,'historical story coverage');
