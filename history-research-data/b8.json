@@ -1,12 +1,12 @@
 {
   "castle:184": {
     "area": "佐賀県・福岡県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:184",
-    "lastChecked": "2026-12-09T15:23:22+00:00",
+    "lastChecked": "2026-12-10T21:22:22+00:00",
     "name": "基肄城",
-    "nextCheck": "2026-12-09T16:23:22+00:00",
+    "nextCheck": "2026-12-26T21:22:22+00:00",
     "observations": [
       {
         "discovered": [
@@ -19,6 +19,13 @@
         "url": "https://www.town.kiyama.lg.jp/kiji0031236/index.html"
       },
       {
+        "discovered": [],
+        "extractVersion": 2,
+        "requestedUrl": "https://www.town.kiyama.lg.jp/kiji0034521/index.html",
+        "status": "directory_only",
+        "url": "https://www.town.kiyama.lg.jp/kiji0034521/index.html"
+      },
+      {
         "extractVersion": 2,
         "reason": "HTTPError: HTTP Error 406: Not Acceptable",
         "requestedUrl": "https://www.town.kiyama.lg.jp/kiji0031236/3_1236_25466_up_36tdqede.pdf",
@@ -28,9 +35,9 @@
       {
         "discovered": [],
         "extractVersion": 2,
-        "requestedUrl": "https://www.town.kiyama.lg.jp/kiji0034521/index.html",
+        "requestedUrl": "https://www.town.kiyama.lg.jp/kiji0031245/index.html",
         "status": "directory_only",
-        "url": "https://www.town.kiyama.lg.jp/kiji0034521/index.html"
+        "url": "https://www.town.kiyama.lg.jp/kiji0031245/index.html"
       }
     ],
     "status": "source_found",
@@ -94,12 +101,12 @@
   },
   "castle:dir-JMH-203092-0036": {
     "area": "長野県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-203092-0036",
-    "lastChecked": "2026-12-09T14:58:44+00:00",
+    "lastChecked": "2026-12-10T21:22:03+00:00",
     "name": "蟻城跡",
-    "nextCheck": "2026-12-09T15:58:44+00:00",
+    "nextCheck": "2026-12-10T22:22:03+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -396,6 +403,217 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3492"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3622": {
+    "area": "宮崎県",
+    "attempts": 1,
+    "id": "facility:bunka-102-3622",
+    "lastChecked": "2026-12-10T21:22:11+00:00",
+    "name": "旧黒木家住宅(旧所在 宮崎県西諸県郡高原町) なかえ",
+    "nextCheck": "2026-12-12T21:22:11+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "fa6ec06562443b3d1b91229b1092494caf2f19c22f836801d9884356e90e4ba0",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "梁には大きな角材を使い組み方はかなり進んでいる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "梁には大きな角材を使い組み方はかなり進んでいる。"
+        ],
+        "officialFields": {
+          "building": "なかえ",
+          "date": "天保6",
+          "era": "江戸末期",
+          "structure": "桁行9.2m、梁間5.9m、寄棟造、妻入、茅葺、南面庇付、竹葺 おもて、なかえの取合部を含む",
+          "year": "1835"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3622",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3622"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-382": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:bunka-102-382",
+    "lastChecked": "2026-12-10T21:26:12+00:00",
+    "name": "荒井家住宅（栃木県矢板市立足） 表門",
+    "nextCheck": "2026-12-12T21:26:12+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "88c712552b043f1a913ff0c7cf16ffe4239fe4c0df7df55ac95e7b83f9ed1582",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "表門",
+          "date": "明治30移築",
+          "era": "明治",
+          "structure": "長屋門、桁行12.9m、梁間4.6m、切妻造、こけら葺",
+          "year": "1897"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/382",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/382"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-563": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-563",
+    "lastChecked": "2026-12-10T21:29:04+00:00",
+    "name": "自由学園明日館 西教室棟",
+    "nextCheck": "2026-12-12T21:29:04+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "f00a78ca27fae1e5448ab6f6bbd289c83f3702bea925bf7f9ec1d14d4396e91b",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "西教室棟",
+          "date": "大正11",
+          "era": "大正",
+          "structure": "木造、建築面積178.9m2、切妻造、東面突出部付、鉄板葺",
+          "year": "1922"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/563",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/563"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-95": {
+    "area": "岩手県",
+    "attempts": 1,
+    "id": "facility:bunka-102-95",
+    "lastChecked": "2026-12-10T21:35:37+00:00",
+    "name": "岩手大学農学部（旧盛岡高等農林学校） 門番所",
+    "nextCheck": "2026-12-12T21:35:37+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "44c5b28607fd6fc5b23f43a055fe542319e682b6c75aa2c70d8e90cdde23868c",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "門番所",
+          "date": "明治35頃",
+          "era": "明治",
+          "structure": "木造、建築面積27.27m2、鉄板葺",
+          "year": "1902頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/95",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/95"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-103-00000082": {
+    "area": "和歌山県",
+    "attempts": 1,
+    "id": "facility:bunka-103-00000082",
+    "lastChecked": "2026-12-10T21:36:38+00:00",
+    "name": "湯浅町湯浅",
+    "nextCheck": "2026-12-12T21:36:38+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "40fa47c6e6d91f385e067993749427d9473803d0af49e1bcc5b45bd0a39149fa",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "湯浅町湯浅地区は醤油醸造など商工業を中心に発展した町であり,近世期の地割を残すとともに,近世から近代にかけての瓦葺町家と土蔵等で構成される重厚な歴史的風致をよく伝えている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "湯浅町湯浅地区は醤油醸造など商工業を中心に発展した町であり,近世期の地割を残すとともに,近世から近代にかけての瓦葺町家と土蔵等で構成される重厚な歴史的風致をよく伝えている。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000082",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000082"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003449": {
+    "area": "茨城県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003449",
+    "lastChecked": "2026-12-10T21:40:34+00:00",
+    "name": "台渡里官衙遺跡群 台渡里官衙遺跡 台渡里廃寺跡",
+    "nextCheck": "2026-12-12T21:40:34+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "昭和14年から18年には高井悌三郎が調査を実施し、昭和46年から平成16年にかけての水戸市教育委員会による断続的な確認のための発掘調査により、観音堂山地区と南方地区の様相がほぼ明らかとなった。",
+          "創建は7世紀後半から末頃で、8世紀後半に伽藍が最終的に整備されたと推定され、9世紀後半には火災により廃絶する。",
+          "基壇は掘込地業を行って築成し、版築土中から9世紀末頃の土器が出土した。",
+          "この地域は8世紀から9世紀には竪穴住居等があり、鋳造関係遺物が出土したことから観音堂山地区の寺院の維持、経営に関わる施設の存在が考えられるが、寺院地の区画溝の掘削に伴いその機能を停止する。",
+          "台渡里廃寺跡は、7世紀後半から10世紀初頭にかけての二つの寺院跡である。"
+        ],
+        "digest": "02832e5239a244d6d4e318de5e188fed3c0f9e16326206fb04152dcfa7905c1a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "遺跡の北方には長者山地区があり、官衙の正倉と考えられる礎石建物群を確認している。",
+          "昭和14年から18年には高井悌三郎が調査を実施し、昭和46年から平成16年にかけての水戸市教育委員会による断続的な確認のための発掘調査により、観音堂山地区と南方地区の様相がほぼ明らかとなった。",
+          "創建は7世紀後半から末頃で、8世紀後半に伽藍が最終的に整備されたと推定され、9世紀後半には火災により廃絶する。",
+          "基壇は掘込地業を行って築成し、版築土中から9世紀末頃の土器が出土した。",
+          "この地域は8世紀から9世紀には竪穴住居等があり、鋳造関係遺物が出土したことから観音堂山地区の寺院の維持、経営に関わる施設の存在が考えられるが、寺院地の区画溝の掘削に伴いその機能を停止する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "遺跡の北方には長者山地区があり、官衙の正倉と考えられる礎石建物群を確認している。",
+          "観音堂山地区では、区画溝に囲まれた東西126m、南北156mの範囲内に、掘込地業をもつ礎石建物の基壇を6基確認した。",
+          "それぞれの基壇建物の性格については明確でないところもあるが、西側の瓦積基壇をもつ四面廂付南北棟建物が講堂、その北東に並ぶ建物が金堂と塔、東の建物が中門と推定され、それらを回廊又は築地が囲む東西を主軸とする伽藍配置であると考えられる。",
+          "塔は基壇上に一部の礎石が残存し、柱間が1.5m、3間×3間の建物である。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003449",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003449"
       }
     ],
     "status": "licensed_candidate"

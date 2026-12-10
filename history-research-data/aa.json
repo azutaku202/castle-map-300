@@ -639,6 +639,45 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-596": {
+    "area": "神奈川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-596",
+    "lastChecked": "2026-12-10T21:29:48+00:00",
+    "name": "旧太田家住宅（旧所在 茨城県笠間市片庭） 主屋",
+    "nextCheck": "2026-12-12T21:29:48+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "2a29d6061867c95d7ad201d2fd2f9a3e6989ee2c441883ab72207d3fa477b7f1",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "この住宅は茨城県北部にみられる別棟形式で、主屋と土間が別々の屋根になり、間に樋を設けて連結されている。",
+          "建立は主屋が十七世紀後半、土間は十八世紀中頃と思われるもので、この種住宅としては古い遺例であり、茨城県内住宅の一典型として重要なものである。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "この住宅は茨城県北部にみられる別棟形式で、主屋と土間が別々の屋根になり、間に樋を設けて連結されている。",
+          "建立は主屋が十七世紀後半、土間は十八世紀中頃と思われるもので、この種住宅としては古い遺例であり、茨城県内住宅の一典型として重要なものである。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "18世紀中頃",
+          "era": "江戸中期",
+          "structure": "桁行9.6m、梁間8.3m、寄棟造、茅葺",
+          "year": "1701-1800頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/596",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/596"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-00003888": {
     "area": "東京都",
     "attempts": 0,
@@ -904,12 +943,12 @@
   },
   "facility:hk-directory-20261209-112": {
     "area": "北海道",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-112",
-    "lastChecked": "2026-12-10T05:15:10+00:00",
+    "lastChecked": "2026-12-10T21:21:53+00:00",
     "name": "別海町郷土資料館",
-    "nextCheck": "2026-12-10T06:15:10+00:00",
+    "nextCheck": "2026-12-10T22:21:53+00:00",
     "observations": [
       {
         "discovered": [],
@@ -997,21 +1036,22 @@
   },
   "facility:nihonisan-820": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-820",
-    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "lastChecked": "2026-12-10T21:21:57+00:00",
     "name": "第17番札所蜂屋敷観音堂",
-    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "nextCheck": "2026-12-14T21:21:57+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1683/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1683/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:reg-20261209-kobe-city-museum": {

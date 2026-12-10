@@ -169,25 +169,18 @@
   },
   "castle:dir-JMH-162043-0011": {
     "area": "富山県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-162043-0011",
-    "lastChecked": "2026-12-09T14:57:46+00:00",
+    "lastChecked": "2026-12-10T21:21:57+00:00",
     "name": "天神山城跡",
-    "nextCheck": "2026-12-09T15:57:46+00:00",
+    "nextCheck": "2026-12-10T22:21:57+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%A9%E7%A5%9E%E5%B1%B1%E5%9F%8E%E8%B7%A1%22+%E5%AF%8C%E5%B1%B1%E7%9C%8C&srlimit=5&format=json&utf8=1"
-      },
-      {
-        "extractVersion": 2,
-        "reason": "HTTPError: HTTP Error 406: Not Acceptable",
-        "requestedUrl": "https://www.city.uozu.toyama.jp/attach/EDIT/074/074140.pdf",
-        "status": "unavailable",
-        "url": "https://www.city.uozu.toyama.jp/attach/EDIT/074/074140.pdf"
       },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%A5%9E%E5%B1%B1%E5%9F%8E_%28%E8%B6%8A%E4%B8%AD%E5%9B%BD%29",
@@ -228,6 +221,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110830180"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 406: Not Acceptable",
+        "requestedUrl": "https://www.city.uozu.toyama.jp/attach/EDIT/074/074140.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.uozu.toyama.jp/attach/EDIT/074/074140.pdf"
       }
     ],
     "status": "licensed_candidate",
@@ -767,6 +767,145 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1999"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-674": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:bunka-102-674",
+    "lastChecked": "2026-12-10T21:31:11+00:00",
+    "name": "星名家住宅（新潟県中魚沼郡川西町） 主屋",
+    "nextCheck": "2026-12-12T21:31:11+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "星名家は江戸時代に酒造業を営みながら、大地主へと発展した町家で、小千谷街道に西面して広大な屋敷を構えている。"
+        ],
+        "digest": "d95e98263242a2dd034127a5359d53208b9b828e4f94301a11735a86c0d68b9d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "星名家は江戸時代に酒造業を営みながら、大地主へと発展した町家で、小千谷街道に西面して広大な屋敷を構えている。",
+          "街道に面した主屋の間口は三十二メートルに及ぶ豪壮な造りで、内部には広い板敷きの茶の間や台所があり、四室の座敷を備えている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "街道に面した主屋の間口は三十二メートルに及ぶ豪壮な造りで、内部には広い板敷きの茶の間や台所があり、四室の座敷を備えている。",
+          "主屋の背後の敷地には南北に土蔵造の蔵が三棟づつ並び、これらに囲まれて庭が作られている。",
+          "大規模で質の高い作りの主屋は保存も良く、六棟の土蔵で囲まれた屋敷構えも含めて新潟県における大地主層の住宅の代表的な例として価値が高い。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "天保13",
+          "era": "江戸末期",
+          "structure": "桁行31.7m、梁間17.5m、切妻造、西南北及び東面庇付、 東面突出部 桁行8.2m、梁間6.4m、切妻造、鉄板葺",
+          "year": "1842"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/674",
+        "schoolConnections": [
+          {
+            "evidence": "星名家は江戸時代に酒造業を営みながら、大地主へと発展した町家で、小千谷街道に西面して広大な屋敷を構えている。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/674"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-103-9": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-103-9",
+    "lastChecked": "2026-12-10T21:40:19+00:00",
+    "name": "東御市海野宿",
+    "nextCheck": "2026-12-12T21:40:19+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "海野宿は寛永二年に北国街道の宿駅として開設されました。",
+          "明治時代には宿場時代の広い部屋を利用して養蚕・蚕種業で栄えました。",
+          "宿場時代の建物・家並と明治時代以降の養蚕業で栄えた時代の建物が調和良く残されています。"
+        ],
+        "digest": "2adfddfc35fb5fcf313224a1c2800aa0da951f20553829d2b93949a333ac6b41",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "海野宿は寛永二年に北国街道の宿駅として開設されました。",
+          "明治時代には宿場時代の広い部屋を利用して養蚕・蚕種業で栄えました。",
+          "宿場時代の建物・家並と明治時代以降の養蚕業で栄えた時代の建物が調和良く残されています。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "宿場時代の建物・家並と明治時代以降の養蚕業で栄えた時代の建物が調和良く残されています。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/9",
+        "schoolConnections": [
+          {
+            "evidence": "明治時代には宿場時代の広い部屋を利用して養蚕・蚕種業で栄えました。",
+            "topic": "明治の近代化"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/9"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003567": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003567",
+    "lastChecked": "2026-12-10T21:42:07+00:00",
+    "name": "足尾銅山跡 通洞坑 宇都野火薬庫跡 本山坑 本山動力所跡 本山製錬所跡 本山鉱山神社跡",
+    "nextCheck": "2026-12-12T21:42:07+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "20世紀初頭には日本の銅産出量の4分の1を担うほどの大鉱山に成長した。",
+          "明治23年(1890)には渡良瀬川の大洪水により下流域の農作物に被害を与えたことが契機となって鉱害問題が顕在化し、明治29年(1896)には「鉱毒予防工事命令」が出され、浄水場等が建設された。",
+          "本山坑は明治16年(1883)に江戸時代からあった坑道を再開発したもので、有木坑とも呼ばれた。",
+          "洋風木造平屋建て(大正3年頃建設)で、建屋内にコンプレッサーが遺存する。",
+          "大正6年頃、現在地に残る大煙突が反射炉熔鉱の導入に伴い建設されるが、反射炉熔鉱は失敗に終わった。",
+          "貨物駅である本山駅が附帯し、駅舎(大正3年建設)が残る。"
+        ],
+        "digest": "6db3eb2f05957219162aa3fc8674f60308fd1c87e8927f7b4a5fc7243705a880",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "採鉱・選鉱・製錬の一連の工程を示す施設のほか、生活・経営その他に関わる諸施設・遺構からなる。",
+          "20世紀初頭には日本の銅産出量の4分の1を担うほどの大鉱山に成長した。",
+          "明治23年(1890)には渡良瀬川の大洪水により下流域の農作物に被害を与えたことが契機となって鉱害問題が顕在化し、明治29年(1896)には「鉱毒予防工事命令」が出され、浄水場等が建設された。",
+          "採鉱(さいこう)、選鉱(せんこう)、製錬(せいれん)の一連の工程を示す施設のほか、生活・経営その他に関わる諸施設・遺構からなる。",
+          "本山坑は明治16年(1883)に江戸時代からあった坑道を再開発したもので、有木坑とも呼ばれた。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "採鉱・選鉱・製錬の一連の工程を示す施設のほか、生活・経営その他に関わる諸施設・遺構からなる。",
+          "採鉱(さいこう)、選鉱(せんこう)、製錬(せいれん)の一連の工程を示す施設のほか、生活・経営その他に関わる諸施設・遺構からなる。",
+          "明治初期から同じ場所で製錬を継続した足尾銅山の中心的施設であるが、工場の建屋や機械類は危険防止の観点から撤去され、事務所のほか、クレーン柱、硫酸タンク、貯鉱壜、計器室が遺存する。",
+          "昭和48年の閉山後通洞鉱山神社に合祀されたが、建物等が遺存している。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003567",
+        "schoolConnections": [
+          {
+            "evidence": "本山坑は明治16年(1883)に江戸時代からあった坑道を再開発したもので、有木坑とも呼ばれた。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003567"
       }
     ],
     "status": "licensed_candidate"

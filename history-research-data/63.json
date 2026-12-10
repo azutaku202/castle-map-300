@@ -64,12 +64,12 @@
   },
   "castle:dir-JMH-182044-0046": {
     "area": "福井県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-182044-0046",
-    "lastChecked": "2026-12-09T14:58:49+00:00",
+    "lastChecked": "2026-12-10T21:22:05+00:00",
     "name": "大塩城跡",
-    "nextCheck": "2026-12-09T15:58:49+00:00",
+    "nextCheck": "2026-12-10T22:22:05+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -410,27 +410,28 @@
   },
   "castle:dir-nihonisan-3787": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-nihonisan-3787",
-    "lastChecked": "2026-12-09T14:35:04+00:00",
+    "lastChecked": "2026-12-10T21:21:55+00:00",
     "name": "タブ山チャシ跡",
-    "nextCheck": "2026-12-10T14:35:04+00:00",
+    "nextCheck": "2026-12-14T21:21:55+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4760/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4760/"
-      },
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E3%82%BF%E3%83%96%E5%B1%B1%E3%83%81%E3%83%A3%E3%82%B7%E8%B7%A1%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4760/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4760/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:bunka-102-00004308": {
@@ -817,6 +818,131 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3286"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-103-00000124": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-103-00000124",
+    "lastChecked": "2026-12-10T21:38:01+00:00",
+    "name": "たつの市龍野",
+    "nextCheck": "2026-12-12T21:38:01+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "たつの市のほぼ中央、古代から西播磨の中心地であった龍野は、戦国時代に赤松氏が揖保川西岸にある鶏籠山の山頂に城を築いて居城とした。",
+          "城の南の狭小な平野には16世紀末までに町並みが成立していたとみられ、江戸時代になると山裾に城が移され、城下町が形成された。",
+          "龍野は、江戸時代を通じて西播磨の政治経済の中心地として栄え、17世紀後半にしょうゆ醸造が始まって以降は、醸造業を中心に発展し、近代以降もしょうゆ醸造を主産業として栄えた。",
+          "保存地区は、城下町のうち、旧町人地の主要部を含む範囲で、江戸時代から昭和戦前期にかけて建てられた伝統的建造物が良好に残る。",
+          "たつの市龍野伝統的建造物群保存地区は、16世紀末までに龍野城下に形成され、近世以降、しょうゆ醸造の一大産地に発展した町である。",
+          "江戸時代に形成された町(まち)割(わり)を残すとともに、軒が低く大壁造の古式な町家や醸造等に関わる重厚な土蔵等がよく残り、中世を起源とする西播磨の城下町としての歴史的風致をよく伝える。"
+        ],
+        "digest": "67194265dcb31b0058d9df1987eacf7a51162f805a74ed2c5bc872b3c743ab2d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "たつの市のほぼ中央、古代から西播磨の中心地であった龍野は、戦国時代に赤松氏が揖保川西岸にある鶏籠山の山頂に城を築いて居城とした。",
+          "城の南の狭小な平野には16世紀末までに町並みが成立していたとみられ、江戸時代になると山裾に城が移され、城下町が形成された。",
+          "龍野は、江戸時代を通じて西播磨の政治経済の中心地として栄え、17世紀後半にしょうゆ醸造が始まって以降は、醸造業を中心に発展し、近代以降もしょうゆ醸造を主産業として栄えた。",
+          "保存地区は、城下町のうち、旧町人地の主要部を含む範囲で、江戸時代から昭和戦前期にかけて建てられた伝統的建造物が良好に残る。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "城の南の狭小な平野には16世紀末までに町並みが成立していたとみられ、江戸時代になると山裾に城が移され、城下町が形成された。",
+          "敷地の間口いっぱいに建つ主屋は、切妻造、平入を基本とし、近世はつし2階建の本瓦葺が多く見られるが、近代になると桟瓦葺が主となり、明治中期以降には本2階建のものが増える。",
+          "主屋以外には、門や敷地の周囲を囲む高塀などもみられる。",
+          "保存地区には、しょうゆ醸造に伴う長大な土蔵造の建物や洋風建築等の醸造関連施設もみられ、近世から近代にかけて発展した醸造町の歴史的風致を形成する。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000124",
+        "schoolConnections": [
+          {
+            "evidence": "たつの市のほぼ中央、古代から西播磨の中心地であった龍野は、戦国時代に赤松氏が揖保川西岸にある鶏籠山の山頂に城を築いて居城とした。",
+            "topic": "戦国大名と地域社会"
+          },
+          {
+            "evidence": "城の南の狭小な平野には16世紀末までに町並みが成立していたとみられ、江戸時代になると山裾に城が移され、城下町が形成された。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000124"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-103-24": {
+    "area": "岡山県",
+    "attempts": 1,
+    "id": "facility:bunka-103-24",
+    "lastChecked": "2026-12-10T21:38:49+00:00",
+    "name": "倉敷市倉敷川畔",
+    "nextCheck": "2026-12-12T21:38:49+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "元禄から文政の約130年間に人口は2倍となり、本瓦葺塗屋造の町並みが形成された。"
+        ],
+        "digest": "ed6eb024048ed45829925d9c76f150fcdb4e1c3ce1ed58bf47ba4dae5130a503",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "元禄から文政の約130年間に人口は2倍となり、本瓦葺塗屋造の町並みが形成された。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "元禄から文政の約130年間に人口は2倍となり、本瓦葺塗屋造の町並みが形成された。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/24",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/24"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-103-51": {
+    "area": "鳥取県",
+    "attempts": 1,
+    "id": "facility:bunka-103-51",
+    "lastChecked": "2026-12-10T21:39:46+00:00",
+    "name": "倉吉市打吹玉川",
+    "nextCheck": "2026-12-12T21:39:46+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "鳥取県の中央に位置する倉吉市は、江戸時代から明治・大正時代にかけて商工業都市として繁栄した。"
+        ],
+        "digest": "0e3e8011114cd95346e24c9fcbce52d7a18f7a466d7d3ef38246f651f1b73549",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "鳥取県の中央に位置する倉吉市は、江戸時代から明治・大正時代にかけて商工業都市として繁栄した。",
+          "赤褐色の屋根、軒周りの腕木や持送りの板、格子や出格子等に地域的特色があらわれている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "赤褐色の屋根、軒周りの腕木や持送りの板、格子や出格子等に地域的特色があらわれている。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/51",
+        "schoolConnections": [
+          {
+            "evidence": "鳥取県の中央に位置する倉吉市は、江戸時代から明治・大正時代にかけて商工業都市として繁栄した。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/51"
       }
     ],
     "status": "licensed_candidate"

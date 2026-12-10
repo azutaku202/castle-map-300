@@ -682,6 +682,63 @@
     "status": "licensed_candidate",
     "wikiDumpMatched": true
   },
+  "facility:bunka-102-3669": {
+    "area": "沖縄県",
+    "attempts": 1,
+    "id": "facility:bunka-102-3669",
+    "lastChecked": "2026-12-10T21:22:58+00:00",
+    "name": "高良家住宅(沖縄県島尻郡座間味村)",
+    "nextCheck": "2026-12-12T21:22:58+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "3801cc3875ffb90ea5c0bbe997dcf7018b19fcae884bc14f9269494ef60f3e2f",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "琉球王府時代には船頭職を勤めた旧家である。",
+          "初め草葺であったが、大正年間に沖縄特有の赤瓦に葺き変えた。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "初め草葺であったが、大正年間に沖縄特有の赤瓦に葺き変えた。",
+          "炊事場を独立した建物とせず主屋内に設けた民家の好例である。",
+          "主屋を取り囲む石垣、樹木など環境もよく、沖縄離島の民家として価値が高い。"
+        ],
+        "officialFields": {
+          "date": "明治中頃",
+          "era": "明治",
+          "structure": "桁行12.7m、梁間8.7m、寄棟造、本瓦葺、玄関附属",
+          "year": "1868-1911頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3669",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3669"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-103-6": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:bunka-103-6",
+    "lastChecked": "2026-12-10T21:40:05+00:00",
+    "name": "南砺市相倉",
+    "nextCheck": "2026-12-12T21:40:05+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "officialFields": {},
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/6",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/6"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:bunka-401-00003890": {
     "area": "神奈川県",
     "attempts": 0,
@@ -1181,12 +1238,12 @@
   },
   "facility:municipal-JMH-252018-0037": {
     "area": "滋賀県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-252018-0037",
-    "lastChecked": "2026-12-10T05:15:11+00:00",
+    "lastChecked": "2026-12-10T21:21:55+00:00",
     "name": "西羅一号古墳",
-    "nextCheck": "2026-12-10T06:15:11+00:00",
+    "nextCheck": "2026-12-10T22:21:55+00:00",
     "observations": [
       {
         "extractVersion": 2,
@@ -1370,40 +1427,42 @@
   },
   "facility:nihonisan-695": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-695",
-    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "lastChecked": "2026-12-10T21:21:55+00:00",
     "name": "不動院龍宝寺不動堂",
-    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "nextCheck": "2026-12-14T21:21:55+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1558/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1558/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:nihonisan-904": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-904",
-    "lastChecked": "2026-12-09T14:44:43+00:00",
+    "lastChecked": "2026-12-10T21:21:58+00:00",
     "name": "旧佐倉順天堂",
-    "nextCheck": "2026-12-09T15:44:43+00:00",
+    "nextCheck": "2026-12-14T21:21:58+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1767/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1767/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

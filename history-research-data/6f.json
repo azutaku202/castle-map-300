@@ -730,21 +730,22 @@
   },
   "facility:nihonisan-705": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-705",
-    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "lastChecked": "2026-12-10T21:21:56+00:00",
     "name": "円満寺観音堂",
-    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "nextCheck": "2026-12-14T21:21:56+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1568/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1568/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

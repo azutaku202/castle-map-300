@@ -21,12 +21,12 @@
   },
   "castle:dir-JMH-112127-0040": {
     "area": "埼玉県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-112127-0040",
-    "lastChecked": "2026-12-10T05:15:11+00:00",
+    "lastChecked": "2026-12-10T21:21:56+00:00",
     "name": "松山陣屋跡",
-    "nextCheck": "2026-12-10T06:15:11+00:00",
+    "nextCheck": "2026-12-10T22:21:56+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E9%99%A3%E5%B1%8B",
@@ -330,6 +330,79 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2266"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-510": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-510",
+    "lastChecked": "2026-12-10T21:28:28+00:00",
+    "name": "日本銀行本店本館",
+    "nextCheck": "2026-12-12T21:28:28+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "10ee05097997c779956a60f777cc1897c206254a00662f4e98dabb5f00c2cb29",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "辰野金吾の代表作で、現存する明治洋風建築のうち、最も重要なものの一つ。",
+          "三階建地下一階で、外壁は石積みの内側にレンガを積む。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "三階建地下一階で、外壁は石積みの内側にレンガを積む。"
+        ],
+        "officialFields": {
+          "date": "明治29",
+          "era": "明治",
+          "structure": "石及び煉瓦造、建築面積2,684.6m2、三階建、地下一階、鉄板及び銅板葺、 正面・回廊及び中庭附属",
+          "year": "1896"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/510",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/510"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-68": {
+    "area": "青森県",
+    "attempts": 1,
+    "id": "facility:bunka-102-68",
+    "lastChecked": "2026-12-10T21:31:23+00:00",
+    "name": "石場家住宅（青森県弘前市亀甲町）",
+    "nextCheck": "2026-12-12T21:31:23+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "8c705ea228b208b6f0d37e128cd76909f8f992b485a08b73b446688325627e1d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "木柄が太く、とくに土間などの梁組は豪壮である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "木柄が太く、とくに土間などの梁組は豪壮である。"
+        ],
+        "officialFields": {
+          "date": "18世紀前半",
+          "era": "江戸中期",
+          "structure": "桁行18.1m、梁間18.2m、一部二階、東面突出部 桁行5.7m、梁間8.3m、 北面突出部 桁行2.8m、梁間9.2m、南面入母屋造、北面切妻造、妻入、 東面突出部及び北面突出切妻造、南面及び西面こみせ付、鉄板葺",
+          "year": "1701-1800"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/68",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/68"
       }
     ],
     "status": "licensed_candidate"
@@ -745,21 +818,22 @@
   },
   "facility:nihonisan-697": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-697",
-    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "lastChecked": "2026-12-10T21:21:56+00:00",
     "name": "勝常寺薬師堂",
-    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "nextCheck": "2026-12-14T21:21:56+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1560/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1560/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

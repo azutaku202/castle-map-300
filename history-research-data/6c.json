@@ -599,6 +599,38 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-696": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:bunka-102-696",
+    "lastChecked": "2026-12-10T21:31:54+00:00",
+    "name": "北條家住宅(新潟県佐渡郡金井町)",
+    "nextCheck": "2026-12-12T21:31:54+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "18c99d14d6fba664526baec288ad6145929ab08905add6c093b4c14ff0b772b4",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "date": "18世紀後半",
+          "era": "江戸後期",
+          "structure": "桁行18.8m、梁間10.1m、寄棟造、茅葺、南面及び西面下屋付、 桟瓦及び鉄板葺、北面庇附属、桟瓦葺",
+          "year": "1701-1800"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/696",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/696"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-1013": {
     "area": "石川県",
     "attempts": 0,
@@ -1181,21 +1213,22 @@
   },
   "facility:nihonisan-906": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-906",
-    "lastChecked": "2026-12-09T14:44:43+00:00",
+    "lastChecked": "2026-12-10T21:21:58+00:00",
     "name": "佐藤尚中誕生地",
-    "nextCheck": "2026-12-09T15:44:43+00:00",
+    "nextCheck": "2026-12-14T21:21:58+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1769/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1769/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

@@ -63,25 +63,18 @@
   },
   "castle:dir-JMH-142018-0003": {
     "area": "神奈川県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-142018-0003",
-    "lastChecked": "2026-12-09T14:59:59+00:00",
+    "lastChecked": "2026-12-10T21:22:12+00:00",
     "name": "衣笠城跡",
-    "nextCheck": "2026-12-09T15:59:59+00:00",
+    "nextCheck": "2026-12-10T22:22:12+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%A1%A3%E7%AC%A0%E5%9F%8E%E8%B7%A1%22+%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C&srlimit=5&format=json&utf8=1"
-      },
-      {
-        "extractVersion": 2,
-        "reason": "HTTPError: HTTP Error 404: Not Found",
-        "requestedUrl": "https://www.city.yokosuka.kanagawa.jp/8300/bunkazai/documents/bunkazai_ichiran.pdf",
-        "status": "unavailable",
-        "url": "https://www.city.yokosuka.kanagawa.jp/8300/bunkazai/documents/bunkazai_ichiran.pdf"
       },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E8%A1%A3%E7%AC%A0%E5%9F%8E",
@@ -111,6 +104,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=98644938"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.yokosuka.kanagawa.jp/8300/bunkazai/documents/bunkazai_ichiran.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.yokosuka.kanagawa.jp/8300/bunkazai/documents/bunkazai_ichiran.pdf"
       }
     ],
     "status": "licensed_candidate",
@@ -119,12 +119,12 @@
   },
   "castle:dir-JMH-203092-0004": {
     "area": "長野県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-203092-0004",
-    "lastChecked": "2026-12-09T14:57:54+00:00",
+    "lastChecked": "2026-12-10T21:21:59+00:00",
     "name": "下畑城跡",
-    "nextCheck": "2026-12-09T15:57:54+00:00",
+    "nextCheck": "2026-12-10T22:21:59+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -408,11 +408,84 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-562": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-562",
+    "lastChecked": "2026-12-10T21:29:02+00:00",
+    "name": "自由学園明日館 東教室棟",
+    "nextCheck": "2026-12-12T21:29:02+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "888cc9d9878fc0eac048d9f0e88e71330a9753fa19f160e99c8f5f468193dc57",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "東教室棟",
+          "date": "大正14",
+          "era": "大正",
+          "structure": "木造、建築面積179m2、切妻造、西面突出部付、鉄板葺",
+          "year": "1925"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/562",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/562"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-896": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-896",
+    "lastChecked": "2026-12-10T21:34:37+00:00",
+    "name": "安藤家住宅（山梨県中巨摩郡甲西町） 文庫蔵",
+    "nextCheck": "2026-12-12T21:34:37+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "0fc2ca34e256a803565bfee78f3ce0123f94ab4c34cd013f4a5f4f3dbb7cb2a4",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は大規模できわめて質がよく、建築年代は古くて明確。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は大規模できわめて質がよく、建築年代は古くて明確。",
+          "土間廻りの整然とした梁組は見応えがある。"
+        ],
+        "officialFields": {
+          "building": "文庫蔵",
+          "date": "弘化2",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行5.6m、梁間3.6m、二階建、切妻造、桟瓦葺",
+          "year": "1845"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/896",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/896"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-103-59": {
     "area": "岩手県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-103-59",
+    "lastChecked": "2026-12-10T21:40:03+00:00",
     "name": "金ケ崎町城内諏訪小路",
+    "nextCheck": "2026-12-12T21:40:03+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E9%87%91%E3%82%B1%E5%B4%8E%E7%94%BA%E5%9F%8E%E5%86%85%E8%AB%8F%E8%A8%AA%E5%B0%8F%E8%B7%AF",
@@ -443,16 +516,71 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=98309815"
+      },
+      {
+        "extractVersion": 2,
+        "officialFields": {},
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/59",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/59"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
   },
+  "facility:bunka-401-00003446": {
+    "area": "青森県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003446",
+    "lastChecked": "2026-12-10T21:40:28+00:00",
+    "name": "十三湊遺跡",
+    "nextCheck": "2026-12-12T21:40:28+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "しかし、平成3年度以降の国立歴史民俗博物館、市浦村及び青森県教育委員会による組織的な発掘調査の結果、13世紀初頭から15世紀後半に営まれた広大な遺跡の実態がおおよそ把握された。",
+          "前潟に面した西側が高く、そこに十三集落の街村が南北に立地しており、13世紀初頭の成立期の遺跡はこの中央付近で確認されている。",
+          "大土塁は遺跡の最盛期である14世紀後半から15世紀前葉のものであり、その北側の遺構は14世紀前半にさかのぼる。",
+          "14世紀後半以降は、大土塁とほぼ同方向の柵を伴う東西道路が20から30m間隔で規則的に配置され、その間に多くの掘立柱建物・井戸、鍛冶・製銅の工房などの竪穴遺構が分布し、都市計画的な屋敷割が見られる。",
+          "この地区では、15世紀前半の火事場整理の跡と考えられる多量の被熱した礫を廃棄した遺構が多数存在する。",
+          "この地区は15世紀中葉頃、土塁北側の火災後に計画的に整備されたが、まもなく衰退したと考えられる。"
+        ],
+        "digest": "93245975a6dda69f9d6ebdc02ea26e398728a8865012cc0810d8a85971eef4ee",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "戦国期に成立したと考えられる『廻船式目』に三津七湊の一つとして「奥州津軽十三湊」とみえ、中世北日本の重要港湾であったことがうかがえる。",
+          "しかし、平成3年度以降の国立歴史民俗博物館、市浦村及び青森県教育委員会による組織的な発掘調査の結果、13世紀初頭から15世紀後半に営まれた広大な遺跡の実態がおおよそ把握された。",
+          "十三湖は現在直接日本海に開口するが、かつては砂州の間の水路、前潟を通じてつながっていた。",
+          "前潟に面した西側が高く、そこに十三集落の街村が南北に立地しており、13世紀初頭の成立期の遺跡はこの中央付近で確認されている。",
+          "土塁北側は遺構及び遺物の内容から、領主やその関係者などの居住区と推定される。",
+          "大土塁は遺跡の最盛期である14世紀後半から15世紀前葉のものであり、その北側の遺構は14世紀前半にさかのぼる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "十三湖は現在直接日本海に開口するが、かつては砂州の間の水路、前潟を通じてつながっていた。",
+          "中心の地区は空堀を伴う東西方向の大土塁により南北に二分される。",
+          "土塁北側は遺構及び遺物の内容から、領主やその関係者などの居住区と推定される。",
+          "大土塁は遺跡の最盛期である14世紀後半から15世紀前葉のものであり、その北側の遺構は14世紀前半にさかのぼる。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003446",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003446"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-00003568": {
     "area": "福井県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-00003568",
+    "lastChecked": "2026-12-10T21:42:08+00:00",
     "name": "免鳥長山古墳",
+    "nextCheck": "2026-12-12T21:42:08+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%8D%E9%B3%A5%E9%95%B7%E5%B1%B1%E5%8F%A4%E5%A2%B3",
@@ -484,6 +612,44 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110411124"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "免鳥長山古墳は、越前海岸から約900m内陸にある小山塊上に位置する、5世紀前半に築造された全長90.5mの帆立貝式古墳である。",
+          "墳丘規模は古墳時代中期では、北陸地方で最大級となる。",
+          "越前地域の大型首長墓では、古墳時代前期後半から中期を通して笏谷石製の刳抜き式石棺を採用するが、この点からも越前の大型首長墓の系列に連なる古墳と位置づけられる。",
+          "古墳時代前期後半から中期の越前の大型首長墓は、いずれも本古墳から東へ約20km離れた九頭竜川中流域の福井平野の東端に位置する松岡・丸岡地域に存在するが、その中で1基のみ、海岸付近に本古墳が築造されたことは、当該期の越前地域の政治・社会状況を知るうえで重要である。"
+        ],
+        "digest": "45c10ef64fa5c21eb312258c82761579d786d4b40ddddd3d053c39a6eb51389c",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "免鳥長山古墳は、越前海岸から約900m内陸にある小山塊上に位置する、5世紀前半に築造された全長90.5mの帆立貝式古墳である。",
+          "墳丘の残存状態は良好で、東西に2基の造出し部が付属する。",
+          "後円部墳頂の盗掘坑内より装飾をもつ舟形石棺の蓋材が出土した。",
+          "非常に珍しい環頭形 石製品等も出土している。",
+          "墳丘規模は古墳時代中期では、北陸地方で最大級となる。",
+          "越前地域の大型首長墓では、古墳時代前期後半から中期を通して笏谷石製の刳抜き式石棺を採用するが、この点からも越前の大型首長墓の系列に連なる古墳と位置づけられる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "墳丘の残存状態は良好で、東西に2基の造出し部が付属する。",
+          "後円部は2段築成で葺石を施し、墳丘平坦面に埴輪を並べる。",
+          "後円部墳頂の盗掘坑内より装飾をもつ舟形石棺の蓋材が出土した。",
+          "非常に珍しい環頭形 石製品等も出土している。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003568",
+        "schoolConnections": [
+          {
+            "evidence": "墳丘規模は古墳時代中期では、北陸地方で最大級となる。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003568"
       }
     ],
     "status": "licensed_candidate",
@@ -767,21 +933,22 @@
   },
   "facility:nihonisan-903": {
     "area": "千葉県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-903",
-    "lastChecked": "2026-12-09T14:44:43+00:00",
+    "lastChecked": "2026-12-10T21:21:58+00:00",
     "name": "佐倉道（成田街道）道標",
-    "nextCheck": "2026-12-09T15:44:43+00:00",
+    "nextCheck": "2026-12-14T21:21:58+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1766/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1766/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:reg-20261209-kyoto-maekawa": {

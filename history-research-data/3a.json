@@ -54,12 +54,12 @@
   },
   "castle:Q11563138": {
     "area": "秋田県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:Q11563138",
-    "lastChecked": "2026-12-10T05:15:14+00:00",
+    "lastChecked": "2026-12-10T21:22:17+00:00",
     "name": "湊城",
-    "nextCheck": "2026-12-10T06:15:14+00:00",
+    "nextCheck": "2026-12-10T22:22:17+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B9%8A%E5%9F%8E",
@@ -99,7 +99,7 @@
       },
       {
         "extractVersion": 2,
-        "reason": "HTTPError: HTTP Error 503: Service Unavailable",
+        "reason": "ValueError: host rate-limited during this run",
         "requestedUrl": "https://common3.pref.akita.lg.jp/heritage-map/ruins/detail.html?ruins_id=2340",
         "status": "unavailable",
         "url": "https://common3.pref.akita.lg.jp/heritage-map/ruins/detail.html?ruins_id=2340"
@@ -131,25 +131,18 @@
   },
   "castle:dir-JMH-172049-0006": {
     "area": "石川県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-172049-0006",
-    "lastChecked": "2026-12-09T14:57:46+00:00",
+    "lastChecked": "2026-12-10T21:21:59+00:00",
     "name": "天堂城址",
-    "nextCheck": "2026-12-09T15:57:46+00:00",
+    "nextCheck": "2026-12-10T22:21:59+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A4%A9%E5%A0%82%E5%9F%8E%E5%9D%80%22+%E7%9F%B3%E5%B7%9D%E7%9C%8C&srlimit=5&format=json&utf8=1"
-      },
-      {
-        "extractVersion": 2,
-        "reason": "HTTPError: HTTP Error 404: Not Found",
-        "requestedUrl": "https://www.city.wajima.ishikawa.jp/docs/2014052100012/file_contents/file_20254129278_1.pdf",
-        "status": "unavailable",
-        "url": "https://www.city.wajima.ishikawa.jp/docs/2014052100012/file_contents/file_20254129278_1.pdf"
       },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%A0%82%E5%9F%8E",
@@ -173,6 +166,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=98260927"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "HTTPError: HTTP Error 404: Not Found",
+        "requestedUrl": "https://www.city.wajima.ishikawa.jp/docs/2014052100012/file_contents/file_20254129278_1.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.wajima.ishikawa.jp/docs/2014052100012/file_contents/file_20254129278_1.pdf"
       }
     ],
     "status": "licensed_candidate",
@@ -781,6 +781,80 @@
     "status": "licensed_candidate",
     "wikiDumpMatched": true
   },
+  "facility:bunka-102-969": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-969",
+    "lastChecked": "2026-12-10T21:35:57+00:00",
+    "name": "旧中込学校校舎",
+    "nextCheck": "2026-12-12T21:35:57+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "中込学校は組合立学校として明治六年設立された成知学校が新校舎を建設して改称したもので、この校舎は明治八年に落成している。"
+        ],
+        "digest": "ef192debd6d5c37f6a2a2f7b648a0bf5aed0ce18a4440deab099944c981356e7",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "中込学校は組合立学校として明治六年設立された成知学校が新校舎を建設して改称したもので、この校舎は明治八年に落成している。",
+          "木造二階建の擬洋風建築で、設計施工は当地の大工市川代治郎である。",
+          "かってギャマン学校と呼ばれ、屋上の八角塔をもつ洋風校舎の初期遺構として貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "かってギャマン学校と呼ばれ、屋上の八角塔をもつ洋風校舎の初期遺構として貴重である。"
+        ],
+        "officialFields": {
+          "date": "明治8",
+          "era": "明治",
+          "structure": "木造、建築面積259.4m2、二階建、桟瓦葺、正面玄関及び中央八角塔屋付",
+          "year": "1875"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/969",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/969"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-103-31": {
+    "area": "徳島県",
+    "attempts": 1,
+    "id": "facility:bunka-103-31",
+    "lastChecked": "2026-12-10T21:39:05+00:00",
+    "name": "美馬市脇町南町",
+    "nextCheck": "2026-12-12T21:39:05+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "近世在郷町としての繁栄を示す18世紀初頭以降の各時期の民家遺構を多く保存し、かつ、本瓦葺・大壁造の重厚な構えと装飾的な卯建など特色ある意匠をもつ町家群からなる。"
+        ],
+        "digest": "0333a7cdd473d48c1bd0eae6d591b2a85ffa4c244e89b4ee8a0f349cc824f8d3",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "近世在郷町としての繁栄を示す18世紀初頭以降の各時期の民家遺構を多く保存し、かつ、本瓦葺・大壁造の重厚な構えと装飾的な卯建など特色ある意匠をもつ町家群からなる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "近世在郷町としての繁栄を示す18世紀初頭以降の各時期の民家遺構を多く保存し、かつ、本瓦葺・大壁造の重厚な構えと装飾的な卯建など特色ある意匠をもつ町家群からなる。",
+          "本瓦葺,塗籠壁で二階建,ツシ二階建で,切妻造平入が主流をしめ、また,うだつを上げている。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/31",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/31"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-129": {
     "area": "岩手県",
     "attempts": 0,
@@ -1060,12 +1134,12 @@
   },
   "facility:municipal-JMH-112071-0001": {
     "area": "埼玉県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "facility:municipal-JMH-112071-0001",
-    "lastChecked": "2026-12-10T05:15:12+00:00",
+    "lastChecked": "2026-12-10T21:21:54+00:00",
     "name": "丹中中村氏の墓",
-    "nextCheck": "2026-12-10T06:15:12+00:00",
+    "nextCheck": "2026-12-10T22:21:54+00:00",
     "observations": [
       {
         "extractVersion": 2,
@@ -1119,21 +1193,22 @@
   },
   "facility:nihonisan-858": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-858",
-    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "lastChecked": "2026-12-10T21:21:57+00:00",
     "name": "開成館",
-    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "nextCheck": "2026-12-14T21:21:57+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1721/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1721/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:reg-20261209-fukuoka-mori": {

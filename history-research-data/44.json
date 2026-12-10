@@ -317,27 +317,28 @@
   },
   "castle:dir-nihonisan-3548": {
     "area": "島根県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-nihonisan-3548",
-    "lastChecked": "2026-12-09T14:35:04+00:00",
+    "lastChecked": "2026-12-10T21:21:54+00:00",
     "name": "丸山城跡（まるやまじょうあと）",
-    "nextCheck": "2026-12-10T14:35:04+00:00",
+    "nextCheck": "2026-12-14T21:21:54+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4529/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4529/"
-      },
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%B8%E5%B1%B1%E5%9F%8E%E8%B7%A1%EF%BC%88%E3%81%BE%E3%82%8B%E3%82%84%E3%81%BE%E3%81%98%E3%82%87%E3%81%86%E3%81%82%E3%81%A8%EF%BC%89%22+%E5%B3%B6%E6%A0%B9%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4529/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4529/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:bunka-102-00003885": {
@@ -565,6 +566,205 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2755"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3804": {
+    "area": "愛媛県",
+    "attempts": 1,
+    "id": "facility:bunka-102-3804",
+    "lastChecked": "2026-12-10T21:25:39+00:00",
+    "name": "旧広瀬家住宅 金物蔵・米蔵",
+    "nextCheck": "2026-12-12T21:25:39+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "015a2be2eaacd1849ee81c747848587354c733bc2db30586bf46e559f4d97300",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧広瀬家住宅は,住友家(本店)の初代総理人を務めた広瀬宰平の建設した住宅である。",
+          "敷地の東側に表門を開き,その西奥に主屋が建ち,これに続いて新座敷,離れを設けるほか,敷地周囲に乾蔵,金物蔵・米蔵,門番所を配している。",
+          "旧広瀬家住宅は敷地内の建築がほぼすべて残り,改造もほとんどなく,明治中期の大規模和風住宅の姿を今日に伝える遺構として貴重である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "敷地の東側に表門を開き,その西奥に主屋が建ち,これに続いて新座敷,離れを設けるほか,敷地周囲に乾蔵,金物蔵・米蔵,門番所を配している。",
+          "2階建の主屋は,2階座敷を望煙楼と称し,新座敷は,大工棟梁八木甚兵衛の手になり,いずれも数寄屋風の意匠を凝らした上質なつくりである。",
+          "旧広瀬家住宅は敷地内の建築がほぼすべて残り,改造もほとんどなく,明治中期の大規模和風住宅の姿を今日に伝える遺構として貴重である。",
+          "主屋及び新座敷は,眺望を意識した部屋を複数持つなど,住宅機能のみに留まらず迎賓館としての役割を兼ね備えた構成も特徴的であり,高い価値がある。"
+        ],
+        "officialFields": {
+          "building": "金物蔵・米蔵",
+          "date": "金物蔵江戸末期、米蔵天保10",
+          "era": "江戸末期",
+          "structure": "土蔵造及び木造、建築面積201.52m2、一部二階建、桟瓦葺"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3804",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3804"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-516": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-516",
+    "lastChecked": "2026-12-10T21:28:32+00:00",
+    "name": "慶応義塾図書館",
+    "nextCheck": "2026-12-12T21:28:32+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "この図書館は慶応義塾設立五十周年記念事業として建設されたもので、明治四十四年竣工した。"
+        ],
+        "digest": "7058c08097036aeb09b2ab2962a5096d352883e02729ae0f70bc799f9d0c917c",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "この図書館は慶応義塾設立五十周年記念事業として建設されたもので、明治四十四年竣工した。",
+          "構造は主として煉瓦造で、一部鉄筋コンクリートを用いている。",
+          "関東大震災および戦災で災害を受け、内部は殆んど改修されたが 外観や玄関、広間に当初の形式を残している。",
+          "ゴシック様式を取り入れた明治末期の代表的遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "構造は主として煉瓦造で、一部鉄筋コンクリートを用いている。",
+          "ゴシック様式を取り入れた明治末期の代表的遺構である。"
+        ],
+        "officialFields": {
+          "date": "明治44",
+          "era": "明治",
+          "structure": "煉瓦造、建築面積684.4m2、二階建、地下一階、一部三階、書庫六階、 スレート及び銅板葺(正面玄関広間、階段室以外の内装を除く)",
+          "year": "1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/516",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/516"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-930": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-930",
+    "lastChecked": "2026-12-10T21:35:28+00:00",
+    "name": "馬場家住宅（長野県松本市内田） 文庫蔵",
+    "nextCheck": "2026-12-12T21:35:28+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "d48c8552e8286f7927a152a33bff45bd8baedb50e0b113668367f9dc9baaa1eb",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "文庫蔵",
+          "date": "弘化2",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行7.3m、梁間4.5m、二階建、正面庇附属、切妻造、桟瓦葺",
+          "year": "1845"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/930",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/930"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-103-22": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:bunka-103-22",
+    "lastChecked": "2026-12-10T21:38:45+00:00",
+    "name": "橿原市今井町",
+    "nextCheck": "2026-12-12T21:38:45+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "橿原市今井町は奈良県北部に位置し、室町時代の敷地割を伝える寺内町として全国的に著名。"
+        ],
+        "digest": "a7d0084fa6ea1da1dac3321d452f5e00c44e868b786c9be17d906af351006b16",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "橿原市今井町は奈良県北部に位置し、室町時代の敷地割を伝える寺内町として全国的に著名。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/22",
+        "schoolConnections": [
+          {
+            "evidence": "橿原市今井町は奈良県北部に位置し、室町時代の敷地割を伝える寺内町として全国的に著名。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/22"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003661": {
+    "area": "静岡県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003661",
+    "lastChecked": "2026-12-10T21:43:24+00:00",
+    "name": "東海道宇津ノ谷峠越",
+    "nextCheck": "2026-12-12T21:43:24+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "東海道は、江戸時代の五街道の一つとして、江戸と京都、さらに大津から分かれて大坂に至る江戸と大坂を結ぶ幹線道路であった。",
+          "この山並みを越える道の歴史は古く、少なくとも奈良時代には主要な道筋となっていたものと推定される。",
+          "平成10年度に東海道についての歴史の道整備活用推進総合計画が策定され、平成11年度から16年度にかけて歴史の道整備活用推進事業による静岡市教育委員会と岡部町(現・藤枝市)教育委員会による発掘調査や崩落土砂の除去、説明板の設置等が行われ、多くの人々がハイキングを楽しめる環境が整った。"
+        ],
+        "digest": "de6731de39b3acc4af457781a1e1f5702cd695a915566755b2c753209af6bec5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "東海道は、江戸時代の五街道の一つとして、江戸と京都、さらに大津から分かれて大坂に至る江戸と大坂を結ぶ幹線道路であった。",
+          "この山並みを越える道の歴史は古く、少なくとも奈良時代には主要な道筋となっていたものと推定される。",
+          "その際修築された煉瓦造の隧道は「明治宇津ノ谷隧道」として国登録有形文化財に登録されている。",
+          "平成10年度に東海道についての歴史の道整備活用推進総合計画が策定され、平成11年度から16年度にかけて歴史の道整備活用推進事業による静岡市教育委員会と岡部町(現・藤枝市)教育委員会による発掘調査や崩落土砂の除去、説明板の設置等が行われ、多くの人々がハイキングを楽しめる環境が整った。",
+          "峠には『東海道分間延絵図』にみえる石垣を有する地蔵堂の跡があり、発掘調査で二間四方の建物とともに、それに先行する一間四方の建物が検出された。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "その際修築された煉瓦造の隧道は「明治宇津ノ谷隧道」として国登録有形文化財に登録されている。",
+          "峠には『東海道分間延絵図』にみえる石垣を有する地蔵堂の跡があり、発掘調査で二間四方の建物とともに、それに先行する一間四方の建物が検出された。",
+          "江戸前期と考えられる『東海道図屏風』に描かれた祠に相当し、地蔵信仰の隆盛とともに建物の規模が大きくなったものと推定されている。",
+          "石垣は上下二段からなり、上端の幅が約12m、上下段合わせた高さが約6.4mある。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003661",
+        "schoolConnections": [
+          {
+            "evidence": "東海道は、江戸時代の五街道の一つとして、江戸と京都、さらに大津から分かれて大坂に至る江戸と大坂を結ぶ幹線道路であった。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003661"
       }
     ],
     "status": "licensed_candidate"

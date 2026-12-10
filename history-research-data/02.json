@@ -217,27 +217,28 @@
   },
   "castle:dir-nihonisan-3794": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-nihonisan-3794",
-    "lastChecked": "2026-12-09T14:35:05+00:00",
+    "lastChecked": "2026-12-10T21:21:55+00:00",
     "name": "会津藩陣屋跡",
-    "nextCheck": "2026-12-10T14:35:05+00:00",
+    "nextCheck": "2026-12-14T21:21:55+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6331/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6331/"
-      },
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%BC%9A%E6%B4%A5%E8%97%A9%E9%99%A3%E5%B1%8B%E8%B7%A1%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6331/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6331/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "castle:site-akayama-jinya": {
@@ -533,6 +534,175 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3113"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3809": {
+    "area": "北海道",
+    "attempts": 1,
+    "id": "facility:bunka-102-3809",
+    "lastChecked": "2026-12-10T21:25:48+00:00",
+    "name": "旧本間家住宅 主屋",
+    "nextCheck": "2026-12-12T21:25:48+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "22af3d7ab8c6a038282a2c7c2b5a940bc939bfeca7038629b172ca841fe64c18",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧本間家住宅は,街路に南面した店舗と,その背後の主屋を中心に,附属屋、呉服蔵,醸造蔵が現存している。",
+          "土蔵造や北海道で発達した木骨石造などによる防火性の高い建築群からなる商家の主要施設が良く残り貴重である。",
+          "構法や意匠は和風の伝統様式を基調としながら,洋風の技術や装飾を採り入れており,我が国における洋風建築の波及過程を辿る上でも重要である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧本間家住宅は,街路に南面した店舗と,その背後の主屋を中心に,附属屋、呉服蔵,醸造蔵が現存している。",
+          "主屋は明治27年頃に着工,明治35年までに竣工した。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "明治35",
+          "era": "明治",
+          "structure": "木造、建築面積332.89m2、一部二階、鉄板葺、西面石塀附属",
+          "year": "1902"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3809",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3809"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3814": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:bunka-102-3814",
+    "lastChecked": "2026-12-10T21:26:01+00:00",
+    "name": "旧日光田母澤御用邸 御座所",
+    "nextCheck": "2026-12-12T21:26:01+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "2d1c8e98f8d7ae8d3f443c7704d9255285d29221135a371a43ea31e97f13f791",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "建物は,木造平屋建,一部2階建もしくは3階建,銅板葺で,謁見所を中心とした表向き部分,御座所や皇后御座所などの居住部分,女官部屋,主殿寮,調理所などの家政部分からなり,建築面積は約4500平方メートルに及ぶ。",
+          "広大な建築群は,全体計画から細部に至るまで宮内省内匠寮により綿密に設計・監理され,主要建物は吟味した良材を用いた精緻なつくりになる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "建物は,木造平屋建,一部2階建もしくは3階建,銅板葺で,謁見所を中心とした表向き部分,御座所や皇后御座所などの居住部分,女官部屋,主殿寮,調理所などの家政部分からなり,建築面積は約4500平方メートルに及ぶ。",
+          "広大な建築群は,全体計画から細部に至るまで宮内省内匠寮により綿密に設計・監理され,主要建物は吟味した良材を用いた精緻なつくりになる。"
+        ],
+        "officialFields": {
+          "building": "御座所",
+          "date": "天保年間",
+          "era": "江戸末期",
+          "structure": "木造、建築面積274.93m2、二階建、一部三階、銅板葺",
+          "year": "1830-1843"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3814",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3814"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-967": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-967",
+    "lastChecked": "2026-12-10T21:35:55+00:00",
+    "name": "嶋﨑家住宅（長野県塩尻市片丘）",
+    "nextCheck": "2026-12-12T21:35:55+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "173fbd4e721b5fd7ae5832493e1d3b27ac0197e3ef5cec645ccffd68b1831277",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "date": "享保",
+          "era": "江戸中期",
+          "structure": "桁行12.7m、梁間16.1m、切妻造、妻入、鉄板葺、南面及び北面庇附属、 石置板葺及び鉄板葺、南面突出部 桁行5.2m、梁間6.1m、入母屋造、 板葺",
+          "year": "1716-1735"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/967",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/967"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-103-8": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-103-8",
+    "lastChecked": "2026-12-10T21:40:17+00:00",
+    "name": "早川町赤沢",
+    "nextCheck": "2026-12-12T21:40:17+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "officialFields": {},
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/8",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/8"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:bunka-401-00003518": {
+    "area": "鹿児島県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003518",
+    "lastChecked": "2026-12-10T21:41:46+00:00",
+    "name": "徳之島カムィヤキ陶器窯跡",
+    "nextCheck": "2026-12-12T21:41:46+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "昭和58年(1983)、伊仙町阿三の亀焼地内において、県営圃場整備事業に伴うため池建設の際、はじめて窯跡が発見された。",
+          "その後、平成8年度から16年度まで、伊仙町教育委員会による窯跡の悉皆的な分布調査と発掘調査が行われた。",
+          "カムィヤキの生産された時期は、製品に中国製白磁玉縁碗を模したものがあること、消費遺跡で伴出土する中国製陶磁器や九州産石鍋の年代などから、11世紀後半ころから14世紀前半ころと推定される。"
+        ],
+        "digest": "d9024c884b96cf6902ddc592e7f89b97b37a996790e50ed162034b9195d88656",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "カムィヤキは須恵器に類似する色調・製作技法で、窯跡発見以前から南島地域一円でグスクなどの遺跡から出土することが知られており、「類須恵器」などと称され注目されていた。",
+          "昭和58年(1983)、伊仙町阿三の亀焼地内において、県営圃場整備事業に伴うため池建設の際、はじめて窯跡が発見された。",
+          "急遽実施された発掘調査により、二つの地区で窯10数基が確認された。",
+          "その後、平成8年度から16年度まで、伊仙町教育委員会による窯跡の悉皆的な分布調査と発掘調査が行われた。",
+          "カムィヤキの生産された時期は、製品に中国製白磁玉縁碗を模したものがあること、消費遺跡で伴出土する中国製陶磁器や九州産石鍋の年代などから、11世紀後半ころから14世紀前半ころと推定される。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "カムィヤキは須恵器に類似する色調・製作技法で、窯跡発見以前から南島地域一円でグスクなどの遺跡から出土することが知られており、「類須恵器」などと称され注目されていた。",
+          "カムィヤキの生産された時期は、製品に中国製白磁玉縁碗を模したものがあること、消費遺跡で伴出土する中国製陶磁器や九州産石鍋の年代などから、11世紀後半ころから14世紀前半ころと推定される。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003518",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003518"
       }
     ],
     "status": "licensed_candidate"

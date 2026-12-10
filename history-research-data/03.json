@@ -20,12 +20,12 @@
   },
   "castle:Q1037684": {
     "area": "岐阜県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:Q1037684",
-    "lastChecked": "2026-12-09T15:01:39+00:00",
+    "lastChecked": "2026-12-10T21:22:30+00:00",
     "name": "高山城",
-    "nextCheck": "2026-12-09T16:01:39+00:00",
+    "nextCheck": "2026-12-26T21:22:30+00:00",
     "observations": [
       {
         "discovered": [
@@ -42,13 +42,6 @@
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E9%AB%98%E5%B1%B1%E5%9F%8E%22+%E5%B2%90%E9%98%9C%E7%9C%8C&srlimit=5&format=json&utf8=1"
-      },
-      {
-        "extractVersion": 2,
-        "reason": "ValueError: size limit",
-        "requestedUrl": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/022/318/bichikeizu1500.pdf",
-        "status": "unavailable",
-        "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/022/318/bichikeizu1500.pdf"
       },
       {
         "extractVersion": 2,
@@ -105,6 +98,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=108696694"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/022/318/bichikeizu1500.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/022/318/bichikeizu1500.pdf"
       }
     ],
     "status": "licensed_candidate",
@@ -649,11 +649,60 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-678": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:bunka-102-678",
+    "lastChecked": "2026-12-10T21:31:19+00:00",
+    "name": "星名家住宅（新潟県中魚沼郡川西町） 宝蔵（第四号蔵）",
+    "nextCheck": "2026-12-12T21:31:19+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "星名家は江戸時代に酒造業を営みながら、大地主へと発展した町家で、小千谷街道に西面して広大な屋敷を構えている。"
+        ],
+        "digest": "e043028287f47538eeb740952f900e62e38f0559ae32fec8970faef18180ab7f",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "星名家は江戸時代に酒造業を営みながら、大地主へと発展した町家で、小千谷街道に西面して広大な屋敷を構えている。",
+          "街道に面した主屋の間口は三十二メートルに及ぶ豪壮な造りで、内部には広い板敷きの茶の間や台所があり、四室の座敷を備えている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "街道に面した主屋の間口は三十二メートルに及ぶ豪壮な造りで、内部には広い板敷きの茶の間や台所があり、四室の座敷を備えている。",
+          "主屋の背後の敷地には南北に土蔵造の蔵が三棟づつ並び、これらに囲まれて庭が作られている。",
+          "大規模で質の高い作りの主屋は保存も良く、六棟の土蔵で囲まれた屋敷構えも含めて新潟県における大地主層の住宅の代表的な例として価値が高い。"
+        ],
+        "officialFields": {
+          "building": "宝蔵(第四号蔵)",
+          "date": "19世紀中頃",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行7.2m、梁間4.8m、二階建、切妻造、妻入、西面北面雁木、 南面サヤ附属",
+          "year": "1801-1900頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/678",
+        "schoolConnections": [
+          {
+            "evidence": "星名家は江戸時代に酒造業を営みながら、大地主へと発展した町家で、小千谷街道に西面して広大な屋敷を構えている。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/678"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-00003535": {
     "area": "沖縄県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-00003535",
+    "lastChecked": "2026-12-10T21:41:48+00:00",
     "name": "先島諸島火番盛",
+    "nextCheck": "2026-12-12T21:41:48+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%88%E5%B3%B6%E8%AB%B8%E5%B3%B6%E7%81%AB%E7%95%AA%E7%9B%9B",
@@ -684,6 +733,26 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111550759"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "鎖国体制下の1644年に、薩摩藩支配の琉球王府によって設置された、海上交通の監視・通報(烽火)機能をになった遠見番所跡群。"
+        ],
+        "digest": "e59959d1939f6b877428f2734900f247e04d2d9edc908d6e6df6e3ab3e3fa574",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "鎖国体制下の1644年に、薩摩藩支配の琉球王府によって設置された、海上交通の監視・通報(烽火)機能をになった遠見番所跡群。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003535",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003535"
       }
     ],
     "status": "licensed_candidate",

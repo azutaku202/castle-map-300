@@ -252,27 +252,28 @@
   },
   "castle:dir-nihonisan-1171": {
     "area": "長野県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-nihonisan-1171",
-    "lastChecked": "2026-12-09T14:35:02+00:00",
+    "lastChecked": "2026-12-10T21:21:53+00:00",
     "name": "妻籠城跡",
-    "nextCheck": "2026-12-10T14:35:02+00:00",
+    "nextCheck": "2026-12-14T21:21:53+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2034/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2034/"
-      },
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%A6%BB%E7%B1%A0%E5%9F%8E%E8%B7%A1%22+%E9%95%B7%E9%87%8E%E7%9C%8C&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2034/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2034/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:bunka-102-00004383": {
@@ -472,6 +473,56 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-103-41": {
+    "area": "沖縄県",
+    "attempts": 1,
+    "id": "facility:bunka-103-41",
+    "lastChecked": "2026-12-10T21:39:26+00:00",
+    "name": "竹富町竹富島",
+    "nextCheck": "2026-12-12T21:39:26+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "1b03f82effaa797c5ac2d9d3505cff212de4578246d2fde6dffb99f338b384fa",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "屋敷内の伝統的な構成と配置に珊瑚礁のグック(石垣)に取り囲まれた伝統的な屋敷の中心に居室・寝室としてのフーヤ(主屋)が建ち、その西隣に炊事棟(トーラ)が位置している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "屋敷内の伝統的な構成と配置に珊瑚礁のグック(石垣)に取り囲まれた伝統的な屋敷の中心に居室・寝室としてのフーヤ(主屋)が建ち、その西隣に炊事棟(トーラ)が位置している。",
+          "家屋の外観は、木造(貫屋造)・平屋の構造と、琉球赤瓦葺き漆喰塗りまたは茅葺の寄棟屋根、木板張り・木板雨戸の外壁、軒の深さと低さなどが特徴。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/41",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/41"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003635": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003635",
+    "lastChecked": "2026-12-10T21:42:57+00:00",
+    "name": "四万十川流域の文化的景観 下流域の生業と流通・往来",
+    "nextCheck": "2026-12-10T22:42:57+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003635",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003635"
+      }
+    ],
+    "status": "retry"
   },
   "facility:bunka-401-00003703": {
     "area": "滋賀県",
@@ -745,12 +796,12 @@
   },
   "facility:hk-directory-20261209-102": {
     "area": "北海道",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-102",
-    "lastChecked": "2026-12-09T14:57:34+00:00",
+    "lastChecked": "2026-12-10T21:21:53+00:00",
     "name": "本別町歴史民俗資料館",
-    "nextCheck": "2026-12-09T15:57:34+00:00",
+    "nextCheck": "2026-12-10T22:21:53+00:00",
     "observations": [
       {
         "extractVersion": 2,

@@ -434,6 +434,69 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-964": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-964",
+    "lastChecked": "2026-12-10T21:35:49+00:00",
+    "name": "小野家住宅（長野県塩尻市塩尻町） 文庫",
+    "nextCheck": "2026-12-12T21:35:49+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "幕末における宿場の雰囲気を示す好例である。"
+        ],
+        "digest": "4b4d13bc4ef4ccf3c5cb108776440cbdc50133cefb6a7dd2e9de1dd4d0997610",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "道路に面した総二階建の主屋のうしろに土蔵造の文庫が建つ。",
+          "幕末における宿場の雰囲気を示す好例である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "道路に面した総二階建の主屋のうしろに土蔵造の文庫が建つ。"
+        ],
+        "officialFields": {
+          "building": "文庫",
+          "date": "嘉永3頃",
+          "era": "江戸末期",
+          "structure": "土蔵造、桁行5.5m、梁間3.6m、二階建、切妻造、妻入、鉄板葺",
+          "year": "1850頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/964",
+        "schoolConnections": [
+          {
+            "evidence": "幕末における宿場の雰囲気を示す好例である。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/964"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003604": {
+    "area": "佐賀県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003604",
+    "lastChecked": "2026-12-10T21:42:43+00:00",
+    "name": "蕨野の棚田",
+    "nextCheck": "2026-12-10T22:42:43+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003604",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003604"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:bunka-401-00003760": {
     "area": "群馬県",
     "attempts": 0,
@@ -615,12 +678,12 @@
   },
   "facility:hk-directory-20261209-014": {
     "area": "北海道",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-014",
-    "lastChecked": "2026-12-09T14:59:05+00:00",
+    "lastChecked": "2026-12-10T21:21:53+00:00",
     "name": "江別市郷土資料館",
-    "nextCheck": "2026-12-09T15:59:05+00:00",
+    "nextCheck": "2026-12-10T22:21:53+00:00",
     "observations": [
       {
         "discovered": [],
@@ -640,13 +703,6 @@
         "requestedUrl": "https://www.city.ebetsu.hokkaido.jp/",
         "status": "directory_only",
         "url": "https://www.city.ebetsu.hokkaido.jp/"
-      },
-      {
-        "extractVersion": 2,
-        "reason": "ValueError: crawl delay exceeds checker limit",
-        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
-        "status": "unavailable",
-        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%88%A5%E5%B8%82%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8",
@@ -674,6 +730,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=107959360"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
     "status": "licensed_candidate",

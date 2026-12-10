@@ -168,12 +168,12 @@
   },
   "castle:dir-JMH-372021-0086": {
     "area": "香川県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-372021-0086",
-    "lastChecked": "2026-12-10T05:15:14+00:00",
+    "lastChecked": "2026-12-10T21:22:01+00:00",
     "name": "栗隈城跡（湯舟城跡）",
-    "nextCheck": "2026-12-10T06:15:14+00:00",
+    "nextCheck": "2026-12-10T22:22:01+00:00",
     "observations": [
       {
         "extractVersion": 2,
@@ -188,12 +188,12 @@
   },
   "castle:dir-JMH-473618-0027": {
     "area": "沖縄県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-473618-0027",
-    "lastChecked": "2026-12-09T15:02:05+00:00",
+    "lastChecked": "2026-12-10T21:22:22+00:00",
     "name": "天宮城",
-    "nextCheck": "2026-12-09T16:02:05+00:00",
+    "nextCheck": "2026-12-26T21:22:22+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -354,19 +354,13 @@
   },
   "castle:dir-nihonisan-3746": {
     "area": "沖縄県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-nihonisan-3746",
-    "lastChecked": "2026-12-09T14:35:04+00:00",
+    "lastChecked": "2026-12-10T21:21:55+00:00",
     "name": "伊祖城跡",
-    "nextCheck": "2026-12-10T14:35:04+00:00",
+    "nextCheck": "2026-12-14T21:21:55+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4723/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4723/"
-      },
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
@@ -394,6 +388,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111931047"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4723/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4723/"
       }
     ],
     "status": "licensed_candidate",
@@ -818,6 +819,87 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-926": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-926",
+    "lastChecked": "2026-12-10T21:35:17+00:00",
+    "name": "旧開智学校校舎",
+    "nextCheck": "2026-12-12T21:35:17+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "旧開智学校校舎は,明治9年に地元の大工立石清重により建設された学校建築である。"
+        ],
+        "digest": "56d1b997373623c5823180cdb405c072fb208143149e4b95e1fff73c6a950a09",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧開智学校校舎は,明治9年に地元の大工立石清重により建設された学校建築である。",
+          "立石は建設に先立って東京や横浜に赴き,当時最新の洋風建築の情報を収集した。",
+          "車寄は正面に龍の彫刻,上部の露台に瑞雲の彫刻を飾り,その上の唐破風屋根に天使の彫刻を付した額を掲げる。",
+          "旧開智学校校舎は,明治初期に地元の大工が最新の洋風建築を模範とし,伝統技術を駆使して建設した学校建築である。",
+          "近代化を推進した開化期の洋風建築受容を示し,近代教育の黎明を象徴する最初期の擬洋風学校建築として,深い文化史的意義を有している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "車寄は正面に龍の彫刻,上部の露台に瑞雲の彫刻を飾り,その上の唐破風屋根に天使の彫刻を付した額を掲げる。",
+          "外壁は漆喰塗で,腰石積と隅石積を鼠漆喰で擬似的に表現し,縦長窓を等間隔に並べるなど,洋風を基調としながら我が国の伝統意匠を織り交ぜる。"
+        ],
+        "officialFields": {
+          "date": "明治9",
+          "era": "明治",
+          "structure": "木造、建築面積513.58m2、二階建、寄棟造、桟瓦葺、中央部八角塔付",
+          "year": "1876"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/926",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/926"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-103-00000099": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "facility:bunka-103-00000099",
+    "lastChecked": "2026-12-10T21:37:09+00:00",
+    "name": "桐生市桐生新町",
+    "nextCheck": "2026-12-12T21:37:09+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "2af76f4aa8dacf33bc01ec468f80a31986116ad9e418385da1f267c948a286e9",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "観応(かんおう)元年(1350)、桐生氏は桐生川をさかのぼった谷部に柄杓(ひしゃく)山城を築き、その後、徳川家康の領地となり、当時の久方(くぼう)村と荒戸(あらと)村の一部が開拓され、新たな町が建設されたとされる。",
+          "敷地の構成は、通りに面して建物もしくは塀を建てる。",
+          "通りに面する建物は店舗専用の建築、店舗付住宅に加え、事務所建築も見られる。",
+          "このように通りに面して様々な種別の建築が建ち並ぶことが、町並みの特徴のひとつである。",
+          "敷地は通りに直行しないため、建築物の壁面線が雁行(がんこう)することも特徴である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "敷地の構成は、通りに面して建物もしくは塀を建てる。",
+          "通りに面する建物は店舗専用の建築、店舗付住宅に加え、事務所建築も見られる。",
+          "このように通りに面して様々な種別の建築が建ち並ぶことが、町並みの特徴のひとつである。",
+          "蔵は、土蔵造が伝統的な形式であるが、近代以降に石造、煉瓦造、鉄筋コンクリート造のものもあり、大正期から昭和初期にかけては、ノコギリ屋根の工場が建てられ、近代になっても織物業で繁栄した歴史を伝えている。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000099",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000099"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-1795": {
     "area": "大阪府",
     "attempts": 0,
@@ -916,12 +998,12 @@
   },
   "facility:hk-20261209-asahikawa": {
     "area": "北海道",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "facility:hk-20261209-asahikawa",
-    "lastChecked": "2026-12-09T14:59:02+00:00",
+    "lastChecked": "2026-12-10T21:21:53+00:00",
     "name": "旭川市博物館",
-    "nextCheck": "2026-12-09T15:59:02+00:00",
+    "nextCheck": "2026-12-10T22:21:53+00:00",
     "observations": [
       {
         "kind": "discovery",

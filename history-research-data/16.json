@@ -141,19 +141,13 @@
   },
   "castle:dir-nihonisan-1523": {
     "area": "愛媛県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-nihonisan-1523",
-    "lastChecked": "2026-12-09T14:35:03+00:00",
+    "lastChecked": "2026-12-10T21:21:53+00:00",
     "name": "甘崎城跡",
-    "nextCheck": "2026-12-10T14:35:03+00:00",
+    "nextCheck": "2026-12-14T21:21:53+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2498/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2498/"
-      },
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
@@ -194,6 +188,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=98221102"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2498/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2498/"
       }
     ],
     "status": "licensed_candidate",
@@ -599,6 +600,144 @@
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
+  },
+  "facility:bunka-102-401": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:bunka-102-401",
+    "lastChecked": "2026-12-10T21:27:03+00:00",
+    "name": "三森家住宅（栃木県那須郡那須町） 主屋",
+    "nextCheck": "2026-12-12T21:27:03+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "7b0238000e70486e4c4b745e491eee2e829a32336a0ff726b968eebd7900bebd",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "建立は十七世紀から十八世紀頃と思われる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "主屋",
+          "date": "享保18",
+          "era": "江戸中期",
+          "structure": "桁行23.3m、梁間10.0m、寄棟造、茅葺、背面突出部及び便所附属",
+          "year": "1733"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/401",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/401"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-558": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-558",
+    "lastChecked": "2026-12-10T21:28:56+00:00",
+    "name": "大場家住宅（東京都世田谷区世田谷） 主屋",
+    "nextCheck": "2026-12-12T21:28:56+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "14a2346e26198aae76c12cd2cc4ae4b8b06f0ab7c86ca7c78826d1953ba204e6",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "主屋",
+          "date": "宝暦3",
+          "era": "江戸後期",
+          "structure": "桁行17.3m、梁間11.0m、寄棟造、茅葺、北面玄関附属",
+          "year": "1753"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/558",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/558"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-784": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-784",
+    "lastChecked": "2026-12-10T21:33:13+00:00",
+    "name": "黒丸家住宅（石川県珠洲市若山町） 主屋",
+    "nextCheck": "2026-12-12T21:33:13+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "76cbef3edb615091065eeb8822c6ffaccdecaf39669d4300e0adc08554f5e674",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "主屋",
+          "date": "江戸前期",
+          "era": "江戸前期",
+          "structure": "桁行22.6m、梁間16.8m、入母屋造、茅葺、四面庇付、桟瓦葺",
+          "year": "1615-1660"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/784",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/784"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-848": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-848",
+    "lastChecked": "2026-12-10T21:33:57+00:00",
+    "name": "小佐野家住宅（山梨県富士吉田市上吉田） 主屋",
+    "nextCheck": "2026-12-12T21:33:57+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "d7f699cbe2d03d4b85b80b5f7d78913ea40a358783cb0a2d620908b4546da5c1",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "神殿部をもつ建物の形態や、参道から奥に入った屋敷の地割などに、その性格をよく表している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "神殿部をもつ建物の形態や、参道から奥に入った屋敷の地割などに、その性格をよく表している。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "文久元",
+          "era": "江戸末期",
+          "structure": "居室及び座敷部 桁行15.5m、梁間12.7m、一部二階、切妻造、妻入、 東面庇、北面下屋付、西面玄関附属、鉄板葺 台所部 桁行10.9m、梁間4.6m、切妻造、鉄板葺、 西面居室及び座敷部に接続 神殿部 桁行7.3m、梁間6.4m、切妻造、鉄板葺、 西面居室及び座敷部に接続",
+          "year": "1861"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/848",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/848"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:guide-75-6122": {
     "area": "山口県",

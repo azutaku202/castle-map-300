@@ -332,12 +332,12 @@
   },
   "castle:dir-JMH-384844-0021": {
     "area": "愛媛県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-384844-0021",
-    "lastChecked": "2026-12-09T14:55:52+00:00",
+    "lastChecked": "2026-12-10T21:21:56+00:00",
     "name": "志摩城跡",
-    "nextCheck": "2026-12-09T15:55:52+00:00",
+    "nextCheck": "2026-12-10T22:21:56+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -615,6 +615,76 @@
         ],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3449"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-753": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-753",
+    "lastChecked": "2026-12-10T21:32:29+00:00",
+    "name": "金沢城石川門 表門",
+    "nextCheck": "2026-12-12T21:32:29+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "74d6433067d5195d1e8a8cd4aa5a98ada58d47fcd299228aaf68f8dce56daf08",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "表門",
+          "date": "天明8",
+          "era": "江戸後期",
+          "structure": "高麗門、鉛瓦葺",
+          "year": "1788"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/753",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/753"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003601": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003601",
+    "lastChecked": "2026-12-10T21:42:40+00:00",
+    "name": "百済寺境内",
+    "nextCheck": "2026-12-12T21:42:40+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "平安時代末には天台末院としての地位を確立していたと考えられる。"
+        ],
+        "digest": "79733f0dab1582f4f3a236658748b8975553bd18ceb5ad851d6790330a8d6af3",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "平安時代末には天台末院としての地位を確立していたと考えられる。",
+          "これまでの測量・発掘調査等によって、旧参道沿いに200近い坊及び堂跡と考えられる平坦地が広がっていることや、境内北側及び南側の尾根上に要害があること等を確認した。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003601",
+        "schoolConnections": [
+          {
+            "evidence": "平安時代末には天台末院としての地位を確立していたと考えられる。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003601"
       }
     ],
     "status": "licensed_candidate"
@@ -943,12 +1013,12 @@
   },
   "facility:hk-directory-20261209-024": {
     "area": "北海道",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-024",
-    "lastChecked": "2026-12-09T15:23:23+00:00",
+    "lastChecked": "2026-12-10T21:22:17+00:00",
     "name": "岩内町郷土館",
-    "nextCheck": "2026-12-09T16:23:23+00:00",
+    "nextCheck": "2026-12-26T21:22:17+00:00",
     "observations": [
       {
         "discovered": [],
@@ -966,13 +1036,6 @@
         "url": "https://www.town.iwanai.hokkaido.jp/"
       },
       {
-        "extractVersion": 2,
-        "reason": "ValueError: crawl delay exceeds checker limit",
-        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
-        "status": "unavailable",
-        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
-      },
-      {
         "digest": "737d4c77c7a5831d701e67521e714c9c0fc4385f234308d5766c83c613f8c48d",
         "extractVersion": 2,
         "kind": "official",
@@ -981,6 +1044,13 @@
         "structuredEvents": [],
         "title": "１２月１日より冬期休館いたします（岩内町郷土館・木田金次郎美術館）│岩内町公式HP",
         "url": "https://www.town.iwanai.hokkaido.jp/%e3%83%88%e3%83%94%e3%83%83%e3%82%af%e3%82%b9/%ef%bc%91%ef%bc%92%e6%9c%88%ef%bc%91%e6%97%a5%e3%82%88%e3%82%8a%e5%86%ac%e6%9c%9f%e4%bc%91%e9%a4%a8%e3%81%84%e3%81%9f%e3%81%97%e3%81%be%e3%81%99%ef%bc%88%e5%b2%a9%e5%86%85%e7%94%ba%e9%83%b7%e5%9c%9f-5/"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: crawl delay exceeds checker limit",
+        "requestedUrl": "https://www.harp.lg.jp/opendata/dataset/227.html",
+        "status": "unavailable",
+        "url": "https://www.harp.lg.jp/opendata/dataset/227.html"
       }
     ],
     "status": "source_found",

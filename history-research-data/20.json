@@ -224,12 +224,12 @@
   },
   "castle:dir-JMH-172049-0199": {
     "area": "石川県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-172049-0199",
-    "lastChecked": "2026-12-09T14:59:54+00:00",
+    "lastChecked": "2026-12-10T21:22:10+00:00",
     "name": "馬場城址",
-    "nextCheck": "2026-12-09T15:59:54+00:00",
+    "nextCheck": "2026-12-10T22:22:10+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -452,11 +452,148 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-3689": {
+    "area": "山形県",
+    "attempts": 1,
+    "id": "facility:bunka-102-3689",
+    "lastChecked": "2026-12-10T21:23:27+00:00",
+    "name": "旧青山家住宅 主屋",
+    "nextCheck": "2026-12-10T22:23:27+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3689",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3689"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:bunka-102-404": {
+    "area": "群馬県",
+    "attempts": 1,
+    "id": "facility:bunka-102-404",
+    "lastChecked": "2026-12-10T21:27:09+00:00",
+    "name": "彦部家住宅（群馬県桐生市広沢町） 主屋",
+    "nextCheck": "2026-12-12T21:27:09+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "屋敷地は南面し、そのほぼ中央の土塁で囲んだ一郭に、江戸時代に建築された主屋、長屋門、冬住みと称する隠居屋、文庫倉、穀倉が建ち並び、屋敷構えが良好に保存されている。"
+        ],
+        "digest": "2285b75d9762beb518a763d01c6d7d5bf656e0ef4b1e99aed4b50f389524535f",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "屋敷地は南面し、そのほぼ中央の土塁で囲んだ一郭に、江戸時代に建築された主屋、長屋門、冬住みと称する隠居屋、文庫倉、穀倉が建ち並び、屋敷構えが良好に保存されている。",
+          "主屋は、十七世紀中期の建築で、関東地方で有数の古い民家建築として価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "屋敷地は南面し、そのほぼ中央の土塁で囲んだ一郭に、江戸時代に建築された主屋、長屋門、冬住みと称する隠居屋、文庫倉、穀倉が建ち並び、屋敷構えが良好に保存されている。",
+          "主屋は、十七世紀中期の建築で、関東地方で有数の古い民家建築として価値が高い。"
+        ],
+        "officialFields": {
+          "building": "主屋",
+          "date": "16世紀中期",
+          "era": "江戸前期",
+          "structure": "桁行19.2m、梁間13.1m、入母屋造、茅葺、四面庇付、桟瓦葺、 北面突出部附属 桁行15.0m、梁間8.5m、切妻造、鉄板葺",
+          "year": "1501-1600"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/404",
+        "schoolConnections": [
+          {
+            "evidence": "屋敷地は南面し、そのほぼ中央の土塁で囲んだ一郭に、江戸時代に建築された主屋、長屋門、冬住みと称する隠居屋、文庫倉、穀倉が建ち並び、屋敷構えが良好に保存されている。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/404"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-757": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-757",
+    "lastChecked": "2026-12-10T21:32:36+00:00",
+    "name": "金沢城石川門 続櫓",
+    "nextCheck": "2026-12-12T21:32:36+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "145e7d2cb5a540e8a04e080c8fc3d1b3f1327749e56a84a300db3fbf63173a23",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "続櫓",
+          "date": "天明8",
+          "era": "江戸後期",
+          "structure": "折曲り一重渡櫓、鉛瓦葺",
+          "year": "1788"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/757",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/757"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-773": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-773",
+    "lastChecked": "2026-12-10T21:33:07+00:00",
+    "name": "旧金澤陸軍兵器支廠（石川県立歴史博物館） 第七號兵器庫",
+    "nextCheck": "2026-12-12T21:33:07+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "a37b1d98a11277e5f74419a5d4d583c2278a8bc2752fa6b340971be02b1250ec",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "旧金澤陸軍兵器支廠の兵器庫三棟は、いずれも煉瓦造、二階建で、左右対称を基本とした端正な意匠になっている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "旧金澤陸軍兵器支廠の兵器庫三棟は、いずれも煉瓦造、二階建で、左右対称を基本とした端正な意匠になっている。",
+          "九〇メートルに及ぶ長大な建物が並ぶ姿は壮観である。"
+        ],
+        "officialFields": {
+          "building": "第七號兵器庫",
+          "date": "大正3",
+          "era": "大正",
+          "structure": "煉瓦造、建築面積1,322.3m2、二階建、桟瓦葺",
+          "year": "1914"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/773",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/773"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-00003664": {
     "area": "大分県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-00003664",
+    "lastChecked": "2026-12-10T21:43:28+00:00",
     "name": "長者屋敷官衙遺跡",
+    "nextCheck": "2026-12-12T21:43:28+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%80%85%E5%B1%8B%E6%95%B7%E5%AE%98%E8%A1%99%E9%81%BA%E8%B7%A1",
@@ -480,6 +617,37 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=105539522"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "平成7年度に、中津市教育委員会による市営住宅建替えに伴う発掘調査により、大型の掘立柱建物群が確認されたため、引き続き平成8年度から20年度にかけて、範囲・内容確認のための発掘調査を実施したところ、四方を溝や柵列で囲まれた方形区画内部に、掘立柱建物と礎石建物が整然と並ぶ状況が明らかとなった。",
+          "建物群は8世紀中頃から後半に築造されており、火災に遭いながらも建て替えを行いながら存続し、廃絶は出土遺物から10世紀前半と推定される。",
+          "建物群は4期の変遷があったと推定されているが、そのうち多くの建物が整然と建ち並び、遺跡の中心をなすのはIからII期にあたる8世紀中頃から9世紀前半である。"
+        ],
+        "digest": "390d62c21fa49a6b1228fc72200cb94fdc5939883dd70da2f2c9d92df29c278d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "この地は古くから炭化米が出土することで知られていた。",
+          "平成7年度に、中津市教育委員会による市営住宅建替えに伴う発掘調査により、大型の掘立柱建物群が確認されたため、引き続き平成8年度から20年度にかけて、範囲・内容確認のための発掘調査を実施したところ、四方を溝や柵列で囲まれた方形区画内部に、掘立柱建物と礎石建物が整然と並ぶ状況が明らかとなった。",
+          "この方形区画の東側、南側でも炭化米が出土していること、南辺の区画溝のさらに90m南で、幅約1.3から1.6mの東西溝が確認されていることから、南・東側に同様な施設が展開するものと考えられ、全体で南北約210m、東西130m以上に及ぶ施設が存在すると想定される。",
+          "建物群は8世紀中頃から後半に築造されており、火災に遭いながらも建て替えを行いながら存続し、廃絶は出土遺物から10世紀前半と推定される。",
+          "建物群は4期の変遷があったと推定されているが、そのうち多くの建物が整然と建ち並び、遺跡の中心をなすのはIからII期にあたる8世紀中頃から9世紀前半である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "この地は古くから炭化米が出土することで知られていた。",
+          "平成7年度に、中津市教育委員会による市営住宅建替えに伴う発掘調査により、大型の掘立柱建物群が確認されたため、引き続き平成8年度から20年度にかけて、範囲・内容確認のための発掘調査を実施したところ、四方を溝や柵列で囲まれた方形区画内部に、掘立柱建物と礎石建物が整然と並ぶ状況が明らかとなった。",
+          "この方形区画の東側、南側でも炭化米が出土していること、南辺の区画溝のさらに90m南で、幅約1.3から1.6mの東西溝が確認されていることから、南・東側に同様な施設が展開するものと考えられ、全体で南北約210m、東西130m以上に及ぶ施設が存在すると想定される。",
+          "建物群は8世紀中頃から後半に築造されており、火災に遭いながらも建て替えを行いながら存続し、廃絶は出土遺物から10世紀前半と推定される。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003664",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003664"
       }
     ],
     "status": "licensed_candidate",

@@ -1,12 +1,12 @@
 {
   "castle:136": {
     "area": "石川県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:136",
-    "lastChecked": "2026-12-09T14:57:00+00:00",
+    "lastChecked": "2026-12-10T21:22:13+00:00",
     "name": "鳥越城",
-    "nextCheck": "2026-12-09T15:57:00+00:00",
+    "nextCheck": "2026-12-10T22:22:13+00:00",
     "observations": [
       {
         "discovered": [
@@ -22,13 +22,6 @@
         "requestedUrl": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/002/282/rekishikan.jpg",
         "status": "non_html_manual",
         "url": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/002/282/rekishikan.jpg"
-      },
-      {
-        "extractVersion": 2,
-        "reason": "ValueError: size limit",
-        "requestedUrl": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/002/282/kaisethu.pdf",
-        "status": "unavailable",
-        "url": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/002/282/kaisethu.pdf"
       },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E8%B6%8A%E5%9F%8E",
@@ -55,6 +48,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111245381"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/002/282/kaisethu.pdf",
+        "status": "unavailable",
+        "url": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/002/282/kaisethu.pdf"
       }
     ],
     "status": "licensed_candidate",
@@ -742,6 +742,62 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-3759": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:bunka-102-3759",
+    "lastChecked": "2026-12-10T21:24:38+00:00",
+    "name": "神宮祭主職舎本館（旧慶光院客殿）",
+    "nextCheck": "2026-12-12T21:24:38+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "368b616a9402d8069b75e5c487a31cd033cf805543e22159b9225f868059ace9",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "神宮祭主職舎本館は,明治初期に廃寺となった旧慶光院の客殿で,様式的に江戸前期の建築とみられる。",
+          "入母屋造,本瓦葺で,南面東端に中門を設けた,いわゆる主殿の様式を残す数少ない遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "入母屋造,本瓦葺で,南面東端に中門を設けた,いわゆる主殿の様式を残す数少ない遺構である。",
+          "大規模で木太く,本瓦葺で大きな破風を正面に見せる,重厚なつくりで,対面の場として完成された空間構成をもっている。"
+        ],
+        "officialFields": {
+          "date": "17世紀初期",
+          "era": "江戸前期",
+          "structure": "桁行23.3m、梁間18.5m、一重、入母屋造、妻入、中門及び車寄附属、 中門切妻造、庇附属、車寄唐破風造、本瓦、檜皮及び銅板葺",
+          "year": "1601-1700"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3759",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3759"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003633": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003633",
+    "lastChecked": "2026-12-10T21:42:54+00:00",
+    "name": "四万十川流域の文化的景観 上流域の農山村と流通・往来",
+    "nextCheck": "2026-12-10T22:42:54+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003633",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003633"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:bunka-401-1796": {
     "area": "大阪府",
     "attempts": 0,
@@ -880,12 +936,12 @@
   },
   "facility:dir-JMH-442054-0142": {
     "area": "大分県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "facility:dir-JMH-442054-0142",
-    "lastChecked": "2026-12-09T14:58:26+00:00",
+    "lastChecked": "2026-12-10T21:22:02+00:00",
     "name": "西南戦役古戦場陸地峠",
-    "nextCheck": "2026-12-09T15:58:26+00:00",
+    "nextCheck": "2026-12-10T22:22:02+00:00",
     "observations": [
       {
         "extractVersion": 2,

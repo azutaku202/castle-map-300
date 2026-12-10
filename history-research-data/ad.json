@@ -374,6 +374,79 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-553": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-553",
+    "lastChecked": "2026-12-10T21:28:51+00:00",
+    "name": "旧東京音楽学校奏楽堂",
+    "nextCheck": "2026-12-12T21:28:51+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "c077a424b8b71630b32892fbee545fd6c10f9108051eb4726b73ae76f8fb3c3b",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "この建物は、山口半六、久留正道の設計になるわが国最初の本格的な音楽用ホールであり、音楽教育の記念碑的な存在である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "この建物は、山口半六、久留正道の設計になるわが国最初の本格的な音楽用ホールであり、音楽教育の記念碑的な存在である。"
+        ],
+        "officialFields": {
+          "date": "明治23",
+          "era": "明治",
+          "structure": "木造、建築面積785.4m2、二階建、玄関ポーチ付、 桟瓦葺(左右両翼家の内中央家に接続する階段ホール以外の内部を除く)",
+          "year": "1890"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/553",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/553"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-652": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:bunka-102-652",
+    "lastChecked": "2026-12-10T21:30:30+00:00",
+    "name": "旧笹川家住宅（新潟県西蒲原郡味方村） 奥土蔵",
+    "nextCheck": "2026-12-12T21:30:30+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "6f597d7bee9c5245ee12ea5d6d7b773ba9215980d2740a0ba4add9c99c982e0d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "屋敷は東西約一五〇m、南北約一〇〇mのほぼ長方形で、表座敷及び台所と居室部のほか、表門や土蔵など多くの附属屋が残されており(七棟が重文)、庭園や周囲の土塁、堀に至るまでよく旧状を保っている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "屋敷は東西約一五〇m、南北約一〇〇mのほぼ長方形で、表座敷及び台所と居室部のほか、表門や土蔵など多くの附属屋が残されており(七棟が重文)、庭園や周囲の土塁、堀に至るまでよく旧状を保っている。"
+        ],
+        "officialFields": {
+          "building": "奥土蔵",
+          "date": "江戸後期",
+          "era": "江戸後期",
+          "structure": "土蔵造、桁行10.1m、梁間5.4m、二階建、切妻造、桟瓦葺、 北及び東面庇附属、居室部間渡廊下を含む",
+          "year": "1751-1829"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/652",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/652"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-1205": {
     "area": "長野県",
     "attempts": 0,
@@ -794,19 +867,13 @@
   },
   "facility:nihonisan-997": {
     "area": "神奈川県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-997",
-    "lastChecked": "2026-12-09T14:44:43+00:00",
+    "lastChecked": "2026-12-10T21:21:58+00:00",
     "name": "円覚寺",
-    "nextCheck": "2026-12-09T15:44:43+00:00",
+    "nextCheck": "2026-12-14T21:21:58+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1860/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1860/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%86%86%E8%A6%9A%E5%AF%BA",
         "credit": "日本語版Wikipedia「円覚寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -851,6 +918,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111422967"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1860/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1860/"
       }
     ],
     "status": "licensed_candidate",

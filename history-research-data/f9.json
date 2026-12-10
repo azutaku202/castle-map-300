@@ -56,12 +56,12 @@
   },
   "castle:dir-JMH-033812-0015": {
     "area": "岩手県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-033812-0015",
-    "lastChecked": "2026-12-09T14:56:43+00:00",
+    "lastChecked": "2026-12-10T21:22:00+00:00",
     "name": "丸子館跡",
-    "nextCheck": "2026-12-09T15:56:43+00:00",
+    "nextCheck": "2026-12-10T22:22:00+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -165,12 +165,12 @@
   },
   "castle:dir-JMH-342041-0117": {
     "area": "広島県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-342041-0117",
-    "lastChecked": "2026-12-09T15:01:45+00:00",
+    "lastChecked": "2026-12-10T21:22:20+00:00",
     "name": "椋梨城跡",
-    "nextCheck": "2026-12-09T16:01:45+00:00",
+    "nextCheck": "2026-12-26T21:22:20+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -189,9 +189,8 @@
       },
       {
         "extractVersion": 2,
-        "reason": "TimeoutError: The read operation timed out",
         "requestedUrl": "https://www.city.mihara.hiroshima.jp/uploaded/attachment/3462.pdf",
-        "status": "unavailable",
+        "status": "non_html_manual",
         "url": "https://www.city.mihara.hiroshima.jp/uploaded/attachment/3462.pdf"
       }
     ],
@@ -414,9 +413,11 @@
   },
   "facility:bunka-102-3766": {
     "area": "大阪府",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-102-3766",
+    "lastChecked": "2026-12-10T21:24:51+00:00",
     "name": "大阪市中央公会堂",
+    "nextCheck": "2026-12-12T21:24:51+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E4%BC%9A%E5%A0%82",
@@ -451,16 +452,119 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111893392"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "cd64e95fa936bb17f35cc6aab4b1bc2fc62ce138f090749b1b99f7875b4cbdc1",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "構造は鉄骨煉瓦造,三階建,地下一階である。",
+          "大阪市中央公会堂は,ネオ・ルネッサンスを基調にバロック的な躍動感を加味した意匠で,我が国における様式建築の習熟の過程をよく示している。",
+          "我が国の煉瓦を主体とした建築の到達点をかざる建築のひとつといえ,高い価値がある。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "構造は鉄骨煉瓦造,三階建,地下一階である。",
+          "我が国の煉瓦を主体とした建築の到達点をかざる建築のひとつといえ,高い価値がある。"
+        ],
+        "officialFields": {
+          "date": "大正7",
+          "era": "大正",
+          "structure": "鉄骨煉瓦造、建築面積2,164.17m2、三階建、地下一階、銅板葺、 一部スレート葺",
+          "year": "1918"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3766",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3766"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
   },
+  "facility:bunka-102-445": {
+    "area": "埼玉県",
+    "attempts": 1,
+    "id": "facility:bunka-102-445",
+    "lastChecked": "2026-12-10T21:27:39+00:00",
+    "name": "内田家住宅（埼玉県秩父市蒔田）",
+    "nextCheck": "2026-12-12T21:27:39+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "511bbd94ee51967208a21de814273c5bc682352a4f55c046c72ba91a2ee93ca5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "間口一三間(約二五メートル)におよぶ大きな家で、中二階の屋根を大きく切り上げた外観は養蚕の盛な秩父地方民家の特色がよく表われている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "間口一三間(約二五メートル)におよぶ大きな家で、中二階の屋根を大きく切り上げた外観は養蚕の盛な秩父地方民家の特色がよく表われている。"
+        ],
+        "officialFields": {
+          "date": "19世紀初",
+          "era": "江戸後期",
+          "structure": "桁行24.9m、梁間11.1m、一部二階、入母屋造、茅葺",
+          "year": "1801-1900"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/445",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/445"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-530": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-530",
+    "lastChecked": "2026-12-10T21:28:43+00:00",
+    "name": "旧岩崎家住宅（東京都台東区池之端一丁目） 撞球室",
+    "nextCheck": "2026-12-12T21:28:43+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "3178d4ac19ae134abefab2a8af74d8762d1493ce61d5743ea9904730c279ec6d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "大広間以外は日本の近代洋風建築の普及に最も功績のあったコンドルの設計で、当時の大邸宅の構成や景観を知る上で貴重な建物である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "大広間以外は日本の近代洋風建築の普及に最も功績のあったコンドルの設計で、当時の大邸宅の構成や景観を知る上で貴重な建物である。"
+        ],
+        "officialFields": {
+          "building": "撞球室",
+          "date": "明治29頃",
+          "era": "明治",
+          "structure": "木造、建築面積138.0m2、一階建、スレート葺",
+          "year": "1896頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/530",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/530"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-103-00000111": {
     "area": "宮城県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-103-00000111",
+    "lastChecked": "2026-12-10T21:37:35+00:00",
     "name": "村田町村田",
+    "nextCheck": "2026-12-12T21:37:35+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%91%E7%94%B0%E7%94%BA%E6%9D%91%E7%94%B0",
@@ -496,6 +600,42 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110003575"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "15世紀に村田城が築かれ,江戸時代には,伊達家の家臣が領主として館(やかた)を構える。",
+          "資料では,遅くとも18世紀後期には,町人地が成立していたことが確認でき,このうちの本町(もとまち)と荒町(あらまち)が保存地区に当たる。",
+          "江戸時代には,上方(かみがた)や江戸との交易を行って,紅花の集散地として栄え,明治には繭の集散地,その後も仙南地方の商業地として栄えた。"
+        ],
+        "digest": "1be1f226c5a43e575f61fb08d6bbfc505d5e29dfe83f9d1be82d0c27b01f42f2",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "15世紀に村田城が築かれ,江戸時代には,伊達家の家臣が領主として館(やかた)を構える。",
+          "資料では,遅くとも18世紀後期には,町人地が成立していたことが確認でき,このうちの本町(もとまち)と荒町(あらまち)が保存地区に当たる。",
+          "江戸時代には,上方(かみがた)や江戸との交易を行って,紅花の集散地として栄え,明治には繭の集散地,その後も仙南地方の商業地として栄えた。",
+          "敷地は,南北道路に面して短冊形(たんざくがた)に割られ,敷地の北に建物を寄せて建て,敷地の南を敷地内通路とする。",
+          "また,道路に面する店は店舗専用建築とし,その背後に居住施設である主屋(おもや)を別棟で建てることも特徴的である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "敷地は,南北道路に面して短冊形(たんざくがた)に割られ,敷地の北に建物を寄せて建て,敷地の南を敷地内通路とする。",
+          "その結果,道路に面して,店と門が交互に並ぶ,特徴的な町並みとなっている。",
+          "また,道路に面する店は店舗専用建築とし,その背後に居住施設である主屋(おもや)を別棟で建てることも特徴的である。",
+          "店は厚い土壁で覆われ,窓や扉は,段々を付けて外部から火が入らないように工夫された掛子(かけご)塗りとし,壁面には平たんな瓦を貼って目地を漆喰(しっくい)で盛り上げた,なまこ壁が多用され,重厚かつ意匠的にも発展した形式とする。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000111",
+        "schoolConnections": [
+          {
+            "evidence": "15世紀に村田城が築かれ,江戸時代には,伊達家の家臣が領主として館(やかた)を構える。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000111"
       }
     ],
     "status": "licensed_candidate",

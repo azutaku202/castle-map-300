@@ -106,12 +106,12 @@
   },
   "castle:dir-JMH-212024-0007": {
     "area": "岐阜県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212024-0007",
-    "lastChecked": "2026-12-10T05:15:12+00:00",
+    "lastChecked": "2026-12-10T21:21:55+00:00",
     "name": "一夜城址",
-    "nextCheck": "2026-12-10T06:15:12+00:00",
+    "nextCheck": "2026-12-10T22:21:55+00:00",
     "observations": [
       {
         "extractVersion": 2,
@@ -347,6 +347,42 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-554": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-554",
+    "lastChecked": "2026-12-10T21:28:53+00:00",
+    "name": "旧弾正橋（八幡橋）",
+    "nextCheck": "2026-12-12T21:28:53+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "bb9ec4f0b0549a468bcbfc9d8c3855199d4304cc8eefb1967fb98a2f099a0ee2",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "東京に架けられた最初の鉄橋であって、日本の土木技術史上遺重な遺構である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "東京に架けられた最初の鉄橋であって、日本の土木技術史上遺重な遺構である。"
+        ],
+        "officialFields": {
+          "date": "明治11",
+          "era": "明治",
+          "structure": "鉄製、単径間アーチ橋",
+          "year": "1878"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/554",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/554"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:guide-221-6239": {
     "area": "イタリア",
     "attempts": 1,
@@ -541,21 +577,22 @@
   },
   "facility:nihonisan-71": {
     "area": "富山県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-71",
-    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "lastChecked": "2026-12-10T21:21:56+00:00",
     "name": "吉久重要伝統的建造物群保存地区",
-    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "nextCheck": "2026-12-14T21:21:56+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6500/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6500/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

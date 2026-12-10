@@ -451,27 +451,28 @@
   },
   "castle:dir-nihonisan-3788": {
     "area": "北海道",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "castle:dir-nihonisan-3788",
-    "lastChecked": "2026-12-09T14:35:04+00:00",
+    "lastChecked": "2026-12-10T21:21:55+00:00",
     "name": "望ヶ丘チャシ跡",
-    "nextCheck": "2026-12-10T14:35:04+00:00",
+    "nextCheck": "2026-12-14T21:21:55+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6319/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6319/"
-      },
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E6%9C%9B%E3%83%B6%E4%B8%98%E3%83%81%E3%83%A3%E3%82%B7%E8%B7%A1%22+%E5%8C%97%E6%B5%B7%E9%81%93&srlimit=5&format=json&utf8=1"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6319/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6319/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   },
   "facility:bunka-102-00004963": {
@@ -591,6 +592,154 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3725": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:bunka-102-3725",
+    "lastChecked": "2026-12-10T21:24:21+00:00",
+    "name": "旧伊庭家住宅（住友活機園） 正門",
+    "nextCheck": "2026-12-12T21:24:21+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "洋館,和館,東蔵,西蔵,正門は明治37年建築,新座敷は大正11年増築である。"
+        ],
+        "digest": "ec675417a7a63082bd36c99c4339edcf680b37d9dfe3cf79a5182e2c668b451e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "洋館,和館,東蔵,西蔵,正門は明治37年建築,新座敷は大正11年増築である。",
+          "和館は大工棟梁2代目八木甚兵衛の手になり,良材を用いながら装飾を抑制した落ち着いた意匠でまとめられた質の高い和風建築である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "和館は大工棟梁2代目八木甚兵衛の手になり,良材を用いながら装飾を抑制した落ち着いた意匠でまとめられた質の高い和風建築である。",
+          "主要な建物の建つ部分は敷地のほぼ全体が旧状のまま残るのも貴重で,宅地及びの山林を含め,一括して保存を図る。"
+        ],
+        "officialFields": {
+          "building": "正門",
+          "date": "明治37",
+          "era": "明治",
+          "structure": "一間棟門、前後控柱及び両側板塀付、桟瓦葺",
+          "year": "1904"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3725",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3725"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-898": {
+    "area": "山梨県",
+    "attempts": 1,
+    "id": "facility:bunka-102-898",
+    "lastChecked": "2026-12-10T21:34:39+00:00",
+    "name": "八代家住宅（山梨県北巨摩郡明野村） 主屋",
+    "nextCheck": "2026-12-12T21:34:39+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "建築年代が明確で、県下における江戸時代後期の民家を知るうえで重要。"
+        ],
+        "digest": "7f434deaf977ca8beee913011e7cf2ec967c7e11973e9fc0a4604d9aeccf649b",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "建築年代が明確で、県下における江戸時代後期の民家を知るうえで重要。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "主屋",
+          "date": "文化5",
+          "era": "江戸後期",
+          "structure": "桁行21.2m、梁間10.9m、入母屋造、茅葺、西面便所附属、桟瓦葺",
+          "year": "1808"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/898",
+        "schoolConnections": [
+          {
+            "evidence": "建築年代が明確で、県下における江戸時代後期の民家を知るうえで重要。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/898"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003456": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003456",
+    "lastChecked": "2026-12-10T21:40:49+00:00",
+    "name": "敏満寺石仏谷墓跡",
+    "nextCheck": "2026-12-12T21:40:49+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "敏満寺は鎌倉時代初期に僧重源が東大寺再興に際して銅製五輪塔(重要文化財)を寄進した寺院で、中世に大きな勢力を有していたが、戦国期に浅井氏・織田氏との攻防により16世紀後半には衰退した。",
+          "さらにその北側には15世紀から16世紀の城郭や町屋の遺構が大規模に展開し、大きな寺院勢力として城塞化していたことがうかがえる。",
+          "多賀町教育委員会では平成7年度から16年度まで測量や内容確認のための発掘調査を行った。",
+          "墓跡の後半の時期に相当する15・16世紀段階には後部に石仏や一石五輪塔を複数立て並べている。",
+          "これらの遺物から見て、墳墓が営まれた時期は、13世紀から16世紀後半までと考えられる。"
+        ],
+        "digest": "a39c9e98a6a1d3ae5d48ebe134980aac4cfd1ba631d5a877902f3e89cc82c131",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "敏満寺は鎌倉時代初期に僧重源が東大寺再興に際して銅製五輪塔(重要文化財)を寄進した寺院で、中世に大きな勢力を有していたが、戦国期に浅井氏・織田氏との攻防により16世紀後半には衰退した。",
+          "さらにその北側には15世紀から16世紀の城郭や町屋の遺構が大規模に展開し、大きな寺院勢力として城塞化していたことがうかがえる。",
+          "多賀町教育委員会では平成7年度から16年度まで測量や内容確認のための発掘調査を行った。",
+          "発掘調査は部分的に行ったのみで、詳細な構造は不明なところがあるが、斜面を雛壇状に平坦面を造成して墳墓を造っている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "さらにその北側には15世紀から16世紀の城郭や町屋の遺構が大規模に展開し、大きな寺院勢力として城塞化していたことがうかがえる。",
+          "基壇や礎石・雨落溝が確認され、建物跡の存在が推定されるものがある。",
+          "また、焼土や焼石の出土から火葬場の可能性がある箇所もある。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003456",
+        "schoolConnections": [
+          {
+            "evidence": "敏満寺は鎌倉時代初期に僧重源が東大寺再興に際して銅製五輪塔(重要文化財)を寄進した寺院で、中世に大きな勢力を有していたが、戦国期に浅井氏・織田氏との攻防により16世紀後半には衰退した。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003456"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003676": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003676",
+    "lastChecked": "2026-12-10T21:43:33+00:00",
+    "name": "姨捨の棚田",
+    "nextCheck": "2026-12-10T22:43:33+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003676",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003676"
+      }
+    ],
+    "status": "retry"
   },
   "facility:bunka-401-3262": {
     "area": "岐阜県",

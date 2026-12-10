@@ -122,12 +122,12 @@
   },
   "castle:dir-JMH-141003-0139": {
     "area": "神奈川県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-141003-0139",
-    "lastChecked": "2026-12-10T05:15:26+00:00",
+    "lastChecked": "2026-12-10T21:22:11+00:00",
     "name": "茅ケ崎城址",
-    "nextCheck": "2026-12-10T06:15:26+00:00",
+    "nextCheck": "2026-12-10T22:22:11+00:00",
     "observations": [
       {
         "extractVersion": 2,
@@ -253,12 +253,12 @@
   },
   "castle:dir-JMH-384844-0026": {
     "area": "愛媛県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-384844-0026",
-    "lastChecked": "2026-12-09T14:55:55+00:00",
+    "lastChecked": "2026-12-10T21:21:56+00:00",
     "name": "春日城跡",
-    "nextCheck": "2026-12-09T15:55:55+00:00",
+    "nextCheck": "2026-12-10T22:21:56+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -279,12 +279,12 @@
   },
   "castle:dir-JMH-402079-0021": {
     "area": "福岡県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-402079-0021",
-    "lastChecked": "2026-12-09T14:56:40+00:00",
+    "lastChecked": "2026-12-10T21:22:00+00:00",
     "name": "津留城跡",
-    "nextCheck": "2026-12-09T15:56:40+00:00",
+    "nextCheck": "2026-12-10T22:22:00+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -521,11 +521,52 @@
     "status": "licensed_candidate",
     "wikiDumpMatched": true
   },
+  "facility:bunka-102-768": {
+    "area": "石川県",
+    "attempts": 1,
+    "id": "facility:bunka-102-768",
+    "lastChecked": "2026-12-10T21:32:57+00:00",
+    "name": "旧鯖波本陣石倉家住宅（旧所在 福井県南条郡南条町） 馬屋",
+    "nextCheck": "2026-12-12T21:32:57+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "91432a42f14f8aba5a3855cb4c63d7915ff6ebe44ccb13c195526335c362fba5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主屋は切妻造平入りで、正面に梁や貫を意匠としてみせており、また内部の構架も雄大で、良貭の建物である。",
+          "付属建物に馬屋も残っていて本陣遺構としては珍らしい。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主屋は切妻造平入りで、正面に梁や貫を意匠としてみせており、また内部の構架も雄大で、良貭の建物である。",
+          "付属建物に馬屋も残っていて本陣遺構としては珍らしい。"
+        ],
+        "officialFields": {
+          "building": "馬屋",
+          "date": "文化頃",
+          "era": "江戸後期",
+          "structure": "桁行6.2m、梁間1.9m、切妻造、桟瓦葺",
+          "year": "1804-1817頃"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/768",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/768"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-00003551": {
     "area": "愛媛県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-00003551",
+    "lastChecked": "2026-12-10T21:42:02+00:00",
     "name": "遊子水荷浦の段畑",
+    "nextCheck": "2026-12-10T22:42:02+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E9%81%8A%E5%AD%90%E6%B0%B4%E8%8D%B7%E6%B5%A6%E3%81%AE%E6%AE%B5%E7%95%91",
@@ -549,6 +590,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=108177877"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003551",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003551"
       }
     ],
     "status": "licensed_candidate",
@@ -1101,21 +1149,22 @@
   },
   "facility:nihonisan-753": {
     "area": "福島県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-753",
-    "lastChecked": "2026-12-09T14:44:42+00:00",
+    "lastChecked": "2026-12-10T21:21:56+00:00",
     "name": "法用寺観音堂",
-    "nextCheck": "2026-12-09T15:44:42+00:00",
+    "nextCheck": "2026-12-14T21:21:56+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1616/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1616/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }

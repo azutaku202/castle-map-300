@@ -32,25 +32,18 @@
   },
   "castle:dir-JMH-124214-0026": {
     "area": "千葉県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-124214-0026",
-    "lastChecked": "2026-12-09T15:00:17+00:00",
+    "lastChecked": "2026-12-10T21:22:14+00:00",
     "name": "一宮城址",
-    "nextCheck": "2026-12-09T16:00:17+00:00",
+    "nextCheck": "2026-12-10T22:22:14+00:00",
     "observations": [
       {
         "kind": "discovery",
         "reason": "ValueError: robots or robots unavailable",
         "status": "discovery_unavailable",
         "url": "https://ja.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E4%B8%80%E5%AE%AE%E5%9F%8E%E5%9D%80%22+%E5%8D%83%E8%91%89%E7%9C%8C&srlimit=5&format=json&utf8=1"
-      },
-      {
-        "extractVersion": 2,
-        "reason": "ValueError: size limit",
-        "requestedUrl": "https://www.town.ichinomiya.chiba.jp/assets/files/kyouiku/%E4%B8%80%E5%AE%AE%E7%94%BA%E3%81%AE%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E3%83%91%E3%83%B3%E3%83%95WEB%E7%94%A8.pdf",
-        "status": "unavailable",
-        "url": "https://www.town.ichinomiya.chiba.jp/assets/files/kyouiku/%E4%B8%80%E5%AE%AE%E7%94%BA%E3%81%AE%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E3%83%91%E3%83%B3%E3%83%95WEB%E7%94%A8.pdf"
       },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%80%E5%AE%AE%E5%9F%8E_%28%E4%B8%8A%E7%B7%8F%E5%9B%BD%29",
@@ -96,6 +89,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=98770084"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: size limit",
+        "requestedUrl": "https://www.town.ichinomiya.chiba.jp/assets/files/kyouiku/%E4%B8%80%E5%AE%AE%E7%94%BA%E3%81%AE%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E3%83%91%E3%83%B3%E3%83%95WEB%E7%94%A8.pdf",
+        "status": "unavailable",
+        "url": "https://www.town.ichinomiya.chiba.jp/assets/files/kyouiku/%E4%B8%80%E5%AE%AE%E7%94%BA%E3%81%AE%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E3%83%91%E3%83%B3%E3%83%95WEB%E7%94%A8.pdf"
       }
     ],
     "status": "licensed_candidate",
@@ -273,12 +273,12 @@
   },
   "castle:dir-JMH-384844-0019": {
     "area": "愛媛県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-384844-0019",
-    "lastChecked": "2026-12-09T14:55:51+00:00",
+    "lastChecked": "2026-12-10T21:21:56+00:00",
     "name": "山瀬城跡",
-    "nextCheck": "2026-12-09T15:55:51+00:00",
+    "nextCheck": "2026-12-10T22:21:56+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -417,12 +417,12 @@
   },
   "castle:dir-municipal-JMH-112127-0086": {
     "area": "埼玉県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-municipal-JMH-112127-0086",
-    "lastChecked": "2026-12-10T05:15:11+00:00",
+    "lastChecked": "2026-12-10T21:21:56+00:00",
     "name": "野本館跡",
-    "nextCheck": "2026-12-10T06:15:11+00:00",
+    "nextCheck": "2026-12-10T22:21:56+00:00",
     "observations": [
       {
         "extractVersion": 2,
@@ -607,6 +607,38 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3071"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-573": {
+    "area": "東京都",
+    "attempts": 1,
+    "id": "facility:bunka-102-573",
+    "lastChecked": "2026-12-10T21:29:12+00:00",
+    "name": "小林家住宅（東京都西多摩郡檜原村）",
+    "nextCheck": "2026-12-12T21:29:12+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "b810fbb6917705b605d40bce0c3c15f30306f0f15a1b24c226651fffc0d127be",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "date": "18世紀前半",
+          "era": "江戸中期",
+          "structure": "桁行14.8m、梁間9.3m、入母屋造、西面突出部附属、茅葺",
+          "year": "1701-1800"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/573",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/573"
       }
     ],
     "status": "licensed_candidate"

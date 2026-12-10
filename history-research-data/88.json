@@ -662,6 +662,61 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-102-648": {
+    "area": "新潟県",
+    "attempts": 1,
+    "id": "facility:bunka-102-648",
+    "lastChecked": "2026-12-10T21:30:23+00:00",
+    "name": "旧笹川家住宅（新潟県西蒲原郡味方村） 居室部",
+    "nextCheck": "2026-12-12T21:30:23+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "bd26a8669f6d4680226ac6b42110e803cf872630aaa3fce76fda8eacaf1ecf25",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "屋敷は東西約一五〇m、南北約一〇〇mのほぼ長方形で、表座敷及び台所と居室部のほか、表門や土蔵など多くの附属屋が残されており(七棟が重文)、庭園や周囲の土塁、堀に至るまでよく旧状を保っている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "屋敷は東西約一五〇m、南北約一〇〇mのほぼ長方形で、表座敷及び台所と居室部のほか、表門や土蔵など多くの附属屋が残されており(七棟が重文)、庭園や周囲の土塁、堀に至るまでよく旧状を保っている。"
+        ],
+        "officialFields": {
+          "building": "居室部",
+          "date": "文政4",
+          "era": "江戸後期",
+          "structure": "桁行26.5m、梁間13.0m、寄棟造、東西南各面庇付、南面突出部及び 北面炊事場附属、銅板葺、表座敷及び台所間取合部を含む、 寝室中門 桁行14.6m、梁間7.4m、二階建、南面入母屋造、北面切妻造、 東南各面庇付、銅板及び桟瓦葺、東面仏間附属",
+          "year": "1821"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/648",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/648"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003589": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003589",
+    "lastChecked": "2026-12-10T21:42:29+00:00",
+    "name": "小鹿田焼の里",
+    "nextCheck": "2026-12-10T22:42:29+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003589",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003589"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:bunka-401-00003706": {
     "area": "愛媛県",
     "attempts": 0,
@@ -1183,19 +1238,13 @@
   },
   "facility:nihonisan-998": {
     "area": "神奈川県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:nihonisan-998",
-    "lastChecked": "2026-12-09T14:44:43+00:00",
+    "lastChecked": "2026-12-10T21:21:58+00:00",
     "name": "寿福寺",
-    "nextCheck": "2026-12-09T15:44:43+00:00",
+    "nextCheck": "2026-12-14T21:21:58+00:00",
     "observations": [
-      {
-        "reason": "ValueError: robots or robots unavailable",
-        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1861/",
-        "status": "unavailable",
-        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1861/"
-      },
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%AF%BF%E7%A6%8F%E5%AF%BA",
         "credit": "日本語版Wikipedia「寿福寺」の執筆者（CC BY-SA 4.0・抜粋・機械編集）",
@@ -1229,6 +1278,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111423071"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: robots or robots unavailable",
+        "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1861/",
+        "status": "access_restricted",
+        "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1861/"
       }
     ],
     "status": "licensed_candidate",

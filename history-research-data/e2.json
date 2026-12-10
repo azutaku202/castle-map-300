@@ -241,12 +241,12 @@
   },
   "castle:dir-JMH-372013-0009": {
     "area": "香川県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-372013-0009",
-    "lastChecked": "2026-12-09T15:01:36+00:00",
+    "lastChecked": "2026-12-10T21:22:22+00:00",
     "name": "前田城跡",
-    "nextCheck": "2026-12-09T16:01:36+00:00",
+    "nextCheck": "2026-12-26T21:22:22+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -264,10 +264,13 @@
         "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/shiteibunkazai/shiseki/index.html"
       },
       {
+        "digest": "7063281bda6e5806278970bb5209bcb0866dd3d47053d05ac4ebed014b8f55f3",
         "extractVersion": 2,
-        "reason": "TimeoutError: The read operation timed out",
+        "kind": "official",
         "requestedUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/shiteibunkazai/shiseki/maedajoato.html",
-        "status": "unavailable",
+        "status": "reference_found",
+        "structuredEvents": [],
+        "title": "前田城跡｜高松市",
         "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/shiteibunkazai/shiseki/maedajoato.html"
       }
     ],
@@ -481,6 +484,142 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2592"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-3662": {
+    "area": "沖縄県",
+    "attempts": 1,
+    "id": "facility:bunka-102-3662",
+    "lastChecked": "2026-12-10T21:22:47+00:00",
+    "name": "中村家住宅(沖縄県中頭郡北中城村) 籾倉",
+    "nextCheck": "2026-12-12T21:22:47+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "346204f1ebb6736da1fba085fbdcb512f162f7469bfed2371768cefd6c7dd7a5",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "沖縄本島における豪農の住宅で、南向きの緩い傾斜地を削って背側面の三方に石垣を積み、正面に石牆を築いた敷地には、主屋をはじめあさぎ、前の屋、籾倉、ふーるの附属屋(いずれも重文)など屋敷構え一式がそっくり残されている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "沖縄本島における豪農の住宅で、南向きの緩い傾斜地を削って背側面の三方に石垣を積み、正面に石牆を築いた敷地には、主屋をはじめあさぎ、前の屋、籾倉、ふーるの附属屋(いずれも重文)など屋敷構え一式がそっくり残されている。"
+        ],
+        "officialFields": {
+          "building": "籾倉",
+          "date": "明治",
+          "era": "明治",
+          "structure": "桁行4.8m、梁間3.9m、高倉、寄棟造、本瓦葺",
+          "year": "1868-1911"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/3662",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3662"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-381": {
+    "area": "栃木県",
+    "attempts": 1,
+    "id": "facility:bunka-102-381",
+    "lastChecked": "2026-12-10T21:25:50+00:00",
+    "name": "荒井家住宅（栃木県矢板市立足） 主屋",
+    "nextCheck": "2026-12-12T21:25:50+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "fec4dd54512553aa0aebcffcc35b05dc2b1f8b2ad99b698502dc33d03d481c87",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "主屋",
+          "date": "18世紀後半",
+          "era": "江戸後期",
+          "structure": "桁行24.2m、梁間10.3m、寄棟造、茅葺",
+          "year": "1701-1800"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/381",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/381"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-707": {
+    "area": "富山県",
+    "attempts": 1,
+    "id": "facility:bunka-102-707",
+    "lastChecked": "2026-12-10T21:32:06+00:00",
+    "name": "旧森家住宅 北土蔵",
+    "nextCheck": "2026-12-12T21:32:06+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "e4b93ce7ac4d01708a34029c47eb69ae127968dd2c082568698078072e073911",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "北土蔵",
+          "date": "明治11",
+          "era": "明治",
+          "structure": "土蔵造、建築面積38.89m2、二階建、桟瓦葺",
+          "year": "1878"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/707",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/707"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-102-928": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-102-928",
+    "lastChecked": "2026-12-10T21:35:22+00:00",
+    "name": "馬場家住宅（長野県松本市内田） 表門及び左右長屋",
+    "nextCheck": "2026-12-12T21:35:22+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "8907395aa233d507b3b7a318da2573de6727df07d5d912fb3f8f34480351aa0a",
+        "extractVersion": 2,
+        "historyEvidence": [],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {
+          "building": "表門及び左右長屋",
+          "date": "安政6",
+          "era": "江戸末期",
+          "structure": "桁行19.9m、梁間3.7m、切妻造、中央部切り上げ、桟瓦葺、 左右屋根塀附属",
+          "year": "1859"
+        },
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": true,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/102/928",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/928"
       }
     ],
     "status": "licensed_candidate"
@@ -705,12 +844,12 @@
   },
   "facility:hk-directory-20261209-071": {
     "area": "北海道",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-071",
-    "lastChecked": "2026-12-10T05:15:10+00:00",
+    "lastChecked": "2026-12-10T21:21:53+00:00",
     "name": "天塩川歴史資料館",
-    "nextCheck": "2026-12-10T06:15:10+00:00",
+    "nextCheck": "2026-12-10T22:21:53+00:00",
     "observations": [
       {
         "discovered": [],
@@ -731,12 +870,12 @@
   },
   "facility:hk-directory-20261209-082": {
     "area": "北海道",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "facility:hk-directory-20261209-082",
-    "lastChecked": "2026-12-09T14:57:31+00:00",
+    "lastChecked": "2026-12-10T21:21:53+00:00",
     "name": "美幌博物館",
-    "nextCheck": "2026-12-09T15:57:31+00:00",
+    "nextCheck": "2026-12-10T22:21:53+00:00",
     "observations": [
       {
         "discovered": [],

@@ -876,9 +876,11 @@
   },
   "facility:bunka-401-00003493": {
     "area": "京都府",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-00003493",
+    "lastChecked": "2026-12-10T21:41:21+00:00",
     "name": "雲原砂防関連施設群",
+    "nextCheck": "2026-12-10T22:41:21+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E9%9B%B2%E5%8E%9F%E7%A0%82%E9%98%B2%E9%96%A2%E9%80%A3%E6%96%BD%E8%A8%AD%E7%BE%A4",
@@ -904,10 +906,35 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110765441"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003493",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003493"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00003694": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003694",
+    "lastChecked": "2026-12-10T21:43:46+00:00",
+    "name": "高島市針江・霜降の水辺景観",
+    "nextCheck": "2026-12-10T22:43:46+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003694",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003694"
+      }
+    ],
+    "status": "retry"
   },
   "facility:bunka-401-00003819": {
     "area": "山口県",
@@ -1315,21 +1342,22 @@
   },
   "facility:reg-20261209-tatebayashi-akimoto": {
     "area": "群馬県",
-    "attempts": 1,
+    "attempts": 2,
     "bulkWikiTitles": [],
     "id": "facility:reg-20261209-tatebayashi-akimoto",
-    "lastChecked": "2026-12-09T14:44:56+00:00",
+    "lastChecked": "2026-12-10T21:21:58+00:00",
     "name": "旧秋元別邸",
-    "nextCheck": "2026-12-09T15:44:56+00:00",
+    "nextCheck": "2026-12-14T21:21:58+00:00",
     "observations": [
       {
+        "extractVersion": 2,
         "reason": "ValueError: robots or robots unavailable",
         "requestedUrl": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4181/",
-        "status": "unavailable",
+        "status": "access_restricted",
         "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4181/"
       }
     ],
-    "status": "retry",
+    "status": "access_restricted",
     "wikidataChecked": false
   }
 }
