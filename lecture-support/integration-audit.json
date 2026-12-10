@@ -1,33 +1,12 @@
 {
-  "base": "4270bd852da7c9aa7546fbc128255d3ed70d4299",
-  "version": "10.2.32",
-  "authored": 62,
-  "figures": 62,
+  "base": "580af8c32e018b95c291ec9f7e2c0141f84faa2d",
+  "version": "10.2.34",
+  "authored": 72,
+  "figures": 72,
   "atlas": 19,
-  "atlasIds": [
-    "goryokaku-shape",
-    "hirosaki-keep-years",
-    "hirosaki-six",
-    "tagajo-four",
-    "tagajo-government",
-    "mito-succession",
-    "mito-terrace",
-    "kanayama-changes",
-    "kanayama-ridges",
-    "hachioji-zones",
-    "matsumoto-buildings",
-    "matsumoto-levels",
-    "osaka-timeline",
-    "osaka-layers",
-    "himeji-connect",
-    "takamatsu-succession",
-    "takamatsu-water",
-    "yuzuki-zones",
-    "shuri-restoration"
-  ],
-  "scenes": 1012,
+  "scenes": 910,
   "lectures": 179,
-  "cues": 2761,
+  "cues": 2735,
   "sourceBatches": [
     "lecture-support/authored-candidate.json",
     "lecture-support/editorial-batch-001-007.json",
@@ -43,9 +22,12 @@
     "lecture-support/editorial-batch-041-048.json",
     "lecture-support/editorial-batch-046-052.json",
     "lecture-support/editorial-batch-major-006.json",
-    "lecture-support/expanded-scripts.json"
+    "lecture-support/expanded-scripts.json",
+    "lecture-support/editorial-batch-049-058.json",
+    "lecture-support/editorial-batch-053-058.json",
+    "lecture-support/editorial-batch-chugoku-005.json"
   ],
-  "sourceCommit": "68fee3032f75fc14641257ca64c457dc01d7799d",
+  "sourceCommit": "580af8c32e018b95c291ec9f7e2c0141f84faa2d",
   "estimatedSeconds": [
     224,
     345
@@ -128,10 +110,18 @@
       227
     ],
     [
+      57,
+      236
+    ],
+    [
       59,
       237
+    ],
+    [
+      68,
+      239
     ]
   ],
-  "selectionPolicy": "prefer source-reviewed candidate (current notices separated), then source-reviewed, then source-informed; ties prefer more references then longer text. Originals retained.",
-  "alternatives": 21
+  "selectionPolicy": "prefer source-reviewed candidate (current notices separated), then source-reviewed, then source-informed; ties prefer more references then longer text. Originals retained.; later additions preserve the verified release narration for overlapping castles, new castles prefer source-reviewed status, reference count and length.",
+  "alternatives": 28
 }
