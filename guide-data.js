@@ -365,3 +365,156 @@ Object.assign(window.CASTLE_GUIDE_ADDITIONS,{"site-kawagoe-yakata":{"timeline":[
 Object.assign(window.CASTLE_GUIDE_ADDITIONS,{"site-shiraoi-jinya":{"timeline":[["1856年","仙台藩が北方警備の元陣屋を白老に築く。"]],"timelineSource":"https://www.town.shiraoi.hokkaido.jp/docs/page2013012200588.html","checked":"2026-12-09","visitStatus":"史跡内の発掘調査規制・冬季の設備閉鎖について町の案内を確認。","visitStatusSource":"https://www.town.shiraoi.hokkaido.jp/edu/29"},"site-hanazawa":{"timeline":[["1457年","『新羅之記録』によればコシャマインの戦いで花沢館を守った。"]],"timelineSource":"https://www.kaminokuni.jp/?page_id=105","checked":"2026-12-09"},"site-suzaki":{"timeline":[["1457年","『新羅之記録』は武田信広による築館を伝える。"]],"timelineSource":"https://www.kaminokuni.jp/?page_id=107","checked":"2026-12-09"}});
 
 Object.assign(window.CASTLE_GUIDE_ADDITIONS,{"site-gochaku":{"timeline":[["16世紀後半","羽柴秀吉の播磨侵攻に伴い落城したとされる。"]],"timelineSource":"https://www.city.himeji.lg.jp/maibun-center/0000008424.html","checked":"2026-12-09"},"site-makabe":{"timeline":[["1994年","国史跡に指定された。"]],"timelineSource":"https://www.city.sakuragawa.lg.jp/page/page000497.html","checked":"2026-12-09"},"site-hoshigajo":{"timeline":[["1972年","県史跡に指定された。"]],"timelineSource":"https://www.town.shodoshima.lg.jp/gyousei/kosodate_kyoiku/bunkazai/1/5935.html","checked":"2026-12-09"}});
+
+// Field-level, individually sourced visit information, 2026-12-10. Preserve unrelated fields.
+for (const [id, entry] of Object.entries({
+  "29": {
+    "visitDuration": "天守内の観覧：約45〜60分（平均）",
+    "visitDurationSource": "https://www.city.matsumoto.nagano.jp/soshiki/135/4118.html",
+    "visitDurationNote": "本丸庭園や混雑時の入場待ちは別。",
+    "visitDurationChecked": "2026-12-10",
+    "terrain": "天守内は約140段の急な階段のみ（最大傾斜約61度）。",
+    "terrainSource": "https://www.city.matsumoto.nagano.jp/soshiki/135/4118.html",
+    "visitStatus": "埋橋側の埋門入口は整備のため閉鎖中。混雑時は本丸庭園内に立入禁止箇所あり。",
+    "visitStatusSource": "https://www.city.matsumoto.nagano.jp/soshiki/135/4118.html",
+    "visitStatusChecked": "2026-12-10"
+  },
+  "36": {
+    "newRestriction": {
+      "start": "2026-08-01",
+      "end": "2027-11-30",
+      "kind": "restriction",
+      "precision": "month",
+      "text": "天守修理に伴う周辺の立入制限（2027年11月までの予定）。バリケード内へ入らない。2027年9月以降の足場解体時に範囲変更予定。",
+      "source": "https://www.city.fukui-sakai.lg.jp/bunka/tensyusyuuri_kisei_202605.html"
+    }
+  },
+  "42": {
+    "visitDuration": "城・御殿・二の丸美術館・城下の史跡を巡る市のコース：約120分",
+    "visitDurationSource": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/7895.html",
+    "visitDurationNote": "城内だけの見学時間ではなく、周辺の散策も含む。",
+    "visitDurationChecked": "2026-12-10"
+  },
+  "43": {
+    "visitDuration": "城内見学：約30〜40分",
+    "visitDurationSource": "https://inuyama-castle.jp/faq/",
+    "visitDurationNote": "休日・観光シーズンには登閣まで1時間以上待つ場合あり。",
+    "visitDurationChecked": "2026-12-10",
+    "fee": "一般1,000円、小中学生200円、幼児無料。",
+    "feeSource": "https://inuyama-castle.jp/guidance/",
+    "feeChecked": "2026-12-10"
+  },
+  "44": {
+    "visitDuration": "本丸御殿を含む城内見学：約60〜90分",
+    "visitDurationSource": "https://www.nagoyajo.city.nagoya.jp/info/",
+    "visitDurationNote": "公式の散策コースは60・90・120・150分。",
+    "visitDurationChecked": "2026-12-10"
+  },
+  "50": {
+    "visitDuration": "表門から天守を見て戻る最短の見学：1時間弱",
+    "visitDurationSource": "https://hikonecastle.com/",
+    "visitDurationNote": "表門〜天守は往復約20分、天守内は約15〜20分。",
+    "visitDurationChecked": "2026-12-10",
+    "terrain": "有料エリア入口から天守まで約50mの高低差。坂・石段と天守内の急で狭い階段がある。",
+    "terrainSource": "https://www.city.hikone.lg.jp/kanko/rekishi/9/3_1/7607.html"
+  },
+  "53": {
+    "visitDuration": "早回り約60分／標準約120分／充実約150分",
+    "visitDurationSource": "https://nijo-jocastle.city.kyoto.lg.jp/guide/model_course/",
+    "visitDurationNote": "城内のモデルコース。公開範囲や予約条件によって選択する。",
+    "visitDurationChecked": "2026-12-10"
+  },
+  "54": {
+    "visitDuration": "天守閣の博物館：約50〜60分、じっくり見るなら約90分",
+    "visitDurationSource": "https://www.osakacastle.net/question/",
+    "visitDurationNote": "公園散策や天守閣までの移動・待ち時間は別。",
+    "visitDurationChecked": "2026-12-10"
+  },
+  "59": {
+    "visitDuration": "城内全体：約90〜120分（混雑がない場合）",
+    "visitDurationSource": "https://www.city.himeji.lg.jp/faq/faq_detail.php?frmId=241",
+    "visitDurationNote": "桜・大型連休には2〜3時間程度の待ち時間が生じる場合あり。",
+    "visitDurationChecked": "2026-12-10"
+  },
+  "64": {
+    "visitDuration": "大手前から天守登閣・大手前へ戻る：約40〜50分",
+    "visitDurationSource": "https://www.matsue-castle.jp/faq/index",
+    "visitDurationNote": "城内の基本コース。",
+    "visitDurationChecked": "2026-12-10"
+  },
+  "68": {
+    "visitDuration": "ふいご峠から天守への往復徒歩と見学：約120分",
+    "visitDurationSource": "https://www.bitchumatsuyamacastle.jp/guide/",
+    "visitDurationNote": "城下や備中高梁駅からふいご峠までの移動は別。",
+    "visitDurationChecked": "2026-12-10",
+    "terrain": "ふいご峠からも天守へ山道を徒歩約20分。城まちステーションから徒歩約50分。",
+    "terrainSource": "https://www.bitchumatsuyamacastle.jp/guide/"
+  },
+  "70": {
+    "visitDuration": "天守内展示：約50〜60分、じっくり見るなら約90分",
+    "visitDurationSource": "https://okayama-castle.jp/faq/",
+    "visitDurationNote": "城外・公園の散策時間は別。",
+    "visitDurationChecked": "2026-12-10",
+    "terrain": "天守への道には階段がある。館内は地下1階〜4階までエレベーター、5・6階は階段。",
+    "terrainSource": "https://okayama-castle.jp/faq/"
+  },
+  "77": {
+    "fee": "玉藻公園：一般300円、18歳未満・高校生等は無料（適用条件は公式案内）。",
+    "feeSource": "https://www.my-kagawa.jp/point/285",
+    "feeChecked": "2026-12-10"
+  },
+  "78": {
+    "fee": "天守：大人400円、中学生以下無料。大手一の門内部は無料。",
+    "feeSource": "https://www.city.marugame.lg.jp/site/castle/7454.html",
+    "feeChecked": "2026-12-10",
+    "terrain": "大手門から天守まで徒歩で片道約20分。",
+    "terrainSource": "https://www.city.marugame.lg.jp/site/castle/8645.html"
+  },
+  "81": {
+    "visitDuration": "東雲口駅舎から往復ロープウェイと天守見学：約90分",
+    "visitDurationSource": "https://www.matsuyamajo.jp/guide/qa.html",
+    "visitDurationNote": "徒歩のみの登城とは異なる。",
+    "visitDurationChecked": "2026-12-10",
+    "terrain": "山頂駅から天守入口へ徒歩約10分。天守内部にエレベーターなし、急な階段あり。",
+    "terrainSource": "https://www.matsuyamajo.jp/guide/qa.html"
+  },
+  "83": {
+    "hours": "天守：3〜10月9:00〜17:00、11〜2月9:00〜16:00。",
+    "closed": "原則無休（荒天時は臨時閉城の場合あり）。",
+    "fee": "天守：大人200円、高校生以下無料、65歳以上160円（証明等の条件は公式案内）。",
+    "feeSource": "https://www.city.uwajima.ehime.jp/site/uwajima-jo/ujouannnai3.html",
+    "feeChecked": "2026-12-10"
+  },
+  "84": {
+    "visitDuration": "城の見学：約60分",
+    "visitDurationSource": "https://kochipark.jp/kochijyo/faq/",
+    "visitDurationNote": "駐車場からの往復移動は別。",
+    "visitDurationChecked": "2026-12-10",
+    "terrain": "追手門から本丸まで158段、天守内部40段の階段。天守・本丸御殿内にトイレはない。",
+    "terrainSource": "https://kochipark.jp/kochijyo/faq/"
+  },
+  "92": {
+    "visitDuration": "熊本城の見学：約90分／わくわく座も含むコース：約120分",
+    "visitDurationSource": "https://castle.kumamoto-guide.jp/info/modelroute/wakuwaku.html",
+    "visitDurationNote": "復旧工事中の公開コース。",
+    "visitDurationChecked": "2026-12-10",
+    "visitStatus": "復旧工事中。特別公開で指定された見学通路を利用し、工事区域には立ち入らない。",
+    "visitStatusSource": "https://castle.kumamoto-guide.jp/info/",
+    "visitStatusChecked": "2026-12-10"
+  },
+  "100": {
+    "visitDuration": "首里杜館から正殿内部を含めた全体：約90〜120分",
+    "visitDurationSource": "https://oki-park.jp/shurijo/ticket_guide/",
+    "visitDurationNote": "正殿内観覧には日時指定予約が必要。首里駅〜首里杜館は別。",
+    "visitDurationChecked": "2026-12-10",
+    "visitStatus": "正殿内観覧は日時指定予約制。正殿内部以外の有料区域は別の利用条件。",
+    "visitStatusSource": "https://oki-park.jp/shurijo/ticket_guide/",
+    "visitStatusChecked": "2026-12-10"
+  }
+})) {
+ const old = window.CASTLE_GUIDE_ADDITIONS[id] || {};
+ const {newRestriction, ...facts} = entry;
+ const next = {...old, ...facts};
+ if (newRestriction) next.temporary = [...(old.temporary || []).filter(x => x.source !== newRestriction.source || x.kind !== newRestriction.kind), newRestriction];
+ window.CASTLE_GUIDE_ADDITIONS[id] = next;
+}
