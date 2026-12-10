@@ -387,7 +387,7 @@ function sharedVisit(root,c,facility=false,expanded=false){
  const model=visitGuideModel(c,facility);if(!model)return;
  const b=model.bear,a=facility?{}:A[c.id]||{},d=facility?c:data(c),view=window.CASTLE_VISIT_GUIDE.compactVisit(model);
  const card=el('section',null,'shared-visit-card');card.append(el('h3','訪問・安全情報（全レベル共通）'));
- if(b){const box=el('section',null,'bear-status-card');box.dataset.bearStatus=b.status;box.append(el('small','熊の出没情報'),el('strong',b.label),el('p',b.text),el('small','参照資料の確認日：'+b.checked+'／最新の現地状況は別途確認','guide-note'));const sources=el('div',null,'bear-source-links');for(const [i,u] of [...new Set(b.sources)].entries())link(sources,i===0?'公式情報・出典 ↗':'関連公式情報 '+(i+1)+' ↗',u);box.append(sources);const fold=el('details',null,'bear-guidance');fold.append(el('summary','クマ対策・遭遇時の注意'),el('p',b.guidance));box.append(fold);card.append(box);}
+ if(b){const box=el('section',null,'bear-status-card');box.dataset.bearStatus=b.status;box.append(el('strong','クマ：'+compactBearLabel(b)));visitFold(box,'確認日・公式情報',body=>{body.append(el('p',b.text),el('small','確認日：'+b.checked,'guide-note'));for(const [i,u] of [...new Set(b.sources||[])].entries())link(body,i?'関連情報 ↗':'公式情報 ↗',u);if(b.guidance)body.append(el('p',b.guidance));});card.append(box);}
  if(view.urgent||a.visitStatus){const box=el('section',null,'visit-critical');box.append(el('strong','通行規制・公開制限'),el('p',[...new Set([view.urgent?.value,a.visitStatus].filter(Boolean))].join('\n')));for(const u of [...new Set([...(view.urgent?.sources||[]),a.visitStatusSource].filter(Boolean))])link(box,'公式案内 ↗',u);card.append(box);}
  else if(view.uncertainPublic)card.append(el('p','公開範囲未確認。許可された場所のみ見学。','visit-public-caution'));
  const facts=el('dl',null,'level-facts');
@@ -585,6 +585,7 @@ function editorialRelated(root,c){
 }
 /* CASTLE_EDITORIAL_END */
 
+const compactBearLabel=b=>({reported:'出没報告あり',management_notice:'注意情報あり',closure_notice:'立入禁止案内あり',outside_regular_range:'通常分布域外',nearby_report:'周辺で出没報告あり',regional:'地点の出没未確認',unknown:'出没情報未確認'}[b.status]||'出没情報未確認');
 function detailSafety(root,c,facility=false,full=false){
  const model=visitGuideModel(c,facility);if(!model)return;
  const b=model.bear,a=facility?{}:A[c.id]||{},view=window.CASTLE_VISIT_GUIDE.compactVisit(model);
@@ -592,10 +593,10 @@ function detailSafety(root,c,facility=false,full=false){
  if(!full&&urgent.length&&!facility){const warn=el('section',null,'visit-critical detail-compact-alert');warn.append(el('strong','見学・通行上の注意'),el('p',urgent.join(' ／ ')));for(const u of [...new Set([...(view.urgent?.sources||[]),a.visitStatusSource].filter(Boolean))])link(warn,'公式情報 ↗',u);root.append(warn);}
  if(!b)return;
  const warning=['reported','management_notice','closure_notice'].includes(b.status);
- if(!full&&!warning)return;
+ // Keep one compact status for every site; no blanket regional risk claims.
  const render=body=>{body.append(el('p',b.text),el('small','資料確認日：'+b.checked+'／最新情報は公式案内で確認','guide-note'));for(const [i,u] of [...new Set(b.sources||[])].entries())link(body,i?'関連公式情報 ↗':'公式情報・出典 ↗',u);if(b.guidance)visitFold(body,'クマ対策・遭遇時の注意',x=>x.append(el('p',b.guidance)));};
- const card=el('section',null,'bear-status-card detail-compact-alert');card.dataset.bearStatus=b.status;card.append(el('strong','熊の出没情報：'+b.label));
- if(full&&warning)render(card);else visitFold(card,full?'根拠・安全対策':'確認日・公式情報を見る',render);
+ const card=el('section',null,'bear-status-card detail-compact-alert');card.dataset.bearStatus=b.status;card.append(el('strong','クマ：'+compactBearLabel(b)));
+ visitFold(card,'確認日・公式情報',render);
  root.append(card);
 }
 function detailPhoto(root,c){
@@ -607,7 +608,7 @@ function overview(root,c,select){
  detailPhoto(root,c);
  const model=visitGuideModel(c,false);
  if(model){const view=window.CASTLE_VISIT_GUIDE.compactVisit(model),summary=el('section',null,'detail-overview-summary');quickVisitSummary(summary,c,false,view);if(view.uncertainPublic)note(summary,'公開範囲未確認。許可された場所のみ見学。');else if(!view.urgent&&view.restricted?.status==='reference')note(summary,view.restricted.value);root.append(summary);}
- const actions=el('div',null,'guide-purpose-grid detail-shortcuts');for(const [key,title,sub] of [['traffic','行き方','交通・料金・公開時間'],['hist','歴史を読む','人物・歴史年表'],['record','訪問記録','御城印・スタンプ']]){const b=button('',()=>select(key));b.append(el('strong',title),el('small',sub));actions.append(b);}root.append(actions);
+ const actions=el('div',null,'guide-purpose-grid detail-shortcuts');for(const [key,title,sub] of [['traffic','行き方','交通・料金・公開時間'],['hist','歴史を読む','人物・歴史年表'],['photos','写真・昔と今','画像・古写真・史料'],['record','訪問記録','御城印・スタンプ']]){const b=button('',()=>select(key));b.append(el('strong',title),el('small',sub));actions.append(b);}root.append(actions);
  root.append(el('h3','城の基本情報','guide-section-heading'));const info=el('dl',null,'guide-facts');
  field(info,'所在地',a.address||d.address||c.address||h.heritage?.address||c.area);
  field(info,'城の種類',a.kind||c.kind);field(info,'築城・改修年代',h.catalog?.years);field(info,'主な城主・勢力',h.owners||h.catalog?.founder,c);root.append(info);
