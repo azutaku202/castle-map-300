@@ -55,3 +55,6 @@
 .wiki-image-dialog-head strong{overflow-wrap:anywhere;min-width:0}
 .wiki-image-dialog-head button{flex:none;min-height:44px}
 .wiki-image-dialog img{display:block;max-width:100%;max-height:72dvh;object-fit:contain;margin:auto}
+
+/* Preview loading, error recovery and local-image visibility. */
+.ed-photo-area .wiki-photo-image{display:block;min-width:0}.ed-photo-area .wiki-photo img{display:block;max-width:100%;width:100%;height:auto;min-height:1px;object-fit:contain}.ed-photo-area .wiki-image-error{display:block;padding:14px;line-height:1.6;background:var(--surface);border-radius:10px}.ed-photo-preview .ed-note{display:block;margin:6px 0;overflow-wrap:anywhere}.ed-photo-preview>.wiki-btn:not([hidden]){display:block;width:100%;min-height:44px;margin-top:6px}.ed-photo-preview>[hidden]{display:none!important}
