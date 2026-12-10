@@ -17,13 +17,13 @@ jobs:
   render:
     if: github.repository == 'azutaku202/castle-map-300' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 350
     strategy:
       fail-fast: false
-      max-parallel: 8
+      max-parallel: 10
       matrix:
-        narrator: [metan, tsumugi, himari, kuro, sora, kotaro, akashi, sourin, usagi]
-        part: [0, 1, 2, 3, 4, 5, 6, 7]
+        narrator: ["himari","kuro","sora","kotaro","akashi","sourin","usagi","vv-10","vv-107","vv-108","vv-109","vv-118","metan","tsumugi","vv-100","vv-113","vv-122","vv-127","vv-21","vv-23","vv-42","vv-43","vv-46","vv-47","vv-51","vv-54","vv-55","vv-58","vv-67","vv-68","vv-69","vv-74","vv-9","vv-94","vv-99","vv-0","vv-1","vv-101","vv-110","vv-111","vv-112","vv-114","vv-115","vv-116","vv-117","vv-119","vv-120","vv-121","vv-123","vv-124","vv-125","vv-126","vv-15","vv-17","vv-18","vv-19","vv-22","vv-24","vv-25","vv-26","vv-32","vv-33","vv-34","vv-35","vv-36","vv-37","vv-38","vv-39","vv-4","vv-40","vv-41","vv-44","vv-45","vv-48","vv-49","vv-5","vv-50","vv-56","vv-57","vv-59","vv-6","vv-60","vv-62","vv-63","vv-64","vv-65","vv-7","vv-70","vv-71","vv-72","vv-73","vv-75","vv-76","vv-95","vv-96","vv-97","vv-98"]
+        part: [0, 1]
     env:
       VOICE_NARRATOR: ${{ matrix.narrator }}
     steps:
@@ -59,7 +59,16 @@ jobs:
           done
           docker logs --tail 100 voicevox
           exit 1
-      - name: Generate and measure the selected narrator's audio
-        run: node tools/lecture-voice-build.cjs "$RUNNER_TEMP/voice-output" "${{ matrix.part }}" 8
-      - name: Publish verified recordings independently of other narrators
-        run: node tools/lecture-voice-publish.cjs "$RUNNER_TEMP/voice-output/packs" "${{ matrix.part }}" 8
+      - name: Generate and publish verified batches incrementally
+        shell: bash
+        env:
+          VOICE_BATCH_SIZE: '6'
+          VOICE_PART: ${{ matrix.part }}
+        run: |
+          set -euo pipefail
+          count=$(node -e 'const {inventory}=require("./tools/lecture-voice-build.cjs"); console.log(Math.ceil(inventory().filter((_,i)=>i%2===Number(process.env.VOICE_PART)).length/Number(process.env.VOICE_BATCH_SIZE)))')
+          for ((batch=0; batch<count; batch++)); do
+            export VOICE_BATCH_INDEX="$batch"
+            node tools/lecture-voice-build.cjs "$RUNNER_TEMP/voice-output" "$VOICE_PART" 2
+            node tools/lecture-voice-publish.cjs "$RUNNER_TEMP/voice-output/packs" "$VOICE_PART" 2
+          done

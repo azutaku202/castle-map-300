@@ -20,6 +20,8 @@ jobs:
           node prefecture-regression.cjs
       - name: Verify release and count missing castle information
         run: |
+          node lecture-pronunciation-regression.cjs
+          node lesson-scene-bgm-regression.cjs
           node regression.cjs
           node travel-prep-regression.cjs
           node audit.cjs --export

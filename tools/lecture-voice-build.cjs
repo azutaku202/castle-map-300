@@ -19,12 +19,13 @@ function inventory(){
  for(const x of all){x.texts=x.frames.filter(f=>f.text.trim()).flatMap(f=>{const parts=v.captionChunks(f.text);if(parts.join('')!==f.text||parts.some(p=>Array.from(p).length>86))throw Error('Caption loss '+x.key);return parts});if(!x.texts.length)throw Error('Empty lecture '+x.key);for(const t of x.texts){const p=v.lectureCaptionPages(t,32);if(p.map(s=>s.text).join('')!==t||p.some(s=>Array.from(s.text).length>32)||Math.abs(p.at(-1).to-1)>1e-9)throw Error('Display caption loss '+x.key)}x.speech=v.lectureSpeechTexts(x.texts,x.dictionary);x.signature=hash(v.lectureVoiceInput(PROFILE,x.texts,x.speech));delete x.frames;delete x.dictionary}
  return all;
 }
+function partitionItems(all,part,total){let items=all.filter((_,i)=>i%total===part);const size=Number(process.env.VOICE_BATCH_SIZE||0),batch=Number(process.env.VOICE_BATCH_INDEX||0);if(size>0){if(!Number.isInteger(size)||size>30||!Number.isInteger(batch)||batch<0)throw Error('Invalid voice batch');const rank=x=>x.key.startsWith('battle-')?0:x.key.startsWith('course-')?1:2;items=items.sort((a,b)=>rank(a)-rank(b)||a.texts.length-b.texts.length||a.key.localeCompare(b.key));items=items.slice(batch*size,(batch+1)*size)}return items}
 async function request(url,opts={}){const res=await fetch(url,{...opts,signal:AbortSignal.timeout(120000)});if(!res.ok)throw Error('VOICEVOX '+res.status+' '+url);return res}
 async function render({output,part=0,total=1,api='http://127.0.0.1:50021'}){
  if(NARRATOR.reviewRequired)throw Error('Confirm individual voice terms and update the narrator profile before rendering: '+NARRATOR.name);
  const all=inventory(),speakers=await (await request(api+'/speakers')).json(),z=speakers.find(x=>x.name===NARRATOR.name),style=z?.styles.find(x=>x.name===NARRATOR.style);if(!Number.isInteger(style?.id))throw Error('VOICEVOX speaker/style unavailable: '+NARRATOR.name+' / '+NARRATOR.style);
  const engine=await (await request(api+'/version')).json(),packs=path.join(output,'packs'),scratch=path.join(output,'.tmp');fs.mkdirSync(packs,{recursive:true});fs.mkdirSync(scratch,{recursive:true});
- const index=all.filter((_,i)=>i%total===part);let made=0,reused=0;
+ const index=partitionItems(all,part,total);if(!index.length)throw Error('Empty voice batch');let made=0,reused=0;
  for(const item of index){const name=item.key+'-'+item.signature+'.json',file=path.join(packs,name),prior=process.env.VOICE_PREVIOUS?path.join(process.env.VOICE_PREVIOUS,'packs',name):file;if(fs.existsSync(prior)){try{const p=JSON.parse(fs.readFileSync(prior,'utf8'));if(p.profile===PROFILE&&p.credit===CREDIT&&p.key===item.key&&p.signature===item.signature&&p.clips.length===item.texts.length&&p.clips.every(c=>hash(Buffer.from(c.data,'base64'))===c.sha256)){p.clips.forEach((c,i)=>{c.textSha256=hash(item.texts[i]);c.speechSha256=hash(item.speech[i])});fs.writeFileSync(file,JSON.stringify(p));reused++;continue}}catch{}}
   const queries=[];
   for(const text of item.speech){
@@ -47,4 +48,4 @@ if(require.main===module){if(process.argv[2]==='--list-speakers'){request((proce
  else if(process.argv[2]==='--selftest'){const a=inventory();console.log(JSON.stringify({lectures:a.length,castleLectures:a.filter(x=>x.key.startsWith('castle-')).length,cues:a.reduce((s,x)=>s+x.texts.length,0)},null,2))}
  else if(process.argv[2]==='--inventory'){process.stdout.write(JSON.stringify(inventory().map(({key,signature,name,texts})=>({key,signature,name,cues:texts.length})),null,2))}
  else{const output=process.argv[2],part=Number(process.argv[3]||0),total=Number(process.argv[4]||1);if(!output||!Number.isInteger(part)||!Number.isInteger(total)||part<0||part>=total)throw Error('Usage: node tools/lecture-voice-build.cjs OUTPUT [PART TOTAL]');render({output,part,total}).catch(e=>{console.error(e);process.exitCode=1})}}
-module.exports={inventory,NARRATOR,narrators};
+module.exports={inventory,partitionItems,NARRATOR,narrators};
