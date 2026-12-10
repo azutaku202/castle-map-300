@@ -1,0 +1,5153 @@
+{
+  "schema": 1,
+  "created": "2026-12-10",
+  "scope": "関ヶ原全国戦線の個別編集稿。既存台本1本改稿・新規4本",
+  "sourceAppBlob": "142d20f8215195d4adae70f0a6d7b3aecb96c983",
+  "calendar": "年月日は明示のない限り西暦年と旧暦月日。",
+  "notes": [
+    "目標尺は300字/分から計算した参考値、音声実測ではない。",
+    "地図座標は既存CASTLES・CASTLE_PREMIUM_DATAに一致した現在の代表地点だけ。その他は既存アプリで名前検索、未解決は保留。",
+    "部隊位置・進軍ルート・画像利用条件・旧国境の精密データは推測で埋めない。",
+    "実際の地図アニメーション、音声、実機再生、最終史実校閲は未完。"
+  ],
+  "lessons": [
+    {
+      "id": "sekigahara",
+      "name": "関ヶ原の戦い",
+      "period": "1598～1603年（本戦は慶長5年9月15日・旧暦）",
+      "course": "ieyasu",
+      "castles": [
+        21,
+        27,
+        39,
+        50,
+        54,
+        10,
+        12
+      ],
+      "otherCastles": [
+        "伏見城",
+        "大垣城",
+        "関ヶ原古戦場",
+        "大津城",
+        "米沢城",
+        "中津城",
+        "長谷堂城"
+      ],
+      "people": [
+        "徳川家康",
+        "石田三成",
+        "毛利輝元",
+        "宇喜多秀家",
+        "上杉景勝",
+        "徳川秀忠",
+        "真田昌幸",
+        "最上義光",
+        "直江兼続",
+        "京極高次",
+        "黒田孝高",
+        "小早川秀秋",
+        "大谷吉継",
+        "福島正則",
+        "池田輝政",
+        "井伊直政"
+      ],
+      "title": "関ヶ原の戦い―全国で進んだ政権の争い",
+      "targetSeconds": 655,
+      "dictionary": {
+        "関ヶ原": "せきがはら",
+        "石田三成": "いしだみつなり",
+        "毛利輝元": "もうりてるもと",
+        "宇喜多秀家": "うきたひでいえ",
+        "上杉景勝": "うえすぎかげかつ",
+        "小早川秀秋": "こばやかわひであき",
+        "大谷吉継": "おおたによしつぐ",
+        "徳川秀忠": "とくがわひでただ",
+        "直江兼続": "なおえかねつぐ",
+        "最上義光": "もがみよしあき",
+        "京極高次": "きょうごくたかつぐ",
+        "真田昌幸": "さなだまさゆき",
+        "真田信之": "さなだのぶゆき",
+        "大友義統": "おおともよしむね",
+        "黒田孝高": "くろだよしたか",
+        "織田秀信": "おだひでのぶ",
+        "井伊直政": "いいなおまさ",
+        "長谷堂": "はせどう",
+        "畑谷城": "はたやじょう",
+        "志村光安": "しむらみつやす",
+        "上田": "うえだ",
+        "沼田": "ぬまた",
+        "増田長盛": "ましたながもり",
+        "石垣原": "いしがきばる",
+        "木付城": "きつきじょう",
+        "減封": "げんぽう",
+        "配流": "はいる",
+        "出羽": "でわ",
+        "米沢": "よねざわ",
+        "五大老": "ごたいろう",
+        "五奉行": "ごぶぎょう"
+      },
+      "sources": [
+        [
+          "国立公文書館・関ヶ原の戦い",
+          "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+        ],
+        [
+          "国立公文書館・徳川家康年表",
+          "https://www.archives.go.jp/exhibition/digital/ieyasu/history.html"
+        ],
+        [
+          "米沢市・春日山林泉寺",
+          "https://www.city.yonezawa.yamagata.jp/category/kanko_iju/2/5130.html"
+        ],
+        [
+          "山形市・山形城と歴代の城主",
+          "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+        ],
+        [
+          "上田市・上田城の歴史",
+          "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+        ],
+        [
+          "上田城下町観光協会・上田城の歴史",
+          "https://nagano-ueda.gr.jp/ueda-jo/ueda-jjo-history/"
+        ],
+        [
+          "上田市・真田昌幸",
+          "https://museum.umic.jp/jinbutu/data/051.html"
+        ],
+        [
+          "岐阜市・岐阜城の歴代城主",
+          "https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1034742/1034737.html"
+        ],
+        [
+          "岐阜関ケ原古戦場記念館・東西進軍コース",
+          "https://sekigahara.pref.gifu.lg.jp/course-touzai/"
+        ],
+        [
+          "岐阜関ケ原古戦場記念館・関ケ原コース",
+          "https://sekigahara.pref.gifu.lg.jp/course-sekigahara/"
+        ],
+        [
+          "大津市歴史博物館・大津城の復元",
+          "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+        ],
+        [
+          "大津市歴史博物館・豊臣家臣団と大津百町／大津城の戦い",
+          "https://www.rekihaku.otsu.shiga.jp/news/osaru_wallpaper.html"
+        ],
+        [
+          "福井県史・京極高次の入国",
+          "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-03-01-04-01.htm"
+        ],
+        [
+          "山形市・長谷堂城跡",
+          "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html"
+        ],
+        [
+          "山形市観光・慶長出羽合戦",
+          "https://www.kankou.yamagata.yamagata.jp/kenbunroku/chapter1.html"
+        ],
+        [
+          "別府市・石垣原合戦",
+          "https://www1.city.beppu.oita.jp/gakusyuu/bunkazai/kassen_index.html"
+        ],
+        [
+          "岐阜関ケ原古戦場記念館・黒田長政コース",
+          "https://sekigahara.pref.gifu.lg.jp/kuroda-nagamasa/"
+        ],
+        [
+          "岐阜関ケ原古戦場記念館・研究成果論文集",
+          "https://sekigahara.pref.gifu.lg.jp/news/p6408/"
+        ],
+        [
+          "米沢市・龍師火帝の碑",
+          "https://www.city.yonezawa.yamagata.jp/soshiki/18/2/5/5/283.html"
+        ]
+      ],
+      "videos": [
+        [
+          "公式解説動画・日本語字幕付き",
+          "https://sekigahara.pref.gifu.lg.jp/news/p3525/"
+        ]
+      ],
+      "relatedLessonIds": [
+        "battle-ueda-1600",
+        "battle-otsu-1600",
+        "battle-dewa-1600",
+        "battle-ishigakibaru-1600",
+        "battle-osaka-no-jin"
+      ],
+      "narrationCharacters": 3272,
+      "frames": [
+        {
+          "sceneId": "sekigahara-01",
+          "title": "伏見城で秀吉の死、政権の継承",
+          "text": "豊臣秀吉が伏見城で死去したとき、秀頼はまだ幼少でした。秀吉の全国統一が終わって八年ほどしかたっていません。各地の大名は自分の領国と家臣団を持ち、豊臣家の命令によって軍役を負う関係にありました。秀吉個人の権威を、幼い後継者がそのまま引き継げるとは限りません。天下を誰の名で治め、誰が大名に命令を出せるのか。この問題から関ヶ原までの歴史を追いましょう。",
+          "sources": [
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ],
+            [
+              "国立公文書館・徳川家康年表",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/history.html"
+            ]
+          ],
+          "sites": [
+            "伏見城",
+            "大阪城",
+            "江戸城"
+          ],
+          "focus": [
+            54,
+            21
+          ],
+          "relatedNames": [
+            "伏見城"
+          ],
+          "visual": "power",
+          "battleState": {
+            "date": "1598年（慶長3年）",
+            "actors": [
+              "豊臣秀吉｜伏見城で死去",
+              "豊臣秀頼｜大坂を中心とする豊臣家の後継者",
+              "徳川家康｜関東に基盤を持つ五大老"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 伏見城 → 大阪城 → 江戸城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 35.18783,
+              "lon": 137.640195
+            },
+            "zoom": 6,
+            "markers": [
+              {
+                "id": "Q1196273",
+                "name": "伏見城",
+                "lat": 34.9395,
+                "lon": 135.77686,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 21,
+                "name": "江戸城",
+                "lat": 35.68832,
+                "lon": 139.75439,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1598,
+          "map": {
+            "lesson": {
+              "id": "battle-sekigahara"
+            },
+            "year": 1598
+          }
+        },
+        {
+          "sceneId": "sekigahara-02",
+          "title": "五大老・五奉行と政権内部の分裂",
+          "text": "五大老には家康、毛利輝元、前田利家、宇喜多秀家、上杉景勝がおり、五奉行には石田三成や増田長盛らがいました。ただし、五大老と五奉行を現代の議会のような固定した二つの政党と考えるのは正確ではありません。彼らはそれぞれ領地や親族関係、秀吉への奉公の経歴を持っていました。利家の死後、家康の影響力が強くなる一方、他の有力者が家康の行動に反発する状況が生まれます。三成は豊臣政権の運営を担った経験を持ち、その人脈が反家康の動きの一つの核になりました。",
+          "sources": [
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ],
+            [
+              "国立公文書館・徳川家康年表",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/history.html"
+            ]
+          ],
+          "sites": [
+            "大阪城",
+            "江戸城",
+            "会津若松城"
+          ],
+          "focus": [
+            54,
+            21,
+            12
+          ],
+          "relatedNames": [],
+          "visual": "power",
+          "battleState": {
+            "date": "1598～1599年",
+            "actors": [
+              "徳川家康｜政権内で影響力を増す",
+              "石田三成｜奉行経験と人脈",
+              "前田利家｜1599年死去",
+              "毛利輝元｜西国の有力大名"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大阪城 → 江戸城 → 会津若松城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.087559999999996,
+              "lon": 137.72786000000002
+            },
+            "zoom": 6,
+            "markers": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 21,
+                "name": "江戸城",
+                "lat": 35.68832,
+                "lon": 139.75439,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 12,
+                "name": "会津若松城",
+                "lat": 37.48778,
+                "lon": 139.92972,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "石田三成": "いしだみつなり",
+            "毛利輝元": "もうりてるもと",
+            "宇喜多秀家": "うきたひでいえ",
+            "上杉景勝": "うえすぎかげかつ",
+            "増田長盛": "ましたながもり",
+            "五大老": "ごたいろう",
+            "五奉行": "ごぶぎょう"
+          },
+          "bgmTheme": "castle-tension",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1598,
+          "map": {
+            "lesson": {
+              "id": "battle-sekigahara"
+            },
+            "year": 1598
+          }
+        },
+        {
+          "sceneId": "sekigahara-03",
+          "title": "上杉景勝と会津の緊張",
+          "text": "地図を東へ移します。上杉景勝は1598年に越後から会津へ転封され、直江兼続とともに広い領国の統治を進めていました。家康は上杉方との緊張を背景に会津へ向かう軍を動かします。ここで大切なのは、上杉軍が関ヶ原の盆地で戦ったわけではないことです。遠く離れた東北の政治と軍事の問題が、畿内の反家康勢力に行動の機会を与えました。上杉側の個々の築城や書状を、反乱の証拠と一律に決めつけないようにします。",
+          "sources": [
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ],
+            [
+              "米沢市・春日山林泉寺",
+              "https://www.city.yonezawa.yamagata.jp/category/kanko_iju/2/5130.html"
+            ],
+            [
+              "山形市・山形城と歴代の城主",
+              "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+            ]
+          ],
+          "sites": [
+            "会津若松城",
+            "江戸城",
+            "米沢城"
+          ],
+          "focus": [
+            12,
+            21
+          ],
+          "relatedNames": [
+            "米沢城"
+          ],
+          "visual": "power",
+          "battleState": {
+            "date": "1600年（慶長5年）前半",
+            "actors": [
+              "上杉景勝｜会津を本拠とする",
+              "直江兼続｜上杉氏の執政",
+              "徳川家康｜上杉方との対立"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 会津若松城 → 江戸城 → 米沢城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.798959999999994,
+              "lon": 139.92969499999998
+            },
+            "zoom": 6,
+            "markers": [
+              {
+                "id": 12,
+                "name": "会津若松城",
+                "lat": 37.48778,
+                "lon": 139.92972,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 21,
+                "name": "江戸城",
+                "lat": 35.68832,
+                "lon": 139.75439,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 109,
+                "name": "米沢城",
+                "lat": 37.9096,
+                "lon": 140.105,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "上杉景勝": "うえすぎかげかつ",
+            "直江兼続": "なおえかねつぐ"
+          },
+          "bgmTheme": "castle-tension",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600,
+          "map": {
+            "lesson": {
+              "id": "battle-sekigahara"
+            },
+            "year": 1600
+          }
+        },
+        {
+          "sceneId": "sekigahara-04",
+          "title": "畿内の反家康勢力と毛利輝元",
+          "text": "家康が東へ向かう間に、三成らは反家康の連携を進めました。毛利輝元を西軍の総大将とする体制が組まれます。輝元は大坂におり、石田三成だけが西軍全体を自由に指揮していたという理解では不十分です。宇喜多秀家、大谷吉継、小西行長らの立場も異なり、それぞれの家臣と領地がありました。豊臣秀頼その人が東軍と西軍のどちらかを率いて関ヶ原に出陣したわけでもありません。豊臣家をめぐる正統性の争いと、大名同士の軍事対立を区別します。",
+          "sources": [
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ],
+            [
+              "国立公文書館・徳川家康年表",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/history.html"
+            ]
+          ],
+          "sites": [
+            "大阪城",
+            "伏見城"
+          ],
+          "focus": [
+            54
+          ],
+          "relatedNames": [
+            "伏見城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年夏",
+            "actors": [
+              "毛利輝元｜西軍総大将",
+              "石田三成｜反家康勢力の中心の一人",
+              "宇喜多秀家｜西軍側の大名",
+              "豊臣秀頼｜大坂に存続"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大阪城 → 伏見城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 34.81342,
+              "lon": 135.65143
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": "Q1196273",
+                "name": "伏見城",
+                "lat": 34.9395,
+                "lon": 135.77686,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "石田三成": "いしだみつなり",
+            "毛利輝元": "もうりてるもと",
+            "宇喜多秀家": "うきたひでいえ",
+            "大谷吉継": "おおたによしつぐ"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "sekigahara-05",
+          "title": "東軍の西上と真田家の分裂",
+          "text": "東軍側は西へ向かいますが、その軍勢はすべて同じ道を一緒に進んだわけではありません。徳川秀忠の軍は内陸の信濃へ進み、上田城の真田昌幸・信繁父子と対立しました。一方、真田信之は家康方に属します。兄弟が別の陣営に入った事実から、家の存続だけを目的とした計画が最初からあったと断定はできません。真田氏には沼田領をめぐる徳川氏との過去の争いもありました。上田に残る城跡は、美濃だけを見ていては理解できない戦いの証拠です。",
+          "sources": [
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "上田城下町観光協会・上田城の歴史",
+              "https://nagano-ueda.gr.jp/ueda-jo/ueda-jjo-history/"
+            ],
+            [
+              "上田市・真田昌幸",
+              "https://museum.umic.jp/jinbutu/data/051.html"
+            ]
+          ],
+          "sites": [
+            "江戸城",
+            "上田城",
+            "小諸城",
+            "沼田城"
+          ],
+          "focus": [
+            21,
+            27,
+            28
+          ],
+          "relatedNames": [
+            "沼田城"
+          ],
+          "visual": "power",
+          "battleState": {
+            "date": "1600年夏～秋",
+            "actors": [
+              "徳川秀忠｜信濃方面へ",
+              "真田昌幸・信繁｜上田城で西軍方",
+              "真田信之｜東軍方"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 江戸城 → 上田城 → 小諸城 → 沼田城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.16851,
+              "lon": 138.999195
+            },
+            "zoom": 7,
+            "markers": [
+              {
+                "id": 21,
+                "name": "江戸城",
+                "lat": 35.68832,
+                "lon": 139.75439,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 28,
+                "name": "小諸城",
+                "lat": 36.32734,
+                "lon": 138.41725,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 116,
+                "name": "沼田城",
+                "lat": 36.6487,
+                "lon": 139.039,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "徳川秀忠": "とくがわひでただ",
+            "真田昌幸": "さなだまさゆき",
+            "真田信之": "さなだのぶゆき",
+            "上田": "うえだ",
+            "沼田": "ぬまた"
+          },
+          "bgmTheme": "castle-tension",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600,
+          "map": {
+            "lesson": {
+              "id": "battle-sekigahara"
+            },
+            "year": 1600
+          }
+        },
+        {
+          "sceneId": "sekigahara-06",
+          "title": "岐阜城、信長の孫と美濃の前哨戦",
+          "text": "美濃へ地図を移します。岐阜城の城主は織田秀信です。秀信は本能寺の変で死去した織田信忠の子で、織田信長の孫にあたります。幼いころの家督問題を経て、秀吉の政権下で岐阜城を与えられていました。1600年には西軍方に加わりますが、木曽川での戦いの後、福島正則・池田輝政ら東軍の攻撃を受けて降伏しました。かつて岐阜城主だった輝政が、今度はその城を攻める側になった点にも注目しましょう。美濃の拠点の喪失は西軍にとって大きな変化でした。",
+          "sources": [
+            [
+              "岐阜市・岐阜城の歴代城主",
+              "https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1034742/1034737.html"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・東西進軍コース",
+              "https://sekigahara.pref.gifu.lg.jp/course-touzai/"
+            ]
+          ],
+          "sites": [
+            "岐阜城",
+            "大垣城"
+          ],
+          "focus": [
+            39
+          ],
+          "relatedNames": [
+            "大垣城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年8月（旧暦）",
+            "actors": [
+              "織田秀信｜西軍・岐阜城",
+              "福島正則｜東軍・岐阜方面",
+              "池田輝政｜東軍・旧岐阜城主"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 岐阜城 → 大垣城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 35.397915,
+              "lon": 136.699165
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": 39,
+                "name": "岐阜城",
+                "lat": 35.43389,
+                "lon": 136.78222,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 144,
+                "name": "大垣城",
+                "lat": 35.36194,
+                "lon": 136.61611,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "織田秀信": "おだひでのぶ"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "sekigahara-07",
+          "title": "大垣城と美濃・近江の接点",
+          "text": "大垣と関ヶ原の位置を見比べます。大垣は美濃平野にあり、関ヶ原はそこから西へ向かった山地の間にあります。その先は近江へ通じます。城は兵を置く拠点であるだけでなく、道や物資、情報の動きを押さえる役目も持ちます。古戦場記念館では両軍が関ヶ原へ至った動きを史跡と結びつけて紹介しています。ただし現代の道路をそのまま当時の行軍路として描くことは避けます。城と戦場の位置をまず把握し、経路の細部は資料の確実性に応じて示します。",
+          "sources": [
+            [
+              "岐阜関ケ原古戦場記念館・東西進軍コース",
+              "https://sekigahara.pref.gifu.lg.jp/course-touzai/"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・関ケ原コース",
+              "https://sekigahara.pref.gifu.lg.jp/course-sekigahara/"
+            ]
+          ],
+          "sites": [
+            "大垣城",
+            "岐阜城",
+            "関ヶ原古戦場"
+          ],
+          "focus": [
+            39
+          ],
+          "relatedNames": [
+            "大垣城",
+            "関ヶ原古戦場"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "石田三成ら｜美濃方面",
+              "徳川家康ら｜美濃方面",
+              "大垣城｜前哨戦と本戦をつなぐ拠点"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大垣城 → 岐阜城 → 関ヶ原古戦場 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 35.397915,
+              "lon": 136.699165
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": 144,
+                "name": "大垣城",
+                "lat": 35.36194,
+                "lon": 136.61611,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 39,
+                "name": "岐阜城",
+                "lat": 35.43389,
+                "lon": 136.78222,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "関ヶ原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "sekigahara-08",
+          "title": "大津城と琵琶湖の交通",
+          "text": "本戦に視点を固定せず、琵琶湖南端を見ましょう。京極高次は大津城に籠城し、毛利軍など西軍の兵を引きつけました。大津は京都と東国を結ぶ道、湖の水運が交わる位置にあります。高次は城下に火を放ち、戦闘は武将だけでなく住民の生活にも直接影響しました。城自体は開城しますが、西軍がここに軍を置いたことは、関ヶ原に参加できる兵力を考える上で重要です。高次は戦後に若狭を与えられ、城下は別の形で復興していきます。",
+          "sources": [
+            [
+              "大津市歴史博物館・大津城の復元",
+              "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+            ],
+            [
+              "大津市歴史博物館・豊臣家臣団と大津百町／大津城の戦い",
+              "https://www.rekihaku.otsu.shiga.jp/news/osaru_wallpaper.html"
+            ],
+            [
+              "福井県史・京極高次の入国",
+              "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-03-01-04-01.htm"
+            ]
+          ],
+          "sites": [
+            "大津城",
+            "大阪城",
+            "膳所城"
+          ],
+          "focus": [
+            54
+          ],
+          "relatedNames": [
+            "大津城",
+            "膳所城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "京極高次｜東軍方・大津城",
+              "毛利方｜大津城を包囲",
+              "大津町の住民｜戦火により生活の場を失う"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大津城 → 大阪城 → 膳所城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 34.841305,
+              "lon": 135.71068000000002
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": "Q11612409",
+                "name": "膳所城",
+                "lat": 34.99527,
+                "lon": 135.89536,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "大津城"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "京極高次": "きょうごくたかつぐ"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "sekigahara-09",
+          "title": "奥羽での上杉・最上の対立",
+          "text": "東北では直江兼続を中心とする上杉軍が最上領に進み、畑谷城や長谷堂城をめぐる戦いとなりました。山形城主最上義光は東軍方に属し、長谷堂城を守る志村光安らは山形の防衛を担いました。上杉と最上の戦いは中央の陣営対立に結びつきますが、隣り合う領国同士の問題でもあります。遠隔地への知らせは即座に届くわけではありません。関ヶ原で西軍が敗れた後も出羽では戦闘が続き、敗報が伝わってから上杉軍が撤退する展開になります。",
+          "sources": [
+            [
+              "山形市・山形城と歴代の城主",
+              "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+            ],
+            [
+              "山形市・長谷堂城跡",
+              "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html"
+            ],
+            [
+              "山形市観光・慶長出羽合戦",
+              "https://www.kankou.yamagata.yamagata.jp/kenbunroku/chapter1.html"
+            ]
+          ],
+          "sites": [
+            "会津若松城",
+            "米沢城",
+            "山形城",
+            "長谷堂城"
+          ],
+          "focus": [
+            12,
+            10
+          ],
+          "relatedNames": [
+            "米沢城",
+            "長谷堂城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "直江兼続｜上杉軍",
+              "最上義光｜山形城",
+              "志村光安｜長谷堂城の守備"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 会津若松城 → 米沢城 → 山形城 → 長谷堂城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 37.87167,
+              "lon": 140.12889
+            },
+            "zoom": 7,
+            "markers": [
+              {
+                "id": 12,
+                "name": "会津若松城",
+                "lat": 37.48778,
+                "lon": 139.92972,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 109,
+                "name": "米沢城",
+                "lat": 37.9096,
+                "lon": 140.105,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": "site-hasedo",
+                "name": "長谷堂城",
+                "lat": 38.212599,
+                "lon": 140.272397,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "直江兼続": "なおえかねつぐ",
+            "最上義光": "もがみよしあき",
+            "長谷堂": "はせどう",
+            "畑谷城": "はたやじょう",
+            "志村光安": "しむらみつやす",
+            "出羽": "でわ"
+          },
+          "bgmTheme": "castle-tension",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "sekigahara-10",
+          "title": "九州の石垣原と大友氏再興の試み",
+          "text": "九州にも別の戦線がありました。旧豊後の大名である大友義統は、西軍側から領地を回復しようとして豊後へ渡ります。黒田長政が中央で東軍として行動する一方、父の黒田孝高、すなわち如水は九州で軍を動かしました。別府市の資料によれば、木付城をめぐる攻防と石垣原での戦いを経て、大友方は敗れ、義統は降伏します。関ヶ原での勝利が九州のすべてを直接決めたのではなく、現地でも城と勢力をめぐる戦いが進んでいました。",
+          "sources": [
+            [
+              "別府市・石垣原合戦",
+              "https://www1.city.beppu.oita.jp/gakusyuu/bunkazai/kassen_index.html"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・黒田長政コース",
+              "https://sekigahara.pref.gifu.lg.jp/kuroda-nagamasa/"
+            ]
+          ],
+          "sites": [
+            "中津城",
+            "杵築城",
+            "石垣原古戦場"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "中津城",
+            "杵築城",
+            "石垣原古戦場"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "大友義統｜西軍側・豊後回復を目指す",
+              "黒田孝高｜九州の東軍側",
+              "松井康之｜木付城の守備側",
+              "黒田長政｜中央の東軍"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 中津城 → 杵築城 → 石垣原古戦場 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 33.51069,
+              "lon": 131.40704499999998
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": 191,
+                "name": "中津城",
+                "lat": 33.60663,
+                "lon": 131.18642,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": "Q11528831",
+                "name": "杵築城",
+                "lat": 33.41475,
+                "lon": 131.62767,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "石垣原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "大友義統": "おおともよしむね",
+            "黒田孝高": "くろだよしたか",
+            "石垣原": "いしがきばる",
+            "木付城": "きつきじょう"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "sekigahara-11",
+          "title": "関ヶ原の戦場と史料の限界",
+          "text": "関ヶ原の本戦を見ます。東軍には家康、福島正則、黒田長政、井伊直政などが、西軍には三成、宇喜多秀家、小西行長、大谷吉継などが参加しました。国立公文書館の概説は両陣営の兵力をおおよその数として示していますが、集計対象、戦闘参加者、軍記の数字を区別する必要があります。現在の陣跡は戦いを理解するための手掛かりです。陣跡の碑が立っている位置を、当日の全隊の正確な位置と同一視してはいけません。研究により布陣の理解が変わる余地もあります。",
+          "sources": [
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・黒田長政コース",
+              "https://sekigahara.pref.gifu.lg.jp/kuroda-nagamasa/"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・関ケ原コース",
+              "https://sekigahara.pref.gifu.lg.jp/course-sekigahara/"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・研究成果論文集",
+              "https://sekigahara.pref.gifu.lg.jp/news/p6408/"
+            ]
+          ],
+          "sites": [
+            "関ヶ原古戦場",
+            "大垣城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "関ヶ原古戦場",
+            "大垣城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月15日（旧暦）",
+            "actors": [
+              "徳川家康｜東軍",
+              "石田三成｜西軍",
+              "宇喜多秀家｜西軍",
+              "福島正則・黒田長政｜東軍"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 関ヶ原古戦場 → 大垣城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 35.36194,
+              "lon": 136.61611
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": 144,
+                "name": "大垣城",
+                "lat": 35.36194,
+                "lon": 136.61611,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "関ヶ原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "宇喜多秀家": "うきたひでいえ",
+            "大谷吉継": "おおたによしつぐ",
+            "井伊直政": "いいなおまさ"
+          },
+          "bgmTheme": "castle-visit",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "sekigahara-12",
+          "title": "陣営が崩れる転機",
+          "text": "戦いの進行中に小早川秀秋が東軍側に応じ、西軍は敗北へ向かいました。ただし、なぜ小早川がその決断をしたか、どの時点で行動したかには資料の読み方の違いがあります。家康が鉄砲で催促したという有名な話を、同時代の確実な記録と同じ扱いにはしません。小早川一人の行動だけに注目すると、各地の戦闘、東西の政治的交渉、他の大名の判断が見えなくなります。戦況が崩れた後は三成らが敗走し、捕らえられた者には厳しい処分が下されました。",
+          "sources": [
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・黒田長政コース",
+              "https://sekigahara.pref.gifu.lg.jp/kuroda-nagamasa/"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・研究成果論文集",
+              "https://sekigahara.pref.gifu.lg.jp/news/p6408/"
+            ]
+          ],
+          "sites": [
+            "関ヶ原古戦場"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "関ヶ原古戦場"
+          ],
+          "visual": "power",
+          "battleState": {
+            "date": "1600年9月15日（旧暦）",
+            "actors": [
+              "小早川秀秋｜東軍側に応じる",
+              "西軍諸将｜敗北",
+              "徳川家康｜勝利"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 関ヶ原古戦場 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": null,
+            "zoom": null,
+            "markers": [],
+            "unresolvedNames": [
+              "関ヶ原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "小早川秀秋": "こばやかわひであき"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600,
+          "map": {
+            "lesson": {
+              "id": "battle-sekigahara"
+            },
+            "year": 1600
+          }
+        },
+        {
+          "sceneId": "sekigahara-13",
+          "title": "敗北した人物と残された家",
+          "text": "石田三成や小西行長は戦後に処刑されました。織田秀信は岐阜城を失い、出家して高野山へ送られ、1605年に亡くなります。ところが、西軍のすべての大名が処刑されたわけではありません。軍事的な責任と政治上の処分には幅があり、領地の没収、減封、転封、家の存続など異なる結果が生じました。家臣団にとっても、主家が領地を失えば新たな奉公先を探す、移住する、生活を組み直すといった問題が生まれます。個々の家臣の行方が不明な場合は、想像で名簿を埋めません。",
+          "sources": [
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・黒田長政コース",
+              "https://sekigahara.pref.gifu.lg.jp/kuroda-nagamasa/"
+            ],
+            [
+              "岐阜市・岐阜城の歴代城主",
+              "https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1034742/1034737.html"
+            ],
+            [
+              "米沢市・春日山林泉寺",
+              "https://www.city.yonezawa.yamagata.jp/category/kanko_iju/2/5130.html"
+            ]
+          ],
+          "sites": [
+            "関ヶ原古戦場",
+            "大阪城",
+            "岐阜城"
+          ],
+          "focus": [
+            54,
+            39
+          ],
+          "relatedNames": [
+            "関ヶ原古戦場"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年秋",
+            "actors": [
+              "石田三成・小西行長｜処刑",
+              "織田秀信｜降伏・出家",
+              "豊臣家｜なお大坂に存在"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 関ヶ原古戦場 → 大阪城 → 岐阜城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 35.060615,
+              "lon": 136.15411
+            },
+            "zoom": 7,
+            "markers": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 39,
+                "name": "岐阜城",
+                "lat": 35.43389,
+                "lon": 136.78222,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "関ヶ原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "石田三成": "いしだみつなり",
+            "織田秀信": "おだひでのぶ",
+            "減封": "げんぽう"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "sekigahara-14",
+          "title": "新たな領地の配置と領国の再編",
+          "text": "戦後は領地そのものが組み替えられます。真田信之は上田領を引き継ぎ、昌幸と信繁は配流されました。上杉景勝は会津から米沢へ移り、石高は120万石から30万石へ縮小しました。最上義光は出羽の広い地域を得て57万石となり、京極高次は若狭を与えられました。こうした移動は地図上で一瞬に色を塗り替えるだけでは表現できません。新領地に家臣の屋敷や行政の拠点を整え、城下や用水を整備する必要がありました。米沢では直江兼続が城下整備にあたりました。",
+          "sources": [
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "山形市・山形城と歴代の城主",
+              "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+            ],
+            [
+              "米沢市・龍師火帝の碑",
+              "https://www.city.yonezawa.yamagata.jp/soshiki/18/2/5/5/283.html"
+            ],
+            [
+              "福井県史・京極高次の入国",
+              "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-03-01-04-01.htm"
+            ]
+          ],
+          "sites": [
+            "上田城",
+            "米沢城",
+            "山形城",
+            "小浜城"
+          ],
+          "focus": [
+            27,
+            10
+          ],
+          "relatedNames": [
+            "米沢城",
+            "小浜城"
+          ],
+          "visual": "power",
+          "battleState": {
+            "date": "1600～1601年",
+            "actors": [
+              "真田信之｜上田領",
+              "上杉景勝・直江兼続｜米沢へ",
+              "最上義光｜57万石",
+              "京極高次｜若狭へ"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 上田城 → 米沢城 → 山形城 → 小浜城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 37.32983,
+              "lon": 139.28602999999998
+            },
+            "zoom": 6,
+            "markers": [
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 109,
+                "name": "米沢城",
+                "lat": 37.9096,
+                "lon": 140.105,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "小浜城"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "上杉景勝": "うえすぎかげかつ",
+            "直江兼続": "なおえかねつぐ",
+            "最上義光": "もがみよしあき",
+            "京極高次": "きょうごくたかつぐ",
+            "真田信之": "さなだのぶゆき",
+            "上田": "うえだ",
+            "配流": "はいる",
+            "出羽": "でわ",
+            "米沢": "よねざわ"
+          },
+          "bgmTheme": "castle-outcome",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1601,
+          "map": {
+            "lesson": {
+              "id": "battle-sekigahara"
+            },
+            "year": 1601
+          }
+        },
+        {
+          "sceneId": "sekigahara-15",
+          "title": "豊臣家の存続と将軍任命",
+          "text": "関ヶ原で勝利した家康は、その後も豊臣秀頼と面会しています。国立公文書館の年表には本戦後の大坂入城が記されています。勝利した瞬間に豊臣家が消滅し、江戸幕府が成立したと説明するのは誤りです。1603年に家康が征夷大将軍となることで、徳川家を中心とする政治の形が明確になります。それでも秀頼の大坂城は残りました。1614年から翌年の大坂の陣に至るまで、豊臣家と徳川家の関係はさらに変化していきます。",
+          "sources": [
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ],
+            [
+              "国立公文書館・徳川家康年表",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/history.html"
+            ]
+          ],
+          "sites": [
+            "大阪城",
+            "江戸城",
+            "伏見城"
+          ],
+          "focus": [
+            54,
+            21
+          ],
+          "relatedNames": [
+            "伏見城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600～1603年",
+            "actors": [
+              "徳川家康｜1603年将軍",
+              "豊臣秀頼｜大坂城に存続",
+              "徳川秀忠｜徳川家の継承へ"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大阪城 → 江戸城 → 伏見城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 35.18783,
+              "lon": 137.640195
+            },
+            "zoom": 6,
+            "markers": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 21,
+                "name": "江戸城",
+                "lat": 35.68832,
+                "lon": 139.75439,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": "Q1196273",
+                "name": "伏見城",
+                "lat": 34.9395,
+                "lon": 135.77686,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1603
+        },
+        {
+          "sceneId": "sekigahara-16",
+          "title": "史跡で何を確認するか",
+          "text": "関ヶ原を訪ねる際は、史跡の碑、同時代の文書、後代の軍記や屏風、現代の研究を分けて見ます。史跡の場所が確かであることと、そこでどの部隊が何時に何人で行動したかが確かであることは別です。全国地図に戻り、上田、大津、長谷堂、石垣原を個別教材で追ってください。どの城がどの時点で誰の支配にあったのか、戦後には誰が領地を得て、住民の暮らしがどう変わったかを比較すると、関ヶ原を一日の合戦ではなく政権再編の過程として理解できます。",
+          "sources": [
+            [
+              "岐阜関ケ原古戦場記念館・関ケ原コース",
+              "https://sekigahara.pref.gifu.lg.jp/course-sekigahara/"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・研究成果論文集",
+              "https://sekigahara.pref.gifu.lg.jp/news/p6408/"
+            ],
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "山形市・山形城と歴代の城主",
+              "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+            ],
+            [
+              "別府市・石垣原合戦",
+              "https://www1.city.beppu.oita.jp/gakusyuu/bunkazai/kassen_index.html"
+            ]
+          ],
+          "sites": [
+            "関ヶ原古戦場",
+            "岐阜城",
+            "上田城",
+            "山形城"
+          ],
+          "focus": [
+            39,
+            27,
+            10
+          ],
+          "relatedNames": [
+            "関ヶ原古戦場"
+          ],
+          "visual": "photo",
+          "battleState": {
+            "date": "現在",
+            "actors": [
+              "史跡｜現在の位置",
+              "文書｜成立時期と作成者を確認",
+              "関連教材｜各地の戦い"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 関ヶ原古戦場 → 岐阜城 → 上田城 → 山形城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.844725,
+              "lon": 138.55514
+            },
+            "zoom": 6,
+            "markers": [
+              {
+                "id": 39,
+                "name": "岐阜城",
+                "lat": 35.43389,
+                "lon": 136.78222,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "関ヶ原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "長谷堂": "はせどう",
+            "上田": "うえだ",
+            "石垣原": "いしがきばる"
+          },
+          "bgmTheme": "castle-visit",
+          "relatedLessonIds": [
+            "battle-ueda-1600",
+            "battle-otsu-1600",
+            "battle-dewa-1600",
+            "battle-ishigakibaru-1600",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了"
+        }
+      ],
+      "productionStatus": {
+        "script": "authored",
+        "historicalReview": "source-cross-check-partial",
+        "mapScenes": "existing-compatible-locations; full animation pending",
+        "assets": "none; no generated imagery",
+        "audio": "not-generated",
+        "captions": "existing player text segmentation; untested",
+        "playback": "not-tested",
+        "registration": "draft branch"
+      }
+    },
+    {
+      "id": "ueda-1600",
+      "name": "第二次上田合戦―真田家の分裂と信濃の戦後",
+      "period": "1583～1626年（本戦1600年9月・旧暦）",
+      "course": "ieyasu",
+      "castles": [
+        27,
+        28,
+        26
+      ],
+      "otherCastles": [
+        "沼田城",
+        "上田城"
+      ],
+      "people": [
+        "真田昌幸",
+        "真田信繁",
+        "真田信之",
+        "徳川秀忠",
+        "徳川家康",
+        "上杉景勝",
+        "仙石忠政"
+      ],
+      "title": "第二次上田合戦―真田家の分裂と信濃の戦後",
+      "targetSeconds": 425,
+      "dictionary": {
+        "関ヶ原": "せきがはら",
+        "慶長": "けいちょう",
+        "上杉景勝": "うえすぎかげかつ",
+        "真田昌幸": "さなだまさゆき",
+        "仙石忠政": "せんごくただまさ",
+        "尼ヶ淵": "あまがふち",
+        "上田": "うえだ",
+        "沼田": "ぬまた",
+        "配流": "はいる",
+        "千曲川": "ちくまがわ",
+        "仙石氏": "せんごくし"
+      },
+      "sources": [
+        [
+          "上田市・上田城の歴史",
+          "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+        ],
+        [
+          "上田市・真田昌幸",
+          "https://museum.umic.jp/jinbutu/data/051.html"
+        ],
+        [
+          "上田城下町観光協会・上田城の歴史",
+          "https://nagano-ueda.gr.jp/ueda-jo/ueda-jjo-history/"
+        ],
+        [
+          "上田市立博物館・上田城と歴代上田城主",
+          "https://museum.umic.jp/hakubutsukan/ueda-castle-history/"
+        ],
+        [
+          "国立公文書館・関ヶ原の戦い",
+          "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+        ],
+        [
+          "国立公文書館・徳川家康年表",
+          "https://www.archives.go.jp/exhibition/digital/ieyasu/history.html"
+        ],
+        [
+          "上田市・上田城復興400年",
+          "https://www.city.ueda.nagano.jp/site/uedajo/126941.html"
+        ]
+      ],
+      "videos": [],
+      "relatedLessonIds": [
+        "battle-sekigahara",
+        "battle-osaka-no-jin"
+      ],
+      "narrationCharacters": 2119,
+      "frames": [
+        {
+          "sceneId": "ueda-1600-01",
+          "title": "武田家滅亡後の信濃と上田城",
+          "text": "武田氏の滅亡と本能寺の変の後、信濃や上野では旧武田領をめぐる勢力関係が変わりました。真田昌幸は、武田家に仕えてきた家の基盤を保ちながら、徳川や上杉と関係を結び直します。1583年に上田城の築城に着手した当初、徳川氏からも援助を受けました。千曲川に近い尼ヶ淵の断崖は、城の防御だけでなく地域支配の拠点を選ぶ上でも意味があります。初めから徳川の敵として築かれた城ではないことを覚えておきましょう。",
+          "sources": [
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "上田市・真田昌幸",
+              "https://museum.umic.jp/jinbutu/data/051.html"
+            ]
+          ],
+          "sites": [
+            "上田城",
+            "沼田城",
+            "小諸城"
+          ],
+          "focus": [
+            27,
+            28
+          ],
+          "relatedNames": [
+            "沼田城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1582～1583年",
+            "actors": [
+              "真田昌幸｜上田築城",
+              "徳川家康｜築城時の関係",
+              "真田氏｜上野沼田にも基盤"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 上田城 → 沼田城 → 小諸城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.48802,
+              "lon": 138.6415
+            },
+            "zoom": 7,
+            "markers": [
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 116,
+                "name": "沼田城",
+                "lat": 36.6487,
+                "lon": 139.039,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 28,
+                "name": "小諸城",
+                "lat": 36.32734,
+                "lon": 138.41725,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "真田昌幸": "さなだまさゆき",
+            "尼ヶ淵": "あまがふち",
+            "上田": "うえだ",
+            "千曲川": "ちくまがわ"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1583
+        },
+        {
+          "sceneId": "ueda-1600-02",
+          "title": "沼田領をめぐる決裂",
+          "text": "昌幸にとって沼田領は、信濃から上野へ広がる支配の一部でした。家康が北条氏への領地引き渡しを求めたことに昌幸が反発し、上杉景勝に接近します。第一次上田合戦はこの対立の結果です。上田城の整備に上杉方の力も関わりました。同じ城の築城に、異なる時期には徳川方も上杉方も関わっていたことが、戦国時代の従属関係の変化をよく示します。城と領地を守る政治交渉は合戦に先立って起こっていました。",
+          "sources": [
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "上田城下町観光協会・上田城の歴史",
+              "https://nagano-ueda.gr.jp/ueda-jo/ueda-jjo-history/"
+            ],
+            [
+              "上田市・真田昌幸",
+              "https://museum.umic.jp/jinbutu/data/051.html"
+            ]
+          ],
+          "sites": [
+            "沼田城",
+            "上田城"
+          ],
+          "focus": [
+            27
+          ],
+          "relatedNames": [
+            "沼田城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1584～1585年",
+            "actors": [
+              "真田昌幸｜沼田領の明け渡しを拒否",
+              "徳川家康｜北条との領地調整",
+              "上杉景勝｜昌幸の新たな臣属先"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 沼田城 → 上田城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.526399999999995,
+              "lon": 138.6415
+            },
+            "zoom": 7,
+            "markers": [
+              {
+                "id": 116,
+                "name": "沼田城",
+                "lat": 36.6487,
+                "lon": 139.039,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "上杉景勝": "うえすぎかげかつ",
+            "上田": "うえだ",
+            "沼田": "ぬまた"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1585
+        },
+        {
+          "sceneId": "ueda-1600-03",
+          "title": "第一次合戦との違い",
+          "text": "1585年の徳川軍による攻撃は第一次上田合戦であり、1600年の第二次合戦と混同してはいけません。第一次では沼田領の問題が直接の背景となり、真田軍が徳川軍を退けました。その後、昌幸は豊臣秀吉に臣従します。1590年に秀吉の全国統一が進むと、地方大名は豊臣政権の枠の中に置かれました。十五年後には同じ上田城が再び徳川軍と向き合いますが、今回は豊臣秀吉の死後の全国的な政治対立が背景です。",
+          "sources": [
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "上田市立博物館・上田城と歴代上田城主",
+              "https://museum.umic.jp/hakubutsukan/ueda-castle-history/"
+            ],
+            [
+              "上田城下町観光協会・上田城の歴史",
+              "https://nagano-ueda.gr.jp/ueda-jo/ueda-jjo-history/"
+            ]
+          ],
+          "sites": [
+            "上田城",
+            "沼田城"
+          ],
+          "focus": [
+            27
+          ],
+          "relatedNames": [
+            "沼田城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1585年",
+            "actors": [
+              "真田昌幸｜第一次合戦",
+              "徳川軍｜上田城を攻撃",
+              "豊臣秀吉｜その後の政権"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 上田城 → 沼田城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.526399999999995,
+              "lon": 138.6415
+            },
+            "zoom": 7,
+            "markers": [
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 116,
+                "name": "沼田城",
+                "lat": 36.6487,
+                "lon": 139.039,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "上田": "うえだ",
+            "沼田": "ぬまた"
+          },
+          "bgmTheme": "castle-battle",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1585
+        },
+        {
+          "sceneId": "ueda-1600-04",
+          "title": "家康と三成、真田兄弟の選択",
+          "text": "秀吉の死後、家康と反家康の有力者の対立は全国へ波及しました。昌幸と次男の信繁は西軍側に、長男の信之は東軍側に加わります。信繁の通称として幸村が広く知られますが、教材では信繁を基本表記にします。真田家の分裂を、初めから家を必ず存続させるために示し合わせた計画と説明する作品もあります。しかし、本人たちの内面を裏付けなしに断定してはいけません。確認できるのは、父と兄弟が異なる陣営に属したことです。",
+          "sources": [
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ],
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "上田市・真田昌幸",
+              "https://museum.umic.jp/jinbutu/data/051.html"
+            ]
+          ],
+          "sites": [
+            "大阪城",
+            "江戸城",
+            "上田城",
+            "沼田城"
+          ],
+          "focus": [
+            54,
+            21,
+            27
+          ],
+          "relatedNames": [
+            "沼田城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1598～1600年",
+            "actors": [
+              "真田昌幸・信繁｜西軍",
+              "真田信之｜東軍",
+              "徳川秀忠｜徳川方の軍を率いる"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大阪城 → 江戸城 → 上田城 → 沼田城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 35.66802,
+              "lon": 137.640195
+            },
+            "zoom": 6,
+            "markers": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 21,
+                "name": "江戸城",
+                "lat": 35.68832,
+                "lon": 139.75439,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 116,
+                "name": "沼田城",
+                "lat": 36.6487,
+                "lon": 139.039,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {},
+          "bgmTheme": "castle-tension",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "ueda-1600-05",
+          "title": "秀忠軍と上田の位置",
+          "text": "家康が西へ軍を進める中、秀忠は信濃方面を進みました。上田市の説明では秀忠軍三万八千、真田方二千五百という数字が示されています。ただし軍記由来の兵数を現代的な実数として保証するものではありません。小諸と上田を地図上で見比べると、千曲川流域の拠点を無視したまま西へ向かうことにも政治・軍事上の問題があったと理解できます。地図では確認できる地点を示し、街道を現在の道路に沿って再現することは避けます。",
+          "sources": [
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "上田城下町観光協会・上田城の歴史",
+              "https://nagano-ueda.gr.jp/ueda-jo/ueda-jjo-history/"
+            ],
+            [
+              "上田市・真田昌幸",
+              "https://museum.umic.jp/jinbutu/data/051.html"
+            ]
+          ],
+          "sites": [
+            "小諸城",
+            "上田城",
+            "沼田城"
+          ],
+          "focus": [
+            28,
+            27
+          ],
+          "relatedNames": [
+            "沼田城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "徳川秀忠｜信濃方面の大軍",
+              "真田昌幸・信繁｜上田城",
+              "真田信之｜徳川方"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 小諸城 → 上田城 → 沼田城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.48802,
+              "lon": 138.6415
+            },
+            "zoom": 7,
+            "markers": [
+              {
+                "id": 28,
+                "name": "小諸城",
+                "lat": 36.32734,
+                "lon": 138.41725,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 116,
+                "name": "沼田城",
+                "lat": 36.6487,
+                "lon": 139.039,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "上田": "うえだ",
+            "千曲川": "ちくまがわ"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "ueda-1600-06",
+          "title": "籠城と限定的な衝突",
+          "text": "第二次合戦では真田方は上田城を拠点として秀忠方に抵抗しました。観光協会の解説は、小規模な衝突はあったものの大規模な戦闘ではなかったとしています。したがって、派手な一騎打ちや多数の兵が特定の場所で倒されたという映像を根拠なく加えません。重要なのは、抵抗によって秀忠軍が上田方面で時間を費やしたことです。城の守備に成功することと、全国規模の戦争に勝つことは別の問題であり、真田方は後者の結果を左右できませんでした。",
+          "sources": [
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "上田城下町観光協会・上田城の歴史",
+              "https://nagano-ueda.gr.jp/ueda-jo/ueda-jjo-history/"
+            ],
+            [
+              "上田市立博物館・上田城と歴代上田城主",
+              "https://museum.umic.jp/hakubutsukan/ueda-castle-history/"
+            ]
+          ],
+          "sites": [
+            "上田城",
+            "小諸城"
+          ],
+          "focus": [
+            27,
+            28
+          ],
+          "relatedNames": [],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "真田昌幸・信繁｜籠城",
+              "徳川秀忠｜上田方面で軍事行動"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 上田城 → 小諸城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.365719999999996,
+              "lon": 138.330625
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 28,
+                "name": "小諸城",
+                "lat": 36.32734,
+                "lon": 138.41725,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "上田": "うえだ"
+          },
+          "bgmTheme": "castle-battle",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "ueda-1600-07",
+          "title": "関ヶ原への遅参",
+          "text": "関ヶ原では慶長五年九月十五日に東軍と西軍の本戦が行われました。秀忠の軍はこれに間に合いませんでした。上田での足止めは遅参を考える重要な要因です。ただし命令の伝達や、その後の移動の状況も考えなくてはなりません。上田での抵抗だけを唯一の原因とする説明では不十分です。家康の軍は秀忠軍が本戦に参加しない状態でも勝利しました。真田方が上田を守ったことと西軍が敗れたことは矛盾せず、異なる規模の戦いの結果です。",
+          "sources": [
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ],
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "上田城下町観光協会・上田城の歴史",
+              "https://nagano-ueda.gr.jp/ueda-jo/ueda-jjo-history/"
+            ]
+          ],
+          "sites": [
+            "上田城",
+            "関ヶ原古戦場"
+          ],
+          "focus": [
+            27
+          ],
+          "relatedNames": [
+            "関ヶ原古戦場"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "徳川秀忠｜本戦に遅参",
+              "徳川家康｜関ヶ原で勝利",
+              "真田方｜局地的な抵抗"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 上田城 → 関ヶ原古戦場 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.4041,
+              "lon": 138.244
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "関ヶ原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "慶長": "けいちょう",
+            "上田": "うえだ"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "ueda-1600-08",
+          "title": "昌幸・信繁の配流、信之の上田領",
+          "text": "関ヶ原の敗北後、昌幸と信繁は紀州へ配流されました。上田城は徳川方によって堀や建物などが破壊され、信之に引き渡されます。つまり、父子が戦いに敗れて去った後、城は敵方についていた長男の支配下に入りました。信之はすぐに昌幸の城を元の姿へ復旧したわけではなく、三の丸に居館を置いて政務を行いました。城の戦後処理には、再び反抗の拠点となることを防ぐ側面と、新たな行政の体制を整える側面があります。",
+          "sources": [
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "上田市立博物館・上田城と歴代上田城主",
+              "https://museum.umic.jp/hakubutsukan/ueda-castle-history/"
+            ],
+            [
+              "上田城下町観光協会・上田城の歴史",
+              "https://nagano-ueda.gr.jp/ueda-jo/ueda-jjo-history/"
+            ]
+          ],
+          "sites": [
+            "上田城",
+            "沼田城",
+            "九度山"
+          ],
+          "focus": [
+            27
+          ],
+          "relatedNames": [
+            "沼田城",
+            "九度山"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600～1601年",
+            "actors": [
+              "真田昌幸・信繁｜紀州へ配流",
+              "真田信之｜上田領",
+              "上田城｜破却"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 上田城 → 沼田城 → 九度山 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.526399999999995,
+              "lon": 138.6415
+            },
+            "zoom": 7,
+            "markers": [
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 116,
+                "name": "沼田城",
+                "lat": 36.6487,
+                "lon": 139.039,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "九度山"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "上田": "うえだ",
+            "配流": "はいる"
+          },
+          "bgmTheme": "castle-outcome",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1601
+        },
+        {
+          "sceneId": "ueda-1600-09",
+          "title": "配流先から大坂の陣へ",
+          "text": "昌幸は1611年に配流先で亡くなりました。信繁はその後、豊臣方の大坂の陣に参加し、1615年に戦死します。一方の信之は徳川政権の下で大名として存続しました。同じ家の父と子、兄と弟が、関ヶ原以後にたどった人生は異なります。信繁の最期だけで真田家の歴史を終えると、信之の領国統治やその後の松代藩の歴史を見失います。人物伝と城郭教材をつなぐ理由がここにあります。",
+          "sources": [
+            [
+              "上田市・真田昌幸",
+              "https://museum.umic.jp/jinbutu/data/051.html"
+            ],
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "国立公文書館・徳川家康年表",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/history.html"
+            ]
+          ],
+          "sites": [
+            "九度山",
+            "大阪城"
+          ],
+          "focus": [
+            54
+          ],
+          "relatedNames": [
+            "九度山"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1611～1615年",
+            "actors": [
+              "真田昌幸｜1611年死去",
+              "真田信繁｜のち大坂方",
+              "真田信之｜大名家を継承"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 九度山 → 大阪城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 34.68734,
+              "lon": 135.526
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "九度山"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "配流": "はいる"
+          },
+          "bgmTheme": "castle-outcome",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1611
+        },
+        {
+          "sceneId": "ueda-1600-10",
+          "title": "信之の転封と仙石忠政の復興",
+          "text": "1622年に信之は松代へ移り、小諸から仙石忠政が上田へ入ります。忠政は第二次上田合戦では徳川方の一員でしたが、後に旧真田氏の居城の復興を進めることになりました。1626年に始まる工事によって、現在の上田城跡に残る姿の基礎が形づくられます。軍事的に対立した家の城を、新たな城主が行政と防備の拠点として再整備したことは、戦国の争いから近世の藩政への転換を示しています。",
+          "sources": [
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "上田市立博物館・上田城と歴代上田城主",
+              "https://museum.umic.jp/hakubutsukan/ueda-castle-history/"
+            ],
+            [
+              "上田市・上田城復興400年",
+              "https://www.city.ueda.nagano.jp/site/uedajo/126941.html"
+            ]
+          ],
+          "sites": [
+            "上田城",
+            "松代城",
+            "小諸城"
+          ],
+          "focus": [
+            27,
+            26,
+            28
+          ],
+          "relatedNames": [],
+          "visual": "power",
+          "battleState": {
+            "date": "1622～1626年",
+            "actors": [
+              "真田信之｜松代へ転封",
+              "仙石忠政｜上田城復興"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 上田城 → 松代城 → 小諸城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.44667,
+              "lon": 138.306625
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 26,
+                "name": "松代城",
+                "lat": 36.566,
+                "lon": 138.196,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 28,
+                "name": "小諸城",
+                "lat": 36.32734,
+                "lon": 138.41725,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "仙石忠政": "せんごくただまさ",
+            "上田": "うえだ"
+          },
+          "bgmTheme": "castle-outcome",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1626,
+          "map": {
+            "lesson": {
+              "id": "battle-ueda-1600"
+            },
+            "year": 1626
+          }
+        },
+        {
+          "sceneId": "ueda-1600-11",
+          "title": "現在の上田城と真田時代を区別",
+          "text": "上田城跡で櫓や石垣を見るとき、すべてを1600年当時の真田昌幸が築いたものと思わないようにしましょう。市立博物館によると、現存する南・北・西櫓は仙石氏の復興期に由来し、南北の櫓は近代の移築・買戻しを経験しています。地形や堀、建物の年代をそれぞれ確認すると、城が一度の築城で完成して永久に変わらなかったのではないことがわかります。関連する松代城、関ヶ原、大坂の陣も続けて学びましょう。",
+          "sources": [
+            [
+              "上田市・上田城の歴史",
+              "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
+            ],
+            [
+              "上田市立博物館・上田城と歴代上田城主",
+              "https://museum.umic.jp/hakubutsukan/ueda-castle-history/"
+            ],
+            [
+              "上田市・上田城復興400年",
+              "https://www.city.ueda.nagano.jp/site/uedajo/126941.html"
+            ]
+          ],
+          "sites": [
+            "上田城",
+            "松代城"
+          ],
+          "focus": [
+            27,
+            26
+          ],
+          "relatedNames": [],
+          "visual": "photo",
+          "battleState": {
+            "date": "現在",
+            "actors": [
+              "遺構｜仙石氏復興期",
+              "近代｜移築・買戻し",
+              "関連教材｜真田氏と大坂の陣"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 上田城 → 松代城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 36.48505,
+              "lon": 138.22
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 26,
+                "name": "松代城",
+                "lat": 36.566,
+                "lon": 138.196,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "真田昌幸": "さなだまさゆき",
+            "上田": "うえだ",
+            "仙石氏": "せんごくし"
+          },
+          "bgmTheme": "castle-visit",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了"
+        }
+      ],
+      "productionStatus": {
+        "script": "authored",
+        "historicalReview": "source-cross-check-partial",
+        "mapScenes": "existing-compatible-locations; full animation pending",
+        "assets": "none; no generated imagery",
+        "audio": "not-generated",
+        "captions": "existing player text segmentation; untested",
+        "playback": "not-tested",
+        "registration": "draft branch"
+      }
+    },
+    {
+      "id": "otsu-1600",
+      "name": "大津城の戦い―京極高次と湖畔の城下町の復興",
+      "period": "1586～1634年（本戦1600年9月・旧暦）",
+      "course": "ieyasu",
+      "castles": [
+        50,
+        54
+      ],
+      "otherCastles": [
+        "大津城",
+        "坂本城",
+        "膳所城",
+        "小浜城",
+        "後瀬山城"
+      ],
+      "people": [
+        "京極高次",
+        "京極忠高",
+        "初",
+        "毛利輝元",
+        "増田長盛",
+        "徳川家康",
+        "戸田一西",
+        "浅野長吉"
+      ],
+      "title": "大津城の戦い―京極高次と湖畔の城下町の復興",
+      "targetSeconds": 410,
+      "dictionary": {
+        "徳川秀忠": "とくがわひでただ",
+        "京極高次": "きょうごくたかつぐ",
+        "上田": "うえだ",
+        "膳所": "ぜぜ",
+        "浅野長吉": "あさのながよし",
+        "増田長盛": "ましたながもり",
+        "新庄直頼": "しんじょうなおより",
+        "戸田一西": "とだかずあき",
+        "地子": "じし",
+        "小浜": "おばま",
+        "五奉行": "ごぶぎょう",
+        "浅井長政": "あざいながまさ",
+        "京極氏": "きょうごくし"
+      },
+      "sources": [
+        [
+          "大津市歴史博物館・大津城の復元",
+          "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+        ],
+        [
+          "大津市歴史博物館・豊臣家臣団と大津百町／大津城の戦い",
+          "https://www.rekihaku.otsu.shiga.jp/news/osaru_wallpaper.html"
+        ],
+        [
+          "福井県史・京極高次の入国",
+          "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-03-01-04-01.htm"
+        ],
+        [
+          "国立公文書館・関ヶ原の戦い",
+          "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+        ],
+        [
+          "岐阜関ケ原古戦場記念館・東西進軍コース",
+          "https://sekigahara.pref.gifu.lg.jp/course-touzai/"
+        ],
+        [
+          "小浜市・小浜城跡",
+          "https://www1.city.obama.fukui.jp/kanko-bunka/jisha-shiseki/82.html"
+        ]
+      ],
+      "videos": [],
+      "relatedLessonIds": [
+        "battle-sekigahara",
+        "battle-osaka-no-jin"
+      ],
+      "narrationCharacters": 2048,
+      "frames": [
+        {
+          "sceneId": "otsu-1600-01",
+          "title": "坂本城から大津城へ",
+          "text": "大津城を理解するには、まず豊臣政権が近江の交通をどう捉えたかを見る必要があります。明智光秀の城として知られる坂本城の廃城に伴い、秀吉の命を受けた浅野長吉が1586年頃に浜大津周辺へ新しい城を築きました。琵琶湖の南端に近く、京都へ向かう街道と湖上交通を結ぶ場所です。湖上の交通を利用できることは、軍勢の移動だけでなく、米や物資を集めて運ぶことにも関わりました。",
+          "sources": [
+            [
+              "大津市歴史博物館・大津城の復元",
+              "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+            ],
+            [
+              "大津市歴史博物館・豊臣家臣団と大津百町／大津城の戦い",
+              "https://www.rekihaku.otsu.shiga.jp/news/osaru_wallpaper.html"
+            ]
+          ],
+          "sites": [
+            "坂本城",
+            "大津城",
+            "大阪城"
+          ],
+          "focus": [
+            54
+          ],
+          "relatedNames": [
+            "坂本城",
+            "大津城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1586年頃",
+            "actors": [
+              "豊臣秀吉｜築城を命じる",
+              "浅野長吉｜初代城主",
+              "大津｜水陸交通の結節点"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 坂本城 → 大津城 → 大阪城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 34.873585,
+              "lon": 135.701575
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": "Q10928494",
+                "name": "坂本城",
+                "lat": 35.05983,
+                "lon": 135.87715,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "大津城"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "浅野長吉": "あさのながよし"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1586
+        },
+        {
+          "sceneId": "otsu-1600-02",
+          "title": "歴代城主と豊臣政権の物流",
+          "text": "大津城主は浅野長吉、増田長盛、新庄直頼、京極高次へと移ります。増田長盛はのちに五奉行の一人となる人物です。大津では船を扱う人々に豊臣政権が特権を与え、年貢米の輸送を支える港町としての機能が強まりました。城主の交代を単なる家名の羅列とせず、豊臣政権の家臣が交代で重要な交通拠点を担当していたことに注目してください。町の発達は城の存在と深い関係にありました。",
+          "sources": [
+            [
+              "大津市歴史博物館・大津城の復元",
+              "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+            ],
+            [
+              "大津市歴史博物館・豊臣家臣団と大津百町／大津城の戦い",
+              "https://www.rekihaku.otsu.shiga.jp/news/osaru_wallpaper.html"
+            ]
+          ],
+          "sites": [
+            "大津城",
+            "坂本城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "大津城",
+            "坂本城"
+          ],
+          "visual": "power",
+          "battleState": {
+            "date": "1586～1595年",
+            "actors": [
+              "浅野長吉｜初代",
+              "増田長盛｜のち五奉行",
+              "新庄直頼｜第三代",
+              "京極高次｜第四代"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大津城 → 坂本城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 35.05983,
+              "lon": 135.87715
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": "Q10928494",
+                "name": "坂本城",
+                "lat": 35.05983,
+                "lon": 135.87715,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "大津城"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "京極高次": "きょうごくたかつぐ",
+            "浅野長吉": "あさのながよし",
+            "増田長盛": "ましたながもり",
+            "新庄直頼": "しんじょうなおより",
+            "五奉行": "ごぶぎょう"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1595,
+          "map": {
+            "lesson": {
+              "id": "battle-otsu-1600"
+            },
+            "year": 1595
+          }
+        },
+        {
+          "sceneId": "otsu-1600-03",
+          "title": "京極高次と浅井三姉妹",
+          "text": "京極高次は近江の旧家である京極氏の出身です。妻の初は浅井長政の娘であり、豊臣秀頼の母である淀殿、徳川秀忠の正室である江の姉妹です。高次の家は豊臣家と徳川家の双方に親族関係を持っていました。1600年の陣営選択を考える際、こうした婚姻関係は重要ですが、婚姻だけで高次のすべての判断を説明することもできません。高次は最終的に徳川方に加わり、大津城を守る側になります。",
+          "sources": [
+            [
+              "福井県史・京極高次の入国",
+              "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-03-01-04-01.htm"
+            ],
+            [
+              "大津市歴史博物館・大津城の復元",
+              "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+            ],
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ]
+          ],
+          "sites": [
+            "大津城",
+            "大阪城"
+          ],
+          "focus": [
+            54
+          ],
+          "relatedNames": [
+            "大津城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1595～1600年",
+            "actors": [
+              "京極高次｜大津城主",
+              "初｜高次の正室",
+              "淀殿｜豊臣秀頼の母",
+              "江｜徳川秀忠の正室"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大津城 → 大阪城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 34.68734,
+              "lon": 135.526
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "大津城"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "徳川秀忠": "とくがわひでただ",
+            "京極高次": "きょうごくたかつぐ",
+            "浅井長政": "あざいながまさ",
+            "京極氏": "きょうごくし"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "otsu-1600-04",
+          "title": "西軍の大坂と大津の重要性",
+          "text": "反家康勢力が大坂を中心に動くと、大津城の位置が重要になります。大坂から京都を経て近江、美濃へ向かう交通の動きは、琵琶湖周辺の拠点と切り離せません。大津を確保できるかどうかは、軍や物資の移動、連絡に関係します。高次が東軍方に属すると、その城は西軍側にとって無視できない存在になります。ここでは近江の湖岸と大坂、美濃の関係を地図で示しますが、現在の湖岸線を当時の城郭の形として重ねません。",
+          "sources": [
+            [
+              "大津市歴史博物館・大津城の復元",
+              "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+            ],
+            [
+              "大津市歴史博物館・豊臣家臣団と大津百町／大津城の戦い",
+              "https://www.rekihaku.otsu.shiga.jp/news/osaru_wallpaper.html"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・東西進軍コース",
+              "https://sekigahara.pref.gifu.lg.jp/course-touzai/"
+            ]
+          ],
+          "sites": [
+            "大阪城",
+            "大津城",
+            "関ヶ原古戦場"
+          ],
+          "focus": [
+            54
+          ],
+          "relatedNames": [
+            "大津城",
+            "関ヶ原古戦場"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年夏",
+            "actors": [
+              "京極高次｜東軍方",
+              "毛利方｜西軍",
+              "大津城｜近江の交通拠点"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大阪城 → 大津城 → 関ヶ原古戦場 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 34.68734,
+              "lon": 135.526
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "大津城",
+              "関ヶ原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {},
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "otsu-1600-05",
+          "title": "増田長盛の書状と帰城をめぐる駆け引き",
+          "text": "大津市歴史博物館は、西軍側の増田長盛が毛利方の関係者に宛てた書状を紹介しています。京極高次の軍勢が戻る前に、加勢を名目として大津城へ入ろうとする意図が読み取れます。京極方は高次の妹や妻が城内にいることなどを理由に入城を拒みました。そして高次は大津へ帰城して籠城します。この出来事は、城を得るためには武力だけでなく書状と交渉も使われたことを示します。現存文書の内容と、そこから推測される政治的意図を区別しましょう。",
+          "sources": [
+            [
+              "大津市歴史博物館・豊臣家臣団と大津百町／大津城の戦い",
+              "https://www.rekihaku.otsu.shiga.jp/news/osaru_wallpaper.html"
+            ],
+            [
+              "大津市歴史博物館・大津城の復元",
+              "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+            ]
+          ],
+          "sites": [
+            "大阪城",
+            "大津城"
+          ],
+          "focus": [
+            54
+          ],
+          "relatedNames": [
+            "大津城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "増田長盛｜書状による働きかけ",
+              "毛利方｜入城を図る",
+              "京極高次｜帰城",
+              "初ら｜城内に関係"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大阪城 → 大津城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 34.68734,
+              "lon": 135.526
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "大津城"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "京極高次": "きょうごくたかつぐ",
+            "増田長盛": "ましたながもり"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "otsu-1600-06",
+          "title": "包囲と城下の焼失",
+          "text": "毛利方などの西軍が大津城を包囲しました。大津市歴史博物館の解説では、西軍の規模は約一万五千とされていますが、精密な部隊別兵数はこの資料からは確定できません。高次は籠城に際して城下の町を焼く措置を取りました。町の建物が失われれば、商人や職人、船に関係する人々も生活の基盤を失います。戦場の勝敗を説明するだけでは、こうした地域社会の被害は見えてきません。被害の個々の世帯数は確認できないため、映像で数字を創作しません。",
+          "sources": [
+            [
+              "大津市歴史博物館・大津城の復元",
+              "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+            ],
+            [
+              "大津市歴史博物館・豊臣家臣団と大津百町／大津城の戦い",
+              "https://www.rekihaku.otsu.shiga.jp/news/osaru_wallpaper.html"
+            ]
+          ],
+          "sites": [
+            "大津城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "大津城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "京極高次｜籠城",
+              "毛利方｜包囲",
+              "大津町の住民｜城下の焼失"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大津城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": null,
+            "zoom": null,
+            "markers": [],
+            "unresolvedNames": [
+              "大津城"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {},
+          "bgmTheme": "castle-battle",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "otsu-1600-07",
+          "title": "開城と全国戦線への影響",
+          "text": "大津城は西軍の攻撃を受けて開城しました。しかし、京極方が城を守り続けられなかったという局地的な結果と、西軍がここに大軍を拘束されたという全国的な意味は分けて考えるべきです。本戦へ参加する軍勢がどの時点でどうなったかは、個々の部隊の記録で確認する必要があります。西軍の敗北を大津城だけの結果として断定するのではなく、岐阜、上田、東北など他の戦線と合わせて評価します。",
+          "sources": [
+            [
+              "大津市歴史博物館・大津城の復元",
+              "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+            ],
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・東西進軍コース",
+              "https://sekigahara.pref.gifu.lg.jp/course-touzai/"
+            ]
+          ],
+          "sites": [
+            "大津城",
+            "関ヶ原古戦場"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "大津城",
+            "関ヶ原古戦場"
+          ],
+          "visual": "power",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "京極高次｜開城",
+              "西軍の包囲部隊｜大津方面",
+              "徳川家康｜関ヶ原で勝利"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大津城 → 関ヶ原古戦場 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": null,
+            "zoom": null,
+            "markers": [],
+            "unresolvedNames": [
+              "大津城",
+              "関ヶ原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "上田": "うえだ"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600,
+          "map": {
+            "lesson": {
+              "id": "battle-otsu-1600"
+            },
+            "year": 1600
+          }
+        },
+        {
+          "sceneId": "otsu-1600-08",
+          "title": "高次は若狭へ、旧領には戸田一西",
+          "text": "家康は高次の行動を評価し、若狭八万五千石を与えました。高次は新しい領国の経営に移ります。大津では家康が戦後処理を行い、戸田一西が城主となりました。大津城はその後廃され、膳所へ城が移されます。敗北した城の城主が戦後に大名として加増されるという結果は、城の攻防での勝敗と大名の政治的な功績が同じではないことを示しています。",
+          "sources": [
+            [
+              "大津市歴史博物館・大津城の復元",
+              "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+            ],
+            [
+              "福井県史・京極高次の入国",
+              "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-03-01-04-01.htm"
+            ],
+            [
+              "小浜市・小浜城跡",
+              "https://www1.city.obama.fukui.jp/kanko-bunka/jisha-shiseki/82.html"
+            ]
+          ],
+          "sites": [
+            "大津城",
+            "小浜城",
+            "後瀬山城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "大津城",
+            "小浜城",
+            "後瀬山城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年末～1601年",
+            "actors": [
+              "京極高次｜若狭8万5千石",
+              "戸田一西｜大津城主",
+              "大津城｜廃城へ"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大津城 → 小浜城 → 後瀬山城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 35.4882,
+              "lon": 135.73906
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": "Q11488357",
+                "name": "後瀬山城",
+                "lat": 35.4882,
+                "lon": 135.73906,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "大津城",
+              "小浜城"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "膳所": "ぜぜ",
+            "戸田一西": "とだかずあき"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1601
+        },
+        {
+          "sceneId": "otsu-1600-09",
+          "title": "小浜城の建設と漁師の移転",
+          "text": "若狭へ入った高次は1601年に小浜城の築城に着手しました。小浜市の解説によれば、築城予定地に住んでいた漁師たちは西津郷の下竹原へ移されました。大名の領地が変わると、城を建てるだけでなく住民の居住地や土地の利用も変わります。高次の死後は子の忠高が跡を継ぎ、1634年に松江へ移ります。次いで酒井忠勝の時代に天守が造られました。現在残る石垣の歴史を、高次一代の事業にまとめてはいけません。",
+          "sources": [
+            [
+              "小浜市・小浜城跡",
+              "https://www1.city.obama.fukui.jp/kanko-bunka/jisha-shiseki/82.html"
+            ],
+            [
+              "福井県史・京極高次の入国",
+              "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T3/T3-0a1a2-03-01-04-01.htm"
+            ]
+          ],
+          "sites": [
+            "小浜城",
+            "後瀬山城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "小浜城",
+            "後瀬山城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1601年以後",
+            "actors": [
+              "京極高次｜小浜築城",
+              "漁師｜移住",
+              "京極忠高｜家督継承",
+              "酒井忠勝｜のち小浜城主"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 小浜城 → 後瀬山城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 35.4882,
+              "lon": 135.73906
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": "Q11488357",
+                "name": "後瀬山城",
+                "lat": 35.4882,
+                "lon": 135.73906,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "小浜城"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "小浜": "おばま"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1601
+        },
+        {
+          "sceneId": "otsu-1600-10",
+          "title": "焼けた大津が商業都市へ",
+          "text": "城が膳所へ移る一方、大津の町は港町として再建されます。大津市歴史博物館は、1602年に土地に関わる税である地子が免除されたことを復興策として紹介しています。住民が再び町に戻り、残る街路を利用して町屋が建てられていきました。後の古絵図には大名の蔵屋敷や米蔵が現れ、湖上交通の拠点としての大津の役割が続いたことが分かります。城がなくなっても町の歴史は終わらなかったのです。",
+          "sources": [
+            [
+              "大津市歴史博物館・豊臣家臣団と大津百町／大津城の戦い",
+              "https://www.rekihaku.otsu.shiga.jp/news/osaru_wallpaper.html"
+            ],
+            [
+              "大津市歴史博物館・大津城の復元",
+              "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+            ]
+          ],
+          "sites": [
+            "大津城",
+            "膳所城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "大津城",
+            "膳所城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1602年以後",
+            "actors": [
+              "徳川家康｜復興策",
+              "大津町の住民｜町の再建",
+              "膳所城｜新たな城の拠点"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大津城 → 膳所城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 34.99527,
+              "lon": 135.89536
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": "Q11612409",
+                "name": "膳所城",
+                "lat": 34.99527,
+                "lon": 135.89536,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "大津城"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "膳所": "ぜぜ",
+            "地子": "じし"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1602
+        },
+        {
+          "sceneId": "otsu-1600-11",
+          "title": "失われた城を史料で読む",
+          "text": "現在の浜大津で当時の大津城の全体がそのまま見えるわけではありません。城の位置や形を検討するには古絵図、地形の変化、発掘調査などが必要です。大津城の復元についても、資料から分かる範囲と推定を分けましょう。後に造られた彦根城や膳所城、小浜城を関連地点として比較すれば、戦後の城郭と町の再編をたどれます。公開されている絵図であっても、動画に転載する前には所蔵者や利用条件を確認します。",
+          "sources": [
+            [
+              "大津市歴史博物館・大津城の復元",
+              "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
+            ],
+            [
+              "大津市歴史博物館・豊臣家臣団と大津百町／大津城の戦い",
+              "https://www.rekihaku.otsu.shiga.jp/news/osaru_wallpaper.html"
+            ],
+            [
+              "小浜市・小浜城跡",
+              "https://www1.city.obama.fukui.jp/kanko-bunka/jisha-shiseki/82.html"
+            ]
+          ],
+          "sites": [
+            "大津城",
+            "膳所城",
+            "彦根城",
+            "小浜城"
+          ],
+          "focus": [
+            50
+          ],
+          "relatedNames": [
+            "大津城",
+            "膳所城",
+            "小浜城"
+          ],
+          "visual": "photo",
+          "battleState": {
+            "date": "現在",
+            "actors": [
+              "史跡｜大津城跡",
+              "比較｜膳所・彦根・小浜",
+              "資料｜古絵図と博物館研究"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 大津城 → 膳所城 → 彦根城 → 小浜城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 35.13592,
+              "lon": 136.07358
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": "Q11612409",
+                "name": "膳所城",
+                "lat": 34.99527,
+                "lon": 135.89536,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 50,
+                "name": "彦根城",
+                "lat": 35.27657,
+                "lon": 136.2518,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "大津城",
+              "小浜城"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "膳所": "ぜぜ",
+            "小浜": "おばま"
+          },
+          "bgmTheme": "castle-visit",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-osaka-no-jin"
+          ],
+          "transition": "音声キュー終了"
+        }
+      ],
+      "productionStatus": {
+        "script": "authored",
+        "historicalReview": "source-cross-check-partial",
+        "mapScenes": "existing-compatible-locations; full animation pending",
+        "assets": "none; no generated imagery",
+        "audio": "not-generated",
+        "captions": "existing player text segmentation; untested",
+        "playback": "not-tested",
+        "registration": "draft branch"
+      }
+    },
+    {
+      "id": "dewa-1600",
+      "name": "慶長出羽合戦・長谷堂城―上杉と最上の戦い",
+      "period": "1598～1601年（合戦1600年9～10月・旧暦）",
+      "course": "ieyasu",
+      "castles": [
+        8,
+        10,
+        12
+      ],
+      "otherCastles": [
+        "米沢城",
+        "長谷堂城",
+        "畑谷城"
+      ],
+      "people": [
+        "上杉景勝",
+        "直江兼続",
+        "最上義光",
+        "志村光安",
+        "鮭延秀綱",
+        "伊達政宗"
+      ],
+      "title": "慶長出羽合戦・長谷堂城―上杉と最上の戦い",
+      "targetSeconds": 370,
+      "dictionary": {
+        "関ヶ原": "せきがはら",
+        "上杉景勝": "うえすぎかげかつ",
+        "直江兼続": "なおえかねつぐ",
+        "最上義光": "もがみよしあき",
+        "長谷堂": "はせどう",
+        "畑谷城": "はたやじょう",
+        "志村光安": "しむらみつやす",
+        "鮭延秀綱": "さけのべひでつな",
+        "減封": "げんぽう",
+        "出羽": "でわ",
+        "庄内": "しょうない",
+        "米沢": "よねざわ",
+        "五大老": "ごたいろう"
+      },
+      "sources": [
+        [
+          "国立公文書館・関ヶ原の戦い",
+          "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+        ],
+        [
+          "米沢市・春日山林泉寺",
+          "https://www.city.yonezawa.yamagata.jp/category/kanko_iju/2/5130.html"
+        ],
+        [
+          "山形市・山形城と歴代の城主",
+          "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+        ],
+        [
+          "山形市・長谷堂城跡",
+          "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html"
+        ],
+        [
+          "山形市観光・慶長出羽合戦",
+          "https://www.kankou.yamagata.yamagata.jp/kenbunroku/chapter1.html"
+        ],
+        [
+          "米沢市・龍師火帝の碑",
+          "https://www.city.yonezawa.yamagata.jp/soshiki/18/2/5/5/283.html"
+        ],
+        [
+          "米沢市・上杉鷹山公の歴史",
+          "https://www.city.yonezawa.yamagata.jp/promotion/charms/9088.html"
+        ]
+      ],
+      "videos": [],
+      "relatedLessonIds": [
+        "battle-sekigahara",
+        "battle-ueda-1600"
+      ],
+      "narrationCharacters": 1852,
+      "frames": [
+        {
+          "sceneId": "dewa-1600-01",
+          "title": "会津120万石の上杉家",
+          "text": "秀吉の時代、上杉景勝は越後から会津へ移り、120万石の大名となりました。上杉謙信の後継者である景勝は五大老の一人であり、直江兼続がその政務を支えました。会津を中心とする上杉家の領国と、山形を中心とする最上家の領国は隣接する地域を持っています。現代の山形県や福島県の境界をそのまま両家の領域として描くことはできません。まず会津、米沢、山形という主要拠点の関係を地形とともに確認します。",
+          "sources": [
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ],
+            [
+              "米沢市・春日山林泉寺",
+              "https://www.city.yonezawa.yamagata.jp/category/kanko_iju/2/5130.html"
+            ],
+            [
+              "山形市・山形城と歴代の城主",
+              "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+            ]
+          ],
+          "sites": [
+            "会津若松城",
+            "米沢城",
+            "山形城"
+          ],
+          "focus": [
+            12,
+            10
+          ],
+          "relatedNames": [
+            "米沢城"
+          ],
+          "visual": "power",
+          "battleState": {
+            "date": "1598年",
+            "actors": [
+              "上杉景勝｜会津120万石",
+              "直江兼続｜執政",
+              "最上義光｜山形城主"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 会津若松城 → 米沢城 → 山形城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 37.87167,
+              "lon": 140.12889
+            },
+            "zoom": 7,
+            "markers": [
+              {
+                "id": 12,
+                "name": "会津若松城",
+                "lat": 37.48778,
+                "lon": 139.92972,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 109,
+                "name": "米沢城",
+                "lat": 37.9096,
+                "lon": 140.105,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "上杉景勝": "うえすぎかげかつ",
+            "直江兼続": "なおえかねつぐ",
+            "米沢": "よねざわ",
+            "五大老": "ごたいろう"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-ueda-1600"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1598,
+          "map": {
+            "lesson": {
+              "id": "battle-dewa-1600"
+            },
+            "year": 1598
+          }
+        },
+        {
+          "sceneId": "dewa-1600-02",
+          "title": "最上義光と出羽の政治",
+          "text": "最上義光は一族内部の争いや周辺勢力との対立を経験し、山形を中心に出羽の勢力を拡大してきました。上杉景勝とは同じ東北の有力大名でありながら、秀吉の死後に異なる陣営へ属することになります。最上家にとっては、遠い美濃でどちらが勝つかだけではなく、自分の領国と家臣団が維持できるかが問題でした。東北の情勢は、中央の政治的対立と隣接領国同士の競争が重なって形づくられました。",
+          "sources": [
+            [
+              "山形市・山形城と歴代の城主",
+              "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+            ],
+            [
+              "山形市・長谷堂城跡",
+              "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html"
+            ],
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ]
+          ],
+          "sites": [
+            "山形城",
+            "仙台城",
+            "米沢城"
+          ],
+          "focus": [
+            10,
+            8
+          ],
+          "relatedNames": [
+            "米沢城"
+          ],
+          "visual": "power",
+          "battleState": {
+            "date": "1598～1600年",
+            "actors": [
+              "最上義光｜東軍方",
+              "上杉景勝｜西軍側",
+              "徳川家康｜中央の東軍側"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 山形城 → 仙台城 → 米沢城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 38.08258,
+              "lon": 140.48057999999997
+            },
+            "zoom": 7,
+            "markers": [
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 8,
+                "name": "仙台城",
+                "lat": 38.25248,
+                "lon": 140.85616,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 109,
+                "name": "米沢城",
+                "lat": 37.9096,
+                "lon": 140.105,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "上杉景勝": "うえすぎかげかつ",
+            "最上義光": "もがみよしあき",
+            "出羽": "でわ"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-ueda-1600"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600,
+          "map": {
+            "lesson": {
+              "id": "battle-dewa-1600"
+            },
+            "year": 1600
+          }
+        },
+        {
+          "sceneId": "dewa-1600-03",
+          "title": "上杉軍の侵攻と複数方面",
+          "text": "山形市の資料によると、上杉方は米沢方面と庄内方面から最上領へ進みました。直江兼続を主将とする軍の規模は、市の説明では二万五千、観光資料では二万余と表現されています。対象となる兵力の範囲が同じか確認できないため、二つの数字を同一の精密な統計として扱いません。地図では米沢方面と庄内方面を別にし、具体的な行軍路が確認できない区間は空白にします。",
+          "sources": [
+            [
+              "山形市・山形城と歴代の城主",
+              "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+            ],
+            [
+              "山形市・長谷堂城跡",
+              "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html"
+            ],
+            [
+              "山形市観光・慶長出羽合戦",
+              "https://www.kankou.yamagata.yamagata.jp/kenbunroku/chapter1.html"
+            ]
+          ],
+          "sites": [
+            "米沢城",
+            "山形城",
+            "長谷堂城"
+          ],
+          "focus": [
+            10
+          ],
+          "relatedNames": [
+            "米沢城",
+            "長谷堂城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "直江兼続｜上杉軍主将",
+              "上杉方｜米沢・庄内方面",
+              "最上義光｜山形の防衛"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 米沢城 → 山形城 → 長谷堂城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 38.08258,
+              "lon": 140.21652999999998
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": 109,
+                "name": "米沢城",
+                "lat": 37.9096,
+                "lon": 140.105,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": "site-hasedo",
+                "name": "長谷堂城",
+                "lat": 38.212599,
+                "lon": 140.272397,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "直江兼続": "なおえかねつぐ",
+            "庄内": "しょうない",
+            "米沢": "よねざわ"
+          },
+          "bgmTheme": "castle-battle",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-ueda-1600"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "dewa-1600-04",
+          "title": "畑谷城の攻防",
+          "text": "上杉方は畑谷城を攻め、城を落とした後に長谷堂城方面へ戦いが進みます。畑谷城と長谷堂城は山形城とは別の防衛拠点でした。山形の本拠に軍が近づくまでに、周辺の支城がどのような役割を果たしたかを考えることが重要です。城が落ちたことだけで周辺の集落や家臣が全員同じ運命をたどったと推定しません。個々の城の守備兵、住民、城主については別の史料が必要です。",
+          "sources": [
+            [
+              "山形市観光・慶長出羽合戦",
+              "https://www.kankou.yamagata.yamagata.jp/kenbunroku/chapter1.html"
+            ],
+            [
+              "山形市・長谷堂城跡",
+              "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html"
+            ]
+          ],
+          "sites": [
+            "畑谷城",
+            "山形城",
+            "長谷堂城"
+          ],
+          "focus": [
+            10
+          ],
+          "relatedNames": [
+            "畑谷城",
+            "長谷堂城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "上杉方｜畑谷城を攻略",
+              "最上方｜支城による防衛",
+              "長谷堂城｜次の重要拠点"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 畑谷城 → 山形城 → 長谷堂城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 38.2340795,
+              "lon": 140.3002285
+            },
+            "zoom": 11,
+            "markers": [
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": "site-hasedo",
+                "name": "長谷堂城",
+                "lat": 38.212599,
+                "lon": 140.272397,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "畑谷城"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "長谷堂": "はせどう",
+            "畑谷城": "はたやじょう"
+          },
+          "bgmTheme": "castle-battle",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-ueda-1600"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "dewa-1600-05",
+          "title": "長谷堂城を守る志村光安ら",
+          "text": "長谷堂城は山形の南側を守る重要な拠点でした。守備の中心には志村光安がおり、鮭延秀綱も関係したとされます。山形市の資料は、この城が上杉方の攻撃を食い止めたことを説明しています。現在の城跡の山の位置は確認できますが、1600年の各曲輪にいた兵の人数や配置を正確に復元できるとは限りません。守備側が支城を保持することには、山形の本拠を守る意味と、援軍の到着を待つ意味がありました。",
+          "sources": [
+            [
+              "山形市・長谷堂城跡",
+              "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html"
+            ],
+            [
+              "山形市観光・慶長出羽合戦",
+              "https://www.kankou.yamagata.yamagata.jp/kenbunroku/chapter1.html"
+            ],
+            [
+              "山形市・山形城と歴代の城主",
+              "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+            ]
+          ],
+          "sites": [
+            "長谷堂城",
+            "山形城"
+          ],
+          "focus": [
+            10
+          ],
+          "relatedNames": [
+            "長谷堂城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "志村光安｜長谷堂城の守備",
+              "鮭延秀綱｜最上方の将",
+              "直江兼続｜上杉方"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 長谷堂城 → 山形城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 38.2340795,
+              "lon": 140.3002285
+            },
+            "zoom": 11,
+            "markers": [
+              {
+                "id": "site-hasedo",
+                "name": "長谷堂城",
+                "lat": 38.212599,
+                "lon": 140.272397,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "長谷堂": "はせどう",
+            "志村光安": "しむらみつやす",
+            "鮭延秀綱": "さけのべひでつな"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-ueda-1600"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "dewa-1600-06",
+          "title": "伊達方の援軍と最上方",
+          "text": "最上義光だけで上杉方と対峙していたわけではなく、伊達方の援軍も関係しました。伊達政宗は東軍側の大名ですが、最上家とは独自の利害と親族関係を持つ隣接勢力でもあります。最上方、伊達方、上杉方をそれぞれ別の主体として扱います。この場面では伊達方の勢力の地域を示すにとどめ、1600年の仙台城を出撃地点として表示しません。仙台城の代表座標は現在の位置であり、当時の出発地点の証拠ではないからです。",
+          "sources": [
+            [
+              "山形市観光・慶長出羽合戦",
+              "https://www.kankou.yamagata.yamagata.jp/kenbunroku/chapter1.html"
+            ],
+            [
+              "山形市・山形城と歴代の城主",
+              "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+            ]
+          ],
+          "sites": [
+            "仙台城",
+            "山形城",
+            "長谷堂城"
+          ],
+          "focus": [
+            8,
+            10
+          ],
+          "relatedNames": [
+            "長谷堂城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "最上方｜長谷堂の守備",
+              "伊達方｜援軍",
+              "上杉方｜攻撃継続"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 仙台城 → 山形城 → 長谷堂城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 38.2340795,
+              "lon": 140.5642785
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": 8,
+                "name": "仙台城",
+                "lat": 38.25248,
+                "lon": 140.85616,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": "site-hasedo",
+                "name": "長谷堂城",
+                "lat": 38.212599,
+                "lon": 140.272397,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "最上義光": "もがみよしあき"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-ueda-1600"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "dewa-1600-07",
+          "title": "関ヶ原の敗報と上杉方の撤退",
+          "text": "長谷堂方面での戦いは、美濃の関ヶ原で本戦が終わった後も続きました。山形市の資料では西軍敗北の知らせを受けて兼続が撤退したと説明しています。遠くの戦いの結果は、当時の通信手段では直ちに届きません。知らせが到達したことで戦争を続ける政治的な条件が変わりました。最上方との間で撤退時にも戦闘が生じていますが、正確な部隊別の移動経路や人数については、この台本では推定線を作りません。",
+          "sources": [
+            [
+              "山形市・山形城と歴代の城主",
+              "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+            ],
+            [
+              "山形市・長谷堂城跡",
+              "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html"
+            ],
+            [
+              "山形市観光・慶長出羽合戦",
+              "https://www.kankou.yamagata.yamagata.jp/kenbunroku/chapter1.html"
+            ]
+          ],
+          "sites": [
+            "長谷堂城",
+            "山形城",
+            "米沢城"
+          ],
+          "focus": [
+            10
+          ],
+          "relatedNames": [
+            "長谷堂城",
+            "米沢城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9～10月（旧暦）",
+            "actors": [
+              "直江兼続｜敗報後に撤退",
+              "最上方｜防衛を維持",
+              "徳川家康｜美濃で勝利"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 長谷堂城 → 山形城 → 米沢城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 38.08258,
+              "lon": 140.21652999999998
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": "site-hasedo",
+                "name": "長谷堂城",
+                "lat": 38.212599,
+                "lon": 140.272397,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 109,
+                "name": "米沢城",
+                "lat": 37.9096,
+                "lon": 140.105,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "長谷堂": "はせどう"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-ueda-1600"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "dewa-1600-08",
+          "title": "最上家の加増と上杉家の減封",
+          "text": "戦後、義光は出羽の広い領地を認められて57万石の大名となりました。上杉家は会津から米沢へ移され、120万石から30万石へ大幅に減封されます。上杉家は滅亡したわけではなく、景勝を当主とする大名家として存続しました。領地の面積と石高は同一ではありません。石高は米に換算した生産力の指標で、領域の四分の三が単純に消えたという意味ではありません。地図は確かな拠点の移動と領国の概略に限ります。",
+          "sources": [
+            [
+              "山形市・山形城と歴代の城主",
+              "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+            ],
+            [
+              "山形市・長谷堂城跡",
+              "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html"
+            ],
+            [
+              "米沢市・龍師火帝の碑",
+              "https://www.city.yonezawa.yamagata.jp/soshiki/18/2/5/5/283.html"
+            ],
+            [
+              "米沢市・春日山林泉寺",
+              "https://www.city.yonezawa.yamagata.jp/category/kanko_iju/2/5130.html"
+            ]
+          ],
+          "sites": [
+            "山形城",
+            "会津若松城",
+            "米沢城"
+          ],
+          "focus": [
+            10,
+            12
+          ],
+          "relatedNames": [
+            "米沢城"
+          ],
+          "visual": "power",
+          "battleState": {
+            "date": "1600～1601年",
+            "actors": [
+              "最上義光｜57万石",
+              "上杉景勝｜米沢30万石",
+              "直江兼続｜米沢の政務へ"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 山形城 → 会津若松城 → 米沢城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 37.87167,
+              "lon": 140.12889
+            },
+            "zoom": 7,
+            "markers": [
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 12,
+                "name": "会津若松城",
+                "lat": 37.48778,
+                "lon": 139.92972,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 109,
+                "name": "米沢城",
+                "lat": 37.9096,
+                "lon": 140.105,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "減封": "げんぽう",
+            "出羽": "でわ",
+            "米沢": "よねざわ"
+          },
+          "bgmTheme": "castle-outcome",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-ueda-1600"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1601,
+          "map": {
+            "lesson": {
+              "id": "battle-dewa-1600"
+            },
+            "year": 1601
+          }
+        },
+        {
+          "sceneId": "dewa-1600-09",
+          "title": "米沢の城下づくりと用水",
+          "text": "上杉家の縮小は、家臣団を維持しながら新しい土地で暮らすという課題を生みました。米沢市の資料では、兼続が城や堀、武家屋敷の配置を整え、用水路や治水の事業に取り組んだことが確認できます。領地を失った後の歴史を単なる没落として終わらせると、この城下町の形成が見えません。越後の上杉家ゆかりの寺院も領地の変化に伴って米沢へ移りました。戦いの結果は、現在の街の構造や地域の文化にもつながっています。",
+          "sources": [
+            [
+              "米沢市・龍師火帝の碑",
+              "https://www.city.yonezawa.yamagata.jp/soshiki/18/2/5/5/283.html"
+            ],
+            [
+              "米沢市・春日山林泉寺",
+              "https://www.city.yonezawa.yamagata.jp/category/kanko_iju/2/5130.html"
+            ],
+            [
+              "米沢市・上杉鷹山公の歴史",
+              "https://www.city.yonezawa.yamagata.jp/promotion/charms/9088.html"
+            ]
+          ],
+          "sites": [
+            "米沢城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "米沢城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1601年以後",
+            "actors": [
+              "直江兼続｜城下・用水整備",
+              "上杉家臣団｜新領で生活",
+              "林泉寺｜米沢へ移る"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 米沢城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 37.9096,
+              "lon": 140.105
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": 109,
+                "name": "米沢城",
+                "lat": 37.9096,
+                "lon": 140.105,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "米沢": "よねざわ"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-ueda-1600"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1601
+        },
+        {
+          "sceneId": "dewa-1600-10",
+          "title": "長谷堂城跡と山形・米沢を比較",
+          "text": "現在の長谷堂城跡は公園として残り、山形城と米沢城にはそれぞれ異なる近世の歴史が重なっています。城跡の地形、供養碑、文書などを比較し、戦闘の記録と後世の顕彰を区別してください。関ヶ原の東軍勝利は東北のすべての戦闘を瞬時に終わらせたわけではありません。長谷堂の防衛、敗報の伝達、上杉の撤退、領地の再配置、米沢の城下整備を一連の流れとして理解することが、この教材の中心です。",
+          "sources": [
+            [
+              "山形市・長谷堂城跡",
+              "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/shicho/1006787/1006792/1005474.html"
+            ],
+            [
+              "山形市・山形城と歴代の城主",
+              "https://www.city.yamagata-yamagata.lg.jp/kakuka/machizukuri/koen/sogo/yamagatajo/history/"
+            ],
+            [
+              "米沢市・龍師火帝の碑",
+              "https://www.city.yonezawa.yamagata.jp/soshiki/18/2/5/5/283.html"
+            ]
+          ],
+          "sites": [
+            "長谷堂城",
+            "山形城",
+            "米沢城"
+          ],
+          "focus": [
+            10
+          ],
+          "relatedNames": [
+            "長谷堂城",
+            "米沢城"
+          ],
+          "visual": "photo",
+          "battleState": {
+            "date": "現在",
+            "actors": [
+              "長谷堂城跡｜現地",
+              "山形城｜最上家",
+              "米沢城｜上杉家の戦後"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 長谷堂城 → 山形城 → 米沢城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 38.08258,
+              "lon": 140.21652999999998
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": "site-hasedo",
+                "name": "長谷堂城",
+                "lat": 38.212599,
+                "lon": 140.272397,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 109,
+                "name": "米沢城",
+                "lat": 37.9096,
+                "lon": 140.105,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "長谷堂": "はせどう",
+            "米沢": "よねざわ"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara",
+            "battle-ueda-1600"
+          ],
+          "transition": "音声キュー終了"
+        }
+      ],
+      "productionStatus": {
+        "script": "authored",
+        "historicalReview": "source-cross-check-partial",
+        "mapScenes": "existing-compatible-locations; full animation pending",
+        "assets": "none; no generated imagery",
+        "audio": "not-generated",
+        "captions": "existing player text segmentation; untested",
+        "playback": "not-tested",
+        "registration": "draft branch"
+      }
+    },
+    {
+      "id": "ishigakibaru-1600",
+      "name": "石垣原の戦い―大友義統の再興と黒田家の九州戦線",
+      "period": "1600年9月（慶長5年・旧暦）",
+      "course": "ieyasu",
+      "castles": [],
+      "otherCastles": [
+        "中津城",
+        "杵築城",
+        "石垣原古戦場"
+      ],
+      "people": [
+        "大友義統",
+        "黒田孝高",
+        "黒田長政",
+        "松井康之",
+        "吉弘統幸",
+        "毛利輝元"
+      ],
+      "title": "石垣原の戦い―大友義統の再興と黒田家の九州戦線",
+      "targetSeconds": 290,
+      "dictionary": {
+        "関ヶ原": "せきがはら",
+        "大友義統": "おおともよしむね",
+        "黒田孝高": "くろだよしたか",
+        "石垣原": "いしがきばる",
+        "木付城": "きつきじょう",
+        "杵築城": "きつきじょう",
+        "吉弘統幸": "よしひろむねゆき",
+        "松井康之": "まついやすゆき",
+        "実相寺山": "じっそうじやま",
+        "浜脇": "はまわき",
+        "立石": "たていし"
+      },
+      "sources": [
+        [
+          "別府市・石垣原合戦",
+          "https://www1.city.beppu.oita.jp/gakusyuu/bunkazai/kassen_index.html"
+        ],
+        [
+          "国立公文書館・関ヶ原の戦い",
+          "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+        ],
+        [
+          "岐阜関ケ原古戦場記念館・黒田長政コース",
+          "https://sekigahara.pref.gifu.lg.jp/kuroda-nagamasa/"
+        ]
+      ],
+      "videos": [],
+      "relatedLessonIds": [
+        "battle-sekigahara"
+      ],
+      "narrationCharacters": 1441,
+      "frames": [
+        {
+          "sceneId": "ishigakibaru-1600-01",
+          "title": "豊後の旧大名と九州の新秩序",
+          "text": "九州の豊後では、かつて大友氏が大きな勢力を持っていました。しかし秀吉の時代の大名処分によって、大友義統は旧領を失っています。1600年の全国的な対立は、義統にとって失った領地を回復しようとする機会となりました。一方、新たに豊後周辺を支配する側にとっては、既に成立している領国秩序を守る問題でした。中央の東西両陣営の争いが九州では旧領主と新領主の対立にもなります。",
+          "sources": [
+            [
+              "別府市・石垣原合戦",
+              "https://www1.city.beppu.oita.jp/gakusyuu/bunkazai/kassen_index.html"
+            ],
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ]
+          ],
+          "sites": [
+            "中津城",
+            "杵築城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "中津城",
+            "杵築城"
+          ],
+          "visual": "photo",
+          "battleState": {
+            "date": "1600年以前",
+            "actors": [
+              "大友義統｜旧豊後領主",
+              "豊後の諸勢力｜領地の支配をめぐる対立"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 中津城 → 杵築城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 33.51069,
+              "lon": 131.40704499999998
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": 191,
+                "name": "中津城",
+                "lat": 33.60663,
+                "lon": 131.18642,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": "Q11528831",
+                "name": "杵築城",
+                "lat": 33.41475,
+                "lon": 131.62767,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "大友義統": "おおともよしむね"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara"
+          ],
+          "transition": "音声キュー終了"
+        },
+        {
+          "sceneId": "ishigakibaru-1600-02",
+          "title": "黒田長政と父・孝高の別行動",
+          "text": "黒田長政は中央の東軍に加わりました。一方で父の黒田孝高、如水は九州に残り、中津を拠点として豊後方面に関わります。親子が同じ戦場に並んでいたと描くのは誤りです。家康に属する大名の活動が各地に分かれ、地方での軍事行動が中央の戦いと並行して進んでいたことを示します。孝高の内心や、独自の天下取りを意図していたかといった話は、直接の根拠を示せない場合には断定しません。",
+          "sources": [
+            [
+              "岐阜関ケ原古戦場記念館・黒田長政コース",
+              "https://sekigahara.pref.gifu.lg.jp/kuroda-nagamasa/"
+            ],
+            [
+              "別府市・石垣原合戦",
+              "https://www1.city.beppu.oita.jp/gakusyuu/bunkazai/kassen_index.html"
+            ],
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ]
+          ],
+          "sites": [
+            "中津城",
+            "関ヶ原古戦場"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "中津城",
+            "関ヶ原古戦場"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年夏～秋",
+            "actors": [
+              "黒田長政｜中央の東軍",
+              "黒田孝高｜九州・中津",
+              "大友義統｜西軍側"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 中津城 → 関ヶ原古戦場 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 33.60663,
+              "lon": 131.18642
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": 191,
+                "name": "中津城",
+                "lat": 33.60663,
+                "lon": 131.18642,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "関ヶ原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "黒田孝高": "くろだよしたか"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "ishigakibaru-1600-03",
+          "title": "義統の豊後帰還",
+          "text": "別府市の年表では、大友義統は九月九日に別府の浜脇に上陸し、立石に陣を置きました。かつての家臣との結びつきは領地回復を目指す際の重要な資源です。しかし旧臣全員が再び集まったとみなすことはできません。ここでは浜脇と立石という資料に現れる地点を表示する予定とし、海上の具体的な航路や船の数は確認できないため描画しません。別府の現在の地形を、当時の海岸線と同一視しないことも重要です。",
+          "sources": [
+            [
+              "別府市・石垣原合戦",
+              "https://www1.city.beppu.oita.jp/gakusyuu/bunkazai/kassen_index.html"
+            ]
+          ],
+          "sites": [
+            "杵築城",
+            "石垣原古戦場"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "杵築城",
+            "石垣原古戦場"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月（旧暦）",
+            "actors": [
+              "大友義統｜浜脇上陸・立石",
+              "旧臣｜義統側に集まる者"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 杵築城 → 石垣原古戦場 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 33.41475,
+              "lon": 131.62767
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": "Q11528831",
+                "name": "杵築城",
+                "lat": 33.41475,
+                "lon": 131.62767,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "石垣原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "大友義統": "おおともよしむね",
+            "浜脇": "はまわき",
+            "立石": "たていし"
+          },
+          "bgmTheme": "castle-opening",
+          "relatedLessonIds": [
+            "battle-sekigahara"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "ishigakibaru-1600-04",
+          "title": "木付城の攻防",
+          "text": "義統方は木付城を攻めました。現在の杵築に位置する城で、松井康之が守る側にいました。別府市の年表によると、義統方は城を落とせず、立石方面へ退きました。旧領を回復するには、ただ豊後へ上陸するだけでなく、既に別の勢力が守っている城と町をどうするかが問題になります。城の守備が維持されたことで、黒田方の援軍と松井勢が合流する条件も残りました。",
+          "sources": [
+            [
+              "別府市・石垣原合戦",
+              "https://www1.city.beppu.oita.jp/gakusyuu/bunkazai/kassen_index.html"
+            ]
+          ],
+          "sites": [
+            "杵築城",
+            "石垣原古戦場"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "杵築城",
+            "石垣原古戦場"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月10～11日（旧暦）",
+            "actors": [
+              "大友義統方｜木付城への攻撃・撤退",
+              "松井康之｜木付城守備"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 杵築城 → 石垣原古戦場 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 33.41475,
+              "lon": 131.62767
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": "Q11528831",
+                "name": "杵築城",
+                "lat": 33.41475,
+                "lon": 131.62767,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "石垣原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "木付城": "きつきじょう",
+            "松井康之": "まついやすゆき",
+            "立石": "たていし"
+          },
+          "bgmTheme": "castle-battle",
+          "relatedLessonIds": [
+            "battle-sekigahara"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "ishigakibaru-1600-05",
+          "title": "石垣原の戦いと援軍",
+          "text": "木付方面から黒田方の援軍と松井勢が別府へ向かい、石垣原で戦闘が生じました。別府市の解説では、初めは大友方が有利に戦いを進めたものの、黒田・松井側の兵力に押されて敗れたとされます。大友方には吉弘統幸らの武将がいました。地図では確認された史跡や城の位置を示しますが、各部隊の移動を連続した座標列にするには別途史料を確認する必要があります。",
+          "sources": [
+            [
+              "別府市・石垣原合戦",
+              "https://www1.city.beppu.oita.jp/gakusyuu/bunkazai/kassen_index.html"
+            ]
+          ],
+          "sites": [
+            "杵築城",
+            "石垣原古戦場"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "杵築城",
+            "石垣原古戦場"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月13日（旧暦）",
+            "actors": [
+              "大友義統方・吉弘統幸｜大友軍",
+              "松井勢｜東軍側",
+              "黒田方の援軍｜松井勢と合流"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 杵築城 → 石垣原古戦場 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 33.41475,
+              "lon": 131.62767
+            },
+            "zoom": 13,
+            "markers": [
+              {
+                "id": "Q11528831",
+                "name": "杵築城",
+                "lat": 33.41475,
+                "lon": 131.62767,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "石垣原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "石垣原": "いしがきばる",
+            "吉弘統幸": "よしひろむねゆき"
+          },
+          "bgmTheme": "castle-battle",
+          "relatedLessonIds": [
+            "battle-sekigahara"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "ishigakibaru-1600-06",
+          "title": "吉弘統幸の戦死と義統の降伏",
+          "text": "吉弘統幸ら大友方の有力武将が戦死し、義統は九月十五日に降伏しました。同じ旧暦の日付に美濃では関ヶ原の本戦が行われました。別府市の年表では黒田孝高本人の実相寺山への到着は十三日夜とされます。孝高が戦闘の最初から全隊を直接指揮したという映像は、こうした時系列を踏まえて避けます。大友義統の敗北によって、この戦いを通して旧領を回復する試みは失敗に終わります。",
+          "sources": [
+            [
+              "別府市・石垣原合戦",
+              "https://www1.city.beppu.oita.jp/gakusyuu/bunkazai/kassen_index.html"
+            ],
+            [
+              "国立公文書館・関ヶ原の戦い",
+              "https://www.archives.go.jp/exhibition/digital/ieyasu/contents3_01/"
+            ]
+          ],
+          "sites": [
+            "石垣原古戦場"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "石垣原古戦場"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年9月13～15日（旧暦）",
+            "actors": [
+              "吉弘統幸｜戦死",
+              "大友義統｜降伏",
+              "黒田孝高｜実相寺山へ到着"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 石垣原古戦場 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": null,
+            "zoom": null,
+            "markers": [],
+            "unresolvedNames": [
+              "石垣原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "大友義統": "おおともよしむね",
+            "黒田孝高": "くろだよしたか",
+            "吉弘統幸": "よしひろむねゆき",
+            "実相寺山": "じっそうじやま"
+          },
+          "bgmTheme": "castle-outcome",
+          "relatedLessonIds": [
+            "battle-sekigahara"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "ishigakibaru-1600-07",
+          "title": "旧領回復の失敗と家臣の問題",
+          "text": "戦いの結果、義統が豊後の大名として復帰することはありませんでした。大友方の旧臣にとっては、失った領地や主家への奉公を取り戻すという可能性が閉ざされたことになります。ただし、この時点で大友氏の血縁や旧臣が全員消滅したという意味ではありません。個々の家の行方、所領、奉公先は別の文書で追う必要があります。史跡に残る墓や供養の記録は、勝者の領国経営とは異なる視点で戦後を考える手掛かりになります。",
+          "sources": [
+            [
+              "別府市・石垣原合戦",
+              "https://www1.city.beppu.oita.jp/gakusyuu/bunkazai/kassen_index.html"
+            ]
+          ],
+          "sites": [
+            "石垣原古戦場",
+            "中津城",
+            "杵築城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "石垣原古戦場",
+            "中津城",
+            "杵築城"
+          ],
+          "visual": "battle",
+          "battleState": {
+            "date": "1600年以後",
+            "actors": [
+              "大友方｜領国再興の失敗",
+              "旧臣｜個別のその後は要調査",
+              "黒田・松井方｜地域の戦勝"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 石垣原古戦場 → 中津城 → 杵築城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 33.51069,
+              "lon": 131.40704499999998
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": 191,
+                "name": "中津城",
+                "lat": 33.60663,
+                "lon": 131.18642,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": "Q11528831",
+                "name": "杵築城",
+                "lat": 33.41475,
+                "lon": 131.62767,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "石垣原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {},
+          "bgmTheme": "castle-outcome",
+          "relatedLessonIds": [
+            "battle-sekigahara"
+          ],
+          "transition": "音声キュー終了",
+          "year": 1600
+        },
+        {
+          "sceneId": "ishigakibaru-1600-08",
+          "title": "石垣原の史跡と別府の地形",
+          "text": "別府市は大友義統の本陣跡、宗像掃部の陣跡や墓、吉弘統幸の墓、実相寺山などを紹介しています。それぞれの案内地点は現代の史跡の位置であって、戦場全体の境界や正確な布陣を示すものではありません。浜脇、立石、木付、石垣原という地名を地図で追うと、九州の地域史が中央の関ヶ原と同時進行していたことがわかります。黒田家・大友家の人物伝や中津城、杵築城の教材も関連づけて学習してください。",
+          "sources": [
+            [
+              "別府市・石垣原合戦",
+              "https://www1.city.beppu.oita.jp/gakusyuu/bunkazai/kassen_index.html"
+            ],
+            [
+              "岐阜関ケ原古戦場記念館・黒田長政コース",
+              "https://sekigahara.pref.gifu.lg.jp/kuroda-nagamasa/"
+            ]
+          ],
+          "sites": [
+            "石垣原古戦場",
+            "杵築城",
+            "中津城"
+          ],
+          "focus": [],
+          "relatedNames": [
+            "石垣原古戦場",
+            "杵築城",
+            "中津城"
+          ],
+          "visual": "photo",
+          "battleState": {
+            "date": "現在",
+            "actors": [
+              "史跡｜本陣跡・墓・実相寺山",
+              "関連教材｜関ヶ原と中津城"
+            ],
+            "note": "人物の動向は資料で確認できる範囲。現代の代表座標を当時の陣地と同一視しない。厳密な進軍経路・兵力・境界は未確定。"
+          },
+          "sourceStatus": "参照先の公開記述を照合した編集稿・個別最終校閲前",
+          "visualPlan": "既存地図で 石垣原古戦場 → 杵築城 → 中津城 の位置関係を表示。線は位置関係のみ。経路を断定しない。",
+          "mapPlan": {
+            "center": {
+              "lat": 33.51069,
+              "lon": 131.40704499999998
+            },
+            "zoom": 9,
+            "markers": [
+              {
+                "id": "Q11528831",
+                "name": "杵築城",
+                "lat": 33.41475,
+                "lon": 131.62767,
+                "positionType": "現代の既存代表座標"
+              },
+              {
+                "id": 191,
+                "name": "中津城",
+                "lat": 33.60663,
+                "lon": 131.18642,
+                "positionType": "現代の既存代表座標"
+              }
+            ],
+            "unresolvedNames": [
+              "石垣原古戦場"
+            ],
+            "routes": [],
+            "routeStatus": "未設定・根拠未確認",
+            "historicalBoundaries": "既存の旧国単位参考モデルのみ",
+            "animate": false
+          },
+          "readingDictionary": {
+            "関ヶ原": "せきがはら",
+            "大友義統": "おおともよしむね",
+            "石垣原": "いしがきばる",
+            "杵築城": "きつきじょう",
+            "吉弘統幸": "よしひろむねゆき",
+            "実相寺山": "じっそうじやま",
+            "浜脇": "はまわき",
+            "立石": "たていし"
+          },
+          "bgmTheme": "castle-visit",
+          "relatedLessonIds": [
+            "battle-sekigahara"
+          ],
+          "transition": "音声キュー終了"
+        }
+      ],
+      "productionStatus": {
+        "script": "authored",
+        "historicalReview": "source-cross-check-partial",
+        "mapScenes": "existing-compatible-locations; full animation pending",
+        "assets": "none; no generated imagery",
+        "audio": "not-generated",
+        "captions": "existing player text segmentation; untested",
+        "playback": "not-tested",
+        "registration": "draft branch"
+      }
+    }
+  ]
+}
