@@ -558,17 +558,22 @@ async function unifiedRelease(signal,report=()=>{}){
   const url=new URL('version.json',base);url.searchParams.set('check',String(Date.now()));
   const r=await fetch(url,{cache:'no-store',credentials:'same-origin',redirect:'error',signal:ctrl.signal});if(!r.ok)throw Error('公開版 HTTP '+r.status);
   const j=await r.json();if(!/^\d{1,4}\.\d{1,4}\.\d{1,4}$/.test(j.version||'')||!Array.isArray(j.files)||j.files.length<5||j.files.length>256||new Set(j.files).size!==j.files.length||!j.files.includes('./')||!j.files.includes('./index.html')||!j.files.includes('./version.json')||!j.files.every(f=>f==='./'||typeof f==='string'&&/^\.\/[A-Za-z0-9][A-Za-z0-9_.-]{0,80}$/.test(f)))throw Error('公開版の更新情報が不正です');
-  if(j.version===VERSION&&await askWorkerVersion()===VERSION)return {ok:true,status:'最新 Ver.'+VERSION};
+  const name='shiro-archive:'+base.href+':v'+j.version;
+  async function cachedCount(){if(!await caches.has(name))return 0;const c=await caches.open(name),keys=new Set((await c.keys()).map(r=>r.url));return j.files.filter(f=>keys.has(new URL(f,base).href)).length;}
+  const running=await askWorkerVersion();
+  if(j.version===VERSION&&running===VERSION&&await cachedCount()===j.files.length)return {ok:true,status:'最新 Ver.'+VERSION+'（保存確認済み）'};
   if(j.version!==VERSION&&!window.CASTLE_STARTUP_UPDATE.newer(j.version,VERSION))throw Error('公開版が稼働版より古いため維持');
   if(ctrl.signal.aborted)throw Error('中止');
   policy=await caches.open(key);await policy.put(approval,new Response(JSON.stringify({version:j.version,until:Date.now()+600000})));approved=true;
-  const reg=await navigator.serviceWorker.register(new URL('sw.js',base),{scope:base.href,updateViaCache:'none'});let failed=false;reg.update().catch(()=>{failed=true;});
-  const name='shiro-archive:'+base.href+':v'+j.version;
+  const reg=await navigator.serviceWorker.register(new URL('sw.js',base),{scope:base.href,updateViaCache:'none'});let failed=false,retries=0,lastAttempt=Date.now(),repair=false;
+  const requestUpdate=()=>{lastAttempt=Date.now();failed=false;reg.update().catch(()=>{failed=true;});};requestUpdate();
   while(!ctrl.signal.aborted){
-   let count=0;if(await caches.has(name)){const c=await caches.open(name),keys=new Set((await c.keys()).map(r=>r.url));count=j.files.filter(f=>keys.has(new URL(f,base).href)).length;}
+   const count=await cachedCount(),active=await askWorkerVersion();
+   if(active===j.version&&count<j.files.length&&!repair){repair=true;navigator.serviceWorker.controller?.postMessage({type:'CASTLE_REPAIR_RELEASE'});}
    report('Ver.'+j.version+'：'+count+'/'+j.files.length+'ファイルを保存・検証中');
-   if(count===j.files.length&&await askWorkerVersion()===j.version){await policy.delete(marker);return {ok:true,status:'Ver.'+j.version+' の保存・検証完了。'+(await cleanupReceipt(j.version)),reload:j.version!==VERSION,version:j.version};}
-   if(failed&&!reg.installing&&!reg.waiting)throw Error('新版の取得に失敗');
+   if(count===j.files.length&&active===j.version){await policy.delete(marker);return {ok:true,status:'Ver.'+j.version+' の保存・検証完了。'+(await cleanupReceipt(j.version)),reload:j.version!==VERSION,version:j.version};}
+   if(!reg.installing&&!reg.waiting&&active!==j.version&&Date.now()-lastAttempt>5000&&retries<2){retries++;requestUpdate();}
+   else if(failed&&!reg.installing&&!reg.waiting&&retries>=2&&Date.now()-lastAttempt>8000)throw Error('新版の取得に失敗。通信を確認し、再試行してください');
    await new Promise(resolve=>setTimeout(resolve,750));
   }throw Error('中止またはタイムアウト');
  }catch(e){return {ok:false,status:'アプリ更新：'+String(e.message||e).slice(0,120)+'。旧版は維持。'};}

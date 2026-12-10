@@ -8,7 +8,7 @@ function autoAllowed(nav=navigator,on=enabled){return on!==false&&nav.onLine!==f
 function status(t){const x=$('startup-update-status');if(x)x.textContent=t+(lastOK?' ／ 最終成功：'+new Date(lastOK).toLocaleString('ja-JP'):'')}
 function display(){const root=$('startup-update');if(!root)return;const show=newer(latest,version)&&dismissed!==latest;root.hidden=!show;if(show){$('startup-update-title').textContent='アップデートがあります';$('startup-update-message').textContent='Ver.'+version+' → Ver.'+latest+'（アプリ・写真・資料・案内図を一括更新）'}}
 async function check(force=false,manual=false){
- if(busy)return false;
+ if(busy){if(manual){dismissed='';display();status('公開バージョンを確認中…');}return false;}
  if(!isSecureContext||location.protocol==='file:'){status('公開HTTPS版で確認できます。');return false}
  if(navigator.onLine===false){status('オフライン：通信回復時に再確認');return false}
  if(!manual&&(!autoAllowed()||document.hidden)){if(!enabled)status('自動確認はオフ');return false}

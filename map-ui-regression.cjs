@@ -163,6 +163,9 @@ async function checkMap(){
   for(const theme of ['default','night','scroll','ink','forest','sakura']){
    change('theme-mode','dark');change('premium-theme',theme);await settle();
    contrast($('zoom-in'),theme+' zoom');contrast(document.querySelector('.regions button[aria-pressed=true]'),theme+' region');contrast($('query'),theme+' search');
+   $('unified-sync-open').click();await settle();check($('travel-prep-dialog').open,theme+' update dialog opens');
+   for(const id of ['travel-prep-title','offline-photo-go','travel-prep-network','prep-live-status','travel-prep-update'])contrast($(id),theme+' '+id);
+   $('travel-prep-dialog').close();
    const c=CASTLES[1];CASTLE_GUIDE.mount(c);$('detail').showModal();
    CASTLE_GUIDE.selectTab('museum');await settle();
    contrast(document.querySelector('#detail .guide-nav button[aria-selected=true]'),theme+' selected tab');

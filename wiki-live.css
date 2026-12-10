@@ -58,3 +58,20 @@
 
 /* Preview loading, error recovery and local-image visibility. */
 .ed-photo-area .wiki-photo-image{display:block;min-width:0}.ed-photo-area .wiki-photo img{display:block;max-width:100%;width:100%;height:auto;min-height:1px;object-fit:contain}.ed-photo-area .wiki-image-error{display:block;padding:14px;line-height:1.6;background:var(--surface);border-radius:10px}.ed-photo-preview .ed-note{display:block;margin:6px 0;overflow-wrap:anywhere}.ed-photo-preview>.wiki-btn:not([hidden]){display:block;width:100%;min-height:44px;margin-top:6px}.ed-photo-preview>[hidden]{display:none!important}
+
+/* Clear text on every theme; labels and disabled states are never faded into the background. */
+:root:not(.premium-theme):not(.premium-custom-background){--muted:#455d51}
+:root.dark-theme:not(.premium-theme):not(.premium-custom-background){--muted:#cedbd2}
+:root :is(#startup-update,#travel-prep-dialog,#offline-photo-panel,.prep-simple-lead,.wiki-image-dialog,.wiki-photo,.wiki-source,.wiki-then-now){color:var(--text);background-color:var(--paper)}
+:root #startup-update{border:1px solid var(--line)}
+:root :is(#startup-update-copy,#prep-live-status,#offline-photo-result,#offline-photo-summary,#travel-prep-network,#travel-prep-update,#travel-prep-photos,#travel-prep-history,#travel-prep-sources,#travel-prep-research,.ed-note,.wiki-image-error,.wiki-caption,.wiki-photo figcaption,.wiki-photo figcaption strong,.wiki-credit,.hl-note){color:var(--text);opacity:1}
+:root :is(.guide-note,.detail-note,.guide-intro,.guide-purpose-grid small,.prep-presets small,.ed-photo-placeholder small,.wiki-photo figcaption small,.wiki-source small,.people-result small,.mode-card small){color:var(--muted);opacity:1}
+:root :is(.wiki-image-error,.ed-photo-placeholder){background-color:var(--surface);border-color:var(--line)}
+:root :is(.wiki-photo-image .wiki-image-error,.wiki-image-dialog-head){color:var(--text);background-color:var(--surface)}
+:root :is(#travel-prep-dialog,#startup-update,.wiki-live,.ed-photo-preview,.guide-panel,.history-library) button:disabled{opacity:1;background:var(--surface)!important;color:var(--muted)!important;border:1px dashed var(--muted)!important;cursor:not-allowed}
+:root :is(#startup-update,#travel-prep-dialog,.guide-panel,.wiki-live,.history-library) :is(input,select,textarea){color:var(--text);background-color:var(--surface)}
+:root :is(#startup-update,#travel-prep-dialog,.guide-panel,.wiki-live,.history-library) :is(input,textarea)::placeholder{color:var(--muted);opacity:1}
+:root :is(.wiki-photo .wiki-btn,.ed-photo-preview .wiki-btn){font-size:14px;color:var(--text);background:var(--surface)}
+:root :is(.wiki-links a,.wiki-credit a,.guide-panel a:not(.primary)){text-decoration:underline;text-underline-offset:3px}
+:root :is(.wiki-links,.wiki-credit) a{color:var(--accent)}
+:root :is(.guide-nav button[aria-selected=true],.primary,#startup-update-go,#offline-photo-go):not(:disabled) :is(span,strong,small){color:var(--on-accent)!important}
