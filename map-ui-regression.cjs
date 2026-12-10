@@ -14,6 +14,19 @@ async function checkMap(){
  try{
   for(let i=0;i<50&&!zoom();i++)await pause(100);
   check(zoom()>0,'actual app initialized');
+  $('mode-hub-open').click();$('history-library-open').click();const study=$('history-library-dialog');
+  check(study.open&&!$('mode-hub').open,'history classroom opens independently');
+  check(study.querySelector('.hl-study-home .hl-study-primary')?.textContent==='最初から学ぶ','first start');
+  study.querySelector('.hl-study-home .hl-study-primary').click();
+  check(study.querySelector('.hl-study-title h2')?.textContent==='歴史とは何を学ぶこと？','first lesson');
+  study.querySelectorAll('.hl-study-choices button')[0].click();check(study.querySelector('.hl-study-feedback').textContent.includes('もう一度'),'wrong answer feedback');
+  study.querySelectorAll('.hl-study-choices button')[1].click();check(study.querySelector('.hl-study-feedback').textContent.includes('正解'),'correct answer feedback');
+  check(CASTLE_HISTORY_LIBRARY.courseInfo().correct===1,'quiz progress');
+  study.querySelector('.hl-study-bottom .hl-study-primary').click();check(study.querySelector('.hl-study-title h2')?.textContent==='人々が日本列島に暮らし始める','next lesson');
+  check(study.querySelector('.hl-body').scrollWidth<=study.querySelector('.hl-body').clientWidth+3,'lesson fits mobile');
+  check(JSON.parse(localStorage.getItem('castle-history-classroom-v1')).last==='paleolithic','saved resume location');study.close();
+  await CASTLE_HISTORY_LIBRARY.open('course');check(study.querySelector('.hl-study-home .hl-study-primary').textContent.includes('人々が日本列島'),'resume lesson');study.close();
+
   const project=(x,y)=>new DOMPoint(x,180/Math.PI*Math.log(Math.tan(Math.PI/4+y*Math.PI/360)));
   const visits=[['東京都',139.691648,35.689185],['埼玉県',139.647804,35.857771],['長野県',138.180972,36.651282],['滋賀県',135.868588,35.004532],['北海道',141.347449,43.064359],['香川県',134.04297,34.34014]];
   const beforePrefZoom=zoom();for(const [name] of visits){const b=[...$('pref-visit-grid').children].find(x=>x.dataset.pref===name);check(!!b,'missing prefecture toggle '+name);b.click();}await settle();
