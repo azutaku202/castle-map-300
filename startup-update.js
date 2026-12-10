@@ -25,7 +25,7 @@ async function check(force=false,manual=false){
   display();
   status(newer(latest,version)?'新版 Ver.'+latest+' があります':latest===version?'最新バージョンです（Ver.'+version+'）':'公開版の反映状況を確認してください');
   return true;
- }catch(e){retry=30000;status('更新を確認できませんでした。保存済みの版を継続します。');return false}
+ }catch(e){retry=30000;status(navigator.onLine===false?'オフライン：通信回復時に再確認':'更新を確認できませんでした。保存済みの版を継続します。');return false}
  finally{busy=false;clearTimeout(timer);if(activeController===ctrl)activeController=null}
 }
 function init(v){if(ready)return;ready=true;version=v;try{enabled=localStorage.getItem(KEY)!=='off'}catch{}
@@ -37,7 +37,7 @@ function init(v){if(ready)return;ready=true;version=v;try{enabled=localStorage.g
  window.addEventListener('online',()=>check(true));window.addEventListener('pageshow',()=>check());window.addEventListener('focus',()=>check());document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
  window.addEventListener('offline',()=>{activeController?.abort();status('オフライン：通信回復時に再確認')});
  // No polling while backgrounded; resume/focus and online events cover returning users.
- check(true);window.setInterval(()=>check(),180000);
+ check(true);window.setInterval(()=>check(),30000);
  if(!enabled)status('自動確認はオフ');
 }
 window.CASTLE_STARTUP_UPDATE={init,check,newer,autoAllowed};
