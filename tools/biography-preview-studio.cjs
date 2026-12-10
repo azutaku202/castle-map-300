@@ -22,6 +22,19 @@ function compilePreviews(docs){
 }
 function run(mode='--check'){
  const audit=JSON.parse(fs.readFileSync(path.join(ROOT,'lecture-support','biography-preview-audit.json'),'utf8')),file=path.join(ROOT,'app.js'),docs=audit.files.map(f=>({file:f,doc:JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'))})),data=compilePreviews(docs);
+ // The cross-conversation compiler adopted these two source-linked expanded previews
+ // after the original preview audit. Rebuild them from the restored original source.
+ const importedFile='lecture-support/boshin-biographies-expanded.json';
+ const imported=JSON.parse(fs.readFileSync(path.join(ROOT,importedFile),'utf8'));
+ const compilation=JSON.parse(fs.readFileSync(path.join(ROOT,'lecture-support/cross-conversation-compiled-pack.json'),'utf8'));
+ const adopted=compilation.adopted.filter(x=>x.id.startsWith('preview-')&&x.source?.endsWith('/'+importedFile));
+ const seen=new Set(),safe=u=>typeof u==='string'&&/^https:\/\/[^\s]+$/.test(u);
+ if(imported.schema!==1||!Array.isArray(imported.episodes)||imported.episodes.length!==adopted.length)throw Error('Invalid imported previews');
+ for(const p of imported.episodes){
+  const record=adopted.find(x=>x.id==='preview-'+p.id);
+  if(!record||seen.has(p.id)||!data[p.id]||!p.extended||p.sourceFile!==importedFile||!safe(record.source)||!p.frames?.length||p.frames.length!==record.frames||p.characters!==record.characters||p.frames.reduce((n,f)=>n+Array.from(f.text).length,0)!==p.characters||p.frames.some(f=>!f.text?.trim()||!f.sources?.length||f.sources.some(s=>!safe(s[1]))))throw Error('Invalid imported preview '+p.id);
+  seen.add(p.id);data[p.id]={...p,compiledFrom:record.source};
+ }
  const app=fs.readFileSync(file,'utf8'),match=/^ const BIOGRAPHY_PREVIEW=.*;$/m,line=' const BIOGRAPHY_PREVIEW='+JSON.stringify(data)+';';
  if(!match.test(app))throw Error('Missing preview anchor');
  if(mode==='--apply'){const next=app.replace(match,()=>line);new Function(next);fs.writeFileSync(file,next)}

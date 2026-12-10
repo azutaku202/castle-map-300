@@ -612,7 +612,7 @@ function overview(root,c,select){
  detailPhoto(root,c);
  const model=visitGuideModel(c,false);
  if(model){const view=window.CASTLE_VISIT_GUIDE.compactVisit(model),summary=el('section',null,'detail-overview-summary');quickVisitSummary(summary,c,false,view);if(view.uncertainPublic)note(summary,'公開範囲未確認。許可された場所のみ見学。');else if(!view.urgent&&view.restricted?.status==='reference')note(summary,view.restricted.value);root.append(summary);}
- const actions=el('div',null,'guide-purpose-grid detail-shortcuts');for(const [key,title,sub] of [['traffic','行き方','交通・料金・公開時間'],['hist','歴史を読む','人物・歴史年表'],['record','訪問記録','御城印・スタンプ']]){const b=button('',()=>select(key));b.append(el('strong',title),el('small',sub));actions.append(b);}root.append(actions);
+ const actions=el('div',null,'guide-purpose-grid detail-shortcuts');for(const [key,title,sub] of [['traffic','行き方','交通・料金・公開時間'],['hist','歴史を読む','人物・歴史年表'],['photos','写真・昔と今','画像・古写真・史料'],['record','訪問記録','御城印・スタンプ']]){const b=button('',()=>select(key));b.append(el('strong',title),el('small',sub));actions.append(b);}root.append(actions);
  root.append(el('h3','城の基本情報','guide-section-heading'));const info=el('dl',null,'guide-facts');
  field(info,'所在地',a.address||d.address||c.address||h.heritage?.address||c.area);
  field(info,'城の種類',a.kind||c.kind);field(info,'築城・改修年代',h.catalog?.years);field(info,'主な城主・勢力',h.owners||h.catalog?.founder,c);root.append(info);

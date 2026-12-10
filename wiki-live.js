@@ -56,8 +56,8 @@ const out=[], seen=new Set();const push=ps=>{for(const p of ps){const k=p.lang+'
 const q=qid(c);let sites={};if(q){try{const j=await api(WD,{action:'wbgetentities',ids:q,props:'sitelinks',sitefilter:'jawiki|enwiki'},signal);sites=Object.values(j.entities||{})[0]?.sitelinks||{};}catch(e){if(signal?.aborted)throw e;}}
 const hints=TITLE_HINTS[c.id]||[];const jp=[sites.jawiki?.title,c.name,...hints.filter(x=>/[^\x00-\x7F]/.test(x)&&c.group!==3),c.group!==3?`${c.name} (${c.area})`:null].filter(Boolean);const en=[sites.enwiki?.title,...(c.group===3?hints:[]),c.group===3?String(c.place||'').split(',')[0].trim():null].filter(Boolean);
 let error=null;for(const [lang,list] of [['ja',jp],['en',en]]){if(!list.length)continue;try{push(await queryPages(lang,[...new Set(list)],c,signal));}catch(e){if(signal?.aborted)throw e;error=e;}const matches=out.filter(p=>strongMatch(p,c)),identities=new Set(matches.map(p=>p.qid||p.lang+':'+p.pageid));if(matches.length&&identities.size===1)return {chosen:matches[0],candidates:out};}
-// Fuzzy search is never auto-selected; the user must identify the correct site.
-if(!bulk){const lang=c.group===3?'en':'ja',phrase=lang==='ja'?`${c.name} ${c.place||c.area}`:String(c.place||c.name).split(',')[0];try{const j=await api(WP[lang],{action:'query',list:'search',srsearch:phrase,srnamespace:0,srlimit:5},signal);push(await queryPages(lang,(j.query?.search||[]).map(x=>x.pageid),c,signal,true));}catch(e){if(signal?.aborted)throw e;error=e;}}
+// Search candidates are only auto-selected when the same strict name/QID and location checks pass. Bulk retrieval uses one bounded fallback search after direct lookup fails.
+{const lang=c.group===3?'en':'ja',phrase=lang==='ja'?`${c.name} ${c.place||c.area}`:String(c.place||c.name).split(',')[0];try{const j=await api(WP[lang],{action:'query',list:'search',srsearch:phrase,srnamespace:0,srlimit:5},signal);push(await queryPages(lang,(j.query?.search||[]).map(x=>x.pageid),c,signal,true));}catch(e){if(signal?.aborted)throw e;error=e;}}
 const exact=out.filter(p=>strongMatch(p,c));const ids=new Set(exact.map(p=>p.qid||p.lang+':'+p.pageid));if(exact.length&&ids.size===1)return {chosen:exact[0],candidates:out};if(!out.length&&error)throw error;return {chosen:null,candidates:out};}
 function articleState(c,p){const k=keyOf(c)+':'+p.lang+':'+p.pageid+':'+(p.revid||'latest');if(cache.has(k))return cache.get(k);const s={p,queue:[],seen:new Set(),shown:new Map(),cont:null,started:false,done:false,sourceEnded:false,supplemented:false,sourceIndex:0,sources:[{type:'article',lang:p.lang,pageid:p.pageid,title:p.title,primary:p.primary}],sections:null};cache.set(k,s);if(cache.size>20)cache.delete(cache.keys().next().value);return s;}
 function mapLike(f){const title=String(typeof f==='string'?f:(f?.title||'')).replace(/_/g,' ');return /縄張(?:り)?図|案内図|平面図|配置図|絵図|古地図|城郭図|城内図|城図|見取図|実測図|郭図|復元図|鳥瞰図|\b(?:site|ground|floor|castle|fortification|historical|historic|old|tourist|visitor)[ -]+(?:map|plan)\b|\b(?:map|plan) of .{0,90}(?:castle|fortress|citadel|fortification)\b|\b(?:grundriss|lageplan|burgplan)\b/i.test(title);}
@@ -549,14 +549,14 @@ async function saveOneRepresentative(c,signal,force=false,onCandidate=()=>{}){
  let store=null;try{store=await caches.open(archiveName);}catch{}
  if(!force&&store){const x=await readSavedPhoto(c,store);if(x)return {status:'saved',record:x};try{await boundedPrep(signal,22000,s=>importPhotoPacks([c],store,new Set(),s,()=>{},1,false,false));const packed=await readSavedPhoto(c,store);if(packed)return {status:'saved',record:packed};}catch(e){if(signal.aborted)throw e;}}
  if(force)previewCache.delete(keyOf(c)+':'+(qid(c)||c.name));
- let v=await representativePhoto(c,signal,false,null,false);
- for(let i=0;i<2&&v?.f;i++){
-  if(signal.aborted)throw Error('Cancelled');const kind=v.kind||'照合済み資料画像',f=v.f;
+ let v=await representativePhoto(c,signal,false,null,false);const tried=new Set();
+ for(let i=0;i<4&&v?.f;i++){
+  if(signal.aborted)throw Error('Cancelled');const kind=v.kind||'照合済み資料画像',f=v.f;if(tried.has(f.page))break;tried.add(f.page);
   onCandidate({kind,f});
   if(force)for(const src of photoURLs(f))imageTransfers.delete(src);
   if(!store){onCandidate({kind,f});return {status:'online',record:{kind,f}};}
   try{await storePhotoRecord(c,f,kind,store,signal,true,force);const x=await readSavedPhoto(c,store);if(x){initPhotoStatus().catch(()=>{});return {status:'saved',record:x};}throw Error('Photo save failed');}
-  catch(e){if(signal.aborted||photoRateLimited(e))throw e;if(i===0&&curatedPhoto(c)){previewCache.delete(keyOf(c)+':'+(qid(c)||c.name));const alternative=await representativePhoto(c,signal,false,null,true);if(alternative?.f&&alternative.f.page!==f.page){v=alternative;continue;}}onCandidate({kind,f});return {status:'online',record:{kind,f}};}
+  catch(e){if(signal.aborted||photoRateLimited(e))throw e;if(i<3){previewCache.delete(keyOf(c)+':'+(qid(c)||c.name));let alternative=null;try{const p=v.p||(await resolve(c,signal,false,true)).chosen;if(p&&strongMatch(p,c)){const list=await articleMedia(p,signal,500,rows=>rows.filter(x=>!mapLike(x.title)).slice(0,18));const candidate=list.find(x=>!tried.has(x.page)&&!mapLike(x));if(candidate)alternative={f:candidate,p,kind:'照合済み記事の別画像（城本体とは限りません）'};}if(!alternative&&curatedPhoto(c)){const x=await representativePhoto(c,signal,false,null,true);if(x?.f&&!tried.has(x.f.page))alternative=x;}}catch(err){if(signal.aborted||photoRateLimited(err))throw err;}if(alternative){v=alternative;continue;}}onCandidate({kind,f});return {status:'online',record:{kind,f}};}
  }
  return {status:'missing'};
 }
