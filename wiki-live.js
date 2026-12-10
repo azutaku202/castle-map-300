@@ -795,30 +795,30 @@ async function syncPhotos({manual=false,mode=photoMode(),opportunistic=false}={}
  if(!(opportunistic?allowed():photoAllowed(manual,mode,navigator,document.hidden))||!('caches'in window)){photoStatus('画像は次の通信許可時に取得します。');return {started:false};}
  photoBusy=true;lastPhotoStart=Date.now();const ctrl=new AbortController(),signal=ctrl.signal,stop=()=>{if(!allowed())ctrl.abort()},timer=setTimeout(()=>ctrl.abort(),150000),conn=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
  autoPhotoController=ctrl;window.addEventListener('offline',stop,{signal});document.addEventListener('visibilitychange',stop,{signal});conn?.addEventListener?.('change',stop,{signal});document.getElementById('info-sync-mode')?.addEventListener('change',stop,{signal});
- const pool=photoPool();let saved=0,attempted=0,store,state;
+ const pool=photoPool();let saved=0,attempted=0,failedCount=0,store,state;
  try{
-  store=await caches.open(archiveName);state=await readState(store);const now=Date.now(),batch=[],seen=new Set();if(opportunistic&&Number(state.autoRetryAt)>now){autoPhotoRetryAt=state.autoRetryAt;return {started:false};}const cursorKey=opportunistic?'autoCursor':'cursor',start=Number.isInteger(state[cursorKey])&&state[cursorKey]>=0?state[cursorKey]:0;
-  async function consider(c){if(!c||seen.has(photoIdentity(c))||batch.length>=limit)return;seen.add(photoIdentity(c));const old=await readSavedPhoto(c,store);if(old&&(opportunistic||now-old.at<REFRESH))return;if(!old&&Number.isFinite(state.attempts[photoIdentity(c)])&&now-state.attempts[photoIdentity(c)]<RETRY)return;batch.push(c)}
+  store=await caches.open(archiveName);state=await readState(store);const now=Date.now(),batch=[],seen=new Set();state.transient=Object.fromEntries(Object.entries(state.transient||{}).filter(([id,t])=>Number.isFinite(t)&&now-t<900000));if(opportunistic&&Number(state.autoRetryAt)>now){autoPhotoRetryAt=state.autoRetryAt;return {started:false};}const cursorKey=opportunistic?'autoCursor':'cursor',start=Number.isInteger(state[cursorKey])&&state[cursorKey]>=0?state[cursorKey]:0;
+  async function consider(c){if(!c||seen.has(photoIdentity(c))||batch.length>=limit)return;seen.add(photoIdentity(c));const old=await readSavedPhoto(c,store);if(old&&(opportunistic||now-old.at<REFRESH))return;const id=photoIdentity(c);if(!old&&Number.isFinite(state.attempts[id])&&now-state.attempts[id]<RETRY)return;if(Number.isFinite(state.transient?.[id])&&now-state.transient[id]<900000)return;batch.push(c)}
   if(priority)await consider(priority);
   let scanned=0;while(scanned<Math.min(pool.length,opportunistic?256:pool.length)&&batch.length<limit&&!signal.aborted){await consider(pool[(start+scanned)%pool.length]);scanned++;}
   const next=pool.length?(start+scanned)%pool.length:0;
   if(!batch.length){state[cursorKey]=next;await saveState(store,state);photoStatus('保存済み代表画像：'+await photoCount(pool)+' / '+pool.length+'城');return {started:true,saved:0};}
   photoStatus('情報更新と一緒に画像を取得中：0 / '+batch.length+'件');
   // Prefer preverified packs; continue with strict source matching when no pack exists.
-   if(opportunistic){try{const keys=new Set((await store.keys()).map(r=>r.url));await boundedPrep(signal,30000,s=>importPhotoPacks(batch,store,keys,s,()=>{},1,false,false));}catch(e){if(signal.aborted)throw e;if(/quota/i.test(String(e?.name)+' '+String(e?.message)))throw e;}}
-   const pending=[];for(const c of batch){if(signal.aborted)break;const old=opportunistic&&await readSavedPhoto(c,store);if(old){saved++;attempted++;delete state.attempts[photoIdentity(c)];}else pending.push(c);}
-   const seeds=pending.length&&!signal.aborted?await prefetchPhotoBatch(pending,signal):new Map();let cursor=0;const worker=async()=>{while(!signal.aborted&&cursor<pending.length){
+   try{const keys=new Set((await store.keys()).map(r=>r.url));for(const c of batch)if(!await readSavedPhoto(c,store))keys.delete(imageKey(c));await boundedPrep(signal,30000,s=>importPhotoPacks(batch,store,keys,s,()=>{},1,false,false));}catch(e){if(signal.aborted)throw e;if(/quota/i.test(String(e?.name)+' '+String(e?.message)))throw e;}
+   const pending=[];for(const c of batch){if(signal.aborted)break;const old=await readSavedPhoto(c,store);if(old&&(opportunistic||now-old.at<REFRESH)){saved++;attempted++;delete state.attempts[photoIdentity(c)];}else pending.push(c);}
+   const seeds=new Map();for(let i=0;i<pending.length&&!signal.aborted;i+=8){try{const part=await boundedPrep(signal,35000,s=>prefetchPhotoBatch(pending.slice(i,i+8),s));for(const [id,v] of part)seeds.set(id,v);}catch(e){if(signal.aborted)break;if(photoRateLimited(e))throw e;/* Individual lookups still run if a batch request fails. */}}let cursor=0;const worker=async()=>{while(!signal.aborted&&cursor<pending.length){
    const c=pending[cursor++],id=photoIdentity(c);let completed=false,missing=false;
    try{const seed=seeds.get(id),value=seed?.f?seed:await representativePhoto(c,signal,true,seed);if(signal.aborted)return;
-    if(value?.f){if(await storePhotoRecord(c,value.f,value.kind||'照合済み資料画像',store,signal,true,true))saved++;}
+    if(value?.f){try{if(await storePhotoRecord(c,value.f,value.kind||'照合済み資料画像',store,signal,true,true))saved++;}catch(e){if(signal.aborted||photoRateLimited(e)||/quota/i.test(String(e?.name)+' '+String(e?.message)))throw e;const alternative=await saveOneRepresentative(c,signal,true);if(alternative.status!=='saved')throw e;saved++;}}
     completed=true;missing=!value?.f;
-   }catch(e){if(!signal.aborted){attempted++;if(photoRateLimited(e)){autoPhotoRetryAt=state.autoRetryAt=Math.max(mediaPauseUntil,Date.now()+300000);ctrl.abort();}}}
-   if(completed){attempted++;if(missing)state.attempts[id]=Date.now();else delete state.attempts[id];photoStatus('画像：'+saved+'枚保存（'+attempted+' / '+batch.length+'件確認）');}
+   }catch(e){if(!signal.aborted){attempted++;failedCount++;state.transient[id]=Date.now();if(photoRateLimited(e)){autoPhotoRetryAt=state.autoRetryAt=Math.max(mediaPauseUntil,Date.now()+300000);ctrl.abort();}else if(/quota/i.test(String(e?.name)+' '+String(e?.message))){ctrl.abort();}}}
+   if(completed){attempted++;delete state.transient[id];if(missing)state.attempts[id]=Date.now();else delete state.attempts[id];photoStatus('画像：'+saved+'枚保存（'+attempted+' / '+batch.length+'件確認）');}
   }};
   await Promise.all(opportunistic?[worker()]:[worker(),worker()]);if(!signal.aborted)state[cursorKey]=next;
-  await saveState(store,state);photoStatus('画像：今回'+saved+'枚保存／累計'+await photoCount(pool)+' / '+pool.length+'城。'+(signal.aborted?'中断：次回の情報更新で続行。':'次回の情報更新で続行。'));
+  await saveState(store,state);photoStatus('画像：今回'+saved+'枚保存／累計'+await photoCount(pool)+' / '+pool.length+'城。'+(failedCount?'一時失敗 '+failedCount+'件（15分後に再試行対象）。':'')+(signal.aborted?'中断：次回の情報更新で続行。':'次回の情報更新で続行。'));
   return {started:true,saved,attempted};
- }catch(e){if(photoRateLimited(e)&&state)autoPhotoRetryAt=state.autoRetryAt=Math.max(mediaPauseUntil,Date.now()+300000);if(store&&state)await saveState(store,state);photoStatus('画像の取得に失敗しました。保存済み画像は維持します。');return {started:true,saved,attempted};}
+ }catch(e){if(photoRateLimited(e)){autoPhotoRetryAt=Math.max(mediaPauseUntil,Date.now()+300000);if(state)state.autoRetryAt=autoPhotoRetryAt;}if(store&&state)await saveState(store,state);const reason=signal.aborted?'中断':photoRateLimited(e)?'提供元の通信制限':String(e?.message||e).slice(0,120);photoStatus('画像の取得を続行できません：'+reason+'。保存済み画像は維持します。');return {started:true,saved,attempted,failed:true,reason};}
  finally{clearTimeout(timer);ctrl.abort();autoPhotoController=null;photoBusy=false;}
 }
 async function consumeApprovedUpdate(version){
