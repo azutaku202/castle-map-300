@@ -76,10 +76,10 @@ async function transaction(mode,operation){
 const say=t=>{if($('offline-detail-status'))$('offline-detail-status').textContent=t;};
 function box(p){const [s,w,n,e]=p.b;return [w,merc(s),e,merc(n)];}
 function validatePack(p){
- return p&&typeof p.id==='string'&&['jp','eu'].includes(p.region)&&Array.isArray(p.b)&&p.b.length===4&&p.b.every(Number.isFinite)&&p.b[0]<p.b[2]&&p.b[1]<p.b[3]&&valid(p.b[1],p.b[0])&&valid(p.b[3],p.b[2])&&typeof p.name==='string'&&p.paths&&ORDER.every(k=>typeof p.paths[k]==='string'&&/^[MLZ0-9 .-]*$/.test(p.paths[k]))&&ORDER.reduce((n,k)=>n+p.paths[k].length,0)<=MAX_PACK;
+ return p&&typeof p.id==='string'&&['jp','eu'].includes(p.region)&&Array.isArray(p.b)&&p.b.length===4&&p.b.every(Number.isFinite)&&p.b[0]<p.b[2]&&p.b[1]<p.b[3]&&valid(p.b[1],p.b[0])&&valid(p.b[3],p.b[2])&&typeof p.name==='string'&&p.name.length>0&&[0.5,1].includes(p.km)&&Number.isSafeInteger(p.ways)&&p.ways>0&&Number.isSafeInteger(p.points)&&p.points>=p.ways*2&&p.points<=MAX_POINTS&&Number.isFinite(p.savedAt)&&p.savedAt>0&&p.paths&&ORDER.every(k=>typeof p.paths[k]==='string'&&/^[MLZ0-9 .-]*$/.test(p.paths[k]))&&ORDER.reduce((n,k)=>n+p.paths[k].length,0)<=MAX_PACK;
 }
 async function load(){
- try{const all=await transaction('readonly',s=>s.getAll());packs=all.filter(validatePack).slice(0,MAX_PACK);ready=true;unavailable=false;revision++;renderList();hooks?.redraw();}
+ try{const all=await transaction('readonly',s=>s.getAll());packs=all.filter(validatePack).sort((a,b)=>b.savedAt-a.savedAt).slice(0,MAX_PACKS);ready=true;unavailable=false;revision++;renderList();hooks?.redraw();}
  catch(e){unavailable=true;ready=false;say('端末内の地図保存領域を利用できません。基本地図は引き続き利用できます。');renderList();}
 }
 function target(){
@@ -130,7 +130,7 @@ async function save(){
  const id=t.region+':'+b.join(','),already=packs.some(p=>p.id===id);
  if(!already&&packs.length>=MAX_PACKS)return say('保存上限です。不要な地域を削除してから保存してください。');
  const net=navigator.connection||navigator.webkitConnection||navigator.mozConnection;
- if(net?.type==='cellular')return say('Wi-Fiに接続してから保存してください。');
+ if(net?.type==='cellular'||net?.saveData)return say('Wi-Fiに接続し、データ節約設定を確認してから保存してください。');
  if(!confirm(t.name+'の中心から東西南北約'+km+' kmの地図を取得します。座標をOverpass APIへ送信し、端末内に保存します。Wi-Fi接続を確認しましたか？'))return;
  const ac=new AbortController();request=ac;lastRequest=Date.now();let timeout=setTimeout(()=>ac.abort(),45000);
  updateControls();say('道路・鉄道・建物・水域等を取得中…');
