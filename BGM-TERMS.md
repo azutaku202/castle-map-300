@@ -12,3 +12,7 @@ https://opentracks.com/help/articles/license-usage/
 - 夜行列車を待つ / かずち — https://opentracks.com/bgm/detail/3545
 - 昼下がりのお遊戯的なBGM / 鷹尾まさき — https://opentracks.com/bgm/detail/3442
 - garden / 稿屋 隆 — https://opentracks.com/bgm/detail/146
+
+## 城アプリ単独での再生
+
+内蔵曲「城の記憶」は城アプリ用のオリジナル合成曲で、ネット接続・追加アプリ・追加音源の取得は不要です。既存の5曲は任意の追加音源で、同意後に城アプリから直接保存できます。OFFLINEをインストールする必要はありません。追加音源が使えない場合も教材の内蔵BGMは利用可能です。
