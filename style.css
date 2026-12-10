@@ -637,3 +637,23 @@ dialog[data-primary-screen][open]>.dialog-title{position:sticky;top:0;background
 #history-library-dialog .hl-100-card span{color:#172435;font-size:15px;line-height:1.6}
 #history-library-dialog .hl-voice-credit{font-size:13px;color:#40546a;line-height:1.55;margin:8px 0}
 #history-library-dialog .hl-player-subtitle{font-size:clamp(17px,2.6vw,23px);line-height:1.65}
+
+/* Lecture Studio: map-first scenes and readable captions on phones. */
+#history-library-dialog .hl-lecture-visual-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:8px;align-items:start;padding:8px;background:#e6eef5}
+#history-library-dialog .hl-lecture-geo{min-width:0;background:#f7fafb;border:1px solid #8fa9bc;border-radius:10px;overflow:hidden;color:#172435}
+#history-library-dialog .hl-geo-head{display:flex;justify-content:space-between;gap:6px;align-items:center;flex-wrap:wrap;padding:7px 10px}
+#history-library-dialog .hl-geo-head strong{font-size:15px}
+#history-library-dialog .hl-geo-head small,#history-library-dialog .hl-geo-note{font-size:12px;color:#40546a}
+#history-library-dialog .hl-geo-note{display:block;padding:6px 10px;line-height:1.55}
+#history-library-dialog .hl-lecture-geo svg{display:block;width:100%;height:auto;max-height:390px}
+#history-library-dialog .hl-lecture-power{min-width:0;background:#fff;border-radius:10px;overflow:hidden;border:1px solid #8fa9bc}
+#history-library-dialog .hl-auto-power .hl-map-legend{max-height:100px;overflow:auto}
+#history-library-dialog .hl-auto-power .hl-map-canvas svg{max-height:360px}
+#history-library-dialog .hl-lecture-timeline{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:9px;background:#f7fafb;color:#172435}
+#history-library-dialog .hl-lecture-timeline strong{font-size:14px;flex-basis:100%}
+#history-library-dialog .hl-lecture-timeline span{font-size:13px;background:#e4edf4;border:1px solid #b2c4d2;border-radius:12px;padding:4px 7px}
+#history-library-dialog .hl-lecture-timeline span.active{background:#194b73;color:#fff;border-color:#194b73;font-weight:700}
+#history-library-dialog .hl-player-subtitle{font-size:clamp(18px,2.6vw,23px);line-height:1.65;min-height:4.4em}
+#history-library-dialog .hl-player-photo .hl-lecture-photo img{height:clamp(180px,32vw,360px);object-fit:contain}
+@media(max-width:600px){#history-library-dialog .hl-lecture-visual-grid{grid-template-columns:1fr;padding:5px;gap:5px}#history-library-dialog .hl-lecture-geo svg{max-height:240px}#history-library-dialog .hl-auto-power .hl-map-canvas svg{max-height:300px}#history-library-dialog .hl-player-subtitle{font-size:18px;line-height:1.6}#history-library-dialog .hl-player-photo .hl-lecture-photo img{height:180px}}
+@media(prefers-reduced-motion:no-preference){.hl-geo-halo{animation:hl-geo-pulse 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes hl-geo-pulse{0%,100%{transform:scale(.85);opacity:.22}50%{transform:scale(1.3);opacity:.10}}}
