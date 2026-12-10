@@ -1,9 +1,9 @@
 "use strict";
-const VERSION='10.2.0';
+const VERSION='10.2.1';
 const SCOPE=new URL(self.registration.scope),PREFIX='shiro-archive:'+SCOPE.href+':',CACHE=PREFIX+'v'+VERSION;
 const FILES=["./","./index.html","./style.css","./app.js","./data.js","./coast.js","./borders.js","./extras.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./update.html","./update.js","./update.css","./prefectures.js","./research.js","./research-sync.js","./calendar.js","./daily.css","./daily-data.js","./daily.js","./premium.css","./premium-data.js","./castle-directory-data.js","./premium.js","./online-map.js","./accuracy-data.js","./accuracy.js","./accuracy.css","./museum-data.js","./historic-spots.js","./museums.js","./museums.css","./startup-update.js","./guide-data.js","./visit-guide.js","./guide.js","./people.js","./guide.css","./wiki-live.js","./wiki-live.css","./source-refresh.js","./castle-game.js","./castle-game.css","./offline-detail.js","./shared-map.js","./terrain-overview.js","./terrain.js","./map-shoreline-z6.js","./map-shoreline-z8.js","./map-shoreline-z9.js","./map-ferry-overview.js","./map-cartography.js","./local-scorebook.js","./castle-medals.js","./trophy-collection.js","./trophy-collection.css","./castle-bgm.js","./power-regions.js","./power-province-geometry.json","./power-sengoku-model.json","./POWER-DATA-SOURCES.md","./POWER-MODEL-LICENSE.txt","./version.json"];
 const ASSET_NAMES=["index.html","style.css","app.js","data.js","coast.js","borders.js","extras.js","manifest.webmanifest","icon-192.png","icon-512.png","update.html","update.js","update.css","prefectures.js","research.js","research-sync.js","calendar.js","daily.css","daily-data.js","daily.js","premium.css","premium-data.js","castle-directory-data.js","premium.js","online-map.js","accuracy-data.js","accuracy.js","accuracy.css","museum-data.js","historic-spots.js","museums.js","museums.css","startup-update.js","guide-data.js","visit-guide.js","guide.js","guide.css","wiki-live.js","wiki-live.css","source-refresh.js","people.js","castle-game.js","castle-game.css","offline-detail.js","terrain.js","terrain-overview.js","shared-map.js","map-shoreline-z6.js","map-shoreline-z8.js","map-shoreline-z9.js","map-ferry-overview.js","map-cartography.js","local-scorebook.js","castle-medals.js","trophy-collection.js","trophy-collection.css","castle-bgm.js","power-regions.js","power-province-geometry.json","power-sengoku-model.json","POWER-DATA-SOURCES.md","POWER-MODEL-LICENSE.txt"];
-const MANIFEST_SHA='9d0b4d9584cd3d3709296503c545bddde69235da6eda9dd04b061d36c0a9cbf0';
+const MANIFEST_SHA='e8089606a174aed1f0dcc28468b9bb3b0c1e6f2dcec4164283a2033634a7ca4b';
 const abs=f=>new URL(f,SCOPE).href;
 const UPDATE_POLICY=PREFIX+'update-policy-v1',POLICY_URL=abs('__castle_update_policy__'),APPROVAL_URL=abs('__castle_update_approval__');
 async function allowedInstall(){if(!self.registration.active||!await caches.has(UPDATE_POLICY))return true;const c=await caches.open(UPDATE_POLICY);if(!await c.match(POLICY_URL))return true;const r=await c.match(APPROVAL_URL);if(!r)return false;try{const a=await r.json();return a.version===VERSION&&Number.isFinite(a.until)&&a.until>Date.now()&&a.until<Date.now()+900000;}catch{return false;}}
@@ -39,12 +39,34 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
   await self.skipWaiting();
  }catch(e){if(!existed)await caches.delete(CACHE);throw e;}
 })()));
+// Only release caches in this exact service-worker scope are disposable.
+const CLEANUP_URL=abs('__castle_cleanup_receipt__');
+function olderRelease(name){
+ const p=PREFIX+'v';if(!name.startsWith(p))return false;
+ const suffix=name.slice(p.length);if(!/^\d{1,4}\.\d{1,4}\.\d{1,4}$/.test(suffix))return false;
+ const a=suffix.split('.').map(Number),b=VERSION.split('.').map(Number);
+ for(let i=0;i<3;i++){if(a[i]!==b[i])return a[i]<b[i];}return false;
+}
+async function cleanVerifiedRelease(){
+ const result={version:VERSION,verified:false,oldVersions:0,obsoleteFiles:0,failed:0};
+ // Never clean anything if the new release is missing or fails its full SHA-256 validation.
+ try{if(!await caches.has(CACHE))throw Error('Release missing');await fromCache(await caches.open(CACHE));result.verified=true;}catch{return result;}
+ const current=await caches.open(CACHE);
+ try{for(const request of await current.keys()){if(!allowed.has(request.url)){try{if(await current.delete(request))result.obsoleteFiles++;}catch{result.failed++;}}}}catch{result.failed++;}
+ try{for(const name of await caches.keys()){if(!olderRelease(name))continue;try{if(await caches.delete(name))result.oldVersions++;}catch{result.failed++;}}}catch{result.failed++;}
+ return result;
+}
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
- const policy=await caches.open(UPDATE_POLICY);try{const r=await policy.match(APPROVAL_URL),a=r?await r.json():null;if(a?.version===VERSION&&Number.isFinite(a.until)&&a.until>Date.now()&&a.until<Date.now()+900000)await policy.put(abs('__castle_info_update__'),new Response(JSON.stringify({version:VERSION,until:Date.now()+600000})));}catch{}await policy.put(POLICY_URL,new Response('manual-v1'));await policy.delete(APPROVAL_URL);
+ const policy=await caches.open(UPDATE_POLICY);
+ try{const r=await policy.match(APPROVAL_URL),a=r?await r.json():null;if(a?.version===VERSION&&Number.isFinite(a.until)&&a.until>Date.now()&&a.until<Date.now()+900000)await policy.put(abs('__castle_info_update__'),new Response(JSON.stringify({version:VERSION,until:Date.now()+600000})));
+ // Do not consume an approval for a newer version that is being prepared by another tab.
+ if(a?.version===VERSION||!Number.isFinite(a?.until)||a.until<=Date.now())await policy.delete(APPROVAL_URL);
+ }catch{}
+ await policy.put(POLICY_URL,new Response('manual-v1'));
+ const cleanup=await cleanVerifiedRelease();
+ try{await policy.put(CLEANUP_URL,new Response(JSON.stringify(cleanup),{headers:{'Content-Type':'application/json'}}));}catch{}
+ // The updater reports completion only after cleanup has been attempted.
  await self.clients.claim();
- // Keep two previous releases for old open screens/recovery, never other apps' caches.
- const older=(await caches.keys()).filter(k=>k!==CACHE&&k.startsWith(PREFIX+'v')&&/^\d+\.\d+\.\d+$/.test(k.slice((PREFIX+'v').length))).sort((a,b)=>{const x=a.slice((PREFIX+'v').length).split('.').map(Number),y=b.slice((PREFIX+'v').length).split('.').map(Number);return y[0]-x[0]||y[1]-x[1]||y[2]-x[2]});
- for(const k of older.slice(2))await caches.delete(k);
 })()));
 self.addEventListener('message',e=>{if(e.data?.type==='CASTLE_VERSION'&&typeof e.source?.url==='string'&&e.source.url.startsWith(SCOPE.href))e.ports[0]?.postMessage({version:VERSION,total:FILES.length});});
 self.addEventListener('fetch',e=>{
