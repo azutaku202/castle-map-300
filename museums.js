@@ -61,6 +61,7 @@ function detail(m){
  guide.visitFold(root,'行き方・公開時間・料金',body=>{guide.visitGuideCard(body,m,true);const facts=el('dl',undefined,'museum-facts');for(const [k,v] of [[isHistoric(m)?'公開時間':'開館時間',m.hours],[isHistoric(m)?'公開休止日':'休館日',m.closed],['料金',m.fee],['住所',m.address]])if(v)facts.append(el('dt',k),el('dd',v));if(facts.children.length)body.append(facts);guide.beginnerCard(body,m);});
  const actions=el('div',undefined,'actions museum-detail-actions');const official=link(m.verification==='directory'?'掲載元・公式案内':'公式案内',m.official);if(official)actions.append(official);const a=link(valid(m)?'Appleマップで施設を確認':'Appleマップで施設を検索',apple(m));if(a)actions.append(a);if(valid(m))actions.append(button('地図で表示',()=>focus(m)));root.append(actions);
  if(isHistoric(m)||m.people.length||m.castles.length)window.CASTLE_GUIDE.visitFold(root,'歴史のあらすじ',body=>window.CASTLE_GUIDE.storyCard(body,m,true));
+ guide.visitFold(root,'写真・保存済み画像',body=>window.CASTLE_WIKI_LIVE?.mount(body,m,'photos'));
  const more=el('details',undefined,'museum-detail-more');more.append(el('summary','関連人物・城郭・確認状況・出典'));
  const relation=el('dl',undefined,'museum-facts');for(const [k,v] of [['関連人物',m.people.join('、')],['関連城郭',m.castles.join('、')],['確認日',m.checked],['確認状況',m.status]])if(v)relation.append(el('dt',k),el('dd',v));more.append(relation);
  more.append(el('p',valid(m)?'位置は公開資料の参考座標です。':'施設の座標は未確認のため地図ピンを表示しません。','detail-note'));
