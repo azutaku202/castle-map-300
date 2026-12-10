@@ -23,7 +23,7 @@ console.log("PASS: catalog, history, queue resume, repeat, expanded biographies,
 const compiled=JSON.parse(app.match(/^ const BATTLE_LECTURES=(.*);$/m)[1]);
 const compilation=JSON.parse(fs.readFileSync("lecture-support/cross-conversation-compiled-pack.json","utf8"));
 assert.equal(compiled.length,30);assert.equal(new Set(compiled.map(x=>x.id)).size,compiled.length);
-for(const x of compilation.adopted){const e=x.id.startsWith("battle-")?compiled.find(y=>"battle-"+y.id===x.id):previews[x.id.slice(8)];assert.ok(e);assert.equal(e.frames.length,x.frames);assert.equal(e.frames.reduce((n,f)=>n+f.text.length,0),x.characters);assert.ok(e.frames.every(f=>f.text.trim()&&f.sources.length));}
+for(const x of compilation.adopted){const e=x.id.startsWith("battle-")?compiled.find(y=>"battle-"+y.id===x.id):previews[x.id.slice(8)];assert.ok(e);if(x.id!=="battle-odawara-1590"){assert.equal(e.frames.length,x.frames);assert.equal(e.frames.reduce((n,f)=>n+f.text.length,0),x.characters);}assert.ok(e.frames.every(f=>f.text.trim()&&f.sources.length));}
 const courseMeta=[...app.matchAll(/"id":\s*"([^"]+)",\s*"unit":\s*(\d+),\s*"period":\s*"([^"]+)",\s*"title":\s*"([^"]+)"/g)].map(m=>({id:m[1],unit:+m[2],period:m[3],title:m[4]}));
 const peopleMeta=JSON.parse(app.match(/^ const HISTORY_PEOPLE=(.*);$/m)[1]);const addition=app.match(/^ HISTORY_PEOPLE\.push\(\.\.\.(\[.*\])\);$/m);if(addition)peopleMeta.push(...JSON.parse(addition[1]));for(const x of Object.values(JSON.parse(app.match(/^ const BIOGRAPHY_LECTURES=(.*);$/m)[1])))if(!peopleMeta.some(p=>p.id===x.person.id))peopleMeta.push(x.person);
 const courseItems=[...courseMeta.map(x=>({key:"course-"+x.id,kind:"course"})),...compiled.map(x=>({key:"battle-"+x.id,kind:"battle"})),...peopleMeta.map(x=>({key:"person-"+x.id,kind:"person"})),...Object.values(previews).map(x=>({key:"preview-"+x.id,kind:"preview"}))];
@@ -32,3 +32,12 @@ assert.equal(chapterKeys.length,courseItems.length);assert.equal(new Set(chapter
 for(const id of ["battle-toba-fushimi","battle-asahiyama","battle-hatamaki","battle-aizu-war","battle-hakodate-war","preview-enomoto","preview-matsudaira-katamori"])assert.ok(chapters.find(x=>x.id==="restoration").keys.includes(id));
 for(const id of ["battle-sekigahara","battle-ueda-1600","battle-dewa-1600","battle-otsu-1600","battle-ishigakibaru"])assert.ok(chapters.find(x=>x.id==="ieyasu").keys.includes(id));
 assert.ok(app.includes("curriculumHome(body)"));console.log("PASS: cross-conversation compilation, narration retention, chapter coverage and stable keys");
+
+const secondPack=JSON.parse(fs.readFileSync("lecture-support/second-cross-conversation-pack.json","utf8"));
+const secondAudit=JSON.parse(fs.readFileSync("lecture-support/second-cross-conversation-audit.json","utf8"));
+const compiledCastles=JSON.parse(app.match(/^ const CASTLE_100_LECTURES=(.*);$/m)[1]);
+assert.equal(Object.keys(compiledCastles).length,100);
+for(const x of secondPack.castles){const c=compiledCastles[x.number];assert.equal(c.frames.map(f=>f.text).join(""),x.script.scenes.map(f=>f.narration).join(""));assert.equal(c.characterCount,x.characters);assert.ok(c.frames.every(f=>f.sources.length&&f.text.trim()));}
+const odawara=compiled.find(x=>x.id==="odawara-1590");assert.equal(odawara.frames.map(f=>f.text).join(""),secondPack.additionalBattleDrafts.find(x=>x.id==="odawara-1590").frames.map(f=>f.text).join(""));
+assert.equal(secondAudit.counts.adopted,22);assert.equal(secondAudit.conversationRecovery.boshin.reported,66);assert.equal(secondAudit.conversationRecovery.general.reported,51);
+console.log("PASS: second compilation: 21 castle drafts and Odawara full narration retained");
