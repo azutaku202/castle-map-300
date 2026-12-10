@@ -553,3 +553,44 @@ dialog#history-library-dialog[data-primary-screen][open]{display:flex;flex-direc
 dialog[data-primary-screen][open]>.dialog-title{position:sticky;top:0;background:var(--paper);z-index:3;padding-block:4px 10px}
 @media(min-width:900px){dialog[data-primary-screen][open]:not(#history-library-dialog):not(#mode-hub){padding-inline:max(18px,calc((100vw - 980px)/2))}dialog#mode-hub[data-primary-screen][open] .mode-hub-body{max-width:1040px;margin:auto}}
 @media(max-height:480px){:root{--primary-screen-nav-height:calc(40px + env(safe-area-inset-bottom))}}
+
+/* History classroom: independent, high-contrast reading surface on desktop and touch devices. */
+#history-library-dialog{--hl-bg:#f4f6f9;--hl-ink:#172435;--hl-muted:#40546a;--hl-line:#bdc9d7;--hl-card:#fff;--hl-accent:#194b73;background:var(--hl-bg);color:var(--hl-ink);--paper:var(--hl-bg);--surface:var(--hl-card);--text:var(--hl-ink);--muted:var(--hl-muted);--line:var(--hl-line);--accent:var(--hl-accent);--on-accent:#fff;color-scheme:light}
+#history-library-dialog .hl-head,#history-library-dialog .hl-nav{background:#fff;color:#172435}
+#history-library-dialog .hl-body{flex:1;min-height:0;overflow:auto;max-width:1120px;width:100%;margin:0 auto;padding:16px clamp(14px,4vw,42px) 28px;line-height:1.8;font-size:16px;overscroll-behavior:contain}
+#history-library-dialog :is(h2,h3,h4,p,span,strong,small,summary){overflow-wrap:anywhere}
+#history-library-dialog .hl-body p{font-size:16px;line-height:1.85;max-width:76ch}
+#history-library-dialog .hl-body .hl-note,#history-library-dialog small{font-size:14px;color:var(--hl-muted)}
+#history-library-dialog .hl-body h2{font-size:clamp(24px,4vw,34px);line-height:1.35;color:var(--hl-ink)}
+#history-library-dialog .hl-body h3{font-size:20px;line-height:1.4;color:var(--hl-ink)}
+#history-library-dialog .hl-body h4{font-size:17px;line-height:1.45;color:var(--hl-ink)}
+#history-library-dialog :is(button,input,select,summary){min-height:44px;color:var(--hl-ink);font-size:15px;white-space:normal}
+#history-library-dialog :is(input,select){font-size:16px;background:#fff;border:1px solid var(--hl-line);max-width:100%;min-width:0}
+#history-library-dialog :is(button[aria-pressed=true],button.hl-study-primary){color:#fff;background:var(--hl-accent);border-color:var(--hl-accent)}
+#history-library-dialog button[aria-pressed=true] :is(span,strong,small){color:#fff}
+#history-library-dialog a{color:#164f83;text-decoration:underline;text-underline-offset:3px}
+#history-library-dialog :focus-visible{outline:3px solid #a04c00;outline-offset:2px}
+#history-library-dialog .hl-level-picker,#history-library-dialog .hl-map-study,#history-library-dialog .hl-depth,#history-library-dialog .hl-visual,#history-library-dialog .hl-person-media{background:#fff;border:1px solid var(--hl-line);border-radius:14px;padding:14px;margin:12px 0;min-width:0}
+#history-library-dialog .hl-level-picker h3{margin:0 0 8px}
+.hl-level-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#history-library-dialog .hl-level-grid button{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;text-align:left;padding:10px;min-height:68px;min-width:0}
+#history-library-dialog .hl-level-grid strong{font-size:17px}
+#history-library-dialog .hl-level-grid small{font-size:12px;line-height:1.45}
+.hl-lesson-jumps,.hl-map-years,.hl-map-legend{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#history-library-dialog .hl-lesson-jumps button{flex:1 1 100px}
+#history-library-dialog .hl-map-canvas{background:#e6eef3;border:1px solid var(--hl-line);border-radius:10px;overflow:hidden}
+#history-library-dialog .hl-map-canvas svg{width:100%;max-height:520px;display:block}
+#history-library-dialog .hl-map-legend button{min-height:44px;display:flex;align-items:center;gap:6px;font-size:13px;padding:6px 8px}
+.hl-map-legend i{height:14px;width:14px;border:1px solid #24384a;border-radius:2px;flex:none}
+#history-library-dialog .hl-map-study .hl-note{max-width:none}
+#history-library-dialog .hl-visual img,#history-library-dialog .hl-person-media img{max-width:100%;max-height:420px;object-fit:contain}
+#history-library-dialog .hl-atlas-entry{width:100%;font-weight:700;text-align:left;margin:8px 0}
+#history-library-dialog .hl-depth h4{margin-bottom:4px}
+#history-library-dialog .hl-position{background:#fff;border:1px solid var(--hl-line)}
+#history-library-dialog .hl-position section{border-top:1px solid var(--hl-line);padding:8px 0}
+#history-library-dialog :is(.hl-study-home,.hl-story-card,.hl-study-reading,.hl-person-chapter,.hl-person-result,.hl-study-row){color:var(--hl-ink);background:#fff;border-color:var(--hl-line)}
+#history-library-dialog .hl-study-row{min-height:58px}
+#history-library-dialog .hl-study-row span,#history-library-dialog .hl-study-row small{color:var(--hl-muted)}
+#history-library-dialog #hl-lesson-overview,#history-library-dialog #hl-visual,#history-library-dialog #hl-depth,#history-library-dialog #hl-quiz{scroll-margin-top:12px}
+@media(min-width:900px){#history-library-dialog .hl-nav{max-width:1120px;width:100%;margin:0 auto;gap:10px}#history-library-dialog .hl-person-results{grid-template-columns:repeat(3,minmax(0,1fr))}#history-library-dialog .hl-study-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}#history-library-dialog .hl-study-list>h3,#history-library-dialog .hl-study-list>p{grid-column:1/-1;margin:0}#history-library-dialog .hl-study-list>details{margin:0}}
+@media(max-width:600px){#history-library-dialog .hl-body{padding:10px 12px 24px}#history-library-dialog .hl-nav button{font-size:12px;padding:5px;min-height:44px}#history-library-dialog .hl-level-grid{gap:4px}#history-library-dialog .hl-level-grid button{padding:6px;align-items:center;text-align:center}#history-library-dialog .hl-level-grid strong{font-size:15px}#history-library-dialog .hl-level-grid small{font-size:11px}#history-library-dialog .hl-map-study{padding:9px}#history-library-dialog .hl-map-legend{max-height:180px;overflow:auto}#history-library-dialog .hl-person-results{grid-template-columns:1fr}}
