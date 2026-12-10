@@ -722,7 +722,7 @@ function mount(c,extra=false,keepTab=false){
    if(!rendered){panel.replaceChildren();panel.append(el('h3',c.name,'guide-section-heading'));detailTask(errors,'地図へのリンク',()=>routeLinks(panel,c));}
    detailTask(errors,'不足情報の自動補完',()=>autoMissingReference(panel,c,key));
    if(['hist','traffic','museum'].includes(key))detailTask(errors,'追加資料',()=>optionalWiki(state,c,key));
-    if(['overview','hist','museum'].includes(key))detailTask(errors,'関連教材',()=>window.CASTLE_HISTORY_LIBRARY?.mountRelated?.(panel,c,'castle'));
+    if(['overview','hist','museum'].includes(key))detailTask(errors,'関連動画',()=>{const section=window.CASTLE_HISTORY_LIBRARY?.mountRelated?.(panel,c,'castle');if(!section)return;if(key==='overview'){const actions=panel.querySelector('.guide-purpose-grid');if(actions)actions.after(section);else panel.prepend(section);}else if(key==='hist'){const facts=panel.querySelector('.guide-facts');if(facts)facts.after(section);else panel.prepend(section);}});
    if(window.CASTLE_SOURCE_REFRESH?.render){if(key==='overview'){legacy.querySelector('.quick-source-fold')?.remove();visitFold(legacy,'概要の出典・追加調査候補',target=>window.CASTLE_SOURCE_REFRESH.render(target,c,key)).classList.add('quick-source-fold');}else visitFold(panel,'出典の更新・追加調査候補',target=>window.CASTLE_SOURCE_REFRESH.render(target,c,key));}
    if(errors.length){const notice=el('section',null,'guide-tab-recovery');notice.setAttribute('role','status');notice.append(el('p','一部の情報を表示できませんでした。'),button('もう一度表示',()=>select(key)));panel.prepend(notice);}
   }
