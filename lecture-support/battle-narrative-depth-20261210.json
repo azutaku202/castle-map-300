@@ -7,7 +7,9 @@
     "旧暦は明記する。未確認の軍勢座標・経路・領域を作らない。",
     "史料画像は未登録。許諾を確認してから使用する。",
     "推定時間は280文字/分の単純換算。実測ではない。",
-    "既存プレイヤーが未対応のmapPlan等は編集用メタデータ。"
+    "既存プレイヤーが未対応のmapPlan等は編集用メタデータ。",
+    "地点IDの一意性と有限座標を既存カタログで照合。年度単位の勢力モデルを個々の合戦日へ適用しない。",
+    "地図は既存講義プレイヤーの登録地点表示。座標不明の史跡の追加調査、実際の軍勢の移動、ズーム、同期は未実装。"
   ],
   "episodes": [
     {
@@ -219,19 +221,13 @@
           ],
           "visual": "battle",
           "year": 1590,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1590
-          },
           "battleState": {
             "date": "1590年",
             "actors": [
               "豊臣秀吉｜天下統一を進める",
               "徳川家康｜関東へ転封"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "全国→関東と畿内の拠点比較。移封の概略のみ",
           "mapPlan": {
@@ -243,12 +239,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              23,
+              21,
+              54
+            ],
+            "siteRefs": [
+              {
+                "id": 23,
+                "name": "小田原城",
+                "lat": 35.25083,
+                "lon": 139.15361,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 21,
+                "name": "江戸城",
+                "lat": 35.68832,
+                "lon": 139.75439,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.20883,
+              "lon": 138.14466666666667
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1590
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-02",
@@ -273,12 +306,6 @@
           ],
           "visual": "battle",
           "year": 1598,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1598
-          },
           "battleState": {
             "date": "1598年",
             "actors": [
@@ -289,7 +316,7 @@
               "前田利家｜五大老の一人",
               "宇喜多秀家｜五大老の一人"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "五大老・五奉行の相関図。大坂・伏見を強調",
           "mapPlan": {
@@ -300,12 +327,41 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q1196273",
+              54
+            ],
+            "siteRefs": [
+              {
+                "id": "Q1196273",
+                "name": "伏見城",
+                "lat": 34.9395,
+                "lon": 135.77686,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 34.81342,
+              "lon": 135.65143
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1598
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-03",
@@ -330,12 +386,6 @@
           ],
           "visual": "battle",
           "year": 1599,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1599
-          },
           "battleState": {
             "date": "1599年から1600年",
             "actors": [
@@ -343,7 +393,7 @@
               "石田三成｜奉行から退いた後も関係大名と結ぶ",
               "前田利家｜1599年死去"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "相関図。関係を線で示すが領土境界は塗りつぶさない",
           "mapPlan": {
@@ -354,12 +404,41 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              54,
+              "dir-tourist-132"
+            ],
+            "siteRefs": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "dir-tourist-132",
+                "name": "佐和山城",
+                "lat": 35.2795,
+                "lon": 136.268925,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 34.983419999999995,
+              "lon": 135.89746250000002
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1599
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-04",
@@ -392,12 +471,6 @@
           ],
           "visual": "battle",
           "year": 1600,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1600
-          },
           "battleState": {
             "date": "1600年春から夏",
             "actors": [
@@ -405,7 +478,7 @@
               "徳川家康｜上杉征討へ動く",
               "直江兼続｜上杉家の重臣"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "会津・江戸・大坂。広域の対立点を表示",
           "mapPlan": {
@@ -417,12 +490,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              12,
+              21,
+              54
+            ],
+            "siteRefs": [
+              {
+                "id": 12,
+                "name": "会津若松城",
+                "lat": 37.48778,
+                "lon": 139.92972,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 21,
+                "name": "江戸城",
+                "lat": 35.68832,
+                "lon": 139.75439,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.95448,
+              "lon": 138.40337000000002
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1600
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-05",
@@ -449,12 +559,6 @@
           ],
           "visual": "battle",
           "year": 1600,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1600
-          },
           "battleState": {
             "date": "1600年夏",
             "actors": [
@@ -462,7 +566,7 @@
               "毛利輝元｜西軍の総大将",
               "大谷吉継｜西軍側"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "大坂・近江・伏見の政治拠点、人物相関",
           "mapPlan": {
@@ -474,12 +578,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              54,
+              "dir-tourist-132",
+              "Q1196273"
+            ],
+            "siteRefs": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "dir-tourist-132",
+                "name": "佐和山城",
+                "lat": 35.2795,
+                "lon": 136.268925,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "Q1196273",
+                "name": "伏見城",
+                "lat": 34.9395,
+                "lon": 135.77686,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 34.96878,
+              "lon": 135.8572616666667
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1600
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-06",
@@ -515,12 +656,6 @@
           ],
           "visual": "battle",
           "year": 1600,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1600
-          },
           "battleState": {
             "date": "1600年夏",
             "actors": [
@@ -528,7 +663,7 @@
               "石田三成｜大垣城を拠点とする",
               "東軍諸将｜美濃方面へ"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "関東→濃尾平野。岐阜・大垣の地点比較",
           "mapPlan": {
@@ -540,12 +675,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              21,
+              39,
+              144
+            ],
+            "siteRefs": [
+              {
+                "id": 21,
+                "name": "江戸城",
+                "lat": 35.68832,
+                "lon": 139.75439,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 39,
+                "name": "岐阜城",
+                "lat": 35.43389,
+                "lon": 136.78222,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 144,
+                "name": "大垣城",
+                "lat": 35.36194,
+                "lon": 136.61611,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.49471666666667,
+              "lon": 137.71757333333332
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1600
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-07",
@@ -570,19 +742,13 @@
           ],
           "visual": "battle",
           "year": 1600,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1600
-          },
           "battleState": {
             "date": "1600年夏から秋",
             "actors": [
               "富田信高｜安濃津城主、徳川方",
               "毛利秀元｜西軍の有力武将"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "伊勢湾→津城。城主の時代別表示",
           "mapPlan": {
@@ -593,12 +759,41 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              152,
+              54
+            ],
+            "siteRefs": [
+              {
+                "id": 152,
+                "name": "津城",
+                "lat": 34.71773,
+                "lon": 136.50847,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 34.702535,
+              "lon": 136.017235
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1600
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-08",
@@ -625,12 +820,6 @@
           ],
           "visual": "battle",
           "year": 1600,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1600
-          },
           "battleState": {
             "date": "1600年8月（旧暦）",
             "actors": [
@@ -638,7 +827,7 @@
               "丹羽長重｜西軍方の小松城主",
               "長連龍｜前田方"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：浅井畷古戦場。"
           },
           "visualPlan": "北陸へ移動。金沢・小松・古戦場を比較",
           "mapPlan": {
@@ -650,12 +839,43 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              35,
+              "site-komatsu"
+            ],
+            "siteRefs": [
+              {
+                "id": 35,
+                "name": "金沢城",
+                "lat": 36.56432,
+                "lon": 136.65923,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "site-komatsu",
+                "name": "小松城",
+                "lat": 36.4148,
+                "lon": 136.444,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "浅井畷古戦場"
+            ],
+            "center": {
+              "lat": 36.48956,
+              "lon": 136.551615
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1600
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-09",
@@ -683,12 +903,6 @@
           ],
           "visual": "battle",
           "year": 1600,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1600
-          },
           "battleState": {
             "date": "1600年9月前後（旧暦）",
             "actors": [
@@ -697,7 +911,7 @@
               "真田信繁｜父と共に抗戦",
               "真田信之｜徳川方"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "信濃へ移動。真田父子の所属を個別表示",
           "mapPlan": {
@@ -709,12 +923,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              27,
+              116,
+              21
+            ],
+            "siteRefs": [
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 116,
+                "name": "沼田城",
+                "lat": 36.6487,
+                "lon": 139.039,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 21,
+                "name": "江戸城",
+                "lat": 35.68832,
+                "lon": 139.75439,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 36.24704,
+              "lon": 139.01246333333333
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1600
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-10",
@@ -741,12 +992,6 @@
           ],
           "visual": "battle",
           "year": 1600,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1600
-          },
           "battleState": {
             "date": "1600年9月（旧暦）",
             "actors": [
@@ -754,7 +999,7 @@
               "毛利元康｜西軍方",
               "徳川家康｜美濃方面"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：大津城。"
           },
           "visualPlan": "琵琶湖南端へ移動。大津と関ヶ原の距離感",
           "mapPlan": {
@@ -766,12 +1011,43 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              54,
+              "bunka-401-1260"
+            ],
+            "siteRefs": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "bunka-401-1260",
+                "name": "関ヶ原古戦場",
+                "lat": 35.37103542,
+                "lon": 136.46005722,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "大津城"
+            ],
+            "center": {
+              "lat": 35.02918771,
+              "lon": 135.99302861
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1600
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-11",
@@ -799,12 +1075,6 @@
           ],
           "visual": "battle",
           "year": 1600,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1600
-          },
           "battleState": {
             "date": "1600年9月（旧暦）",
             "actors": [
@@ -812,7 +1082,7 @@
               "直江兼続｜上杉方",
               "上杉景勝｜上杉家当主"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "東北へ移動。山形・長谷堂・会津を比較",
           "mapPlan": {
@@ -824,12 +1094,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              10,
+              "site-hasedo",
+              12
+            ],
+            "siteRefs": [
+              {
+                "id": 10,
+                "name": "山形城",
+                "lat": 38.25556,
+                "lon": 140.32806,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "site-hasedo",
+                "name": "長谷堂城",
+                "lat": 38.212599,
+                "lon": 140.272397,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 12,
+                "name": "会津若松城",
+                "lat": 37.48778,
+                "lon": 139.92972,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 37.985313,
+              "lon": 140.17672566666667
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1600
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-12",
@@ -854,12 +1161,6 @@
           ],
           "visual": "battle",
           "year": 1600,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1600
-          },
           "battleState": {
             "date": "1600年9月（旧暦）",
             "actors": [
@@ -867,7 +1168,7 @@
               "大友義統｜旧領回復を図る",
               "黒田長政｜東軍に参加"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：石垣原古戦場。"
           },
           "visualPlan": "全国→九州北東部。父子を別々のカードに表示",
           "mapPlan": {
@@ -879,12 +1180,43 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              191,
+              181
+            ],
+            "siteRefs": [
+              {
+                "id": 191,
+                "name": "中津城",
+                "lat": 33.60663,
+                "lon": 131.18642,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 181,
+                "name": "小倉城",
+                "lat": 33.88444,
+                "lon": 130.87426,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "石垣原古戦場"
+            ],
+            "center": {
+              "lat": 33.745535000000004,
+              "lon": 131.03034
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1600
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-13",
@@ -915,12 +1247,6 @@
           ],
           "visual": "battle",
           "year": 1600,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1600
-          },
           "battleState": {
             "date": "1600年9月15日（旧暦）",
             "actors": [
@@ -928,7 +1254,7 @@
               "石田三成｜西軍の有力者",
               "宇喜多秀家｜西軍の有力大名"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "美濃→関ヶ原。地形と登録済み史跡の位置",
           "mapPlan": {
@@ -939,12 +1265,41 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              144,
+              "bunka-401-1260"
+            ],
+            "siteRefs": [
+              {
+                "id": 144,
+                "name": "大垣城",
+                "lat": 35.36194,
+                "lon": 136.61611,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "bunka-401-1260",
+                "name": "関ヶ原古戦場",
+                "lat": 35.37103542,
+                "lon": 136.46005722,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.36648771,
+              "lon": 136.53808361
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1600
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-14",
@@ -973,12 +1328,6 @@
           ],
           "visual": "battle",
           "year": 1600,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1600
-          },
           "battleState": {
             "date": "1600年9月15日（旧暦）",
             "actors": [
@@ -988,7 +1337,7 @@
               "小早川秀秋｜東軍側に転じる",
               "徳川家康｜東軍"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "陣営カード更新。根拠未確認の進路線・兵数なし",
           "mapPlan": {
@@ -998,12 +1347,33 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "bunka-401-1260"
+            ],
+            "siteRefs": [
+              {
+                "id": "bunka-401-1260",
+                "name": "関ヶ原古戦場",
+                "lat": 35.37103542,
+                "lon": 136.46005722,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.37103542,
+              "lon": 136.46005722
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1600
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-15",
@@ -1038,12 +1408,6 @@
           ],
           "visual": "battle",
           "year": 1600,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1600
-          },
           "battleState": {
             "date": "1600年秋",
             "actors": [
@@ -1051,7 +1415,7 @@
               "石田三成｜捕らえられ処刑",
               "豊臣秀頼｜大坂に存続"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：大津城。"
           },
           "visualPlan": "関ヶ原→大坂と大津。戦後の政治拠点",
           "mapPlan": {
@@ -1063,12 +1427,43 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              54,
+              "dir-tourist-132"
+            ],
+            "siteRefs": [
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "dir-tourist-132",
+                "name": "佐和山城",
+                "lat": 35.2795,
+                "lon": 136.268925,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "大津城"
+            ],
+            "center": {
+              "lat": 34.983419999999995,
+              "lon": 135.89746250000002
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1600
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-16",
@@ -1096,12 +1491,6 @@
           ],
           "visual": "battle",
           "year": 1601,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1601
-          },
           "battleState": {
             "date": "1601年以後",
             "actors": [
@@ -1110,7 +1499,7 @@
               "真田信之｜上田を継承",
               "仙石忠政｜後に上田城を復興"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：九度山。"
           },
           "visualPlan": "上田・九度山・松代。家系と城主の変更",
           "mapPlan": {
@@ -1122,12 +1511,43 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              27,
+              26
+            ],
+            "siteRefs": [
+              {
+                "id": 27,
+                "name": "上田城",
+                "lat": 36.4041,
+                "lon": 138.244,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 26,
+                "name": "松代城",
+                "lat": 36.566,
+                "lon": 138.196,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "九度山"
+            ],
+            "center": {
+              "lat": 36.48505,
+              "lon": 138.22
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1601
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-17",
@@ -1159,12 +1579,6 @@
           ],
           "visual": "battle",
           "year": 1601,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1601
-          },
           "battleState": {
             "date": "1601年以後",
             "actors": [
@@ -1172,7 +1586,7 @@
               "直江兼続｜米沢の町整備",
               "毛利輝元｜周防・長門を領国とする"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "全国比較。会津→米沢、旧毛利領→萩の移封先",
           "mapPlan": {
@@ -1184,12 +1598,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              12,
+              109,
+              75
+            ],
+            "siteRefs": [
+              {
+                "id": 12,
+                "name": "会津若松城",
+                "lat": 37.48778,
+                "lon": 139.92972,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 109,
+                "name": "米沢城",
+                "lat": 37.9096,
+                "lon": 140.105,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 75,
+                "name": "萩城",
+                "lat": 34.41759,
+                "lon": 131.38248,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 36.604989999999994,
+              "lon": 137.13906666666665
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1601
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-18",
@@ -1216,12 +1667,6 @@
           ],
           "visual": "battle",
           "year": 1604,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1604
-          },
           "battleState": {
             "date": "1601〜1604年",
             "actors": [
@@ -1229,7 +1674,7 @@
               "井伊直継｜直政の後継者",
               "木俣守勝｜築城計画に関与"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "高崎・佐和山・彦根の城主交代",
           "mapPlan": {
@@ -1241,12 +1686,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q11669745",
+              "dir-tourist-132",
+              50
+            ],
+            "siteRefs": [
+              {
+                "id": "Q11669745",
+                "name": "高崎城",
+                "lat": 36.3241,
+                "lon": 139.004,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "dir-tourist-132",
+                "name": "佐和山城",
+                "lat": 35.2795,
+                "lon": 136.268925,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 50,
+                "name": "彦根城",
+                "lat": 35.27657,
+                "lon": 136.2518,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.62672333333333,
+              "lon": 137.17490833333332
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1604
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-19",
@@ -1279,12 +1761,6 @@
           ],
           "visual": "battle",
           "year": 1603,
-          "map": {
-            "lesson": {
-              "id": "battle-sekigahara"
-            },
-            "year": 1603
-          },
           "battleState": {
             "date": "1603年から1615年",
             "actors": [
@@ -1292,7 +1768,7 @@
               "豊臣秀頼｜大坂の豊臣家当主",
               "徳川秀忠｜後に将軍"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "江戸・二条・大坂、年表1598→1600→1603→1615",
           "mapPlan": {
@@ -1304,12 +1780,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              21,
+              53,
+              54
+            ],
+            "siteRefs": [
+              {
+                "id": 21,
+                "name": "江戸城",
+                "lat": 35.68832,
+                "lon": 139.75439,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 53,
+                "name": "二条城",
+                "lat": 35.01417,
+                "lon": 135.7475,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.12994333333333,
+              "lon": 137.00929666666667
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1603
+          ],
+          "mapEvents": []
         },
         {
           "id": "sekigahara-20",
@@ -1351,7 +1864,7 @@
               "西洞院時慶｜同時代の日記の著者",
               "酒井忠勝｜後世の関原始末記に関与"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "史跡と文書の出典カード。史料画像は許諾確認後",
           "mapPlan": {
@@ -1363,12 +1876,47 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "bunka-401-1260",
+              "m83-sekigahara",
+              144
+            ],
+            "siteRefs": [
+              {
+                "id": "bunka-401-1260",
+                "name": "関ヶ原古戦場",
+                "lat": 35.37103542,
+                "lon": 136.46005722,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "m83-sekigahara",
+                "name": "岐阜関ケ原古戦場記念館",
+                "lat": 35.365676,
+                "lon": 136.466253,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 144,
+                "name": "大垣城",
+                "lat": 35.36194,
+                "lon": 136.61611,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.36621714,
+              "lon": 136.51414007333332
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [],
+          "mapEvents": []
         }
       ],
       "relatedLessonIds": [
@@ -1506,12 +2054,6 @@
           ],
           "visual": "battle",
           "year": 1582,
-          "map": {
-            "lesson": {
-              "id": "battle-shizugatake"
-            },
-            "year": 1582
-          },
           "battleState": {
             "date": "1582年6月（旧暦）",
             "actors": [
@@ -1519,7 +2061,7 @@
               "羽柴秀吉｜中国方面から台頭",
               "柴田勝家｜北陸方面の有力重臣"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：本能寺跡。"
           },
           "visualPlan": "全国→畿内・北陸・長浜。織田家の拠点",
           "mapPlan": {
@@ -1531,12 +2073,43 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              51,
+              "Q1013195"
+            ],
+            "siteRefs": [
+              {
+                "id": 51,
+                "name": "安土城",
+                "lat": 35.15602,
+                "lon": 136.13936,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "Q1013195",
+                "name": "長浜城",
+                "lat": 35.3775,
+                "lon": 136.26111,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "本能寺跡"
+            ],
+            "center": {
+              "lat": 35.26676,
+              "lon": 136.20023500000002
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1582
+          ],
+          "mapEvents": []
         },
         {
           "id": "shizugatake-02",
@@ -1565,12 +2138,6 @@
           ],
           "visual": "battle",
           "year": 1582,
-          "map": {
-            "lesson": {
-              "id": "battle-shizugatake"
-            },
-            "year": 1582
-          },
           "battleState": {
             "date": "1582年6月以後",
             "actors": [
@@ -1578,7 +2145,7 @@
               "柴田勝家｜北陸に本拠",
               "柴田勝豊｜長浜城主となる"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "清須→長浜。城主カードの交代を表示",
           "mapPlan": {
@@ -1590,12 +2157,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q1357421",
+              "Q1013195",
+              "nihonisan-3217"
+            ],
+            "siteRefs": [
+              {
+                "id": "Q1357421",
+                "name": "清洲城",
+                "lat": 35.217,
+                "lon": 136.844,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "Q1013195",
+                "name": "長浜城",
+                "lat": 35.3775,
+                "lon": 136.26111,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "nihonisan-3217",
+                "name": "北ノ庄城址",
+                "lat": 36.06120789999999,
+                "lon": 136.22051829999998,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.55190263333333,
+              "lon": 136.44187609999997
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1582
+          ],
+          "mapEvents": []
         },
         {
           "id": "shizugatake-03",
@@ -1626,12 +2230,6 @@
           ],
           "visual": "battle",
           "year": 1582,
-          "map": {
-            "lesson": {
-              "id": "battle-shizugatake"
-            },
-            "year": 1582
-          },
           "battleState": {
             "date": "1582年秋から冬",
             "actors": [
@@ -1641,7 +2239,7 @@
               "初｜お市と浅井長政の娘",
               "江｜お市と浅井長政の娘"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "小谷と北庄を比較。家系図に婚姻線",
           "mapPlan": {
@@ -1653,12 +2251,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "nihonisan-3217",
+              49,
+              "Q1013195"
+            ],
+            "siteRefs": [
+              {
+                "id": "nihonisan-3217",
+                "name": "北ノ庄城址",
+                "lat": 36.06120789999999,
+                "lon": 136.22051829999998,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 49,
+                "name": "小谷城",
+                "lat": 35.45917,
+                "lon": 136.27694,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "Q1013195",
+                "name": "長浜城",
+                "lat": 35.3775,
+                "lon": 136.26111,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.632625966666666,
+              "lon": 136.2528561
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1582
+          ],
+          "mapEvents": []
         },
         {
           "id": "shizugatake-04",
@@ -1685,12 +2320,6 @@
           ],
           "visual": "battle",
           "year": 1582,
-          "map": {
-            "lesson": {
-              "id": "battle-shizugatake"
-            },
-            "year": 1582
-          },
           "battleState": {
             "date": "1582年冬",
             "actors": [
@@ -1698,7 +2327,7 @@
               "柴田勝豊｜降伏",
               "柴田勝家｜越前を基盤とする"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "北近江を拡大。長浜の所属変更",
           "mapPlan": {
@@ -1709,12 +2338,41 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q1013195",
+              "nihonisan-3217"
+            ],
+            "siteRefs": [
+              {
+                "id": "Q1013195",
+                "name": "長浜城",
+                "lat": 35.3775,
+                "lon": 136.26111,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "nihonisan-3217",
+                "name": "北ノ庄城址",
+                "lat": 36.06120789999999,
+                "lon": 136.22051829999998,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.71935395,
+              "lon": 136.24081415
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1582
+          ],
+          "mapEvents": []
         },
         {
           "id": "shizugatake-05",
@@ -1739,12 +2397,6 @@
           ],
           "visual": "battle",
           "year": 1583,
-          "map": {
-            "lesson": {
-              "id": "battle-shizugatake"
-            },
-            "year": 1583
-          },
           "battleState": {
             "date": "1583年2〜3月（旧暦）",
             "actors": [
@@ -1753,7 +2405,7 @@
               "羽柴秀吉｜伊勢方面を攻める",
               "羽柴秀長｜北近江の防備に関わる"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "伊勢・越前・北近江を広域表示",
           "mapPlan": {
@@ -1765,12 +2417,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q11652257",
+              "Q10855542",
+              "nihonisan-3217"
+            ],
+            "siteRefs": [
+              {
+                "id": "Q11652257",
+                "name": "長島城",
+                "lat": 35.09292,
+                "lon": 136.69781,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "Q10855542",
+                "name": "桑名城",
+                "lat": 35.06463,
+                "lon": 136.69872,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "nihonisan-3217",
+                "name": "北ノ庄城址",
+                "lat": 36.06120789999999,
+                "lon": 136.22051829999998,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.40625263333333,
+              "lon": 136.5390161
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1583
+          ],
+          "mapEvents": []
         },
         {
           "id": "shizugatake-06",
@@ -1799,12 +2488,6 @@
           ],
           "visual": "battle",
           "year": 1583,
-          "map": {
-            "lesson": {
-              "id": "battle-shizugatake"
-            },
-            "year": 1583
-          },
           "battleState": {
             "date": "1583年3月（旧暦）",
             "actors": [
@@ -1813,7 +2496,7 @@
               "堀秀政｜秀吉方",
               "丹羽長秀｜若狭方面から行動"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：賤ヶ岳古戦場、田上山城。"
           },
           "visualPlan": "北近江→余呉湖周辺。砦の地点のみ",
           "mapPlan": {
@@ -1825,12 +2508,36 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q1013195"
+            ],
+            "siteRefs": [
+              {
+                "id": "Q1013195",
+                "name": "長浜城",
+                "lat": 35.3775,
+                "lon": 136.26111,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "賤ヶ岳古戦場",
+              "田上山城"
+            ],
+            "center": {
+              "lat": 35.3775,
+              "lon": 136.26111
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1583
+          ],
+          "mapEvents": []
         },
         {
           "id": "shizugatake-07",
@@ -1859,12 +2566,6 @@
           ],
           "visual": "battle",
           "year": 1583,
-          "map": {
-            "lesson": {
-              "id": "battle-shizugatake"
-            },
-            "year": 1583
-          },
           "battleState": {
             "date": "1583年4月（旧暦）",
             "actors": [
@@ -1872,7 +2573,7 @@
               "高山右近｜岩崎山の守り",
               "佐久間盛政｜柴田方の部将"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：大岩山砦、岩崎山砦、賤ヶ岳古戦場。"
           },
           "visualPlan": "余呉湖→大岩山・岩崎山。部将ごとにカード",
           "mapPlan": {
@@ -1884,12 +2585,24 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [],
+            "siteRefs": [],
+            "unresolvedNames": [
+              "大岩山砦",
+              "岩崎山砦",
+              "賤ヶ岳古戦場"
+            ],
+            "center": null
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1583
+          ],
+          "mapEvents": []
         },
         {
           "id": "shizugatake-08",
@@ -1918,12 +2631,6 @@
           ],
           "visual": "battle",
           "year": 1583,
-          "map": {
-            "lesson": {
-              "id": "battle-shizugatake"
-            },
-            "year": 1583
-          },
           "battleState": {
             "date": "1583年4月（旧暦）",
             "actors": [
@@ -1931,7 +2638,7 @@
               "羽柴秀長｜前線を支える",
               "佐久間盛政｜柴田方"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：賤ヶ岳古戦場。"
           },
           "visualPlan": "大垣・北近江の概略移動。詳細経路と速度は未確定",
           "mapPlan": {
@@ -1943,12 +2650,43 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              144,
+              "Q1013195"
+            ],
+            "siteRefs": [
+              {
+                "id": 144,
+                "name": "大垣城",
+                "lat": 35.36194,
+                "lon": 136.61611,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "Q1013195",
+                "name": "長浜城",
+                "lat": 35.3775,
+                "lon": 136.26111,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "賤ヶ岳古戦場"
+            ],
+            "center": {
+              "lat": 35.36972,
+              "lon": 136.43860999999998
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1583
+          ],
+          "mapEvents": []
         },
         {
           "id": "shizugatake-09",
@@ -1981,12 +2719,6 @@
           ],
           "visual": "battle",
           "year": 1583,
-          "map": {
-            "lesson": {
-              "id": "battle-shizugatake"
-            },
-            "year": 1583
-          },
           "battleState": {
             "date": "1583年4月21日（旧暦）",
             "actors": [
@@ -1995,7 +2727,7 @@
               "柴田勝家｜敗北",
               "佐久間盛政｜柴田方"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：賤ヶ岳古戦場、余呉湖。"
           },
           "visualPlan": "古戦場から越前へ。結果の更新、推定陣形なし",
           "mapPlan": {
@@ -2007,12 +2739,36 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "nihonisan-3217"
+            ],
+            "siteRefs": [
+              {
+                "id": "nihonisan-3217",
+                "name": "北ノ庄城址",
+                "lat": 36.06120789999999,
+                "lon": 136.22051829999998,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "賤ヶ岳古戦場",
+              "余呉湖"
+            ],
+            "center": {
+              "lat": 36.06120789999999,
+              "lon": 136.22051829999998
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1583
+          ],
+          "mapEvents": []
         },
         {
           "id": "shizugatake-10",
@@ -2039,12 +2795,6 @@
           ],
           "visual": "battle",
           "year": 1583,
-          "map": {
-            "lesson": {
-              "id": "battle-shizugatake"
-            },
-            "year": 1583
-          },
           "battleState": {
             "date": "1583年4月24日（旧暦）",
             "actors": [
@@ -2052,7 +2802,7 @@
               "お市の方｜北庄城で死去",
               "羽柴秀吉｜北庄へ進出"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：賤ヶ岳古戦場。"
           },
           "visualPlan": "北庄の城跡を表示。城主カードを更新",
           "mapPlan": {
@@ -2063,12 +2813,35 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "nihonisan-3217"
+            ],
+            "siteRefs": [
+              {
+                "id": "nihonisan-3217",
+                "name": "北ノ庄城址",
+                "lat": 36.06120789999999,
+                "lon": 136.22051829999998,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "賤ヶ岳古戦場"
+            ],
+            "center": {
+              "lat": 36.06120789999999,
+              "lon": 136.22051829999998
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1583
+          ],
+          "mapEvents": []
         },
         {
           "id": "shizugatake-11",
@@ -2099,12 +2872,6 @@
           ],
           "visual": "battle",
           "year": 1583,
-          "map": {
-            "lesson": {
-              "id": "battle-shizugatake"
-            },
-            "year": 1583
-          },
           "battleState": {
             "date": "1583年以後",
             "actors": [
@@ -2112,7 +2879,7 @@
               "山内一豊｜後に長浜城主",
               "内藤信成｜後に長浜城を修築"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "長浜→彦根。城主の時代別年表",
           "mapPlan": {
@@ -2124,12 +2891,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q1013195",
+              "nihonisan-3217",
+              50
+            ],
+            "siteRefs": [
+              {
+                "id": "Q1013195",
+                "name": "長浜城",
+                "lat": 35.3775,
+                "lon": 136.26111,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "nihonisan-3217",
+                "name": "北ノ庄城址",
+                "lat": 36.06120789999999,
+                "lon": 136.22051829999998,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 50,
+                "name": "彦根城",
+                "lat": 35.27657,
+                "lon": 136.2518,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.5717593,
+              "lon": 136.2444761
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1583
+          ],
+          "mapEvents": []
         },
         {
           "id": "shizugatake-12",
@@ -2160,12 +2964,6 @@
           ],
           "visual": "battle",
           "year": 1584,
-          "map": {
-            "lesson": {
-              "id": "battle-shizugatake"
-            },
-            "year": 1584
-          },
           "battleState": {
             "date": "1584年以後",
             "actors": [
@@ -2173,7 +2971,7 @@
               "徳川家康｜後に秀吉と対峙",
               "織田一族｜政治的再編の対象"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。"
           },
           "visualPlan": "北近江→尾張。次教材への時系列接続",
           "mapPlan": {
@@ -2185,12 +2983,49 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              149,
+              54,
+              "bunka-401-1439"
+            ],
+            "siteRefs": [
+              {
+                "id": 149,
+                "name": "小牧山城",
+                "lat": 35.2925,
+                "lon": 136.91361,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 54,
+                "name": "大阪城",
+                "lat": 34.68734,
+                "lon": 135.526,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "bunka-401-1439",
+                "name": "長久手古戦場",
+                "lat": 35.17209512,
+                "lon": 137.0481697,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [],
+            "center": {
+              "lat": 35.05064504,
+              "lon": 136.49592656666667
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1584
+          ],
+          "mapEvents": []
         },
         {
           "id": "shizugatake-13",
@@ -2233,7 +3068,7 @@
               "長浜城歴史博物館｜城の歴史資料",
               "福井市立郷土歴史博物館｜勝家の資料"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：賤ヶ岳古戦場。"
           },
           "visualPlan": "現在の史跡。史料メタデータは利用許諾後",
           "mapPlan": {
@@ -2245,12 +3080,41 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q1013195",
+              "nihonisan-3217"
+            ],
+            "siteRefs": [
+              {
+                "id": "Q1013195",
+                "name": "長浜城",
+                "lat": 35.3775,
+                "lon": 136.26111,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "nihonisan-3217",
+                "name": "北ノ庄城址",
+                "lat": 36.06120789999999,
+                "lon": 136.22051829999998,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "賤ヶ岳古戦場"
+            ],
+            "center": {
+              "lat": 35.71935395,
+              "lon": 136.24081415
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [],
+          "mapEvents": []
         }
       ],
       "relatedLessonIds": [
@@ -2368,12 +3232,6 @@
           ],
           "visual": "battle",
           "year": 1868,
-          "map": {
-            "lesson": {
-              "id": "battle-asahiyama"
-            },
-            "year": 1868
-          },
           "battleState": {
             "date": "1868年初頭",
             "actors": [
@@ -2381,7 +3239,7 @@
               "長岡藩｜立場を模索",
               "会津藩｜新政府と対立"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：京都。"
           },
           "visualPlan": "全国→越後・会津。政治的関係を表示",
           "mapPlan": {
@@ -2393,12 +3251,43 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q11652026",
+              12
+            ],
+            "siteRefs": [
+              {
+                "id": "Q11652026",
+                "name": "長岡城",
+                "lat": 37.44742,
+                "lon": 138.85314,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 12,
+                "name": "会津若松城",
+                "lat": 37.48778,
+                "lon": 139.92972,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "京都"
+            ],
+            "center": {
+              "lat": 37.467600000000004,
+              "lon": 139.39143
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1868
+          ],
+          "mapEvents": []
         },
         {
           "id": "asahiyama-02",
@@ -2421,19 +3310,13 @@
           ],
           "visual": "battle",
           "year": 1868,
-          "map": {
-            "lesson": {
-              "id": "battle-asahiyama"
-            },
-            "year": 1868
-          },
           "battleState": {
             "date": "幕末から1868年",
             "actors": [
               "河井継之助｜長岡藩家老",
               "牧野家｜長岡藩主の家"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：長岡。"
           },
           "visualPlan": "長岡城と藩政を示す関係カード",
           "mapPlan": {
@@ -2444,12 +3327,35 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q11652026"
+            ],
+            "siteRefs": [
+              {
+                "id": "Q11652026",
+                "name": "長岡城",
+                "lat": 37.44742,
+                "lon": 138.85314,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "長岡"
+            ],
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1868
+          ],
+          "mapEvents": []
         },
         {
           "id": "asahiyama-03",
@@ -2476,19 +3382,13 @@
           ],
           "visual": "battle",
           "year": 1868,
-          "map": {
-            "lesson": {
-              "id": "battle-asahiyama"
-            },
-            "year": 1868
-          },
           "battleState": {
             "date": "1868年5月2日（旧暦）",
             "actors": [
               "河井継之助｜長岡藩の家老",
               "岩村高俊｜新政府側の軍監"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：慈眼寺。"
           },
           "visualPlan": "長岡から小千谷へ。慈眼寺と交渉者の相関図",
           "mapPlan": {
@@ -2499,12 +3399,35 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q11652026"
+            ],
+            "siteRefs": [
+              {
+                "id": "Q11652026",
+                "name": "長岡城",
+                "lat": 37.44742,
+                "lon": 138.85314,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "慈眼寺"
+            ],
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1868
+          ],
+          "mapEvents": []
         },
         {
           "id": "asahiyama-04",
@@ -2533,19 +3456,13 @@
           ],
           "visual": "battle",
           "year": 1868,
-          "map": {
-            "lesson": {
-              "id": "battle-asahiyama"
-            },
-            "year": 1868
-          },
           "battleState": {
             "date": "1868年5月（旧暦）",
             "actors": [
               "長岡藩｜周辺の山地を拠点とする",
               "新政府軍｜小千谷方面で活動"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：榎峠、朝日山古戦場。"
           },
           "visualPlan": "信濃川流域→榎峠・朝日山。現代地形との比較",
           "mapPlan": {
@@ -2557,12 +3474,36 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q11652026"
+            ],
+            "siteRefs": [
+              {
+                "id": "Q11652026",
+                "name": "長岡城",
+                "lat": 37.44742,
+                "lon": 138.85314,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "榎峠",
+              "朝日山古戦場"
+            ],
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1868
+          ],
+          "mapEvents": []
         },
         {
           "id": "asahiyama-05",
@@ -2589,12 +3530,6 @@
           ],
           "visual": "battle",
           "year": 1868,
-          "map": {
-            "lesson": {
-              "id": "battle-asahiyama"
-            },
-            "year": 1868
-          },
           "battleState": {
             "date": "1868年5月10日以後（旧暦）",
             "actors": [
@@ -2604,7 +3539,7 @@
               "薩摩藩｜新政府側",
               "長州藩｜新政府側"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：朝日山古戦場。"
           },
           "visualPlan": "全国の本拠地→朝日山。藩を個別に表示",
           "mapPlan": {
@@ -2616,12 +3551,43 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              12,
+              "Q10855542"
+            ],
+            "siteRefs": [
+              {
+                "id": 12,
+                "name": "会津若松城",
+                "lat": 37.48778,
+                "lon": 139.92972,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": "Q10855542",
+                "name": "桑名城",
+                "lat": 35.06463,
+                "lon": 136.69872,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "朝日山古戦場"
+            ],
+            "center": {
+              "lat": 36.276205000000004,
+              "lon": 138.31422
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1868
+          ],
+          "mapEvents": []
         },
         {
           "id": "asahiyama-06",
@@ -2644,19 +3610,13 @@
           ],
           "visual": "battle",
           "year": 1868,
-          "map": {
-            "lesson": {
-              "id": "battle-asahiyama"
-            },
-            "year": 1868
-          },
           "battleState": {
             "date": "1868年5月（旧暦）",
             "actors": [
               "時山直八｜長州奇兵隊の参謀",
               "新国英之助｜会津藩士"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：朝日山古戦場、浦柄諏訪神社。"
           },
           "visualPlan": "朝日山と神社。墓碑の位置を戦闘位置と区別",
           "mapPlan": {
@@ -2667,12 +3627,23 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [],
+            "siteRefs": [],
+            "unresolvedNames": [
+              "朝日山古戦場",
+              "浦柄諏訪神社"
+            ],
+            "center": null
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1868
+          ],
+          "mapEvents": []
         },
         {
           "id": "asahiyama-07",
@@ -2695,12 +3666,6 @@
           ],
           "visual": "battle",
           "year": 1868,
-          "map": {
-            "lesson": {
-              "id": "battle-asahiyama"
-            },
-            "year": 1868
-          },
           "battleState": {
             "date": "1868年5月19日（旧暦）",
             "actors": [
@@ -2708,7 +3673,7 @@
               "河井継之助｜長岡側",
               "長岡城下の住民｜火災と戦争被害"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：悠久山。"
           },
           "visualPlan": "長岡城跡・悠久山。町の被害と政治拠点の変化",
           "mapPlan": {
@@ -2719,12 +3684,35 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q11652026"
+            ],
+            "siteRefs": [
+              {
+                "id": "Q11652026",
+                "name": "長岡城",
+                "lat": 37.44742,
+                "lon": 138.85314,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "悠久山"
+            ],
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1868
+          ],
+          "mapEvents": []
         },
         {
           "id": "asahiyama-08",
@@ -2747,12 +3735,6 @@
           ],
           "visual": "battle",
           "year": 1868,
-          "map": {
-            "lesson": {
-              "id": "battle-asahiyama"
-            },
-            "year": 1868
-          },
           "battleState": {
             "date": "1868年7月（旧暦）",
             "actors": [
@@ -2760,7 +3742,7 @@
               "長岡藩兵｜戦闘を継続",
               "新政府軍｜長岡で対峙"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：八丁沖古戦場パーク。"
           },
           "visualPlan": "八丁沖と長岡城。旧水域は根拠ある資料がない限り描かない",
           "mapPlan": {
@@ -2771,12 +3753,35 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q11652026"
+            ],
+            "siteRefs": [
+              {
+                "id": "Q11652026",
+                "name": "長岡城",
+                "lat": 37.44742,
+                "lon": 138.85314,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "八丁沖古戦場パーク"
+            ],
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1868
+          ],
+          "mapEvents": []
         },
         {
           "id": "asahiyama-09",
@@ -2803,19 +3808,13 @@
           ],
           "visual": "battle",
           "year": 1868,
-          "map": {
-            "lesson": {
-              "id": "battle-asahiyama"
-            },
-            "year": 1868
-          },
           "battleState": {
             "date": "1868年7月29日（旧暦）",
             "actors": [
               "河井継之助｜負傷して会津方面へ",
               "長岡藩｜抗戦の拠点を失う"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：只見町。"
           },
           "visualPlan": "長岡・只見・会津の地域比較。経路未確定",
           "mapPlan": {
@@ -2827,12 +3826,43 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q11652026",
+              12
+            ],
+            "siteRefs": [
+              {
+                "id": "Q11652026",
+                "name": "長岡城",
+                "lat": 37.44742,
+                "lon": 138.85314,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              },
+              {
+                "id": 12,
+                "name": "会津若松城",
+                "lat": 37.48778,
+                "lon": 139.92972,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "只見町"
+            ],
+            "center": {
+              "lat": 37.467600000000004,
+              "lon": 139.39143
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1868
+          ],
+          "mapEvents": []
         },
         {
           "id": "asahiyama-10",
@@ -2859,12 +3889,6 @@
           ],
           "visual": "battle",
           "year": 1868,
-          "map": {
-            "lesson": {
-              "id": "battle-asahiyama"
-            },
-            "year": 1868
-          },
           "battleState": {
             "date": "1868年以後",
             "actors": [
@@ -2872,7 +3896,7 @@
               "長岡藩士と家族｜生活再建",
               "町の住民｜復興を担う"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：長岡。"
           },
           "visualPlan": "城下町と教育施設の変化。復興の人物を表示",
           "mapPlan": {
@@ -2883,12 +3907,35 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [
+              "Q11652026"
+            ],
+            "siteRefs": [
+              {
+                "id": "Q11652026",
+                "name": "長岡城",
+                "lat": 37.44742,
+                "lon": 138.85314,
+                "certainty": "既存アプリの登録地点。部隊位置・歴史的境界ではない"
+              }
+            ],
+            "unresolvedNames": [
+              "長岡"
+            ],
+            "center": {
+              "lat": 37.44742,
+              "lon": 138.85314
+            }
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1868
+          ],
+          "mapEvents": []
         },
         {
           "id": "asahiyama-11",
@@ -2911,19 +3958,13 @@
           ],
           "visual": "battle",
           "year": 1870,
-          "map": {
-            "lesson": {
-              "id": "battle-asahiyama"
-            },
-            "year": 1870
-          },
           "battleState": {
             "date": "1870年",
             "actors": [
               "小林虎三郎｜教育への投資を進める",
               "三根山藩｜救援米を送る"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：長岡、国漢学校跡。"
           },
           "visualPlan": "長岡城跡→国漢学校ゆかりの地。年表",
           "mapPlan": {
@@ -2934,12 +3975,23 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [],
+            "siteRefs": [],
+            "unresolvedNames": [
+              "長岡",
+              "国漢学校跡"
+            ],
+            "center": null
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [
+            1870
+          ],
+          "mapEvents": []
         },
         {
           "id": "asahiyama-12",
@@ -2988,7 +4040,7 @@
               "長岡市｜戦争と復興を伝える",
               "岩村高俊｜自伝草稿を残す"
             ],
-            "note": "史料の確認できる範囲の概観。地点は現在の登録史跡。兵力・移動経路・時刻・支配境界は未確定のものを描かない。"
+            "note": "既存の登録地点を表示。軍勢の位置・経路・兵力・領地境界は未確定のものを描かない。位置未照合：慈眼寺、朝日山古戦場、八丁沖古戦場パーク、悠久山。"
           },
           "visualPlan": "史跡・復旧施設・記念碑の区別。写真の利用条件は別途確認",
           "mapPlan": {
@@ -3001,12 +4053,23 @@
             "mode": "existing-site-lookup",
             "coordinates": null,
             "route": null,
-            "certainty": "地点照合・史料の最終校閲前",
-            "territoryPolygon": null
+            "certainty": "アプリ内登録座標を照合。未解決地点と部隊位置は描画しない",
+            "territoryPolygon": null,
+            "siteIds": [],
+            "siteRefs": [],
+            "unresolvedNames": [
+              "慈眼寺",
+              "朝日山古戦場",
+              "八丁沖古戦場パーク",
+              "悠久山"
+            ],
+            "center": null
           },
           "captionSource": "text",
           "audioStatus": "未生成・尺未測定",
-          "imageAssets": []
+          "imageAssets": [],
+          "dateEvents": [],
+          "mapEvents": []
         }
       ],
       "relatedLessonIds": [
@@ -3015,5 +4078,31 @@
       "characters": 2575,
       "reviewStatus": "公的解説参照の増補台本。個別史料の最終校閲・位置照合・音声実測・実機再生未完了"
     }
-  ]
+  ],
+  "locationAudit": {
+    "resolvedNames": 35,
+    "unresolvedNames": [
+      "浅井畷古戦場",
+      "大津城",
+      "石垣原古戦場",
+      "九度山",
+      "本能寺跡",
+      "賤ヶ岳古戦場",
+      "田上山城",
+      "大岩山砦",
+      "岩崎山砦",
+      "余呉湖",
+      "京都",
+      "長岡",
+      "慈眼寺",
+      "榎峠",
+      "朝日山古戦場",
+      "浦柄諏訪神社",
+      "悠久山",
+      "八丁沖古戦場パーク",
+      "只見町",
+      "国漢学校跡"
+    ],
+    "sceneCount": 45
+  }
 }
