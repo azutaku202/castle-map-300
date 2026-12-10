@@ -1225,7 +1225,7 @@ initModeHub($,clearGesture,dismissMapSearch,setMapTools);
    const progress=chapterRatio();chapterMeter.value=progress;yearLabel.textContent=shownYear?shownYear+"年":config.period||"歴史資料";
    p.classList.toggle("hl-film-mode",filmMode);
    const available=filmShots.filter(s=>s.node.isConnected&&!s.node.hidden);
-   const automatic=available.find(s=>s.kind==="power")||(available.find(s=>s.kind==="atlas")&&progress<.52?available.find(s=>s.kind==="atlas"):null)||available.find(s=>s.kind==="study")||available.find(s=>s.kind==="photo")||available.find(s=>s.kind==="atlas")||available.find(s=>s.kind==="geo")||available.find(s=>s.kind==="timeline")||available[0];
+   const get=k=>available.find(s=>s.kind===k),f=frames[cues[pos]?.fi],automatic=get("power")||(f?.visual==="photo"&&get("photo")&&(progress>=.25||!get("study"))?get("photo"):null)||(get("atlas")&&(!get("study")||progress<.52)?get("atlas"):null)||(get("timeline")&&progress>=.78?get("timeline"):null)||get("study")||get("photo")||get("atlas")||get("geo")||get("timeline")||available[0];
    const chosen=available.find(s=>s.kind===manualShot)||automatic;
    const key=filmMode?chosen?.kind||"": "all";
    if(force||activeShot!==key){activeShot=key;for(const s of available)s.node.classList.toggle("hl-shot-active",!filmMode||s===chosen);cutLabel.textContent=filmMode?(chosen?.label||"解説"):"資料一覧";autoShot.setAttribute("aria-pressed",String(!manualShot));for(const b of shotButtons.children)b.setAttribute("aria-pressed",String(b.dataset.shot===key))}
