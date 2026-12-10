@@ -5,6 +5,8 @@ on:
       - 'zoku-lecture-*.js'
       - 'zoku-lecture-regression.cjs'
       - 'app.js'
+      - 'lecture-support/battle-expanded-20261210.json'
+      - 'tools/battle-expanded-regression.cjs'
       - 'tools/lecture-voice-build.cjs'
       - 'version.json'
       - '.github/workflows/lecture-playlists-check.yml'
@@ -14,6 +16,8 @@ on:
       - 'zoku-lecture-*.js'
       - 'zoku-lecture-regression.cjs'
       - 'app.js'
+      - 'lecture-support/battle-expanded-20261210.json'
+      - 'tools/battle-expanded-regression.cjs'
       - 'tools/lecture-voice-build.cjs'
       - 'version.json'
       - '.github/workflows/lecture-playlists-check.yml'
@@ -28,6 +32,8 @@ jobs:
         with:
           node-version: '22'
       - run: node --check app.js
+      - run: node tools/battle-expanded-regression.cjs
+      - run: node tools/release-integrity.cjs
       - run: node tools/biography-preview-studio.cjs --check
       - run: node zoku-lecture-regression.cjs
       - run: node tools/lecture-voice-build.cjs --selftest

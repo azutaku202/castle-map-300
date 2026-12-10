@@ -1,0 +1,60 @@
+{
+  "base": "47063125b4fff1aa77212e0bf67813d73e73fef6",
+  "version": "10.2.55",
+  "episodes": [
+    {
+      "id": "sekigahara",
+      "characters": 4284,
+      "frames": 13,
+      "sourceCount": 10,
+      "mappedReferences": 26,
+      "unlocated": [
+        "大津城",
+        "石垣原古戦場"
+      ]
+    },
+    {
+      "id": "shizugatake",
+      "characters": 3445,
+      "frames": 11,
+      "sourceCount": 9,
+      "mappedReferences": 21,
+      "unlocated": [
+        "賤ヶ岳古戦場",
+        "田上山城"
+      ]
+    },
+    {
+      "id": "asahiyama",
+      "characters": 3588,
+      "frames": 11,
+      "sourceCount": 7,
+      "mappedReferences": 15,
+      "unlocated": [
+        "河井継之助記念館",
+        "慈眼寺",
+        "榎峠古戦場",
+        "朝日山古戦場",
+        "浦柄神社",
+        "船岡山西軍墓地",
+        "大黒古戦場",
+        "八丁沖古戦場",
+        "北越戊辰戦争伝承館",
+        "八十里越"
+      ]
+    }
+  ],
+  "validation": [
+    "base SHA-256 and byte lengths checked",
+    "3 existing IDs preserved",
+    "source-to-active frame equality verified by generated CI test",
+    "new release hashes calculated"
+  ],
+  "pending": [
+    "real browser/device playback",
+    "actual audio generation and timing",
+    "unit coordinates and route geometry",
+    "complete reuse of the interactive map renderer",
+    "all remaining scripts"
+  ]
+}
