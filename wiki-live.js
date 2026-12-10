@@ -457,6 +457,14 @@ function preview(panel,c){
 }
 /* CASTLE_EDITORIAL_PHOTOS_END */
 
-window.CASTLE_WIKI_LIVE={mount,mountMaps,stop,preview,startUnifiedUpdate:()=>startUnifiedUpdate(),stopPreview,syncPhotos,consumeApprovedUpdate,initPhotoStatus,photoAllowed,refreshTravelPrep:()=>refreshTravelPrep(),setTravelPrepStatus:fn=>{if(typeof fn==='function')travelPrepStatus=fn;},setTravelInfoSteps:fn=>{if(typeof fn==='function')travelInfoSteps=fn;}};
+// Only display already licensed and locally cached representative photos for an exactly named site.
+async function studyPhoto(root,names){
+ if(!Array.isArray(names)||!names.length||!root.isConnected)return;
+ const all=[...(window.CASTLES||[]),...(window.CASTLE_PREMIUM_DATA||[]),...(window.CASTLE_DIRECTORY_DATA||[]),...(window.CASTLE_MUSEUM_LAYER?.catalogue?.()||[])];
+ const pool=[];for(const name of names){const matches=[...new Map(all.filter(c=>c?.id!=null&&normalized(c.name)===normalized(name)).map(c=>[photoIdentity(c),c])).values()];if(matches.length===1)pool.push(matches[0]);}
+ let store;try{store=await caches.open(archiveName)}catch{return;}
+ for(const c of pool.slice(0,6)){if(!root.isConnected)return;const x=await readSavedPhoto(c,store);if(!root.isConnected)return;if(!x?.f)continue;root.replaceChildren(el('p','関連する史跡：'+c.name+'（保存済み画像・当時の姿とは限りません）','guide-note'));showPhoto(root,{...x.f,src:x.f.data,original:null});return;}
+}
+window.CASTLE_WIKI_LIVE={mount,mountMaps,stop,preview,studyPhoto,startUnifiedUpdate:()=>startUnifiedUpdate(),stopPreview,syncPhotos,consumeApprovedUpdate,initPhotoStatus,photoAllowed,refreshTravelPrep:()=>refreshTravelPrep(),setTravelPrepStatus:fn=>{if(typeof fn==='function')travelPrepStatus=fn;},setTravelInfoSteps:fn=>{if(typeof fn==='function')travelInfoSteps=fn;}};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initOfflinePhotoPanel,{once:true});else initOfflinePhotoPanel();
 })();
