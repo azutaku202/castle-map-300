@@ -1,6 +1,11 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),{spawnSync}=require('node:child_process');
-const ROOT=path.resolve(__dirname,'..'),PROFILE='voicevox-zundamon-normal-v2',CREDIT='VOICEVOX:ずんだもん';
+const ROOT=path.resolve(__dirname,'..');
+const narratorLine=fs.readFileSync(path.join(ROOT,'app.js'),'utf8').match(/^ const NARRATORS=(.*);$/m);
+if(!narratorLine)throw Error('Missing narrator profiles');
+const narrators=JSON.parse(narratorLine[1]),speaker=process.env.VOICE_NARRATOR||'zundamon';
+if(!Object.hasOwn(narrators,speaker))throw Error('Unknown narrator '+speaker);
+const NARRATOR=narrators[speaker],PROFILE=NARRATOR.profile,CREDIT=NARRATOR.credit;
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 function inventory(){
  const f=fs.readFileSync(path.join(ROOT,'app.js'),'utf8'),ls=f.split('\n'),line=k=>{const s=ls.find(x=>x.includes(k));if(!s)throw Error('Missing data anchor '+k);return s};
@@ -16,13 +21,13 @@ function inventory(){
 }
 async function request(url,opts={}){const res=await fetch(url,{...opts,signal:AbortSignal.timeout(120000)});if(!res.ok)throw Error('VOICEVOX '+res.status+' '+url);return res}
 async function render({output,part=0,total=1,api='http://127.0.0.1:50021'}){
- const all=inventory(),speakers=await (await request(api+'/speakers')).json(),z=speakers.find(x=>x.name==='ずんだもん'),style=z?.styles.find(x=>x.name==='ノーマル');if(!Number.isInteger(style?.id))throw Error('ずんだもんノーマル音声がありません');
+ const all=inventory(),speakers=await (await request(api+'/speakers')).json(),z=speakers.find(x=>x.name===NARRATOR.name),style=z?.styles.find(x=>x.name===NARRATOR.style);if(!Number.isInteger(style?.id))throw Error('VOICEVOX speaker/style unavailable: '+NARRATOR.name+' / '+NARRATOR.style);
  const engine=await (await request(api+'/version')).json(),packs=path.join(output,'packs'),scratch=path.join(output,'.tmp');fs.mkdirSync(packs,{recursive:true});fs.mkdirSync(scratch,{recursive:true});
  const index=all.filter((_,i)=>i%total===part);let made=0,reused=0;
  for(const item of index){const name=item.key+'-'+item.signature+'.json',file=path.join(packs,name),prior=process.env.VOICE_PREVIOUS?path.join(process.env.VOICE_PREVIOUS,'packs',name):file;if(fs.existsSync(prior)){try{const p=JSON.parse(fs.readFileSync(prior,'utf8'));if(p.profile===PROFILE&&p.credit===CREDIT&&p.key===item.key&&p.signature===item.signature&&p.clips.length===item.texts.length&&p.clips.every(c=>hash(Buffer.from(c.data,'base64'))===c.sha256)){p.clips.forEach((c,i)=>{c.textSha256=hash(item.texts[i]);c.speechSha256=hash(item.speech[i])});fs.writeFileSync(file,JSON.stringify(p));reused++;continue}}catch{}}
   const queries=[];
   for(const text of item.speech){
-   const u=new URL(api+'/audio_query');u.searchParams.set('speaker',style.id);u.searchParams.set('text',text);const q=await (await request(u,{method:'POST'})).json();q.pitchScale=-0.025;q.intonationScale=0.85;q.volumeScale=1.0;q.prePhonemeLength=0.12;q.postPhonemeLength=0.18;q.outputSamplingRate=24000;q.outputStereo=false;queries.push(q)
+   const u=new URL(api+'/audio_query');u.searchParams.set('speaker',style.id);u.searchParams.set('text',text);const q=await (await request(u,{method:'POST'})).json();q.pitchScale=speaker==='zundamon'?-0.025:0;q.intonationScale=speaker==='zundamon'?0.85:0.95;q.volumeScale=1.0;q.prePhonemeLength=0.12;q.postPhonemeLength=0.18;q.outputSamplingRate=24000;q.outputStereo=false;queries.push(q)
   }
   const duration=q=>q.prePhonemeLength+q.postPhonemeLength+(q.accent_phrases||[]).reduce((s,p)=>s+(p.moras||[]).reduce((t,m)=>t+(Number(m.consonant_length)||0)+(Number(m.vowel_length)||0),0)+(Number(p.pause_mora?.vowel_length)||0),0);
   const estimate=queries.reduce((s,q)=>s+duration(q),0),pace=item.targetSeconds&&estimate>0?Math.max(.92,Math.min(1.12,estimate/item.targetSeconds)):1;
@@ -40,4 +45,4 @@ async function render({output,part=0,total=1,api='http://127.0.0.1:50021'}){
 if(require.main===module){if(process.argv[2]==='--selftest'){const a=inventory();console.log(JSON.stringify({lectures:a.length,castleLectures:a.filter(x=>x.key.startsWith('castle-')).length,cues:a.reduce((s,x)=>s+x.texts.length,0)},null,2))}
  else if(process.argv[2]==='--inventory'){process.stdout.write(JSON.stringify(inventory().map(({key,signature,name,texts})=>({key,signature,name,cues:texts.length})),null,2))}
  else{const output=process.argv[2],part=Number(process.argv[3]||0),total=Number(process.argv[4]||1);if(!output||!Number.isInteger(part)||!Number.isInteger(total)||part<0||part>=total)throw Error('Usage: node tools/lecture-voice-build.cjs OUTPUT [PART TOTAL]');render({output,part,total}).catch(e=>{console.error(e);process.exitCode=1})}}
-module.exports={inventory};
+module.exports={inventory,NARRATOR,narrators};
