@@ -5,7 +5,7 @@ const EXTRA_CATALOG=[...(window.CASTLE_PREMIUM_DATA||[]),...(window.CASTLE_DIREC
 const validExtra=c=>Number.isFinite(c.lat)&&Number.isFinite(c.lon);
 const EUROPE_LOCALITIES=["イニシュモア島","ウィンザー","ウォリック","エディンバラ","カーフィリー","カナーヴォン","コンウィ","ドーヴァー","ハーレック","ロンドン","ヨーク","フェラーラ","アンドリア","ナポリ","ヴェローナ","ローマ","イーモラ","ミラノ","サン・レーオ","アッシジ","ポルトヴェネレ","エルバ島ポルトフェッラーイオ","タリン","ハイデンライヒシュタイン","フォルヒテンシュタイン","ヴェルフェン","ザルツブルク","ラウンスドルフ","マーストリヒト","ナフプリオ周辺","ナフプリオ","ミキネス","ロドス島リンドス","ミストラ（スパルタ近郊）","ロドス島ロードス","パトモス島","ドゥブロヴニク","サンマリノ市","ヴェトー","ベリンツォーナ","マリエフレッド","グラナダ","コカ","シグエンサ","セゴビア","ベルモンテ（クエンカ県）","アビラ","コルドバ","トレド","スピシュスケー・ポドフラジエ","リュブリャナ","ベオグラード","プラハ","チェスキー・クルムロフ","ヘルシンゲル","ヒレレズ","アイゼナハ","コーブルク","ハイデルベルク","カウプ","ヴィーアシェム","ブラウバッハ","コッヘム","バート・ホンブルク","ニュルンベルク","ローテンブルク","イスタンブール","オスロ","ブダペスト","ヘルシンキ","アンジェ","アンボワーズ","ヴィトレ","レ・ザンドリ","シノン","タラスコン","マルセイユ沖イフ島","フジェール","モン・サン・ミシェル","エグ・モルト","カルカソンヌ","ヴィディン","ニャスヴィシュ","ディナン","ゲント","マルボルク","リスボン","シントラ","オビドス","バレッタ","リガ","ヴィリニュス","ファドゥーツ","フネドアラ","ブラン","ヴィアンデン","ルクセンブルク市","カザン","ヴェリーキー・ノヴゴロド","モスクワ"];
 const placeJP=c=>c.group===3?(EUROPE_LOCALITIES[c.id-201]||c.name):c.place;
-const VERSION='10.2.7';
+const VERSION='10.2.8';
 const FEATURES={prefFill:'訪問済み都道府県を塗りつぶす',prefAuto:'城の訪問記録から都道府県を自動判定',accessInfo:'公式案内・交通評価を表示',accessColors:'アクセス評価でピンを色分け',cluster:'密集ピンをまとめる（文字なし）',favoriteRings:'お気に入りを強調',rememberMap:'前回の地図位置を記憶',visitHistory:'再訪問・日付履歴',fieldInfo:'登城口・スタンプ・御城印情報',photos:'写真の縮小保存',historyMore:'歴史・文化財調査の案内',tripPlans:'旅行コース・予算・持ち物',extraStats:'訪問統計・カレンダー',record:'城巡り記録（御城印・スタンプ・メモ・予定）',nearby:'近くの名城（直線距離）',facilities:'関連資料館・博物館',materials:'歴史資料・発掘報告書',prep:'登城前の公式情報確認',journal:'達成率・記録一覧・訪問計画',largePins:'大きなピン',doubleZoom:'ダブルタップ・ダブルクリック拡大',countryBorders:'国境を表示',prefBorders:'都道府県境を表示',showScale:'縮尺を表示',visitColors:'訪問済みの色分け',directDetail:'城をタップして直接詳細を開く',hideFiltersFull:'全画面時は絞り込みボタンを省略',startFull:'起動時から全画面',hideSearchFull:'全画面時は検索欄も隠す',strongBorders:'境界線を濃くする',visitTicks:'訪問済みのチェックマーク',contrastMap:'海と陸の色をはっきりさせる',motionEffects:'アニメーション・御城印風の演出'};const PREF='shiro.archive.options.v4';let prefs={prefFill:true,prefAuto:true,accessInfo:true,accessColors:false,cluster:false,favoriteRings:true,rememberMap:true,visitHistory:true,fieldInfo:true,photos:false,historyMore:true,tripPlans:true,extraStats:true,record:true,nearby:true,facilities:true,materials:true,prep:true,journal:true,largePins:false,doubleZoom:true,countryBorders:true,prefBorders:true,showScale:true,visitColors:true,directDetail:false,hideFiltersFull:true,startFull:false,hideSearchFull:false,strongBorders:false,visitTicks:true,contrastMap:false,motionEffects:true};let filters={favorite:false,plan:false,noStamp:false,noGojoin:false,area:'',kind:'',access:''};let detailId=null;
 const DEFAULT_PREFS={...prefs};
 const PREF_NAMES=["北海道","青森県","岩手県","宮城県","秋田県","山形県","福島県","茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県","新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県","三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県","鳥取県","島根県","岡山県","広島県","山口県","徳島県","香川県","愛媛県","高知県","福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県","沖縄県"];const RESEARCH=window.CASTLE_RESEARCH||{};
@@ -558,17 +558,22 @@ async function unifiedRelease(signal,report=()=>{}){
   const url=new URL('version.json',base);url.searchParams.set('check',String(Date.now()));
   const r=await fetch(url,{cache:'no-store',credentials:'same-origin',redirect:'error',signal:ctrl.signal});if(!r.ok)throw Error('公開版 HTTP '+r.status);
   const j=await r.json();if(!/^\d{1,4}\.\d{1,4}\.\d{1,4}$/.test(j.version||'')||!Array.isArray(j.files)||j.files.length<5||j.files.length>256||new Set(j.files).size!==j.files.length||!j.files.includes('./')||!j.files.includes('./index.html')||!j.files.includes('./version.json')||!j.files.every(f=>f==='./'||typeof f==='string'&&/^\.\/[A-Za-z0-9][A-Za-z0-9_.-]{0,80}$/.test(f)))throw Error('公開版の更新情報が不正です');
-  if(j.version===VERSION&&await askWorkerVersion()===VERSION)return {ok:true,status:'最新 Ver.'+VERSION};
+  const name='shiro-archive:'+base.href+':v'+j.version;
+  async function cachedCount(){if(!await caches.has(name))return 0;const c=await caches.open(name),keys=new Set((await c.keys()).map(r=>r.url));return j.files.filter(f=>keys.has(new URL(f,base).href)).length;}
+  const running=await askWorkerVersion();
+  if(j.version===VERSION&&running===VERSION&&await cachedCount()===j.files.length)return {ok:true,status:'最新 Ver.'+VERSION+'（保存確認済み）'};
   if(j.version!==VERSION&&!window.CASTLE_STARTUP_UPDATE.newer(j.version,VERSION))throw Error('公開版が稼働版より古いため維持');
   if(ctrl.signal.aborted)throw Error('中止');
   policy=await caches.open(key);await policy.put(approval,new Response(JSON.stringify({version:j.version,until:Date.now()+600000})));approved=true;
-  const reg=await navigator.serviceWorker.register(new URL('sw.js',base),{scope:base.href,updateViaCache:'none'});let failed=false;reg.update().catch(()=>{failed=true;});
-  const name='shiro-archive:'+base.href+':v'+j.version;
+  const reg=await navigator.serviceWorker.register(new URL('sw.js',base),{scope:base.href,updateViaCache:'none'});let failed=false,retries=0,lastAttempt=Date.now(),repair=false;
+  const requestUpdate=()=>{lastAttempt=Date.now();failed=false;reg.update().catch(()=>{failed=true;});};requestUpdate();
   while(!ctrl.signal.aborted){
-   let count=0;if(await caches.has(name)){const c=await caches.open(name),keys=new Set((await c.keys()).map(r=>r.url));count=j.files.filter(f=>keys.has(new URL(f,base).href)).length;}
+   const count=await cachedCount(),active=await askWorkerVersion();
+   if(active===j.version&&count<j.files.length&&!repair){repair=true;navigator.serviceWorker.controller?.postMessage({type:'CASTLE_REPAIR_RELEASE'});}
    report('Ver.'+j.version+'：'+count+'/'+j.files.length+'ファイルを保存・検証中');
-   if(count===j.files.length&&await askWorkerVersion()===j.version){await policy.delete(marker);return {ok:true,status:'Ver.'+j.version+' の保存・検証完了。'+(await cleanupReceipt(j.version)),reload:j.version!==VERSION,version:j.version};}
-   if(failed&&!reg.installing&&!reg.waiting)throw Error('新版の取得に失敗');
+   if(count===j.files.length&&active===j.version){await policy.delete(marker);return {ok:true,status:'Ver.'+j.version+' の保存・検証完了。'+(await cleanupReceipt(j.version)),reload:j.version!==VERSION,version:j.version};}
+   if(!reg.installing&&!reg.waiting&&active!==j.version&&Date.now()-lastAttempt>5000&&retries<2){retries++;requestUpdate();}
+   else if(failed&&!reg.installing&&!reg.waiting&&retries>=2&&Date.now()-lastAttempt>8000)throw Error('新版の取得に失敗。通信を確認し、再試行してください');
    await new Promise(resolve=>setTimeout(resolve,750));
   }throw Error('中止またはタイムアウト');
  }catch(e){return {ok:false,status:'アプリ更新：'+String(e.message||e).slice(0,120)+'。旧版は維持。'};}

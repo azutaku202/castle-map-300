@@ -19,10 +19,12 @@
   const j=parseRelease(await r.json());$('latest-version').textContent='公開版：v'+j.version;bar.max=j.files.length;
   const policy=await caches.open(policyName);await policy.put(new URL('__castle_update_approval__',base).href,new Response(JSON.stringify({version:j.version,until:Date.now()+600000})));
   const reg=await navigator.serviceWorker.register(new URL('sw.js',base),{scope:base.href,updateViaCache:'none'});
-  const begin=Date.now();reg.update().catch(e=>{failure=e});
+  const begin=Date.now();let repair=false,retries=0,lastAttempt=begin;const requestUpdate=()=>{failure=null;lastAttempt=Date.now();reg.update().catch(e=>{failure=e});};requestUpdate();
   while(Date.now()-begin<120000){const active=await current(),n=await countFiles(j);bar.value=n;say('v'+j.version+' を保存・検証中：'+n+' / '+j.files.length+' ファイル');
+   if(active===j.version&&n<j.files.length&&!repair){repair=true;navigator.serviceWorker.controller?.postMessage({type:'CASTLE_REPAIR_RELEASE'});}
    if(active===j.version&&n===j.files.length){try{await policy.put(new URL('__castle_info_update__',base).href,new Response(JSON.stringify({version:j.version,until:Date.now()+600000})));}catch{}say('v'+j.version+' 更新完了。'+(await cleanupStatus(j.version,policy))+' アプリに戻ると城・資料館・代表画像の情報も更新します。');bar.value=bar.max;button.textContent='更新確認済み';$('current-version').textContent='現在の稼働版：v'+active;if(new URLSearchParams(location.search).get('start')==='1')location.replace(base.href);return;}
-   if(failure&&!reg.installing&&!reg.waiting)throw Error('新版の取得に失敗しました。公開設定・通信状態を確認してください。');
+   if(!reg.installing&&!reg.waiting&&active!==j.version&&Date.now()-lastAttempt>5000&&retries<2){retries++;requestUpdate();}
+   else if(failure&&!reg.installing&&!reg.waiting&&retries>=2&&Date.now()-lastAttempt>8000)throw Error('新版の取得に失敗しました。公開設定・通信状態を確認してください。');
    await delay(700);
   }throw Error('更新完了を確認できませんでした。再試行してください。');
  }catch(e){say('更新確認：'+(e.message||String(e))+' 保存済みの訪問記録は削除していません。');}finally{try{const c=await caches.open(policyName);await c.delete(new URL('__castle_update_approval__',base).href);}catch{}button.disabled=false;}}

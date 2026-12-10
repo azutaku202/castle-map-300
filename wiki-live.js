@@ -81,11 +81,16 @@ const batch=s.queue.splice(0,Math.min(12,72-s.shown.size,Math.max(4,count-added)
 for(const f of files){if(s.shown.has(f.page))continue;s.shown.set(f.page,f);added++;}rounds++;}return [...s.shown.values()];}
 // Keep the exact licensed file identity when retrying at standard Wikimedia sizes.
 function photoURLs(f){
- const widths=[20,40,60,120,250,330,500,960,1280,1920,3840],out=[];
- const push=raw=>{const u=secure(raw,['upload.wikimedia.org']);if(!u)return;const parsed=new URL(u);if(!parsed.pathname.startsWith('/wikipedia/commons/'))return;const m=parsed.pathname.match(/^(\/wikipedia\/commons\/thumb\/.+\/)(\d+)px-(.+)$/);if(m){const w=Number(m[2]),standard=widths.find(x=>x>=w)||3840;const make=n=>{const v=new URL(u);v.pathname=m[1]+n+'px-'+m[3];return v.href;};out.push(make(standard));for(const n of [500,330,250])if(n<standard)out.push(make(n));}else out.push(u);};
+ const widths=[250,330,500,960,1280,1920,3840],out=[];
+ const push=raw=>{const u=secure(raw,['upload.wikimedia.org']);if(!u)return;const parsed=new URL(u);if(!parsed.pathname.startsWith('/wikipedia/commons/'))return;out.push(u);const m=parsed.pathname.match(/^(\/wikipedia\/commons\/thumb\/.+\/)(\d+)px-(.+)$/);if(!m)return;
+  const w=Number(m[2]),nearest=widths.find(n=>n>=w);const make=n=>{const v=new URL(u);v.pathname=m[1]+n+'px-'+m[3];return v.href;};
+  if(nearest&&nearest!==w&&nearest<=960)out.push(make(nearest));for(const n of [500,330,250])if(n<w)out.push(make(n));
+ };
+ // Try the API-supplied URL unchanged first; preserve file identity on all fallbacks.
  push(f.remoteSrc||f.src);push(f.original);return [...new Set(out)];
 }
 function photoRateLimited(e){return /429|503|maxlag|ratelimited/i.test(String(e?.message||e));}
+function fatalPhotoError(e,signal){return signal?.aborted||photoRateLimited(e)||/quota/i.test(String(e?.name)+' '+String(e?.message));}
 function resumePhotoUpdate(marker,version,now){
  if(!marker||typeof version!=='string'||!/^\d+\.\d+\.\d+$/.test(version))return false;
  try{const x=JSON.parse(marker);return x?.version===version&&Number.isFinite(x.until)&&x.until>=now&&x.until<=now+120000;}catch{return false;}
@@ -94,7 +99,7 @@ function openSavedImage(f){
  const d=el('dialog',null,'wiki-image-dialog'),top=el('div',null,'wiki-image-dialog-head'),image=el('img'),close=btn('閉じる',()=>d.close());d.setAttribute('aria-label',f.title);top.append(el('strong',f.title),close);image.src=f.src;image.alt=f.title;
  d.append(top,image,el('p',[f.author,f.license].filter(Boolean).join(' ／ '),'guide-note'));addLink(d,'原典を見る（通信時） ↗',f.page);document.body.append(d);d.addEventListener('close',()=>d.remove(),{once:true});if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');
 }
-function showPhoto(root,f,callbacks={}){const card=el('figure',null,'wiki-photo');const image=el('img');image.alt=f.title;image.loading=/^data:image\//.test(f.src)||root.classList?.contains('ed-photo-area')||root.children.length<3?'eager':'lazy';image.decoding='async';image.referrerPolicy='origin';const a=link('画像の原典を表示',f.page);a.textContent='';a.className='wiki-photo-image';a.setAttribute('aria-label',f.title+'：原典を開く');a.append(image);const cap=el('figcaption');cap.append(el('strong',f.title));const type=historicalKind(f);if(mapLike(f))cap.append(el('small','案内図・古地図'));else if(type==='dated')cap.append(el('small','昔の資料・原典の年代 '+originalYear(f)+'年'));else if(type==='candidate')cap.append(el('small','歴史資料候補・制作年代の照合が必要'));else if(originalYear(f))cap.append(el('small',originalYear(f)+'年'));else cap.append(el('small','制作・撮影年代未確認'));const credit=el('details',null,'wiki-credit');credit.append(el('summary','出典・利用条件'));if(f.date)credit.append(el('p','原典の制作・撮影日表記：'+f.date));if(f.caption&&f.caption!==f.title)credit.append(el('p',f.caption,'wiki-caption'));if(f.historicContext)credit.append(el('p','収集元カテゴリ：'+f.historicContext));credit.append(el('p',f.license));if(f.author)credit.append(el('p','著作者：'+f.author));if(f.credit&&f.credit!==f.author)credit.append(el('p','提供・出典：'+f.credit));const links=el('div',null,'wiki-links');addLink(links,'原典・拡大画像 ↗',f.page);if(f.licenseUrl)addLink(links,'ライセンス ↗',f.licenseUrl,['creativecommons.org','www.creativecommons.org']);credit.append(links);cap.append(credit);const saved=/^data:image\//.test(f.src),sources=[...new Set([...(saved?[f.src]:[]),...photoURLs(f)])];let attempt=0,loaded=false;image.onload=()=>{loaded=true;callbacks.load?.(attempt===0&&saved);};image.onerror=()=>{loaded=false;if(visiblePhotoAllowed(navigator,document.hidden)&&attempt+1<sources.length){image.src=sources[++attempt];return;}a.replaceChildren(el('span',navigator.onLine===false?'画像を表示できません。通信回復後に再取得できます。':'画像の読み込みに失敗しました。原典を開く ↗','wiki-image-error'));a.setAttribute('aria-label',f.title+'：原典を開く');callbacks.error?.();};card.append(a,cap);root.append(card);if(sources.length)image.src=sources[0];else image.onerror();if(saved){a.setAttribute('aria-label',f.title+'：端末内で拡大');a.addEventListener('click',e=>{if(!loaded||e.ctrlKey||e.metaKey)return;e.preventDefault();openSavedImage({...f,src:image.src});});}return card;}
+function showPhoto(root,f,callbacks={}){const card=el('figure',null,'wiki-photo');const image=el('img');image.alt=f.title;image.loading=root.classList?.contains('ed-photo-area')||root.children.length<3?'eager':'lazy';image.decoding='async';image.referrerPolicy='origin';const a=link('画像の原典を表示',f.page);a.textContent='';a.className='wiki-photo-image';a.setAttribute('aria-label',f.title+'：原典を開く');a.append(image);const cap=el('figcaption');cap.append(el('strong',f.title));const type=historicalKind(f);if(mapLike(f))cap.append(el('small','案内図・古地図'));else if(type==='dated')cap.append(el('small','昔の資料・原典の年代 '+originalYear(f)+'年'));else if(type==='candidate')cap.append(el('small','歴史資料候補・制作年代の照合が必要'));else if(originalYear(f))cap.append(el('small',originalYear(f)+'年'));else cap.append(el('small','制作・撮影年代未確認'));const credit=el('details',null,'wiki-credit');credit.append(el('summary','出典・利用条件'));if(f.date)credit.append(el('p','原典の制作・撮影日表記：'+f.date));if(f.caption&&f.caption!==f.title)credit.append(el('p',f.caption,'wiki-caption'));if(f.historicContext)credit.append(el('p','収集元カテゴリ：'+f.historicContext));credit.append(el('p',f.license));if(f.author)credit.append(el('p','著作者：'+f.author));if(f.credit&&f.credit!==f.author)credit.append(el('p','提供・出典：'+f.credit));const links=el('div',null,'wiki-links');addLink(links,'原典・拡大画像 ↗',f.page);if(f.licenseUrl)addLink(links,'ライセンス ↗',f.licenseUrl,['creativecommons.org','www.creativecommons.org']);credit.append(links);cap.append(credit);const saved=/^data:image\//.test(f.src),sources=[...new Set([...(saved?[f.src]:[]),...photoURLs(f)])];let attempt=0,loaded=false;const retry=btn('画像を再読み込み',()=>{if(!visiblePhotoAllowed(navigator,document.hidden,true)||!sources.length)return;attempt=saved&&sources.length>1?1:0;retry.hidden=true;image.removeAttribute('src');a.replaceChildren(image);image.src=sources[attempt];});retry.hidden=true;image.onload=()=>{loaded=true;retry.hidden=true;callbacks.load?.(attempt===0&&saved);};image.onerror=()=>{loaded=false;if(visiblePhotoAllowed(navigator,document.hidden)&&attempt+1<sources.length){image.src=sources[++attempt];return;}a.replaceChildren(el('span',navigator.onLine===false?'画像を表示できません。通信回復後に再取得できます。':'画像の読み込みに失敗しました。原典を開く ↗','wiki-image-error'));a.setAttribute('aria-label',f.title+'：原典を開く');callbacks.error?.();if(!callbacks.error&&sources.length)retry.hidden=false;};card.append(a,cap);if(!callbacks.error)card.append(retry);root.append(card);if(sources.length)image.src=sources[0];else image.onerror();if(saved){a.setAttribute('aria-label',f.title+'：端末内で拡大');a.addEventListener('click',e=>{if(!loaded||e.ctrlKey||e.metaKey)return;e.preventDefault();openSavedImage({...f,src:image.src});});}return card;}
 function articleHeader(root,p,manual){const h=el('div',null,'wiki-source');h.append(el('strong','Wikipedia：'+p.title),el('small',`${p.lang==='ja'?'日本語':'英語'}記事${manual?' ／ 選択済み':' ／ 城名・位置または識別子で照合'}${p.km!==null?' ／ 代表地点との差 約'+p.km.toFixed(1)+'km':''}`));const links=el('div',null,'wiki-links');addLink(links,'記事を開く ↗',articleUrl(p));if(p.revid)addLink(links,'参照した版 ↗',articleUrl(p,true));h.append(links);root.append(h);}
 async function historyView(root,c,p,signal,manual,mode='history'){articleHeader(root,p,manual);if(p.lead&&mode==='history'){const d=el('details',null,'wiki-extract');d.open=true;d.append(el('summary','記事の冒頭（Wikipediaからの抜粋）'),el('p',p.lead,'wiki-lead'));const attribution=el('div',null,'wiki-links');addLink(attribution,'Wikipediaの参照版 ↗',articleUrl(p,true));const histUrl=new URL(articleUrl(p));histUrl.searchParams.set('action','history');addLink(attribution,'執筆者・編集履歴 ↗',histUrl.href);addLink(attribution,'CC BY-SA 4.0 ↗',LICENSE);d.append(attribution);root.append(d);}note(root,'Wikipediaは参考資料です。既存の公式・学術資料とは分けて表示し、史実の確定や交通評価には自動採用しません。');const state=articleState(c,p);const status=el('p','記事の目次を取得中…','guide-note');root.append(status);try{if(!state.sections){const j=await api(WP[p.lang],{action:'parse',...(p.revid?{oldid:p.revid}:{pageid:p.pageid}),prop:'sections'},signal);state.sections=j.parse?.sections||[];}if(signal.aborted||!root.isConnected)return;status.remove();const relevant=mode==='traffic'?/(?:交通|アクセス|行き方|見学|利用案内|開館|transport|access|visit|opening)/i:mode==='museum'?/(?:博物館|資料館|展示|施設|観光|文化財|museum|exhibit|visitor|visit|collection)/i:null;const sections=state.sections.filter(x=>!relevant||relevant.test(clean(x.line)));if(sections.length){const list=el('details',null,'wiki-toc');list.open=true;list.append(el('summary',mode==='history'?'詳しい歴史・記事の目次':'関連する記事の節（参考）'));for(const x of sections.slice(0,60)){const u=new URL(articleUrl(p,true));u.hash=String(x.anchor||'');const line=clean(x.line);const item=el('details',null,'wiki-section');item.style.setProperty('--wiki-depth',String(Math.max(0,Math.min(3,(+x.toclevel||1)-1))));item.append(el('summary',line));const content=el('div',null,'wiki-section-body');addLink(content,'記事の該当箇所 ↗',u.href);item.append(content);let loaded=false,loading=false;item.addEventListener('toggle',async()=>{if(!item.open||loaded||loading||signal.aborted||!/^\d+$/.test(String(x.index)))return;loading=true;const st=el('p','本文を取得中…','guide-note');content.append(st);try{const j=await api(WP[p.lang],{action:'parse',...(p.revid?{oldid:p.revid}:{pageid:p.pageid}),section:x.index,prop:'text',disableeditsection:1},signal);if(signal.aborted||!content.isConnected)return;const t=document.createElement('template');t.innerHTML=String(j.parse?.text||'');t.content.querySelectorAll('script,style,link,meta,iframe,object,embed,figure,table,.reference,.reflist,.navbox,.mw-editsection,.hatnote,.metadata,.infobox,.mw-references-wrap,.noprint').forEach(n=>n.remove());let remaining=5000;for(const n of t.content.querySelectorAll('p,li,dd')){if(remaining<=0)break;if(n.closest('li,dd')!==n&&n.closest('li,dd'))continue;const text=n.textContent.trim();if(!text)continue;const part=text.slice(0,remaining);remaining-=part.length;content.append(el('p',part,'wiki-lead'));}if(remaining===5000)note(content,'読み取れる本文がありません。記事リンクから確認できます。');else if(remaining<=0)note(content,'表示文字数の上限に達しました。続きは記事の該当箇所をご覧ください。');const attr=el('div',null,'wiki-links');addLink(attr,'Wikipedia 執筆者・出典 ↗',articleUrl(p,true));addLink(attr,'CC BY-SA 4.0 ↗',LICENSE);content.append(attr);st.remove();loaded=true;}catch(e){if(!signal.aborted)st.textContent='本文を取得できませんでした。閉じて開き直すと再試行できます。';}finally{loading=false;}});list.append(item);}root.append(list);}else if(relevant)note(root,'記事の目次に該当する節は見つかりません。施設・交通の公式情報は別途ご確認ください。');}catch(e){if(!signal.aborted)status.textContent='目次を取得できません。上の記事リンクから確認してください。';}}
 async function galleryView(root,c,p,signal,manual,saved=null){
@@ -111,14 +116,30 @@ async function galleryView(root,c,p,signal,manual,saved=null){
  filter.onchange=paint;compare.addEventListener('toggle',()=>{if(compare.open){choices(oldSelect,'old');choices(newSelect,'new');drawCompare();}});async function next(){if(load.disabled||signal.aborted||!root.isConnected)return;load.disabled=true;status.textContent='画像と権利情報を取得中…';try{await morePhotos(s,signal);paint()}catch(e){if(!signal.aborted){status.textContent='画像取得に失敗。再試行できます。';load.hidden=false}}finally{load.disabled=false}}
  if(s.shown.size||s.done)paint();else await next();
  if(!saved&&!manual&&p&&strongMatch(p,c)&&!signal.aborted&&visiblePhotoAllowed(navigator,document.hidden)){try{const store=await caches.open(archiveName),known=await readGallery(c,store),rep=await readSavedPhoto(c,store),seen=new Set([rep?.f?.page,...known.map(f=>f.page)].filter(Boolean)),normal=known.filter(f=>!mapLike(f)&&!historicalKind(f)).length+(rep?1:0),dated=known.filter(f=>historicalKind(f)==='dated').length;const selected=[];for(const f of s.shown.values()){if(seen.has(f.page)||mapLike(f))continue;const old=historicalKind(f);if(old?selected.filter(x=>historicalKind(x)).length>=Math.max(0,2-dated):selected.filter(x=>!historicalKind(x)).length>=Math.max(0,6-normal))continue;selected.push(f);seen.add(f.page);}if(selected.length){status.textContent='不足画像 '+selected.length+'枚を端末に保存中…';const result=await Promise.allSettled(selected.map(f=>storePhotoRecord(c,f,'照合済み関連資料画像',store,signal)));if(!signal.aborted&&root.isConnected){const n=result.filter(x=>x.status==='fulfilled').length;status.textContent='画像 '+n+'枚を保存。'+(n<selected.length?'一部は再取得できます。':'オフラインでも利用できます。');}}}catch{if(!signal.aborted&&root.isConnected)status.textContent='画像の表示は維持しました。端末保存に失敗しました。';}}
+ if(saved)return rows=>{s.shown=new Map(rows.map(f=>[f.page,{...f,remoteSrc:f.src,src:f.data}]));paint();};
 }
 
 function stop(panel){for(const slot of panel.querySelectorAll?.('.ed-photo-cache-slot')||[])stopPreview(slot);const c=active.get(panel);if(c)c.abort();active.delete(panel);}
-function mount(panel,c,mode,{auto=true}={}){stop(panel);if(mode==='photos'){const saved=el('div',null,'ed-photo-cache-slot');panel.append(saved);preview(saved,c,{auto:false});}const section=el('section',null,'wiki-live');section.append(el('h3',mode==='photos'?'城の写真・関連画像':mode==='traffic'?'Wikipediaの交通参考情報':mode==='museum'?'Wikipediaの施設参考情報':'Wikipediaで歴史を深掘り'));const body=el('div',null,'wiki-body');const localGallery=el('div',null,'wiki-saved-gallery');if(mode==='photos')section.append(localGallery);section.append(body);panel.append(section);const control=new AbortController();active.set(panel,control);const signal=control.signal;foregroundMedia.add(signal);const dlg=panel.closest('dialog');if(dlg)dlg.addEventListener('close',()=>{if(active.get(panel)===control)stop(panel);},{once:true,signal});
+function mount(panel,c,mode,{auto=true}={}){stop(panel);if(mode==='photos'){const saved=el('div',null,'ed-photo-cache-slot');panel.append(saved);preview(saved,c,{auto:false});}const section=el('section',null,'wiki-live');section.append(el('h3',mode==='photos'?'城の写真・関連画像':mode==='traffic'?'Wikipediaの交通参考情報':mode==='museum'?'Wikipediaの施設参考情報':'Wikipediaで歴史を深掘り'));const body=el('div',null,'wiki-body');const localGallery=el('div',null,'wiki-saved-gallery');if(mode==='photos')section.append(localGallery);section.append(body);panel.append(section);const control=visibleController(section);active.set(panel,control);const signal=control.signal;foregroundMedia.add(signal);const dlg=panel.closest('dialog');if(dlg)dlg.addEventListener('close',()=>{if(active.get(panel)===control)stop(panel);},{once:true,signal});
 let started=false,loading=false;function reset(){body.replaceChildren();note(body,'開いている城のWikipedia・Wikimedia Commons資料を取得します。代表画像は情報更新・アップデート時に取得・保存します。歴史・交通などの記事本文は手動取得です。');const links=el('div',null,'wiki-links');addLink(links,'日本語版で検索 ↗',searchUrl(c));if(c.group===3)addLink(links,'英語版で検索 ↗',searchUrl(c,'en'));body.append(links);const b=btn(navigator.onLine===false?'通信回復後に読み込む':'オンラインで読み込む',()=>start());body.append(b);if(navigator.onLine===false)note(body,'オフライン中は新しい画像・記事を取得できません。保存済み写真と年代比較は通信なしで利用できます。');}
 async function display(p,manual){if(signal.aborted||!section.isConnected)return;body.replaceChildren();const change=btn('別の記事を選ぶ／検索する',()=>{selection.delete(keyOf(c));reset();if(!signal.aborted)start(true);});body.append(change);try{if(mode==='photos')await galleryView(body,c,p,signal,manual);else await historyView(body,c,p,signal,manual,mode);}catch(e){if(!signal.aborted)note(body,'通信に失敗しました。別の記事を選ぶか、再度開いてください。');}}
 async function start(forceChoice=false){if(signal.aborted||!section.isConnected||loading)return;started=true;loading=true;try{if(navigator.onLine===false){reset();return;}body.replaceChildren();note(body,'Wikipediaの記事を照合中…');try{const r=await resolve(c,signal);if(signal.aborted||!section.isConnected)return;if(r.chosen&&!forceChoice){await display(r.chosen,r.manual);return;}body.replaceChildren();note(body,r.candidates.length?'同名の城・位置のずれを避けるため、該当する記事を選択してください。':'記事を自動特定できませんでした。別の表記で検索できます。');for(const p of r.candidates){const item=el('article',null,'wiki-candidate');item.append(el('strong',p.title+'（'+p.lang+'）'));if(p.km!==null)note(item,'代表地点との差：約'+p.km.toFixed(1)+'km');if(p.lead)item.append(el('p',p.lead.slice(0,250)));addLink(item,'記事を確認 ↗',articleUrl(p));item.append(btn('この城の記事を使用',()=>{selection.set(keyOf(c),{lang:p.lang,pageid:p.pageid});display(p,true);}));body.append(item);}const label=el('label','Wikipediaの記事名を入力');const input=el('input');input.type='search';input.maxLength=180;input.placeholder=c.name;label.append(input);const lang=el('select');for(const [v,t] of [['ja','日本語'],['en','英語']]){const o=el('option',t);o.value=v;lang.append(o);}body.append(label,lang,btn('記事名で再検索',async()=>{const name=input.value.trim();if(!name)return;try{const a=await queryPages(lang.value,[name],c,signal);if(signal.aborted||!section.isConnected)return;const result=el('div',null,'wiki-candidate');if(!a.length){note(result,'該当記事がありません。');}else{const p=a[0];result.append(el('strong',p.title));if(p.lead)result.append(el('p',p.lead.slice(0,250)));if(p.km!==null)note(result,'代表地点との差：約'+p.km.toFixed(1)+'km');addLink(result,'記事を確認 ↗',articleUrl(p));result.append(btn('この記事を使用',()=>{selection.set(keyOf(c),{lang:p.lang,pageid:p.pageid});display(p,true);}));}body.append(result);}catch(e){if(!signal.aborted)note(body,'検索に失敗しました。再度お試しください。');}}));}catch(e){if(signal.aborted)return;reset();note(body,'通信またはAPIの制限により取得できませんでした。再試行できます。');}}finally{loading=false;}}
-reset();if(mode==='photos'){(async()=>{const [rows,r]=await Promise.all([readGallery(c),readSavedPhoto(c)]);if(signal.aborted||!section.isConnected)return;const all=new Map(rows.map(f=>[f.page,f]));if(r?.f)all.set(r.f.page,r.f);if(all.size){if(!started)body.replaceChildren();await galleryView(localGallery,c,null,signal,false,[...all.values()]);if(!started&&!signal.aborted&&navigator.onLine!==false)body.append(btn('オンラインでさらに画像を探す',()=>start()));}const normal=[...all.values()].filter(f=>!mapLike(f)&&!historicalKind(f)).length,old=[...all.values()].filter(f=>historicalKind(f)==='dated').length;if(!started&&auto&&(normal<6||old<2)&&previewAutomatic()&&visiblePhotoAllowed(navigator,document.hidden))await start();})().catch(()=>{});}}
+reset();if(mode==='photos'){
+ let updateLocal=null,revision=0,timer=null;
+ async function refreshLocal(initial=false){
+  const rev=++revision,[rows,r]=await Promise.all([readGallery(c),readSavedPhoto(c)]);if(rev!==revision||signal.aborted||!section.isConnected)return;
+  const all=new Map(rows.map(f=>[f.page,f]));if(r?.f)all.set(r.f.page,r.f);
+  if(all.size){
+   if(updateLocal)updateLocal([...all.values()]);
+   else{if(!started)body.replaceChildren();updateLocal=await galleryView(localGallery,c,null,signal,false,[...all.values()]);if(!started&&!signal.aborted&&navigator.onLine!==false)body.append(btn('オンラインでさらに画像を探す',()=>start()));}
+  }
+  const normal=[...all.values()].filter(f=>!mapLike(f)&&!historicalKind(f)).length,old=[...all.values()].filter(f=>historicalKind(f)==='dated').length;
+  if(initial&&!started&&auto&&(normal<6||old<2)&&previewAutomatic()&&visiblePhotoAllowed(navigator,document.hidden))await start();
+ }
+ document.addEventListener('castle-guide-photo-saved',e=>{if(e.detail?.id!==photoIdentity(c)||signal.aborted)return;clearTimeout(timer);timer=setTimeout(()=>refreshLocal().catch(()=>{}),250);},{signal});
+ signal.addEventListener('abort',()=>clearTimeout(timer),{once:true});
+ refreshLocal(true).catch(()=>{});
+}}
 
 /* CASTLE_EDITORIAL_PHOTOS_BEGIN: a bounded, opt-in, rights-checked primary image. */
 const previewActive=new WeakMap(),previewCache=new Map();
@@ -186,15 +207,20 @@ function validSavedPhoto(c,x){
 }
 async function readSavedPhoto(c,store){try{const cache=store||await caches.open(archiveName),r=await cache.match(imageKey(c));if(!r)return null;const x=await r.json();return validSavedPhoto(c,x)?x:null}catch{return null}}
 function photoPool(){const map=new Map();for(const c of [...(window.CASTLES||[]),...(window.CASTLE_PREMIUM_DATA||[])])if(c?.id&&c?.name&&!c.directory&&Number.isFinite(c.lat)&&Number.isFinite(c.lon))map.set(photoIdentity(c),c);return [...map.values()];}
-async function photoCount(pool){try{const s=await caches.open(archiveName),keys=new Set((await s.keys()).map(r=>r.url));return pool.filter(c=>keys.has(imageKey(c))).length}catch{return 0}}
-async function readState(store){try{const x=await (await store.match(archiveState)).json();if(Number.isInteger(x.cursor)&&x.cursor>=0&&x.attempts&&typeof x.attempts==='object'){if(x.repairRevision!==3){x.attempts={};x.mapChecks={};x.oldChecks={};x.cursor=0;x.repairRevision=3;}return x}}catch{}return {cursor:0,attempts:{},repairRevision:3};}
+async function photoCoverage(pool,store,keys){
+ const candidates=pool.filter(c=>keys.has(imageKey(c))),valid=new Set();let cursor=0;
+ const worker=async()=>{while(cursor<candidates.length){const c=candidates[cursor++];if(await readSavedPhoto(c,store))valid.add(imageKey(c));}};
+ await Promise.all(Array.from({length:Math.min(4,candidates.length)},worker));return valid;
+}
+async function photoCount(pool){try{const s=await caches.open(archiveName),keys=new Set((await s.keys()).map(r=>r.url));return (await photoCoverage(pool,s,keys)).size;}catch{return 0;}}
+async function readState(store){try{const x=await (await store.match(archiveState)).json();if(Number.isInteger(x.cursor)&&x.cursor>=0&&x.attempts&&typeof x.attempts==='object'){if(x.repairRevision!==4){x.attempts={};x.mapChecks={};x.oldChecks={};x.cursor=0;x.repairRevision=4;}return x}}catch{}return {cursor:0,attempts:{},repairRevision:4};}
 async function saveState(store,state){try{await store.put(archiveState,new Response(JSON.stringify(state),{headers:{'Content-Type':'application/json'}}))}catch{}}
 const imageTransfers=new Map();
 async function thumbnailTransfer(f,signal){
  const key=f.src,old=imageTransfers.get(key);if(old&&old.signal===signal)return old.promise;
  const promise=mediaRun(()=>thumbnailRaw(f,signal),signal,'image',mapLike(f)||historicalKind(f)?MAX_MAP_IMAGE:MAX_IMAGE);
  imageTransfers.set(key,{signal,promise});if(imageTransfers.size>16)imageTransfers.delete(imageTransfers.keys().next().value);
- try{return await promise;}catch(e){if(imageTransfers.get(key)?.promise===promise)imageTransfers.delete(key);throw e;}
+ try{return await promise;}finally{if(imageTransfers.get(key)?.promise===promise)imageTransfers.delete(key);}
 }
 async function thumbnailData(f,signal){
  let last=Error('No valid image URL');for(const src of photoURLs(f)){if(signal.aborted)throw Error('Cancelled');try{return await thumbnailTransfer({...f,src},signal);}catch(e){last=e;if(signal.aborted||photoRateLimited(e))throw e;}}
@@ -271,11 +297,13 @@ async function saveExtraPhotos(c,representative,known,store,signal,wanted,seed){
  // Prefer a documented older image, then a documented newer image, without guessing dates.
  const year=f=>Number(String(f.date||'').match(/^(\d{4})(?:$|[-/年])/)?.[1])||0;
  const ordered=[...candidates.filter(f=>year(f)>1000&&year(f)<1946),...candidates.filter(f=>year(f)>=2000&&year(f)<=new Date().getFullYear()),...candidates];
- const selected=[];for(const f of ordered){if(unique.has(f.page)||unique.size>=wanted)continue;selected.push(f);unique.add(f.page);if(unique.size>=wanted)break;}
- // Queue independent image transfers concurrently, but limit actual network operations globally.
- const saved=await Promise.allSettled(selected.map(f=>storePhotoRecord(c,f,'照合済み記事・関連資料の画像（城本体とは限りません）',store,signal)));
- const fail=saved.find(x=>x.status==='rejected');if(fail)throw fail.reason;
- return {added:saved.filter(x=>x.value===true).length,count:unique.size};
+ const available=[...new Map(ordered.filter(f=>!unique.has(f.page)).map(f=>[f.page,f])).values()];let added=0;
+ while(available.length&&unique.size<wanted&&!signal.aborted){
+  const selected=available.splice(0,Math.min(2,wanted-unique.size));
+  const saved=await Promise.allSettled(selected.map(f=>storePhotoRecord(c,f,'照合済み記事・関連資料の画像（城本体とは限りません）',store,signal)));
+  for(let i=0;i<saved.length;i++){const x=saved[i];if(x.status==='fulfilled'){unique.add(selected[i].page);if(x.value)added++;}else if(fatalPhotoError(x.reason,signal))throw x.reason;}
+ }
+ if(signal.aborted)throw Error('Cancelled');return {added,count:unique.size};
 }
 // Share the article/category inventory between historical and map discovery.
 const mediaInventories=new Map();
@@ -431,21 +459,40 @@ async function storePhotoRecord(c,f,kind,store,signal,representative=false,repla
  document.dispatchEvent(new CustomEvent('castle-guide-photo-saved',{detail:{id:x.id}}));
  return true;
 }
+// Attempt only verified alternatives from the same resolved article, without masking
+// rate limits, cancellation or exhausted storage. The existing representative stays
+// untouched until a replacement passes full download and decode validation.
+async function storeRepresentative(c,value,store,signal,replace=false,seed=null){
+ const seen=new Set();let last=Error('No verified representative image');
+ async function attempt(f,kind){
+  if(!f||seen.has(f.page)||seen.size>=4)return null;seen.add(f.page);
+  if(signal.aborted)throw Error('Cancelled');
+  try{const added=await storePhotoRecord(c,f,kind,store,signal,true,replace),record=await readSavedPhoto(c,store);if(!record)throw Error('Photo save failed');return {added,record};}
+  catch(e){if(fatalPhotoError(e,signal))throw e;last=e;return null;}
+ }
+ const first=await attempt(value?.f,value?.kind||'照合済み資料画像');if(first)return first;
+ let p=value?.p||seed?.p;
+ try{
+  if(!p||!strongMatch(p,c))p=(await resolve(c,signal,true,true)).chosen;
+  if(p&&strongMatch(p,c)){
+   const rows=await morePhotos(articleState(c,p),signal,12);
+   for(const f of rows){if(seen.size>=4)break;if(mapLike(f)||historicalKind(f))continue;const saved=await attempt(f,'照合済み記事・関連資料の画像（城本体とは限りません）');if(saved)return saved;}
+  }
+ }catch(e){if(fatalPhotoError(e,signal))throw e;last=e;}
+ throw last;
+}
 // Visible photos share the bounded network queue with bulk downloads.
 async function saveOneRepresentative(c,signal,force=false,onCandidate=()=>{}){
  if(!visiblePhotoAllowed(navigator,document.hidden,true))throw Error('Network unavailable');
  let store=null;try{store=await caches.open(archiveName);}catch{}
  if(!force&&store){const x=await readSavedPhoto(c,store);if(x)return {status:'saved',record:x};}
  if(force)previewCache.delete(keyOf(c)+':'+(qid(c)||c.name));
- let v=await representativePhoto(c,signal,false,null,false);
- for(let i=0;i<2&&v?.f;i++){
-  if(signal.aborted)throw Error('Cancelled');const kind=v.kind||'照合済み資料画像',f=v.f;
-  if(force)for(const src of photoURLs(f))imageTransfers.delete(src);
-  if(!store){onCandidate({kind,f});return {status:'online',record:{kind,f}};}
-  try{await storePhotoRecord(c,f,kind,store,signal,true,force);const x=await readSavedPhoto(c,store);if(x){initPhotoStatus().catch(()=>{});return {status:'saved',record:x};}throw Error('Photo save failed');}
-  catch(e){if(signal.aborted||photoRateLimited(e))throw e;if(i===0&&curatedPhoto(c)){previewCache.delete(keyOf(c)+':'+(qid(c)||c.name));const alternative=await representativePhoto(c,signal,false,null,true);if(alternative?.f&&alternative.f.page!==f.page){v=alternative;continue;}}onCandidate({kind,f});return {status:'online',record:{kind,f}};}
- }
- return {status:'missing'};
+ const v=await representativePhoto(c,signal,false,null,false);
+ if(signal.aborted)throw Error('Cancelled');if(!v?.f)return {status:'missing'};
+ const kind=v.kind||'照合済み資料画像';
+ if(store){try{const x=await storeRepresentative(c,v,store,signal,force);initPhotoStatus().catch(()=>{});return {status:'saved',record:x.record};}catch(e){if(signal.aborted||photoRateLimited(e))throw e;}}
+ // A cache/write failure need not prevent online viewing.
+ onCandidate({kind,f:v.f});return {status:'online',record:{kind,f:v.f}};
 }
 async function runTravelInfoSteps(steps,signal,report){
  return Promise.all(steps.map(async step=>{
@@ -479,14 +526,26 @@ function initOfflinePhotoPanel(){
  function receipt(){const x={at:Date.now(),message:result.textContent,research:$('travel-prep-research').textContent,sources:$('travel-prep-sources').textContent,photos:$('travel-prep-photos').textContent,history:$('travel-prep-history').textContent,update:$('travel-prep-update').textContent};if(validPrepReceipt(x)){try{localStorage.setItem(receiptKey,JSON.stringify(x))}catch{}$('travel-prep-last').textContent='前回の一括保存：'+pretty(x.at)+' ／ '+x.message;}}
  function drawMissing(){const q=normalized($('travel-prep-missing-search').value),list=$('travel-prep-missing-list');list.replaceChildren();const rows=missingRows.filter(c=>!q||normalized(c.name+' '+c.area).includes(q));$('travel-prep-missing-count').textContent=missingRows.length+'地点の代表画像が未保存（保存記録に基づく）。'+(q?' 検索結果 '+rows.length+'城。':'');for(const c of rows.slice(0,shown)){const line=el('div',null,'prep-missing-row');line.append(el('strong',c.name),el('small',c.area||''));list.append(line);}if(!rows.length)list.append(el('p',q?'一致する城はありません。':'選択範囲の未保存記録はありません。','detail-note'));$('travel-prep-missing-more').hidden=rows.length<=shown;}
  $('travel-prep-missing-search').oninput=()=>{shown=60;drawMissing();};$('travel-prep-missing-more').onclick=()=>{shown+=60;drawMissing();};
- function updateNetwork(){const n=travelPrepNetwork(navigator);$('travel-prep-network').textContent=n.text;go.disabled=!!job||!n.allow;}
+ function updateNetwork(){const n=travelPrepNetwork(navigator);const online=navigator.onLine!==false;$('travel-prep-network').textContent=online&&!n.allow?'アプリ本体は更新可能。写真・資料はWi-Fi接続時に取得します。':n.text;go.disabled=!!job||!online;go.textContent=online&&!n.allow?'アプリ本体を更新する':'更新・保存する';}
+ async function updateAppOnly(){
+  if(navigator.onLine===false){result.textContent='オフラインです。通信回復後に更新してください。';return;}
+  if(document.hidden){result.textContent='画面を表示してから更新してください。';return;}
+  if(!confirm('アプリ本体のみ更新します。写真・資料の通信は行いません。保存済み記録は維持します。続けますか？'))return;
+  const ctrl=new AbortController();job=ctrl;busy(true);bar.hidden=false;bar.max=1;bar.value=0;
+  const cancel=()=>ctrl.abort();window.addEventListener('offline',cancel,{once:true,signal:ctrl.signal});
+  try{const step=travelInfoSteps().find(s=>s.id==='update');if(!step)throw Error('更新機能の準備ができていません。再度お試しください。');
+   const [x]=await runTravelInfoSteps([step],ctrl.signal,(id,msg,finished)=>{$('travel-prep-update').textContent=msg;$('prep-live-status').textContent=msg;if(finished)bar.value=1;});
+   result.textContent=x?.status||'更新結果を確認できませんでした。';if(x?.ok&&x.reload&&!ctrl.signal.aborted)location.replace('./');
+  }catch(e){result.textContent='本体更新：'+String(e?.message||e)+'。保存済みデータは維持します。';}
+  finally{ctrl.abort();job=null;busy(false);}
+ }
  async function refreshReadiness(){updateNetwork();try{const x=await travelPrepStatus();if(x){$('travel-prep-app').textContent='アプリ本体：'+(x.app||'未確認');$('travel-prep-freshness').textContent='配信情報：'+pretty(x.research?.publishedAt)+' ／ 最終一括情報確認：'+pretty(x.research?.lastOK)+' ／ 公式出典収集：'+pretty(x.sources?.checkedAt);if(x.sources?.totals){const n=x.sources.totals;$('travel-prep-freshness').textContent+='（取得失敗 '+(n.unavailable||0)+'件、変更 '+(n.changed||0)+'件）';}}}catch{$('travel-prep-app').textContent='アプリ保存状況を確認できません。';}
  try{const e=await navigator.storage?.estimate?.();if(e&&Number.isFinite(e.quota)&&Number.isFinite(e.usage)){const mb=n=>(n/1048576).toFixed(1)+' MB';$('travel-prep-capacity').textContent='ブラウザの使用量：'+mb(e.usage)+' ／ 推定残り '+mb(Math.max(0,e.quota-e.usage))+'（端末全体の空き容量とは異なります）';}else $('travel-prep-capacity').textContent='この端末では保存容量の推定値を取得できません。';}catch{$('travel-prep-capacity').textContent='保存容量を確認できません。';}}
  const previous=readReceipt();if(previous){$('prep-live-status').textContent='前回：'+pretty(previous.at);$('travel-prep-last').textContent='前回の一括保存：'+pretty(previous.at)+' ／ '+previous.message;for(const k of ['research','sources','photos','history','update'])if(previous[k])$('travel-prep-'+k).textContent='前回：'+previous[k];}
- async function refresh(){const token=++refreshGeneration,selected=pool();$('offline-photo-area-label').hidden=scope.value!=='area';$('travel-prep-photo-controls').hidden=!include.checked&&!historyInclude.checked;$('offline-photo-target').textContent=selected.length+'地点を対象に更新'+(include.checked?'（写真・資料を保存）':'');updateNetwork();if(!include.checked)return;status.textContent='写真の保存記録を確認中…';try{const s=await caches.open(archiveName),keys=new Set((await s.keys()).map(r=>r.url));if(token!==refreshGeneration)return;missingRows=selected.filter(c=>!keys.has(imageKey(c)));const n=selected.length-missingRows.length;const gallery=[...keys].filter(k=>k.startsWith(new URL('__castle_saved_gallery__/',archiveBase).href)).length;status.textContent='写真保存済み '+n+' / '+selected.length+'地点';$('prep-stored-detail').textContent='追加写真・案内図・歴史資料画像：端末全体で '+gallery+'枚';shown=60;drawMissing();}catch{if(token===refreshGeneration){status.textContent='写真の保存状況を確認できません。';missingRows=[];$('travel-prep-missing-count').textContent='保存状態は未確認です。';$('travel-prep-missing-list').replaceChildren();$('travel-prep-missing-more').hidden=true;}}}
+ async function refresh(){const token=++refreshGeneration,selected=pool();$('offline-photo-area-label').hidden=scope.value!=='area';$('travel-prep-photo-controls').hidden=!include.checked&&!historyInclude.checked;$('offline-photo-target').textContent=selected.length+'地点を対象に更新'+(include.checked?'（写真・資料を保存）':'');updateNetwork();if(!include.checked)return;status.textContent='写真の保存記録を確認中…';try{const s=await caches.open(archiveName),keys=new Set((await s.keys()).map(r=>r.url));const valid=await photoCoverage(selected,s,keys);if(token!==refreshGeneration)return;missingRows=selected.filter(c=>!valid.has(imageKey(c)));const n=selected.length-missingRows.length;const gallery=[...keys].filter(k=>k.startsWith(new URL('__castle_saved_gallery__/',archiveBase).href)).length;status.textContent='写真保存済み '+n+' / '+selected.length+'地点';$('prep-stored-detail').textContent='追加写真・案内図・歴史資料画像の保存記録：端末全体で '+gallery+'件';shown=60;drawMissing();}catch{if(token===refreshGeneration){status.textContent='写真の保存状況を確認できません。';missingRows=[];$('travel-prep-missing-count').textContent='保存状態は未確認です。';$('travel-prep-missing-list').replaceChildren();$('travel-prep-missing-more').hidden=true;}}}
  function busy(on){scope.disabled=on;area.disabled=on;include.disabled=on;historyInclude.disabled=on;related.disabled=on;depth.disabled=on;mapInclude.disabled=on;oldInclude.disabled=on;stop.hidden=!on;updateNetwork();}
  go.onclick=async()=>{
-  if(job||starting)return;starting=true;try{if(autoPhotoController){autoPhotoController.abort();for(let i=0;i<40&&photoBusy;i++)await new Promise(r=>setTimeout(r,100));}if(job)return;if(photoBusy){result.textContent='別の写真取得が実行中です。';return;}
+  if(job||starting)return;starting=true;try{if(!travelPrepNetwork(navigator).allow){await updateAppOnly();return;}if(autoPhotoController){autoPhotoController.abort();for(let i=0;i<40&&photoBusy;i++)await new Promise(r=>setTimeout(r,100));}if(job)return;if(photoBusy){result.textContent='別の写真取得が実行中です。';return;}
   if(!photoAllowed(true,photoMode(),navigator,document.hidden)){result.textContent='通信状態・データ節約設定を確認してください。Wi-Fi推奨です。';return;}
   const selected=pool(),targets=include.checked?selected:[],wanted=Number(depth.value)||1,mapsOn=include.checked&&mapInclude.checked,oldOn=include.checked&&oldInclude.checked;poolIds=new Set(selected.map(c=>String(c.id)));const historyKeys=historyInclude.checked?historySelection():new Set();
   const approved=resumeApproved;resumeApproved=false;if(!approved&&!confirm('アプリ本体と最新配信情報を更新します。'+(targets.length?' 写真：'+targets.length+'地点・各最大'+wanted+'枚。'+(mapsOn?' 案内図も取得。':'')+(oldOn?' 昔の写真・資料も取得。':''):'')+(historyInclude.checked?' 歴史資料も取得（最大200件／回）。':'')+' Wi-Fi接続と未保存の編集がないことを確認してください。新版があれば保存完了後に開き直します。'))return;
@@ -503,6 +562,7 @@ function initOfflinePhotoPanel(){
    result.textContent='';$('prep-live-status').textContent='最新情報・資料を取得中…';const startedAt=Date.now(),startStats=window.CASTLE_MEDIA_NETWORK.stats();let savedLive=0,lastPaint=0;const live=()=>{const now=Date.now();if(now-lastPaint<250)return;lastPaint=now;const stats=window.CASTLE_MEDIA_NETWORK.stats(),seconds=Math.max(1,(now-startedAt)/1000);$('prep-live-status').textContent='確認 '+done+'/'+targets.length+'地点 ／ 新規画像 '+savedLive+'枚 ／ '+((stats.bytes-startStats.bytes)/1048576).toFixed(1)+' MB'+(seconds>=10?' ／ '+Math.round(savedLive*60/seconds)+'枚/分':'');$('prep-transfer-detail').textContent='API '+(stats.api-startStats.api)+'回 ／ 画像通信 '+(stats.image-startStats.image)+'回 ／ 重複照合省略 '+(stats.merged-startStats.merged)+'件';};document.addEventListener('castle-guide-photo-saved',()=>{savedLive++;live();},{signal:ctrl.signal});const ticker=setInterval(live,1000);ctrl.signal.addEventListener('abort',()=>clearInterval(ticker),{once:true});
    // Install the new downloader before starting large downloads with an obsolete version.
    const updateStep=steps.find(s=>s.id==='update'),updateResult=updateStep?await runTravelInfoSteps([updateStep],ctrl.signal,report):[];
+   if(!updateResult[0]?.ok){result.textContent=updateResult[0]?.status||'アプリ更新を開始できませんでした。';$('prep-live-status').textContent=result.textContent;return;}
    if(updateResult[0]?.ok&&updateResult[0].reload&&!ctrl.signal.aborted){reload=true;reloadVersion=updateResult[0].version||'';result.textContent='新版を適用してから画像・資料の取得を続けます。';return;}
    const tasks=steps.filter(s=>s.id!=='update');
    if(historyOn)tasks.push({id:'history',run:(signal,onProgress)=>window.CASTLE_HISTORY_LIBRARY?.syncPack({keys:historyKeys,signal,onProgress,limit:200})});
@@ -539,7 +599,7 @@ function initOfflinePhotoPanel(){
       try{
        rep=await readSavedPhoto(c,store);if(rep){existing++;counted=true;}
        else if(Number.isFinite(state.attempts[id])&&now-state.attempts[id]<RETRY){missing++;deferred++;}
-       else{const seed=seeds.get(id);const v=seed?.f?seed:await representativePhoto(c,ctrl.signal,true,seed);if(ctrl.signal.aborted)return;if(v?.f){if(v.p&&seed)seed.p=v.p;await storePhotoRecord(c,v.f,v.kind||'照合済み資料画像',store,ctrl.signal,true);rep={f:v.f};saved++;counted=true;}else{missing++;state.attempts[id]=Date.now();}}
+       else{const seed=seeds.get(id);const v=seed?.f?seed:await representativePhoto(c,ctrl.signal,true,seed);if(ctrl.signal.aborted)return;if(v?.f){if(v.p&&seed)seed.p=v.p;const x=await storeRepresentative(c,v,store,ctrl.signal,false,seed);rep=x.record;if(x.added)saved++;else existing++;counted=true;}else{missing++;state.attempts[id]=Date.now();}}
        const known=mapsOn||oldOn||wanted>1?await readGallery(c,store,gIndex.get(galleryPrefix(c))||[]):[];const seed=seeds.get(id)||{},needMaps=mapsOn&&known.filter(mapLike).length<2&&!(state.mapChecks[id]?.at&&now-state.mapChecks[id].at<RETRY),needOld=oldOn&&known.filter(f=>historicalKind(f)==='dated').length<2&&!(state.oldChecks[id]?.at&&now-state.oldChecks[id].at<RETRY),needExtra=rep&&wanted>1&&new Set([rep.f.page,...known.filter(f=>!mapLike(f)&&!historicalKind(f)).map(f=>f.page)]).size<wanted;if(needMaps||needOld||needExtra)seed.resolvedArticle=seed.p||(await resolve(c,ctrl.signal,true)).chosen;else seed.resolvedArticle=null;
        // Independent image categories can share inventory and metadata in the same batch.
        const jobs=[];
@@ -574,7 +634,7 @@ function initOfflinePhotoPanel(){
  };
  stop.onclick=()=>job?.abort();scope.onchange=area.onchange=include.onchange=historyInclude.onchange=related.onchange=depth.onchange=mapInclude.onchange=oldInclude.onchange=()=>{savePrefs();refresh();};$('offline-photo-check').onclick=()=>{refresh();refreshReadiness();};refreshTravelPrep=()=>{refresh();refreshReadiness();};for(const ev of ['online','offline'])window.addEventListener(ev,updateNetwork);(navigator.connection||navigator.mozConnection||navigator.webkitConnection)?.addEventListener?.('change',updateNetwork);
  root.closest('dialog')?.addEventListener('close',()=>job?.abort());document.addEventListener('visibilitychange',()=>{if(document.hidden)job?.abort();else if(root.closest('dialog')?.open)refreshTravelPrep();});
- startUnifiedUpdate=()=>{if(job||starting||resumeApproved)return;include.checked=true;mapInclude.checked=true;oldInclude.checked=true;historyInclude.checked=true;savePrefs();$('unified-sync-open')?.click();refresh();go.click();};if(pendingUnified){pendingUnified=false;queueMicrotask(()=>startUnifiedUpdate());}
+ startUnifiedUpdate=()=>{if(job||starting||resumeApproved)return;$('unified-sync-open')?.click();refresh();if(navigator.onLine===false){result.textContent='オフラインです。通信回復後に更新してください。';return;}go.onclick();};if(pendingUnified){pendingUnified=false;queueMicrotask(()=>startUnifiedUpdate());}
  updateNetwork();try{const marker=sessionStorage.getItem('castle-unified-sync-return');if(marker){sessionStorage.removeItem('castle-unified-sync-return');$('unified-sync-open')?.click();if(marker!=='1'){if(resumePhotoUpdate(marker,document.querySelector('meta[name="castle-version"]')?.content,Date.now())&&photoAllowed(true,photoMode(),navigator,document.hidden)){resumeApproved=true;queueMicrotask(()=>{if(!job)go.click();});}}}}catch{}
 }
 async function syncPhotos({manual=false,mode=photoMode()}={}){
@@ -594,7 +654,7 @@ async function syncPhotos({manual=false,mode=photoMode()}={}){
   const seeds=await prefetchPhotoBatch(batch,signal);let cursor=0;const worker=async()=>{while(!signal.aborted&&cursor<batch.length){
    const c=batch[cursor++],id=photoIdentity(c);let completed=false,missing=false;
    try{const seed=seeds.get(id),value=seed?.f?seed:await representativePhoto(c,signal,true,seed);if(signal.aborted)return;
-    if(value?.f){if(await storePhotoRecord(c,value.f,value.kind||'照合済み資料画像',store,signal,true,true))saved++;}
+    if(value?.f){const x=await storeRepresentative(c,value,store,signal,true,seed);if(x.added)saved++;}
     completed=true;missing=!value?.f;
    }catch(e){if(!signal.aborted){attempted++;if(/429|503|maxlag|ratelimited/i.test(String(e?.message)))ctrl.abort();}}
    if(completed){attempted++;if(missing)state.attempts[id]=Date.now();else delete state.attempts[id];photoStatus('画像：'+saved+'枚保存（'+attempted+' / '+batch.length+'件確認）');}
