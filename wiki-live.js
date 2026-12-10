@@ -839,15 +839,18 @@ async function studyPhoto(root,names){
  for(const c of pool.slice(0,6)){if(!root.isConnected)return;const x=await readSavedPhoto(c,store);if(!root.isConnected)return;if(!x?.f)continue;root.replaceChildren(el('p','関連する史跡：'+c.name+'（保存済み画像・当時の姿とは限りません）','guide-note'));showPhoto(root,{...x.f,remoteSrc:x.f.src,src:x.f.data});return;}if(pool.length&&root.isConnected){root.replaceChildren(el('p','関連する史跡：'+pool[0].name+'（当時の姿とは限りません）','guide-note'));preview(root,pool[0]);}
 }
 
-async function lecturePhoto(root,names,record=null,ordinal=0){
+async function lecturePhoto(root,names,record=null,ordinal=0,{signal,auto=false}={}){
  if(!root?.isConnected)return false;const all=[...(window.CASTLES||[]),...(window.CASTLE_PREMIUM_DATA||[]),...(window.CASTLE_DIRECTORY_DATA||[]),...(window.CASTLE_MUSEUM_LAYER?.catalogue?.()||[])],pool=[];
  if(record?.id!=null&&record.name){const exact=all.find(c=>String(c.id)===String(record.id)&&normalized(c.name)===normalized(record.name)&&(!record.area||normalized(c.area)===normalized(record.area)));if(exact)pool.push(exact)}
  for(const name of names||[]){const matches=[...new Map(all.filter(c=>c?.id!=null&&normalized(c.name)===normalized(name)).map(c=>[photoIdentity(c),c])).values()];if(matches.length===1&&!pool.some(x=>photoIdentity(x)===photoIdentity(matches[0])))pool.push(matches[0])}
- if(!pool.length)return false;let store;try{store=await caches.open(archiveName)}catch{return false}
- for(let j=0;j<pool.length;j++){if(!root.isConnected)return false;const c=pool[(Math.max(0,ordinal|0)+j)%pool.length],found=await readSavedPhoto(c,store);if(!found?.f||!/^data:image\//.test(found.f.data||""))continue;const f=found.f;if(!root.isConnected)return false;
+ if(!pool.length||signal?.aborted)return false;let store;try{store=await caches.open(archiveName)}catch{return false}
+ const live=()=>root.isConnected&&!signal?.aborted;
+ for(let j=0;j<pool.length;j++){if(!live())return false;const c=pool[(Math.max(0,ordinal|0)+j)%pool.length];let found=await readSavedPhoto(c,store);
+  if(!found&&auto&&signal&&previewAutomatic()&&photoAllowed(true,"manual",navigator,document.hidden)){try{const v=await boundedPrep(signal,30000,s=>saveOneRepresentative(c,s,false));if(v.status==="saved")found=v.record}catch{}}
+  if(!live())return false;const gallery=await readGallery(c,store),choices=[...new Map([found?.f,...gallery].filter(x=>x&&/^data:image\//.test(x.data||"")&&!mapLike(x)).map(x=>[x.page,x])).values()];if(!choices.length)continue;const f=choices[Math.max(0,ordinal|0)%choices.length];if(!live())return false;
   const figure=el('figure',null,'hl-lecture-photo'),img=el('img');img.alt=f.title||c.name;img.decoding='async';const cap=el('figcaption');cap.append(el('strong',c.name+'｜'+(f.title||'保存画像')),el('small',mapLike(f)?'案内図・古地図':historicalKind(f)==='dated'?'昔の資料・原典 '+originalYear(f)+'年':'制作・撮影年代未確認／当時の姿とは限りません。'));
   const credit=el('details');credit.append(el('summary','画像の出典・利用条件'));if(f.author)credit.append(el('p','著作者：'+f.author));if(f.credit&&f.credit!==f.author)credit.append(el('p','提供：'+f.credit));if(f.date)credit.append(el('p','制作・撮影日：'+f.date));if(f.caption&&f.caption!==f.title)credit.append(el('p',f.caption));if(f.license)credit.append(el('p',f.license));addLink(credit,'画像の原典',f.page);if(f.licenseUrl)addLink(credit,'利用条件',f.licenseUrl,['creativecommons.org','www.creativecommons.org']);cap.append(credit);figure.append(img,cap);root.replaceChildren(figure);
-  const ok=await new Promise(resolve=>{let t=setTimeout(()=>resolve(false),4500);img.onload=()=>{clearTimeout(t);resolve(true)};img.onerror=()=>{clearTimeout(t);resolve(false)};img.src=f.data;if(img.complete){clearTimeout(t);resolve(img.naturalWidth>0)}});if(ok)return true;
+  const ok=await new Promise(resolve=>{let t=setTimeout(()=>resolve(false),4500);img.onload=()=>{clearTimeout(t);resolve(true)};img.onerror=()=>{clearTimeout(t);resolve(false)};img.src=f.data;if(img.complete&&img.naturalWidth>0){clearTimeout(t);resolve(true)}});if(ok&&live())return true;
  }return false;
 }
 

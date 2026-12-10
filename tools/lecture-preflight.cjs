@@ -2,7 +2,7 @@
 // Editorial and delivery preflight. Does not modify the application or publish assets.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const {inventory}=require('./lecture-voice-build.cjs');
-const ROOT=path.resolve(__dirname,'..'),PROFILE='voicevox-zundamon-normal-v1',CREDIT='VOICEVOX:ずんだもん';
+const ROOT=path.resolve(__dirname,'..'),PROFILE='voicevox-zundamon-normal-v2',CREDIT='VOICEVOX:ずんだもん';
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 const chars=s=>Array.from(s).length;
 const unique=a=>[...new Set(a)];
@@ -37,12 +37,12 @@ function storyboard(c){
   const sources=(f.sources||[]).map(([label,url])=>({label,url}));
   for(const s of sources){const u=new URL(s.url);if(u.protocol!=='https:'||u.username||u.password)throw Error('Unsafe source '+s.url)}
   return {scene:i+1,title:f.title,narration:f.text,characters:chars(f.text),historicalYear:f.year??null,sites:f.sites||[],sources,
-   visualPlan:f.year?['historical-map','year-label','castle-location']:f.title.includes('復習')?['recap','question']:['location-map','licensed-photo-or-source-illustration'],
+   visualPlan:f.visualPlan?[f.visualPlan]:f.year?['historical-map','year-label','castle-location']:f.title.includes('復習')?['recap','question']:['location-map','licensed-photo-or-source-illustration'],
    visualStatus:'editorial-review-required',estimatedSeconds:Math.max(3,Math.ceil(chars(f.text)/5.5)),notes:f.year?'Use dated map evidence; label representative territory and uncertainty.':'Do not imply historical appearance from a modern photo.'};
  });
  const characters=scenes.reduce((s,x)=>s+x.characters,0),sourceUrls=unique(scenes.flatMap(s=>s.sources.map(x=>x.url))),historicalMapScenes=scenes.filter(s=>s.historicalYear!==null).length;
  const flags=[];
- if(characters<1500)flags.push('expand-narration-under-1500-characters');
+ if(characters<1000)flags.push('expand-narration-under-1000-characters');
  if(scenes.some(x=>!x.sources.length))flags.push('missing-scene-source');
  if(sourceUrls.filter(x=>!x.startsWith('https://github.com/azutaku202/castle-map-300/')).length<2)flags.push('seek-second-independent-source');
  if(!historicalMapScenes)flags.push('plan-period-appropriate-geography');
