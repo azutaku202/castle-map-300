@@ -1022,6 +1022,327 @@ function compile(seed,env,castles){
       33
     ]
   },
+  "36": {
+    "layout": "groups",
+    "history": [
+      "柴田勝豊",
+      "安井家清",
+      "青山氏・今村氏",
+      "本多氏",
+      "有馬氏"
+    ],
+    "structure": [
+      "望楼型天守",
+      "外観二重・内部三階",
+      "石製瓦",
+      "石垣"
+    ],
+    "present": [
+      "現存｜天守",
+      "1948年｜地震で倒壊",
+      "1955年｜修復",
+      "調査｜築城年代"
+    ]
+  },
+  "37": {
+    "layout": "groups",
+    "history": [
+      "朝倉孝景",
+      "氏景・貞景",
+      "四代孝景",
+      "朝倉義景",
+      "織田政権"
+    ],
+    "structure": [
+      "上城戸・下城戸",
+      "一乗谷川",
+      "朝倉館・庭園",
+      "家臣屋敷・町屋",
+      "一乗城山"
+    ],
+    "present": [
+      "遺構｜朝倉館跡・庭園",
+      "復原｜町並",
+      "展示｜博物館"
+    ]
+  },
+  "38": {
+    "layout": "stepped",
+    "history": [
+      "遠山氏",
+      "秋山信友・おつやの方（伝承）",
+      "織田方・森氏",
+      "松平氏・丹羽氏"
+    ],
+    "structure": [
+      "山上の本丸・曲輪",
+      "六段壁",
+      "井戸跡",
+      "山麓の藩主邸"
+    ],
+    "present": [
+      "遺構｜六段壁・本丸跡",
+      "資料｜岩村歴史資料館",
+      "城下町"
+    ]
+  },
+  "39": {
+    "layout": "stepped",
+    "history": [
+      "斎藤道三・義龍・龍興",
+      "織田信長（1567年）",
+      "織田信忠",
+      "後続城主",
+      "織田秀信（1600年）"
+    ],
+    "structure": [
+      "山頂の城郭・石垣",
+      "山麓居館",
+      "巨石・庭園",
+      "城下町"
+    ],
+    "present": [
+      "復興｜天守（1956年）",
+      "遺構｜山頂の石垣・山麓居館跡"
+    ]
+  },
+  "40": {
+    "layout": "groups",
+    "history": [
+      "後北条氏",
+      "松田康長",
+      "1590年｜豊臣政権による小田原攻め"
+    ],
+    "structure": [
+      "本丸・二の丸",
+      "西の丸",
+      "岱崎出丸",
+      "障子堀",
+      "畝堀"
+    ],
+    "present": [
+      "遺構｜土塁・堀",
+      "保護整備｜芝生"
+    ]
+  },
+  "41": {
+    "layout": "nested",
+    "history": [
+      "今川氏",
+      "徳川家康",
+      "中村一氏",
+      "内藤氏",
+      "大御所家康",
+      "徳川一門・城代"
+    ],
+    "structure": [
+      "三重の堀",
+      "本丸・天守台",
+      "二の丸",
+      "三の丸",
+      "東御門・巽櫓"
+    ],
+    "present": [
+      "遺構｜堀・石垣・天守台",
+      "復元｜巽櫓・東御門"
+    ],
+    "related": [
+      21
+    ]
+  },
+  "42": {
+    "layout": "stepped",
+    "history": [
+      "朝比奈氏・今川氏",
+      "徳川方",
+      "山内一豊（1590年）",
+      "譜代諸家",
+      "太田氏"
+    ],
+    "structure": [
+      "城山・本丸",
+      "二の丸・御殿",
+      "天守",
+      "逆川・城下町"
+    ],
+    "present": [
+      "現存｜二の丸御殿",
+      "木造復元｜天守（1994年）"
+    ]
+  },
+  "43": {
+    "layout": "stepped",
+    "history": [
+      "織田氏",
+      "池田恒興",
+      "豊臣政権期",
+      "徳川政権期",
+      "成瀬家"
+    ],
+    "structure": [
+      "木曽川の断崖",
+      "本丸",
+      "南の曲輪群",
+      "天守（三重四階・地下二階）"
+    ],
+    "present": [
+      "現存｜国宝天守",
+      "遺構｜石垣・空堀・旧曲輪"
+    ]
+  },
+  "44": {
+    "layout": "groups",
+    "history": [
+      "尾張徳川家",
+      "義直",
+      "宗春",
+      "宗睦",
+      "慶勝"
+    ],
+    "structure": [
+      "本丸・大小天守",
+      "本丸御殿",
+      "二之丸",
+      "西之丸",
+      "御深井丸"
+    ],
+    "present": [
+      "1945年｜天守・御殿焼失",
+      "再建｜天守（1959年）",
+      "復元｜本丸御殿（2018年）",
+      "現存｜隅櫓"
+    ]
+  },
+  "45": {
+    "layout": "groups",
+    "history": [
+      "松平清康・広忠",
+      "今川方",
+      "徳川家康",
+      "田中吉政",
+      "本多・水野・松平諸家"
+    ],
+    "structure": [
+      "本丸・二の丸",
+      "堀・石垣",
+      "乙川・伊賀川",
+      "総構"
+    ],
+    "present": [
+      "遺構｜堀・石垣・総構",
+      "復興｜天守（1959年）"
+    ]
+  },
+  "46": {
+    "layout": "groups",
+    "history": [
+      "今川方・松平方",
+      "武田方（1571年）",
+      "徳川方（1573年）",
+      "奥平氏"
+    ],
+    "structure": [
+      "豊川・宇連川",
+      "河岸段丘",
+      "本丸・帯郭",
+      "内堀・土塁"
+    ],
+    "present": [
+      "遺構｜土塁・堀・本丸跡",
+      "資料｜長篠城址史跡保存館・設楽原歴史資料館"
+    ],
+    "related": [
+      45
+    ]
+  },
+  "47": {
+    "layout": "groups",
+    "history": [
+      "筒井定次（1585年）",
+      "藤堂高虎（1608年）",
+      "城代による管理"
+    ],
+    "structure": [
+      "筒井期の本丸",
+      "藤堂期の拡張",
+      "高石垣",
+      "城代屋敷"
+    ],
+    "present": [
+      "遺構｜高石垣",
+      "復興｜木造天守（1935年）",
+      "遺構｜城代屋敷跡"
+    ]
+  },
+  "48": {
+    "layout": "groups",
+    "history": [
+      "蒲生氏郷（1588年）",
+      "服部氏",
+      "古田氏",
+      "紀州藩領（1619年）"
+    ],
+    "structure": [
+      "本丸・二の丸",
+      "きたい丸",
+      "隠居丸",
+      "三の丸",
+      "土居・水堀"
+    ],
+    "present": [
+      "遺構｜石垣・曲輪",
+      "現存｜御城番屋敷"
+    ]
+  },
+  "49": {
+    "layout": "groups",
+    "history": [
+      "浅井亮政",
+      "浅井久政",
+      "浅井長政",
+      "1570年｜姉川",
+      "1573年｜落城"
+    ],
+    "structure": [
+      "小谷山の尾根・谷",
+      "本丸",
+      "山王丸",
+      "大嶽",
+      "清水谷"
+    ],
+    "present": [
+      "遺構｜曲輪・土塁・石垣",
+      "資料｜小谷城戦国歴史資料館"
+    ],
+    "related": [
+      51
+    ]
+  },
+  "50": {
+    "layout": "groups",
+    "history": [
+      "井伊直政",
+      "井伊直継",
+      "井伊直孝",
+      "井伊家歴代",
+      "井伊直弼"
+    ],
+    "structure": [
+      "彦根山",
+      "三重の堀",
+      "天秤櫓",
+      "三重天守",
+      "表御殿"
+    ],
+    "present": [
+      "現存｜国宝天守・櫓",
+      "復元｜表御殿",
+      "庭園｜玄宮園"
+    ],
+    "related": [
+      49
+    ]
+  },
   "51": {
     "history": [
       "織田信長（1576年築城開始）",
@@ -1071,6 +1392,74 @@ function compile(seed,env,castles){
       [
         "天主"
       ]
+    ]
+  },
+  "52": {
+    "layout": "groups",
+    "history": [
+      "六角定頼",
+      "六角承禎（義賢）",
+      "六角義治",
+      "1568年｜織田氏進出"
+    ],
+    "structure": [
+      "伝本丸",
+      "伝平井丸",
+      "伝池田丸",
+      "石塁",
+      "寺院遺構"
+    ],
+    "present": [
+      "遺構｜石垣・曲輪",
+      "関連｜観音正寺",
+      "推定施設は推定と表示"
+    ],
+    "related": [
+      51
+    ]
+  },
+  "54": {
+    "layout": "groups",
+    "history": [
+      "豊臣秀吉",
+      "豊臣秀頼",
+      "1615年｜落城",
+      "1620年｜徳川再築",
+      "幕府直轄"
+    ],
+    "structure": [
+      "徳川期の堀・石垣",
+      "地中の豊臣期石垣",
+      "天守台",
+      "昭和の再建天守"
+    ],
+    "present": [
+      "遺構｜地上の徳川期石垣",
+      "再建｜天守（1931年）",
+      "展示｜豊臣石垣館（2025年）"
+    ],
+    "related": [
+      59
+    ]
+  },
+  "59": {
+    "layout": "groups",
+    "history": [
+      "池田輝政（1600年）",
+      "本多忠政（1617年）",
+      "後続城主"
+    ],
+    "structure": [
+      "大天守（五重六階）",
+      "三つの小天守",
+      "渡櫓",
+      "西の丸",
+      "堀"
+    ],
+    "present": [
+      "現存｜天守群・西の丸",
+      "保存修理",
+      "世界遺産"
     ]
   },
   "66": {
@@ -1292,6 +1681,28 @@ function compile(seed,env,castles){
       ]
     ]
   },
+  "92": {
+    "layout": "groups",
+    "history": [
+      "加藤清正",
+      "加藤忠広",
+      "細川忠利",
+      "細川家",
+      "1877年｜西南戦争"
+    ],
+    "structure": [
+      "大小天守",
+      "本丸・二の丸",
+      "宇土櫓",
+      "時代別の石垣"
+    ],
+    "present": [
+      "再建｜天守（1960年）",
+      "2016年｜地震被害",
+      "2021年｜天守復旧",
+      "保存修理｜宇土櫓"
+    ]
+  },
   "95": {
     "history": [
       "志賀氏",
@@ -1335,6 +1746,32 @@ function compile(seed,env,castles){
         "大手門"
       ]
     ]
+  },
+  "100": {
+    "layout": "groups",
+    "history": [
+      "第一尚氏",
+      "第二尚氏",
+      "1609年｜薩摩侵攻",
+      "1879年｜沖縄県設置"
+    ],
+    "structure": [
+      "内郭・外郭",
+      "御庭・正殿",
+      "北殿・南殿",
+      "御内原",
+      "京の内"
+    ],
+    "present": [
+      "1945年｜焼失",
+      "1992年｜復元",
+      "2019年｜火災",
+      "2026年｜正殿の復元"
+    ],
+    "related": [
+      98,
+      99
+    ]
   }
 };
  function applyAuthored(result,source){
@@ -1353,10 +1790,11 @@ function compile(seed,env,castles){
     const history=/歴代|城主|歴史の転換点/.test(title),structure=/構造|縄張り/.test(title),present=/現在|現存/.test(title);
     const chapter=history?'history':structure?'structure':present?'present':null;
     const labels=chapter&&v[chapter]||[];
+    const atlas=(source.visualAtlas||[]).filter(r=>Number(r.number)===num&&(r.kind==='timeline'?(r.scene===5?'present':'history'):'structure')===chapter).map(r=>({...r}));
     const dateEvents=[...s.narration.matchAll(/(?:^|[^0-9])([1-9][0-9]{2,3})年/g)].map(m=>Number(m[1]));
-    const mapEvents=(history||/築城/.test(title))?[...new Set([...(v.years||[]),...dateEvents])].filter(y=>y>=1467&&y<=1615&&s.narration.includes(String(y)+'年')):[];
+    const mapEvents=(history||/築城/.test(title))&&num!==1&&num!==2&&num!==3&&num<98?[...new Set([...(v.years||[]),...dateEvents])].filter(y=>y>=1467&&y<=1615&&s.narration.includes(String(y)+'年')):[];
     for(const y of mapEvents)years.add(y);
-    return {title,text:s.narration,sites:[old.name],sources:s.sources.map(u=>['この場面の参照資料',u]),visual:present?'photo':structure||history?'study':'location',focus:[num,...(i===0||i===1?v.related||[]:[])],relatedNames:i===0||i===1||i===lesson.scenes.length-1?v.relatedNames||[]:[],visualPlan:s.visualPlan||'',plannedStart:s.startSeconds,plannedEnd:s.endSeconds,mapEvents,dateEvents:[...new Set(dateEvents)],studyCard:labels.length?{type:chapter,labels,layout:chapter==='structure'?(v.layout||'groups'):'cards',direction:v.direction||'',keywords:chapter==='structure'?(v.keywords||[]):[]}:null};
+    return {title,text:s.narration,sites:[old.name],sources:s.sources.map(u=>['この場面の参照資料',u]),visual:present?'photo':structure||history?'study':'location',focus:[num,...(i===0||i===1?v.related||[]:[])],relatedNames:i===0||i===1||i===lesson.scenes.length-1?v.relatedNames||[]:[],visualPlan:s.visualPlan||'',...(atlas.length?{atlas}:{}),plannedStart:s.startSeconds,plannedEnd:s.endSeconds,mapEvents,dateEvents:[...new Set(dateEvents)],studyCard:labels.length?{type:chapter,labels,layout:chapter==='structure'?(v.layout||'groups'):'cards',direction:v.direction||'',keywords:chapter==='structure'?(v.keywords||[]):[]}:null};
    });
    if(end!==lesson.targetSeconds)throw Error('Authored timeline mismatch '+num);
    const characterCount=frames.reduce((a,f)=>a+chars(f.text),0);
@@ -1382,11 +1820,12 @@ function resolveAuthored(docs){
 function readAuthored(dir,pinned=null){
  const p=path.join(dir,'expanded-scripts.json'),docs=[...(fs.existsSync(p)?[p]:[]),...fs.readdirSync(dir).filter(n=>/^editorial-batch-.*\.json$/.test(n)).sort().map(n=>path.join(dir,n))];
  const chosen=pinned?pinned.map(n=>path.join(ROOT,n)):docs;
+ if(chosen.length===1&&path.basename(chosen[0])==='release-castle-scripts.json')return JSON.parse(fs.readFileSync(chosen[0],'utf8'));
  return resolveAuthored(chosen.map(file=>({file:path.basename(file),doc:JSON.parse(fs.readFileSync(file,'utf8'))})));
 }
 function readInputs(app,pinned=null){const w={};new Function('window',fs.readFileSync(path.join(ROOT,'data.js'),'utf8'))(w);return applyAuthored(compile(JSON.parse(fs.readFileSync(path.join(ROOT,SEED),'utf8')),extract(app),w.CASTLES),readAuthored(path.join(ROOT,'lecture-support'),pinned))}
 function run(mode='--audit',num){
- const p=path.join(ROOT,'app.js'),app=fs.readFileSync(p,'utf8'),pinFile=path.join(ROOT,'lecture-support','integration-audit.json'),pinned=mode==='--check'&&fs.existsSync(pinFile)?JSON.parse(fs.readFileSync(pinFile,'utf8')).sourceBatches:null,r=readInputs(app,pinned),match=/^ const CASTLE_100_LECTURES=.*;$/m,rendered=' const CASTLE_100_LECTURES='+JSON.stringify(r.dataset)+';';
+ const p=path.join(ROOT,'app.js'),app=fs.readFileSync(p,'utf8'),pinFile=path.join(ROOT,'lecture-support','integration-audit.json'),pinned=fs.existsSync(path.join(ROOT,'lecture-support','release-castle-scripts.json'))?['lecture-support/release-castle-scripts.json']:mode==='--check'&&fs.existsSync(pinFile)?JSON.parse(fs.readFileSync(pinFile,'utf8')).sourceBatches:null,r=readInputs(app,pinned),match=/^ const CASTLE_100_LECTURES=.*;$/m,rendered=' const CASTLE_100_LECTURES='+JSON.stringify(r.dataset)+';';
  if(!match.test(app))throw Error('Missing output anchor');
  if(mode==='--apply'){const next=app.replace(match,()=>rendered);new Function(next);fs.writeFileSync(p,next);console.log('Generated 100 storyboards. Regenerate release integrity manifest before publishing.')}
  else if(mode==='--check'){if(app.match(match)[0]!==rendered)throw Error('Generated storyboards are stale')}

@@ -1,91 +1,137 @@
 {
-  "base": "18052ed00e886fb6b8a18308dcb181cb4f9205f1",
-  "version": "10.2.29",
-  "authored": 42,
-  "figures": 42,
-  "cues": 2001,
-  "scenes": 1233,
-  "alternatives": [
-    {
-      "number": 15,
-      "chosen": "editorial-batch-015-023.json",
-      "retained": "editorial-batch-015-024.json"
-    },
-    {
-      "number": 16,
-      "chosen": "editorial-batch-015-023.json",
-      "retained": "editorial-batch-015-024.json"
-    },
-    {
-      "number": 18,
-      "chosen": "editorial-batch-015-023.json",
-      "retained": "editorial-batch-015-024.json"
-    },
-    {
-      "number": 20,
-      "chosen": "editorial-batch-015-023.json",
-      "retained": "editorial-batch-015-024.json"
-    },
-    {
-      "number": 22,
-      "chosen": "editorial-batch-015-023.json",
-      "retained": "editorial-batch-015-024.json"
-    },
-    {
-      "number": 23,
-      "chosen": "editorial-batch-015-023.json",
-      "retained": "editorial-batch-015-024.json"
-    },
-    {
-      "number": 24,
-      "chosen": "editorial-batch-024-030.json",
-      "retained": "editorial-batch-015-024.json"
-    },
-    {
-      "number": 25,
-      "chosen": "editorial-batch-025-035.json",
-      "retained": "editorial-batch-024-030.json"
-    },
-    {
-      "number": 26,
-      "chosen": "editorial-batch-024-030.json",
-      "retained": "editorial-batch-026-030.json"
-    },
-    {
-      "number": 27,
-      "chosen": "editorial-batch-024-030.json",
-      "retained": "editorial-batch-026-030.json"
-    },
-    {
-      "number": 28,
-      "chosen": "editorial-batch-024-030.json",
-      "retained": "editorial-batch-026-030.json"
-    },
-    {
-      "number": 29,
-      "chosen": "editorial-batch-024-030.json",
-      "retained": "editorial-batch-026-030.json"
-    },
-    {
-      "number": 30,
-      "chosen": "editorial-batch-024-030.json",
-      "retained": "editorial-batch-026-030.json"
-    }
+  "base": "4270bd852da7c9aa7546fbc128255d3ed70d4299",
+  "version": "10.2.32",
+  "authored": 62,
+  "figures": 62,
+  "atlas": 19,
+  "atlasIds": [
+    "goryokaku-shape",
+    "hirosaki-keep-years",
+    "hirosaki-six",
+    "tagajo-four",
+    "tagajo-government",
+    "mito-succession",
+    "mito-terrace",
+    "kanayama-changes",
+    "kanayama-ridges",
+    "hachioji-zones",
+    "matsumoto-buildings",
+    "matsumoto-levels",
+    "osaka-timeline",
+    "osaka-layers",
+    "himeji-connect",
+    "takamatsu-succession",
+    "takamatsu-water",
+    "yuzuki-zones",
+    "shuri-restoration"
   ],
+  "scenes": 1012,
+  "lectures": 179,
+  "cues": 2761,
   "sourceBatches": [
-    "lecture-support/expanded-scripts.json",
+    "lecture-support/authored-candidate.json",
     "lecture-support/editorial-batch-001-007.json",
     "lecture-support/editorial-batch-008-013.json",
     "lecture-support/editorial-batch-015-023.json",
     "lecture-support/editorial-batch-015-024.json",
     "lecture-support/editorial-batch-024-030.json",
     "lecture-support/editorial-batch-025-035.json",
-    "lecture-support/editorial-batch-026-030.json"
+    "lecture-support/editorial-batch-026-030.json",
+    "lecture-support/editorial-batch-032-037.json",
+    "lecture-support/editorial-batch-036-040.json",
+    "lecture-support/editorial-batch-041-045.json",
+    "lecture-support/editorial-batch-041-048.json",
+    "lecture-support/editorial-batch-046-052.json",
+    "lecture-support/editorial-batch-major-006.json",
+    "lecture-support/expanded-scripts.json"
   ],
+  "sourceCommit": "68fee3032f75fc14641257ca64c457dc01d7799d",
   "estimatedSeconds": [
     224,
     345
   ],
-  "durationReview": 9,
-  "choice": "source-reviewed first, then more reference URLs, then longer narration; other files preserved"
+  "durationReview": [
+    [
+      24,
+      232
+    ],
+    [
+      25,
+      233
+    ],
+    [
+      26,
+      234
+    ],
+    [
+      27,
+      224
+    ],
+    [
+      28,
+      229
+    ],
+    [
+      29,
+      232
+    ],
+    [
+      30,
+      232
+    ],
+    [
+      33,
+      231
+    ],
+    [
+      34,
+      230
+    ],
+    [
+      36,
+      239
+    ],
+    [
+      37,
+      229
+    ],
+    [
+      38,
+      234
+    ],
+    [
+      39,
+      236
+    ],
+    [
+      40,
+      232
+    ],
+    [
+      43,
+      239
+    ],
+    [
+      44,
+      236
+    ],
+    [
+      46,
+      235
+    ],
+    [
+      49,
+      230
+    ],
+    [
+      50,
+      227
+    ],
+    [
+      59,
+      237
+    ]
+  ],
+  "selectionPolicy": "prefer source-reviewed candidate (current notices separated), then source-reviewed, then source-informed; ties prefer more references then longer text. Originals retained.",
+  "alternatives": 21
 }
