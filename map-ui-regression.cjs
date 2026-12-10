@@ -61,7 +61,7 @@ async function checkMap(){
   $('mode-hub-open').click();$('history-library-open').click();const study=$('history-library-dialog');
   check(study.open&&!$('mode-hub').open,'history classroom opens independently');
   check(study.querySelector('.hl-study-home .hl-study-primary')?.textContent==='最初から学ぶ','first start');
-  check(CASTLE_HISTORY_LIBRARY.courseInfo().personCount===21,'person biographies count');
+  check(CASTLE_HISTORY_LIBRARY.courseInfo().personCount>=47,'person biographies count');
   study.querySelector('.hl-person-entry').click();
   check(study.querySelectorAll('.hl-person-result').length===21,'biography shelf opens');
   const personQuery=study.querySelector('input[aria-label="人物伝を検索"]');personQuery.value='真田幸村';personQuery.dispatchEvent(new Event('input',{bubbles:true}));

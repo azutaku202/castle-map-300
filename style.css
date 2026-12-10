@@ -676,3 +676,13 @@ dialog[data-primary-screen][open]>.dialog-title{position:sticky;top:0;background
 #history-library-dialog .hl-structure-svg g.is-active rect{fill:#ffdc86;stroke:#aa5d13;stroke-width:4}
 #history-library-dialog .hl-script-status{font-size:12px;color:#40546a}
 @media(max-width:600px){#history-library-dialog .hl-authored-labels{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))}#history-library-dialog .hl-study-history{grid-template-columns:1fr}}
+
+/* Accessible lecture captions: keep narration readable while the visual is scrolled. */
+#history-library-dialog .hl-player-stage{overflow:visible}
+#history-library-dialog .hl-player-subtitle{position:sticky;bottom:0;z-index:4;min-height:3.5em;display:flex;align-items:center;justify-content:center;text-align:center;background:#111c29;color:#fff;border-radius:0 0 11px 11px;padding:10px 14px;box-sizing:border-box;font-size:clamp(18px,3.2vw,24px);font-weight:700;line-height:1.55;text-wrap:pretty;overflow-wrap:anywhere;white-space:pre-wrap;box-shadow:0 -2px 10px #10203033}
+#history-library-dialog .hl-player-subtitle[hidden]{display:none!important}
+#history-library-dialog .hl-player[data-caption-size=small] .hl-player-subtitle{font-size:16px}
+#history-library-dialog .hl-player[data-caption-size=large] .hl-player-subtitle{font-size:clamp(23px,4vw,30px)}
+#history-library-dialog .hl-player-expanded .hl-player-media{max-height:min(51dvh,520px);overflow:auto;overscroll-behavior:contain}
+#history-library-dialog .hl-player-expanded .hl-player-subtitle{min-height:3.2em;bottom:0}
+@media(max-width:600px){#history-library-dialog .hl-player-subtitle{font-size:19px;line-height:1.5;padding:9px 10px;min-height:4.5em}#history-library-dialog .hl-player-expanded .hl-player-media{max-height:43dvh}#history-library-dialog .hl-player-controls{gap:4px}#history-library-dialog .hl-player-controls button{min-height:44px}#history-library-dialog .hl-player-options select{min-height:44px}}
