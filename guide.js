@@ -551,7 +551,9 @@ function editorialRelated(root,c){
 
 function overview(root,c,select){
  const d=data(c),a=A[c.id]||{},h=history(c);
+ const photo=el('div',null,'guide-overview-photo ed-photo-host');root.append(photo);if(window.CASTLE_WIKI_LIVE?.preview)window.CASTLE_WIKI_LIVE.preview(photo,c);else photo.hidden=true;
  visitGuideCard(root,c,false,'quick');
+ const actions=el('div',null,'guide-purpose-grid');for(const [key,title,sub] of [['traffic','行き方','交通・見学条件'],['hist','歴史','あらすじ・人物・年表'],['sights','見どころ','遺構・現地の注目点'],['photos','写真','今と昔の資料'],['mapguide','案内図','縄張り図・地図'],['museum','資料館','展示・周辺施設']]){const b=button('',()=>select(key));b.append(el('strong',title),el('small',sub));actions.append(b);}root.append(actions);
  visitFold(root,'基本情報・関連する城や史跡',root=>{
  beginnerCard(root,c);
  const info=el('dl',null,'guide-facts');field(info,'所在地',a.address||d.address||c.address||h.heritage?.address||c.area);field(info,'城の種類',a.kind||c.kind);field(info,'主な城主・勢力',h.owners||h.catalog?.founder,c);field(info,'築城・改修年代',h.catalog?.years);if(a.timeline?.length)field(info,'年表の最初の収録年代',a.timeline[0][0]);root.append(info);if(a.ownersEvidence){note(root,a.ownersEvidence);sourceList(root,[['城主・関係勢力の出典',a.ownersSource]]);}
@@ -614,7 +616,7 @@ function mapGuide(root,c,facility=false){
 function directorySights(root,c){visitGuideCard(root,c,false,'quick');visitFold(root,'行き方・公開範囲・見学の詳細',body=>visitGuideCard(body,c));visitFold(root,'案内図・地図',body=>mapGuide(body,c));visitFold(root,'写真・歴史・見どころ',body=>{editorialLead(body,c,null);storyCard(body,c);sightPanel(body,c);editorialDiagram(body,c);});const box=el('details',null,'guide-source-fold'),target=el('div');box.append(el('summary','昔と今の画像・関連資料（保存済み・オンライン）'),target);box.addEventListener('toggle',()=>{if(box.open){target.replaceChildren();window.CASTLE_WIKI_LIVE?.mount(target,c,'photos')}else{window.CASTLE_WIKI_LIVE?.stop(target);target.replaceChildren()}});root.append(box);}
 const renderers={overview,traffic,museum,hist,sights,mapguide:(root,c)=>mapGuide(root,c)};
 const guideStates=new WeakMap();
-const guideTabs=[['overview','まず見る'],['traffic','行く'],['hist','歴史を知る'],['record','記録']];
+const guideTabs=[['overview','概要'],['traffic','行く'],['hist','学ぶ'],['record','記録']];
 const guideGroups={overview:[['overview','概要']],traffic:[['traffic','行き方・見学条件'],['mapguide','案内図・地図'],['museum','資料館']],hist:[['hist','歴史・年表'],['sights','見どころ'],['photos','写真']],record:[['record','記録']]};
 const guideGroup=key=>Object.keys(guideGroups).find(group=>guideGroups[group].some(([k])=>k===key));
 function stopGuideWiki(state){for(const host of state.panel?.querySelectorAll?.('.ed-photo-host')||[])window.CASTLE_WIKI_LIVE?.stopPreview?.(host);if(state.wikiRoot)window.CASTLE_WIKI_LIVE?.stop?.(state.wikiRoot);state.wikiRoot=null;}
