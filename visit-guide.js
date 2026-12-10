@@ -969,14 +969,15 @@ const BEAR_REPORTS=[
 ];
 // Independent dated observation index, never a prediction of absence.
 const BEAR_FEED='https://raw.githubusercontent.com/azutaku202/castle-map-300/castle-bear-data-v1/bear-data.json',BEAR_DAY=86400000;
-let bearFeed=null,bearLoad=null,bearLastTry=0;
+let bearFeed=null,bearLoad=null,bearLastTry=0,bearRangeSet=null;
+const BEAR_MESH_SOURCE='https://www.biodic.go.jp/youchui/youchui_top.html',NEMURO_BEAR_SOURCE='https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/suisankeizaibu/nourin/higumamokugeki/4218.html';
 function bearDate(s){return typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(Date.parse(s)).toISOString().slice(0,10)===s;}
 function bearSource(s){try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&(u.hostname.endsWith('.lg.jp')||u.hostname.endsWith('.go.jp')||u.hostname==='yamaguchi-opendata.jp');}catch{return false;}}
 function validBearFeed(j,now=Date.now()){
  if(!j||j.schema!==1||!bearDate(j.generated)||Date.parse(j.generated)>now+BEAR_DAY||!j.areas||typeof j.areas!=='object'||Object.keys(j.areas).length>47)return false;
  let count=0;for(const [area,x] of Object.entries(j.areas)){if(!/^(?:北海道|東京都|大阪府|京都府|.{1,4}県)$/.test(area)||!x||!bearDate(x.checked)||Date.parse(x.checked)>now+BEAR_DAY||!bearDate(x.latest)||Date.parse(x.latest)>now+BEAR_DAY||typeof x.name!=='string'||x.name.length>160||!bearSource(x.source)||!Array.isArray(x.points)||x.points.length>25000)return false;for(const p of x.points){if(!Array.isArray(p)||p.length!==3||!Number.isInteger(p[0])||p[0]<24000||p[0]>46000||!Number.isInteger(p[1])||p[1]<122000||p[1]>150000||!bearDate(p[2])||p[2]>x.latest)return false;}count+=x.points.length;}return count<=65000;
 }
-function setBearFeed(j,now=Date.now()){if(!validBearFeed(j,now))return false;bearFeed=j;return true;}
+function setBearFeed(j,now=Date.now()){if(!validBearFeed(j,now))return false;bearFeed=j;bearRangeSet=j.range?.survey==='2015-2018'&&Array.isArray(j.range.meshes)&&j.range.meshes.length>=1000&&j.range.meshes.length<=40000&&j.range.meshes.every(m=>typeof m==='string'&&/^\d{4}[0-7]{2}[1-4]$/.test(m))?new Set(j.range.meshes):null;return true;}
 function localBearReport(c,now=Date.now()){
  const a=bearFeed?.areas?.[c.area];if(!a||!Number.isFinite(c.lat)||!Number.isFinite(c.lon))return null;
  let latest='',nearest=Infinity;const lonFactor=111.2*Math.cos(c.lat*Math.PI/180);
@@ -985,6 +986,17 @@ function localBearReport(c,now=Date.now()){
  if(latest){const recent=(now-Date.parse(latest))/BEAR_DAY<=90;return {...base,status:recent?'reported':'historical_report',label:recent?'周辺で出没報告あり':'過去1年に出没報告あり',text:'代表地点から約5km圏・最終報告 '+latest+'（約'+nearest.toFixed(1)+'km）',latest};}
  if(now-Date.parse(a.checked)<=45*BEAR_DAY&&now-Date.parse(a.latest)<=45*BEAR_DAY)return {...base,status:'no_record',label:'周辺の報告なし（収録分）',text:'約5km圏・収録報告なし。出没しないことを保証しません。'};
  return {...base,status:'regional',label:'最新情報未確認',text:'収録情報の最新日 '+a.latest};
+}
+function bearMeshCode(lat,lon){
+ if(!Number.isFinite(lat)||!Number.isFinite(lon)||lat<20||lat>46||lon<122||lon>154)return '';
+ const y=lat*1.5,x=lon-100,p=Math.floor(y),u=Math.floor(x),fy=(y-p)*8,fx=(x-u)*8,q=Math.floor(fy),v=Math.floor(fx);
+ const quadrant=1+2*(fy-q>=.5?1:0)+(fx-v>=.5?1:0);
+ return String(p).padStart(2,'0')+String(u).padStart(2,'0')+q+v+quadrant;
+}
+function rangeBearReport(c){
+ const code=bearMeshCode(c.lat,c.lon);if(!bearRangeSet||!code)return null;
+ const hit=bearRangeSet.has(code);
+ return {status:hit?'range_confirmed':'range_unconfirmed',label:hit?'生息分布を確認（過去調査）':'生息記録なし（過去調査）',text:hit?'環境省2015〜2018年度調査の約5kmメッシュで生息情報あり。現在の出没とは別です。':'環境省2015〜2018年度調査の該当区画に収録なし。現在の不在・安全を保証しません。',sources:[BEAR_MESH_SOURCE,BEAR_NOTICES],sourceName:'環境省 生息分布調査',siteConfirmed:false};
 }
 function bearStatus(c={},terrain=''){
  const area=String(c.area||''),eu=c.group===3||c.region==='eu',name=String(c.name||'').trim();
@@ -995,15 +1007,20 @@ function bearStatus(c={},terrain=''){
  if(hit)return {...base,...hit,label:hit.status==='reported'?'過去に出没報告あり':'クマ対応案内あり',siteConfirmed:true,sources:[...hit.sources,BEAR_NOTICES]};
  if(eu)return {...base,status:'regional',label:'出没情報未確認',text:'欧州の分布資料。',sources:[BEAR_EU]};
  if(/^(福岡県|佐賀県|長崎県|熊本県|大分県|宮崎県|鹿児島県|沖縄県)$/.test(area))return {...base,status:'outside_regular_range',label:'通常分布域外',text:'環境省の国内分布説明。安全を保証しません。'};
+ if(local&&['historical_report','no_record'].includes(local.status))return {...base,...local};
+ if(area==='北海道'&&(name==='根室半島チャシ跡群'||/根室市/.test(String(c.place||'')+' '+String(c.address||''))))return {...base,status:'regional_report',label:'根室市内で出没報告あり',text:'根室市公式の目撃情報。城跡の直近での目撃とは区別。',sources:[NEMURO_BEAR_SOURCE,BEAR_NOTICES],sourceName:'根室市の目撃情報'};
+ const range=rangeBearReport(c);if(range?.status==='range_confirmed')return {...base,...range};
+ if(area==='北海道')return {...base,status:'regional_range',label:'ヒグマ生息地域（地点未確認）',text:'北海道はヒグマの分布地域。現地の目撃情報は未照合。'};
+ if(range)return {...base,...range};
  if(local)return {...base,...local};
- if(/^(北海道|東京都|大阪府|京都府|.{1,4}県)$/.test(area))return {...base,status:'regional',label:'出没情報未確認',text:'地点別の公的収録情報なし。'};
+ if(/^(北海道|東京都|大阪府|京都府|.{1,4}県)$/.test(area))return {...base,status:'regional',label:'地点別データ未収録',text:'地点別の公的収録情報なし。'};
  return {...base,status:'unknown',label:'出没情報未確認',text:'個別情報不足。'};
 }
 async function syncBearReports({manual=false,signal}={}){
  if(typeof window==='undefined')return {ok:false,status:'端末外'};
  if(bearLoad)return bearLoad;
  const c=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
- if(navigator.onLine===false||c?.saveData||c?.type==='cellular'||(!manual&&(document.hidden||document.getElementById('info-sync-mode')?.value!=='wifi'||!['wifi','ethernet'].includes(c?.type))))return {ok:false,status:'熊情報：保存済みを使用'};
+ if(navigator.onLine===false||c?.saveData||c?.type==='cellular'||(!manual&&(document.hidden||document.getElementById('info-sync-mode')?.value!=='wifi'||(c?.type&&!['wifi','ethernet'].includes(c.type)))))return {ok:false,status:'熊情報：保存済みを使用'};
  if(!manual&&Date.now()-bearLastTry<3600000)return {ok:!!bearFeed,status:'熊情報：前回の取得結果を使用'};
  bearLastTry=Date.now();const ctrl=new AbortController(),abort=()=>ctrl.abort(),timer=setTimeout(abort,25000);if(signal?.aborted)abort();else signal?.addEventListener('abort',abort,{once:true});
  bearLoad=(async()=>{try{const r=await fetch(BEAR_FEED,{cache:'no-store',credentials:'omit',redirect:'error',signal:ctrl.signal});if(!r.ok||Number(r.headers.get('content-length'))>4000000)throw Error('HTTP '+r.status);const raw=await r.text();if(raw.length>4000000)throw Error('配信サイズ超過');const j=JSON.parse(raw);if(!setBearFeed(j))throw Error('無効な観測データ');
