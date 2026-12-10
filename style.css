@@ -743,3 +743,18 @@ dialog[data-primary-screen][open]>.dialog-title{position:sticky;top:0;background
  #history-library-dialog .hl-film-mode[data-caption-size=large] .hl-player-subtitle{font-size:clamp(22px,5.7vw,30px)}
  #history-library-dialog .hl-film-mode .hl-player-photo .hl-lecture-photo img{height:clamp(180px,56vw,300px)}
 }
+
+/* Chronological battle coverage: date and people remain legible on small screens. */
+#history-library-dialog .hl-battle-scene{background:#f1f5f6;color:#182d3e;border:1px solid #99adbc;border-radius:11px;padding:9px;min-width:0}
+#history-library-dialog .hl-battle-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;padding:6px 5px 10px}
+#history-library-dialog .hl-battle-head strong{font-size:clamp(16px,3.4vw,22px)}
+#history-library-dialog .hl-battle-head small{color:#39566d;font-size:13px}
+#history-library-dialog .hl-battle-actors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:7px;margin-top:8px}
+#history-library-dialog .hl-battle-actor{border:1px solid #b6c7d2;border-left:4px solid #386b8a;border-radius:8px;padding:9px;background:#fff;overflow-wrap:anywhere}
+#history-library-dialog .hl-battle-actor strong{display:block;color:#17394f;font-size:16px}
+#history-library-dialog .hl-battle-actor p{margin:4px 0 0;line-height:1.5;font-size:15px}
+#history-library-dialog .hl-related-videos{margin-top:12px}
+#history-library-dialog .hl-related-videos h4{margin:12px 0 5px;color:inherit}
+#history-library-dialog .hl-related-video-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:6px}
+#history-library-dialog .hl-related-video-list button{min-height:44px;text-align:left;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:600px){#history-library-dialog .hl-battle-actors{grid-template-columns:1fr}#history-library-dialog .hl-battle-actor{padding:7px 10px}#history-library-dialog .hl-battle-scene .hl-lecture-geo svg{max-height:200px}}
