@@ -179,7 +179,7 @@ function photoAllowed(manual,mode,n,hidden){
  if(n.onLine===false||c?.saveData===true||c?.type==='cellular'||hidden)return false;
  return manual===true||mode==='wifi'&&(c?.type==='wifi'||c?.type==='ethernet');
 }
-function photoMode(){return document.getElementById('info-sync-mode')?.value||'manual'}
+function photoMode(){return document.getElementById('info-sync-mode')?.value||'auto'}
 function photoStatus(s){const n=document.getElementById('photo-sync-status');if(n)n.textContent=s;}
 function imageDataSignature(value){
  if(typeof value!=='string')return false;const m=value.match(/^data:image\/(jpeg|png|webp);base64,([A-Za-z0-9+/]{16,24})/);if(!m)return false;
@@ -520,7 +520,7 @@ function mountAutoReference(root,c,modes=['overview']){
   const x={id,at:Date.now(),p:{lang:p.lang,pageid:p.pageid,revid:p.revid,title:p.title,qid:p.qid,km:p.km,lead:p.lead},sections:extractReference(a.text,p.lead)};
   if(!validReference(c,x))throw Error('Reference validation failed');const stored=await storeReference(c,x);if(alive()){cached=stored?x:null;paint(x,stored);}
  }catch(e){if(alive()){status.textContent=shown?'追加取得に失敗しました。保存済み資料を維持します。':'参考資料の取得に失敗しました。通信回復後に再試行できます。';retry.hidden=false;}}finally{busy=false;retry.disabled=false;}}
- window.addEventListener('online',()=>load(),{signal});document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!loaded)load();},{signal});load();
+ window.addEventListener('online',()=>load(),{signal});document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!loaded)load();},{signal});const refreshTimer=setInterval(()=>{if(!loaded&&!busy&&visiblePhotoAllowed(navigator,document.hidden)&&Date.now()>=mediaPauseUntil)load();},600000);signal.addEventListener('abort',()=>clearInterval(refreshTimer),{once:true});load();
 }
 
 function galleryPrefix(c){return new URL('__castle_saved_gallery__/'+encodeURIComponent(photoIdentity(c))+'/',archiveBase).href;}
@@ -779,7 +779,7 @@ function initOfflinePhotoPanel(){
  updateNetwork();try{const marker=sessionStorage.getItem('castle-unified-sync-return');if(marker){sessionStorage.removeItem('castle-unified-sync-return');$('unified-sync-open')?.click();if(marker!=='1'){if(resumePhotoUpdate(marker,document.querySelector('meta[name="castle-version"]')?.content,Date.now())&&explicitPrepAllowed(navigator)){resumeApproved=true;queueMicrotask(()=>{if(!job)go.click();});}}}}catch{}
 }
 // Automatic representative-photo collection is independent of the manual bulk download.
-function opportunisticPhotoAllowed(n,hidden){const conn=n.connection||n.mozConnection||n.webkitConnection;return previewAutomatic()&&visiblePhotoAllowed(n,hidden)&&conn?.type!=='cellular'&&conn?.effectiveType!=='slow-2g'&&conn?.effectiveType!=='2g';}
+function opportunisticPhotoAllowed(n,hidden){const conn=n.connection||n.mozConnection||n.webkitConnection;return previewAutomatic()&&visiblePhotoAllowed(n,hidden)&&window.CASTLE_INFO_SYNC?.policy(photoMode(),n.onLine,conn)==='allow';}
 function startOpportunisticPhotos(){
  if(window.__CASTLE_PACK_BUILD__===true)return;
  const run=()=>{if(opportunisticPhotoAllowed(navigator,document.hidden)&&Date.now()>=Math.max(autoPhotoRetryAt,mediaPauseUntil))syncPhotos({opportunistic:true}).catch(()=>{});};
