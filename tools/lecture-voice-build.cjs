@@ -1,6 +1,6 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),{spawnSync}=require('node:child_process');
-const ROOT=path.resolve(__dirname,'..'),PROFILE='voicevox-zundamon-normal-v1',CREDIT='VOICEVOX:ずんだもん';
+const ROOT=path.resolve(__dirname,'..'),PROFILE='voicevox-zundamon-normal-v2',CREDIT='VOICEVOX:ずんだもん';
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 function inventory(){
  const f=fs.readFileSync(path.join(ROOT,'app.js'),'utf8'),ls=f.split('\n'),line=k=>{const s=ls.find(x=>x.includes(k));if(!s)throw Error('Missing data anchor '+k);return s};
@@ -8,7 +8,7 @@ function inventory(){
  const start=f.indexOf(' function captionChunks('),end=f.indexOf(' const VOICE_PROFILE=',start);
  if(start<0||end<start)throw Error('Missing lecture implementation');
  const code=['const lessons='+lessonText+';',line('const COURSE_GROUPS='),line('const STORY_SOURCES='),line(' for(const e of '),line(' for(const s of HISTORY_STORIES)'),line('const HISTORY_PEOPLE='),line('HISTORY_PEOPLE.push('),line('const STUDY_DEPTH='),line('const mapYears='),line('function personStories('),f.slice(start,end),
- 'return {castles:Object.values(CASTLE_100_LECTURES).map(x=>({key:"castle-"+x.num,name:x.name,frames:x.frames})),courses:lessons.map(x=>({key:"course-"+x.id,name:x.title,frames:courseFrames(x)})),people:HISTORY_PEOPLE.map(x=>({key:"person-"+x.id,name:x.name,frames:personFrames(x)})),captionChunks};'].join('\n');
+ 'return {castles:Object.values(CASTLE_100_LECTURES).map(x=>({key:"castle-"+x.num,name:x.name,frames:x.frames,targetSeconds:x.targetSeconds||300})),courses:lessons.map(x=>({key:"course-"+x.id,name:x.title,frames:courseFrames(x)})),people:HISTORY_PEOPLE.map(x=>({key:"person-"+x.id,name:x.name,frames:personFrames(x)})),captionChunks};'].join('\n');
  const v=new Function(code)(),all=[...v.castles,...v.courses,...v.people];
  if(v.castles.length!==100||v.courses.length!==32||v.people.length!==30||new Set(all.map(x=>x.key)).size!==all.length)throw Error('Inventory count mismatch');
  for(const x of all){x.texts=x.frames.filter(f=>f.text.trim()).flatMap(f=>{const parts=v.captionChunks(f.text);if(parts.join('')!==f.text||parts.some(p=>Array.from(p).length>86))throw Error('Caption loss '+x.key);return parts});if(!x.texts.length)throw Error('Empty lecture '+x.key);x.signature=hash(JSON.stringify([PROFILE,x.texts]));delete x.frames}
@@ -20,15 +20,20 @@ async function render({output,part=0,total=1,api='http://127.0.0.1:50021'}){
  const engine=await (await request(api+'/version')).json(),packs=path.join(output,'packs'),scratch=path.join(output,'.tmp');fs.mkdirSync(packs,{recursive:true});fs.mkdirSync(scratch,{recursive:true});
  const index=all.filter((_,i)=>i%total===part);let made=0,reused=0;
  for(const item of index){const name=item.key+'-'+item.signature+'.json',file=path.join(packs,name),prior=process.env.VOICE_PREVIOUS?path.join(process.env.VOICE_PREVIOUS,'packs',name):file;if(fs.existsSync(prior)){try{const p=JSON.parse(fs.readFileSync(prior,'utf8'));if(p.profile===PROFILE&&p.credit===CREDIT&&p.key===item.key&&p.signature===item.signature&&p.clips.length===item.texts.length&&p.clips.every(c=>hash(Buffer.from(c.data,'base64'))===c.sha256)){if(prior!==file)fs.copyFileSync(prior,file);reused++;continue}}catch{}}
-  const clips=[];for(const text of item.texts){
-   const u=new URL(api+'/audio_query');u.searchParams.set('speaker',style.id);u.searchParams.set('text',text);const q=await (await request(u,{method:'POST'})).json();q.speedScale=1.0;q.pitchScale=-0.025;q.intonationScale=0.85;q.volumeScale=1.0;q.prePhonemeLength=0.12;q.postPhonemeLength=0.18;q.outputSamplingRate=24000;q.outputStereo=false;
+  const queries=[];
+  for(const text of item.texts){
+   const u=new URL(api+'/audio_query');u.searchParams.set('speaker',style.id);u.searchParams.set('text',text);const q=await (await request(u,{method:'POST'})).json();q.pitchScale=-0.025;q.intonationScale=0.85;q.volumeScale=1.0;q.prePhonemeLength=0.12;q.postPhonemeLength=0.18;q.outputSamplingRate=24000;q.outputStereo=false;queries.push(q)
+  }
+  const duration=q=>q.prePhonemeLength+q.postPhonemeLength+(q.accent_phrases||[]).reduce((s,p)=>s+(p.moras||[]).reduce((t,m)=>t+(Number(m.consonant_length)||0)+(Number(m.vowel_length)||0),0)+(Number(p.pause_mora?.vowel_length)||0),0);
+  const estimate=queries.reduce((s,q)=>s+duration(q),0),pace=item.targetSeconds&&estimate>0?Math.max(.92,Math.min(1.12,estimate/item.targetSeconds)):1;
+  const clips=[];for(const q of queries){q.speedScale=pace;
    const v=new URL(api+'/synthesis');v.searchParams.set('speaker',style.id);const wav=Buffer.from(await (await request(v,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(q)})).arrayBuffer());
    const wavfile=path.join(scratch,'clip.wav'),mp3file=path.join(scratch,'clip.mp3');fs.writeFileSync(wavfile,wav);
    const enc=spawnSync('ffmpeg',['-hide_banner','-loglevel','error','-y','-i',wavfile,'-ac','1','-ar','24000','-c:a','libmp3lame','-b:a','40k',mp3file],{encoding:'utf8'});if(enc.status!==0)throw Error(enc.stderr||'ffmpeg failed');
    const mp3=fs.readFileSync(mp3file),probe=spawnSync('ffprobe',['-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',mp3file],{encoding:'utf8'}),durationMs=Math.round(Number(probe.stdout)*1000);if(!Number.isFinite(durationMs)||durationMs<100||durationMs>120000)throw Error('Invalid narration duration');
    clips.push({data:mp3.toString('base64'),sha256:hash(mp3),durationMs});
   }
-  const pack={schema:1,profile:PROFILE,credit:CREDIT,key:item.key,signature:item.signature,engine,clips},json=JSON.stringify(pack);if(Buffer.byteLength(json)>12*1024*1024)throw Error('Voice pack size limit '+item.key);fs.writeFileSync(file+'.tmp',json);fs.renameSync(file+'.tmp',file);made++;console.log(item.key,item.name,clips.length,'cues',Buffer.byteLength(json),'bytes');
+  const durationSeconds=Math.round(clips.reduce((s,c)=>s+c.durationMs,0)/100)/10,pack={schema:1,profile:PROFILE,credit:CREDIT,key:item.key,signature:item.signature,engine,clips,durationSeconds,pace,targetSeconds:item.targetSeconds||null,needsDurationReview:!!item.targetSeconds&&(durationSeconds<240||durationSeconds>360)},json=JSON.stringify(pack);if(pack.needsDurationReview)console.warn("Duration review",item.name,durationSeconds,"seconds; content preserved");if(Buffer.byteLength(json)>12*1024*1024)throw Error('Voice pack size limit '+item.key);fs.writeFileSync(file+'.tmp',json);fs.renameSync(file+'.tmp',file);made++;console.log(item.key,item.name,clips.length,'cues',durationSeconds,'seconds',Buffer.byteLength(json),'bytes');
  }
  fs.rmSync(scratch,{recursive:true,force:true});console.log({part,total,made,reused});
 }
