@@ -44,7 +44,35 @@ async function render({output,part=0,total=1,api='http://127.0.0.1:50021'}){
  }
  fs.rmSync(scratch,{recursive:true,force:true});console.log({part,total,made,reused});
 }
-if(require.main===module){if(process.argv[2]==='--list-speakers'){request((process.env.VOICEVOX_API||'http://127.0.0.1:50021')+'/speakers').then(r=>r.json()).then(rows=>console.log(JSON.stringify(rows.flatMap(s=>s.styles.filter(t=>!t.type||t.type==='talk').map(t=>({name:s.name,style:t.name,id:t.id,configured:Object.values(narrators).some(n=>n.name===s.name&&n.style===t.name)}))),null,2))).catch(e=>{console.error(e);process.exitCode=1})}
+
+// Count only verified, current packs that appear in the published catalogue.
+// Older revisions must never count as current coverage.
+function catalogEntries(file){
+ try{const p=JSON.parse(fs.readFileSync(file,'utf8'));if(p.schema!==1||p.complete!==true||!Array.isArray(p.files))return new Map();return new Map(p.files.filter(f=>typeof f.name==='string'&&Number.isInteger(f.bytes)&&f.bytes>0&&f.bytes<=12*1024*1024).map(f=>[f.name,f.bytes]))}catch{return new Map()}
+}
+function currentPack(root,item,entries){
+ const name=item.key+'-'+item.signature+'.json';
+ try{const raw=fs.readFileSync(path.join(root,'packs',name));if(entries.get(name)!==raw.length)return false;const p=JSON.parse(raw);
+ return p.schema===1&&p.profile===PROFILE&&p.credit===CREDIT&&p.key===item.key&&p.signature===item.signature&&Array.isArray(p.clips)&&p.clips.length===item.texts.length&&p.clips.every((c,i)=>typeof c.data==='string'&&c.data.length>0&&c.textSha256===hash(item.texts[i])&&c.speechSha256===hash(item.speech[i])&&Number.isFinite(c.durationMs)&&c.durationMs>=100&&c.durationMs<=120000&&hash(Buffer.from(c.data,'base64'))===c.sha256)
+ }catch{return false}
+}
+function missingPrior(root,part,total){
+ const entries=catalogEntries(path.join(root,'availability.json'));return partitionItems(inventory(),part,total).filter(x=>!currentPack(root,x,entries)).length
+}
+function checkCatalogue(file,part,total){
+ const entries=catalogEntries(file),items=partitionItems(inventory(),part,total),missing=items.filter(x=>!entries.has(x.key+'-'+x.signature+'.json')).map(x=>x.key);
+ console.log(JSON.stringify({narrator:speaker,part,total,expected:items.length,published:items.length-missing.length,missing},null,2));
+ if(!items.length||missing.length)process.exitCode=1;
+}
+function alternateMatrix(){
+ const approved=Object.entries(narrators).filter(([id,n])=>id!=='zundamon'&&!n.reviewRequired);
+ const include=approved.flatMap(([id,n])=>{if(n.id!==id||!n.profile||!n.credit||!n.terms)throw Error('Incomplete narrator profile '+id);return [0,1].map(part=>({narrator:id,part}))});
+ if(!include.length||include.length>256)throw Error('Invalid alternate matrix size '+include.length);
+ return {include};
+}
+if(require.main===module){if(process.argv[2]==='--plan-alternates'){process.stdout.write(JSON.stringify(alternateMatrix()))}
+ else if(process.argv[2]==='--missing-prior'||process.argv[2]==='--check-catalogue'){const file=process.argv[3],part=Number(process.argv[4]),total=Number(process.argv[5]);if(!file||!Number.isInteger(part)||!Number.isInteger(total)||part<0||part>=total)throw Error('Invalid coverage arguments');if(process.argv[2]==='--missing-prior')console.log(missingPrior(file,part,total));else checkCatalogue(file,part,total)}
+ else if(process.argv[2]==='--list-speakers'){request((process.env.VOICEVOX_API||'http://127.0.0.1:50021')+'/speakers').then(r=>r.json()).then(rows=>console.log(JSON.stringify(rows.flatMap(s=>s.styles.filter(t=>!t.type||t.type==='talk').map(t=>({name:s.name,style:t.name,id:t.id,configured:Object.values(narrators).some(n=>n.name===s.name&&n.style===t.name)}))),null,2))).catch(e=>{console.error(e);process.exitCode=1})}
  else if(process.argv[2]==='--selftest'){const a=inventory();console.log(JSON.stringify({lectures:a.length,castleLectures:a.filter(x=>x.key.startsWith('castle-')).length,cues:a.reduce((s,x)=>s+x.texts.length,0)},null,2))}
  else if(process.argv[2]==='--inventory'){process.stdout.write(JSON.stringify(inventory().map(({key,signature,name,texts})=>({key,signature,name,cues:texts.length})),null,2))}
  else{const output=process.argv[2],part=Number(process.argv[3]||0),total=Number(process.argv[4]||1);if(!output||!Number.isInteger(part)||!Number.isInteger(total)||part<0||part>=total)throw Error('Usage: node tools/lecture-voice-build.cjs OUTPUT [PART TOTAL]');render({output,part,total}).catch(e=>{console.error(e);process.exitCode=1})}}
