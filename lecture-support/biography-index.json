@@ -2,8 +2,8 @@
   "schema": 1,
   "created": "2026-12-10",
   "scope": "高校日本史の主要な政治・社会・文化・宗教・地域史の人物を広く収録するための第一段階の選定。歴史上の全人物を網羅したという意味ではない。",
-  "totalUnique": 203,
-  "standaloneScripts": 173,
+  "totalUnique": 229,
+  "standaloneScripts": 199,
   "existingAppPeople": 30,
   "lessonPeopleCoverage": {
     "total": 49,
@@ -49,6 +49,14 @@
       "scenes": 246,
       "characters": 7358,
       "status": "short-first-pass-draft"
+    },
+    {
+      "file": "lecture-support/biography-regional-castle-culture.json",
+      "readable": "lecture-support/biography-regional-castle-culture.md",
+      "episodes": 26,
+      "scenes": 156,
+      "characters": 9749,
+      "status": "regional-storyboard-draft"
     }
   ],
   "existing": [
@@ -3690,11 +3698,549 @@
       ],
       "sourceFile": "lecture-support/biography-core-modern.json",
       "status": "short-first-pass-draft"
+    },
+    {
+      "id": "kiyohira",
+      "name": "藤原清衡",
+      "life": "1056～1128年",
+      "category": "平安・奥州藤原氏",
+      "characters": 487,
+      "scenes": 6,
+      "related": [
+        "源義家",
+        "清原家衡",
+        "藤原基衡"
+      ],
+      "sites": [
+        "中尊寺",
+        "平泉",
+        "衣川"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "yoshinaka",
+      "name": "木曽義仲（源義仲）",
+      "life": "1154～1184年",
+      "category": "平安末・武士",
+      "characters": 415,
+      "scenes": 6,
+      "related": [
+        "源頼朝",
+        "源義経",
+        "巴御前",
+        "後白河法皇"
+      ],
+      "sites": [
+        "木曽",
+        "倶利伽羅峠",
+        "京都",
+        "粟津"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "sadayo",
+      "name": "今川了俊（貞世）",
+      "life": "1326年頃～1420年頃（諸説）",
+      "category": "南北朝・武士文化人",
+      "characters": 378,
+      "scenes": 6,
+      "related": [
+        "足利義満",
+        "懐良親王",
+        "島津氏"
+      ],
+      "sites": [
+        "大宰府",
+        "博多",
+        "駿河"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "ujitsuna",
+      "name": "北条氏綱",
+      "life": "1487～1541年",
+      "category": "戦国・大名",
+      "characters": 412,
+      "scenes": 6,
+      "related": [
+        "伊勢宗瑞",
+        "北条氏康",
+        "扇谷上杉朝興",
+        "今川義元"
+      ],
+      "sites": [
+        "小田原城",
+        "江戸城",
+        "川越城",
+        "鶴岡八幡宮"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "nobutora",
+      "name": "武田信虎",
+      "life": "1494～1574年（生年諸説）",
+      "category": "戦国・大名",
+      "characters": 399,
+      "scenes": 6,
+      "related": [
+        "武田信玄",
+        "今川義元",
+        "武田信縄"
+      ],
+      "sites": [
+        "武田氏館",
+        "要害山城",
+        "甲府城"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "nobuhide",
+      "name": "織田信秀",
+      "life": "1510年前後～1551年頃（諸説）",
+      "category": "戦国・大名",
+      "characters": 378,
+      "scenes": 6,
+      "related": [
+        "織田信長",
+        "今川義元",
+        "斎藤道三",
+        "松平広忠"
+      ],
+      "sites": [
+        "勝幡城",
+        "古渡城",
+        "那古野城",
+        "末森城"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "katsuie",
+      "name": "柴田勝家",
+      "life": "1520年代頃～1583年",
+      "category": "戦国・大名",
+      "characters": 381,
+      "scenes": 6,
+      "related": [
+        "織田信長",
+        "羽柴秀吉",
+        "前田利家",
+        "お市の方"
+      ],
+      "sites": [
+        "北ノ庄城",
+        "福井城",
+        "賤ヶ岳"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "nagahide",
+      "name": "丹羽長秀",
+      "life": "1535～1585年",
+      "category": "戦国・大名",
+      "characters": 381,
+      "scenes": 6,
+      "related": [
+        "織田信長",
+        "柴田勝家",
+        "羽柴秀吉"
+      ],
+      "sites": [
+        "安土城",
+        "小浜城",
+        "北ノ庄城"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "mogami-yoshiaki",
+      "name": "最上義光",
+      "life": "1546～1614年",
+      "category": "戦国・大名",
+      "characters": 395,
+      "scenes": 6,
+      "related": [
+        "伊達政宗",
+        "上杉景勝",
+        "直江兼続",
+        "徳川家康"
+      ],
+      "sites": [
+        "山形城",
+        "長谷堂城",
+        "最上義光歴史館"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "ujisato",
+      "name": "蒲生氏郷",
+      "life": "1556～1595年",
+      "category": "戦国・大名",
+      "characters": 392,
+      "scenes": 6,
+      "related": [
+        "織田信長",
+        "豊臣秀吉",
+        "伊達政宗"
+      ],
+      "sites": [
+        "日野城",
+        "松坂城",
+        "会津若松城"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "hideyasu",
+      "name": "結城秀康",
+      "life": "1574～1607年",
+      "category": "戦国・近世大名",
+      "characters": 318,
+      "scenes": 6,
+      "related": [
+        "徳川家康",
+        "豊臣秀吉",
+        "徳川秀忠",
+        "結城晴朝"
+      ],
+      "sites": [
+        "結城城",
+        "福井城",
+        "北ノ庄城"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "horio",
+      "name": "堀尾吉晴",
+      "life": "1543年頃～1611年",
+      "category": "戦国・近世大名",
+      "characters": 361,
+      "scenes": 6,
+      "related": [
+        "豊臣秀吉",
+        "徳川家康",
+        "堀尾忠氏",
+        "堀尾忠晴"
+      ],
+      "sites": [
+        "浜松城",
+        "月山富田城",
+        "松江城"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "kato-yoshiaki",
+      "name": "加藤嘉明",
+      "life": "1563～1631年",
+      "category": "戦国・近世大名",
+      "characters": 348,
+      "scenes": 6,
+      "related": [
+        "豊臣秀吉",
+        "徳川家康",
+        "足立重信",
+        "加藤明成"
+      ],
+      "sites": [
+        "正木城",
+        "松山城",
+        "会津若松城"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "ikoma",
+      "name": "生駒親正",
+      "life": "1526～1603年",
+      "category": "戦国・近世大名",
+      "characters": 406,
+      "scenes": 6,
+      "related": [
+        "織田信長",
+        "豊臣秀吉",
+        "生駒一正",
+        "徳川家康"
+      ],
+      "sites": [
+        "高松城",
+        "丸亀城",
+        "玉藻公園"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "yorishige",
+      "name": "松平頼重",
+      "life": "1622～1695年",
+      "category": "江戸・藩主",
+      "characters": 361,
+      "scenes": 6,
+      "related": [
+        "徳川頼房",
+        "徳川光圀",
+        "松平頼常"
+      ],
+      "sites": [
+        "高松城",
+        "水戸城",
+        "栗林公園"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "masayuki-hoshina",
+      "name": "保科正之",
+      "life": "1611～1673年（旧暦1672年）",
+      "category": "江戸・藩主",
+      "characters": 350,
+      "scenes": 6,
+      "related": [
+        "徳川秀忠",
+        "徳川家光",
+        "徳川家綱"
+      ],
+      "sites": [
+        "高遠城",
+        "山形城",
+        "会津若松城"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "mitsu-kuni",
+      "name": "徳川光圀",
+      "life": "1628～1701年",
+      "category": "江戸・藩主学問",
+      "characters": 346,
+      "scenes": 6,
+      "related": [
+        "徳川頼房",
+        "松平頼重",
+        "徳川綱條"
+      ],
+      "sites": [
+        "水戸城",
+        "彰考館",
+        "西山荘"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "yoshinori",
+      "name": "足利義教",
+      "life": "1394～1441年",
+      "category": "室町・将軍",
+      "characters": 319,
+      "scenes": 6,
+      "related": [
+        "足利義満",
+        "足利持氏",
+        "赤松満祐"
+      ],
+      "sites": [
+        "京都",
+        "室町御所",
+        "鎌倉"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "kanamari-matsu",
+      "name": "金成マツ（イメカヌ）",
+      "life": "1875～1961年",
+      "category": "アイヌ文化・文学",
+      "characters": 432,
+      "scenes": 6,
+      "related": [
+        "モナシノウク",
+        "知里幸恵",
+        "知里真志保",
+        "金田一京助"
+      ],
+      "sites": [
+        "登別",
+        "旭川",
+        "平取",
+        "知里幸恵銀のしずく記念館"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "basho",
+      "name": "松尾芭蕉",
+      "life": "1644～1694年",
+      "category": "江戸・文学",
+      "characters": 383,
+      "scenes": 6,
+      "related": [
+        "河合曾良",
+        "向井去来"
+      ],
+      "sites": [
+        "伊賀上野",
+        "深川",
+        "平泉",
+        "山寺",
+        "大垣"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "sen-rikyu",
+      "name": "千利休",
+      "life": "1522～1591年",
+      "category": "戦国・茶の湯",
+      "characters": 346,
+      "scenes": 6,
+      "related": [
+        "織田信長",
+        "豊臣秀吉",
+        "武野紹鷗"
+      ],
+      "sites": [
+        "堺",
+        "大徳寺",
+        "待庵",
+        "聚楽第跡"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "musashi",
+      "name": "宮本武蔵",
+      "life": "1580年代頃～1645年",
+      "category": "江戸初期・武芸文化",
+      "characters": 361,
+      "scenes": 6,
+      "related": [
+        "佐々木小次郎",
+        "細川忠利"
+      ],
+      "sites": [
+        "巌流島",
+        "熊本",
+        "霊巌洞"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "atsu",
+      "name": "天璋院（篤姫）",
+      "life": "1836～1883年",
+      "category": "幕末・女性政治",
+      "characters": 356,
+      "scenes": 6,
+      "related": [
+        "島津斉彬",
+        "徳川家定",
+        "和宮",
+        "徳川慶喜"
+      ],
+      "sites": [
+        "鹿児島城",
+        "江戸城",
+        "寛永寺"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "shima-aki",
+      "name": "島津斉彬",
+      "life": "1809～1858年",
+      "category": "幕末・藩主",
+      "characters": 317,
+      "scenes": 6,
+      "related": [
+        "島津久光",
+        "阿部正弘",
+        "西郷隆盛",
+        "天璋院"
+      ],
+      "sites": [
+        "鹿児島城",
+        "仙巌園",
+        "尚古集成館"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "sakamoto-nakaoka",
+      "name": "中岡慎太郎",
+      "life": "1838～1867年",
+      "category": "幕末・政治活動",
+      "characters": 364,
+      "scenes": 6,
+      "related": [
+        "坂本龍馬",
+        "西郷隆盛",
+        "板垣退助"
+      ],
+      "sites": [
+        "高知城",
+        "北川村",
+        "京都"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
+    },
+    {
+      "id": "yamamoto-yaeko",
+      "name": "新島八重（山本八重）",
+      "life": "1845～1932年",
+      "category": "幕末・近代女性史",
+      "characters": 363,
+      "scenes": 6,
+      "related": [
+        "山本覚馬",
+        "新島襄",
+        "松平容保"
+      ],
+      "sites": [
+        "会津若松城",
+        "同志社大学",
+        "京都"
+      ],
+      "sourceFile": "lecture-support/biography-regional-castle-culture.json",
+      "status": "regional-storyboard-draft"
     }
   ],
   "notes": [
     "台本ファイルはアプリ本体に未組み込み。既存30人はアプリ内の人物伝で、新規5分台本とは区別。",
     "新規156人は短い6場面の初稿。5分間の音声を生成できる長さではないため、ナレーション拡充と音声尺確認が必要。",
-    "個別の史料照合、地図データの検証、素材利用条件、音声生成は別工程。"
+    "個別の史料照合、地図データの検証、素材利用条件、音声生成は別工程。",
+    "地域史・築城者・藩主・文化史の追加台本は旧初稿と同じ6場面形式。個別資料を参照した人物も含むが、全章の史実照合は未完了。"
   ]
 }
