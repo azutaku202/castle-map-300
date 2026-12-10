@@ -686,3 +686,12 @@ dialog[data-primary-screen][open]>.dialog-title{position:sticky;top:0;background
 #history-library-dialog .hl-player-expanded .hl-player-media{max-height:min(51dvh,520px);overflow:auto;overscroll-behavior:contain}
 #history-library-dialog .hl-player-expanded .hl-player-subtitle{min-height:3.2em;bottom:0}
 @media(max-width:600px){#history-library-dialog .hl-player-subtitle{font-size:19px;line-height:1.5;padding:9px 10px;min-height:4.5em}#history-library-dialog .hl-player-expanded .hl-player-media{max-height:43dvh}#history-library-dialog .hl-player-controls{gap:4px}#history-library-dialog .hl-player-controls button{min-height:44px}#history-library-dialog .hl-player-options select{min-height:44px}}
+
+/* Lecture transport: accessible controls and explicit audio cache state. */
+#history-library-dialog .hl-audio-state{font-size:14px;line-height:1.45;margin:8px 0;padding:8px 10px;border:1px solid #b8c9d7;border-radius:8px;background:#edf3f8;color:#243b51;overflow-wrap:anywhere}
+#history-library-dialog .hl-audio-state[data-saved=yes]{background:#e4f3e9;border-color:#9ec6ab;color:#234c36}
+#history-library-dialog .hl-player-controls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+#history-library-dialog .hl-player-controls button{min-width:0;min-height:44px;white-space:normal;font-size:clamp(12px,2.5vw,15px);padding:6px 4px}
+#history-library-dialog .hl-player-controls .hl-player-time{grid-column:1/-1;text-align:right;margin:0;font-variant-numeric:tabular-nums;font-size:14px}
+#history-library-dialog .hl-player-controls input[type=range]{grid-column:1/-1;width:100%;min-height:38px;margin:0}
+@media(max-width:400px){#history-library-dialog .hl-player-controls{grid-template-columns:repeat(4,minmax(0,1fr))}#history-library-dialog .hl-player-controls button:first-child{grid-column:1/-1;min-height:48px;font-size:16px}}
