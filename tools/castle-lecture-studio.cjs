@@ -33,8 +33,14 @@ function compile(seed,env,castles){
    return L;
   };
   const L=context(e.era,'第2章｜成立した時代');
-  for(const f of item.frames.slice(1).filter(f=>/^城の歴史|^年表/.test(f.title)))add(f.title,f.text,src(f),/^年表/.test(f.title)?'timeline':'photo',{date:f.title.startsWith('年表｜')?f.title.slice(3):null});
-  const dated=uniq(item.years||[]).filter(y=>Number.isInteger(y)&&y>=1467&&y<=1615).sort((a,b)=>a-b);
+  const dated=uniq(item.years||[]).filter(y=>Number.isInteger(y)&&y>=1467&&y<=1615).sort((a,b)=>a-b),extraYears=new Set();
+  for(const f of item.frames.slice(1).filter(f=>/^城の歴史|^年表/.test(f.title))){
+   const date=f.title.startsWith('年表｜')?f.title.slice(3):null;
+   const y=Number((date||f.text).match(/(?:^|[^0-9])((?:14[6-9]|15[0-9]|16[01])[0-9])年/)?.[1]);
+   const power=Number.isInteger(y)&&y>=1467&&y<=1615&&!dated.includes(y)&&extraYears.size<2&&!extraYears.has(y);
+   if(power)extraYears.add(y);
+   add(f.title,f.text,src(f),power?'power':date?'timeline':'photo',{date,...(power?{year:y}:{})});
+  }
   // Map snapshots in chronological order; preserve the exact already-authored narration.
   for(const y of dated){const f=item.frames.find(f=>f.year===y);if(f)add(f.title,f.text,src(f),'power',{year:y})}
   add('第3章｜関係する城を地図で比較',item.name+'と'+other.name+'の位置を確認します。'+e.analysis,allRefs,'compare',{focus:[item.num,other.num],sites:[item.name,other.name]});
@@ -62,7 +68,7 @@ function compile(seed,env,castles){
   const review=item.frames.find(f=>/^復習/.test(f.title));if(review)add('第5章｜復習・現地で確かめる問い',review.text,src(review),'location');
   const estimate=Math.round(scenes.reduce((s,f)=>s+duration(f.text)+.7,0)),characterCount=scenes.reduce((s,f)=>s+chars(f.text),0);
   if(scenes.length<9||characterCount<800||!scenes.some(f=>f.visual==='compare')||!scenes.every(f=>f.sources.length))throw Error('Quality gate '+item.name+' '+characterCount);
-  out[e.num]={...item,years:dated,frames:scenes,related:[e.compare],targetSeconds:300,estimatedSeconds:estimate,characterCount,refs:refs(scenes.flatMap(f=>f.sources))};
+  out[e.num]={...item,years:uniq([...dated,...extraYears]).sort((a,b)=>a-b),frames:scenes,related:[e.compare],targetSeconds:300,estimatedSeconds:estimate,characterCount,refs:refs(scenes.flatMap(f=>f.sources))};
   audit.push({num:e.num,name:item.name,scenes:scenes.length,characters:characterCount,estimatedSeconds:estimate,sourceCount:out[e.num].refs.length,mapScenes:scenes.filter(f=>['location','compare','power'].includes(f.visual)).length,needsDurationReview:estimate<240||estimate>360});
  }
  if(Object.keys(out).length!==100)throw Error('Incomplete compiled inventory');
