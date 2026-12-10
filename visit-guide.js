@@ -969,7 +969,7 @@ const BEAR_REPORTS=[
 ];
 // Independent dated observation index, never a prediction of absence.
 const BEAR_FEED='https://raw.githubusercontent.com/azutaku202/castle-map-300/castle-bear-data-v1/bear-data.json',BEAR_DAY=86400000;
-let bearFeed=null,bearLoad=null,bearLastTry=0;
+let bearFeed=null,bearLoad=null,bearLastTry=0,bearRetry=300000;
 function bearDate(s){return typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(Date.parse(s)).toISOString().slice(0,10)===s;}
 function bearSource(s){try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&(u.hostname.endsWith('.lg.jp')||u.hostname.endsWith('.go.jp')||u.hostname==='yamaguchi-opendata.jp');}catch{return false;}}
 function validBearFeed(j,now=Date.now()){
@@ -1005,18 +1005,18 @@ async function syncBearReports({manual=false,signal}={}){
  if(bearLoad)return bearLoad;
  const c=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
  if(navigator.onLine===false||c?.saveData||c?.type==='cellular'||['slow-2g','2g'].includes(c?.effectiveType)||(!manual&&(document.hidden||window.CASTLE_INFO_SYNC?.policy(document.getElementById('info-sync-mode')?.value||'auto',navigator.onLine,c)!=='allow')))return {ok:false,status:'熊情報：保存済みを使用'};
- if(!manual&&Date.now()-bearLastTry<3600000)return {ok:!!bearFeed,status:'熊情報：前回の取得結果を使用'};
+ if(!manual&&Date.now()-bearLastTry<bearRetry)return {ok:!!bearFeed,status:'熊情報：前回の取得結果を使用'};
  bearLastTry=Date.now();const ctrl=new AbortController(),abort=()=>ctrl.abort(),timer=setTimeout(abort,25000);if(signal?.aborted)abort();else signal?.addEventListener('abort',abort,{once:true});
  bearLoad=(async()=>{try{const r=await fetch(BEAR_FEED,{cache:'no-store',credentials:'omit',redirect:'error',signal:ctrl.signal});if(!r.ok||Number(r.headers.get('content-length'))>4000000)throw Error('HTTP '+r.status);const raw=await r.text();if(raw.length>4000000)throw Error('配信サイズ超過');const j=JSON.parse(raw);if(signal?.aborted||bearFeed&&j?.generated<bearFeed.generated||!setBearFeed(j))throw Error('無効または古い観測データ');
  try{const store=await caches.open('castle-bear-reports-v1');await store.put(BEAR_FEED,new Response(raw,{headers:{'Content-Type':'application/json'}}));}catch{}
- window.dispatchEvent(new Event('castle-bear-data'));return {ok:true,status:'熊情報：'+Object.keys(j.areas).length+'都道府県・'+Object.values(j.areas).reduce((n,x)=>n+x.points.length,0)+'観測区画を更新'};
- }catch(e){return {ok:false,status:'熊情報：取得できず、保存済みを維持'};}finally{clearTimeout(timer);signal?.removeEventListener('abort',abort);}})();
+ bearRetry=3600000;window.dispatchEvent(new Event('castle-bear-data'));return {ok:true,status:'熊情報：'+Object.keys(j.areas).length+'都道府県・'+Object.values(j.areas).reduce((n,x)=>n+x.points.length,0)+'観測区画を更新'};
+ }catch(e){bearRetry=300000;return {ok:false,status:'熊情報：取得できず（'+String(e?.message||e).slice(0,100)+'）、保存済みを維持。5分後に再試行可能'};}finally{clearTimeout(timer);signal?.removeEventListener('abort',abort);}})();
  try{return await bearLoad;}finally{bearLoad=null;}
 }
 async function startBearSync(){
  if(typeof window==='undefined')return;
  try{const r=await (await caches.open('castle-bear-reports-v1')).match(BEAR_FEED);if(r&&setBearFeed(await r.json()))window.dispatchEvent(new Event('castle-bear-data'));}catch{}
- const sync=()=>syncBearReports().catch(()=>{});window.addEventListener('online',sync);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync();});document.getElementById('info-sync-mode')?.addEventListener('change',sync);(navigator.connection||navigator.mozConnection||navigator.webkitConnection)?.addEventListener?.('change',sync);setInterval(sync,3600000);sync();
+ const sync=()=>syncBearReports().catch(()=>{});window.addEventListener('online',sync);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync();});document.getElementById('info-sync-mode')?.addEventListener('change',sync);(navigator.connection||navigator.mozConnection||navigator.webkitConnection)?.addEventListener?.('change',sync);setInterval(sync,300000);sync();
 }
 
 function makeVisitGuide(input){
