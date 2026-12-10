@@ -1,5 +1,5 @@
 {
-  "version": "10.1.52",
+  "version": "10.1.53",
   "files": [
     "./",
     "./index.html",
@@ -64,12 +64,14 @@
     "./power-sengoku-model.json",
     "./POWER-DATA-SOURCES.md",
     "./POWER-MODEL-LICENSE.txt",
+    "./history-library.js",
+    "./history-library.css",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 76965,
-      "sha256": "1a012cdb91c7dc0c38e0fd44d52494635c8aea9b6f685539ab5bf91e2e1d4c92"
+      "bytes": 77528,
+      "sha256": "e662f87fd1eb04f29ae44d04fa14270862dc2149ace75031f19d57fbaa986294"
     },
     "style.css": {
       "bytes": 75391,
@@ -77,7 +79,7 @@
     },
     "app.js": {
       "bytes": 156099,
-      "sha256": "9b42f1508c1f5126203853470b1b892f154eaac3fe978b7089a07d0f16b300c9"
+      "sha256": "3bbe0a885a9866a6e354d6e3b76af127a11617dd4f4f8660d71de418c8219af1"
     },
     "data.js": {
       "bytes": 221390,
@@ -314,6 +316,14 @@
     "visit-guide.js": {
       "bytes": 46358,
       "sha256": "b387eb53826b43dc0cda15eb38f56a4468374dc033a157c527d3c0293e6c3afc"
+    },
+    "history-library.js": {
+      "bytes": 30555,
+      "sha256": "260bd37360b9cb904f98218847f08512380bc3ed8bf85e762571f2565ce5858b"
+    },
+    "history-library.css": {
+      "bytes": 3110,
+      "sha256": "6629b83226b68f17cddb1951c6f22c8431adcb9872bd191a9ff823d68570bc85"
     }
   }
 }
