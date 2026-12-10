@@ -38,6 +38,8 @@ function policy(mode,online,connection){if(!online)return 'offline';if(mode==='m
 async function readBytes(r,max){if(!r.ok||r.status!==200)throw Error('取得失敗（HTTP '+r.status+'）');const len=Number(r.headers.get('content-length'));if(len>max)throw Error('配信ファイルが大きすぎます');if(!r.body){const b=await r.arrayBuffer();if(b.byteLength>max)throw Error('配信ファイルが大きすぎます');return new Uint8Array(b);}const reader=r.body.getReader(),parts=[];let n=0;try{for(;;){const {done,value}=await reader.read();if(done)break;n+=value.byteLength;if(n>max)throw Error('配信ファイルが大きすぎます');parts.push(value);}}finally{try{await reader.cancel()}catch{}reader.releaseLock();}const out=new Uint8Array(n);let at=0;for(const p of parts){out.set(p,at);at+=p.byteLength;}return out;}
 const decode=b=>new TextDecoder('utf-8',{fatal:true}).decode(b);
 async function digest(b){return [...new Uint8Array(await crypto.subtle.digest('SHA-256',b))].map(v=>v.toString(16).padStart(2,'0')).join('');}
+// A bundled, validated baseline supersedes only older/equal published feed copies.
+function obsoleteFeed(raw,baseline){if(typeof raw!=='string'||!validFeed(baseline))return false;try{return parse(raw,validFeed).revision<=baseline.revision;}catch{return false;}}
 function start({baseline,onApply,onWatch,onStatus,onAllowed}){
  if(!validFeed(baseline))throw Error('同梱データが不正です');
  let feed=baseline,watch=null,busy=false,lastAttempt=0,lastOK=0,mode='manual',status='端末内の情報を使用中（手動更新）';
@@ -46,7 +48,7 @@ function start({baseline,onApply,onWatch,onStatus,onAllowed}){
  const prefix='shiro.archive.research-sync.v1:'+new URL('./',location.href).href+':';
  const read=k=>{try{return localStorage.getItem(prefix+k)}catch{return null}};
  const write=(k,v)=>localStorage.setItem(prefix+k,v);
- try{const m=read('mode');if(['wifi','manual'].includes(m))mode=m;const raw=read('feed');if(raw&&raw.length<=MAX){const f=parse(raw,validFeed);if(f.revision>feed.revision)feed=f;}const w=read('watch');if(w&&w.length<=MAX)watch=parse(w,validWatch);const t=Number(read('lastOK'));if(Number.isFinite(t)&&t<=Date.now()&&t>=0)lastOK=t;}catch{}
+ try{const m=read('mode');if(['wifi','manual'].includes(m))mode=m;const raw=read('feed');if(raw&&raw.length<=MAX){const f=parse(raw,validFeed);if(f.revision>feed.revision)feed=f;else if(obsoleteFeed(raw,baseline)&&read('feed')===raw){try{localStorage.removeItem(prefix+'feed')}catch{}}}const w=read('watch');if(w&&w.length<=MAX)watch=parse(w,validWatch);const t=Number(read('lastOK'));if(Number.isFinite(t)&&t<=Date.now()&&t>=0)lastOK=t;}catch{}
  const report=()=>onStatus({revision:feed.revision,publishedAt:feed.publishedAt,mode,status,lastOK,busy,supported,network:policy(mode,navigator.onLine,conn),watchAt:watch?.checkedAt||null});
  if(feed!==baseline)onApply(feed.castles);if(watch)onWatch(watch);report();
  async function fetchFile(name,max,signal){const controller=new AbortController(),abort=()=>controller.abort(),t=setTimeout(abort,25000);if(signal?.aborted)abort();else signal?.addEventListener('abort',abort,{once:true});try{return await readBytes(await fetch(new URL(name,location.href),{cache:'no-store',credentials:'omit',redirect:'error',signal:controller.signal}),max)}finally{clearTimeout(t);signal?.removeEventListener('abort',abort);}}
@@ -82,5 +84,5 @@ function start({baseline,onApply,onWatch,onStatus,onAllowed}){
  window.addEventListener('online',()=>check({reconnect:true}));window.addEventListener('offline',()=>{status='オフライン：保存済み情報を使用';report()});window.addEventListener('focus',()=>check());document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});conn?.addEventListener?.('change',()=>check({reconnect:true}));setInterval(()=>check(),60000);setTimeout(()=>check(),0);
  return {check,setMode,getState:()=>({publishedAt:feed.publishedAt,revision:feed.revision,lastOK,watchAt:watch?.checkedAt||null,busy})};
 }
-window.CASTLE_INFO_SYNC={start,validFeed,validMeta,validWatch,policy};
+window.CASTLE_INFO_SYNC={start,validFeed,validMeta,validWatch,policy,obsoleteFeed};
 })();
