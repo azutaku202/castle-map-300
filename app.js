@@ -5,7 +5,7 @@ const EXTRA_CATALOG=[...(window.CASTLE_PREMIUM_DATA||[]),...(window.CASTLE_DIREC
 const validExtra=c=>Number.isFinite(c.lat)&&Number.isFinite(c.lon);
 const EUROPE_LOCALITIES=["イニシュモア島","ウィンザー","ウォリック","エディンバラ","カーフィリー","カナーヴォン","コンウィ","ドーヴァー","ハーレック","ロンドン","ヨーク","フェラーラ","アンドリア","ナポリ","ヴェローナ","ローマ","イーモラ","ミラノ","サン・レーオ","アッシジ","ポルトヴェネレ","エルバ島ポルトフェッラーイオ","タリン","ハイデンライヒシュタイン","フォルヒテンシュタイン","ヴェルフェン","ザルツブルク","ラウンスドルフ","マーストリヒト","ナフプリオ周辺","ナフプリオ","ミキネス","ロドス島リンドス","ミストラ（スパルタ近郊）","ロドス島ロードス","パトモス島","ドゥブロヴニク","サンマリノ市","ヴェトー","ベリンツォーナ","マリエフレッド","グラナダ","コカ","シグエンサ","セゴビア","ベルモンテ（クエンカ県）","アビラ","コルドバ","トレド","スピシュスケー・ポドフラジエ","リュブリャナ","ベオグラード","プラハ","チェスキー・クルムロフ","ヘルシンゲル","ヒレレズ","アイゼナハ","コーブルク","ハイデルベルク","カウプ","ヴィーアシェム","ブラウバッハ","コッヘム","バート・ホンブルク","ニュルンベルク","ローテンブルク","イスタンブール","オスロ","ブダペスト","ヘルシンキ","アンジェ","アンボワーズ","ヴィトレ","レ・ザンドリ","シノン","タラスコン","マルセイユ沖イフ島","フジェール","モン・サン・ミシェル","エグ・モルト","カルカソンヌ","ヴィディン","ニャスヴィシュ","ディナン","ゲント","マルボルク","リスボン","シントラ","オビドス","バレッタ","リガ","ヴィリニュス","ファドゥーツ","フネドアラ","ブラン","ヴィアンデン","ルクセンブルク市","カザン","ヴェリーキー・ノヴゴロド","モスクワ"];
 const placeJP=c=>c.group===3?(EUROPE_LOCALITIES[c.id-201]||c.name):c.place;
-const VERSION='10.2.27';
+const VERSION='10.2.28';
 const mapInfoToggle=$('#map-info-toggle');
 mapInfoToggle.addEventListener('click',()=>{const expanded=$('#map-footer').classList.toggle('map-info-expanded');mapInfoToggle.setAttribute('aria-expanded',String(expanded));mapInfoToggle.textContent=expanded?'地図情報を閉じる':'地図情報';});
 const FEATURES={prefFill:'訪問済み都道府県を塗りつぶす',prefAuto:'城の訪問記録から都道府県を自動判定',accessInfo:'公式案内・交通評価を表示',accessColors:'アクセス評価でピンを色分け',cluster:'密集ピンをまとめる（文字なし）',favoriteRings:'お気に入りを強調',rememberMap:'前回の地図位置を記憶',visitHistory:'再訪問・日付履歴',fieldInfo:'登城口・スタンプ・御城印情報',photos:'写真の縮小保存',historyMore:'歴史・文化財調査の案内',tripPlans:'旅行コース・予算・持ち物',extraStats:'訪問統計・カレンダー',record:'城巡り記録（御城印・スタンプ・メモ・予定）',nearby:'近くの名城（直線距離）',facilities:'関連資料館・博物館',materials:'歴史資料・発掘報告書',prep:'登城前の公式情報確認',journal:'達成率・記録一覧・訪問計画',largePins:'大きなピン',doubleZoom:'ダブルタップ・ダブルクリック拡大',countryBorders:'国境を表示',prefBorders:'都道府県境を表示',showScale:'縮尺を表示',visitColors:'訪問済みの色分け',directDetail:'城をタップして直接詳細を開く',hideFiltersFull:'全画面時は絞り込みボタンを省略',startFull:'起動時から全画面',hideSearchFull:'全画面時は検索欄も隠す',strongBorders:'境界線を濃くする',visitTicks:'訪問済みのチェックマーク',contrastMap:'海と陸の色をはっきりさせる',motionEffects:'アニメーション・御城印風の演出'};const PREF='shiro.archive.options.v4';let prefs={prefFill:true,prefAuto:true,accessInfo:true,accessColors:false,cluster:false,favoriteRings:true,rememberMap:true,visitHistory:true,fieldInfo:true,photos:false,historyMore:true,tripPlans:true,extraStats:true,record:true,nearby:true,facilities:true,materials:true,prep:true,journal:true,largePins:false,doubleZoom:true,countryBorders:true,prefBorders:true,showScale:true,visitColors:true,directDetail:false,hideFiltersFull:true,startFull:false,hideSearchFull:false,strongBorders:false,visitTicks:true,contrastMap:false,motionEffects:true};let filters={favorite:false,plan:false,noStamp:false,noGojoin:false,area:'',kind:'',access:''};let detailId=null;
@@ -933,25 +933,36 @@ initModeHub($,clearGesture,dismissMapSearch,setMapTools);
 
  const VOICE_PROFILE="voicevox-zundamon-normal-v2",VOICE_CREDIT="VOICEVOX:ずんだもん",VOICE_PACK_ROOT="https://raw.githubusercontent.com/azutaku202/castle-map-300/castle-lecture-audio-v1/packs/",VOICE_CACHE="castle-lecture-voice-v1",VOICE_LIMIT=12*1024*1024;
  function voiceTexts(frames){return frames.filter(f=>f.text.trim()).flatMap(f=>captionChunks(f.text))}
- function voiceSignatureInput(texts){return JSON.stringify([VOICE_PROFILE,texts])}
+ const VOICE_LEGACY_PROFILE="voicevox-zundamon-normal-v1";
+ function voiceSignatureInput(texts,profile=VOICE_PROFILE){return JSON.stringify([profile,texts])}
  async function voiceHash(s){if(!window.crypto?.subtle)throw Error("音声照合を利用できません");const bytes=typeof s==="string"?new TextEncoder().encode(s):s;return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),v=>v.toString(16).padStart(2,"0")).join("")}
- async function voicePackAddress(key,texts){if(!/^(castle-\d{1,3}|course-[a-z_]+|person-[a-z0-9_-]+)$/.test(key||""))return null;const signature=await voiceHash(voiceSignatureInput(texts));return{key,signature,url:VOICE_PACK_ROOT+key+"-"+signature+".json"}}
+ async function voicePackAddress(key,texts,profile=VOICE_PROFILE){if(!/^(castle-\d{1,3}|course-[a-z_]+|person-[a-z0-9_-]+)$/.test(key||""))return null;const signature=await voiceHash(voiceSignatureInput(texts,profile));return{key,profile,signature,url:VOICE_PACK_ROOT+key+"-"+signature+".json"}}
  function voiceBytes(data){if(typeof data!=="string"||data.length>1000000||!data.length||!/^[A-Za-z0-9+/]+={0,2}$/.test(data))throw Error("音声の形式が不正");const s=atob(data);return Uint8Array.from(s,c=>c.charCodeAt(0))}
  async function verifyVoicePack(response,addr,texts){
   const length=Number(response.headers.get("content-length")||0);if(length>VOICE_LIMIT)throw Error("音声パック上限を超えています");
   const raw=await response.text();if(raw.length>VOICE_LIMIT)throw Error("音声パック上限を超えています");const p=JSON.parse(raw);
-  if(p.schema!==1||p.profile!==VOICE_PROFILE||p.credit!==VOICE_CREDIT||p.key!==addr.key||p.signature!==addr.signature||!Array.isArray(p.clips)||p.clips.length!==texts.length)throw Error("教材と音声の版が一致しません");
+  if(p.schema!==1||p.profile!==addr.profile||p.credit!==VOICE_CREDIT||p.key!==addr.key||p.signature!==addr.signature||!Array.isArray(p.clips)||p.clips.length!==texts.length)throw Error("教材と音声の版が一致しません");
   for(const c of p.clips){if(!Number.isFinite(c.durationMs)||c.durationMs<100||c.durationMs>120000||!(/^[a-f0-9]{64}$/.test(c.sha256)))throw Error("不正な音声情報");const data=voiceBytes(c.data);if(await voiceHash(data)!==c.sha256)throw Error("音声データの整合性エラー")}
   return p;
  }
- async function loadVoicePack(key,texts,{network=false,signal}={}){
-  const addr=await voicePackAddress(key,texts);if(!addr)return null;
+ async function loadVoicePackVersion(key,texts,{network=false,signal,profile=VOICE_PROFILE,timeout=18000}={}){
+  if(signal?.aborted)return null;const addr=await voicePackAddress(key,texts,profile);if(!addr)return null;
   let cache;try{cache=await caches.open(VOICE_CACHE)}catch{}
-  if(cache){const saved=await cache.match(addr.url);if(saved)try{return await verifyVoicePack(saved,addr,texts)}catch{await cache.delete(addr.url)}}
+  if(cache){const saved=await cache.match(addr.url);if(saved)try{return Object.assign(await verifyVoicePack(saved,addr,texts),{offlineSaved:true})}catch{await cache.delete(addr.url)}}
   if(!network||navigator.onLine===false||signal?.aborted||navigator.connection?.saveData||navigator.connection?.type==="cellular")return null;
-  const ctrl=new AbortController(),abort=()=>ctrl.abort(),timer=setTimeout(abort,18000);signal?.addEventListener("abort",abort,{once:true});
-  try{const res=await fetch(addr.url,{signal:ctrl.signal,credentials:"omit",cache:"no-store",referrerPolicy:"no-referrer"});if(!res.ok)return null;const copy=res.clone(),p=await verifyVoicePack(res,addr,texts);if(cache&&!ctrl.signal.aborted)try{await cache.put(addr.url,copy);const prefix=VOICE_PACK_ROOT+key+"-";for(const request of await cache.keys())if(request.url.startsWith(prefix)&&request.url!==addr.url)await cache.delete(request)}catch{}return p}
+  const ctrl=new AbortController(),abort=()=>ctrl.abort(),timer=setTimeout(abort,timeout);signal?.addEventListener("abort",abort,{once:true});
+  try{const res=await fetch(addr.url,{signal:ctrl.signal,credentials:"omit",cache:"no-store",referrerPolicy:"no-referrer"});if(!res.ok)return null;const copy=res.clone(),p=await verifyVoicePack(res,addr,texts);if(ctrl.signal.aborted)return null;p.offlineSaved=false;if(cache)try{await cache.put(addr.url,copy);p.offlineSaved=true;const legacy=await voicePackAddress(key,texts,VOICE_LEGACY_PROFILE),latest=await voicePackAddress(key,texts,VOICE_PROFILE),prefix=VOICE_PACK_ROOT+key+"-";for(const request of await cache.keys())if(request.url.startsWith(prefix)&&request.url!==legacy.url&&request.url!==latest.url)await cache.delete(request)}catch{}return p}
   finally{clearTimeout(timer);signal?.removeEventListener("abort",abort)}
+ }
+ // Previous recordings are valid only with the exact ordered subtitle-text signature.
+ async function loadVoicePack(key,texts,{network=false,signal}={}){
+  const attempt=opts=>loadVoicePackVersion(key,texts,{signal,...opts}).catch(()=>null);
+  const current=await attempt({network:false});if(current)return current;
+  const older=await attempt({network:false,profile:VOICE_LEGACY_PROFILE});
+  if(!network||signal?.aborted||navigator.onLine===false)return signal?.aborted?null:older;
+  const fresh=await attempt({network:true,timeout:older?5000:18000});if(fresh)return fresh;
+  if(signal?.aborted)return null;
+  return older||await attempt({network:true,profile:VOICE_LEGACY_PROFILE});
  }
  let narrationContext=null;
  function unlockNarration(){try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return null;if(!narrationContext||narrationContext.state==="closed")narrationContext=new AC();if(narrationContext.state!=="running")narrationContext.resume().catch(()=>{});return narrationContext}catch{return null}}
@@ -1094,10 +1105,10 @@ initModeHub($,clearGesture,dismissMapSearch,setMapTools);
   const stage=el("div",null,"hl-player-stage"),sceneTitle=el("h4","","hl-player-scene"),media=el("div",null,"hl-player-media"),subtitle=el("p","","hl-player-subtitle");subtitle.setAttribute("aria-live","off");stage.append(sceneTitle,media,subtitle);
   const transport=el("div",null,"hl-player-controls"),play=btn("▶ 再生",()=>playing?pause():start()),prev=btn("‹ 前の字幕",()=>seek(pos-1)),next=btn("次の字幕 ›",()=>seek(pos+1)),track=el("input");track.type="range";track.min="0";track.max=String(cues.length-1);track.step="1";track.value="0";track.setAttribute("aria-label","字幕の再生位置");
   const time=el("span","","hl-player-time"),speed=el("select");speed.setAttribute("aria-label","再生速度");for(const x of [.75,1,1.25,1.5,2])speed.append(opt(String(x),x+"倍"));speed.value="1";
-  const voice=btn("ずんだもん音声：ON",()=>{spoken=!spoken;voice.textContent="ずんだもん音声："+(spoken?"ON":"OFF");voice.setAttribute("aria-pressed",String(spoken));if(spoken)unlockNarration();if(playing)runCue()}),captions=btn("字幕：ON",()=>{subtitle.hidden=!subtitle.hidden;captions.textContent="字幕："+(subtitle.hidden?"OFF":"ON");captions.setAttribute("aria-pressed",String(!subtitle.hidden))});
+  const voice=btn("ずんだもん音声：ON",()=>{spoken=!spoken;voice.textContent="ずんだもん音声："+(spoken?"ON":"OFF");voice.setAttribute("aria-pressed",String(spoken));if(spoken)unlockNarration();syncMusic();if(playing)runCue()}),captions=btn("字幕：ON",()=>{subtitle.hidden=!subtitle.hidden;captions.textContent="字幕："+(subtitle.hidden?"OFF":"ON");captions.setAttribute("aria-pressed",String(!subtitle.hidden))});
   const bgm=btn("教材BGM：ON",()=>{muted=!muted;bgm.textContent="教材BGM："+(muted?"OFF":"ON");bgm.setAttribute("aria-pressed",String(!muted));syncMusic()}),saveMusic=btn("BGMを保存・再生",()=>{pause();window.CASTLE_BGM?.prepareLesson?.()}),expand=btn("拡大",()=>{p.classList.toggle("hl-player-expanded");expand.textContent=p.classList.contains("hl-player-expanded")?"拡大を終了":"拡大"});
   for(const b of [voice,captions,bgm])b.setAttribute("aria-pressed","true");
-  const saveVoice=btn("ずんだもん音声を保存",async()=>{pause();saveVoice.disabled=true;try{packPromise=null;const v=await getPack(true);if(p.isConnected)note.textContent=v?"音声を取得しました。再生ボタンから開始できます。":"この教材の音声は未配信・未取得です。字幕で再生できます。"}catch{if(p.isConnected)note.textContent="音声の保存・照合に失敗。字幕で再生できます。"}finally{if(p.isConnected)saveVoice.disabled=!config.voiceKey}});saveVoice.disabled=!config.voiceKey;const options=el("div",null,"hl-player-options");options.append(speed,voice,captions,bgm,saveMusic,saveVoice,expand);
+  const saveVoice=btn("ずんだもん音声を保存",async()=>{pause();saveVoice.disabled=true;try{packPromise=null;if(voicePack?.offlineSaved===false)voicePack=null;const v=await getPack(true);if(p.isConnected)note.textContent=v?(v.offlineSaved?"音声を端末に保存しました。通信なしでも再生できます。":"音声を取得しましたが端末への保存に失敗しました。"):"この教材の音声は未配信・未取得です。字幕で再生できます。"}catch{if(p.isConnected)note.textContent="音声の保存・照合に失敗。字幕で再生できます。"}finally{if(p.isConnected)saveVoice.disabled=!config.voiceKey}});saveVoice.disabled=!config.voiceKey;const options=el("div",null,"hl-player-options");options.append(speed,voice,captions,bgm,saveMusic,saveVoice,expand);
   const chapters=el("details",null,"hl-player-chapters"),chapterBody=el("div",null,"hl-player-chapter-list");chapters.append(el("summary","章を選ぶ（"+frames.length+"章）"),chapterBody);
   const transcript=el("details",null,"hl-player-transcript");transcript.append(el("summary","字幕・解説の全文と出典"));
   let transcriptBuilt=false;transcript.addEventListener("toggle",()=>{if(!transcript.open||transcriptBuilt)return;transcriptBuilt=true;for(const f of frames){const s=el("section");s.append(el("h4",f.title),el("p",f.text));for(const [t,u] of f.sources||[])s.append(link(t,u));transcript.append(s)}});
@@ -1109,7 +1120,7 @@ initModeHub($,clearGesture,dismissMapSearch,setMapTools);
   async function getPack(network){if(!config.voiceKey)return null;if(voicePack)return voicePack;if(!packPromise)packPromise=loadVoicePack(config.voiceKey,cues.map(c=>c.text),{network,signal:voiceAbort.signal}).then(pack=>{voicePack=pack;if(pack){elapsed.length=1;elapsed[0]=0;for(const clip of pack.clips)elapsed.push(elapsed[elapsed.length-1]+clip.durationMs);if(!disposed)paint()}return pack}).catch(()=>null);return packPromise}
   const elapsed=[0];for(const c of cues)elapsed.push(elapsed[elapsed.length-1]+c.duration);
   const format=ms=>{const n=Math.floor(ms/1000);return Math.floor(n/60)+":"+String(n%60).padStart(2,"0")};
-  function syncMusic(){lectureBgm({active:!disposed&&p.isConnected&&d.open,muted,duck:playing&&!!utterance})}
+  function syncMusic(){lectureBgm({active:!disposed&&p.isConnected&&d.open,playing,spoken,muted,duck:playing&&!!utterance})}
   function haltCue(){generation++;clearTimeout(timer);timer=null;const own=utterance;utterance=null;if(own)try{own.onended=null;own.stop();own.disconnect()}catch{}}
 
   function showMedia(f,activeYear=null){
@@ -1137,13 +1148,13 @@ initModeHub($,clearGesture,dismissMapSearch,setMapTools);
    if(spoken&&config.voiceKey){
     try{note.textContent=voicePack?"音声を準備中…":"ずんだもん音声を照合中…";const pack=await getPack(true);if(!valid())return;const ctx=narrationContext;if(pack?.clips[pos]&&ctx){if(ctx.state!=="running")try{await Promise.race([ctx.resume(),new Promise(ok=>setTimeout(ok,1200))])}catch{}if(!valid())return;if(ctx.state!=="running"){pause();note.textContent="端末の音声再生許可が必要です。再生を押してください。";return}
      const bytes=voiceBytes(pack.clips[pos].data),buffer=await ctx.decodeAudioData(bytes.buffer);if(!valid())return;
-     const node=ctx.createBufferSource();node.buffer=buffer;node.playbackRate.value=rate;node.connect(ctx.destination);utterance=node;node.onended=end;node.start();syncMusic();note.textContent=VOICE_CREDIT+"｜音声解説中";timer=setTimeout(end,Math.max(4000,buffer.duration*1000/rate+1500));return
+     const node=ctx.createBufferSource();node.buffer=buffer;node.playbackRate.value=rate;node.connect(ctx.destination);utterance=node;node.onended=end;node.start();syncMusic();note.textContent=VOICE_CREDIT+"｜音声解説中"+(pack.offlineSaved?"・端末保存済み":"・未保存");timer=setTimeout(end,Math.max(4000,buffer.duration*1000/rate+1500));return
     }}catch{}
    }
    if(!valid())return;syncMusic();note.textContent=spoken?"ずんだもんの音声を再生できないため、字幕で継続します。":"字幕で再生中。";timer=setTimeout(end,c.duration/rate)
   }
   function pause(){haltCue();playing=false;syncMusic();paint()}
-  function start(){if(disposed)return;window.CASTLE_GUIDE?.stopStorySpeech?.();if(done){pos=0;done=false}playing=true;shown=-1;paint();window.CASTLE_BGM?.unlockLesson?.();if(spoken){unlockNarration();if(!voicePack)packPromise=null}runCue()}
+  function start(){if(disposed)return;window.CASTLE_GUIDE?.stopStorySpeech?.();if(done){pos=0;done=false}playing=true;shown=-1;paint();syncMusic();window.CASTLE_BGM?.unlockLesson?.();if(spoken){unlockNarration();if(!voicePack)packPromise=null}runCue()}
   function seek(n){haltCue();pos=Math.max(0,Math.min(cues.length-1,Number(n)||0));done=false;paint();if(playing)runCue();else syncMusic()}
   track.oninput=()=>seek(track.value);speed.onchange=()=>{if(playing)runCue()};
   const visibility=()=>{if(document.hidden)pause()};document.addEventListener("visibilitychange",visibility);
