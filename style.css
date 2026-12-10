@@ -664,3 +664,15 @@ dialog[data-primary-screen][open]>.dialog-title{position:sticky;top:0;background
 #history-library-dialog .hl-authored-labels{display:grid;gap:5px}
 #history-library-dialog .hl-authored-labels span{background:#e3edf4;border:1px solid #b2c4d2;border-radius:8px;padding:9px;font-size:clamp(16px,2vw,20px);font-weight:650}
 #history-library-dialog .hl-authored-arrow{text-align:center;color:#40546a;font-size:15px;line-height:1}
+
+/* Lecture illustrations: original conceptual diagrams, synchronized emphasis. */
+#history-library-dialog .hl-structure-svg{width:100%;height:auto;display:block;border-radius:8px;margin:4px 0;background:#f4f1e7}
+#history-library-dialog .hl-authored-labels{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));margin-top:8px}
+#history-library-dialog .hl-study-history{grid-template-columns:1fr}
+#history-library-dialog .hl-authored-labels span{font-size:clamp(14px,1.9vw,18px);font-weight:600}
+#history-library-dialog .hl-authored-labels span[data-remain-type=surviving]{border-left:5px solid #347653;background:#e7f2e8}
+#history-library-dialog .hl-authored-labels span[data-remain-type=reconstructed]{border-left:5px solid #a86b23;background:#f9edda}
+#history-library-dialog .hl-authored-labels .is-active{box-shadow:inset 0 0 0 3px #17628e;background:#d1eafa;color:#163650}
+#history-library-dialog .hl-structure-svg g.is-active rect{fill:#ffdc86;stroke:#aa5d13;stroke-width:4}
+#history-library-dialog .hl-script-status{font-size:12px;color:#40546a}
+@media(max-width:600px){#history-library-dialog .hl-authored-labels{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))}#history-library-dialog .hl-study-history{grid-template-columns:1fr}}

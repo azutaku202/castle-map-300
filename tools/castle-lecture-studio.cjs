@@ -78,15 +78,728 @@ function compile(seed,env,castles){
  // Authored six-chapter scripts override compiled drafts without losing a character.
  // Cards are conceptual labels from each authored visual plan, not measured castle plans.
  const VISUAL_LABELS={
-  14:{history:["馬場氏","江戸氏","佐竹氏","水戸徳川家"],structure:["下の丸","本丸","二の丸","三の丸","土塁・堀切"],present:["現存｜土塁・堀","復元｜大手門（2020年）","復元｜二の丸角櫓（2021年）"],years:[1590,1602,1609]},
-  19:{history:["扇谷上杉氏","後北条氏","徳川政権下の城主"],structure:["曲輪・堀","富士見櫓","門・城下町","本丸御殿"],present:["現存｜本丸御殿","移築復原｜家老詰所","遺構｜富士見櫓跡・中の門堀"],years:[],related:[21]},
-  31:{history:["溝口秀勝","溝口宣直","溝口重雄","溝口直候"],structure:["本丸","二の丸","三の丸","本丸表門・鉄砲櫓","辰巳櫓・三階櫓"],present:["現存｜本丸表門・旧二の丸隅櫓","復元｜辰巳櫓・三階櫓"],years:[1598]},
-  66:{history:["吉見氏","坂崎直盛（1601年）","亀井政矩（1617年）"],structure:["本城","織部丸","大手道・石垣","山麓の藩庁"],present:["遺構｜山上の石垣","山麓｜馬場先櫓・物見櫓","城下町"],years:[1601]},
-  67:{history:["森家4代","松平家9代"],structure:["本丸","二の丸","三の丸","門・櫓・天守跡"],present:["遺構｜石垣・天守跡","復元｜備中櫓（2005年）"],years:[1604]},
-  80:{history:["河野通信・通有（前史）","河野通盛","後期河野氏"],structure:["外堀","内堀","本壇・杉の壇・中壇","土塁・居住区"],present:["遺構｜堀・土塁・地形","展示｜発掘遺物・土塁断面","復元｜武家屋敷"],years:[1585]},
-  91:{history:["松倉氏","高力氏","松平氏","戸田氏","松平氏（再入封）"],structure:["本丸","二の丸","三の丸","内堀・外郭・帯曲輪","五層天守"],present:["遺構｜堀・石垣","再建｜西櫓（1960年）","再建｜天守（1964年）"],years:[],relatedNames:["原城"]},
-  95:{history:["志賀氏","中川秀成","中川氏"],structure:["東の郭","本丸","二の丸","三の丸","西の丸・大手門"],present:["遺構｜大手門跡・高石垣","遺構｜曲輪・御殿跡"],years:[1593,1594,1596]}
- };
+  "1": {
+    "history": [
+      "アイヌの地域社会",
+      "16〜18世紀ごろのチャシ",
+      "1789年｜国後・メナシの蜂起",
+      "個人城主は未確定"
+    ],
+    "structure": [
+      "ノツカマフ一号｜半円状の壕・盛土",
+      "ノツカマフ二号｜浅い壕",
+      "ヲンネモト｜二つの平坦面",
+      "海岸の崖・壕"
+    ],
+    "present": [
+      "現存｜壕・盛土",
+      "国史跡｜24か所",
+      "資料｜市の3D紹介動画"
+    ],
+    "layout": "groups",
+    "keywords": [
+      [
+        "一号",
+        "半円"
+      ],
+      [
+        "二号"
+      ],
+      [
+        "ヲンネモト",
+        "平坦"
+      ],
+      [
+        "崖",
+        "壕"
+      ]
+    ]
+  },
+  "2": {
+    "history": [
+      "江戸幕府・箱館奉行所",
+      "1857年｜着工",
+      "1864年｜完成",
+      "1868年｜新政府・旧幕府勢力",
+      "1869年｜新政府"
+    ],
+    "structure": [
+      "五つの稜堡",
+      "堀",
+      "土塁",
+      "半月堡",
+      "奉行所"
+    ],
+    "present": [
+      "現存｜土蔵・堀・土塁",
+      "復元｜箱館奉行所（2010年）",
+      "資料｜城絵図"
+    ],
+    "layout": "star",
+    "keywords": [
+      [
+        "稜堡",
+        "星形"
+      ],
+      [
+        "堀"
+      ],
+      [
+        "土塁"
+      ],
+      [
+        "半月堡"
+      ],
+      [
+        "奉行所",
+        "庁舎"
+      ]
+    ]
+  },
+  "3": {
+    "history": [
+      "松前慶広・松前氏",
+      "1849年｜幕府の命令",
+      "松前崇広｜幕末の築城",
+      "1868年｜箱館戦争"
+    ],
+    "structure": [
+      "本丸",
+      "二の丸",
+      "三の丸",
+      "三層天守・櫓",
+      "本丸御門",
+      "津軽海峡"
+    ],
+    "present": [
+      "現存｜本丸御門",
+      "1949年｜天守など焼失",
+      "1961年｜天守再建"
+    ],
+    "layout": "coast",
+    "keywords": [
+      [
+        "本丸"
+      ],
+      [
+        "二の丸"
+      ],
+      [
+        "三の丸"
+      ],
+      [
+        "天守",
+        "櫓"
+      ],
+      [
+        "本丸御門",
+        "櫓門"
+      ],
+      [
+        "津軽海峡",
+        "海上"
+      ]
+    ]
+  },
+  "4": {
+    "history": [
+      "津軽為信",
+      "津軽信枚（1611年）",
+      "1627年｜天守焼失",
+      "1694〜1699年｜石垣",
+      "津軽寧親（1810年）"
+    ],
+    "structure": [
+      "本丸",
+      "北の郭",
+      "二の丸",
+      "三の丸",
+      "四の丸",
+      "西の郭",
+      "三重の濠"
+    ],
+    "present": [
+      "現存｜天守・門・櫓",
+      "2015年以降｜保存修理",
+      "資料｜石垣・曳屋"
+    ],
+    "layout": "groups"
+  },
+  "5": {
+    "history": [
+      "1334年｜南部師行",
+      "根城南部氏",
+      "1627年｜遠野へ移転"
+    ],
+    "structure": [
+      "本丸",
+      "中館",
+      "東善寺館",
+      "岡前館",
+      "沢里館",
+      "空堀"
+    ],
+    "present": [
+      "現存｜曲輪・堀",
+      "復原｜主殿など",
+      "資料｜発掘成果"
+    ],
+    "layout": "groups"
+  },
+  "6": {
+    "history": [
+      "南部信直",
+      "南部利直",
+      "南部重直（1633年）",
+      "1874年｜建物撤去",
+      "1906年｜公園"
+    ],
+    "structure": [
+      "内曲輪",
+      "外曲輪",
+      "遠曲輪",
+      "本丸・二の丸・三の丸・淡路丸",
+      "北上川・中津川"
+    ],
+    "present": [
+      "現存｜石垣",
+      "現在｜城跡公園",
+      "資料｜江戸時代の城絵図"
+    ],
+    "layout": "nested",
+    "keywords": [
+      [
+        "内曲輪"
+      ],
+      [
+        "外曲輪"
+      ],
+      [
+        "遠曲輪"
+      ],
+      [
+        "本丸",
+        "淡路丸"
+      ],
+      [
+        "北上川",
+        "中津川"
+      ]
+    ]
+  },
+  "7": {
+    "history": [
+      "第1期｜724年",
+      "第2期｜762年",
+      "第3期｜780年以後",
+      "第4期｜869年以後"
+    ],
+    "structure": [
+      "外郭（約1km四方）",
+      "政庁（103×116m）",
+      "南門",
+      "東門・西門",
+      "正殿・脇殿・後殿"
+    ],
+    "present": [
+      "遺構｜政庁跡・門跡",
+      "復元｜第2期南門（2025年公開）",
+      "資料｜発掘調査"
+    ],
+    "layout": "tagajo",
+    "keywords": [
+      [
+        "外郭",
+        "一キロ"
+      ],
+      [
+        "政庁",
+        "百三"
+      ],
+      [
+        "南門"
+      ],
+      [
+        "東",
+        "西"
+      ],
+      [
+        "正殿",
+        "脇殿",
+        "後殿"
+      ]
+    ]
+  },
+  "14": {
+    "history": [
+      "馬場氏",
+      "江戸氏",
+      "佐竹氏",
+      "水戸徳川家"
+    ],
+    "structure": [
+      "下の丸",
+      "本丸",
+      "二の丸",
+      "三の丸",
+      "土塁・堀切"
+    ],
+    "present": [
+      "現存｜土塁・堀",
+      "復元｜大手門（2020年）",
+      "復元｜二の丸角櫓（2021年）"
+    ],
+    "years": [
+      1590,
+      1602,
+      1609
+    ],
+    "layout": "linear",
+    "direction": "東から西へ",
+    "keywords": [
+      [
+        "下の丸"
+      ],
+      [
+        "本丸"
+      ],
+      [
+        "二の丸"
+      ],
+      [
+        "三の丸"
+      ],
+      [
+        "土塁",
+        "堀切"
+      ]
+    ]
+  },
+  "17": {
+    "history": [
+      "岩松氏（1469年）",
+      "横瀬氏",
+      "由良氏",
+      "後北条氏"
+    ],
+    "structure": [
+      "実城",
+      "北城・西城",
+      "八王子山ノ砦",
+      "堀切・土塁",
+      "大手虎口・石垣",
+      "日ノ池・月ノ池"
+    ],
+    "present": [
+      "遺構｜堀切・石垣",
+      "整備｜大手虎口",
+      "遺構｜日ノ池・月ノ池",
+      "資料｜ガイダンス施設"
+    ],
+    "layout": "groups"
+  },
+  "19": {
+    "history": [
+      "扇谷上杉氏",
+      "後北条氏",
+      "徳川政権下の城主"
+    ],
+    "structure": [
+      "本丸・二の丸・三の丸",
+      "西曲輪",
+      "富士見櫓",
+      "門・堀",
+      "武家地・商人の町",
+      "新河岸川の舟運"
+    ],
+    "present": [
+      "現存｜本丸御殿",
+      "移築復原｜家老詰所",
+      "遺構｜富士見櫓跡・中の門堀"
+    ],
+    "years": [],
+    "related": [
+      21
+    ],
+    "layout": "groups"
+  },
+  "21": {
+    "history": [
+      "太田道灌（1457年）",
+      "徳川家康（1590年）",
+      "徳川秀忠",
+      "徳川家光",
+      "1657年｜天守焼失"
+    ],
+    "structure": [
+      "外堀・総構",
+      "内堀",
+      "本丸・二の丸・西の丸",
+      "本丸御殿｜表・中奥・大奥"
+    ],
+    "present": [
+      "遺構｜天守台・堀",
+      "現存｜富士見櫓・富士見多聞",
+      "現在｜皇居東御苑"
+    ],
+    "layout": "nested",
+    "keywords": [
+      [
+        "外堀",
+        "総構"
+      ],
+      [
+        "内堀"
+      ],
+      [
+        "本丸",
+        "西の丸"
+      ],
+      [
+        "表",
+        "中奥",
+        "大奥"
+      ]
+    ]
+  },
+  "31": {
+    "history": [
+      "溝口秀勝",
+      "溝口宣直",
+      "溝口重雄",
+      "溝口直候"
+    ],
+    "structure": [
+      "本丸",
+      "二の丸",
+      "三の丸",
+      "本丸表門・鉄砲櫓",
+      "辰巳櫓・三階櫓"
+    ],
+    "present": [
+      "現存｜本丸表門・旧二の丸隅櫓",
+      "復元｜辰巳櫓・三階櫓"
+    ],
+    "years": [
+      1598
+    ],
+    "layout": "groups"
+  },
+  "51": {
+    "history": [
+      "織田信長（1576年築城開始）",
+      "1577年｜楽市楽座",
+      "1579年｜天主",
+      "1582年｜本能寺の変後",
+      "1585年｜廃城"
+    ],
+    "structure": [
+      "山麓・大手道（直線部約180m）",
+      "伝羽柴秀吉邸",
+      "伝前田利家邸",
+      "石塁・排水溝",
+      "山上・天主台"
+    ],
+    "present": [
+      "遺構｜石垣・礎石・天主台",
+      "資料｜復元模型（現存天主ではない）",
+      "調査｜発掘成果"
+    ],
+    "layout": "approach",
+    "related": [
+      52
+    ],
+    "years": [
+      1576,
+      1577,
+      1579,
+      1582,
+      1585
+    ],
+    "keywords": [
+      [
+        "大手道",
+        "百八十"
+      ],
+      [
+        "羽柴"
+      ],
+      [
+        "前田"
+      ],
+      [
+        "石塁",
+        "排水"
+      ],
+      [
+        "天主"
+      ]
+    ]
+  },
+  "66": {
+    "history": [
+      "吉見氏",
+      "坂崎直盛（1601年）",
+      "亀井政矩（1617年）"
+    ],
+    "structure": [
+      "本城（本丸・二の丸）",
+      "太鼓丸・人質櫓",
+      "大手道",
+      "織部丸",
+      "山麓の藩庁"
+    ],
+    "present": [
+      "遺構｜山上の石垣",
+      "山麓｜馬場先櫓・物見櫓",
+      "城下町"
+    ],
+    "years": [
+      1601
+    ],
+    "layout": "stepped",
+    "keywords": [
+      [
+        "本城",
+        "本丸",
+        "二の丸"
+      ],
+      [
+        "太鼓丸",
+        "人質櫓"
+      ],
+      [
+        "大手道"
+      ],
+      [
+        "織部丸"
+      ],
+      [
+        "山麓"
+      ]
+    ]
+  },
+  "67": {
+    "history": [
+      "森家4代",
+      "松平家9代"
+    ],
+    "structure": [
+      "本丸",
+      "二の丸",
+      "三の丸",
+      "門・櫓・天守跡"
+    ],
+    "present": [
+      "遺構｜石垣・天守跡",
+      "復元｜備中櫓（2005年）"
+    ],
+    "years": [
+      1604
+    ],
+    "layout": "stepped",
+    "keywords": [
+      [
+        "本丸"
+      ],
+      [
+        "二の丸"
+      ],
+      [
+        "三の丸"
+      ],
+      [
+        "天守",
+        "櫓",
+        "門"
+      ]
+    ]
+  },
+  "77": {
+    "history": [
+      "生駒親正・生駒氏4代",
+      "1640年｜生駒騒動",
+      "1642年｜松平頼重",
+      "高松松平氏11代"
+    ],
+    "structure": [
+      "本丸・二の丸",
+      "三の丸・桜の馬場",
+      "北の丸・東の丸",
+      "内堀・中堀・外堀",
+      "月見櫓・水手御門",
+      "瀬戸内海"
+    ],
+    "present": [
+      "現存｜月見櫓・渡櫓・水手御門・艮櫓",
+      "遺構｜天守台",
+      "近代建築｜披雲閣（1917年）"
+    ],
+    "layout": "coast",
+    "years": [
+      1587,
+      1588
+    ],
+    "keywords": [
+      [
+        "本丸",
+        "二の丸"
+      ],
+      [
+        "三の丸",
+        "桜の馬場"
+      ],
+      [
+        "北の丸",
+        "東の丸"
+      ],
+      [
+        "内堀",
+        "中堀",
+        "外堀"
+      ],
+      [
+        "月見櫓",
+        "水手御門"
+      ],
+      [
+        "海"
+      ]
+    ]
+  },
+  "80": {
+    "history": [
+      "河野通信・通有（前史）",
+      "河野通盛",
+      "後期河野氏"
+    ],
+    "structure": [
+      "外堀",
+      "内堀",
+      "本壇・中央丘陵",
+      "家臣・上級武士の居住区",
+      "土塁・排水溝"
+    ],
+    "present": [
+      "遺構｜堀・土塁・地形",
+      "展示｜発掘遺物・土塁断面",
+      "復元｜武家屋敷"
+    ],
+    "years": [
+      1585
+    ],
+    "layout": "nested",
+    "keywords": [
+      [
+        "外堀"
+      ],
+      [
+        "内堀"
+      ],
+      [
+        "本壇",
+        "丘陵"
+      ],
+      [
+        "居住区"
+      ],
+      [
+        "土塁",
+        "排水溝"
+      ]
+    ]
+  },
+  "91": {
+    "history": [
+      "松倉氏",
+      "高力氏",
+      "松平氏",
+      "戸田氏",
+      "松平氏（再入封）"
+    ],
+    "structure": [
+      "本丸",
+      "二の丸",
+      "三の丸",
+      "内堀・外郭・帯曲輪",
+      "五層天守"
+    ],
+    "present": [
+      "遺構｜堀・石垣",
+      "再建｜西櫓（1960年）",
+      "再建｜天守（1964年）"
+    ],
+    "years": [],
+    "relatedNames": [
+      "原城"
+    ],
+    "layout": "linear",
+    "direction": "南北に並ぶ主要曲輪（順序の概念）",
+    "keywords": [
+      [
+        "本丸"
+      ],
+      [
+        "二の丸"
+      ],
+      [
+        "三の丸"
+      ],
+      [
+        "内堀",
+        "外郭",
+        "帯曲輪"
+      ],
+      [
+        "天守"
+      ]
+    ]
+  },
+  "95": {
+    "history": [
+      "志賀氏",
+      "中川秀成",
+      "中川氏"
+    ],
+    "structure": [
+      "東の郭",
+      "本丸",
+      "二の丸",
+      "三の丸",
+      "西の丸・大手門"
+    ],
+    "present": [
+      "遺構｜大手門跡・高石垣",
+      "遺構｜曲輪・御殿跡"
+    ],
+    "years": [
+      1593,
+      1594,
+      1596
+    ],
+    "layout": "linear",
+    "direction": "東から西へ",
+    "keywords": [
+      [
+        "東側",
+        "志賀"
+      ],
+      [
+        "本丸"
+      ],
+      [
+        "二の丸"
+      ],
+      [
+        "三の丸"
+      ],
+      [
+        "西の丸",
+        "大手門"
+      ]
+    ]
+  }
+};
  function applyAuthored(result,source){
   if(!source)return result;
   if(source.schema!==1||!Array.isArray(source.lessons))throw Error('Invalid authored script schema');
@@ -103,9 +816,10 @@ function compile(seed,env,castles){
     const history=/歴代|城主/.test(title),structure=/構造|縄張り/.test(title),present=/現在|現存/.test(title);
     const chapter=history?'history':structure?'structure':present?'present':null;
     const labels=chapter&&v[chapter]||[];
-    const mapEvents=(history||/築城/.test(title))?(v.years||[]).filter(y=>s.narration.includes(String(y)+'年')):[];
+    const dateEvents=[...s.narration.matchAll(/(?:^|[^0-9])([1-9][0-9]{2,3})年/g)].map(m=>Number(m[1]));
+    const mapEvents=(history||/築城/.test(title))?[...new Set([...(v.years||[]),...dateEvents])].filter(y=>y>=1467&&y<=1615&&s.narration.includes(String(y)+'年')):[];
     for(const y of mapEvents)years.add(y);
-    return {title,text:s.narration,sites:[old.name],sources:s.sources.map(u=>['この場面の参照資料',u]),visual:present?'photo':structure||history?'study':'location',focus:[num,...(i===0||i===1?v.related||[]:[])],relatedNames:i===0||i===1||i===lesson.scenes.length-1?v.relatedNames||[]:[],visualPlan:s.visualPlan||'',plannedStart:s.startSeconds,plannedEnd:s.endSeconds,mapEvents,studyCard:labels.length?{type:chapter,labels}:null};
+    return {title,text:s.narration,sites:[old.name],sources:s.sources.map(u=>['この場面の参照資料',u]),visual:present?'photo':structure||history?'study':'location',focus:[num,...(i===0||i===1?v.related||[]:[])],relatedNames:i===0||i===1||i===lesson.scenes.length-1?v.relatedNames||[]:[],visualPlan:s.visualPlan||'',plannedStart:s.startSeconds,plannedEnd:s.endSeconds,mapEvents,dateEvents:[...new Set(dateEvents)],studyCard:labels.length?{type:chapter,labels,layout:chapter==='structure'?(v.layout||'groups'):'cards',direction:v.direction||'',keywords:chapter==='structure'?(v.keywords||[]):[]}:null};
    });
    if(end!==lesson.targetSeconds)throw Error('Authored timeline mismatch '+num);
    const characterCount=frames.reduce((a,f)=>a+chars(f.text),0);
@@ -118,7 +832,13 @@ function compile(seed,env,castles){
   return result;
  }
 
-function readInputs(app){const w={};new Function('window',fs.readFileSync(path.join(ROOT,'data.js'),'utf8'))(w);const p=path.join(ROOT,'lecture-support','expanded-scripts.json');return applyAuthored(compile(JSON.parse(fs.readFileSync(path.join(ROOT,SEED),'utf8')),extract(app),w.CASTLES),fs.existsSync(p)?JSON.parse(fs.readFileSync(p,'utf8')):null)}
+function readAuthored(dir){
+ const p=path.join(dir,'expanded-scripts.json'),docs=[...(fs.existsSync(p)?[p]:[]),...fs.readdirSync(dir).filter(n=>/^editorial-batch-.*\.json$/.test(n)).sort().map(n=>path.join(dir,n))];
+ const m=new Map();
+ for(const file of docs){const d=JSON.parse(fs.readFileSync(file,'utf8'));if(d.schema!==1||!Array.isArray(d.lessons))throw Error('Invalid authored source '+file);for(const l of d.lessons){if(m.has(l.number)&&JSON.stringify(m.get(l.number).scenes)!==JSON.stringify(l.scenes))throw Error('Conflicting scripts for '+l.number);m.set(l.number,l)}}
+ return {schema:1,lessons:[...m.values()].sort((a,b)=>a.number-b.number)};
+}
+function readInputs(app){const w={};new Function('window',fs.readFileSync(path.join(ROOT,'data.js'),'utf8'))(w);return applyAuthored(compile(JSON.parse(fs.readFileSync(path.join(ROOT,SEED),'utf8')),extract(app),w.CASTLES),readAuthored(path.join(ROOT,'lecture-support')))}
 function run(mode='--audit',num){
  const p=path.join(ROOT,'app.js'),app=fs.readFileSync(p,'utf8'),r=readInputs(app),match=/^ const CASTLE_100_LECTURES=.*;$/m,rendered=' const CASTLE_100_LECTURES='+JSON.stringify(r.dataset)+';';
  if(!match.test(app))throw Error('Missing output anchor');
@@ -129,4 +849,4 @@ function run(mode='--audit',num){
  console.log(JSON.stringify({targetSeconds:300,castles:r.audit.length,scenes:r.audit.reduce((s,x)=>s+x.scenes,0),durationReview:r.audit.filter(x=>x.needsDurationReview).length,minCharacters:Math.min(...r.audit.map(x=>x.characters)),maxCharacters:Math.max(...r.audit.map(x=>x.characters)),averageCharacters:Math.round(r.audit.reduce((s,x)=>s+x.characters,0)/100),minEstimatedSeconds:Math.min(...r.audit.map(x=>x.estimatedSeconds)),maxEstimatedSeconds:Math.max(...r.audit.map(x=>x.estimatedSeconds)),details:r.audit},null,2));
 }
 if(require.main===module)run(process.argv[2],process.argv[3]);
-module.exports={compile,extract,duration,readInputs,applyAuthored};
+module.exports={compile,extract,duration,readInputs,applyAuthored,readAuthored};
