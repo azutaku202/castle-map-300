@@ -967,20 +967,55 @@ const BEAR_REPORTS=[
  {area:'秋田県',names:['角館城','角館城跡','角館城址','古城山','古城山公園','角館城址 古城山（ふるしろやま）'],status:'closure_notice',label:'クマ出没による立入禁止案内あり',text:'仙北市は2026年5月15日から古城山公園全域を当面の間立入禁止と案内。観光協会にも同じ案内あり。解除を公式に確認できるまで入らないでください。',sources:['https://www.city.semboku.akita.jp/news_topics/whatsnew.php?id=4988','https://tazawako-kakunodate.com/spots/14757/']},
  {area:'秋田県',names:['秋田城','秋田城跡','秋田城跡歴史資料館'],status:'management_notice',label:'クマ目撃情報に伴う対応案内あり',text:'秋田市が資料館・史跡公園のクマ対応を掲載。個別の目撃日時・場所はこの案内からは確定できません。公開・ガイド・押印の最新情報を確認してください。',sources:['https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1003616/index.html','https://www.city.akita.lg.jp/bosai-kinkyu/1048862/1048887.html']}
 ];
+// Independent dated observation index, never a prediction of absence.
+const BEAR_FEED='https://raw.githubusercontent.com/azutaku202/castle-map-300/castle-bear-data-v1/bear-data.json',BEAR_DAY=86400000;
+let bearFeed=null,bearLoad=null,bearLastTry=0;
+function bearDate(s){return typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(Date.parse(s)).toISOString().slice(0,10)===s;}
+function bearSource(s){try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&(u.hostname.endsWith('.lg.jp')||u.hostname.endsWith('.go.jp')||u.hostname==='yamaguchi-opendata.jp');}catch{return false;}}
+function validBearFeed(j,now=Date.now()){
+ if(!j||j.schema!==1||!bearDate(j.generated)||Date.parse(j.generated)>now+BEAR_DAY||!j.areas||typeof j.areas!=='object'||Object.keys(j.areas).length>47)return false;
+ let count=0;for(const [area,x] of Object.entries(j.areas)){if(!/^(?:北海道|東京都|大阪府|京都府|.{1,4}県)$/.test(area)||!x||!bearDate(x.checked)||Date.parse(x.checked)>now+BEAR_DAY||!bearDate(x.latest)||Date.parse(x.latest)>now+BEAR_DAY||typeof x.name!=='string'||x.name.length>160||!bearSource(x.source)||!Array.isArray(x.points)||x.points.length>25000)return false;for(const p of x.points){if(!Array.isArray(p)||p.length!==3||!Number.isInteger(p[0])||p[0]<24000||p[0]>46000||!Number.isInteger(p[1])||p[1]<122000||p[1]>150000||!bearDate(p[2])||p[2]>x.latest)return false;}count+=x.points.length;}return count<=65000;
+}
+function setBearFeed(j,now=Date.now()){if(!validBearFeed(j,now))return false;bearFeed=j;return true;}
+function localBearReport(c,now=Date.now()){
+ const a=bearFeed?.areas?.[c.area];if(!a||!Number.isFinite(c.lat)||!Number.isFinite(c.lon))return null;
+ let latest='',nearest=Infinity;const lonFactor=111.2*Math.cos(c.lat*Math.PI/180);
+ for(const [y,x,date] of a.points){const age=(now-Date.parse(date))/BEAR_DAY;if(age>366||age< -1||Math.abs(y/1000-c.lat)>0.06)continue;const km=Math.hypot((y/1000-c.lat)*111.2,(x/1000-c.lon)*lonFactor);if(km<=5.1){if(date>latest){latest=date;nearest=km;}else if(date===latest)nearest=Math.min(nearest,km);}}
+ const base={checked:a.checked,sources:[a.source,BEAR_NOTICES],sourceName:a.name,sourceLatest:a.latest,siteConfirmed:false};
+ if(latest){const recent=(now-Date.parse(latest))/BEAR_DAY<=90;return {...base,status:recent?'reported':'historical_report',label:recent?'周辺で出没報告あり':'過去1年に出没報告あり',text:'代表地点から約5km圏・最終報告 '+latest+'（約'+nearest.toFixed(1)+'km）',latest};}
+ if(now-Date.parse(a.checked)<=45*BEAR_DAY&&now-Date.parse(a.latest)<=45*BEAR_DAY)return {...base,status:'no_record',label:'周辺の報告なし（収録分）',text:'約5km圏・収録報告なし。出没しないことを保証しません。'};
+ return {...base,status:'regional',label:'最新情報未確認',text:'収録情報の最新日 '+a.latest};
+}
 function bearStatus(c={},terrain=''){
  const area=String(c.area||''),eu=c.group===3||c.region==='eu',name=String(c.name||'').trim();
- const base={siteConfirmed:false,checked:'2026-12-10',sources:[BEAR_RANGE,BEAR_NOTICES],guidance:'最新の出没・立入情報を確認。山林では単独行動や薄暗い時間帯を避け、音で存在を知らせる。出会ったら近づかず刺激せず、走らず静かに距離を取る。'};
- const hit=!eu&&BEAR_REPORTS.find(x=>x.area===area&&x.names.includes(name));
- if(hit)return {...base,...hit,siteConfirmed:true,sources:[...hit.sources,BEAR_NOTICES]};
- if(eu)return {...base,status:'regional',label:'欧州の分布資料あり・地点の出没未照合',text:'ヒグマは欧州の一部地域に分布します。個別地点での生息・目撃は未確認です。現地当局の案内を確認してください。',sources:[BEAR_EU]};
- if(/^(福岡県|佐賀県|長崎県|熊本県|大分県|宮崎県|鹿児島県|沖縄県)$/.test(area))return {...base,status:'outside_regular_range',label:'野生のクマの通常分布域外',text:'環境省の国内分布説明では九州・沖縄は通常分布域に含まれません。この地点の安全を保証するものではありません。'};
- if(area==='北海道')return {...base,status:'regional',label:'ヒグマ分布地域・地点の出没未照合',text:'北海道にはヒグマが分布します。城・史跡周辺の個別目撃情報は未照合。出発前に確認してください。'};
- if(/^(徳島県|香川県|愛媛県|高知県)$/.test(area))return {...base,status:'regional',label:'四国の一部にツキノワグマが分布',text:'この地点の個別出没情報は未照合。県全域に生息するという意味ではありません。'};
- if(/^(青森県|岩手県|宮城県|秋田県|山形県|福島県|茨城県|栃木県|群馬県|埼玉県|千葉県|東京都|神奈川県|新潟県|富山県|石川県|福井県|山梨県|長野県|岐阜県|静岡県|愛知県|三重県|滋賀県|京都府|大阪府|兵庫県|奈良県|和歌山県|鳥取県|島根県|岡山県|広島県|山口県)$/.test(area)){
- const mountain=/山城|山道|登山|山林|藪漕ぎ/.test([c.kind,c.terrain,terrain].filter(Boolean).join(' '));
- return {...base,status:'regional',label:mountain?'山間部のクマ情報を要確認':'本州の分布資料あり・地点の出没未照合',text:'本州にはツキノワグマが分布しますが、分布は一様ではありません。'+(mountain?'登城路・周辺山林の最新情報を確認し、規制があれば入らないでください。':'この地点の目撃・生息情報は未照合です。')};
- }
- return {...base,status:'unknown',label:'地点のクマ出没情報未確認',text:'地域・地点の個別情報が不足しています。出没なしとは判定しません。'};
+ const base={siteConfirmed:false,checked:null,sources:[BEAR_NOTICES,BEAR_RANGE],guidance:'冬も出没することがあります。現地の出没情報・立入規制を確認してください。'};
+ const hit=!eu&&BEAR_REPORTS.find(x=>x.area===area&&x.names.includes(name)),local=!eu&&localBearReport(c);
+ if(hit&&hit.status==='closure_notice')return {...base,...hit,label:'立入禁止案内あり（解除要確認）',siteConfirmed:true,sources:[...hit.sources,BEAR_NOTICES]};
+ if(local&&local.status==='reported')return {...base,...local};
+ if(hit)return {...base,...hit,label:hit.status==='reported'?'過去に出没報告あり':'クマ対応案内あり',siteConfirmed:true,sources:[...hit.sources,BEAR_NOTICES]};
+ if(eu)return {...base,status:'regional',label:'出没情報未確認',text:'欧州の分布資料。',sources:[BEAR_EU]};
+ if(/^(福岡県|佐賀県|長崎県|熊本県|大分県|宮崎県|鹿児島県|沖縄県)$/.test(area))return {...base,status:'outside_regular_range',label:'通常分布域外',text:'環境省の国内分布説明。安全を保証しません。'};
+ if(local)return {...base,...local};
+ if(/^(北海道|東京都|大阪府|京都府|.{1,4}県)$/.test(area))return {...base,status:'regional',label:'出没情報未確認',text:'地点別の公的収録情報なし。'};
+ return {...base,status:'unknown',label:'出没情報未確認',text:'個別情報不足。'};
+}
+async function syncBearReports({manual=false,signal}={}){
+ if(typeof window==='undefined')return {ok:false,status:'端末外'};
+ if(bearLoad)return bearLoad;
+ const c=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
+ if(navigator.onLine===false||c?.saveData||c?.type==='cellular'||(!manual&&(document.hidden||document.getElementById('info-sync-mode')?.value!=='wifi'||!['wifi','ethernet'].includes(c?.type))))return {ok:false,status:'熊情報：保存済みを使用'};
+ if(!manual&&Date.now()-bearLastTry<3600000)return {ok:!!bearFeed,status:'熊情報：前回の取得結果を使用'};
+ bearLastTry=Date.now();const ctrl=new AbortController(),abort=()=>ctrl.abort(),timer=setTimeout(abort,25000);if(signal?.aborted)abort();else signal?.addEventListener('abort',abort,{once:true});
+ bearLoad=(async()=>{try{const r=await fetch(BEAR_FEED,{cache:'no-store',credentials:'omit',redirect:'error',signal:ctrl.signal});if(!r.ok||Number(r.headers.get('content-length'))>4000000)throw Error('HTTP '+r.status);const raw=await r.text();if(raw.length>4000000)throw Error('配信サイズ超過');const j=JSON.parse(raw);if(!setBearFeed(j))throw Error('無効な観測データ');
+ try{const store=await caches.open('castle-bear-reports-v1');await store.put(BEAR_FEED,new Response(raw,{headers:{'Content-Type':'application/json'}}));}catch{}
+ window.dispatchEvent(new Event('castle-bear-data'));return {ok:true,status:'熊情報：'+Object.keys(j.areas).length+'都道府県・'+Object.values(j.areas).reduce((n,x)=>n+x.points.length,0)+'観測区画を更新'};
+ }catch(e){return {ok:false,status:'熊情報：取得できず、保存済みを維持'};}finally{clearTimeout(timer);signal?.removeEventListener('abort',abort);}})();
+ try{return await bearLoad;}finally{bearLoad=null;}
+}
+async function startBearSync(){
+ if(typeof window==='undefined')return;
+ try{const r=await (await caches.open('castle-bear-reports-v1')).match(BEAR_FEED);if(r&&setBearFeed(await r.json()))window.dispatchEvent(new Event('castle-bear-data'));}catch{}
+ const sync=()=>syncBearReports().catch(()=>{});window.addEventListener('online',sync);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync();});document.getElementById('info-sync-mode')?.addEventListener('change',sync);(navigator.connection||navigator.mozConnection||navigator.webkitConnection)?.addEventListener?.('change',sync);setInterval(sync,3600000);sync();
 }
 
 function makeVisitGuide(input){
@@ -1066,5 +1101,5 @@ function makeVisitGuide(input){
 
  return {id:String(c.id??''),name:tidy(c.name),area:tidy(c.area),bear:bearStatus(c,terrainGeneral),fields,transit,coverage:{sourced:fields.filter(f=>f.status==='sourced').length,reference:fields.filter(f=>f.status==='reference').length,guidance:fields.filter(f=>f.status==='guidance').length,missing:fields.filter(f=>f.status==='missing').length,notApplicable:fields.filter(f=>f.status==='not_applicable').length}};
 }
-if(typeof window!=='undefined')window.CASTLE_VISIT_GUIDE={build:makeVisitGuide,routeTextParts,compactVisit,bearStatus};
-if(typeof module!=='undefined'&&module.exports)module.exports={build:makeVisitGuide,routeTextParts,compactVisit,bearStatus};
+if(typeof window!=='undefined')window.CASTLE_VISIT_GUIDE={build:makeVisitGuide,routeTextParts,compactVisit,bearStatus,validBearFeed,setBearFeed,localBearReport,startBearSync,syncBearReports};
+if(typeof module!=='undefined'&&module.exports)module.exports={build:makeVisitGuide,routeTextParts,compactVisit,bearStatus,validBearFeed,setBearFeed,localBearReport,startBearSync,syncBearReports};

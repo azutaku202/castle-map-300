@@ -387,7 +387,7 @@ function sharedVisit(root,c,facility=false,expanded=false){
  const model=visitGuideModel(c,facility);if(!model)return;
  const b=model.bear,a=facility?{}:A[c.id]||{},d=facility?c:data(c),view=window.CASTLE_VISIT_GUIDE.compactVisit(model);
  const card=el('section',null,'shared-visit-card');card.append(el('h3','訪問・安全情報（全レベル共通）'));
- if(b){const box=el('section',null,'bear-status-card');box.dataset.bearStatus=b.status;box.append(el('small','熊の出没情報'),el('strong',b.label),el('p',b.text),el('small','参照資料の確認日：'+b.checked+'／最新の現地状況は別途確認','guide-note'));const sources=el('div',null,'bear-source-links');for(const [i,u] of [...new Set(b.sources)].entries())link(sources,i===0?'公式情報・出典 ↗':'関連公式情報 '+(i+1)+' ↗',u);box.append(sources);const fold=el('details',null,'bear-guidance');fold.append(el('summary','クマ対策・遭遇時の注意'),el('p',b.guidance));box.append(fold);card.append(box);}
+ // Bear information is shown once by detailSafety.
  if(view.urgent||a.visitStatus){const box=el('section',null,'visit-critical');box.append(el('strong','通行規制・公開制限'),el('p',[...new Set([view.urgent?.value,a.visitStatus].filter(Boolean))].join('\n')));for(const u of [...new Set([...(view.urgent?.sources||[]),a.visitStatusSource].filter(Boolean))])link(box,'公式案内 ↗',u);card.append(box);}
  else if(view.uncertainPublic)card.append(el('p','公開範囲未確認。許可された場所のみ見学。','visit-public-caution'));
  const facts=el('dl',null,'level-facts');
@@ -585,19 +585,24 @@ function editorialRelated(root,c){
 }
 /* CASTLE_EDITORIAL_END */
 
+const bearViews=new WeakMap();
+function paintBearMini(card,c){
+ const b=window.CASTLE_VISIT_GUIDE?.bearStatus?.(c);if(!b)return;
+ card.replaceChildren();card.dataset.bearStatus=b.status;
+ card.append(el('strong','クマ：'+b.label));
+ if(b.latest)card.append(el('small',b.latest+'・約5km圏'));
+ if(b.sources?.[0])link(card,b.sourceName||'出典 ↗',b.sources[0]);
+ card.title=[b.text,b.sourceLatest&&('資料の最終報告 '+b.sourceLatest),b.checked&&('取得 '+b.checked),'冬も出没することがあります。'].filter(Boolean).join('／');
+}
+window.addEventListener?.('castle-bear-data',()=>{for(const card of document.querySelectorAll('.bear-mini')){const c=bearViews.get(card);if(c)paintBearMini(card,c);}});
 function detailSafety(root,c,facility=false,full=false){
  const model=visitGuideModel(c,facility);if(!model)return;
- const b=model.bear,a=facility?{}:A[c.id]||{},view=window.CASTLE_VISIT_GUIDE.compactVisit(model);
+ const a=facility?{}:A[c.id]||{},view=window.CASTLE_VISIT_GUIDE.compactVisit(model);
  const urgent=[...new Set([view.urgent?.value,a.visitStatus].filter(Boolean))];
  if(!full&&urgent.length&&!facility){const warn=el('section',null,'visit-critical detail-compact-alert');warn.append(el('strong','見学・通行上の注意'),el('p',urgent.join(' ／ ')));for(const u of [...new Set([...(view.urgent?.sources||[]),a.visitStatusSource].filter(Boolean))])link(warn,'公式情報 ↗',u);root.append(warn);}
- if(!b)return;
- const warning=['reported','management_notice','closure_notice'].includes(b.status);
- if(!full&&!warning)return;
- const render=body=>{body.append(el('p',b.text),el('small','資料確認日：'+b.checked+'／最新情報は公式案内で確認','guide-note'));for(const [i,u] of [...new Set(b.sources||[])].entries())link(body,i?'関連公式情報 ↗':'公式情報・出典 ↗',u);if(b.guidance)visitFold(body,'クマ対策・遭遇時の注意',x=>x.append(el('p',b.guidance)));};
- const card=el('section',null,'bear-status-card detail-compact-alert');card.dataset.bearStatus=b.status;card.append(el('strong','熊の出没情報：'+b.label));
- if(full&&warning)render(card);else visitFold(card,full?'根拠・安全対策':'確認日・公式情報を見る',render);
- root.append(card);
+ const card=el('div',null,'bear-mini');bearViews.set(card,c);paintBearMini(card,c);root.append(card);
 }
+
 function detailPhoto(root,c){
  const photo=el('div',null,'guide-overview-photo ed-photo-host detail-hero-photo');root.append(photo);
  if(window.CASTLE_WIKI_LIVE?.preview)window.CASTLE_WIKI_LIVE.preview(photo,c);else photo.hidden=true;
