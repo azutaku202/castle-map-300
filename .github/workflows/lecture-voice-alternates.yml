@@ -22,7 +22,7 @@ jobs:
       fail-fast: false
       max-parallel: 8
       matrix:
-        narrator: [metan, tsumugi, himari, kuro, sora]
+        narrator: [metan, tsumugi, himari, kuro, sora, kotaro, akashi, sourin, usagi]
         part: [0, 1, 2, 3, 4, 5, 6, 7]
     env:
       VOICE_NARRATOR: ${{ matrix.narrator }}
