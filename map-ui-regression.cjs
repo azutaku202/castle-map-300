@@ -15,8 +15,10 @@ async function checkMap(){
   for(let i=0;i<50&&!zoom();i++)await pause(100);
   check(zoom()>0,'actual app initialized');
   const primary=$('primary-nav');check(primary.querySelectorAll('button').length===5,'five primary destinations');const navRect=primary.getBoundingClientRect();check(navRect.bottom<=innerHeight+1&&navRect.height>=44,'primary navigation visible');
-  $('primary-search').click();check($('list').open,'direct search');$('list').close();
-  $('primary-record').click();check($('journal').open,'direct journal');$('journal').close();
+  const navCamera=$('atlas').getAttribute('viewBox');
+  $('primary-search').click();check($('list').open,'direct search');check($('list').dataset.primaryScreen==='search','search is a page');check(!$('list').matches(':modal'),'search is nonmodal');check($('primary-search').getAttribute('aria-current')==='page','search selected');check(primary.getBoundingClientRect().bottom<=innerHeight+1,'bottom bar stays on screen');
+  $('primary-record').click();check($('journal').open&&!$('list').open,'one full page at a time');check($('journal').dataset.primaryScreen==='record','record is a page');check($('primary-record').getAttribute('aria-current')==='page','record selected');
+  $('primary-map').click();check(!$('journal').open&&$('app').dataset.primaryPage==='map','map restores from record');check($('atlas').getAttribute('viewBox')===navCamera,'page switches preserve map viewBox');
   $('primary-more').click();check($('mode-hub').open,'direct menu');$('mode-prep-feature').click();check($('travel-prep-dialog').open&&!$('mode-hub').open,'featured update destination');
   const prep=$('offline-photo-panel'),preset=k=>prep.querySelector('[data-prep-preset="'+k+'"]');
   check($('offline-photo-scope').value==='all'&&$('offline-photo-depth').value==='6'&&$('travel-prep-related').checked&&$('travel-prep-history-include').checked&&$('travel-prep-old-include').checked&&$('travel-prep-maps-include').checked&&preset('full').getAttribute('aria-pressed')==='true','maximum download default');

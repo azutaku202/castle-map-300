@@ -1,7 +1,7 @@
 'use strict';
 // An independent, bounded, resumable pack builder. Run on the publisher, not on visitors' phones.
 const fs=require('node:fs'),path=require('node:path'),{createHash}=require('node:crypto'),assert=require('node:assert/strict');
-const root=__dirname,output=path.resolve(process.argv[2]||'photo-packs-out'),maxSites=Number(process.env.PACK_MAX_SITES)||240,MAX_SHARD=8000000,MAX_TOTAL=250000000;
+const root=__dirname,output=path.resolve(process.argv[2]||'photo-packs-out'),maxSites=Number(process.env.PACK_MAX_SITES)||600,MAX_SHARD=8000000,MAX_TOTAL=750000000;
 const digest=b=>createHash('sha256').update(b).digest('hex');
 const atomic=(file,data)=>{fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file+'.tmp',data);fs.renameSync(file+'.tmp',file);};
 const encode=x=>Buffer.from(JSON.stringify(x));
@@ -22,34 +22,51 @@ global.fetch=async(input,opts={})=>{
  const r=await originalFetch(input,{...opts,headers});if([403,429,503].includes(r.status))blocked=true;return r;
 };
 global.__CASTLE_PACK_BUILD__=true;require('./wiki-live.js');const api=CASTLE_PHOTO_PACK_BUILDER;
-const targets=[...new Map([...api.selectPhotoPack(CASTLES,[...CASTLE_PREMIUM_DATA,...CASTLE_DIRECTORY_DATA],'all','',api.photoIdentity),...CASTLE_MUSEUM_LAYER.catalogue().filter(CASTLE_MUSEUM_LAYER.valid)].map(c=>[api.photoIdentity(c),c])).values()];
+const targets=[...new Map([...api.selectPhotoPack(CASTLES,[...CASTLE_PREMIUM_DATA,...CASTLE_DIRECTORY_DATA],'all','',api.photoIdentity),...CASTLE_MUSEUM_LAYER.catalogue().filter(c=>c?.id!=null&&c.name)].map(c=>[api.photoIdentity(c),c])).values()];
 const filename=path.join(output,'index.json'),stateFile=path.join(output,'builder-state.json');
 fs.mkdirSync(output,{recursive:true});let index=fs.existsSync(filename)?JSON.parse(fs.readFileSync(filename,'utf8')):{schema:1,packs:[]},state=fs.existsSync(stateFile)?JSON.parse(fs.readFileSync(stateFile,'utf8')):{checked:{}};
-if(state.revision!==2){state.checked={};state.revision=2;}const covered=verifyIndex(index,output);let total=index.packs.reduce((n,p)=>n+p.bytes,0),buffer=[],size=2,saved=0,processed=0;
+if(state.revision!==3){state.checked={};state.alternateChecked={};state.galleryChecked={};state.revision=3;}state.alternateChecked=state.alternateChecked||{};state.galleryChecked=state.galleryChecked||{};const covered=verifyIndex(index,output);let total=index.packs.reduce((n,p)=>n+p.bytes,0),buffer=[],size=2,saved=0,processed=0;
 const saveIndex=()=>{index.updatedAt=new Date().toISOString();index.target=targets.length;index.covered=covered.size;atomic(filename,encode(index));atomic(stateFile,encode(state));};
 function flush(){if(!buffer.length){saveIndex();return;}const x=shard(buffer);if(total+x.b.length>MAX_TOTAL)throw Error('Publisher storage budget reached');atomic(path.join(output,x.info.path),x.b);index.packs.push(x.info);total+=x.b.length;for(const id of x.info.ids)covered.add(id);buffer=[];size=2;saveIndex();}
+function appendRecord(x){const n=encode(x).length+1;if(size+n>MAX_SHARD||buffer.length>=100)flush();if(total+size+n>MAX_TOTAL)throw Error('Publisher storage budget reached');buffer.push(x);size+=n;saved++;return true;}
 async function add(c,f,kind,signal){
  const id=api.photoIdentity(c);if(covered.has(id)||buffer.some(r=>r.id===id))return true;
  const data=await api.thumbnailData(f,signal),x={id,at:Date.now(),kind,representative:true,f:{...f,data}};
  if(!api.validSavedPhoto(c,x))throw Error('Invalid or unlicensed photo');
- const n=encode(x).length+1;if(size+n>MAX_SHARD||buffer.length>=100)flush();if(total+size+n>MAX_TOTAL)throw Error('Publisher storage budget reached');buffer.push(x);size+=n;saved++;return true;
+ return appendRecord(x);
+}
+function due(st,id,now,age){return !Number.isFinite(st[id])||now-st[id]>=age;}
+function ordered(list,st){return list.sort((a,b)=>(Number(st[api.photoIdentity(a)])||0)-(Number(st[api.photoIdentity(b)])||0));}
+function recordsFor(ids){const records=new Map();for(const p of index.packs){if(!p.ids.some(id=>ids.has(id)))continue;for(const row of JSON.parse(fs.readFileSync(path.join(output,p.path),'utf8'))){if(!ids.has(row.id))continue;const list=records.get(row.id)||[];list.push(row);records.set(row.id,list);}}return records;}
+async function gatherGallery(c,rows,signal){
+ const cache=new Map(),id=api.photoIdentity(c),rep=rows.find(x=>x.representative===true);if(!rep)return false;
+ for(const row of rows)cache.set(row.representative?api.imageKey(c):api.galleryKey(c,row.f),row);
+ const store={match:async key=>{const x=cache.get(String(key));return x?new Response(JSON.stringify(x)):undefined;},put:async(key,response)=>{const x=await response.json();if(!api.validSavedPhoto(c,x))throw Error('Invalid gallery record');if(cache.has(String(key)))return;const row={...x,representative:false};appendRecord(row);cache.set(String(key),row);}};
+ const seed=(await api.prefetchPhotoBatch([c],signal,()=>false)).get(id);if(!seed?.p)return false;
+ seed.resolvedArticle=seed.p;const known=()=>[...cache.values()].filter(x=>!x.representative).map(x=>x.f);
+ for(const run of [()=>api.saveExtraPhotos(c,rep,known(),store,signal,6,seed),()=>api.saveHistoricPhotos(c,known(),store,signal,seed),()=>api.saveGuideMaps(c,known(),store,signal,seed)]){if(signal.aborted||blocked||requests>=300)throw Error('Publisher request budget reached');await run();}
+ return true;
 }
 (async()=>{
- const now=Date.now(),queue=targets.filter(c=>!covered.has(api.photoIdentity(c))&&!(Number.isFinite(state.checked[api.photoIdentity(c)])&&now-state.checked[api.photoIdentity(c)]<30*86400000)).slice(0,maxSites);
+ const now=Date.now(),queue=ordered(targets.filter(c=>!covered.has(api.photoIdentity(c))&&due(state.checked,api.photoIdentity(c),now,7*86400000)),state.checked).slice(0,maxSites);
  console.log('Pack coverage',covered.size,'of',targets.length,'; selected',queue.length);
- for(let i=0;i<queue.length&&!blocked&&requests<300&&total<MAX_TOTAL;i+=20){
+ for(let i=0;i<queue.length&&!blocked&&requests<170&&total<MAX_TOTAL;i+=20){
   const batch=queue.slice(i,i+20),ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),180000);
-  try{const r=await api.quickRepresentativeBatch(batch,ctrl.signal,(c,f,kind)=>add(c,f,kind,ctrl.signal),s=>console.log(s));
-   // Additional article-based search for the main 300 castles. Keep the global source budget.
-   for(const c of batch){if(ctrl.signal.aborted||blocked||requests>=270)break;const id=api.photoIdentity(c);if(covered.has(id)||buffer.some(x=>x.id===id)||![1,2,3].includes(c.group))continue;
-    const child=new AbortController(),cancel=()=>child.abort(),deadline=setTimeout(cancel,22000);ctrl.signal.addEventListener('abort',cancel,{once:true});
-    try{const v=await api.representativePhoto(c,child.signal,true,null,true);if(v?.f)await add(c,v.f,v.kind,child.signal);}catch(e){if(api.photoRateLimited(e)||/budget/i.test(String(e)))blocked=true;else console.log('Alternate image unavailable',c.name,String(e?.message||e).slice(0,90));}finally{clearTimeout(deadline);ctrl.signal.removeEventListener('abort',cancel);child.abort();}
-   }
-   if(!ctrl.signal.aborted&&!blocked&&!r.warnings.length&&requests<270)for(const c of batch)state.checked[api.photoIdentity(c)]=Date.now();
-   if(r.warnings.length)console.log('Warnings',r.warnings.slice(0,4));processed+=batch.length;
-  }catch(e){console.log('Batch incomplete:',String(e?.message||e));if(api.photoRateLimited(e)||/budget/i.test(String(e)))blocked=true;}
-  finally{clearTimeout(timer);ctrl.abort();flush();}
-  console.log('Progress',processed,'selected; saved',saved,'; HTTP',requests,'; bytes',total);
+  try{const r=await api.quickRepresentativeBatch(batch,ctrl.signal,(c,f,kind)=>add(c,f,kind,ctrl.signal),s=>console.log(s));if(!ctrl.signal.aborted&&!blocked&&!r.warnings.length)for(const c of batch)state.checked[api.photoIdentity(c)]=Date.now();if(r.warnings.length)console.log('Warnings',r.warnings.slice(0,4));processed+=batch.length;}
+  catch(e){console.log('Batch incomplete:',String(e?.message||e));if(api.photoRateLimited(e)||/budget/i.test(String(e)))blocked=true;}finally{clearTimeout(timer);ctrl.abort();flush();}
  }
- flush();verifyIndex(index,output);console.log(JSON.stringify({processed,saved,requests,blocked,covered:covered.size,target:targets.length,totalBytes:total,metadataRejections:api.photoRejects()}));
+ const alternate=ordered(targets.filter(c=>!covered.has(api.photoIdentity(c))&&Number.isFinite(state.checked[api.photoIdentity(c)])&&due(state.alternateChecked,api.photoIdentity(c),now,7*86400000)),state.alternateChecked).slice(0,30);
+ for(const c of alternate){if(blocked||requests>=230||total>=MAX_TOTAL)break;const id=api.photoIdentity(c),ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),25000);
+  try{const found=await api.representativePhoto(c,ctrl.signal,true,null,true);if(found?.f)await add(c,found.f,found.kind,ctrl.signal);if(!ctrl.signal.aborted&&!blocked)state.alternateChecked[id]=Date.now();}
+  catch(e){console.log('Alternate',c.name,String(e?.message||e).slice(0,100));if(api.photoRateLimited(e)||/budget/i.test(String(e)))blocked=true;}
+  finally{clearTimeout(timer);ctrl.abort();flush();}
+ }
+ const galleries=ordered(targets.filter(c=>covered.has(api.photoIdentity(c))&&due(state.galleryChecked,api.photoIdentity(c),now,30*86400000)),state.galleryChecked).slice(0,12);
+ const records=recordsFor(new Set(galleries.map(api.photoIdentity)));let galleryProcessed=0;
+ for(const c of galleries){if(blocked||requests>=280||total>=MAX_TOTAL)break;const id=api.photoIdentity(c),ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),60000);
+  try{const ok=await gatherGallery(c,records.get(id)||[],ctrl.signal);if(ok&&!ctrl.signal.aborted&&!blocked){state.galleryChecked[id]=Date.now();galleryProcessed++;}}
+  catch(e){console.log('Gallery',c.name,String(e?.message||e).slice(0,100));if(api.photoRateLimited(e)||/budget/i.test(String(e)))blocked=true;}
+  finally{clearTimeout(timer);ctrl.abort();flush();}
+ }
+ flush();verifyIndex(index,output);console.log(JSON.stringify({processed,galleryProcessed,saved,requests,blocked,covered:covered.size,target:targets.length,totalBytes:total,metadataRejections:api.photoRejects()}));
 })().catch(e=>{console.error(e);process.exitCode=1;});
