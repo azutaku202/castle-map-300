@@ -56,5 +56,68 @@
   const normalize=x=>String(x??"").normalize("NFKC").toLowerCase().replace(/[ヶケ]/g,"ケ").replace(/\s+/g," ").trim(),terms=normalize(query).split(" ").filter(Boolean);
   return items.filter(x=>(kind==="all"||kind===x.kind)&&(state==="all"||getState(x).kind===state)&&terms.every(t=>normalize([x.name,x.title,x.area,x.searchText,x.key].filter(Boolean).join(" ")).includes(t)));
  }
- return {build,cleanLists,move,nextIndex,normalize,cleanQueue,shuffle,stateOf,selectCatalog};
+
+ const CURRICULUM=[
+ ["origins","日本列島と古代国家","method paleolithic jomon yayoi kofun asuka nara"],
+ ["court","平安の宮廷と武士の台頭","heian"],
+ ["medieval","鎌倉・南北朝・室町","kamakura mongol nanbokucho muromachi"],
+ ["sengoku","戦国大名と地域の争い","onin sengoku world_trade"],
+ ["nobunaga","織田信長と統一への道","nobunaga"],
+ ["hideyoshi","豊臣秀吉と全国統一","hideyoshi"],
+ ["ieyasu","関ヶ原・大坂の陣と幕藩体制","ieyasu bakuhan"],
+ ["edo","江戸時代の政治・社会・文化","edo_exchange edo_life edo_reform"],
+ ["restoration","開国・幕末・戊辰戦争・明治維新","bakumatsu restoration"],
+ ["modern","近代国家・産業と大正の社会","meiji_state industry imperial taisho"],
+ ["war","戦争と戦後日本・現代","war postwar growth today"]
+ ];
+ const PREVIEW_GROUPS={
+ nobunaga:"nobuhide yoshimoto dosan yoshiaki nagamasa yoshikage katsuyori miyoshi hisahide nagahide oichi hanbei",
+ hideyoshi:"katsuie toshie nene sorin yoshihisa ryuzoji nabeshima ujimasa ujinao kageaki ujisato sen-rikyu",
+ ieyasu:"sanada-masayuki mitsunari yoshitsugu kagekatsu kanetsugu yoshihiro tachibana-muneshige kiyomasa masanori hideaki tadakatsu naomasa yasumasa tadatsugu kazutoyo hosokawa-yusai tadaoki hideyori yodo mogami-yoshiaki hideyasu horio kato-yoshiaki ikoma hidetada iemitsu matsumae shonei",
+ restoration:"yoshinobu iemochi iesada enomoto hijikata kondo okita meiji komei kuroda-kiyotaka inoue yamamoto-yaeko",
+ modern:"kanamari-matsu saionji takahashi-korekiyo ozaki ichikawa hiratsuka shidehara",
+ war:"showa konoe tojo suzuki yoshida ikeda sato tanaka-kakuei"
+ };
+ function previewChapter(p){
+  for(const [k,ids] of Object.entries(PREVIEW_GROUPS))if(ids.split(" ").includes(p.id))return k;
+  const c=p.category||p.era||"";
+  if(/^(弥生|飛鳥|奈良)/.test(c))return "origins";
+  if(/^平安/.test(c))return "court";
+  if(/^(鎌倉|南北朝|室町)/.test(c))return "medieval";
+  if(/^(戦国|琉球|アイヌ史)/.test(c))return "sengoku";
+  if(/^江戸/.test(c))return "edo";
+  if(/^幕末/.test(c))return "restoration";
+  if(/^昭和/.test(c))return "war";
+  if(/^(明治|大正|近代|アイヌ)/.test(c))return "modern";
+  return null;
+ }
+ function buildCurriculum(items,lessons,battles,people,previews){
+  const catalog=new Map(list(items).map(x=>[x.key,x])),valid=keys=>[...new Set(keys)].filter(k=>catalog.has(k)),lm=new Map(list(lessons).map(l=>[l.id,l]));
+  const year=x=>Number(String(x.period||x.life||"").match(/[1-9][0-9]{2,3}(?=年|年代|～|〜|頃|・)/)?.[0]||9999);
+  const w1600=["sekigahara","ueda-1600","dewa-1600","otsu-1600","ishigakibaru"],boshin=["toba-fushimi","asahiyama","hatamaki","aizu-war","hakodate-war"];
+  const order=x=>w1600.includes(x.id)?1600+w1600.indexOf(x.id)/100:boshin.includes(x.id)?1868+boshin.indexOf(x.id)/100:year(x);
+  const used=new Set(),out=[];
+  for(const [i,[id,title,ids]] of CURRICULUM.entries()){
+   const courses=ids.split(" "),chapters=[];
+   for(const cid of courses){const l=lm.get(cid);if(!l)continue;
+    const bs=list(battles).filter(x=>x.course===cid).sort((a,b)=>order(a)-order(b));
+    const ps=list(people).filter(x=>x.lesson===cid);
+    const keys=valid(["course-"+cid,...bs.map(x=>"battle-"+x.id),...ps.map(x=>"person-"+x.id)]);
+    if(keys.length)chapters.push({title:l.title,description:l.period,keys});
+   }
+   const more=valid([...list(people).filter(p=>!lm.has(p.lesson)&&previewChapter(p)===id).map(p=>"person-"+p.id),...Object.values(previews||{}).filter(p=>previewChapter(p)===id).sort((a,b)=>year(a)-year(b)).map(p=>"preview-"+p.id)]);
+   if(more.length)chapters.push({title:"人物から掘り下げる",description:"個別原稿（校閲前を含む）",keys:more});
+   const relatedBattles=list(battles).filter(x=>courses.includes(x.course));
+   const names=new Set([...courses.flatMap(cid=>list(lm.get(cid)?.sites)),...relatedBattles.flatMap(b=>list(b.otherCastles)),...list(people).filter(p=>courses.includes(p.lesson)).flatMap(p=>list(p.sites))].map(normalize));
+   const numbered=new Set(relatedBattles.flatMap(b=>list(b.castles)).map(n=>"castle-"+n));
+   const castleKeys=valid(list(items).filter(x=>(x.kind==="castle"||x.kind==="zoku"&&x.key.endsWith("-main"))&&(numbered.has(x.key)||names.has(normalize(String(x.name).split("｜")[0])))).map(x=>x.key));
+   const keys=valid(chapters.flatMap(c=>c.keys));keys.forEach(k=>used.add(k));
+   if(keys.length)out.push({id,title:"第"+(i+1)+"章 "+title,courses,chapters,keys,castleKeys});
+  }
+  const rest=valid(list(items).filter(x=>["course","battle","person","preview"].includes(x.kind)&&!used.has(x.key)).map(x=>x.key));
+  if(rest.length)out.push({id:"other",title:"地域史・補足教材",courses:[],chapters:[{title:"独立教材",keys:rest}],keys:rest,castleKeys:[]});
+  return out;
+ }
+
+ return {build,cleanLists,move,nextIndex,normalize,cleanQueue,shuffle,stateOf,selectCatalog,buildCurriculum};
 });
