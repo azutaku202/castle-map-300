@@ -6,6 +6,7 @@ on:
       - app.js
       - tools/lecture-voice-build.cjs
       - tools/castle-lecture-studio.cjs
+      - tools/biography-lecture-studio.cjs
       - tools/castle-lecture-seeds.json
       - .github/workflows/lecture-voice.yml
   workflow_dispatch:
@@ -32,6 +33,7 @@ jobs:
       - name: Audit all lecture scripts
         run: |
           node tools/castle-lecture-studio.cjs --check
+          node tools/biography-lecture-studio.cjs --check
           node tools/lecture-voice-build.cjs --selftest
       - name: Reuse exact versions of existing audio
         shell: bash
@@ -104,7 +106,7 @@ jobs:
             durations.push({key:x.key,name:x.name,seconds,targetSeconds:x.targetSeconds||null,needsDurationReview:!!x.targetSeconds&&(seconds<240||seconds>360)});
             count++;clips+=p.clips.length;
           }
-          if(count!==162)throw Error('Incomplete lecture set');
+          if(count!==a.length||count<162)throw Error('Incomplete lecture set');
           fs.writeFileSync(path.join(process.env.RUNNER_TEMP,'voice-index.json'),JSON.stringify({schema:1,credit:'VOICEVOX:ずんだもん',profile:'voicevox-zundamon-normal-v2',lectures:count,clips,packs:a.map(x=>({key:x.key,signature:x.signature,name:x.name,cues:x.texts.length}))}));
           fs.writeFileSync(path.join(process.env.RUNNER_TEMP,'duration-audit.json'),JSON.stringify({targetSeconds:300,lectures:durations,review:durations.filter(d=>d.needsDurationReview)},null,2));
           console.log({count,clips,durationReview:durations.filter(d=>d.needsDurationReview)});

@@ -8,10 +8,10 @@ function inventory(){
  const start=f.indexOf(' function captionChunks('),end=f.indexOf(' const VOICE_PROFILE=',start);
  if(start<0||end<start)throw Error('Missing lecture implementation');
  const code=['const lessons='+lessonText+';',line('const COURSE_GROUPS='),line('const STORY_SOURCES='),line(' for(const e of '),line(' for(const s of HISTORY_STORIES)'),line('const HISTORY_PEOPLE='),line('HISTORY_PEOPLE.push('),line('const STUDY_DEPTH='),line('const mapYears='),line('function personStories('),f.slice(start,end),
- 'return {castles:Object.values(CASTLE_100_LECTURES).map(x=>({key:"castle-"+x.num,name:x.name,frames:x.frames,targetSeconds:x.targetSeconds||300})),courses:lessons.map(x=>({key:"course-"+x.id,name:x.title,frames:courseFrames(x)})),people:HISTORY_PEOPLE.map(x=>({key:"person-"+x.id,name:x.name,frames:personFrames(x)})),captionChunks};'].join('\n');
+ 'return {castles:Object.values(CASTLE_100_LECTURES).map(x=>({key:"castle-"+x.num,name:x.name,frames:x.frames,targetSeconds:x.targetSeconds||300,dictionary:x.readingDictionary})),courses:lessons.map(x=>({key:"course-"+x.id,name:x.title,frames:courseFrames(x)})),people:HISTORY_PEOPLE.map(x=>({key:"person-"+x.id,name:x.name,frames:personFrames(x),targetSeconds:BIOGRAPHY_LECTURES[x.id]?.targetSeconds,dictionary:BIOGRAPHY_LECTURES[x.id]?.readingDictionary})),captionChunks,lectureSpeechTexts,lectureVoiceInput};'].join('\n');
  const v=new Function(code)(),all=[...v.castles,...v.courses,...v.people];
- if(v.castles.length!==100||v.courses.length!==32||v.people.length!==30||new Set(all.map(x=>x.key)).size!==all.length)throw Error('Inventory count mismatch');
- for(const x of all){x.texts=x.frames.filter(f=>f.text.trim()).flatMap(f=>{const parts=v.captionChunks(f.text);if(parts.join('')!==f.text||parts.some(p=>Array.from(p).length>86))throw Error('Caption loss '+x.key);return parts});if(!x.texts.length)throw Error('Empty lecture '+x.key);x.signature=hash(JSON.stringify([PROFILE,x.texts]));delete x.frames}
+ if(v.castles.length!==100||v.courses.length!==32||v.people.length<30||new Set(all.map(x=>x.key)).size!==all.length)throw Error('Inventory count mismatch');
+ for(const x of all){x.texts=x.frames.filter(f=>f.text.trim()).flatMap(f=>{const parts=v.captionChunks(f.text);if(parts.join('')!==f.text||parts.some(p=>Array.from(p).length>86))throw Error('Caption loss '+x.key);return parts});if(!x.texts.length)throw Error('Empty lecture '+x.key);x.speech=v.lectureSpeechTexts(x.texts,x.dictionary);x.signature=hash(v.lectureVoiceInput(PROFILE,x.texts,x.speech));delete x.frames;delete x.dictionary}
  return all;
 }
 async function request(url,opts={}){const res=await fetch(url,{...opts,signal:AbortSignal.timeout(120000)});if(!res.ok)throw Error('VOICEVOX '+res.status+' '+url);return res}
@@ -21,7 +21,7 @@ async function render({output,part=0,total=1,api='http://127.0.0.1:50021'}){
  const index=all.filter((_,i)=>i%total===part);let made=0,reused=0;
  for(const item of index){const name=item.key+'-'+item.signature+'.json',file=path.join(packs,name),prior=process.env.VOICE_PREVIOUS?path.join(process.env.VOICE_PREVIOUS,'packs',name):file;if(fs.existsSync(prior)){try{const p=JSON.parse(fs.readFileSync(prior,'utf8'));if(p.profile===PROFILE&&p.credit===CREDIT&&p.key===item.key&&p.signature===item.signature&&p.clips.length===item.texts.length&&p.clips.every(c=>hash(Buffer.from(c.data,'base64'))===c.sha256)){if(prior!==file)fs.copyFileSync(prior,file);reused++;continue}}catch{}}
   const queries=[];
-  for(const text of item.texts){
+  for(const text of item.speech){
    const u=new URL(api+'/audio_query');u.searchParams.set('speaker',style.id);u.searchParams.set('text',text);const q=await (await request(u,{method:'POST'})).json();q.pitchScale=-0.025;q.intonationScale=0.85;q.volumeScale=1.0;q.prePhonemeLength=0.12;q.postPhonemeLength=0.18;q.outputSamplingRate=24000;q.outputStereo=false;queries.push(q)
   }
   const duration=q=>q.prePhonemeLength+q.postPhonemeLength+(q.accent_phrases||[]).reduce((s,p)=>s+(p.moras||[]).reduce((t,m)=>t+(Number(m.consonant_length)||0)+(Number(m.vowel_length)||0),0)+(Number(p.pause_mora?.vowel_length)||0),0);
