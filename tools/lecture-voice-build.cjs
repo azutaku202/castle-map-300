@@ -19,14 +19,38 @@ function inventory(){
  for(const x of all){x.texts=x.frames.filter(f=>f.text.trim()).flatMap(f=>{const parts=v.captionChunks(f.text);if(parts.join('')!==f.text||parts.some(p=>Array.from(p).length>86))throw Error('Caption loss '+x.key);return parts});if(!x.texts.length)throw Error('Empty lecture '+x.key);for(const t of x.texts){const p=v.lectureCaptionPages(t,32);if(p.map(s=>s.text).join('')!==t||p.some(s=>Array.from(s.text).length>32)||Math.abs(p.at(-1).to-1)>1e-9)throw Error('Display caption loss '+x.key)}x.speech=v.lectureSpeechTexts(x.texts,x.dictionary);x.signature=hash(v.lectureVoiceInput(PROFILE,x.texts,x.speech));delete x.frames;delete x.dictionary}
  return all;
 }
-function partitionItems(all,part,total){let items=all.filter((_,i)=>i%total===part);const size=Number(process.env.VOICE_BATCH_SIZE||0),batch=Number(process.env.VOICE_BATCH_INDEX||0);if(size>0){if(!Number.isInteger(size)||size>30||!Number.isInteger(batch)||batch<0)throw Error('Invalid voice batch');const rank=x=>x.key.startsWith('battle-')?0:x.key.startsWith('course-')?1:2;items=items.sort((a,b)=>rank(a)-rank(b)||a.texts.length-b.texts.length||a.key.localeCompare(b.key));items=items.slice(batch*size,(batch+1)*size)}return items}
-async function request(url,opts={}){const res=await fetch(url,{...opts,signal:AbortSignal.timeout(120000)});if(!res.ok)throw Error('VOICEVOX '+res.status+' '+url);return res}
+function partitionItems(all,part,total,selection={}){
+ if(!Number.isInteger(part)||!Number.isInteger(total)||total<1||part<0||part>=total)throw Error('Invalid partition');
+ let items=all.filter((_,i)=>i%total===part);
+ const size=Number(selection.batchSize??process.env.VOICE_BATCH_SIZE??0),batch=Number(selection.batchIndex??process.env.VOICE_BATCH_INDEX??0),only=String(selection.onlyKey??process.env.VOICE_ONLY_KEY??'');
+ if(!Number.isInteger(size)||size<0||size>30||!Number.isInteger(batch)||batch<0)throw Error('Invalid voice batch');
+ if(size>0){const rank=x=>x.key.startsWith('battle-')?0:x.key.startsWith('course-')?1:2;items=items.sort((a,b)=>rank(a)-rank(b)||a.texts.length-b.texts.length||a.key.localeCompare(b.key)).slice(batch*size,(batch+1)*size)}
+ if(only)items=items.filter(x=>x.key===only);
+ return items;
+}
+async function request(url,opts={}){
+ let last;
+ for(let attempt=0;attempt<3;attempt++){
+  try{
+   const res=await fetch(url,{...opts,signal:AbortSignal.timeout(120000)});
+   if(res.ok)return res;
+   const error=Error('VOICEVOX '+res.status+' '+url);
+   if(![408,429,500,502,503,504].includes(res.status)){error.permanent=true;throw error}
+   last=error;
+  }catch(e){if(e.permanent)throw e;last=e}
+  if(attempt<2)await new Promise(r=>setTimeout(r,1000*(attempt+1)));
+ }
+ throw last;
+}
 async function render({output,part=0,total=1,api='http://127.0.0.1:50021'}){
  if(NARRATOR.reviewRequired)throw Error('Confirm individual voice terms and update the narrator profile before rendering: '+NARRATOR.name);
  const all=inventory(),speakers=await (await request(api+'/speakers')).json(),z=speakers.find(x=>x.name===NARRATOR.name),style=z?.styles.find(x=>x.name===NARRATOR.style);if(!Number.isInteger(style?.id))throw Error('VOICEVOX speaker/style unavailable: '+NARRATOR.name+' / '+NARRATOR.style);
  const engine=await (await request(api+'/version')).json(),packs=path.join(output,'packs'),scratch=path.join(output,'.tmp');fs.mkdirSync(packs,{recursive:true});fs.mkdirSync(scratch,{recursive:true});
  const index=partitionItems(all,part,total);if(!index.length)throw Error('Empty voice batch');let made=0,reused=0;
- for(const item of index){const name=item.key+'-'+item.signature+'.json',file=path.join(packs,name),prior=process.env.VOICE_PREVIOUS?path.join(process.env.VOICE_PREVIOUS,'packs',name):file;if(fs.existsSync(prior)){try{const p=JSON.parse(fs.readFileSync(prior,'utf8'));if(p.profile===PROFILE&&p.credit===CREDIT&&p.key===item.key&&p.signature===item.signature&&p.clips.length===item.texts.length&&p.clips.every(c=>hash(Buffer.from(c.data,'base64'))===c.sha256)){p.clips.forEach((c,i)=>{c.textSha256=hash(item.texts[i]);c.speechSha256=hash(item.speech[i])});fs.writeFileSync(file,JSON.stringify(p));reused++;continue}}catch{}}
+ for(const item of index){const name=item.key+'-'+item.signature+'.json',file=path.join(packs,name),prior=process.env.VOICE_PREVIOUS?path.join(process.env.VOICE_PREVIOUS,'packs',name):file;
+  let reusedPack=false;
+  for(const candidate of new Set([file,prior])){try{const raw=fs.readFileSync(candidate);if(!validPack(raw,item))continue;if(candidate!==file){fs.writeFileSync(file+'.tmp',raw);fs.renameSync(file+'.tmp',file)}reused++;reusedPack=true;break}catch{}}
+  if(reusedPack)continue;
   const queries=[];
   for(const text of item.speech){
    const u=new URL(api+'/audio_query');u.searchParams.set('speaker',style.id);u.searchParams.set('text',text);const q=await (await request(u,{method:'POST'})).json();q.pitchScale=speaker==='zundamon'?-0.025:0;q.intonationScale=speaker==='zundamon'?0.85:0.95;q.volumeScale=1.0;q.prePhonemeLength=0.12;q.postPhonemeLength=0.18;q.outputSamplingRate=24000;q.outputStereo=false;queries.push(q)
@@ -50,23 +74,33 @@ async function render({output,part=0,total=1,api='http://127.0.0.1:50021'}){
 function catalogEntries(file){
  try{const p=JSON.parse(fs.readFileSync(file,'utf8'));if(p.schema!==1||p.complete!==true||!Array.isArray(p.files))return new Map();return new Map(p.files.filter(f=>typeof f.name==='string'&&Number.isInteger(f.bytes)&&f.bytes>0&&f.bytes<=12*1024*1024).map(f=>[f.name,f.bytes]))}catch{return new Map()}
 }
-function currentPack(root,item,entries){
- const name=item.key+'-'+item.signature+'.json';
- try{const raw=fs.readFileSync(path.join(root,'packs',name));if(entries.get(name)!==raw.length)return false;const p=JSON.parse(raw);
- return p.schema===1&&p.profile===PROFILE&&p.credit===CREDIT&&p.key===item.key&&p.signature===item.signature&&Array.isArray(p.clips)&&p.clips.length===item.texts.length&&p.clips.every((c,i)=>typeof c.data==='string'&&c.data.length>0&&c.textSha256===hash(item.texts[i])&&c.speechSha256===hash(item.speech[i])&&Number.isFinite(c.durationMs)&&c.durationMs>=100&&c.durationMs<=120000&&hash(Buffer.from(c.data,'base64'))===c.sha256)
+function validPack(raw,item){
+ try{
+  if(!raw.length||raw.length>12*1024*1024)return false;
+  const p=JSON.parse(raw);
+  return p.schema===1&&p.profile===PROFILE&&p.credit===CREDIT&&p.key===item.key&&p.signature===item.signature&&Array.isArray(p.clips)&&p.clips.length===item.texts.length&&p.clips.every((c,i)=>typeof c.data==='string'&&c.data.length>0&&c.textSha256===hash(item.texts[i])&&c.speechSha256===hash(item.speech[i])&&Number.isFinite(c.durationMs)&&c.durationMs>=100&&c.durationMs<=120000&&hash(Buffer.from(c.data,'base64'))===c.sha256);
  }catch{return false}
 }
-function missingPrior(root,part,total){
- const entries=catalogEntries(path.join(root,'availability.json'));return partitionItems(inventory(),part,total).filter(x=>!currentPack(root,x,entries)).length
+function currentPack(root,item,entries){
+ const name=item.key+'-'+item.signature+'.json';
+ try{const raw=fs.readFileSync(path.join(root,'packs',name));return entries.get(name)===raw.length&&validPack(raw,item)}catch{return false}
+}
+function missingPrior(root,part,total,selection){
+ const entries=catalogEntries(path.join(root,'availability.json'));return partitionItems(inventory(),part,total,selection).filter(x=>!currentPack(root,x,entries)).length
 }
 function checkCatalogue(file,part,total){
  const entries=catalogEntries(file),items=partitionItems(inventory(),part,total),missing=items.filter(x=>!entries.has(x.key+'-'+x.signature+'.json')).map(x=>x.key);
  console.log(JSON.stringify({narrator:speaker,part,total,expected:items.length,published:items.length-missing.length,missing},null,2));
  if(!items.length||missing.length)process.exitCode=1;
 }
-function alternateMatrix(){
+function alternateMatrix(filter=process.env.VOICE_NARRATOR_FILTER||''){
  const approved=Object.entries(narrators).filter(([id,n])=>id!=='zundamon'&&!n.reviewRequired);
- const include=approved.flatMap(([id,n])=>{if(n.id!==id||!n.profile||!n.credit||!n.terms)throw Error('Incomplete narrator profile '+id);return [0,1].map(part=>({narrator:id,part}))});
+ const requested=filter.split(',').map(s=>s.trim()).filter(Boolean);
+ if(requested.some(id=>!approved.some(([key])=>key===id)))throw Error('Unknown or unapproved narrator in filter');
+ const priority=['vv-23','metan','tsumugi','himari','kuro','sora','kotaro','akashi','sourin','usagi','vv-108','vv-107','vv-109','vv-13','vv-29','vv-24','vv-25','vv-26'];
+ const rank=([id,n])=>priority.includes(id)?priority.indexOf(id):priority.length+(['ノーマル','ふつう'].includes(n.style)?0:1);
+ const chosen=approved.filter(([id])=>!requested.length||requested.includes(id)).sort((a,b)=>rank(a)-rank(b)||a[0].localeCompare(b[0]));
+ const include=chosen.flatMap(([id,n])=>{if(n.id!==id||!n.profile||!n.credit||!n.terms)throw Error('Incomplete narrator profile '+id);return [0,1].map(part=>({narrator:id,part}))});
  if(!include.length||include.length>256)throw Error('Invalid alternate matrix size '+include.length);
  return {include};
 }
@@ -76,4 +110,4 @@ if(require.main===module){if(process.argv[2]==='--plan-alternates'){process.stdo
  else if(process.argv[2]==='--selftest'){const a=inventory();console.log(JSON.stringify({lectures:a.length,castleLectures:a.filter(x=>x.key.startsWith('castle-')).length,cues:a.reduce((s,x)=>s+x.texts.length,0)},null,2))}
  else if(process.argv[2]==='--inventory'){process.stdout.write(JSON.stringify(inventory().map(({key,signature,name,texts})=>({key,signature,name,cues:texts.length})),null,2))}
  else{const output=process.argv[2],part=Number(process.argv[3]||0),total=Number(process.argv[4]||1);if(!output||!Number.isInteger(part)||!Number.isInteger(total)||part<0||part>=total)throw Error('Usage: node tools/lecture-voice-build.cjs OUTPUT [PART TOTAL]');render({output,part,total}).catch(e=>{console.error(e);process.exitCode=1})}}
-module.exports={inventory,partitionItems,NARRATOR,narrators};
+module.exports={inventory,partitionItems,NARRATOR,narrators,alternateMatrix,missingPrior,validPack};
