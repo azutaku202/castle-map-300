@@ -1,5 +1,5 @@
 {
-  "version": "10.2.48",
+  "version": "10.2.49",
   "files": [
     "./",
     "./index.html",
@@ -64,20 +64,22 @@
     "./power-sengoku-model.json",
     "./POWER-DATA-SOURCES.md",
     "./POWER-MODEL-LICENSE.txt",
+    "./zoku-lecture-data.js",
+    "./zoku-lecture-core.js",
     "./version.json"
   ],
   "assets": {
     "index.html": {
-      "bytes": 83311,
-      "sha256": "197baf58389c31f1cb4ebe196191352d481b7b4b8e3d4503c51d880246fb9586"
+      "bytes": 83411,
+      "sha256": "942b8a27f4211c6e5f84f8fb4e94f54d1d041984964e9b41ff4e8344111f2e4e"
     },
     "style.css": {
       "bytes": 128227,
       "sha256": "b5b8ed3ea01b1d6114470c48d298a48ba09b09b8544ad270ffb605a1178c9ca7"
     },
     "app.js": {
-      "bytes": 2195163,
-      "sha256": "1bcac33c0e199805351c6f6531d59542708649cace6f7845526b9f8443c9ca8b"
+      "bytes": 2209107,
+      "sha256": "8d6d759949c8dd0103e6e319e479a2ec46d543ca3cc780373d3838b22e8bba16"
     },
     "data.js": {
       "bytes": 221390,
@@ -314,6 +316,14 @@
     "visit-guide.js": {
       "bytes": 51299,
       "sha256": "d3b3ae2031a93454c61a978bf0314ceaa0ff8cf714fe1c54ab7ca68d86577d52"
+    },
+    "zoku-lecture-data.js": {
+      "bytes": 1990977,
+      "sha256": "8e2d69a886796c542dc335feaf126b536b36822bc856bbcb10b6e1cc31dec31c"
+    },
+    "zoku-lecture-core.js": {
+      "bytes": 4129,
+      "sha256": "5e513cf11e4aa966a40731f8634edccfa5434ebf49a638d81ee5773e174aa97f"
     }
   }
 }
