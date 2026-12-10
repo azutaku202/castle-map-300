@@ -31,11 +31,17 @@ jobs:
           path: research-work/
       - name: Collect and compare public source information
         run: python3 source-check.py
+      - name: Collect public bear-data snapshot
+        if: github.ref == 'refs/heads/main'
+        run: |
+          node tools/collect-bear-sources.cjs --self-test
+          node tools/collect-bear-sources.cjs
       - name: Publish independent data snapshot
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add source-registry.json source-refresh.json source-fingerprints.json source-review-queue.json
+          git add source-registry.json source-refresh.json source-fingerprints.json source-review-queue.json bear-status-snapshot.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Refresh castle source observations'
           git push origin HEAD:main
