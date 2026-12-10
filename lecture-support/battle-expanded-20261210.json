@@ -69,9 +69,7 @@
             "大阪城"
           ],
           "focus": [],
-          "relatedNames": [
-            "大阪城"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1598,
           "map": {
@@ -98,7 +96,24 @@
               "岐阜関ケ原古戦場記念館・研究成果論文集",
               "https://sekigahara.pref.gifu.lg.jp/news/p6408/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 54,
+              "name": "大阪城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              54
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "sekigahara-02",
@@ -109,10 +124,7 @@
             "大阪城"
           ],
           "focus": [],
-          "relatedNames": [
-            "会津若松城",
-            "大阪城"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1600,
           "map": {
@@ -144,7 +156,29 @@
               "上田市・上田城の歴史",
               "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 12,
+              "name": "会津若松城"
+            },
+            {
+              "id": 54,
+              "name": "大阪城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              12,
+              54
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "sekigahara-03",
@@ -154,9 +188,7 @@
             "上田城"
           ],
           "focus": [],
-          "relatedNames": [
-            "上田城"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1600,
           "map": {
@@ -184,7 +216,24 @@
               "上田市・上田城の歴史（解説）",
               "https://www.city.ueda.nagano.jp/soshiki/shogaku/2378.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 27,
+              "name": "上田城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              27
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "sekigahara-04",
@@ -196,11 +245,7 @@
             "大垣城"
           ],
           "focus": [],
-          "relatedNames": [
-            "清洲城",
-            "岐阜城",
-            "大垣城"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1600,
           "map": {
@@ -231,7 +276,34 @@
               "岐阜関ケ原古戦場記念館",
               "https://sekigahara.pref.gifu.lg.jp/about/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q1357421",
+              "name": "清洲城"
+            },
+            {
+              "id": 39,
+              "name": "岐阜城"
+            },
+            {
+              "id": 144,
+              "name": "大垣城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              "Q1357421",
+              39,
+              144
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "sekigahara-05",
@@ -242,10 +314,7 @@
             "膳所城"
           ],
           "focus": [],
-          "relatedNames": [
-            "大津城",
-            "膳所城"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1600,
           "map": {
@@ -261,7 +330,7 @@
               "毛利方の軍勢｜大津城を攻撃",
               "戸田一西｜戦後に城主"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：大津城。"
           },
           "sources": [
             [
@@ -272,7 +341,28 @@
               "岐阜関ケ原古戦場記念館",
               "https://sekigahara.pref.gifu.lg.jp/about/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q11612409",
+              "name": "膳所城"
+            }
+          ],
+          "unlocatedSites": [
+            "大津城"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              "Q11612409"
+            ],
+            "missing": [
+              "大津城"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "sekigahara-06",
@@ -284,11 +374,7 @@
             "山形城"
           ],
           "focus": [],
-          "relatedNames": [
-            "会津若松城",
-            "長谷堂城",
-            "山形城"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1600,
           "map": {
@@ -316,7 +402,34 @@
               "岐阜関ケ原古戦場記念館",
               "https://sekigahara.pref.gifu.lg.jp/about/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 12,
+              "name": "会津若松城"
+            },
+            {
+              "id": "site-hasedo",
+              "name": "長谷堂城"
+            },
+            {
+              "id": 10,
+              "name": "山形城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              12,
+              "site-hasedo",
+              10
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "sekigahara-07",
@@ -327,10 +440,7 @@
             "石垣原古戦場"
           ],
           "focus": [],
-          "relatedNames": [
-            "中津城",
-            "石垣原古戦場"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1600,
           "map": {
@@ -347,7 +457,7 @@
               "松井康之｜黒田方と連携",
               "黒田長政｜関ヶ原方面の徳川方"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：石垣原古戦場。"
           },
           "sources": [
             [
@@ -358,7 +468,28 @@
               "岐阜関ケ原古戦場記念館",
               "https://sekigahara.pref.gifu.lg.jp/about/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 191,
+              "name": "中津城"
+            }
+          ],
+          "unlocatedSites": [
+            "石垣原古戦場"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              191
+            ],
+            "missing": [
+              "石垣原古戦場"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "sekigahara-08",
@@ -369,10 +500,7 @@
             "関ヶ原古戦場"
           ],
           "focus": [],
-          "relatedNames": [
-            "大垣城",
-            "関ヶ原古戦場"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1600,
           "map": {
@@ -405,7 +533,29 @@
               "岐阜関ケ原古戦場記念館・研究成果論文集",
               "https://sekigahara.pref.gifu.lg.jp/news/p6408/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 144,
+              "name": "大垣城"
+            },
+            {
+              "id": "bunka-401-1260",
+              "name": "関ヶ原古戦場"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              144,
+              "bunka-401-1260"
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "sekigahara-09",
@@ -415,9 +565,7 @@
             "関ヶ原古戦場"
           ],
           "focus": [],
-          "relatedNames": [
-            "関ヶ原古戦場"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1600年9月15日（旧暦）",
@@ -438,7 +586,24 @@
               "岐阜関ケ原古戦場記念館・研究成果論文集",
               "https://sekigahara.pref.gifu.lg.jp/news/p6408/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "bunka-401-1260",
+              "name": "関ヶ原古戦場"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "bunka-401-1260"
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "sekigahara-10",
@@ -451,12 +616,7 @@
             "長谷堂城"
           ],
           "focus": [],
-          "relatedNames": [
-            "岐阜城",
-            "姫路城",
-            "大津城",
-            "長谷堂城"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1600,
           "map": {
@@ -472,7 +632,7 @@
               "徳川家康｜戦後処理を主導",
               "直江兼続｜出羽から撤退"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：大津城。"
           },
           "sources": [
             [
@@ -491,7 +651,38 @@
               "岐阜関ケ原古戦場記念館",
               "https://sekigahara.pref.gifu.lg.jp/about/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 39,
+              "name": "岐阜城"
+            },
+            {
+              "id": 59,
+              "name": "姫路城"
+            },
+            {
+              "id": "site-hasedo",
+              "name": "長谷堂城"
+            }
+          ],
+          "unlocatedSites": [
+            "大津城"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              39,
+              59,
+              "site-hasedo"
+            ],
+            "missing": [
+              "大津城"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "sekigahara-11",
@@ -503,11 +694,7 @@
             "大阪城"
           ],
           "focus": [],
-          "relatedNames": [
-            "上田城",
-            "松代城",
-            "大阪城"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1600〜1622年",
@@ -528,7 +715,34 @@
               "上田市・上田城の歴史（解説）",
               "https://www.city.ueda.nagano.jp/soshiki/shogaku/2378.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 27,
+              "name": "上田城"
+            },
+            {
+              "id": 26,
+              "name": "松代城"
+            },
+            {
+              "id": 54,
+              "name": "大阪城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              27,
+              26,
+              54
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "sekigahara-12",
@@ -539,10 +753,7 @@
             "江戸城"
           ],
           "focus": [],
-          "relatedNames": [
-            "大阪城",
-            "江戸城"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1603,
           "map": {
@@ -573,7 +784,29 @@
               "上田市・上田城の歴史",
               "https://www.city.ueda.nagano.jp/site/uedajo/123940.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 54,
+              "name": "大阪城"
+            },
+            {
+              "id": 21,
+              "name": "江戸城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              54,
+              21
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "sekigahara-13",
@@ -585,11 +818,7 @@
             "岐阜城"
           ],
           "focus": [],
-          "relatedNames": [
-            "関ヶ原古戦場",
-            "上田城",
-            "岐阜城"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "現在",
@@ -624,7 +853,34 @@
               "大津市歴史博物館・大津城の復元",
               "https://rekihaku.otsu.shiga.jp/museum/note/note09.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "bunka-401-1260",
+              "name": "関ヶ原古戦場"
+            },
+            {
+              "id": 27,
+              "name": "上田城"
+            },
+            {
+              "id": 39,
+              "name": "岐阜城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "bunka-401-1260",
+              27,
+              39
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         }
       ],
       "characters": 4284,
@@ -669,7 +925,23 @@
           "岐阜関ケ原古戦場記念館・東西進軍コース",
           "https://sekigahara.pref.gifu.lg.jp/course-touzai/"
         ]
-      ]
+      ],
+      "relatedLessonIds": [
+        "battle-osaka-no-jin",
+        "castle-27",
+        "castle-39",
+        "castle-54"
+      ],
+      "production": {
+        "script": "authored",
+        "sourceReview": "public overview checked; claim-level final review pending",
+        "map": "existing IDs; unresolved locations recorded",
+        "unitRoutes": "not drawn; evidence missing",
+        "images": "none",
+        "captions": "existing cue generation",
+        "audio": "new audio not generated",
+        "playback": "not verified"
+      }
     },
     {
       "id": "shizugatake",
@@ -718,16 +990,11 @@
           "title": "信長が残したもの",
           "text": "1582年、本能寺の変によって織田信長と嫡男の信忠が死去しました。信長は畿内に本拠を置き、東海や北陸、中国方面などに家臣の軍勢を展開させていました。全国のすべてを直接統治していたわけではなく、広い領域に分かれて活動する家臣を結び付けるのが織田家の政治でした。その当主と後継者が一度にいなくなると、軍事・外交の決定を誰が行うかという問題が生じます。羽柴秀吉は中国方面で活動していた有力武将で、柴田勝家は越前北庄を拠点に北陸方面を担当していました。二人とも信長の命令に従って領国を運営してきた人物ですが、信長亡き後には命令の出所そのものをめぐって対立することになります。",
           "sites": [
-            "大阪城",
             "安土城",
             "北ノ庄城"
           ],
           "focus": [],
-          "relatedNames": [
-            "大阪城",
-            "安土城",
-            "北ノ庄城"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1582,
           "map": {
@@ -758,7 +1025,29 @@
               "長浜城歴史博物館・長浜の歴史",
               "https://nagahama-rekihaku.jp/highlight/history"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 51,
+              "name": "安土城"
+            },
+            {
+              "id": "nihonisan-3217",
+              "name": "北ノ庄城址"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              51,
+              "nihonisan-3217"
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "shizugatake-02",
@@ -769,10 +1058,7 @@
             "岐阜城"
           ],
           "focus": [],
-          "relatedNames": [
-            "清洲城",
-            "岐阜城"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1582,
           "map": {
@@ -804,7 +1090,29 @@
               "福井市立郷土歴史博物館・柴田勝家",
               "https://history-museum.city.fukui.lg.jp/tenji/tenran/katsuie.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q1357421",
+              "name": "清洲城"
+            },
+            {
+              "id": 39,
+              "name": "岐阜城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              "Q1357421",
+              39
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "shizugatake-03",
@@ -815,10 +1123,7 @@
             "福井城"
           ],
           "focus": [],
-          "relatedNames": [
-            "北ノ庄城",
-            "福井城"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1582,
           "map": {
@@ -844,7 +1149,29 @@
               "福井市立郷土歴史博物館・柴田勝家",
               "https://history-museum.city.fukui.lg.jp/tenji/tenran/katsuie.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "nihonisan-3217",
+              "name": "北ノ庄城址"
+            },
+            {
+              "id": 137,
+              "name": "福井城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              "nihonisan-3217",
+              137
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "shizugatake-04",
@@ -857,12 +1184,7 @@
             "賤ヶ岳古戦場"
           ],
           "focus": [],
-          "relatedNames": [
-            "長浜城",
-            "小谷城",
-            "玄蕃尾城",
-            "賤ヶ岳古戦場"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1583,
           "map": {
@@ -877,7 +1199,7 @@
               "羽柴秀吉｜湖北に領主経験を持つ",
               "柴田勝家｜越前方面から対峙"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：賤ヶ岳古戦場。"
           },
           "sources": [
             [
@@ -892,7 +1214,38 @@
               "長浜市・賤ヶ岳合戦エリア",
               "https://www.nagahama-sengoku.jp/mission/shizugatake/sizugatake.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q1013195",
+              "name": "長浜城"
+            },
+            {
+              "id": 49,
+              "name": "小谷城"
+            },
+            {
+              "id": 140,
+              "name": "玄蕃尾城"
+            }
+          ],
+          "unlocatedSites": [
+            "賤ヶ岳古戦場"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              "Q1013195",
+              49,
+              140
+            ],
+            "missing": [
+              "賤ヶ岳古戦場"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "shizugatake-05",
@@ -904,11 +1257,7 @@
             "賤ヶ岳古戦場"
           ],
           "focus": [],
-          "relatedNames": [
-            "玄蕃尾城",
-            "田上山城",
-            "賤ヶ岳古戦場"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1583,
           "map": {
@@ -923,7 +1272,7 @@
               "柴田勝家｜玄蕃尾城を本陣にする",
               "羽柴方の軍勢｜湖北に展開"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：田上山城、賤ヶ岳古戦場。"
           },
           "sources": [
             [
@@ -938,7 +1287,30 @@
               "長浜市高月観音の里歴史民俗資料館・賤ヶ嶽戦場絵図",
               "https://www.city.nagahama.lg.jp/section/takatsukirekimin/event/index-r7%2836%29.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 140,
+              "name": "玄蕃尾城"
+            }
+          ],
+          "unlocatedSites": [
+            "田上山城",
+            "賤ヶ岳古戦場"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              140
+            ],
+            "missing": [
+              "田上山城",
+              "賤ヶ岳古戦場"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "shizugatake-06",
@@ -949,10 +1321,7 @@
             "玄蕃尾城"
           ],
           "focus": [],
-          "relatedNames": [
-            "賤ヶ岳古戦場",
-            "玄蕃尾城"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1583年4月20〜21日（旧暦）",
@@ -962,7 +1331,7 @@
               "羽柴秀吉｜反撃し勝利",
               "柴田勝家｜敗北"
             ],
-            "note": "合戦日・戦果を示す。個別の兵力、布陣、時刻には追加の史料照合が必要。"
+            "note": "合戦日・戦果を示す。個別の兵力、布陣、時刻には追加の史料照合が必要。 地図の未確定地点：賤ヶ岳古戦場。"
           },
           "sources": [
             [
@@ -977,7 +1346,28 @@
               "長浜市・賤ヶ岳合戦エリア",
               "https://www.nagahama-sengoku.jp/mission/shizugatake/sizugatake.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 140,
+              "name": "玄蕃尾城"
+            }
+          ],
+          "unlocatedSites": [
+            "賤ヶ岳古戦場"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              140
+            ],
+            "missing": [
+              "賤ヶ岳古戦場"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "shizugatake-07",
@@ -989,11 +1379,7 @@
             "賤ヶ岳古戦場"
           ],
           "focus": [],
-          "relatedNames": [
-            "北ノ庄城",
-            "小谷城",
-            "賤ヶ岳古戦場"
-          ],
+          "relatedNames": [],
           "visual": "power",
           "year": 1583,
           "map": {
@@ -1009,7 +1395,7 @@
               "羽柴秀吉｜北庄を攻める",
               "お市の方｜勝家とともに死去"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：賤ヶ岳古戦場。"
           },
           "sources": [
             [
@@ -1024,7 +1410,33 @@
               "長浜城歴史博物館・長浜の歴史",
               "https://nagahama-rekihaku.jp/highlight/history"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "nihonisan-3217",
+              "name": "北ノ庄城址"
+            },
+            {
+              "id": 49,
+              "name": "小谷城"
+            }
+          ],
+          "unlocatedSites": [
+            "賤ヶ岳古戦場"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-power-model",
+            "siteIds": [
+              "nihonisan-3217",
+              49
+            ],
+            "missing": [
+              "賤ヶ岳古戦場"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "shizugatake-08",
@@ -1035,10 +1447,7 @@
             "福井城"
           ],
           "focus": [],
-          "relatedNames": [
-            "北ノ庄城",
-            "福井城"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1583〜1600年",
@@ -1058,7 +1467,29 @@
               "福井市立郷土歴史博物館・柴田勝家",
               "https://history-museum.city.fukui.lg.jp/tenji/tenran/katsuie.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "nihonisan-3217",
+              "name": "北ノ庄城址"
+            },
+            {
+              "id": 137,
+              "name": "福井城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "nihonisan-3217",
+              137
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "shizugatake-09",
@@ -1069,10 +1500,7 @@
             "長浜城"
           ],
           "focus": [],
-          "relatedNames": [
-            "賤ヶ岳古戦場",
-            "長浜城"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1583年以後",
@@ -1080,7 +1508,7 @@
               "秀吉配下の武将たち｜武功と恩賞",
               "長浜城歴史博物館｜七本槍の研究"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：賤ヶ岳古戦場。"
           },
           "sources": [
             [
@@ -1091,7 +1519,28 @@
               "滋賀県観光情報・賤ヶ岳古戦場",
               "https://www.biwako-visitors.jp/spot/detail/3804/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q1013195",
+              "name": "長浜城"
+            }
+          ],
+          "unlocatedSites": [
+            "賤ヶ岳古戦場"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "Q1013195"
+            ],
+            "missing": [
+              "賤ヶ岳古戦場"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "shizugatake-10",
@@ -1103,11 +1552,7 @@
             "清洲城"
           ],
           "focus": [],
-          "relatedNames": [
-            "岐阜城",
-            "大阪城",
-            "清洲城"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1583年以後",
@@ -1134,7 +1579,34 @@
               "長浜城歴史博物館・長浜の歴史",
               "https://nagahama-rekihaku.jp/highlight/history"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 39,
+              "name": "岐阜城"
+            },
+            {
+              "id": 54,
+              "name": "大阪城"
+            },
+            {
+              "id": "Q1357421",
+              "name": "清洲城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              39,
+              54,
+              "Q1357421"
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "shizugatake-11",
@@ -1146,11 +1618,7 @@
             "長浜城"
           ],
           "focus": [],
-          "relatedNames": [
-            "賤ヶ岳古戦場",
-            "玄蕃尾城",
-            "長浜城"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "現在",
@@ -1158,7 +1626,7 @@
               "長浜城歴史博物館｜合戦関連資料",
               "橘雪山｜1816年の絵図作者"
             ],
-            "note": "絵図の制作年と所蔵機関を明記。画像未収録、転載許諾未確認。"
+            "note": "絵図の制作年と所蔵機関を明記。画像未収録、転載許諾未確認。 地図の未確定地点：賤ヶ岳古戦場。"
           },
           "sources": [
             [
@@ -1177,7 +1645,33 @@
               "滋賀県観光情報・賤ヶ岳古戦場",
               "https://www.biwako-visitors.jp/spot/detail/3804/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 140,
+              "name": "玄蕃尾城"
+            },
+            {
+              "id": "Q1013195",
+              "name": "長浜城"
+            }
+          ],
+          "unlocatedSites": [
+            "賤ヶ岳古戦場"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              140,
+              "Q1013195"
+            ],
+            "missing": [
+              "賤ヶ岳古戦場"
+            ],
+            "autoFit": true
+          }
         }
       ],
       "characters": 3445,
@@ -1218,7 +1712,22 @@
           "長浜城歴史博物館・賤ヶ岳合戦と七本槍",
           "https://nagahama-rekihaku.jp/publication/461"
         ]
-      ]
+      ],
+      "relatedLessonIds": [
+        "battle-komaki-nagakute",
+        "battle-anegawa",
+        "castle-49"
+      ],
+      "production": {
+        "script": "authored",
+        "sourceReview": "public overview checked; claim-level final review pending",
+        "map": "existing IDs; unresolved locations recorded",
+        "unitRoutes": "not drawn; evidence missing",
+        "images": "none",
+        "captions": "existing cue generation",
+        "audio": "new audio not generated",
+        "playback": "not verified"
+      }
     },
     {
       "id": "asahiyama",
@@ -1268,10 +1777,7 @@
             "会津若松城"
           ],
           "focus": [],
-          "relatedNames": [
-            "長岡城",
-            "会津若松城"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1868年（慶応4年）",
@@ -1295,7 +1801,29 @@
               "河井継之助記念館・幕末の長岡",
               "https://tsuginosuke.net/bakumatsunagaoka/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q11652026",
+              "name": "長岡城"
+            },
+            {
+              "id": 12,
+              "name": "会津若松城"
+            }
+          ],
+          "unlocatedSites": [],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "Q11652026",
+              12
+            ],
+            "missing": [],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "asahiyama-02",
@@ -1306,10 +1834,7 @@
             "河井継之助記念館"
           ],
           "focus": [],
-          "relatedNames": [
-            "長岡城",
-            "河井継之助記念館"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1868年春",
@@ -1317,7 +1842,7 @@
               "河井継之助｜長岡藩家老・交渉を行う",
               "牧野氏｜長岡藩主の家"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：河井継之助記念館。"
           },
           "sources": [
             [
@@ -1332,7 +1857,28 @@
               "河井継之助記念館・幕末の長岡",
               "https://tsuginosuke.net/bakumatsunagaoka/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q11652026",
+              "name": "長岡城"
+            }
+          ],
+          "unlocatedSites": [
+            "河井継之助記念館"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "Q11652026"
+            ],
+            "missing": [
+              "河井継之助記念館"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "asahiyama-03",
@@ -1343,10 +1889,7 @@
             "長岡城"
           ],
           "focus": [],
-          "relatedNames": [
-            "慈眼寺",
-            "長岡城"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1868年5月2日（旧暦）",
@@ -1354,7 +1897,7 @@
               "河井継之助｜長岡藩の交渉担当",
               "岩村高俊（精一郎）｜新政府軍軍監"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：慈眼寺。"
           },
           "sources": [
             [
@@ -1365,7 +1908,28 @@
               "新潟県・北越戊辰戦争ゆかりの地",
               "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892696946.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q11652026",
+              "name": "長岡城"
+            }
+          ],
+          "unlocatedSites": [
+            "慈眼寺"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "Q11652026"
+            ],
+            "missing": [
+              "慈眼寺"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "asahiyama-04",
@@ -1377,11 +1941,7 @@
             "長岡城"
           ],
           "focus": [],
-          "relatedNames": [
-            "榎峠古戦場",
-            "朝日山古戦場",
-            "長岡城"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1868年5月（旧暦）",
@@ -1389,7 +1949,7 @@
               "長岡藩・同盟軍｜朝日山などで対峙",
               "新政府軍｜小千谷周辺で活動"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：榎峠古戦場、朝日山古戦場。"
           },
           "sources": [
             [
@@ -1404,7 +1964,30 @@
               "新潟県・北越戊辰戦争ゆかりの地",
               "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892696946.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q11652026",
+              "name": "長岡城"
+            }
+          ],
+          "unlocatedSites": [
+            "榎峠古戦場",
+            "朝日山古戦場"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "Q11652026"
+            ],
+            "missing": [
+              "榎峠古戦場",
+              "朝日山古戦場"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "asahiyama-05",
@@ -1418,13 +2001,7 @@
             "萩城"
           ],
           "focus": [],
-          "relatedNames": [
-            "朝日山古戦場",
-            "会津若松城",
-            "桑名城",
-            "鹿児島城",
-            "萩城"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1868年5月10日以後（旧暦）",
@@ -1435,7 +2012,7 @@
               "薩摩藩｜新政府側",
               "長州藩｜新政府側"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：朝日山古戦場。"
           },
           "sources": [
             [
@@ -1446,7 +2023,43 @@
               "新潟県・榎峠、朝日山、船岡山墓地",
               "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892632230.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": 12,
+              "name": "会津若松城"
+            },
+            {
+              "id": "Q10855542",
+              "name": "桑名城"
+            },
+            {
+              "id": 97,
+              "name": "鹿児島城"
+            },
+            {
+              "id": 75,
+              "name": "萩城"
+            }
+          ],
+          "unlocatedSites": [
+            "朝日山古戦場"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              12,
+              "Q10855542",
+              97,
+              75
+            ],
+            "missing": [
+              "朝日山古戦場"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "asahiyama-06",
@@ -1458,11 +2071,7 @@
             "船岡山西軍墓地"
           ],
           "focus": [],
-          "relatedNames": [
-            "朝日山古戦場",
-            "浦柄神社",
-            "船岡山西軍墓地"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1868年5月（旧暦）",
@@ -1471,7 +2080,7 @@
               "長岡・会津・桑名側の兵士｜犠牲者が出る",
               "地域住民・関係者｜慰霊の場を整備"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：朝日山古戦場、浦柄神社、船岡山西軍墓地。"
           },
           "sources": [
             [
@@ -1482,7 +2091,25 @@
               "新潟県・榎峠、朝日山、船岡山墓地",
               "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356892632230.html"
             ]
-          ]
+          ],
+          "siteIds": [],
+          "unlocatedSites": [
+            "朝日山古戦場",
+            "浦柄神社",
+            "船岡山西軍墓地"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [],
+            "missing": [
+              "朝日山古戦場",
+              "浦柄神社",
+              "船岡山西軍墓地"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "asahiyama-07",
@@ -1494,11 +2121,7 @@
             "朝日山古戦場"
           ],
           "focus": [],
-          "relatedNames": [
-            "長岡城",
-            "大黒古戦場",
-            "朝日山古戦場"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1868年5月以後（旧暦）",
@@ -1507,7 +2130,7 @@
               "新政府軍｜長岡城を占領",
               "地域住民｜戦火の影響"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：大黒古戦場、朝日山古戦場。"
           },
           "sources": [
             [
@@ -1522,7 +2145,30 @@
               "長岡市・北越戊辰戦争伝承館",
               "https://qa.city.nagaoka.niigata.jp/faq/show/135?category_id=38&return_path=%2Fcategory%2Fshow%2F38%3Fpage%3D1%26site_domain%3Ddefault&site_domain=default"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q11652026",
+              "name": "長岡城"
+            }
+          ],
+          "unlocatedSites": [
+            "大黒古戦場",
+            "朝日山古戦場"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "Q11652026"
+            ],
+            "missing": [
+              "大黒古戦場",
+              "朝日山古戦場"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "asahiyama-08",
@@ -1534,11 +2180,7 @@
             "北越戊辰戦争伝承館"
           ],
           "focus": [],
-          "relatedNames": [
-            "八丁沖古戦場",
-            "長岡城",
-            "北越戊辰戦争伝承館"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1868年7月（旧暦）",
@@ -1546,7 +2188,7 @@
               "長岡藩兵｜長岡城を一時奪還",
               "新政府軍｜戦闘を継続"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：八丁沖古戦場、北越戊辰戦争伝承館。"
           },
           "sources": [
             [
@@ -1561,7 +2203,30 @@
               "新潟県・河井継之助を知る施設",
               "https://www.pref.niigata.lg.jp/site/nagaoka/tuginosukematome.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q11652026",
+              "name": "長岡城"
+            }
+          ],
+          "unlocatedSites": [
+            "八丁沖古戦場",
+            "北越戊辰戦争伝承館"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "Q11652026"
+            ],
+            "missing": [
+              "八丁沖古戦場",
+              "北越戊辰戦争伝承館"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "asahiyama-09",
@@ -1573,11 +2238,7 @@
             "会津若松城"
           ],
           "focus": [],
-          "relatedNames": [
-            "長岡城",
-            "八十里越",
-            "会津若松城"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1868年7月29日〜8月16日（旧暦）",
@@ -1586,7 +2247,7 @@
               "長岡藩の関係者｜戦後の生活・処遇の問題が残る",
               "新政府軍｜長岡城を再占領"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：八十里越。"
           },
           "sources": [
             [
@@ -1601,7 +2262,33 @@
               "河井継之助記念館・幕末の長岡",
               "https://tsuginosuke.net/bakumatsunagaoka/"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q11652026",
+              "name": "長岡城"
+            },
+            {
+              "id": 12,
+              "name": "会津若松城"
+            }
+          ],
+          "unlocatedSites": [
+            "八十里越"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "Q11652026",
+              12
+            ],
+            "missing": [
+              "八十里越"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "asahiyama-10",
@@ -1613,11 +2300,7 @@
             "北越戊辰戦争伝承館"
           ],
           "focus": [],
-          "relatedNames": [
-            "長岡城",
-            "船岡山西軍墓地",
-            "北越戊辰戦争伝承館"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "1868年以後",
@@ -1626,7 +2309,7 @@
               "旧藩士｜制度変化と生活の再編",
               "資料館・住民｜地域の記録を保存"
             ],
-            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。"
+            "note": "地点は現存史跡の代表位置。兵力・詳細な部隊位置や進軍線は確定できないため表示しない。 地図の未確定地点：船岡山西軍墓地、北越戊辰戦争伝承館。"
           },
           "sources": [
             [
@@ -1641,7 +2324,30 @@
               "新潟県・河井継之助を知る施設",
               "https://www.pref.niigata.lg.jp/site/nagaoka/tuginosukematome.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q11652026",
+              "name": "長岡城"
+            }
+          ],
+          "unlocatedSites": [
+            "船岡山西軍墓地",
+            "北越戊辰戦争伝承館"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "Q11652026"
+            ],
+            "missing": [
+              "船岡山西軍墓地",
+              "北越戊辰戦争伝承館"
+            ],
+            "autoFit": true
+          }
         },
         {
           "sceneId": "asahiyama-11",
@@ -1654,12 +2360,7 @@
             "北越戊辰戦争伝承館"
           ],
           "focus": [],
-          "relatedNames": [
-            "朝日山古戦場",
-            "慈眼寺",
-            "長岡城",
-            "北越戊辰戦争伝承館"
-          ],
+          "relatedNames": [],
           "visual": "battle",
           "battleState": {
             "date": "現在",
@@ -1668,7 +2369,7 @@
               "長岡市｜戦争の伝承館",
               "河井継之助記念館｜関連史跡資料"
             ],
-            "note": "現地写真や資料画像は未採用。原資料の公開と再配布許諾は別。"
+            "note": "現地写真や資料画像は未採用。原資料の公開と再配布許諾は別。 地図の未確定地点：朝日山古戦場、慈眼寺、北越戊辰戦争伝承館。"
           },
           "sources": [
             [
@@ -1691,7 +2392,32 @@
               "新潟県・河井継之助を知る施設",
               "https://www.pref.niigata.lg.jp/site/nagaoka/tuginosukematome.html"
             ]
-          ]
+          ],
+          "siteIds": [
+            {
+              "id": "Q11652026",
+              "name": "長岡城"
+            }
+          ],
+          "unlocatedSites": [
+            "朝日山古戦場",
+            "慈眼寺",
+            "北越戊辰戦争伝承館"
+          ],
+          "positionPolicy": "既存の現在地代表座標のみ。部隊配置の座標ではない。",
+          "certainty": "public-source-summary; claim-level review pending",
+          "mapCue": {
+            "mode": "existing-reference-points",
+            "siteIds": [
+              "Q11652026"
+            ],
+            "missing": [
+              "朝日山古戦場",
+              "慈眼寺",
+              "北越戊辰戦争伝承館"
+            ],
+            "autoFit": true
+          }
         }
       ],
       "characters": 3588,
@@ -1724,7 +2450,22 @@
           "長岡市・北越戊辰戦争伝承館",
           "https://qa.city.nagaoka.niigata.jp/faq/show/135?category_id=38&return_path=%2Fcategory%2Fshow%2F38%3Fpage%3D1%26site_domain%3Ddefault&site_domain=default"
         ]
-      ]
+      ],
+      "relatedLessonIds": [
+        "battle-hatamaki",
+        "castle-12",
+        "course-restoration"
+      ],
+      "production": {
+        "script": "authored",
+        "sourceReview": "public overview checked; claim-level final review pending",
+        "map": "existing IDs; unresolved locations recorded",
+        "unitRoutes": "not drawn; evidence missing",
+        "images": "none",
+        "captions": "existing cue generation",
+        "audio": "new audio not generated",
+        "playback": "not verified"
+      }
     }
   ]
 }
