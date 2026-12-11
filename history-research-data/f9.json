@@ -56,12 +56,12 @@
   },
   "castle:dir-JMH-033812-0015": {
     "area": "岩手県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-033812-0015",
-    "lastChecked": "2026-12-10T21:22:00+00:00",
+    "lastChecked": "2026-12-11T11:13:11+00:00",
     "name": "丸子館跡",
-    "nextCheck": "2026-12-10T22:22:00+00:00",
+    "nextCheck": "2026-12-27T11:13:11+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -641,11 +641,31 @@
     "status": "licensed_candidate",
     "wikiDumpMatched": true
   },
+  "facility:bunka-401-00004016": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00004016",
+    "lastChecked": "2026-12-11T11:17:08+00:00",
+    "name": "阿蘇の文化的景観 根子岳南麓の草原景観",
+    "nextCheck": "2026-12-11T12:17:08+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004016",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004016"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:bunka-401-169": {
     "area": "岩手県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-169",
+    "lastChecked": "2026-12-11T11:26:50+00:00",
     "name": "御所野遺跡",
+    "nextCheck": "2026-12-13T11:26:50+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%89%80%E9%87%8E%E9%81%BA%E8%B7%A1",
@@ -688,10 +708,83 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111504067"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "周囲にはケヤキやブナの林が茂り、クリ・アケビなどが実り、縄文時代を彷彿させる豊かな自然環境が残っている。",
+          "本遺跡は、縄文時代中期後半に営まれた大規模な集落が中心となる。",
+          "その後も奈良時代から平安時代の初頭には終末期古墳が構築されている。",
+          "さらに平安時代後期の集落が東側と西側の地域に営まれ、竪穴住居と土抗・溝などが検出されている。",
+          "このように縄文時代以後も継続的に台地が利用されていた。",
+          "縄文時代中期半ばの円筒上層d・e式あるいは大木8a式土器が用いられた時期に、この台地上の東側・中央・西側の三地点で人々の居住が始まる。"
+        ],
+        "digest": "1cf251dc546ebcc5209ad0b01d1d65481d6f539dfc43a160ab73acc821a12b77",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "周囲にはケヤキやブナの林が茂り、クリ・アケビなどが実り、縄文時代を彷彿させる豊かな自然環境が残っている。",
+          "本遺跡は、縄文時代中期後半に営まれた大規模な集落が中心となる。",
+          "その後も奈良時代から平安時代の初頭には終末期古墳が構築されている。",
+          "古墳の墳丘はすでに失われているが、いずれも馬蹄形の周溝をもち、外径で八〜九メートルの規模をもつ。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "古墳の墳丘はすでに失われているが、いずれも馬蹄形の周溝をもち、外径で八〜九メートルの規模をもつ。",
+          "また中世には台地の西側が城館として利用されたらしく、竪穴遺構が発見されている。",
+          "次の大木8b式期になると、中央地点に環状配石遺構群とよぶべきものや盛土遺構が新たに構築され、集落は盛期を迎える。",
+          "環状配石遺構群は、広く削平した中央地点の北部に東西八〇メートル、南北五〇メートルの範囲の中に東西二基並べられていた。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/169",
+        "schoolConnections": [
+          {
+            "evidence": "周囲にはケヤキやブナの林が茂り、クリ・アケビなどが実り、縄文時代を彷彿させる豊かな自然環境が残っている。",
+            "topic": "縄文時代の暮らし"
+          },
+          {
+            "evidence": "その後も奈良時代から平安時代の初頭には終末期古墳が構築されている。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/169"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1860": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-401-1860",
+    "lastChecked": "2026-12-11T11:29:48+00:00",
+    "name": "大石良雄宅跡",
+    "nextCheck": "2026-12-13T11:29:48+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "950b4411aa054bed622c68e690862b95945295dc31c3c5138e8cb412bed94eb9",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "舊赤穗城内ニ在リ大石神社創建ノ後其ノ神苑ノ一部ト成レリ今指定セントスル所ハ神社參道以南尚ホ舊規ノ觀ルニ足ルヘキ部分ニ屬ス嘗テ改造ヲ加ヘラレタル長屋門及築地庭園ノ一部殘存セリ■園内ニ良雄遺愛ノ櫻樹及其ノ由ヲ記シタル碑石アリ"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "舊赤穗城内ニ在リ大石神社創建ノ後其ノ神苑ノ一部ト成レリ今指定セントスル所ハ神社參道以南尚ホ舊規ノ觀ルニ足ルヘキ部分ニ屬ス嘗テ改造ヲ加ヘラレタル長屋門及築地庭園ノ一部殘存セリ■園内ニ良雄遺愛ノ櫻樹及其ノ由ヲ記シタル碑石アリ"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1860",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1860"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:bunka-401-2445": {
     "area": "山口県",

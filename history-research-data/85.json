@@ -146,16 +146,16 @@
   },
   "castle:dir-municipal-JMH-113654-0019": {
     "area": "埼玉県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:dir-municipal-JMH-113654-0019",
-    "lastChecked": "2026-12-10T21:22:14+00:00",
+    "lastChecked": "2026-12-11T11:13:24+00:00",
     "name": "奈倉館跡",
-    "nextCheck": "2026-12-10T22:22:14+00:00",
+    "nextCheck": "2026-12-27T11:13:24+00:00",
     "observations": [
       {
         "extractVersion": 2,
-        "reason": "ValueError: size limit",
+        "reason": "ValueError: host rate-limited during this run",
         "requestedUrl": "https://www.town.ogano.lg.jp/cms/wp-content/uploads/2018/03/2007bunkazai.pdf",
         "status": "unavailable",
         "url": "https://www.town.ogano.lg.jp/cms/wp-content/uploads/2018/03/2007bunkazai.pdf"
@@ -368,9 +368,11 @@
   },
   "facility:bunka-401-00004074": {
     "area": "神奈川県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-00004074",
+    "lastChecked": "2026-12-11T11:17:34+00:00",
     "name": "二ヶ領用水",
+    "nextCheck": "2026-12-11T12:17:34+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E3%83%B6%E9%A0%98%E7%94%A8%E6%B0%B4",
@@ -414,6 +416,13 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110341039"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004074",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004074"
       }
     ],
     "status": "licensed_candidate",
@@ -421,9 +430,11 @@
   },
   "facility:bunka-401-1793": {
     "area": "大阪府",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1793",
+    "lastChecked": "2026-12-11T11:28:32+00:00",
     "name": "土塔",
+    "nextCheck": "2026-12-13T11:28:32+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E5%A1%94",
@@ -471,6 +482,28 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111145939"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "全面にわたって奈良時代の■が多く見出されていて表面を被覆していたかと思われ、且つ行基創建の大野寺の後身と推定される大野寺が附近にあることから見て、奈良時代における仏教的施設の遺構と認められる。"
+        ],
+        "digest": "ffd07fb0587589a1ac0de8fef9d2724a257b88e2327e7b1f112297ca5159d1f4",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "全面にわたって奈良時代の■が多く見出されていて表面を被覆していたかと思われ、且つ行基創建の大野寺の後身と推定される大野寺が附近にあることから見て、奈良時代における仏教的施設の遺構と認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "全面にわたって奈良時代の■が多く見出されていて表面を被覆していたかと思われ、且つ行基創建の大野寺の後身と推定される大野寺が附近にあることから見て、奈良時代における仏教的施設の遺構と認められる。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1793",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1793"
       }
     ],
     "status": "licensed_candidate",

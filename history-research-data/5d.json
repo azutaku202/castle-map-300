@@ -332,12 +332,12 @@
   },
   "castle:dir-JMH-384844-0021": {
     "area": "愛媛県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-384844-0021",
-    "lastChecked": "2026-12-10T21:21:56+00:00",
+    "lastChecked": "2026-12-11T11:13:06+00:00",
     "name": "志摩城跡",
-    "nextCheck": "2026-12-10T22:21:56+00:00",
+    "nextCheck": "2026-12-27T11:13:06+00:00",
     "observations": [
       {
         "kind": "discovery",
@@ -689,11 +689,48 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-401-00003736": {
+    "area": "長崎県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003736",
+    "lastChecked": "2026-12-11T11:13:25+00:00",
+    "name": "佐世保市黒島の文化的景観",
+    "nextCheck": "2026-12-11T12:13:25+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003736",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003736"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:bunka-401-00003953": {
+    "area": "高知県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003953",
+    "lastChecked": "2026-12-11T11:16:10+00:00",
+    "name": "土佐遍路道 竹林寺道 禅師峰寺道 清瀧寺境内 青龍寺道 観自在寺道",
+    "nextCheck": "2026-12-13T11:16:10+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003953",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003953"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:bunka-401-1056": {
     "area": "福井県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1056",
+    "lastChecked": "2026-12-11T11:20:13+00:00",
     "name": "上ノ塚古墳",
+    "nextCheck": "2026-12-13T11:20:13+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E3%83%8E%E5%A1%9A%E5%8F%A4%E5%A2%B3",
@@ -731,6 +768,24 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110414677"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "e7db3c69c7a74f44e9bd31cf8ff28527995151fdf02f01fc30c7dbffba422405",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "西塚古墳ノ東南約四十間ノ處ニアリ前方後圓型ノ古墳ニシテ封土ハ三段ニ築カレ北面ス長サ約四十五間後圓部ノ徑約二十八間高サ約十八尺アリ封土上ハ畑地トナリ周圍ノ隍阯ハ殆ド皆水田トシテ存シ西塚等ト共若狹國造ノ祖ノ墳墓トセラレ此地方ニ於ケル最整美ナル古墳ナリ"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1056",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1056"
       }
     ],
     "status": "licensed_candidate",
@@ -738,9 +793,11 @@
   },
   "facility:bunka-401-1635": {
     "area": "京都府",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1635",
+    "lastChecked": "2026-12-11T11:25:36+00:00",
     "name": "函石浜遺物包含地",
+    "nextCheck": "2026-12-13T11:25:36+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%87%BD%E7%9F%B3%E6%B5%9C%E9%81%BA%E7%89%A9%E5%8C%85%E5%90%AB%E5%9C%B0",
@@ -788,6 +845,24 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=106351083"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "46a12e2ff17c85dc0d18cba960a90204787d488b78eb596ad11ab1b2dff7225e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "石器時代ノ遺物ヲ始メ須惠古錢銅鏃等各種ノ遺物ヲ包含シ古墳ヲモ存スル他ニ多ク類例ナキ遺蹟ナリ"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1635",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1635"
       }
     ],
     "status": "licensed_candidate",
@@ -795,9 +870,11 @@
   },
   "facility:bunka-401-2013": {
     "area": "奈良県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-2013",
+    "lastChecked": "2026-12-11T11:32:11+00:00",
     "name": "丸山古墳",
+    "nextCheck": "2026-12-13T11:32:11+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E5%B1%B1%E5%8F%A4%E5%A2%B3_%28%E6%A9%BF%E5%8E%9F%E5%B8%82%29",
@@ -835,6 +912,37 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110979116"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "大和地方における最大級の古墳であり、古墳時代後期の代表的前方後円墳である。"
+        ],
+        "digest": "dab1fd9781556ee77980da6041732f6d5b1e5c93a24201482517e84e145206d4",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "S43-01-015丸山古墳.txt: 近鉄橿原神宮駅の南方の丘陵西端に営まれた前方後円墳である。",
+          "大和地方における最大級の古墳であり、古墳時代後期の代表的前方後円墳である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "S43-01-015丸山古墳.txt: 近鉄橿原神宮駅の南方の丘陵西端に営まれた前方後円墳である。",
+          "墳丘の周囲には一重の堀がめぐらされている。",
+          "墳丘の全長は約310メートルで、前方部は幅約220メートル、高さ約15メートル、後円部は直径約150メートル、高さ約24メートルであるが、墳丘上に[[葺石]ふきいし]や埴輪は認められない。",
+          "内部主体は、明治年間の調査によれば、後円部に南面した全長約26メートルの巨大な横穴式石室であり、2個の石棺が安置されているという。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/2013",
+        "schoolConnections": [
+          {
+            "evidence": "S43-01-015丸山古墳.txt: 近鉄橿原神宮駅の南方の丘陵西端に営まれた前方後円墳である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2013"
       }
     ],
     "status": "licensed_candidate",

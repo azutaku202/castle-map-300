@@ -667,11 +667,31 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-401-00003851": {
+    "area": "岐阜県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003851",
+    "lastChecked": "2026-12-11T11:14:47+00:00",
+    "name": "長良川中流域における岐阜の文化的景観",
+    "nextCheck": "2026-12-11T12:14:47+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003851",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003851"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:bunka-401-1352": {
     "area": "静岡県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1352",
+    "lastChecked": "2026-12-11T11:22:21+00:00",
     "name": "玉泉寺",
+    "nextCheck": "2026-12-13T11:22:21+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E7%8E%89%E6%B3%89%E5%AF%BA_%28%E4%B8%8B%E7%94%B0%E5%B8%82%29",
@@ -701,10 +721,111 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110347749"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "本堂間口七間奥行六間寄棟造よりなり、内部にはハリス居室・次の間・通辯官ヒュースケン居室・次の間及び事務室の室割をなしよく当時の規模を伝えてをり、幕末外交史上重要な史跡である。"
+        ],
+        "digest": "0a758a4f3c2183d11fc649fae83639e25f27a6c1be8917b715bc5febffe281a1",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "本堂間口七間奥行六間寄棟造よりなり、内部にはハリス居室・次の間・通辯官ヒュースケン居室・次の間及び事務室の室割をなしよく当時の規模を伝えてをり、幕末外交史上重要な史跡である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1352",
+        "schoolConnections": [
+          {
+            "evidence": "本堂間口七間奥行六間寄棟造よりなり、内部にはハリス居室・次の間・通辯官ヒュースケン居室・次の間及び事務室の室割をなしよく当時の規模を伝えてをり、幕末外交史上重要な史跡である。",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1352"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1525": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:bunka-401-1525",
+    "lastChecked": "2026-12-11T11:24:26+00:00",
+    "name": "朝熊山経塚群",
+    "nextCheck": "2026-12-13T11:24:26+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "山石で小石室を築き、遺物は平安時代末の紀年銘があるものや、工芸的にもすぐれたものが多く、代表的な経塚である。"
+        ],
+        "digest": "a394250e787a5012ded3ba2dae1a670b6bc8ddd0a72fdf3be8b3b961f6f18648",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "山石で小石室を築き、遺物は平安時代末の紀年銘があるものや、工芸的にもすぐれたものが多く、代表的な経塚である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "山石で小石室を築き、遺物は平安時代末の紀年銘があるものや、工芸的にもすぐれたものが多く、代表的な経塚である。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1525",
+        "schoolConnections": [
+          {
+            "evidence": "山石で小石室を築き、遺物は平安時代末の紀年銘があるものや、工芸的にもすぐれたものが多く、代表的な経塚である。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1525"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1785": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:bunka-401-1785",
+    "lastChecked": "2026-12-11T11:28:20+00:00",
+    "name": "緒方洪庵旧宅および塾",
+    "nextCheck": "2026-12-13T11:28:20+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "天保十四年緒方洪庵瓦町ヨリ此地ニ移リ文久二年奧醫師トシテ江戸ニ聘セラルル迄約二十年間居住シ私塾(適々塾又ハ適塾トモセラル)ヲ開キテ蘭學ヲ授ケ諸國ヨリ集リ來ル多數ノ門下ヲ育成シ幕末明治ノ文化ニ貢獻セル幾多ノ俊英ヲ出ダセリ 敷地ハ間口約六間、奧行約二十二間ヲ有シ建物ハ前構及後構ノ二部ニ分タレ西ニ臺所アリ南ニ土藏及納屋アリ前構ハ二階建ニシテ私塾ニ充テラレ階上ハ講堂ニシテ一部ニ塾頭室ヲ設ケ且ヅーフ室ヲ附屬セリ 階下ハ主トシテ塾生ノ居所ニ充テラレタリ後構ハモト平家建ニシテ書院其他ノ居室アリ南ニ庭園ヲ設ク即チ洪庵ノ舊宅ノ部分ニシテ明治年間ニ至リ屋上ニ二階座敷ヲ増設セリ 又前構ハ街路擴張ノ爲一部分切リ取ラレタルト近年病院トナセシ際整備ヲ加ヘシ點ニ於テ多少ノ變更ヲ見ルノミニシテ大體ニ異状ナシ 以上ノ如ク諸建物ノ主要部分ハ舊規模ヨク保存セラレタリ"
+        ],
+        "digest": "2dc128675f36fad6a2843ce1b5b91c5c41bb9bc8ff471ff76118fc816d7958d3",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "天保十四年緒方洪庵瓦町ヨリ此地ニ移リ文久二年奧醫師トシテ江戸ニ聘セラルル迄約二十年間居住シ私塾(適々塾又ハ適塾トモセラル)ヲ開キテ蘭學ヲ授ケ諸國ヨリ集リ來ル多數ノ門下ヲ育成シ幕末明治ノ文化ニ貢獻セル幾多ノ俊英ヲ出ダセリ 敷地ハ間口約六間、奧行約二十二間ヲ有シ建物ハ前構及後構ノ二部ニ分タレ西ニ臺所アリ南ニ土藏及納屋アリ前構ハ二階建ニシテ私塾ニ充テラレ階上ハ講堂ニシテ一部ニ塾頭室ヲ設ケ且ヅーフ室ヲ附屬セリ 階下ハ主トシテ塾生ノ居所ニ充テラレタリ後構ハモト平家建ニシテ書院其他ノ居室アリ南ニ庭園ヲ設ク即チ洪庵ノ舊宅ノ部分ニシテ明治年間ニ至リ屋上ニ二階座敷ヲ増設セリ 又前構ハ街路擴張ノ爲一部分切リ取ラレタルト近年病院トナセシ際整備ヲ加ヘシ點ニ於テ多少ノ變更ヲ見ルノミニシテ大體ニ異状ナシ 以上ノ如ク諸建物ノ主要部分ハ舊規模ヨク保存セラレタリ"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "天保十四年緒方洪庵瓦町ヨリ此地ニ移リ文久二年奧醫師トシテ江戸ニ聘セラルル迄約二十年間居住シ私塾(適々塾又ハ適塾トモセラル)ヲ開キテ蘭學ヲ授ケ諸國ヨリ集リ來ル多數ノ門下ヲ育成シ幕末明治ノ文化ニ貢獻セル幾多ノ俊英ヲ出ダセリ 敷地ハ間口約六間、奧行約二十二間ヲ有シ建物ハ前構及後構ノ二部ニ分タレ西ニ臺所アリ南ニ土藏及納屋アリ前構ハ二階建ニシテ私塾ニ充テラレ階上ハ講堂ニシテ一部ニ塾頭室ヲ設ケ且ヅーフ室ヲ附屬セリ 階下ハ主トシテ塾生ノ居所ニ充テラレタリ後構ハモト平家建ニシテ書院其他ノ居室アリ南ニ庭園ヲ設ク即チ洪庵ノ舊宅ノ部分ニシテ明治年間ニ至リ屋上ニ二階座敷ヲ増設セリ 又前構ハ街路擴張ノ爲一部分切リ取ラレタルト近年病院トナセシ際整備ヲ加ヘシ點ニ於テ多少ノ變更ヲ見ルノミニシテ大體ニ異状ナシ 以上ノ如ク諸建物ノ主要部分ハ舊規模ヨク保存セラレタリ"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1785",
+        "schoolConnections": [
+          {
+            "evidence": "天保十四年緒方洪庵瓦町ヨリ此地ニ移リ文久二年奧醫師トシテ江戸ニ聘セラルル迄約二十年間居住シ私塾(適々塾又ハ適塾トモセラル)ヲ開キテ蘭學ヲ授ケ諸國ヨリ集リ來ル多數ノ門下ヲ育成シ幕末明治ノ文化ニ貢獻セル幾多ノ俊英ヲ出ダセリ 敷地ハ間口約六間、奧行約二十二間ヲ有シ建物ハ前構及後構ノ二部ニ分タレ西ニ臺所アリ南ニ土藏及納屋アリ前構ハ二階建ニシテ私塾ニ充テラレ階上ハ講堂ニシテ一部ニ塾頭室ヲ設ケ且ヅーフ室ヲ附屬セリ 階下ハ主トシテ塾生ノ居所ニ充テラレタリ後構ハモト平家建ニシテ書院其他ノ居室アリ南ニ庭園ヲ設ク即チ洪庵ノ舊宅ノ部分ニシテ明治年間ニ至リ屋上ニ二階座敷ヲ増設セリ 又前構ハ街路擴張ノ爲一部分切リ取ラレタルト近年病院トナセシ際整備ヲ加ヘシ點ニ於テ多少ノ變更ヲ見ルノミニシテ大體ニ異状ナシ 以上ノ如ク諸建物ノ主要部分ハ舊規模ヨク保存セラレタリ",
+            "topic": "幕末と開国"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1785"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:dir-JMH-052108-0122": {
     "area": "秋田県",

@@ -534,11 +534,31 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-401-00003876": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003876",
+    "lastChecked": "2026-12-11T11:15:11+00:00",
+    "name": "菅浦の湖岸集落景観",
+    "nextCheck": "2026-12-11T12:15:11+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003876",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003876"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:bunka-401-1770": {
     "area": "大阪府",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1770",
+    "lastChecked": "2026-12-11T11:28:01+00:00",
     "name": "松岳山古墳",
+    "nextCheck": "2026-12-13T11:28:01+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B2%B3%E5%B1%B1%E5%8F%A4%E5%A2%B3",
@@ -573,10 +593,48 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110416978"
+      },
+      {
+        "extractVersion": 2,
+        "officialFields": {},
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1770",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1770"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1974": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:bunka-401-1974",
+    "lastChecked": "2026-12-11T11:31:17+00:00",
+    "name": "三井瓦窯跡",
+    "nextCheck": "2026-12-13T11:31:17+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "530987c47cfbb2006cc3c5977132e2d2b200a618cef385ada0f2f3a11141107a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "瓦塚トスル丘陵ノ中腹ニアリ 登リ窯ニシテ火床焚口及筒形ノ部分ヨリナル 火床ハ平面半円形ヲ呈シ長徑約六尺短徑約四尺四寸高サ約六尺 天井ハ穹隆状ヲナシ西方ニ焚口ヲ存ス筒形ノ部分ハ火床ノ奥壁約三尺ノ高サヲ起点トシ四十度ノ勾配ヲ以テ東方ニ登リ其長サ約二十尺 底徑約五尺 高サ約四尺上方ニ至ルニ隨ヒ幅及高サヲ逓減セリ 底部ニハ幅高サ各約一尺ノ階段ヲ連ネ一階ヨリ十階ニ至ル天井ハ穹隆状ヲナシ火床部ヨリ連續セルモ四階段以上ノ部分ハ既ニ破壞セラレタリ最近火床ノ内部ヨリ多數ノ瓦ヲ發掘セシガ中ニ奈良前期ノ様式ヲ示セル蓮華文ノ巴瓦一箇ヲ發見シ略ソノエ築年代ヲ推定シ得ルニ至レリ"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "瓦塚トスル丘陵ノ中腹ニアリ 登リ窯ニシテ火床焚口及筒形ノ部分ヨリナル 火床ハ平面半円形ヲ呈シ長徑約六尺短徑約四尺四寸高サ約六尺 天井ハ穹隆状ヲナシ西方ニ焚口ヲ存ス筒形ノ部分ハ火床ノ奥壁約三尺ノ高サヲ起点トシ四十度ノ勾配ヲ以テ東方ニ登リ其長サ約二十尺 底徑約五尺 高サ約四尺上方ニ至ルニ隨ヒ幅及高サヲ逓減セリ 底部ニハ幅高サ各約一尺ノ階段ヲ連ネ一階ヨリ十階ニ至ル天井ハ穹隆状ヲナシ火床部ヨリ連續セルモ四階段以上ノ部分ハ既ニ破壞セラレタリ最近火床ノ内部ヨリ多數ノ瓦ヲ發掘セシガ中ニ奈良前期ノ様式ヲ示セル蓮華文ノ巴瓦一箇ヲ發見シ略ソノエ築年代ヲ推定シ得ルニ至レリ"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1974",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1974"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:bunka-401-3307": {
     "area": "大分県",

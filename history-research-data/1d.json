@@ -681,11 +681,31 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-401-00004009": {
+    "area": "沖縄県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00004009",
+    "lastChecked": "2026-12-11T11:17:01+00:00",
+    "name": "沖縄県鉄道与那原駅跡",
+    "nextCheck": "2026-12-11T12:17:01+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004009",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004009"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:bunka-401-1411": {
     "area": "愛知県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1411",
+    "lastChecked": "2026-12-11T11:23:10+00:00",
     "name": "北野廃寺跡",
+    "nextCheck": "2026-12-13T11:23:10+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%BB%83%E5%AF%BA%E8%B7%A1",
@@ -722,6 +742,26 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111487847"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "17333d82149c5b83241ecd86a616c47035de44151c04f60a4e7e99dc716c080a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "字郷裏民家散在セル地域内ニアリ四至明カナラザルモ塔阯金堂阯講堂阯アリ今囘指定セル部分之ナリ 塔阯ニハ一個ノ心礎アリ長徑約八尺表面ニ直徑二尺八寸ノ圓柱穴ヲ穿テリ金堂阯ト推定セラルゝ地點ニ二個ノ礎石ヲ存シ具ノ北方講堂阯ト認メラル、地點ニ九個ノ礎石散在セリ地域内ニ奈良朝時代ノ遺瓦散在シ 佛又發見セラル S40-5-071北野廃寺跡.txt: 在来の金堂、講堂、塔跡のほか、新たに廻廊跡、僧坊跡および方形状に周囲をめぐる土塁が検出されたので、その部分を含め旧寺域全体を指定する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "字郷裏民家散在セル地域内ニアリ四至明カナラザルモ塔阯金堂阯講堂阯アリ今囘指定セル部分之ナリ 塔阯ニハ一個ノ心礎アリ長徑約八尺表面ニ直徑二尺八寸ノ圓柱穴ヲ穿テリ金堂阯ト推定セラルゝ地點ニ二個ノ礎石ヲ存シ具ノ北方講堂阯ト認メラル、地點ニ九個ノ礎石散在セリ地域内ニ奈良朝時代ノ遺瓦散在シ 佛又發見セラル S40-5-071北野廃寺跡.txt: 在来の金堂、講堂、塔跡のほか、新たに廻廊跡、僧坊跡および方形状に周囲をめぐる土塁が検出されたので、その部分を含め旧寺域全体を指定する。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1411",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1411"
       }
     ],
     "status": "licensed_candidate",
@@ -729,9 +769,11 @@
   },
   "facility:bunka-401-1667": {
     "area": "京都府",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1667",
+    "lastChecked": "2026-12-11T11:26:26+00:00",
     "name": "御土居",
+    "nextCheck": "2026-12-13T11:26:26+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%9C%9F%E5%B1%85",
@@ -761,6 +803,13 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=109353536"
+      },
+      {
+        "extractVersion": 2,
+        "officialFields": {},
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1667",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1667"
       }
     ],
     "status": "licensed_candidate",

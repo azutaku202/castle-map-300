@@ -546,11 +546,31 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-401-00004014": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00004014",
+    "lastChecked": "2026-12-11T11:17:06+00:00",
+    "name": "阿蘇の文化的景観 涌蓋山麓の草原景観",
+    "nextCheck": "2026-12-11T12:17:06+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004014",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004014"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:bunka-401-1317": {
     "area": "静岡県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1317",
+    "lastChecked": "2026-12-11T11:22:16+00:00",
     "name": "韮山反射炉",
+    "nextCheck": "2026-12-13T11:22:16+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E9%9F%AE%E5%B1%B1%E5%8F%8D%E5%B0%84%E7%82%89",
@@ -589,6 +609,33 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111610972"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "江戸時代ノ未邊海防備ノ爲韮山代官江川英龍ノ建言ニヨリ築造セラレタルモノニシテ安政元年工ヲ起シ同五年成ル即チ我邦最初ノ反射爐トナス爾來明治ノ初年ニ至ルマデ此ニ大砲ヲ鑄造セシモ後其ノ業廢絶ニ歸スルヤ附屬建物ヲ撤去シテ纔ニ反射爐ノミヲ存ス近年陸軍省ニ於テ修補ヲ加ヘ其ノ所管ニ屬ス"
+        ],
+        "digest": "1e817f1d058966cb65da81ae050a21e06d042c2d0bc8d79690396afa5f71fd4a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "江戸時代ノ未邊海防備ノ爲韮山代官江川英龍ノ建言ニヨリ築造セラレタルモノニシテ安政元年工ヲ起シ同五年成ル即チ我邦最初ノ反射爐トナス爾來明治ノ初年ニ至ルマデ此ニ大砲ヲ鑄造セシモ後其ノ業廢絶ニ歸スルヤ附屬建物ヲ撤去シテ纔ニ反射爐ノミヲ存ス近年陸軍省ニ於テ修補ヲ加ヘ其ノ所管ニ屬ス"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "江戸時代ノ未邊海防備ノ爲韮山代官江川英龍ノ建言ニヨリ築造セラレタルモノニシテ安政元年工ヲ起シ同五年成ル即チ我邦最初ノ反射爐トナス爾來明治ノ初年ニ至ルマデ此ニ大砲ヲ鑄造セシモ後其ノ業廢絶ニ歸スルヤ附屬建物ヲ撤去シテ纔ニ反射爐ノミヲ存ス近年陸軍省ニ於テ修補ヲ加ヘ其ノ所管ニ屬ス"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1317",
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代ノ未邊海防備ノ爲韮山代官江川英龍ノ建言ニヨリ築造セラレタルモノニシテ安政元年工ヲ起シ同五年成ル即チ我邦最初ノ反射爐トナス爾來明治ノ初年ニ至ルマデ此ニ大砲ヲ鑄造セシモ後其ノ業廢絶ニ歸スルヤ附屬建物ヲ撤去シテ纔ニ反射爐ノミヲ存ス近年陸軍省ニ於テ修補ヲ加ヘ其ノ所管ニ屬ス",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1317"
       }
     ],
     "status": "licensed_candidate",
@@ -596,9 +643,11 @@
   },
   "facility:bunka-401-1366": {
     "area": "静岡県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1366",
+    "lastChecked": "2026-12-11T11:22:35+00:00",
     "name": "島田宿大井川川越遺跡",
+    "nextCheck": "2026-12-13T11:22:35+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%94%B0%E5%AE%BF%E5%A4%A7%E4%BA%95%E5%B7%9D%E5%B7%9D%E8%B6%8A%E9%81%BA%E8%B7%A1",
@@ -623,10 +672,77 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=101501033"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "なお、昭和41年の指定時には、川会所は江戸時代の位置より北西約900mの場所に移されており、その敷地が指定されていたが、その後街道沿いに移築・復元されており、今後も史跡として保全する意味は喪失している。"
+        ],
+        "digest": "fafd59bb4670e6fcbef8391d6c264ab9230b57b5b8b51955514e56d9afa18bf2",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "[[川会所]かわかいしょ](川庄屋が詰めて徒渉事務を扱い旅人が川越の札を買った所)の建物は、現在大井川のやや上流、国道沿いに移されているが、用途に即した構造をよくとどめている。",
+          "旧東海道沿いには川会所の跡地をはじめ、川越に伴う諸施設、たとえば川越人夫が札と現金を引き換えた[[札場]ふだば]や一番[[宿]やど]から十番宿に至る[[人足溜場]にんそくたまりば]などの遺構が街道をはさんで連なっている。",
+          "また、街道の整備や個人住宅改築に伴って島田市教育委員会により発掘調査が実施されてきた。",
+          "なお、昭和41年の指定時には、川会所は江戸時代の位置より北西約900mの場所に移されており、その敷地が指定されていたが、その後街道沿いに移築・復元されており、今後も史跡として保全する意味は喪失している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "[[川会所]かわかいしょ](川庄屋が詰めて徒渉事務を扱い旅人が川越の札を買った所)の建物は、現在大井川のやや上流、国道沿いに移されているが、用途に即した構造をよくとどめている。",
+          "旧東海道沿いには川会所の跡地をはじめ、川越に伴う諸施設、たとえば川越人夫が札と現金を引き換えた[[札場]ふだば]や一番[[宿]やど]から十番宿に至る[[人足溜場]にんそくたまりば]などの遺構が街道をはさんで連なっている。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1366",
+        "schoolConnections": [
+          {
+            "evidence": "なお、昭和41年の指定時には、川会所は江戸時代の位置より北西約900mの場所に移されており、その敷地が指定されていたが、その後街道沿いに移築・復元されており、今後も史跡として保全する意味は喪失している。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1366"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1905": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-401-1905",
+    "lastChecked": "2026-12-11T11:30:20+00:00",
+    "name": "赤松氏城跡 白旗城跡 感状山城跡 置塩城跡",
+    "nextCheck": "2026-12-13T11:30:20+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "officialFields": {},
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1905",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1905"
+      }
+    ],
+    "status": "no_usable_description"
+  },
+  "facility:bunka-401-1988": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:bunka-401-1988",
+    "lastChecked": "2026-12-11T11:31:35+00:00",
+    "name": "三井",
+    "nextCheck": "2026-12-13T11:31:35+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "officialFields": {},
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1988",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1988"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:bunka-401-553": {
     "area": "群馬県",

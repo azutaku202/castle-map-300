@@ -592,9 +592,11 @@
   },
   "facility:bunka-401-1187": {
     "area": "長野県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1187",
+    "lastChecked": "2026-12-11T11:21:14+00:00",
     "name": "大深山遺跡",
+    "nextCheck": "2026-12-13T11:21:14+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B7%B1%E5%B1%B1%E9%81%BA%E8%B7%A1",
@@ -629,10 +631,50 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111618162"
+      },
+      {
+        "extractVersion": 2,
+        "officialFields": {},
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1187",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1187"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1809": {
+    "area": "大阪府",
+    "attempts": 1,
+    "id": "facility:bunka-401-1809",
+    "lastChecked": "2026-12-11T11:28:54+00:00",
+    "name": "帝塚山古墳",
+    "nextCheck": "2026-12-13T11:28:54+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "ea0b37dea79f74f7440efb6df9953c1d6b8798c64857ff19559140391dbe5579",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "大阪市内にあり、大町台地南部の西縁に立地する前方後円墳で、前方部は西南に面し、主軸の長さ約88メートル、後円部の径約49メートル、高さ約9メートル、前方部の幅約39メートル、高さ約8メートルを有する。",
+          "中期的な特色をそなえており、市街地に存する古墳としては、比較的旧状をとどめ、学術上の価値が高い。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "大阪市内にあり、大町台地南部の西縁に立地する前方後円墳で、前方部は西南に面し、主軸の長さ約88メートル、後円部の径約49メートル、高さ約9メートル、前方部の幅約39メートル、高さ約8メートルを有する。",
+          "墳丘には、埴輪円筒列も存し、周囲の一部に堀の跡をとどめる。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1809",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1809"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:bunka-401-2341": {
     "area": "広島県",

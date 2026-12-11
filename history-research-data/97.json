@@ -106,12 +106,12 @@
   },
   "castle:dir-JMH-212024-0007": {
     "area": "岐阜県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-212024-0007",
-    "lastChecked": "2026-12-10T21:21:55+00:00",
+    "lastChecked": "2026-12-11T11:13:06+00:00",
     "name": "一夜城址",
-    "nextCheck": "2026-12-10T22:21:55+00:00",
+    "nextCheck": "2026-12-27T11:13:06+00:00",
     "observations": [
       {
         "extractVersion": 2,
@@ -382,6 +382,95 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00003852": {
+    "area": "滋賀県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003852",
+    "lastChecked": "2026-12-11T11:14:49+00:00",
+    "name": "東草野の山村景観",
+    "nextCheck": "2026-12-11T12:14:49+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003852",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003852"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:bunka-401-00003941": {
+    "area": "福岡県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003941",
+    "lastChecked": "2026-12-11T11:15:55+00:00",
+    "name": "安徳大塚古墳",
+    "nextCheck": "2026-12-13T11:15:55+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "南北約4kmに達するこの低丘陵及び周囲の平野には弥生時代以来多くの遺跡が残されている。",
+          "例えば、丘陵最北端は弥生時代の奴国王の墓に比定される須玖の巨石を伴う甕棺墓地があり、また丘陵上のいたる所に甕棺墓地を含む弥生時代遺跡がある。",
+          "また丘陵の中程には古墳時代後期の前方後円墳である史跡日拝塚古墳がある。",
+          "出土した円筒埴輪及び焼成前穿孔の壺形土器は、4世紀代に遡るものとされている。",
+          "墳形と合せてこの古墳が古式の古墳であり、4世紀後半を中心とするものと考えられる。",
+          "この古墳は、墳形を良く残した典型的な前期古墳に属するものであり、この地域における古墳時代初期の首長の墓制、ひいてはこの地域の政治的文化的推移を示すものである。"
+        ],
+        "digest": "0efdf44ecabe2024f28b96a3af035987dfd187df74504f32af669f5ddf86d034",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "南北約4kmに達するこの低丘陵及び周囲の平野には弥生時代以来多くの遺跡が残されている。",
+          "例えば、丘陵最北端は弥生時代の奴国王の墓に比定される須玖の巨石を伴う甕棺墓地があり、また丘陵上のいたる所に甕棺墓地を含む弥生時代遺跡がある。",
+          "また丘陵の中程には古墳時代後期の前方後円墳である史跡日拝塚古墳がある。",
+          "この丘陵の基部に近く、平野を見おろす一丘陵端に営まれたのが安徳大塚古墳である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "また丘陵の中程には古墳時代後期の前方後円墳である史跡日拝塚古墳がある。",
+          "安徳大塚古墳は比高約30mの西向きの丘陵先端上に営まれた前方後円墳であり、前方部を西に向けて営まれたものである。",
+          "その結果、墳丘の全長64m、前方部前方と後円部後方で各々前後の丘陵から、幅約10mの堀り切りをし、墳丘を築き上げていることが判った。",
+          "出土した円筒埴輪及び焼成前穿孔の壺形土器は、4世紀代に遡るものとされている。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003941",
+        "schoolConnections": [
+          {
+            "evidence": "南北約4kmに達するこの低丘陵及び周囲の平野には弥生時代以来多くの遺跡が残されている。",
+            "topic": "弥生時代の社会"
+          },
+          {
+            "evidence": "また丘陵の中程には古墳時代後期の前方後円墳である史跡日拝塚古墳がある。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003941"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-2150": {
+    "area": "島根県",
+    "attempts": 1,
+    "id": "facility:bunka-401-2150",
+    "lastChecked": "2026-12-11T11:34:47+00:00",
+    "name": "石見国分寺跡",
+    "nextCheck": "2026-12-13T11:34:47+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "officialFields": {},
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/2150",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2150"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:guide-221-6239": {
     "area": "イタリア",

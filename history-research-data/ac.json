@@ -71,12 +71,12 @@
   },
   "castle:dir-JMH-112127-0039": {
     "area": "埼玉県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-112127-0039",
-    "lastChecked": "2026-12-10T21:21:56+00:00",
+    "lastChecked": "2026-12-11T11:13:06+00:00",
     "name": "松山城跡",
-    "nextCheck": "2026-12-10T22:21:56+00:00",
+    "nextCheck": "2026-12-27T11:13:06+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E5%9F%8E_%28%E6%AD%A6%E8%94%B5%E5%9B%BD%29",
@@ -631,9 +631,11 @@
   },
   "facility:bunka-401-00003881": {
     "area": "奈良県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-00003881",
+    "lastChecked": "2026-12-11T11:15:18+00:00",
     "name": "上牧久渡古墳群",
+    "nextCheck": "2026-12-11T12:15:18+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%89%A7%E4%B9%85%E6%B8%A1%E5%8F%A4%E5%A2%B3%E7%BE%A4",
@@ -677,10 +679,100 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110050701"
+      },
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003881",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003881"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1455": {
+    "area": "愛知県",
+    "attempts": 1,
+    "id": "facility:bunka-401-1455",
+    "lastChecked": "2026-12-11T11:23:45+00:00",
+    "name": "瀬戸窯跡 小長曽陶器窯跡 瓶子陶器窯跡",
+    "nextCheck": "2026-12-13T11:23:45+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "昭和23年に日本陶磁協会が主催した発掘調査によると、窯は全長6.7メートル、最大幅3メートル、燃焼室と焼成室の境に分焔柱を、焼成室と煙道(あるいは第2焼成室)の境に障壁を設けて、全体を画然と3部分に分かっている。",
+          "この窯は室町時代に窖窯として構築されたものであるが、近世にも利用されたことが文献史料に記されており、窯跡に残る通炎孔はその際の遺構と考えられている。",
+          "大半は室町時代のものであるが、わずかに近世のものも認められる。"
+        ],
+        "digest": "76f86eef44cee36b1fbf918875b003ca4d4db766f571e7a3715511be6609029b",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "昭和23年に日本陶磁協会が主催した発掘調査によると、窯は全長6.7メートル、最大幅3メートル、燃焼室と焼成室の境に分焔柱を、焼成室と煙道(あるいは第2焼成室)の境に障壁を設けて、全体を画然と3部分に分かっている。",
+          "発掘の際、焼成室の床面に、多量の馬爪形器台が整然とした配列をとって熔着している状態が検出された。",
+          "出土品には、灰釉の[[四耳壺]しじこ]・[[瓶子]へいし]・水注・仏花器・おろし皿・天目釉茶〓(*1)等々がある。",
+          "この窯は室町時代に窖窯として構築されたものであるが、近世にも利用されたことが文献史料に記されており、窯跡に残る通炎孔はその際の遺構と考えられている。",
+          "大半は室町時代のものであるが、わずかに近世のものも認められる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "昭和23年に日本陶磁協会が主催した発掘調査によると、窯は全長6.7メートル、最大幅3メートル、燃焼室と焼成室の境に分焔柱を、焼成室と煙道(あるいは第2焼成室)の境に障壁を設けて、全体を画然と3部分に分かっている。",
+          "通焔口を分かつ柱は、粘土を充填した[[匣]はこ]を積み上げて構築したものである。",
+          "出土品には、灰釉の[[四耳壺]しじこ]・[[瓶子]へいし]・水注・仏花器・おろし皿・天目釉茶〓(*1)等々がある。",
+          "この窯は室町時代に窖窯として構築されたものであるが、近世にも利用されたことが文献史料に記されており、窯跡に残る通炎孔はその際の遺構と考えられている。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1455",
+        "schoolConnections": [
+          {
+            "evidence": "この窯は室町時代に窖窯として構築されたものであるが、近世にも利用されたことが文献史料に記されており、窯跡に残る通炎孔はその際の遺構と考えられている。",
+            "topic": "室町時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1455"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1892": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-401-1892",
+    "lastChecked": "2026-12-11T11:30:07+00:00",
+    "name": "三ツ塚廃寺跡",
+    "nextCheck": "2026-12-13T11:30:07+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "7d254c502694e853ed9b0c621a6a0647a202cfea264067882e363e88ec64bb06",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "S51-6-020[[三ツ塚廃寺]みつづかはいじ]跡.txt: 竹田川の右岸の低い丘の上に所在する白鳳時代創立の寺院跡である。",
+          "中門、東門、西門は2本柱の掘立柱の遺構であり、北門は、築地垣のとりついた低い基壇をもつものであり、南門も同様かと考えられる。",
+          "金堂の北には講堂がみられず北東に偏ってそれかと考えられる遺構が所在し、特殊な地方色ともいうべき伽藍配置の一例を示している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "中門、東門、西門は2本柱の掘立柱の遺構であり、北門は、築地垣のとりついた低い基壇をもつものであり、南門も同様かと考えられる。",
+          "こうした四至の内に、三ツ塚と呼ばれる3つの基壇が東西に一列に並んでいる。",
+          "東・西両端の基壇は、いずれも塔であり、中央の基壇が金堂であることが判明した。",
+          "東・西両塔は、丁重に版築した基壇であり各辺10メートルをはかり、縁を瓦積みして化粧している。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1892",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1892"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:bunka-401-2251": {
     "area": "岡山県",

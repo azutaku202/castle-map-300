@@ -294,12 +294,12 @@
   },
   "castle:dir-JMH-352012-0094": {
     "area": "山口県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-352012-0094",
-    "lastChecked": "2026-12-10T21:22:07+00:00",
+    "lastChecked": "2026-12-11T11:13:15+00:00",
     "name": "肥中台場跡",
-    "nextCheck": "2026-12-10T22:22:07+00:00",
+    "nextCheck": "2026-12-27T11:13:15+00:00",
     "observations": [
       {
         "extractVersion": 2,
@@ -841,6 +841,24 @@
       }
     ],
     "status": "licensed_candidate"
+  },
+  "facility:bunka-401-00004131": {
+    "area": "福井県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00004131",
+    "lastChecked": "2026-12-11T11:18:29+00:00",
+    "name": "越前海岸の水仙畑 糠の文化的景観",
+    "nextCheck": "2026-12-11T12:18:29+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004131",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004131"
+      }
+    ],
+    "status": "retry"
   },
   "facility:guide-121-6153": {
     "area": "千葉県",

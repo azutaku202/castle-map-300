@@ -340,12 +340,12 @@
   },
   "castle:dir-JMH-333468-0031": {
     "area": "岡山県",
-    "attempts": 2,
+    "attempts": 3,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-333468-0031",
-    "lastChecked": "2026-12-10T21:21:56+00:00",
+    "lastChecked": "2026-12-11T11:13:07+00:00",
     "name": "日笠青山城跡",
-    "nextCheck": "2026-12-10T22:21:56+00:00",
+    "nextCheck": "2026-12-11T12:13:07+00:00",
     "observations": [
       {
         "extractVersion": 2,
@@ -360,12 +360,12 @@
   },
   "castle:dir-JMH-435058-0019": {
     "area": "熊本県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-435058-0019",
-    "lastChecked": "2026-12-10T21:22:08+00:00",
+    "lastChecked": "2026-12-11T11:13:16+00:00",
     "name": "相良頼景館跡",
-    "nextCheck": "2026-12-10T22:22:08+00:00",
+    "nextCheck": "2026-12-27T11:13:16+00:00",
     "observations": [
       {
         "extractVersion": 2,
@@ -973,11 +973,75 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-401-00004017": {
+    "area": "熊本県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00004017",
+    "lastChecked": "2026-12-11T11:17:10+00:00",
+    "name": "阿蘇の文化的景観 阿蘇山南西部の草原及び森林景観",
+    "nextCheck": "2026-12-11T12:17:10+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004017",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004017"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:bunka-401-1712": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-401-1712",
+    "lastChecked": "2026-12-11T11:27:06+00:00",
+    "name": "恭仁宮跡（山城国分寺跡）",
+    "nextCheck": "2026-12-13T11:27:06+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "山城国分寺跡は、奈良時代の天平13年(741)聖武天皇の詔により全国に建立された寺院の一つであり、奈良県境に近い木津川右岸に位置する。"
+        ],
+        "digest": "fdb462ce0080eba6afd1c378d8c32314ee48c45d6c75826add8fdf61782eab77",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "主要遺構は国分寺境内と寺有原野より成る金堂跡とその南東60間余のところにある塔跡とである。",
+          "指定地域としては、この2箇所の遺構を中心として、東西凡そ150間、南北凡そ191間の地域にわたり、南端部には大門、東大門と字する地域があり、また恭仁小学校運動場の一隅に凝灰岩の円形造出と地覆石を有する礎石がある。",
+          "さりながら遽に從い難く、いま現状に即し、山城国分寺跡として指定しようとするものであって、塔跡の礎石の如きは天平時代の遺構として典型的なものであるばかりでなく、最も優れたものの一ということができる。",
+          "山城国分寺跡は、奈良時代の天平13年(741)聖武天皇の詔により全国に建立された寺院の一つであり、奈良県境に近い木津川右岸に位置する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主要遺構は国分寺境内と寺有原野より成る金堂跡とその南東60間余のところにある塔跡とである。",
+          "金堂跡は東西約33間、南北約20間の土壇をなし、その北西隅に円形造出と地覆石を有する花崗岩の礎石があり、南西隅にも礎石かと思われるものがある。",
+          "また他から移したという凝灰岩の礎石3個と花崗岩の臼状石製品1個が点在している。",
+          "塔跡は方約8間の土壇上に、花崗岩の礎石がある。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1712",
+        "schoolConnections": [
+          {
+            "evidence": "主要遺構は国分寺境内と寺有原野より成る金堂跡とその南東60間余のところにある塔跡とである。",
+            "topic": "律令国家と地方支配"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1712"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-2136": {
     "area": "鳥取県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-2136",
+    "lastChecked": "2026-12-11T11:34:31+00:00",
     "name": "梶山古墳",
+    "nextCheck": "2026-12-13T11:34:31+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%A2%B6%E5%B1%B1%E5%8F%A4%E5%A2%B3",
@@ -1019,6 +1083,36 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110415022"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "この古墳は古くから開口していて、大正年間にも紹介され、昭和16年頃防空壕となり内部から排土されたことがある。",
+          "さらに下には、直径約40センチの円文状2個があるが、この古墳は採集された須恵器片や石室の構造からみて6世紀後半から7世紀にかけての築造と考えられている。"
+        ],
+        "digest": "691796ef9fe3aebcd0f8b6b1781fe23a75cfc7969db605a51bdda8acdef3fc47",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "S53-12-032[[梶山古墳]かじやまこふん].txt: 鳥取県の東部、古代因幡国の中心にあたる法美平野を東から西に袋川が流れている。",
+          "梶山古墳はこの袋川が平野の東南方に姿を現わす付近の山合の梶山と呼ばれる小丘陵に営まれた装飾古墳である。",
+          "この古墳は古くから開口していて、大正年間にも紹介され、昭和16年頃防空壕となり内部から排土されたことがある。",
+          "古墳は直径約20メートルの円墳で、南面する山地の凹部を加工して築造されている。",
+          "主体部は横穴式石室で石材は凝灰岩の切石を用いている。",
+          "さらに下には、直径約40センチの円文状2個があるが、この古墳は採集された須恵器片や石室の構造からみて6世紀後半から7世紀にかけての築造と考えられている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "主体部は横穴式石室で石材は凝灰岩の切石を用いている。",
+          "さらに下には、直径約40センチの円文状2個があるが、この古墳は採集された須恵器片や石室の構造からみて6世紀後半から7世紀にかけての築造と考えられている。",
+          "石室も切石積の美麗なもので、この地域の後期古墳として特色あるものである。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/2136",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2136"
       }
     ],
     "status": "licensed_candidate",

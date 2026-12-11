@@ -616,11 +616,31 @@
     "status": "licensed_candidate",
     "wikiDumpMatched": true
   },
+  "facility:bunka-401-00003814": {
+    "area": "和歌山県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003814",
+    "lastChecked": "2026-12-11T11:14:10+00:00",
+    "name": "蘭島及び三田・清水の農山村景観",
+    "nextCheck": "2026-12-11T12:14:10+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003814",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003814"
+      }
+    ],
+    "status": "retry"
+  },
   "facility:bunka-401-1288": {
     "area": "岐阜県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1288",
+    "lastChecked": "2026-12-11T11:22:03+00:00",
     "name": "老洞・朝倉須恵器窯跡",
+    "nextCheck": "2026-12-13T11:22:03+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E8%80%81%E6%B4%9E%E3%83%BB%E6%9C%9D%E5%80%89%E9%A0%88%E6%81%B5%E5%99%A8%E7%AA%AF%E8%B7%A1",
@@ -657,6 +677,40 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=81533882"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "S54-6-039[[老洞]おいぼら]・[[朝倉]あさくら]須恵器窯跡.txt: 岐阜県[[各務原]かがみがはら]市の北半から岐阜市の東端にかけて広がる各務原山地の南麓には、130基をこえる奈良・平安時代の須恵器窯跡が分布しており、美濃須衛古窯跡群の名で知られている。",
+          "老洞古窯跡群および朝倉古窯跡群は、この美濃須衛古窯跡群の西端、通称諏訪山の南北斜面にある奈良時代の窯跡群である。",
+          "調査の結果、3基の窯跡が確認され、3号窯・1号窯・2号窯の順で継続して操業されたこと、そのうち、奈良時代初頭の1号窯で「美濃国」の刻印・ヘラ書をもつ須恵器を生産していたことがわかった。",
+          "老洞・朝倉窯跡群は、奈良時代初頭の国衙関連工房の実態をうかがうことのできる遺跡として貴重なものである。"
+        ],
+        "digest": "dd99f97ba65a2bab7b32c86dd90510bf6814bd201d152b82647360ff51092500",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "S54-6-039[[老洞]おいぼら]・[[朝倉]あさくら]須恵器窯跡.txt: 岐阜県[[各務原]かがみがはら]市の北半から岐阜市の東端にかけて広がる各務原山地の南麓には、130基をこえる奈良・平安時代の須恵器窯跡が分布しており、美濃須衛古窯跡群の名で知られている。",
+          "老洞古窯跡群および朝倉古窯跡群は、この美濃須衛古窯跡群の西端、通称諏訪山の南北斜面にある奈良時代の窯跡群である。",
+          "調査の結果、3基の窯跡が確認され、3号窯・1号窯・2号窯の順で継続して操業されたこと、そのうち、奈良時代初頭の1号窯で「美濃国」の刻印・ヘラ書をもつ須恵器を生産していたことがわかった。",
+          "1号窯出土の刻印・ヘラ書須恵器は総数402点を数え、杯・長頸瓶・平瓶など当時の殆んどの器種を含んでいる。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "1号窯出土の刻印・ヘラ書須恵器は総数402点を数え、杯・長頸瓶・平瓶など当時の殆んどの器種を含んでいる。",
+          "このことは、美濃国印をもつ須恵器の出土地が、旧美濃国と隣接する尾張国の北辺部に集中し、この地域外では、平城宮や斎宮に限られることからも明らかであり、これらが美濃国衙と密接な関係をもつ工房において生産された可能性は極めて高い。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1288",
+        "schoolConnections": [
+          {
+            "evidence": "S54-6-039[[老洞]おいぼら]・[[朝倉]あさくら]須恵器窯跡.txt: 岐阜県[[各務原]かがみがはら]市の北半から岐阜市の東端にかけて広がる各務原山地の南麓には、130基をこえる奈良・平安時代の須恵器窯跡が分布しており、美濃須衛古窯跡群の名で知られている。",
+            "topic": "平安時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1288"
       }
     ],
     "status": "licensed_candidate",
@@ -664,9 +718,11 @@
   },
   "facility:bunka-401-1355": {
     "area": "静岡県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1355",
+    "lastChecked": "2026-12-11T11:22:22+00:00",
     "name": "賤機山古墳",
+    "nextCheck": "2026-12-13T11:22:22+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E8%B3%A4%E6%A9%9F%E5%B1%B1%E5%8F%A4%E5%A2%B3",
@@ -706,10 +762,73 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110680061"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "この古墳については、「駿河国志」等に、明和年中に偶然頂上部が穿孔され内部に石室石棺が存し鈴・鏡等も遺存した旨が、記されているもので、この後閉塞され久しくこの内部につき知ることもなく今日に及んだが、昭和24年調査を行い再び石室石棺を顯現すると共に、残存する多数の遺物をも検出して新たな知見を加えることができたものである。"
+        ],
+        "digest": "69dfbb3d2c6cce4b51be7075ed6266f9a94e24cc048fe229f2c9a87894c00a18",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "この古墳については、「駿河国志」等に、明和年中に偶然頂上部が穿孔され内部に石室石棺が存し鈴・鏡等も遺存した旨が、記されているもので、この後閉塞され久しくこの内部につき知ることもなく今日に及んだが、昭和24年調査を行い再び石室石棺を顯現すると共に、残存する多数の遺物をも検出して新たな知見を加えることができたものである。",
+          "この古墳は石室石棺もきわめて雄大であり残存遺物の優秀なことと共に、東海地方における稀有の例に属する。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "この古墳については、「駿河国志」等に、明和年中に偶然頂上部が穿孔され内部に石室石棺が存し鈴・鏡等も遺存した旨が、記されているもので、この後閉塞され久しくこの内部につき知ることもなく今日に及んだが、昭和24年調査を行い再び石室石棺を顯現すると共に、残存する多数の遺物をも検出して新たな知見を加えることができたものである。",
+          "石室は羨道と玄室とより成る南面する横穴式のもので玄室は奥行約6.80米間口約2.10米、高約3.50米を有し、入口に近い位置に家形石棺が存する。",
+          "蓋・身の二部より成り、身は刳り拔き、蓋は屋根形を呈し、両側にそれぞれ三個前後面にそれぞれ一個の縄掛突起あり、雄大麗美な造構を示している。",
+          "この古墳は石室石棺もきわめて雄大であり残存遺物の優秀なことと共に、東海地方における稀有の例に属する。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1355",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1355"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1362": {
+    "area": "静岡県",
+    "attempts": 1,
+    "id": "facility:bunka-401-1362",
+    "lastChecked": "2026-12-11T11:22:31+00:00",
+    "name": "久能山",
+    "nextCheck": "2026-12-13T11:22:31+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "江戸時代においていわゆる甲州流の軍学を唱うるもの、ここを名城として推しているのは、盖し山城としての典型的な地形を備えているためであらう。"
+        ],
+        "digest": "0c396ea4ecd7c07cc15de537ea6f0ba97c93321ff0e51fb03b3e8f939739c6ed",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "江戸時代においていわゆる甲州流の軍学を唱うるもの、ここを名城として推しているのは、盖し山城としての典型的な地形を備えているためであらう。",
+          "かくの如く著名な久能寺の旧跡として、或は築城史上の好例として、はたまた家康最初の葬地たる由緒をもつ東照宮の鎭座地として、久能山は歴史上価値あるところである。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1362",
+        "schoolConnections": [
+          {
+            "evidence": "江戸時代においていわゆる甲州流の軍学を唱うるもの、ここを名城として推しているのは、盖し山城としての典型的な地形を備えているためであらう。",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1362"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:hist-20261209-ito-home": {
     "area": "山口県",

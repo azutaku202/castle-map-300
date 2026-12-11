@@ -102,16 +102,16 @@
   },
   "castle:dir-JMH-113654-0021": {
     "area": "埼玉県",
-    "attempts": 3,
+    "attempts": 4,
     "bulkWikiTitles": [],
     "id": "castle:dir-JMH-113654-0021",
-    "lastChecked": "2026-12-10T21:22:04+00:00",
+    "lastChecked": "2026-12-11T11:13:15+00:00",
     "name": "日尾城跡",
-    "nextCheck": "2026-12-10T22:22:04+00:00",
+    "nextCheck": "2026-12-27T11:13:15+00:00",
     "observations": [
       {
         "extractVersion": 2,
-        "reason": "ValueError: size limit",
+        "reason": "HTTPError: HTTP Error 503: Service Unavailable",
         "requestedUrl": "https://www.town.ogano.lg.jp/cms/wp-content/uploads/2018/03/2007bunkazai.pdf",
         "status": "unavailable",
         "url": "https://www.town.ogano.lg.jp/cms/wp-content/uploads/2018/03/2007bunkazai.pdf"
@@ -687,9 +687,11 @@
   },
   "facility:bunka-401-00003771": {
     "area": "長崎県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-00003771",
+    "lastChecked": "2026-12-11T11:13:48+00:00",
     "name": "鷹島神崎遺跡",
+    "nextCheck": "2026-12-13T11:13:48+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E9%B7%B9%E5%B3%B6%E7%A5%9E%E5%B4%8E%E9%81%BA%E8%B7%A1",
@@ -721,16 +723,104 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111554844"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "鷹島は、『中(なか)沼(ぬま)長(なが)久(ひさ)起(き)請(しよう)文(もん)』(弘安4年・1281)や『蒙(もう)古襲来(こしゅうらい)絵詞(えことば)』(永仁元年・1293)、『八(はち)幡(まん)愚(ぐ)童(どう)訓(くん)』(鎌倉時代中・後期成立)等にその名が見え、暴風雨の去った閏7月7日に御家人比島五郎(ひじまごろう)次郎(じろう)らが、この島で残敵掃討を行ったこと等が知られる。",
+          "この鷹島沖における最初の発掘調査は、昭和55年度から3カ年にわたり、文部省科学研究費特定研究「古文化財に関する保存科学と人文・自然科学」(研究代表 江上波夫 古代オリエント博物館長)の一環として行われた。",
+          "鷹島南岸の沖合における調査の結果、床波(とこなみ)港と神崎港周辺において、鎌倉時代の陶磁器等が出土した。",
+          "平成元年度以降は鷹島町教育委員会により、神崎港の沖合における遺跡の範囲を確認するための発掘調査等が継続的に実施され、遺物の分布範囲や埋没状況が明らかとなった。",
+          "特に、平成6年度の調査では、4つの碇石がいずれも海底に食い込んだ状態で発見され、神崎港の沖合に船舶が停泊していたことが判明し、平成22年度の発掘調査では、海底レーダー探査によって、船体と考えられる異常反応が認められた地点で、船体の一部と多量の磚が出土した。",
+          "陶磁器類の年代は、いずれも13世紀後半であり、元軍が出航した中国江南地方で作られた粗製品が大半を占める。"
+        ],
+        "digest": "1ccd437ae1d9008a84f6b4d5bd9c4ea6b8f0f5250da905c012943b96b4d522be",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "蒙古襲来(文永・弘安の役)は、文永2年(1274)・弘安4年(1281)の二度にわたり元軍が日本に来襲し、鎌倉幕府瓦解の遠因となるなど、我が国の中世の政治・社会に多大な影響を与えた、日本史上著名な事件である。",
+          "鷹島は、『中(なか)沼(ぬま)長(なが)久(ひさ)起(き)請(しよう)文(もん)』(弘安4年・1281)や『蒙(もう)古襲来(こしゅうらい)絵詞(えことば)』(永仁元年・1293)、『八(はち)幡(まん)愚(ぐ)童(どう)訓(くん)』(鎌倉時代中・後期成立)等にその名が見え、暴風雨の去った閏7月7日に御家人比島五郎(ひじまごろう)次郎(じろう)らが、この島で残敵掃討を行ったこと等が知られる。",
+          "この鷹島沖における最初の発掘調査は、昭和55年度から3カ年にわたり、文部省科学研究費特定研究「古文化財に関する保存科学と人文・自然科学」(研究代表 江上波夫 古代オリエント博物館長)の一環として行われた。",
+          "鷹島南岸の沖合における調査の結果、床波(とこなみ)港と神崎港周辺において、鎌倉時代の陶磁器等が出土した。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "蒙古襲来(文永・弘安の役)は、文永2年(1274)・弘安4年(1281)の二度にわたり元軍が日本に来襲し、鎌倉幕府瓦解の遠因となるなど、我が国の中世の政治・社会に多大な影響を与えた、日本史上著名な事件である。",
+          "鷹島南岸の沖合における調査の結果、床波(とこなみ)港と神崎港周辺において、鎌倉時代の陶磁器等が出土した。",
+          "遺物が集中して出土する地点は、いずれも海底にシルト層が堆積している範囲であり、海底の堆積土を約100センチメートル除去した土層から出土する。",
+          "また、海底地形が大きく落ち込む斜面から集中して出土する傾向が認められる。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003771",
+        "schoolConnections": [
+          {
+            "evidence": "蒙古襲来(文永・弘安の役)は、文永2年(1274)・弘安4年(1281)の二度にわたり元軍が日本に来襲し、鎌倉幕府瓦解の遠因となるなど、我が国の中世の政治・社会に多大な影響を与えた、日本史上著名な事件である。",
+            "topic": "武士の政権と鎌倉時代"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003771"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
   },
+  "facility:bunka-401-00003781": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003781",
+    "lastChecked": "2026-12-11T11:13:53+00:00",
+    "name": "三木城跡及び付城跡･土塁",
+    "nextCheck": "2026-12-13T11:13:53+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "15世紀末に別所(べっしょ)則治(のりはる)が築城して以来、天正8年(1580)、織田信長による播州攻めにより落城するまでの間、東播磨で最大の勢力を誇った別所氏の居城であった。",
+          "その後、三木城には秀吉により城代が置かれ、天正13年(1585)からの8年間は中川秀政の居城、池田輝正の姫路入封後は池田氏の家老伊木氏が入城するが、元和の一国一城令(1615)により破却されたと考えられている。",
+          "その間、三木城は何度かの改変を受けたようであるが、昭和56年から断続的に実施されている三木市教育委員会による発掘調査では、堀や礎石建物、備前焼大甕を据え付けた土坑群など、別所氏が統治した時代の遺構が良好な状態で遺存することが明らかになった。",
+          "三木合戦の際に織田方が築いた付(つけ)城(しろ)については、『別所軍記』(17世紀後半)、『播磨鑑』(宝暦12年 1762)、『播州三木城地図』(天保12年 1841)などに記されている。",
+          "このように、三木城跡は戦国時代における国人領主の城館のあり方や領主の生活を知る上で重要である。"
+        ],
+        "digest": "93759837458ffd39e77fcaf66f027ab175e78b1d5a8ad2fd3fb302701cca786d",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "15世紀末に別所(べっしょ)則治(のりはる)が築城して以来、天正8年(1580)、織田信長による播州攻めにより落城するまでの間、東播磨で最大の勢力を誇った別所氏の居城であった。",
+          "その後、三木城には秀吉により城代が置かれ、天正13年(1585)からの8年間は中川秀政の居城、池田輝正の姫路入封後は池田氏の家老伊木氏が入城するが、元和の一国一城令(1615)により破却されたと考えられている。",
+          "その間、三木城は何度かの改変を受けたようであるが、昭和56年から断続的に実施されている三木市教育委員会による発掘調査では、堀や礎石建物、備前焼大甕を据え付けた土坑群など、別所氏が統治した時代の遺構が良好な状態で遺存することが明らかになった。",
+          "また、堀跡からは宴などの場で食されたと考えられる鶴の骨が出土するなど、国人領主の生活を知る上で重要な成果が挙げられている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "その間、三木城は何度かの改変を受けたようであるが、昭和56年から断続的に実施されている三木市教育委員会による発掘調査では、堀や礎石建物、備前焼大甕を据え付けた土坑群など、別所氏が統治した時代の遺構が良好な状態で遺存することが明らかになった。",
+          "また、堀跡からは宴などの場で食されたと考えられる鶴の骨が出土するなど、国人領主の生活を知る上で重要な成果が挙げられている。",
+          "山頂部に東西に細長い主郭を置き、北斜面には複数の曲輪が展開する。",
+          "平井山ノ上付城跡に次ぐ規模を持ち、山頂部には周囲を土塁で囲んだ方形の主郭とそれに西接する長方形の曲輪を有する。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003781",
+        "schoolConnections": [
+          {
+            "evidence": "このように、三木城跡は戦国時代における国人領主の城館のあり方や領主の生活を知る上で重要である。",
+            "topic": "戦国大名と地域社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003781"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-209": {
     "area": "宮城県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-209",
+    "lastChecked": "2026-12-11T11:33:42+00:00",
     "name": "大木囲貝塚",
+    "nextCheck": "2026-12-13T11:33:42+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9C%A8%E5%9B%B2%E8%B2%9D%E5%A1%9A",
@@ -769,6 +859,29 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=108969348"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "4c92216acb8faaeee4a76e549a678144ff3a399766d399f8ecaea67b64a17dfa",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "東北地方太平洋岸の縄文文化編年の基準となっている大規模な環状貝塚である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/209",
+        "schoolConnections": [
+          {
+            "evidence": "東北地方太平洋岸の縄文文化編年の基準となっている大規模な環状貝塚である。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/209"
       }
     ],
     "status": "licensed_candidate",
@@ -776,9 +889,11 @@
   },
   "facility:bunka-401-216": {
     "area": "宮城県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-216",
+    "lastChecked": "2026-12-11T11:34:59+00:00",
     "name": "沼津貝塚",
+    "nextCheck": "2026-12-13T11:34:59+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E6%B4%A5%E8%B2%9D%E5%A1%9A",
@@ -816,6 +931,26 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110006671"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "この貝塚は、すでに大正時代から多数の遺物が収集され、なかでも骨角器は約1,200点におよぶことで有名であり、その時期も繩文時代中期末から同晩期として知られている。"
+        ],
+        "digest": "ffbcf4cbb986ecde4202bf615ac272a91aa8ad8131a39b0c78ee83278895e172",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "この貝塚は、すでに大正時代から多数の遺物が収集され、なかでも骨角器は約1,200点におよぶことで有名であり、その時期も繩文時代中期末から同晩期として知られている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/216",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/216"
       }
     ],
     "status": "licensed_candidate",

@@ -801,11 +801,62 @@
     ],
     "status": "licensed_candidate"
   },
+  "facility:bunka-401-00003854": {
+    "area": "兵庫県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00003854",
+    "lastChecked": "2026-12-11T11:14:51+00:00",
+    "name": "生野鉱山及び鉱山町の文化的景観",
+    "nextCheck": "2026-12-11T12:14:51+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003854",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003854"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:bunka-401-1182": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-401-1182",
+    "lastChecked": "2026-12-11T11:21:09+00:00",
+    "name": "旧文武学校",
+    "nextCheck": "2026-12-13T11:21:09+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "989fbab4d3b94a17160a2757ee26e39c63fdbf53d7ab4891163725a7708ae2be",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "文学所と役所、御居間の建物を正面としてその前面左右に東序、西序を配し、門、番所を設け、その間剣術場、柔術場、弓術場、槍術場を設けている。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "文学所と役所、御居間の建物を正面としてその前面左右に東序、西序を配し、門、番所を設け、その間剣術場、柔術場、弓術場、槍術場を設けている。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1182",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1182"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-1509": {
     "area": "三重県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1509",
+    "lastChecked": "2026-12-11T11:24:13+00:00",
     "name": "野村一里塚",
+    "nextCheck": "2026-12-13T11:24:13+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%9D%91%E4%B8%80%E9%87%8C%E5%A1%9A",
@@ -831,6 +882,31 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110995043"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "亀山町ノ西端ニアリ江戸時代東海道ニ沿ヘル一里塚ニシテ塚上ニハ目通約一丈六尺高約一丈四尺ノ椋樹アリ一里塚トシテ縣内唯一ノモノナリ"
+        ],
+        "digest": "0c4f5383eed47bf4a0b3c504b9be768765ffb40d63d6f8670f3a24819e65632e",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "亀山町ノ西端ニアリ江戸時代東海道ニ沿ヘル一里塚ニシテ塚上ニハ目通約一丈六尺高約一丈四尺ノ椋樹アリ一里塚トシテ縣内唯一ノモノナリ"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1509",
+        "schoolConnections": [
+          {
+            "evidence": "亀山町ノ西端ニアリ江戸時代東海道ニ沿ヘル一里塚ニシテ塚上ニハ目通約一丈六尺高約一丈四尺ノ椋樹アリ一里塚トシテ縣内唯一ノモノナリ",
+            "topic": "江戸時代の幕藩体制"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1509"
       }
     ],
     "status": "licensed_candidate",
@@ -838,9 +914,11 @@
   },
   "facility:bunka-401-170": {
     "area": "岩手県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-170",
+    "lastChecked": "2026-12-11T11:27:02+00:00",
     "name": "崎山貝塚",
+    "nextCheck": "2026-12-13T11:27:02+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B4%8E%E5%B1%B1%E8%B2%9D%E5%A1%9A",
@@ -875,16 +953,84 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=106786349"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "特に宮古湾が深く入り込んだ沿岸の西側には、縄文時代の前期から晩期にかけて貝塚を伴う五か所の拠点的な集落が営まれた。",
+          "宮古湾西岸の貝塚群には、明治42年から44年まで岸上鎌吉がしばしば訪れ、自著『Prehistoric Fishingin Japan』の資料収集のため鎌ヶ崎館山貝塚・大付貝塚などを発掘調査している。",
+          "また大正13年には、内務省考査官の柴田常恵が国指定史跡候補の調査のため、磯鶏蛭夷森貝塚や崎山貝塚などを発掘した。",
+          "本遺跡は、縄文時代の前期から中期にかけて南東と北西の斜面に形成された貝塚と、中期後半に営まれた集落跡からなっている。",
+          "本遺跡は、縄文時代中期に削平・盛土などの大土木工事を実施し、楕円形の環状の凹地を掘削して巡らした中央広場を挟んで、東西に居住域を配した典型的な拠点集落である。",
+          "遺跡全体は、自然景観とともに良好に保存されてもおり、縄文時代のわが国の歴史を知るうえできわめて重要である。"
+        ],
+        "digest": "a006d4a73ee8abe1bb882b2fd77e2a29748bc0c779276988af5269dce30063c4",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "特に宮古湾が深く入り込んだ沿岸の西側には、縄文時代の前期から晩期にかけて貝塚を伴う五か所の拠点的な集落が営まれた。",
+          "宮古湾西岸の貝塚群には、明治42年から44年まで岸上鎌吉がしばしば訪れ、自著『Prehistoric Fishingin Japan』の資料収集のため鎌ヶ崎館山貝塚・大付貝塚などを発掘調査している。",
+          "また大正13年には、内務省考査官の柴田常恵が国指定史跡候補の調査のため、磯鶏蛭夷森貝塚や崎山貝塚などを発掘した。",
+          "地元の研究者による熱心な研究、長谷部言人による人骨収集を目的とした大規模な発掘調査なども昭和初期まで実施され、この地の貝塚は古くから著名であった。",
+          "集落跡は、台地の頂部を平坦に削平し、台地の縁から斜面にかけて多量な遺物と共に排土を投棄し、いわゆる盛土遺構を形成している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "集落跡は、台地の頂部を平坦に削平し、台地の縁から斜面にかけて多量な遺物と共に排土を投棄し、いわゆる盛土遺構を形成している。",
+          "環状の凹地の西側には、長軸130メートル、短軸100メートル以上の範囲に竪穴住居11棟以上と配石遺構など、東側は西に比べて小規模であるが、長軸90メートル、短軸50メートルほどの範囲に20棟以上の竪穴住居、3棟以上の堀立柱建物、多数の土坑や柱穴が分布する。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/170",
+        "schoolConnections": [
+          {
+            "evidence": "特に宮古湾が深く入り込んだ沿岸の西側には、縄文時代の前期から晩期にかけて貝塚を伴う五か所の拠点的な集落が営まれた。",
+            "topic": "縄文時代の暮らし"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/170"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
   },
+  "facility:bunka-401-194": {
+    "area": "宮城県",
+    "attempts": 1,
+    "id": "facility:bunka-401-194",
+    "lastChecked": "2026-12-11T11:30:40+00:00",
+    "name": "林子平墓",
+    "nextCheck": "2026-12-13T11:30:40+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "c8f714094866901c87d420730358a7335d5f8fb8635796af87083bf646138886",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "龍雲院ノ管理ニ属スル仙台市有ノ墓地ニアリ 林子平ハ夙ニ海防ニ心ヲ用■「三國通筧図説」「海國兵談」等ノ著アリ爲ニ寛政四年仙台ニ蟄居ヲ命ゼラレ翌五年六月二十一日病歿シ龍雲院ニ葬ラレタリ 其ノ後天保十二年赦免セラルヽヤ翌十三年其ノ墓石ノ建立ヲ見シモノニシテ墓石ハ高サ約一尺八寸ヲ有シ正面ノ中央ニ「六無斎友直居士」ト題シ其ノ左脇ニ「寛政五癸丑歳六月廿一」右脇ニ「行年五拾六歳」トアリ背面ニ「林■」ノ二字ヲ刻セリ 現在套堂ヲ以テ保護セラレ附近ニ三條實美篆額斎齋藤竹堂撰長■書伊藤博文後記ノ「林子平碑」伊逹慶邦篆額大槻磐溪撰ノ「前哲林子平碑」等ノ石碑及日時計石燈籠等アリ"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/194",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/194"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
   "facility:bunka-401-1960": {
     "area": "奈良県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1960",
+    "lastChecked": "2026-12-11T11:31:06+00:00",
     "name": "花山塚古墳",
+    "nextCheck": "2026-12-13T11:31:06+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%B1%B1%E5%A1%9A%E5%8F%A4%E5%A2%B3",
@@ -910,6 +1056,24 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110417575"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "01b6d03642a1589f8615f6b9a8e95950f3862fe5d301c00314442a4ff19c859f",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "山頂ニ近キ斜面ニ築レタル円型ノ小古墳ニシテ石槨ノ口ヲ南方ニ開キ磚状ノ切石ヲ以テ壁面ヲ疊メリ前室ハ破壊セラレテ唯両壁ヲ存スルニ過キサレトモ奥室ハ尚天井ヲ存シ且石扉ヲ造レル痕跡ヲ存スル特異ノ構造ヲ有ス"
+        ],
+        "kind": "national",
+        "observationEvidence": [],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1960",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1960"
       }
     ],
     "status": "licensed_candidate",

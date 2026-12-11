@@ -1045,9 +1045,11 @@
   },
   "facility:bunka-401-1359": {
     "area": "静岡県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1359",
+    "lastChecked": "2026-12-11T11:22:26+00:00",
     "name": "銚子塚古墳",
+    "nextCheck": "2026-12-13T11:22:26+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E9%8A%9A%E5%AD%90%E5%A1%9A%E5%8F%A4%E5%A2%B3_%28%E7%A3%90%E7%94%B0%E5%B8%82%29",
@@ -1081,6 +1083,12 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110412026"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1359",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1359"
       }
     ],
     "status": "licensed_candidate",
@@ -1088,9 +1096,11 @@
   },
   "facility:bunka-401-1855": {
     "area": "兵庫県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1855",
+    "lastChecked": "2026-12-11T11:29:39+00:00",
     "name": "播磨国分寺跡",
+    "nextCheck": "2026-12-13T11:29:39+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E6%92%AD%E7%A3%A8%E5%9B%BD%E5%88%86%E5%AF%BA",
@@ -1133,10 +1143,55 @@
         ],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=111638358"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "講堂塔等ノ礎石ヲ存シ舊規ノ略ホ見ルベキアリ S46-5-128播磨国分寺跡.txt: 既指定地(大正10年3月指定)は、主として寺域南半部であったが、山陽新幹線の新設、住宅建設に基づく発掘調査等により、築地により寺域が画されていることが明らかとなった。"
+        ],
+        "digest": "dae24d85c0443ddf192ffb10d112e34b02f143c7f63bbd7703a1ddf9dbb6dc9a",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "講堂塔等ノ礎石ヲ存シ舊規ノ略ホ見ルベキアリ S46-5-128播磨国分寺跡.txt: 既指定地(大正10年3月指定)は、主として寺域南半部であったが、山陽新幹線の新設、住宅建設に基づく発掘調査等により、築地により寺域が画されていることが明らかとなった。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "講堂塔等ノ礎石ヲ存シ舊規ノ略ホ見ルベキアリ S46-5-128播磨国分寺跡.txt: 既指定地(大正10年3月指定)は、主として寺域南半部であったが、山陽新幹線の新設、住宅建設に基づく発掘調査等により、築地により寺域が画されていることが明らかとなった。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1855",
+        "schoolConnections": [
+          {
+            "evidence": "講堂塔等ノ礎石ヲ存シ舊規ノ略ホ見ルベキアリ S46-5-128播磨国分寺跡.txt: 既指定地(大正10年3月指定)は、主として寺域南半部であったが、山陽新幹線の新設、住宅建設に基づく発掘調査等により、築地により寺域が画されていることが明らかとなった。",
+            "topic": "律令国家と地方支配"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1855"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
+  },
+  "facility:bunka-401-1935": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:bunka-401-1935",
+    "lastChecked": "2026-12-11T11:30:31+00:00",
+    "name": "宇智川磨崖碑",
+    "nextCheck": "2026-12-13T11:30:31+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "officialFields": {},
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1935",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1935"
+      }
+    ],
+    "status": "no_usable_description"
   },
   "facility:bunka-401-2220": {
     "area": "島根県",

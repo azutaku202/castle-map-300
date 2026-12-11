@@ -877,9 +877,11 @@
   },
   "facility:bunka-401-00003898": {
     "area": "大阪府",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-00003898",
+    "lastChecked": "2026-12-11T11:15:35+00:00",
     "name": "狭山池",
+    "nextCheck": "2026-12-13T11:15:35+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E7%8B%AD%E5%B1%B1%E6%B1%A0_%28%E5%A4%A7%E9%98%AA%E5%BA%9C%29",
@@ -907,10 +909,121 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110685047"
+      },
+      {
+        "extractVersion": 2,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003898",
+        "status": "identity_mismatch",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003898"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
+  },
+  "facility:bunka-401-00004132": {
+    "area": "大分県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00004132",
+    "lastChecked": "2026-12-11T11:18:30+00:00",
+    "name": "瀬戸内海姫島の海村景観",
+    "nextCheck": "2026-12-11T12:18:30+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "reason": "ValueError: not public HTTPS",
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004132",
+        "status": "unavailable",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004132"
+      }
+    ],
+    "status": "retry"
+  },
+  "facility:bunka-401-00004230": {
+    "area": "長野県",
+    "attempts": 1,
+    "id": "facility:bunka-401-00004230",
+    "lastChecked": "2026-12-11T11:19:33+00:00",
+    "name": "香坂山遺跡",
+    "nextCheck": "2026-12-13T11:19:33+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "香坂山遺跡は、長野、群馬県境に連なる八風山(はっぷうさん)山腹に位置する後期旧石器時代初頭の遺跡である。",
+          "平成9年に長野県による上信越自動車道建設に伴う発掘調査で発見され、令和2~3年に奈良文化財研究所により行われた発掘調査により、八風山で産出するガラス質黒色安山岩を用いた石器群が検出された。",
+          "これらは約3.5万年前の八ヶ岳新期第4テフラよりも下位の層から出土したこと、また、石器集中地点内で採取された炭化物の放射性炭素年代測定の結果、較正年代で3.6~3.7万年前の数値が得られたことから、後期旧石器時代初頭の石器群と位置付けられた。",
+          "出土した石器の組成は、ユーラシア大陸の後期旧石器時代初頭石器群と共通するとの指摘もあり、現生人類が日本列島に出現した後期旧石器時代初頭の人類行動を考える上で重要であるとともに、大陸由来である石刃石器群の実態を考える上で重要である。"
+        ],
+        "digest": "f15919ff33f8f5583e5594af55e2695efba2bd53a62790c8b5537b396ac5c59c",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "香坂山遺跡は、長野、群馬県境に連なる八風山(はっぷうさん)山腹に位置する後期旧石器時代初頭の遺跡である。",
+          "平成9年に長野県による上信越自動車道建設に伴う発掘調査で発見され、令和2~3年に奈良文化財研究所により行われた発掘調査により、八風山で産出するガラス質黒色安山岩を用いた石器群が検出された。",
+          "これらは約3.5万年前の八ヶ岳新期第4テフラよりも下位の層から出土したこと、また、石器集中地点内で採取された炭化物の放射性炭素年代測定の結果、較正年代で3.6~3.7万年前の数値が得られたことから、後期旧石器時代初頭の石器群と位置付けられた。",
+          "また、検出された遺構から、香坂山遺跡が石器製作だけではなく、生活の場としても利用されたことも明らかとなった。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "これらは約3.5万年前の八ヶ岳新期第4テフラよりも下位の層から出土したこと、また、石器集中地点内で採取された炭化物の放射性炭素年代測定の結果、較正年代で3.6~3.7万年前の数値が得られたことから、後期旧石器時代初頭の石器群と位置付けられた。",
+          "また、検出された遺構から、香坂山遺跡が石器製作だけではなく、生活の場としても利用されたことも明らかとなった。",
+          "出土した石器の組成は、ユーラシア大陸の後期旧石器時代初頭石器群と共通するとの指摘もあり、現生人類が日本列島に出現した後期旧石器時代初頭の人類行動を考える上で重要であるとともに、大陸由来である石刃石器群の実態を考える上で重要である。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004230",
+        "schoolConnections": [],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004230"
+      }
+    ],
+    "status": "licensed_candidate"
+  },
+  "facility:bunka-401-1739": {
+    "area": "京都府",
+    "attempts": 1,
+    "id": "facility:bunka-401-1739",
+    "lastChecked": "2026-12-11T11:27:35+00:00",
+    "name": "天塚古墳",
+    "nextCheck": "2026-12-13T11:27:35+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "ここには古墳時代後期に集中して大規模な前方後円墳等が営まれており、嵯峨野・[[太秦]うずまさ]古墳群としてその特色が注目されている。",
+          "明治20年頃に開口して、馬具、銅鏡等の出土品があったと伝えられていて、出土品、墳形等よりみて6世紀代に属する古墳であることが判明している。"
+        ],
+        "digest": "9bedccf54e342c7c3b72961a2cdf9e6b4c6a15610f985406f8b3a9bb7bb93072",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "S52-06-014[[天塚古墳]あまづかこふん].txt: 丹波山中に発する保津川は山城盆地に流れこみ、桂川となる。",
+          "ここには古墳時代後期に集中して大規模な前方後円墳等が営まれており、嵯峨野・[[太秦]うずまさ]古墳群としてその特色が注目されている。",
+          "天塚古墳は、この古墳群の中でも史跡蛇塚古墳に次ぐ規模をもつ前方後円墳で、蛇塚古墳の東約1キロメートルに所在する。",
+          "古墳は前方部を南に向けて営まれた2段築成の墳丘をもち、かつて周囲には約20メートル余の幅の周濠が存在したことが古い地籍図により認められる。",
+          "明治20年頃に開口して、馬具、銅鏡等の出土品があったと伝えられていて、出土品、墳形等よりみて6世紀代に属する古墳であることが判明している。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "ここには古墳時代後期に集中して大規模な前方後円墳等が営まれており、嵯峨野・[[太秦]うずまさ]古墳群としてその特色が注目されている。",
+          "天塚古墳は、この古墳群の中でも史跡蛇塚古墳に次ぐ規模をもつ前方後円墳で、蛇塚古墳の東約1キロメートルに所在する。",
+          "古墳は前方部を南に向けて営まれた2段築成の墳丘をもち、かつて周囲には約20メートル余の幅の周濠が存在したことが古い地籍図により認められる。",
+          "墳丘の全長は約73メートル、後円部径約40メートル、高さ約9メートル、前方部の幅約50メートル、高さ約9メートルあり、前方部が発達した形態である。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1739",
+        "schoolConnections": [
+          {
+            "evidence": "ここには古墳時代後期に集中して大規模な前方後円墳等が営まれており、嵯峨野・[[太秦]うずまさ]古墳群としてその特色が注目されている。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1739"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:bunka-401-2441": {
     "area": "山口県",

@@ -771,9 +771,11 @@
   },
   "facility:bunka-401-1418": {
     "area": "愛知県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-1418",
+    "lastChecked": "2026-12-11T11:23:18+00:00",
     "name": "八幡山古墳",
+    "nextCheck": "2026-12-13T11:23:18+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B1%B1%E5%8F%A4%E5%A2%B3_%28%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%29",
@@ -801,16 +803,43 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=109956234"
+      },
+      {
+        "extractVersion": 2,
+        "officialFields": {},
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1418",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1418"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
   },
+  "facility:bunka-401-1534": {
+    "area": "三重県",
+    "attempts": 1,
+    "id": "facility:bunka-401-1534",
+    "lastChecked": "2026-12-11T11:24:39+00:00",
+    "name": "正法寺山荘跡",
+    "nextCheck": "2026-12-13T11:24:39+00:00",
+    "observations": [
+      {
+        "extractVersion": 2,
+        "officialFields": {},
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/1534",
+        "status": "no_individual_description",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1534"
+      }
+    ],
+    "status": "no_usable_description"
+  },
   "facility:bunka-401-2012": {
     "area": "奈良県",
-    "attempts": 0,
+    "attempts": 1,
     "id": "facility:bunka-401-2012",
+    "lastChecked": "2026-12-11T11:32:09+00:00",
     "name": "岩屋山古墳",
+    "nextCheck": "2026-12-13T11:32:09+00:00",
     "observations": [
       {
         "articleUrl": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%B1%8B%E5%B1%B1%E5%8F%A4%E5%A2%B3",
@@ -838,10 +867,77 @@
         "schoolConnections": [],
         "status": "licensed_candidate",
         "url": "https://ja.wikipedia.org/w/index.php?oldid=110707147"
+      },
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [
+          "S42-6-070[[岩屋山]いわややま]古墳.txt: 巨大な花崗岩の切石で築造された整備な横穴式石室をもつ古墳時代末期の代表的古墳である。"
+        ],
+        "digest": "f5c389859afc2677ad07d5b29d630447a1456f1e83f53e5182eb8ec63bc8ee5b",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "S42-6-070[[岩屋山]いわややま]古墳.txt: 巨大な花崗岩の切石で築造された整備な横穴式石室をもつ古墳時代末期の代表的古墳である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "S42-6-070[[岩屋山]いわややま]古墳.txt: 巨大な花崗岩の切石で築造された整備な横穴式石室をもつ古墳時代末期の代表的古墳である。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/2012",
+        "schoolConnections": [
+          {
+            "evidence": "S42-6-070[[岩屋山]いわややま]古墳.txt: 巨大な花崗岩の切石で築造された整備な横穴式石室をもつ古墳時代末期の代表的古墳である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2012"
       }
     ],
     "status": "licensed_candidate",
     "wikiDumpMatched": true
+  },
+  "facility:bunka-401-2017": {
+    "area": "奈良県",
+    "attempts": 1,
+    "id": "facility:bunka-401-2017",
+    "lastChecked": "2026-12-11T11:32:18+00:00",
+    "name": "烏土塚古墳",
+    "nextCheck": "2026-12-13T11:32:18+00:00",
+    "observations": [
+      {
+        "credit": "文化庁 国指定文化財等データベース（個別記載から抽出）",
+        "dateEvidence": [],
+        "digest": "d4c8e9030335c1c1d602ca6e7e5346a6330a282641a4d64e5ea999f7b994f8ec",
+        "extractVersion": 2,
+        "historyEvidence": [
+          "S45-5-117[[烏土塚古墳]うどづかこふん].txt: 近畿日本鉄道信貴・生駒線竜田川駅の西方丘陵部に位置する前方後円墳である。",
+          "また玄室には、凝灰岩質の組み合わせ式家形石棺が置かれ、羨道部からも石棺の底が検出されているほか、出土遺物には4獣鏡・大刀・金銅装馬具・玉類・須恵器など豊富であり、巨石古墳の中では出土遺物の明らかな稀少例とされる古墳である。"
+        ],
+        "kind": "national",
+        "observationEvidence": [
+          "S45-5-117[[烏土塚古墳]うどづかこふん].txt: 近畿日本鉄道信貴・生駒線竜田川駅の西方丘陵部に位置する前方後円墳である。",
+          "墳丘の全長は約65メートル、後円部径約32メートル、高さ約6メートル、前方部との比高は約2メートルある。",
+          "後円部の南に開口する横穴式石室は巨石で築かれ、玄室は長さ約6メートル、幅約2.1メートル、高さ約4.4メートルの両袖式の形態である。",
+          "また玄室には、凝灰岩質の組み合わせ式家形石棺が置かれ、羨道部からも石棺の底が検出されているほか、出土遺物には4獣鏡・大刀・金銅装馬具・玉類・須恵器など豊富であり、巨石古墳の中では出土遺物の明らかな稀少例とされる古墳である。"
+        ],
+        "officialFields": {},
+        "policy": "https://kunishitei.bunka.go.jp/top/policy",
+        "profileOnly": false,
+        "requestedUrl": "https://kunishitei.bunka.go.jp/heritage/detail/401/2017",
+        "schoolConnections": [
+          {
+            "evidence": "S45-5-117[[烏土塚古墳]うどづかこふん].txt: 近畿日本鉄道信貴・生駒線竜田川駅の西方丘陵部に位置する前方後円墳である。",
+            "topic": "古墳時代の社会"
+          }
+        ],
+        "status": "licensed_candidate",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2017"
+      }
+    ],
+    "status": "licensed_candidate"
   },
   "facility:m-hist-matsue-buke": {
     "area": "島根県",
