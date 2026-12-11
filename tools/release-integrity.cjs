@@ -12,6 +12,8 @@ const files=JSON.parse(sw.match(/^const FILES=(.*);$/m)[1]),names=JSON.parse(sw.
 assert.deepEqual(files,manifest.files,'service worker release file list');
 assert.deepEqual(JSON.parse(app.match(/^const OFFLINE_ASSETS=(.*);$/m)[1]),files,'app offline file list');
 assert.equal(new Set(files).size,files.length,'duplicate release paths');
+// Legacy installed updaters accept only flat ASCII release paths.
+assert.ok(files.every(f=>f==='./'||/^\.\/[A-Za-z0-9][A-Za-z0-9_.-]{0,80}$/.test(f)),'legacy updater path compatibility');
 assert.deepEqual([...names].sort(),Object.keys(manifest.assets).sort(),'manifest asset names');
 assert.deepEqual(files.filter(f=>f!=='./'&&f!=='./version.json').map(f=>f.slice(2)).sort(),[...names].sort(),'all files are integrity checked');
 for(const name of names){const file=fs.readFileSync(name),a=manifest.assets[name];assert.equal(file.length,a.bytes,name+' bytes');assert.equal(sha(file),a.sha256,name+' SHA-256');}
