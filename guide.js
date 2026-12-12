@@ -695,7 +695,7 @@ function knownText(v){return typeof v==='string'&&v.trim().length>0&&!/^(?:æœªç¢
 function missingReferenceModes(c,key){
  const d=data(c),a=A[c.id]||{},h=history(c),r=access(c),list=facilities(c),story=storyModel(c);
  const historyMissing=!!(story.metadata||story.unconfirmed||!h.items.some(x=>x.confirmed&&knownText(x.body))||!a.timeline?.length);
- const trafficMissing=!knownText(r.route)||!r.source||!knownText(a.hours||d.hours)||!knownText(a.fee||d.fee);
+ const trafficMissing=!knownText(r.route)||!r.source||!knownText(a.hours||d.hours)||!knownText(a.closed||d.closed)||!knownText(a.fee||d.fee)||!knownText(a.address||d.address||c.address);
  const museumMissing=(!list.length&&!a.museumAbsence)||list.some(m=>!knownText(m.exhibits||m.description)||!knownText(m.hours)||!knownText(m.closed)||!knownText(m.fee));
  const sightsMissing=!knownText(a.highlights)&&(!h.items.some(x=>x.confirmed&&knownText(x.body))||story.metadata);
  if(key==='overview')return [...(historyMissing?['overview','history']:[]),...(trafficMissing?['traffic']:[]),...(museumMissing?['museum']:[])];
