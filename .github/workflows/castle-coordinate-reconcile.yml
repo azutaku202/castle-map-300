@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'tools/castle-coordinate-reconcile.py'
+      - 'tools/castle_coordinate_extended.py'
       - '.github/workflows/castle-coordinate-reconcile.yml'
   workflow_dispatch:
 permissions:
@@ -18,9 +19,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Test reconciliation rules
-        run: python3 tools/castle-coordinate-reconcile.py --selftest
+        run: python3 tools/castle-coordinate-reconcile.py --selftest --extended
       - name: Match every unlocated castle against public sources
-        run: python3 tools/castle-coordinate-reconcile.py --apply
+        run: python3 tools/castle-coordinate-reconcile.py --apply --extended
       - name: Validate manifest and directory records
         run: |
           node tools/release-integrity.cjs

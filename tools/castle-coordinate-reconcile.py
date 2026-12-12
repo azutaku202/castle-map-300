@@ -252,9 +252,13 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--selftest",action="store_true")
     parser.add_argument("--apply",action="store_true")
+    parser.add_argument("--extended",action="store_true")
     args=parser.parse_args()
     if args.selftest:
         selftest()
+        if args.extended:
+            import castle_coordinate_extended
+            castle_coordinate_extended.selftest()
         return
     path=ROOT/"castle-directory-data.js"
     text=path.read_text()
@@ -263,14 +267,19 @@ def main():
     errors=[]
     pool=collections.defaultdict(list)
     rows_to_match=[r for r in rows if r[4] is None or r[5] is None]
-    for provider,loader,url in [("CODH",poi_candidates,POI),("Japan Heritage",jh_candidates,JH)]:
+    for provider,loader,url in ([] if args.extended else [("CODH",poi_candidates,POI),("Japan Heritage",jh_candidates,JH)]):
         try:
             for c in (loader(get(url),rows_to_match) if provider=="CODH" else loader(get(url))):
                 pool[(c["area"],primary(c["name"]))].append(c)
         except Exception as e: errors.append(provider+": "+str(e))
     direct=collections.defaultdict(list)
-    for rid,c in municipal_candidates(rows,sources,errors):
-        direct[rid].append(c)
+    if args.extended:
+        import castle_coordinate_extended as extended
+        for rid,c in extended.collect(rows_to_match,sources,norm,municipalities,region_match,point,candidate,errors):
+            direct[rid].append(c)
+    else:
+        for rid,c in municipal_candidates(rows,sources,errors):
+            direct[rid].append(c)
     missing=[r for r in rows if r[4] is None or r[5] is None]
     names=collections.Counter((r[2],primary(r[1])) for r in rows)
     occupied=collections.defaultdict(list)
