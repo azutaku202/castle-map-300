@@ -1,5 +1,5 @@
 {
-  "version": "10.2.63",
+  "version": "10.2.64",
   "files": [
     "./",
     "./index.html",
@@ -37,6 +37,7 @@
     "./startup-update.js",
     "./guide-data.js",
     "./visit-guide.js",
+    "./related-videos.js",
     "./guide.js",
     "./people.js",
     "./guide.css",
@@ -72,16 +73,16 @@
   ],
   "assets": {
     "index.html": {
-      "bytes": 83712,
-      "sha256": "4d3d4fd81561a78915a6454a81320a9063013842c5403c01429d8be8a3d0e4ea"
+      "bytes": 83490,
+      "sha256": "9d9f9319fd406b5a048fc6ae4f30d99a8590cfd0aa06002f7c4e34da697e3106"
     },
     "style.css": {
-      "bytes": 134121,
-      "sha256": "88a88231413856bbea9a89761a20f980d99313f13d1d5f4710ee40cc07efbf23"
+      "bytes": 135215,
+      "sha256": "70035028f321fc3e4b50288aacb9412359ad0c0c4fcdb0fc65da9b642c26f94e"
     },
     "app.js": {
-      "bytes": 3260867,
-      "sha256": "70415efadeaeaa999ea10b6d956a69ce82846c2a02e48ace48ab7a9da5c40d70"
+      "bytes": 3261072,
+      "sha256": "b787d4672de76f48e4a460bf601f1c445375ec8d735c4908c8b8af1c9e974c6d"
     },
     "data.js": {
       "bytes": 221390,
@@ -200,8 +201,8 @@
       "sha256": "77fc3b52b3fa7531f6e10a693d8952f23e5bf6feadbfb0fc2ae5ccd15eb0e1d4"
     },
     "guide.js": {
-      "bytes": 250995,
-      "sha256": "c069237980720ac7b34dcda8ce59689c9c4d0d97f36ed6d984e48b26783b5f56"
+      "bytes": 250738,
+      "sha256": "10cfdf08c55cdfca42a87237d3acac8ce173263d611ae1ab3cb6be753fa610e3"
     },
     "guide.css": {
       "bytes": 58656,
@@ -220,8 +221,8 @@
       "sha256": "f2d66adcdbe64ed85e4528a688e118d4c29c092996d423ddcddeb4585893b0ca"
     },
     "people.js": {
-      "bytes": 17183,
-      "sha256": "5f91385324d3b55f5ed21f695599ee992c90d9c771dcff3ba456fbd99b322cab"
+      "bytes": 17238,
+      "sha256": "24968b83a1f5d082c409f679830c4ca3380ce55d2cdfc68fb98466251aac375f"
     },
     "castle-game.js": {
       "bytes": 22010,
@@ -334,6 +335,10 @@
     "history91-bundle.js": {
       "bytes": 3195701,
       "sha256": "a2a1f137e3e56b7a4e318e0380f18c7bb3f66d65096329a93c58fd2273a02170"
+    },
+    "related-videos.js": {
+      "bytes": 65855,
+      "sha256": "b8b5162a56985c362618934e1d7ed87b2dffb8035cdb471285f13f18126b5ed6"
     }
   }
 }
