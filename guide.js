@@ -600,7 +600,7 @@ function detailSafety(root,c,facility=false,full=false){
  const a=facility?{}:A[c.id]||{},view=window.CASTLE_VISIT_GUIDE.compactVisit(model);
  const urgent=[...new Set([view.urgent?.value,a.visitStatus].filter(Boolean))];
  if(!full&&urgent.length&&!facility){const warn=el('section',null,'visit-critical detail-compact-alert');warn.append(el('strong','見学・通行上の注意'),el('p',urgent.join(' ／ ')));for(const u of [...new Set([...(view.urgent?.sources||[]),a.visitStatusSource].filter(Boolean))])link(warn,'公式情報 ↗',u);root.append(warn);}
- const card=el('div',null,'bear-mini');bearViews.set(card,c);paintBearMini(card,c);root.append(card);
+ const card=el('div',null,'bear-mini');bearViews.set(card,c);paintBearMini(card,c);root.append(card);window.CASTLE_VISIT_LIVE?.mount(root,c,facility);
 }
 
 function detailPhoto(root,c){
@@ -761,7 +761,7 @@ function mount(c,extra=false,keepTab=false){
    if(!rendered){panel.replaceChildren();panel.append(el('h3',c.name,'guide-section-heading'));detailTask(errors,'地図へのリンク',()=>routeLinks(panel,c));}
    if(['overview','hist','traffic','museum','sights'].includes(key)&&missingReferenceModes(c,key).length)detailTask(errors,'不足情報の補完',()=>visitFold(panel,'追加資料・未確認情報',target=>autoMissingReference(target,c,key)));
    if(['hist','traffic','museum'].includes(key))detailTask(errors,'追加資料',()=>optionalWiki(state,c,key));
-   if(['overview','hist','museum'].includes(key))detailTask(errors,'関連動画',()=>{const section=window.CASTLE_HISTORY_LIBRARY?.mountRelated?.(panel,c,'castle');if(!section)return;if(key==='overview'){const actions=panel.querySelector('.detail-shortcuts');if(actions)actions.after(section);}else if(key==='hist'){const facts=panel.querySelector('.guide-facts');if(facts)facts.after(section);}});
+   if(['overview','hist'].includes(key))detailTask(errors,'関連動画',()=>window.CASTLE_HISTORY_LIBRARY?.mountRelated?.(panel,c,'castle'));
    if(key==='traffic')detailTask(errors,'安全・保存資料',()=>visitFold(panel,'安全情報・保存済みの調査資料',target=>{sharedVisit(target,c,false,false);}));
    if(window.CASTLE_SOURCE_REFRESH?.render)visitFold(panel,'出典の更新・追加調査候補',target=>window.CASTLE_SOURCE_REFRESH.render(target,c,key));
    if(errors.length){const notice=el('section',null,'guide-tab-recovery');notice.setAttribute('role','status');notice.append(el('p','一部の情報を表示できませんでした。'),button('もう一度表示',()=>select(key)));panel.prepend(notice);}

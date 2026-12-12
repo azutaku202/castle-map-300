@@ -14,7 +14,9 @@ async function checkMap(){
  try{
   for(let i=0;i<50&&!zoom();i++)await pause(100);
   check(zoom()>0,'actual app initialized');
-  const primary=$('primary-nav');check(primary.querySelectorAll('button').length===5,'five primary destinations');const navRect=primary.getBoundingClientRect();check(navRect.bottom<=innerHeight+1&&navRect.height>=44,'primary navigation visible');
+  const primary=$('primary-nav');check(primary.querySelectorAll('button').length===4&&['primary-map','primary-search','primary-record','primary-more'].every(id=>primary.contains($(id)))&&!$('primary-learn'),'four primary destinations; former learning tab removed');const navRect=primary.getBoundingClientRect();check(navRect.bottom<=innerHeight+1&&navRect.height>=44,'primary navigation visible');
+  // Real DOM integration, including an offline click that cannot request an external iframe.
+  const videoHost=document.createElement('div');document.body.append(videoHost);const netDesc=Object.getOwnPropertyDescriptor(navigator,'onLine');try{Object.defineProperty(navigator,'onLine',{configurable:true,value:false});const section=CASTLE_RELATED_VIDEOS.mount(videoHost,{name:'姫路城',area:'兵庫県'},'castle');check(!!section&&!!section.querySelector('.related-youtube-card'),'related video cards mount');check([...section.querySelectorAll('a')].some(a=>a.href.includes('M8YT6BYWHjU')),'verified catalogue link');section.querySelector('.related-youtube-play').click();check(section.textContent.includes('オフラインです')&&!section.querySelector('iframe'),'offline video fallback');}finally{if(netDesc)Object.defineProperty(navigator,'onLine',netDesc);else delete navigator.onLine;videoHost.remove();}
   const navCamera=$('atlas').getAttribute('viewBox');
   $('primary-search').click();check($('list').open,'direct search');check($('list').dataset.primaryScreen==='search','search is a page');check(!$('list').matches(':modal'),'search is nonmodal');check($('primary-search').getAttribute('aria-current')==='page','search selected');check(primary.getBoundingClientRect().bottom<=innerHeight+1,'bottom bar stays on screen');
   $('primary-record').click();check($('journal').open&&!$('list').open,'one full page at a time');check($('journal').dataset.primaryScreen==='record','record is a page');check($('primary-record').getAttribute('aria-current')==='page','record selected');
@@ -57,7 +59,7 @@ async function checkMap(){
   preset('light').click();check($('offline-photo-depth').value==='1'&&!$('travel-prep-old-include').checked&&!$('travel-prep-history-include').checked,'light preset');
   preset('full').click();check($('offline-photo-depth').value==='6'&&$('travel-prep-old-include').checked&&$('travel-prep-history-include').checked&&$('travel-prep-maps-include').checked,'full preset');
   preset('standard').click();check($('offline-photo-depth').value==='3'&&preset('standard').getAttribute('aria-pressed')==='true','standard preset state');
-  $('travel-prep-close').click();$('primary-learn').click();check($('history-library-dialog').open,'direct classroom');$('history-library-dialog').close();
+  $('travel-prep-close').click();check(!$('primary-learn'),'learning tab is replaced; archived lessons remain in the menu');
   $('mode-hub-open').click();$('history-library-open').click();const study=$('history-library-dialog');
   check(study.open&&!$('mode-hub').open,'history classroom opens independently');
   check(study.querySelector('.hl-study-home .hl-study-primary')?.textContent==='最初から学ぶ','first start');
@@ -134,7 +136,7 @@ async function checkMap(){
   const pin=document.querySelector('#pins .pin');check(!!pin,'pin exists');
   const layers=[...$('atlas').children].map(n=>n.id);check(layers.indexOf('museum-pins')<layers.indexOf('premium-pins')&&layers.indexOf('premium-pins')<layers.indexOf('pins'),'designated castle layer above all facilities and extra castles');pin.dispatchEvent(new MouseEvent('click',{bubbles:true,detail:0}));await settle();
   check(near(normal,zoom()),'pin selection changed zoom '+normal+' -> '+zoom());check($('castle-selection-halo').getAttribute('visibility')==='visible','selected castle halo visible');
-  $('detail-open').click();await settle();check($('detail').open,'detail opens');check($('detail').querySelector('.guide-overview-photo'),'overview photograph area');const jumps=$('detail').querySelectorAll('.guide-purpose-grid button');check(jumps.length===6,'six detailed destinations');jumps[0].click();check($('detail').querySelector('.guide-nav [data-tab=traffic]').getAttribute('aria-selected')==='true','overview link goes to transport');$('detail').close();await settle();check(near(normal,zoom()),'detail close changed zoom');
+  $('detail-open').click();await settle();check($('detail').open,'detail opens');check($('detail').querySelector('.guide-overview-photo'),'overview photograph area');const jumps=$('detail').querySelectorAll('.guide-purpose-grid button');check(jumps.length===4&&[...jumps].map(x=>x.querySelector('strong')?.textContent).join('|')==='行き方|歴史を読む|写真・昔と今|訪問記録','four current detailed destinations');check(!!$('detail').querySelector('.visit-live-auto'),'live visit panel mounts on detail');jumps[0].click();check($('detail').querySelector('.guide-nav [data-tab=traffic]').getAttribute('aria-selected')==='true','overview link goes to transport');$('detail').close();await settle();check(near(normal,zoom()),'detail close changed zoom');
   const savedDaily=CASTLE_DAILY.detail;
   try{
    CASTLE_DAILY.detail=()=>{throw Error('intentional optional detail failure');};
