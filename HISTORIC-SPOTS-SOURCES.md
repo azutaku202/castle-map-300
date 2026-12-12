@@ -27,3 +27,7 @@ jp-municipal-heritage (kazuki-netizen), CC BY 4.0: https://github.com/kazuki-net
 新規 49 件（代表座標あり 6、位置未確認 43）、既存 ID を保持した検索語・史跡情報補完 11 件。古戦場は battle、政治事件・記念碑は historic として収録し、事件名・関係人物・時代・所在地・個別出典を記録。戦場の範囲と現代の代表地点・碑は区別。位置不明の地点は町中心や推測値で補わない。各地点の公開状況・現地交通は個別確認が必要。
 
 公式文化財・自治体・公式観光案内を優先し、一部は全国風景ガイド（https://view.ash.jp/inf/siro_kosen?f=l）または史跡・古戦場データベース（https://hosp.jp/japan-historic-sites/）を参考に、独自の短い説明を作成。既存の座標補完元（https://github.com/rtcode337/travel-log-data/blob/main/tourist/README.md、CC BY-SA 4.0 / CC0）から施設固有の代表座標のみ再利用。馬防柵は愛知県公表座標（https://www.pref.aichi.jp/shinshiroshitara/nature/geo/data/1-10_landform.html）。出典は各データに保持する。
+
+## 10.2.74 京都・関ヶ原の史跡座標補完
+
+前回49件のうち16件に公開資料の座標を補完し、新規20件を追加。今回シリーズ合計69件（代表位置あり42件、位置未確認27件）。寺田屋の既存登録にも石標座標を補完。京都市いしぶみデータベース（https://www2.city.kyoto.lg.jp/somu/rekishi/fm/ishibumi/）の世界測地系を十進度に換算。関ヶ原位置情報リスト2013年度（株式会社CCL 大垣支社、https://linkdata.org/work/rdf1s884i/SekigaharaLocationData.html 、CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ ）の所在地・代表座標を再利用。説明は独自に記述し、古戦場・記念碑・伝承地を区別。未確認位置に推定ピンを置かない。既存ID・訪問記録は維持。
