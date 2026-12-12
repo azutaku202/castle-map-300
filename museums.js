@@ -52,12 +52,13 @@ function detail(m){
  const guide=window.CASTLE_GUIDE,d=$('museum-detail'),root=$('museum-detail-body'),errors=[];$('museum-detail-name').textContent=m.name;root.replaceChildren();if(!d.open)d.showModal();d.scrollTop=0;guide.detailTask(errors,'読み上げ停止',()=>guide.stopStorySpeech());
  root.append(el('p',m.area+' ／ '+(isHistoric(m)?siteLabel(m):m.castles.length?'城郭関連資料館':'歴史資料・関連施設'),'museum-sub'));
  
+ guide.detailTask(errors,'概要',()=>guide.detailIntro(root,m,true));guide.detailTask(errors,'写真',()=>guide.detailPhoto(root,m));guide.detailTask(errors,'行き方',()=>guide.detailTravel(root,m,true));guide.detailTask(errors,'熊情報',()=>guide.detailBear(root,m,true));
+ guide.detailTask(errors,'関連教材',()=>window.CASTLE_HISTORY_LIBRARY?.mountRelated?.(root,m,isHistoric(m)?(siteCategory(m)==='battle'?'battle':'historic'):'museum'));
+ window.CASTLE_VISIT_LIVE?.mount(root,m,true,{visitOnly:true});
  const current=notices(m,today()),closed=activeClosure(m,today());
  if(closed||current.length){const box=el('section',undefined,'museum-notices');box.append(el('strong',closed?'休館・公開制限の案内':'期間限定のお知らせ'));if(m.closureOngoing)box.append(el('p','長期休館の案内あり。再開日は公式案内を確認。'));for(const t of current){box.append(el('p',t.text));const src=link('公式情報',t.source);if(src)box.append(src);}root.append(box);}
  else if((m.temporary||[]).some(t=>t.kind==='closure'&&t.precision!=='day'&&t.end<today()))root.append(el('p','以前の休館予定期間は過ぎています。再開状況は公式情報をご確認ください。','detail-note'));
  if(m.verification==='directory')root.append(el('p','公的台帳・公開資料に掲載された地点。一般公開・個別展示・利用条件は未確認。','museum-notices'));
- guide.detailTask(errors,'安全情報',()=>guide.detailSafety(root,m,true));guide.detailTask(errors,'写真',()=>guide.detailPhoto(root,m));guide.detailTask(errors,'概要',()=>guide.visitGuideCard(root,m,true,'quick'));
- guide.detailTask(errors,'関連教材',()=>window.CASTLE_HISTORY_LIBRARY?.mountRelated?.(root,m,isHistoric(m)?(siteCategory(m)==='battle'?'battle':'historic'):'museum'));
  const modes=[];if(!m.exhibits||m.verification==='directory')modes.push('overview','history','museum');if(!m.hours||!m.closed||!m.fee||!m.address)modes.push('traffic');if(modes.length)guide.visitFold(root,'追加資料・未確認情報',body=>window.CASTLE_WIKI_LIVE?.mountAutoReference?.(body,m,modes));
  const middle=el('details',null,'museum-level-group');middle.append(el('summary','中級者向け｜展示・現地・写真'));root.append(middle);
  guide.visitFold(middle,'展示・見どころ',body=>{
