@@ -153,7 +153,11 @@
  const el=(t,v)=>{const n=document.createElement(t);if(v!=null)n.textContent=v;return n;};
  const link=(root,t,url)=>{try{const u=new URL(url);if(u.protocol!=='https:'||u.username||u.password)return;const a=el('a',t);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';root.append(a);}catch{}};
  const online=()=>typeof navigator!=='undefined'&&navigator.onLine!==false&&!document.hidden&&window.CASTLE_INFO_SYNC?.policy(document.getElementById('info-sync-mode')?.value||'auto',navigator.onLine,navigator.connection||navigator.mozConnection||navigator.webkitConnection)==='allow';
- const fullNetwork=()=>{const n=navigator.connection||navigator.mozConnection||navigator.webkitConnection;return online()&&!n?.saveData&&n?.type!=='cellular'&&!['slow-2g','2g'].includes(n?.effectiveType)};
+ const fullNetwork=()=>{const n=navigator.connection||navigator.mozConnection||navigator.webkitConnection;return navigator.onLine!==false&&!document.hidden&&!n?.saveData&&!['slow-2g','2g'].includes(n?.effectiveType)};
+ const japanPoint=c=>point(c)&&c.group!==3&&c.region!=='eu'&&c.lat>=24&&c.lat<=46&&c.lon>=122&&c.lon<=150;
+ const prefectureNames='北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県'.split(' ');
+ function coverage(sources,c){const i=prefectureNames.indexOf(c.area);if(i<0)return [];const code=String(i+1).padStart(2,'0');return (sources||[]).filter(x=>x?.pref_code===code&&typeof x.label==='string'&&!/サル|イノシシ|シカ|猿|猪/.test(x.label));}
+ function checkBear(c){if(!japanPoint(c))return Promise.resolve();return Promise.allSettled([window.CASTLE_VISIT_GUIDE?.syncBearReports?.({visible:true}),bearGet()]);}
  async function json(url,max,timeout=18000){
   const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),timeout);
   try{const r=await fetch(url,{cache:'no-store',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer',signal:ctrl.signal});if(!r.ok||Number(r.headers.get('content-length'))>max)throw Error('HTTP '+r.status);let raw='';
@@ -193,18 +197,18 @@
  function jaFee(value){return String(value||'').replace(/\bJPY\b/g,'円').replace(/\bEUR\b/g,'ユーロ').replace(/\bGBP\b/g,'英ポンド').replace(/\bUSD\b/g,'米ドル');}
  function officialFacts(row){const result=[];for(const s of row?.sources||[]){if(!s.lastSuccess||!s.facts?.length||!s.kinds?.some(k=>['visit','museum','access'].includes(k)))continue;for(const f of s.facts){const hours=(f.hours||[]).map(x=>clean(x,100)).filter(Boolean);for(const spec of f.specs||[]){const d=[].concat(spec.dayOfWeek||[]).map(x=>clean(x,100).split('/').pop()).filter(Boolean);if(spec.opens&&spec.closes)hours.push(d.map(x=>({Monday:'月',Tuesday:'火',Wednesday:'水',Thursday:'木',Friday:'金',Saturday:'土',Sunday:'日'}[x]||x)).join('・')+' '+clean(spec.opens,30)+'〜'+clean(spec.closes,30)+(spec.validFrom?'（'+clean(spec.validFrom,20)+'〜'+clean(spec.validThrough,20)+'）':''));}
   if(hours.length)result.push({hours,source:s.url,success:s.lastSuccess,state:s.state});}}return result.slice(0,4);}
- function mount(root,c,facility=false){
+ function mount(root,c,facility=false,{bearOnly=false,visitOnly=false}={}){
   if(!root||!c?.name||root.querySelector('.visit-live-auto'))return;
-  const section=el('section');section.className='visit-live-auto guide-source-fold';section.append(el('h4','最新の見学情報（自動照合）'));const b=el('div'),v=el('div');section.append(b,v);root.append(section);
-  b.append(el('p','クマの周辺公開情報を確認中。'));v.append(el('p','公開時間・休館日・料金を確認中。'));
-  const alive=()=>section.isConnected;const paintBear=async()=>{try{const main=await window.CASTLE_VISIT_GUIDE?.syncBearReports?.({visible:true});if(!alive())return;b.replaceChildren();
+  const section=el('section');section.className='visit-live-auto guide-source-fold';if(!bearOnly)section.append(el('h4','最新の見学情報（自動照合）'));const b=el('div'),v=el('div');if(!visitOnly)section.append(b);if(!bearOnly)section.append(v);root.append(section);
+  const initial=window.CASTLE_VISIT_GUIDE?.bearStatus?.(c);if(initial)b.append(el('p',initial.label+'：'+initial.text));b.append(el('p','クマの周辺公開情報を確認中。'));v.append(el('p','公開時間・休館日・料金を確認中。'));
+  const alive=()=>section.isConnected;const paintBear=async()=>{try{const main=japanPoint(c)?await window.CASTLE_VISIT_GUIDE?.syncBearReports?.({visible:true}):null;if(!alive())return;b.replaceChildren();
    const current=window.CASTLE_VISIT_GUIDE?.bearStatus?.(c);b.append(el('strong','クマ出没情報（代表地点の約5km圏）'));if(current){b.append(el('p',current.label+'：'+current.text));if(current.checked)b.append(el('small','公式配信の取得日 '+current.checked+'／最新記録 '+(current.sourceLatest||'不明')));if(current.sources?.[0])link(b,'公式出典',current.sources[0]);}if(main?.status)b.append(el('small',main.status));
-   if(!/^(北海道|東京都|京都府|大阪府|.{1,4}県)$/.test(c.area||''))return;
+   if(!japanPoint(c)){b.append(el('p',!point(c)?'代表座標が未確認のため距離照合できません。':'日本国内向けAPIの対象外です。現地の公式情報をご確認ください。'));return;}
    const pending=el('p','追加の自治体公開情報を照合中。');b.append(pending);const x=await bearGet();if(!alive())return;pending.remove();
    if(!x.data){b.append(el('p','追加配信を取得できません。通信設定・公開範囲によっては確認できません。'));return;}
-   const near=nearby(x.data.rows,c);b.append(el('p','追加公開データ：'+x.data.generated.replace('T',' ')+' JST'+(x.checked?'':'（前回取得分）')+'／直近90日・約5km圏の掲載 '+near.length+'件'));
+   const near=nearby(x.data.rows,c),covered=coverage(x.data.sources,c);b.append(el('p','追加公開データ：'+x.data.generated.replace('T',' ')+' JST'+(x.checked?'':'（前回取得分）')+'／直近90日・約5km圏の掲載 '+near.length+'件'));if(covered.length){for(const z of covered)b.append(el('small',z.label+'：最新記録 '+(z.latest||'不明')+(z.status==='ok'?'':'（更新停止・遅延等あり）')));}else b.append(el('p','この都道府県の熊情報提供元は追加APIに確認できません。周辺の収録座標との照合結果だけを表示しています。'));
    for(const y of near.slice(0,5))b.append(el('p',y.date+' 約'+y.km.toFixed(1)+'km／'+y.credit));
-   if(!near.length)b.append(el('p','該当する掲載なし。未収録地域・未報告・更新遅れがあり、安全を保証しません。'));
+   if(!near.length)b.append(el('p',covered.length?'収録分に該当報告なし。未収録地域・未報告・更新遅れがあり、安全を保証しません。':'未収録地域のため出没有無は判定できません。'));
    link(b,'集約データの対象地域・更新状況',CREDIT);b.append(el('br'));link(b,'自治体ごとの利用条件・出典',LICENSES);
   }catch{if(alive())b.replaceChildren(el('p','クマ情報の自動取得に失敗。公式情報・保存済み案内を確認してください。'));}};
   const paintVisit=async()=>{try{const [row,osm]=await Promise.all([window.CASTLE_OFFLINE_RESEARCH?.get(c,facility,{fresh:true}).catch(()=>null),osmGet(c).catch(()=>null)]);if(!alive())return;v.replaceChildren();v.append(el('strong','公開時間・定休日・料金（取得候補）'));
@@ -213,7 +217,7 @@
    if(!facts.length&&!osm?.value)v.append(el('p','利用条件の一致する自動取得データなし。保存済み情報と公式案内をご確認ください。'));
    v.append(el('p','祝日・臨時休館・最終入場・年齢別料金は自動判定しません。'));if(c.official)link(v,'施設の公式案内',c.official);
   }catch{if(alive())v.replaceChildren(el('p','最新の利用条件を取得できませんでした。保存済み案内を確認してください。'));}};
-  queueMicrotask(()=>{if(!alive())return;paintBear();paintVisit();});
+  queueMicrotask(()=>{if(!alive())return;if(!visitOnly)paintBear();if(!bearOnly)paintVisit();});
  }
- window.CASTLE_VISIT_LIVE={mount,nearby,bearRows,osmMatch,officialFacts,jaHours,jaFee};
+ window.CASTLE_VISIT_LIVE={mount,checkBear,japanPoint,coverage,nearby,bearRows,osmMatch,officialFacts,jaHours,jaFee};
 })();
