@@ -604,7 +604,7 @@ function detailTravel(root,c,facility=false,select=null){
  section.append(facts);card?.querySelector('.visit-map-actions')?.remove();routeLinks(section,c);
  const updates=el('details',null,'visit-fold detail-live-visit'),body=el('div',null,'visit-fold-body');updates.append(el('summary','最新の公開時間・料金・休館日（自動照合）'),body);section.append(updates);
  window.CASTLE_VISIT_LIVE?.mount(body,c,facility,{visitOnly:true});
- if(select)section.append(button('詳しい交通・登城案内',()=>select('traffic'),'detail-secondary-action'));
+ if(select){const b=button('詳しい交通・登城案内',()=>select('traffic'));b.className='detail-secondary-action';section.append(b);}
  root.append(section);
 }
 function detailBear(root,c,facility=false){
