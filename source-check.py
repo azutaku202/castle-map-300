@@ -217,7 +217,7 @@ def run():
     for id,c in registry.items():
         links=[];discoveries=[];seen=set()
         for s in c['sources']:
-            x=index[s['url']];matched=[f for f in x.get('facts',[]) if norm(f['name']) in {norm(n) for n in s['facilities']}]
+            x=index[s['url']];matched=[f for f in x.get('facts',[]) if norm(f['name']) in {norm(n) for n in [c['name'],*s['facilities']]}]
             links.append({'url':s['url'],'kinds':s['kinds'],'state':x['state'],'checkedAt':x['checkedAt'],'lastSuccess':x.get('lastSuccess'),'changedAt':x.get('changedAt'),'lastModified':x.get('lastModified',''),'facts':matched})
             if c.get('needs',{}).get('walk',True):
                 for item in x.get('observed',{}).get('walking',[]):
