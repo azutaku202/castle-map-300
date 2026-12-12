@@ -5,7 +5,7 @@ const EXTRA_CATALOG=[...(window.CASTLE_PREMIUM_DATA||[]),...(window.CASTLE_DIREC
 const validExtra=c=>Number.isFinite(c.lat)&&Number.isFinite(c.lon);
 const EUROPE_LOCALITIES=["イニシュモア島","ウィンザー","ウォリック","エディンバラ","カーフィリー","カナーヴォン","コンウィ","ドーヴァー","ハーレック","ロンドン","ヨーク","フェラーラ","アンドリア","ナポリ","ヴェローナ","ローマ","イーモラ","ミラノ","サン・レーオ","アッシジ","ポルトヴェネレ","エルバ島ポルトフェッラーイオ","タリン","ハイデンライヒシュタイン","フォルヒテンシュタイン","ヴェルフェン","ザルツブルク","ラウンスドルフ","マーストリヒト","ナフプリオ周辺","ナフプリオ","ミキネス","ロドス島リンドス","ミストラ（スパルタ近郊）","ロドス島ロードス","パトモス島","ドゥブロヴニク","サンマリノ市","ヴェトー","ベリンツォーナ","マリエフレッド","グラナダ","コカ","シグエンサ","セゴビア","ベルモンテ（クエンカ県）","アビラ","コルドバ","トレド","スピシュスケー・ポドフラジエ","リュブリャナ","ベオグラード","プラハ","チェスキー・クルムロフ","ヘルシンゲル","ヒレレズ","アイゼナハ","コーブルク","ハイデルベルク","カウプ","ヴィーアシェム","ブラウバッハ","コッヘム","バート・ホンブルク","ニュルンベルク","ローテンブルク","イスタンブール","オスロ","ブダペスト","ヘルシンキ","アンジェ","アンボワーズ","ヴィトレ","レ・ザンドリ","シノン","タラスコン","マルセイユ沖イフ島","フジェール","モン・サン・ミシェル","エグ・モルト","カルカソンヌ","ヴィディン","ニャスヴィシュ","ディナン","ゲント","マルボルク","リスボン","シントラ","オビドス","バレッタ","リガ","ヴィリニュス","ファドゥーツ","フネドアラ","ブラン","ヴィアンデン","ルクセンブルク市","カザン","ヴェリーキー・ノヴゴロド","モスクワ"];
 const placeJP=c=>c.group===3?(EUROPE_LOCALITIES[c.id-201]||c.name):c.place;
-const VERSION='10.2.65';
+const VERSION='10.2.66';
 const mapInfoToggle=$('#map-info-toggle');
 mapInfoToggle.addEventListener('click',()=>{const expanded=$('#map-footer').classList.toggle('map-info-expanded');mapInfoToggle.setAttribute('aria-expanded',String(expanded));mapInfoToggle.textContent=expanded?'地図情報を閉じる':'地図情報';});
 const FEATURES={prefFill:'訪問済み都道府県を塗りつぶす',prefAuto:'城の訪問記録から都道府県を自動判定',accessInfo:'公式案内・交通評価を表示',accessColors:'アクセス評価でピンを色分け',cluster:'密集ピンをまとめる（全国表示は自動）',favoriteRings:'お気に入りを強調',rememberMap:'前回の地図位置を記憶',visitHistory:'再訪問・日付履歴',fieldInfo:'登城口・スタンプ・御城印情報',photos:'写真の縮小保存',historyMore:'歴史・文化財調査の案内',tripPlans:'旅行コース・予算・持ち物',extraStats:'訪問統計・カレンダー',record:'城巡り記録（御城印・スタンプ・メモ・予定）',nearby:'近くの名城（直線距離）',facilities:'関連資料館・博物館',materials:'歴史資料・発掘報告書',prep:'登城前の公式情報確認',journal:'達成率・記録一覧・訪問計画',largePins:'大きなピン',doubleZoom:'ダブルタップ・ダブルクリック拡大',countryBorders:'国境を表示',prefBorders:'都道府県境を表示',showScale:'縮尺を表示',visitColors:'訪問済みの色分け',directDetail:'城をタップして直接詳細を開く',hideFiltersFull:'全画面時は絞り込みボタンを省略',startFull:'起動時から全画面',hideSearchFull:'全画面時は検索欄も隠す',strongBorders:'境界線を濃くする',visitTicks:'訪問済みのチェックマーク',contrastMap:'海と陸の色をはっきりさせる',motionEffects:'アニメーション・御城印風の演出'};const PREF='shiro.archive.options.v4';let prefs={prefFill:true,prefAuto:true,accessInfo:true,accessColors:false,cluster:false,favoriteRings:true,rememberMap:true,visitHistory:true,fieldInfo:true,photos:false,historyMore:true,tripPlans:true,extraStats:true,record:true,nearby:true,facilities:true,materials:true,prep:true,journal:true,largePins:false,doubleZoom:true,countryBorders:true,prefBorders:true,showScale:true,visitColors:true,directDetail:false,hideFiltersFull:true,startFull:false,hideSearchFull:false,strongBorders:false,visitTicks:true,contrastMap:false,motionEffects:true};let filters={favorite:false,plan:false,noStamp:false,noGojoin:false,area:'',kind:'',access:''};let detailId=null;
@@ -749,7 +749,26 @@ function initModeHub($,clearGesture,dismissMapSearch,setMapTools){
   prep.addEventListener('change',summary);new MutationObserver(summary).observe($('#offline-photo-stop'),{attributes:true,attributeFilter:['hidden']});summary();
  }
 }
-initModeHub($,clearGesture,dismissMapSearch,setMapTools);
+function initCastleLevelPicker(){
+ const dlg=$('#castle-level-picker'),form=$('#castle-level-form'),api=window.CASTLE_GUIDE;
+ if(!dlg||!form||dlg.dataset.ready||!api?.getCastleLevelProfile)return;dlg.dataset.ready='1';
+ const names={beginner:'初心者',intermediate:'中級者',advanced:'上級者'};
+ const paint=()=>{const level=api.getCastleLevelProfile().level;for(const id of ['menu-level-current','settings-level-current'])$('#'+id).textContent=names[level]||names.beginner;};
+ const open=(startup=false)=>{
+  if(dlg.open)return;
+  const profile=api.getCastleLevelProfile();const level=Object.hasOwn(names,profile.level)?profile.level:'beginner';
+  for(const input of form.querySelectorAll('input[name="castle-level"]'))input.checked=input.value===level;
+  $('#castle-level-intro').textContent=startup?(profile.seenVersion?'アプリを更新しました。今後最初に表示するレベルを確認してください。':'最初に表示するレベルを選択してください。後からいつでも変更できます。'):'城を開いたときに最初に表示するレベルを選択します。';
+  form.querySelector('button[type="submit"]').textContent=startup?'保存して始める':'設定を保存';
+  dlg.showModal();
+ };
+ form.addEventListener('submit',e=>{e.preventDefault();const level=form.querySelector('input[name="castle-level"]:checked')?.value||'beginner';const ok=api.saveCastleLevelProfile(level,VERSION);paint();dlg.close();if(!ok)toast('端末への設定保存ができません。今回は選択したレベルを表示します。');});
+ dlg.addEventListener('cancel',e=>{e.preventDefault();form.requestSubmit();});
+ for(const id of ['menu-level-change','settings-level-change'])$('#'+id).addEventListener('click',()=>open(false));
+ $('#mode-legal-open').addEventListener('click',()=>{$('#settings').click();$('#legal-information').scrollIntoView({block:'start'});});
+ paint();if(api.getCastleLevelProfile().seenVersion!==VERSION)open(true);
+}
+initModeHub($,clearGesture,dismissMapSearch,setMapTools);initCastleLevelPicker();
 })();
 
 /* Bundled history library: keep legacy updater's 64-file compatibility. */
