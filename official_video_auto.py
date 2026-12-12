@@ -62,7 +62,7 @@ class Links(html.parser.HTMLParser):
         self.base=base;self.current=None;self.videos=[];self.channels=set();self.pages=[];self.skip=0
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
-        if tag in ('script','style','nav','header','footer'):self.skip+=1
+        if tag in ('script','style'):self.skip+=1
         if self.skip:return
         if tag=='a':
             self.current=[urllib.parse.urljoin(self.base,a.get('href') or ''),[a.get('title') or '']]
@@ -73,22 +73,22 @@ class Links(html.parser.HTMLParser):
     def handle_data(self,data):
         if self.current is not None and not self.skip:self.current[1].append(data)
     def handle_endtag(self,tag):
-        if tag in ('script','style','nav','header','footer'):self.skip=max(0,self.skip-1)
+        if tag in ('script','style'):self.skip=max(0,self.skip-1)
         if tag!='a' or self.current is None:return
         url,parts=self.current;self.current=None
         label=' '.join(' '.join(parts).split())[:220]
         v=youtube(url);ch=channel(url)
         if v:self.videos.append({'id':v,'label':label,'embedded':False})
-        elif ch:self.channels.add(ch)
+        elif ch and re.search(r'公式|official',label,re.I):self.channels.add(ch)
         elif label and VIDEO_PAGE.search(label) and official(url) and urllib.parse.urlsplit(url).hostname==urllib.parse.urlsplit(self.base).hostname:
             self.pages.append({'url':url.split('#')[0],'label':label})
     def handle_startendtag(self,tag,attrs):
         self.handle_starttag(tag,attrs);self.handle_endtag(tag)
 
-def extract(html,source):
+def extract(html,source,title=''):
     if not official(source):return {}
     p=Links(source);p.feed(html)
-    return {'source':source,'videos':p.videos[:100],'channels':sorted(p.channels)[:40],'pages':p.pages[:20]}
+    return {'source':source,'title':title[:220],'videos':p.videos[:100],'channels':sorted(p.channels)[:40],'pages':p.pages[:20]}
 
 def matches(site,title):
     n=norm(site.get('name'))
@@ -148,13 +148,13 @@ def site_rows(sites,index,previous,fetch_meta=metadata):
             if not official(data.get('source','')):continue
             if row.get('state')!='unavailable' and row.get('lastSuccess'):successful.add(url)
             for v in data.get('videos',[]):
-                if not VIDEO_ID.fullmatch(str(v.get('id',''))) or not matches(site,v.get('label','')):continue
+                if not VIDEO_ID.fullmatch(str(v.get('id',''))) or not (matches(site,v.get('label','')) or matches(site,data.get('title',''))):continue
                 candidates.setdefault(v['id'],(url,data,v,row))
         if successful:checked+=1
         out=[]
         for vid,(url,data,v,row) in sorted(candidates.items(),key=lambda p:(p[0] in prior,p[0])):
             before=prior.get(vid)
-            if before and before.get('source')==data['source'] and before.get('checkedAt','')>=stamp()[:10] and before.get('basis')!='site-link':
+            if before and before.get('source')==data['source'] and before.get('verifiedAt','')>=stamp()[:10] and before.get('basis')!='site-link':
                 out.append(before);continue
             if vid not in memo and budget>0:
                 budget-=1;memo[vid]=fetch_meta(vid)
@@ -164,10 +164,11 @@ def site_rows(sites,index,previous,fetch_meta=metadata):
             # claim that the video is playable or uploaded by the authority.
             if not meta and before and before.get('source')==data['source']:
                 out.append(before);continue
+            if not meta and not matches(site,v.get('label','')):continue
             verified=bool(meta and meta.get('channel') and meta['channel'] in data.get('channels',[]))
             out.append({'id':vid,'title':meta['title'] if meta else v['label'],'source':data['source'],'author':meta.get('author','') if meta else '',
-                        'officialUploader':verified,'embeddable':bool(meta and meta.get('embeddable') or v.get('embedded')),
-                        'basis':meta['basis'] if meta else 'site-link','checkedAt':row.get('lastSuccess') or stamp()})
+                        'officialUploader':verified,'embeddable':bool(meta and meta.get('embeddable') or (not meta and v.get('embedded'))),
+                        'basis':meta['basis'] if meta else 'site-link','checkedAt':row.get('lastSuccess') or stamp(),'verifiedAt':stamp() if meta else ''})
         # Preserve previous results only when their source could not be read,
         # not when a successful source has removed the link.
         for vid,before in prior.items():
