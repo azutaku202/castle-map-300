@@ -9,3 +9,6 @@ Run node related-videos-regression.cjs, existing UI regression tests (update int
 The detail-screen safety hook mounts a live visit panel. It requests the existing official bear feed and, where network policy permits, the license-attributed Japan Wildlife Sightings dataset; checks recent reports within 5 km; and never infers safety from missing reports. The official information pack prefers a fresh manifest/shard on visible demand and OSM supplies clearly labeled, exact-name, nearby opening_hours/fee/charge candidates with source and timestamp. No secret API key; no automatic claim of holiday closures or price eligibility; no publication. Nine pure data-matching checks executed in JS, all changed JS parsed and hashes updated. Browser and network tests remain required; video completeness is still pending.
 
 Video supplement: 20 publisher-listed videos added; name/region match or individual person match only. 215 / 8810 rows, 352 assignments. 8595 unmatched. 9 targeted checks passed; actual playback unverified. --release intentionally blocks incomplete release.
+
+## 日本語優先の移行
+日本語で公開された動画を優先し、埋め込みの日本語UI・字幕言語設定を指定する。会津若松城・山形城の個別解説を追加。欧州の13城は公開された章の開始・終了時刻に限定し、概要紹介だけの項目を専用教材として数えない。全8,810行のうち候補232行（うち概要章のみ13行、専用動画候補219行）、未完成8,591行。related-videos-review-queue.json は地域・名称ごとに重複を整理した8,437調査タスク。検索語だけでは完成扱いにしない。公開時間・休館日・通貨表記は日本語化し、複雑な地図ルールは原文を併記する。動画音声・字幕・通信の実機確認は未実施。
