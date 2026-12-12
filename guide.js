@@ -682,7 +682,7 @@ function mapGuide(root,c,facility=false){
  if(!window.CASTLE_OFFLINE_DETAIL?.preview?.(nearby,c)){note(nearby,'この地点を含む詳細地図は未保存です。地図設定で周辺を保存すると、道路・鉄道・建物などをオフラインで表示できます。');}
  routeLinks(root,c);
 }
-function directorySights(root,c){detailIntro(root,c);detailPhoto(root,c);detailTravel(root,c);detailBear(root,c);window.CASTLE_HISTORY_LIBRARY?.mountRelated?.(root,c,'castle');const other=el('section',null,'detail-priority-card detail-other');other.append(el('h3','その他の情報'));root.append(other);window.CASTLE_VISIT_LIVE?.mount(other,c,false,{visitOnly:true});root=other;visitFold(root,'追加資料・情報の確認',body=>autoMissingReference(body,c,'overview'));visitFold(root,'行き方・公開範囲・見学の詳細',body=>visitGuideCard(body,c));visitFold(root,'案内図・地図',body=>mapGuide(body,c));visitFold(root,'写真・歴史・見どころ',body=>{editorialLead(body,c,null);storyCard(body,c);sightPanel(body,c);editorialDiagram(body,c);});const box=el('details',null,'guide-source-fold'),target=el('div');box.append(el('summary','昔と今の画像・関連資料（保存済み・オンライン）'),target);box.addEventListener('toggle',()=>{if(box.open){target.replaceChildren();window.CASTLE_WIKI_LIVE?.mount(target,c,'photos')}else{window.CASTLE_WIKI_LIVE?.stop(target);target.replaceChildren()}});root.append(box);}
+function directorySights(root,c){detailIntro(root,c);detailPhoto(root,c);detailTravel(root,c);detailBear(root,c);window.CASTLE_HISTORY_LIBRARY?.mountRelated?.(root,c,'castle');const other=el('section',null,'detail-priority-card detail-other');other.append(el('h3','その他の情報'));root.append(other);window.CASTLE_VISIT_LIVE?.mount(other,c,false,{visitOnly:true});root=other;eagerMissingReference(root,c,'overview','追加資料・情報の確認');visitFold(root,'行き方・公開範囲・見学の詳細',body=>visitGuideCard(body,c));visitFold(root,'案内図・地図',body=>mapGuide(body,c));visitFold(root,'写真・歴史・見どころ',body=>{editorialLead(body,c,null);storyCard(body,c);sightPanel(body,c);editorialDiagram(body,c);});const box=el('details',null,'guide-source-fold'),target=el('div');box.append(el('summary','昔と今の画像・関連資料（保存済み・オンライン）'),target);box.addEventListener('toggle',()=>{if(box.open){target.replaceChildren();window.CASTLE_WIKI_LIVE?.mount(target,c,'photos')}else{window.CASTLE_WIKI_LIVE?.stop(target);target.replaceChildren()}});root.append(box);}
 const renderers={overview,intermediate,advanced,traffic,museum,hist,sights,mapguide:(root,c)=>mapGuide(root,c)};
 const guideStates=new WeakMap();
 const guideTabs=[['overview','初心者'],['traffic','中級者'],['hist','上級者'],['record','記録']];
@@ -705,6 +705,7 @@ function missingReferenceModes(c,key){
  if(key==='sights')return sightsMissing?['sights']:[];
  return [];
 }
+function eagerMissingReference(panel,c,key,label='追加資料・未確認情報'){const fold=el('details',null,'visit-fold'),body=el('div',null,'visit-fold-body');fold.append(el('summary',label),body);panel.append(fold);autoMissingReference(body,c,key);}
 function autoMissingReference(panel,c,key){const modes=missingReferenceModes(c,key);if(!modes.length)return;
  const root=el('section',null,'guide-auto-reference');panel.append(root);window.CASTLE_WIKI_LIVE?.mountAutoReference?.(root,c,modes);
  if((modes.includes('traffic')||modes.includes('museum'))&&window.CASTLE_SOURCE_REFRESH?.mountVisible){const sources=el('section',null,'source-visible-auto');panel.append(sources);window.CASTLE_SOURCE_REFRESH.mountVisible(sources,c,key==='overview'?'overview':key);}
@@ -770,7 +771,7 @@ function mount(c,extra=false,keepTab=false){
    const errors=[];
    const rendered=detailTask(errors,'詳細タブ',()=>renderers[key](panel,c,select));
    if(!rendered){panel.replaceChildren();panel.append(el('h3',c.name,'guide-section-heading'));detailTask(errors,'地図へのリンク',()=>routeLinks(panel,c));}
-   if(['overview','hist','traffic','museum','sights'].includes(key)&&missingReferenceModes(c,key).length)detailTask(errors,'不足情報の補完',()=>visitFold(panel,'追加資料・未確認情報',target=>autoMissingReference(target,c,key)));
+   if(['overview','hist','traffic','museum','sights'].includes(key)&&missingReferenceModes(c,key).length)detailTask(errors,'不足情報の補完',()=>eagerMissingReference(panel,c,key));
    if(['hist','traffic','museum'].includes(key))detailTask(errors,'追加資料',()=>optionalWiki(state,c,key));
    if(key==='hist')detailTask(errors,'関連動画',()=>window.CASTLE_HISTORY_LIBRARY?.mountRelated?.(panel,c,'castle'));
    if(key==='traffic')detailTask(errors,'安全・保存資料',()=>visitFold(panel,'安全情報・保存済みの調査資料',target=>{sharedVisit(target,c,false,false);}));
