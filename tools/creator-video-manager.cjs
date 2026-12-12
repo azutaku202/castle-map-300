@@ -102,6 +102,18 @@ function summarize(api,prior){
 function chapters(s){const out=[];for(const l of String(s||"").split(/\r?\n/)){const m=l.match(/^\s*(?:(\d{1,2}):)?(\d{1,2}):(\d{2})\s*[-–—：]?\s+(.{2,160})$/);if(!m)continue;const start=(+m[1]||0)*3600+Number(m[2])*60+Number(m[3]);if(+m[2]>=60||+m[3]>=60||start>86400||out.length&&start<=out.at(-1).start)continue;out.push({start,title:m[4].trim()});}return out.map((x,i)=>({...x,end:out[i+1]?.start??null}));}
 function metadata(v){const s=v?.snippet||{},d=v?.contentDetails||{},st=v?.status||{},r=d.regionRestriction||{};const jp=(!Array.isArray(r.allowed)||r.allowed.includes("JP"))&&(!Array.isArray(r.blocked)||!r.blocked.includes("JP"));const ja=/^ja(?:-|$)/i.test(s.defaultAudioLanguage||"")||/^ja(?:-|$)/i.test(s.defaultLanguage||"")||/[\u3040-\u30ff]/.test(s.title||"");return{id:v.id,title:s.title||"",channel:s.channelTitle||"",channelId:s.channelId||"",public:st.privacyStatus==="public",embeddable:st.embeddable===true,jpAvailable:jp,languageHint:ja?"日本語候補":"言語未確認",audioLanguage:s.defaultAudioLanguage||"",description:String(s.description||"").slice(0,5000),chapters:chapters(s.description),checkedAt:new Date().toISOString()};}
 function rank(m,t,channels=[]){const why=[];let score=0;if(!m.public||!m.embeddable||!m.jpAvailable)return{score:-1,why:["公開・埋込・国内視聴条件外"]};if(m.languageHint==="日本語候補"){score+=25;why.push("日本語メタデータ候補");}const n=name(t.name);if(n&&name(m.title).includes(n)){score+=45;why.push("タイトルに地点名");}if(t.area&&norm(m.title+" "+m.description).includes(norm(t.area))){score+=15;why.push("地域名一致");}const ch=m.chapters.filter(x=>n&&name(x.title).includes(n));if(ch.length){score+=35;why.push("地点名を含む公開章");}if(channels.includes(m.channelId)){score+=20;why.push("指定チャンネル");}if(partial(m.title)){score-=20;why.push("前後編・時期照合が必要");}if(!n||!name(m.title).includes(n)&&!ch.length){score-=25;why.push("城固有の主題は未確認");}return{score:Math.max(0,score),why};}
+// Index task names once and reverse-match channel metadata. A hit is NOT approval.
+function matchInventory(q,items,channels=[],maxPerTask=12){
+ const grams=new Map(),byTask=new Map(),names=q.tasks.map(t=>name(t.name));
+ for(let i=0;i<names.length;i++){const n=names[i];if(n.length<2)continue;const k=n.slice(0,2);if(!grams.has(k))grams.set(k,[]);grams.get(k).push(i);}
+ for(const m of items){
+  if(!idOK(m.id)||!m.public||!m.embeddable||!m.jpAvailable)continue;
+  const texts=[name(m.title),...m.chapters.map(x=>name(x.title))],hits=new Set();
+  for(const t of texts)for(let j=0;j<t.length-1;j++)for(const i of grams.get(t.slice(j,j+2))||[])if(t.includes(names[i]))hits.add(i);
+  for(const i of hits){const task=q.tasks[i],v={...m,...rank(m,task,channels)};if(v.score<0)continue;const list=byTask.get(i)||[];if(list.some(x=>x.id===m.id))continue;list.push(v);list.sort((a,b)=>b.score-a.score||a.id.localeCompare(b.id));if(list.length>maxPerTask)list.length=maxPerTask;byTask.set(i,list);}
+ }
+ return [...byTask.entries()].sort((a,b)=>a[0]-b[0]).map(([i,candidates])=>({task:q.tasks[i],candidates}));
+}
 function regression(s,count){s=s.replace(/assert\.equal\(a\.records\(\)\.length,\d+\);/,"assert.equal(a.records().length,"+count+");").replace(',[{"name":"架空の城","area":"岐阜県","history":"織田信長が攻めたと伝わる。"},"castle","R61cuTNZcbM"]',"");if(!s.includes("CREATOR_RELEVANCE_TEST"))s+=`\n// CREATOR_RELEVANCE_TEST\nassert(!a.resolve({name:"架空の城",area:"岐阜県",history:"織田信長が攻めたと伝わる。"}).some(v=>v.id==="R61cuTNZcbM"));\nassert(!a.resolve({name:"江戸城",area:"東京都"}).some(v=>v.id==="Hk-hORWL3F4"));\nassert(!a.resolve({name:"駿府城",area:"静岡県"}).some(v=>v.id==="Hk-hORWL3F4"));\nassert(a.resolve({name:"徳川家康"},"person").some(v=>v.id==="Hk-hORWL3F4"));\n`;return s;}
 function build(read,evaluate,hash,bytes,batch,next){
  const src=read("related-videos.js"),old=load(read,evaluate,src).audit(true),r=validate(tighten(src),old,batch);if(!r.ok)return{...r,changes:{}};
@@ -120,17 +132,53 @@ function selftest(){
  const direct=run([row]);ok(direct.ok&&direct.accepted.length===1,"valid direct: "+JSON.stringify(direct.errors));ok(!run([{...row,area:"大阪府"}]).ok,"area");ok(!run([{...row,recordId:"40"}]).ok,"id");ok(run([{...row,decision:"pending"}]).pending.length===1,"pending");ok(!run([{...row,language:"ja-audio"}]).ok,"audio");ok(!run([{...row,title:"徳川家康 前編"}]).ok,"partial");
  const p={...row,title:"徳川家康の生涯 前編",videoEvidence:"徳川家康の生涯前編1543年から1582年",relation:"person",subject:"徳川家康",role:"城主",videoPeriod:[1543,1582],sitePeriod:[1590,1616],start:0,chapterTitle:"徳川家康",historyEvidence:"1590年に徳川家康が江戸城に入城"};
  ok(!run([p]).ok,"Edo early Ieyasu");ok(!run([{...p,role:"不明",videoPeriod:[1590,1616]}]).ok,"role");ok(run([{...p,title:"徳川家康 後編",videoEvidence:"徳川家康1590年入府以降を解説",videoPeriod:[1590,1616]}]).ok,"confirmed period");ok(!run([row,row]).ok,"duplicate");ok(run([row,{...row,videoId:"01234567890",recordId:"unknown"}]).source===src,"all or nothing");ok(!run([{...row,reviewBasis:"api-metadata"}]).ok,"API");ok(!run([{...row,reviewBasis:"chapter",start:100,end:10,chapterTitle:"江戸城"}]).ok,"chapter");
- const m=metadata({id:"abcdefghijk",snippet:{title:"江戸城を学ぶ",description:"0:00 江戸城\n1:23 天下普請",defaultAudioLanguage:"ja"},status:{privacyStatus:"public",embeddable:true},contentDetails:{regionRestriction:{blocked:["JP"]}}});ok(!m.jpAvailable&&rank(m,gs[0].matches[0]).score===-1,"region");ok(m.chapters[0].end===83,"chapter parsing");return n;
+ const m=metadata({id:"abcdefghijk",snippet:{title:"江戸城を学ぶ",description:"0:00 江戸城\n1:23 天下普請",defaultAudioLanguage:"ja"},status:{privacyStatus:"public",embeddable:true},contentDetails:{regionRestriction:{blocked:["JP"]}}});ok(!m.jpAvailable&&rank(m,gs[0].matches[0]).score===-1,"region");ok(m.chapters[0].end===83,"chapter parsing");const q={tasks:[{name:"江戸城",area:"東京都"},{name:"山中城",area:"静岡県"},{name:"家康",area:""}]};const hits=matchInventory(q,[{...m,jpAvailable:true,title:"江戸城を学ぶ",chapters:[]},{...m,jpAvailable:false,title:"山中城",chapters:[]}]);ok(hits.length===1&&hits[0].task.name==="江戸城","reverse index");ok(matchInventory(q,[{...m,jpAvailable:true,title:"歴史散歩",chapters:[{start:80,title:"山中城",end:120}]}]).some(x=>x.task.name==="山中城"),"chapter reverse index");return n;
 }
 async function cli(){
  const fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto"),vm=require("node:vm"),cp=require("node:child_process");
  const args=process.argv.slice(2),cmd=args.shift()||"help",opt={};for(let i=0;i<args.length;i++){const k=args[i];check(k.startsWith("--")&&args[i+1]&&!args[i+1].startsWith("--"),"引数は --名前 値");opt[k.slice(2)]=args[++i];}
- if(cmd==="help"){console.log("node tools/creator-video-manager.cjs selftest | queue | discover | review | build | apply\n--root リポジトリ --work 作業先 --limit 件数 --offset 開始位置 --channel UC... --batch 承認JSON --version 新版 --confirm plan SHA256\nYouTube検索のみ YOUTUBE_API_KEY が必要。buildはステージング、applyはローカル更新。GitHubへpushしない。");return;}
+ if(cmd==="help"){console.log("node tools/creator-video-manager.cjs selftest | queue | inventory | discover | template | validate | review | build | apply\n--root リポジトリ --work 作業先 --limit 件数 --offset 開始位置 --channel UC... --batch 承認JSON --version 新版 --confirm plan SHA256\nYouTube検索のみ YOUTUBE_API_KEY が必要。buildはステージング、applyはローカル更新。GitHubへpushしない。");return;}
  if(cmd==="selftest"){console.log("PASS "+selftest()+" checks");return;}
  const root=path.resolve(opt.root||path.join(__dirname,"..")),git=cp.spawnSync("git",["-C",root,"rev-parse","--absolute-git-dir"],{encoding:"utf8"});check(git.status===0,"Git作業コピーで実行してください");
  const work=path.resolve(opt.work||path.join(git.stdout.trim(),"creator-video"));check(work!==root&&!FILES.some(n=>path.resolve(root,n)===work),"作業先不正");fs.mkdirSync(work,{recursive:true,mode:0o700});
  const read=n=>fs.readFileSync(path.join(root,n),"utf8"),evaluate=(s,w)=>vm.runInNewContext(s,{window:w},{timeout:30000}),hash=s=>crypto.createHash("sha256").update(s).digest("hex"),local=n=>path.join(work,n),put=(n,v)=>fs.writeFileSync(local(n),typeof v==="string"?v:json(v),{mode:0o600}),get=n=>JSON.parse(fs.readFileSync(local(n),"utf8")),src=()=>read("related-videos.js"),audit=()=>load(read,evaluate,tighten(src())).audit(true);
  if(cmd==="queue"){const q=queue(audit());put("queue.json",q);console.log(q.totalRows+" 台帳行 / "+q.uniqueTasks+" 調査タスク: "+local("queue.json"));return;}
+ if(cmd==="inventory"){
+  const apiKey=process.env.YOUTUBE_API_KEY;check(apiKey,"環境変数 YOUTUBE_API_KEY が必要");
+  const sources=(opt.channel||"").split(",").map(x=>x.trim()).filter(Boolean);check(sources.length>=1&&sources.length<=20&&sources.every(x=>/^UC[A-Za-z0-9_-]{22}$/.test(x)||/^@[\p{L}\p{N}_.-]{3,100}$/u.test(x)),"--channel に実際のチャンネルIDまたは @ハンドルを指定");
+  const pages=Number(opt.pages||20);check(Number.isInteger(pages)&&pages>=1&&pages<=100,"--pages は1～100（1ページ最大50本）");
+  const q=fs.existsSync(local("queue.json"))?get("queue.json"):queue(audit());
+  const stateName="channel-inventory.json";let state={schema:1,checkedAt:new Date().toISOString(),channels:{},videos:{}};
+  if(fs.existsSync(local(stateName))){const old=get(stateName);if(old.schema===1&&Date.now()-Date.parse(old.checkedAt)<86400000)state=old;}
+  let calls=0,pageCalls=0,detailCalls=0,failed=null;
+  async function api(endpoint,params){const url=new URL("https://www.googleapis.com/youtube/v3/"+endpoint);for(const [k,v] of Object.entries(params))url.searchParams.set(k,String(v));url.searchParams.set("key",apiKey);calls++;let res;try{res=await fetch(url,{signal:AbortSignal.timeout(20000),redirect:"error"});}catch{throw Error("YouTube API 通信失敗");}if(!res.ok)throw Error("YouTube API HTTP "+res.status);const j=await res.json();check(Array.isArray(j.items),"API応答不正");return j;}
+  const selected=[];
+  try{
+   for(const source of sources){
+    const j=await api("channels",{part:"snippet,contentDetails",...(/^UC/.test(source)?{id:source}:{forHandle:source})});
+    check(j.items.length===1,"チャンネルの一意な照合に失敗: "+source);const c=j.items[0],playlist=c.contentDetails?.relatedPlaylists?.uploads;
+    check(/^UC[A-Za-z0-9_-]{22}$/.test(c.id)&&typeof playlist==="string"&&playlist.length>3,"アップロード一覧が見つからない");
+    const entry=state.channels[c.id]||{title:c.snippet?.title||source,playlist,next:null,done:false,ids:[]};
+    check(entry.playlist===playlist,"チャンネル一覧IDが変化しました。キャッシュを再生成してください");selected.push(c.id);state.channels[c.id]=entry;
+    while(!entry.done&&pageCalls<pages){const resp=await api("playlistItems",{part:"contentDetails",playlistId:playlist,maxResults:50,...(entry.next?{pageToken:entry.next}:{})});pageCalls++;const ids=resp.items.map(x=>x.contentDetails?.videoId).filter(idOK);entry.ids=[...new Set([...entry.ids,...ids])];entry.next=resp.nextPageToken||null;entry.done=!entry.next;put(stateName,state);}
+   }
+   const ids=[...new Set(selected.flatMap(id=>state.channels[id].ids))].filter(id=>!state.videos[id]||Date.now()-Date.parse(state.videos[id].checkedAt)>86400000);
+   for(let i=0;i<ids.length;i+=50){const j=await api("videos",{part:"snippet,contentDetails,status",id:ids.slice(i,i+50).join(",")});detailCalls++;for(const v of j.items)if(idOK(v.id)&&selected.includes(v.snippet?.channelId))state.videos[v.id]=metadata(v);put(stateName,state);}
+  }catch(e){failed=e.message;}
+  const items=Object.values(state.videos).filter(m=>selected.includes(m.channelId)&&Date.now()-Date.parse(m.checkedAt)<=86400000);
+  const results=matchInventory(q,items,selected);
+  put(stateName,state);put("candidates.json",{schema:2,checkedAt:new Date().toISOString(),inventory:true,channels:selected.map(id=>({id,title:state.channels[id]?.title,done:!!state.channels[id]?.done,ids:state.channels[id]?.ids.length||0})),failed,results});
+  console.log(JSON.stringify({videos:items.length,matchedTasks:results.length,links:results.reduce((n,x)=>n+x.candidates.length,0),calls,pageCalls,detailCalls,failed,path:local("candidates.json"),complete:selected.length===sources.length&&selected.every(id=>state.channels[id]?.done)&&!failed},null,2));if(failed)process.exitCode=1;return;
+ }
+ if(cmd==="template"){
+  const q=fs.existsSync(local("queue.json"))?get("queue.json"):queue(audit());const limit=Number(opt.limit||100),offset=Number(opt.offset||0);check(Number.isInteger(limit)&&limit>=1&&limit<=5000&&Number.isInteger(offset)&&offset>=0,"--limit 1～5000 / offset 0以上");
+  const items=q.tasks.slice(offset,offset+limit).map(t=>({...t.rows[0],decision:"pending",videoId:"",title:"",provider:"",source:"",language:"ja-published",languageEvidence:"",reviewBasis:"description",videoEvidence:"",relation:"site",reason:"",historySource:"",historyEvidence:"",subject:"",role:"",sitePeriod:null,videoPeriod:null}));
+  put("manual-template.json",{schema:2,providers:{},items});console.log(local("manual-template.json"));return;
+ }
+ if(cmd==="validate"){
+  check(opt.batch,"--batch が必要");const batch=JSON.parse(fs.readFileSync(path.resolve(opt.batch),"utf8")),result=validate(tighten(src()),audit(),batch);
+  put("validation.json",{ok:result.ok,errors:result.errors,pending:result.pending,accepted:result.accepted,duplicates:result.duplicates});console.log(JSON.stringify({ok:result.ok,errors:result.errors.length,pending:result.pending.length,accepted:result.accepted.length,duplicates:result.duplicates.length,path:local("validation.json")},null,2));if(!result.ok)process.exitCode=1;return;
+ }
  if(cmd==="discover"){
   const apiKey=process.env.YOUTUBE_API_KEY;check(apiKey,"環境変数 YOUTUBE_API_KEY が必要");
   const q=fs.existsSync(local("queue.json"))?get("queue.json"):queue(audit());const limit=Number(opt.limit||20),offset=Number(opt.offset||0);check(Number.isInteger(limit)&&limit>=1&&limit<=100&&Number.isInteger(offset)&&offset>=0,"limit 1～100 / offset 0以上");
@@ -180,6 +228,6 @@ for(const r of p.input.results){const s=el("section"),t=r.task,search=[t.name,t.
 d.getElementById("filter").oninput=e=>{const q=e.target.value.toLowerCase().trim();for(const x of cards)x.s.hidden=!x.text.includes(q);};
 d.getElementById("export").onclick=()=>{const blob=new Blob([JSON.stringify({schema:2,items:[...approved.values()]},null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=el("a");a.href=url;a.download="approved-videos.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};stats();
 }
-module.exports={DATA,FILES,registry,tighten,load,queue,validate,summarize,chapters,metadata,rank,build,selftest};
+module.exports={DATA,FILES,registry,tighten,load,queue,validate,summarize,chapters,metadata,rank,matchInventory,build,selftest};
 if(require.main===module)cli().catch(e=>{console.error(e.message);process.exitCode=1;});
 })(require,module,__dirname);
