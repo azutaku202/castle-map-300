@@ -389,3 +389,50 @@
 
 /* Primary visit details in reading order. */
 .detail-priority-card{min-width:0;border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 12px;background:var(--surface,var(--paper));overflow-wrap:anywhere}.detail-priority-card>h3{font-size:17px;margin:0 0 8px}.detail-intro>p{margin:0;font-size:15px;line-height:1.7}.detail-photo-card .detail-hero-photo{margin:0}.detail-travel .visit-guide-card{margin:0 0 10px}.detail-bear .visit-live-auto{margin:0;padding:0;border:0}.detail-bear .visit-live-auto p{margin:5px 0;line-height:1.5}.detail-bear .visit-live-auto small{display:block;color:var(--muted);font-size:12px}.detail-other .guide-purpose-grid{margin-top:12px}
+
+/* Readable detail reader: mobile first, full source text remains available. */
+.detail-priority-card,.related-youtube.detail-priority-card{padding:15px;margin:0 0 14px;border:1px solid var(--line);border-radius:13px;color:var(--text);background:var(--surface,var(--paper));box-shadow:0 1px 2px #00000008}
+.detail-priority-card>h3,.detail-travel .visit-guide-card>h3{font-size:18px;line-height:1.45;margin:0 0 10px;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.detail-intro>p,.detail-priority-card .visit-fold-body>p{font-size:15px;line-height:1.85;white-space:pre-line;overflow-wrap:anywhere}
+.detail-priority-card .guide-note,.detail-priority-card .detail-note{font-size:12px;line-height:1.6;color:var(--muted)}
+.detail-photo-card .ed-photo-preview,.detail-photo-card .wiki-photo{margin:0;border:0;padding:0;background:transparent}
+.detail-photo-card .wiki-photo img{max-height:min(42dvh,420px);width:100%;object-fit:contain;border-radius:8px}
+.detail-photo-card .wiki-photo figcaption{padding:8px 2px;font-size:12px;line-height:1.5}
+.detail-travel .visit-guide-card{padding:0;margin:0 0 12px;border:0;background:transparent;box-shadow:none}
+.detail-travel .visit-route{padding:10px;border-radius:9px;margin:6px 0}
+.detail-travel .visit-route-steps li{grid-template-columns:minmax(48px,auto) minmax(0,1fr) auto;gap:7px}
+.detail-travel .visit-route-dest{min-width:0}
+.detail-travel .visit-route-minutes{font-variant-numeric:tabular-nums;white-space:nowrap}
+.detail-priority-card .detail-visit-facts{margin:10px 0!important;border-radius:9px!important}
+.detail-visit-facts .guide-field{display:grid;grid-template-columns:minmax(72px,28%) minmax(0,1fr);gap:10px;align-items:start;padding:9px 10px}
+.detail-visit-facts dt{font-size:12px;line-height:1.6;color:var(--muted);font-weight:600}
+.detail-visit-facts dd{margin:0;font-size:14px;line-height:1.6;white-space:pre-line}
+.detail-travel .guide-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.detail-travel .guide-actions a{display:flex;min-height:44px;align-items:center;justify-content:center;text-align:center;padding:8px;box-sizing:border-box;border:1px solid var(--line);border-radius:9px;font-weight:700}
+.detail-travel .detail-secondary-action{width:100%;min-height:44px}
+.detail-bear .visit-live-auto strong{display:block;font-size:13px;line-height:1.6;color:var(--text)}
+.detail-bear .visit-live-auto p{font-size:14px;line-height:1.7}
+.detail-bear .visit-live-auto a{display:inline-block;font-size:12px;padding:5px 0;line-height:1.6}
+.detail-priority-card .visit-fold,.related-youtube-more,.related-video-evidence{border:1px solid var(--line);border-radius:9px;padding:0 10px;margin:9px 0}
+.detail-priority-card .visit-fold>summary,.related-youtube-more>summary,.related-video-evidence>summary{min-height:40px;display:list-item;padding:10px 0;box-sizing:border-box;line-height:1.5;font-size:13px;font-weight:650;cursor:pointer}
+.detail-subheading{font-size:15px;margin:15px 0 8px}
+.detail-other .detail-shortcuts{margin:12px 0!important;gap:8px}
+.detail-other .detail-shortcuts button{min-height:59px;border-radius:9px;text-align:left;align-items:flex-start}
+.detail-fullscreen .guide-nav-simple button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.detail-fullscreen .guide-nav-simple button strong{font-size:13px;line-height:1.3}
+.detail-fullscreen .guide-nav-simple button small{font-size:10px;line-height:1.25;font-weight:400;white-space:normal}
+.detail-fullscreen .guide-nav-simple button[aria-selected=true]{box-shadow:inset 0 -3px 0 currentColor}
+.related-youtube-list{display:grid;gap:8px}
+.related-youtube-card{padding:12px;border-radius:9px}
+.related-youtube-card h4{font-size:15px;line-height:1.55;margin:5px 0 4px}
+.related-video-kind{display:inline-block;color:var(--accent,var(--text));font-size:11px;font-weight:700;line-height:1.4}
+.related-video-meta,.related-video-status{font-size:12px;line-height:1.6;color:var(--muted);margin:4px 0 8px}
+.related-video-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin:8px 0}
+.related-video-actions .related-youtube-play,.related-video-actions .related-youtube-close{margin:0;flex:1;min-height:44px}
+.related-video-actions a{padding:8px 0;font-size:13px}
+.related-video-evidence{font-size:12px;margin:8px 0 0}
+.related-video-evidence>summary{min-height:34px;padding:6px 0;font-size:12px}
+.related-youtube-card p:empty{display:none}
+.related-youtube-frame,.related-youtube-frame iframe{min-height:0}
+@media(max-width:390px){.detail-priority-card,.related-youtube.detail-priority-card{padding:12px}.detail-travel .visit-route-steps li{grid-template-columns:48px minmax(0,1fr);gap:4px 8px}.detail-travel .visit-route-minutes{grid-column:2}.detail-visit-facts .guide-field{padding:8px}.detail-fullscreen .guide-nav-simple button strong{font-size:12px}.detail-fullscreen .guide-nav-simple button small{font-size:9px}}
+@media(prefers-contrast:more){.detail-priority-card,.related-youtube-card{border-width:2px}.related-video-meta,.related-video-status,.detail-priority-card .guide-note{color:var(--text)}}
