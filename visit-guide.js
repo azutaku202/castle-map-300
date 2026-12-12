@@ -983,22 +983,42 @@ function localBearReport(c,now=Date.now()){
  for(const area of Object.values(areas))for(const [y,x,date] of area.points){const age=(now-Date.parse(date))/BEAR_DAY;if(age>366||age< -1||Math.abs(y/1000-c.lat)>0.06)continue;const km=Math.hypot((y/1000-c.lat)*111.2,(x/1000-c.lon)*lonFactor);if(km<=5.1){if(date>latest||(date===latest&&km<nearest)){latest=date;nearest=km;hitArea=area;}}}
  const source=hitArea||a;if(!source)return null;
  const base={checked:source.checked,sources:[source.source,BEAR_NOTICES],sourceName:source.name,sourceLatest:source.latest,siteConfirmed:false};
- if(latest){const recent=(now-Date.parse(latest))/BEAR_DAY<=90;return {...base,status:recent?'reported':'historical_report',label:recent?'周辺で出没報告あり':'過去1年に出没報告あり',text:'代表地点から約5km圏・最終報告 '+latest+'（約'+nearest.toFixed(1)+'km）',latest};}
- if(now-Date.parse(a.checked)<=45*BEAR_DAY&&now-Date.parse(a.latest)<=45*BEAR_DAY)return {...base,status:'no_record',label:'周辺の報告なし（収録分）',text:'約5km圏・収録報告なし。出没しないことを保証しません。'};
+ if(latest){const recent=(now-Date.parse(latest))/BEAR_DAY<=90;return {...base,status:recent?'reported':'historical_report',label:recent?'周辺にクマ関連報告あり（90日以内）':'過去1年のクマ関連報告あり',text:'代表地点から約5km圏・最終報告 '+latest+'（約'+nearest.toFixed(1)+'km）',latest};}
+ if(now-Date.parse(a.checked)<=45*BEAR_DAY&&now-Date.parse(a.latest)<=45*BEAR_DAY)return {...base,status:'no_record',label:'収録データに近隣報告なし',text:'約5km圏の公開収録分に該当なし。未収録の情報は判定できません。'};
  return {...base,status:'regional',label:'最新情報未確認',text:'収録情報の最新日 '+a.latest};
+}
+// Distribution and observation are separate. Missing coverage is not a sighting.
+const BEAR_TOKYO='https://www.kankyo.metro.tokyo.lg.jp/nature/animals_plants/bear/tokyos';
+const BEAR_TOKYO_WITNESS='https://www.kankyo.metro.tokyo.lg.jp/nature/animals_plants/bear/witness';
+const BEAR_CHIBA='https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000383037';
+const BEAR_KANAGAWA='https://www.pref.kanagawa.jp/docs/t4i/cnt/f3813/index.html';
+function bearDistribution(c){
+ const area=String(c.area||''),name=String(c.name||''),address=String(c.address||'');
+ if(area==='千葉県')return {status:'outside_regular_range',label:'通常の生息域外',text:'市川市中央図書館の調査では県内のクマ生息記録なし。新しい個別報告があれば優先します。',sources:[BEAR_CHIBA]};
+ if(area==='東京都'){
+  const wards=/(?:千代田|中央|港|新宿|文京|台東|墨田|江東|品川|目黒|大田|世田谷|渋谷|中野|杉並|豊島|北|荒川|板橋|練馬|足立|葛飾|江戸川)区/;
+  if(wards.test(address)||/^(?:江戸城(?:跡|址)?|皇居|品川台場|第三台場)$/.test(name)||(Number.isFinite(c.lat)&&Number.isFinite(c.lon)&&c.lat>=35.52&&c.lat<=35.84&&c.lon>=139.63&&c.lon<=139.94))return {status:'outside_regular_range',label:'主な生息域外（都心・東部）',text:'都の生息地は多摩地域の森林。地点別の出没警告ではありません。',sources:[BEAR_TOKYO,BEAR_TOKYO_WITNESS]};
+  if(/奥多摩町|檜原村|青梅市|あきる野市|八王子市|日の出町/.test(address))return {status:'habitat_region',label:'生息地域を含む自治体',text:'都が森林での生息を確認。城内・近隣の目撃情報とは別です。',sources:[BEAR_TOKYO,BEAR_TOKYO_WITNESS],guidance:'山道では現地の出没・通行情報を確認してください。'};
+  return {status:'regional',label:'地点別報告未確認',text:'東京都の山間部の生息情報をこの地点の警告として扱いません。',sources:[BEAR_TOKYO,BEAR_TOKYO_WITNESS]};
+ }
+ if(area==='神奈川県')return {status:'regional',label:'地点別報告未確認',text:'県の主な生息地は丹沢山地。県全域の出没警告ではありません。',sources:[BEAR_KANAGAWA]};
+ if(/^(福岡県|佐賀県|長崎県|熊本県|大分県|宮崎県|鹿児島県|沖縄県)$/.test(area))return {status:'outside_regular_range',label:'通常の生息域外',text:'環境省の国内分布説明。新しい個別報告があれば優先します。',sources:[BEAR_RANGE]};
+ return null;
 }
 function bearStatus(c={},terrain=''){
  const area=String(c.area||''),eu=c.group===3||c.region==='eu',name=String(c.name||'').trim();
- const base={siteConfirmed:false,checked:null,sources:[BEAR_NOTICES,BEAR_RANGE],guidance:'冬も出没することがあります。現地の出没情報・立入規制を確認してください。'};
+ const base={siteConfirmed:false,checked:null,sources:[BEAR_NOTICES,BEAR_RANGE],guidance:''};
+ const caution='山道では現地の出没情報・立入規制を確認してください。';
  const hit=!eu&&BEAR_REPORTS.find(x=>x.area===area&&x.names.includes(name)),local=!eu&&localBearReport(c);
- if(hit&&hit.status==='closure_notice')return {...base,...hit,label:'立入禁止案内あり（解除要確認）',siteConfirmed:true,sources:[...hit.sources,BEAR_NOTICES]};
- if(local&&local.status==='reported')return {...base,...local};
- if(hit)return {...base,...hit,label:hit.status==='reported'?'過去に出没報告あり':'クマ対応案内あり',siteConfirmed:true,sources:[...hit.sources,BEAR_NOTICES]};
- if(eu)return {...base,status:'regional',label:'出没情報未確認',text:'欧州の分布資料。',sources:[BEAR_EU]};
- if(/^(福岡県|佐賀県|長崎県|熊本県|大分県|宮崎県|鹿児島県|沖縄県)$/.test(area))return {...base,status:'outside_regular_range',label:'通常分布域外',text:'環境省の国内分布説明。安全を保証しません。'};
- if(local)return {...base,...local};
- if(/^(北海道|東京都|大阪府|京都府|.{1,4}県)$/.test(area))return {...base,status:'regional',label:'出没情報未確認',text:'地点別の公的収録情報なし。'};
- return {...base,status:'unknown',label:'出没情報未確認',text:'個別情報不足。'};
+ if(hit&&hit.status==='closure_notice')return {...base,...hit,label:'立入禁止案内あり（解除要確認）',siteConfirmed:true,guidance:caution,sources:[...hit.sources,BEAR_NOTICES]};
+ if(local&&local.status==='reported')return {...base,...local,guidance:caution};
+ if(hit)return {...base,...hit,label:hit.status==='reported'?'過去に出没報告あり':'クマ対応案内あり',siteConfirmed:true,guidance:caution,sources:[...hit.sources,BEAR_NOTICES]};
+ if(eu)return {...base,status:'regional',label:'地点別報告未確認',text:'欧州の分布資料。',sources:[BEAR_EU]};
+ if(local?.status==='historical_report'||local?.status==='no_record')return {...base,...local};
+ const distribution=bearDistribution(c);if(distribution)return {...base,...distribution};
+ if(local)return {...base,...local,label:'最新の地点別報告未確認',text:local.text+'。出没報告があるという意味ではありません。'};
+ if(/^(北海道|東京都|大阪府|京都府|.{1,4}県)$/.test(area))return {...base,status:'regional',label:'地点別報告未確認',text:'地点別の収録情報なし。出没報告があるという意味ではありません。'};
+ return {...base,status:'unknown',label:'地点別報告未確認',text:'個別情報不足。'};
 }
 async function syncBearReports({manual=false,visible=false,signal}={}){
  if(typeof window==='undefined')return {ok:false,status:'端末外'};

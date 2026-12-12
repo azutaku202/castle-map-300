@@ -574,7 +574,7 @@ function paintBearMini(card,c){
  card.append(el('strong','クマ：'+b.label));
  if(b.latest)card.append(el('small',b.latest+'・約5km圏'));
  if(b.sources?.[0])link(card,b.sourceName||'出典 ↗',b.sources[0]);
- card.title=[b.text,b.sourceLatest&&('資料の最終報告 '+b.sourceLatest),b.checked&&('取得 '+b.checked),'冬も出没することがあります。'].filter(Boolean).join('／');
+ card.title=[b.text,b.sourceLatest&&('資料の最終報告 '+b.sourceLatest),b.checked&&('取得 '+b.checked),b.guidance].filter(Boolean).join('／');
 }
 window.addEventListener?.('castle-bear-data',()=>{for(const card of document.querySelectorAll('.bear-mini')){const c=bearViews.get(card);if(c)paintBearMini(card,c);}});
 function detailSafety(root,c,facility=false,full=false){

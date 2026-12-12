@@ -100,7 +100,25 @@ async function refreshAuto(){
 }
 // Rank direct site material first, followed by related historical material.
 // The first three are visible; the remainder stay accessible without crowding the screen.
-function displayRows(local,remote=[]){
+// Official publication is not enough: verify the named subject and reject nested castle names.
+function directTitleMatches(c,title){
+ if(!c?.name||!title)return false;
+ const n=ns(c.name),t=ns(title);
+ if(n.length<3||!t.includes(n))return false;
+ for(const other of datasets().areas.keys())if(other!==n&&other.endsWith("城")&&other.length>n.length&&other.includes(n)&&t.includes(other))return false;
+ const areas=datasets().areas.get(n);
+ if(areas?.size>1&&c.area&&[...areas].some(x=>x!==c.area&&typeof x==="string"&&x.length>=3&&t.includes(ns(x))))return false;
+ return true;
+}
+function eventSearchTerms(c,kind){
+ if(kind==="person")return [];
+ const a=context(c,kind),known=ns(c.name)==="江戸城"&&c.area==="東京都"?["江戸無血開城","赤穂事件 松之廊下","桜田門外の変","明暦の大火 江戸城","太田道灌 江戸城"]:[];
+ const topics=new Set(known);
+ for(const v of all)for(const x of arr(v.topics))if(norm(x).length>=3&&a.sourceTexts.some(([,body])=>norm(body).includes(norm(x))))topics.add(x);
+ return [...topics].slice(0,6);
+}
+function displayRows(local,remote=[],c=null,kind="castle"){
+ if(c&&kind!=="person")remote=remote.filter(v=>directTitleMatches(c,v.title));
  const rows=[...local.map(v=>({...v,auto:false,supplement:(v.priority??(v.level==="person"?10:2))>=10,priority:(v.priority??(v.level==="site"?2:v.level==="event"?3:10))*10+(PROVIDERS[v.provider]?.rank??5)+(v.chapter?3:0)})),...remote.map(v=>({...v,auto:true,level:"site",supplement:false,priority:v.officialUploader?15:18}))];
  rows.sort((a,b)=>a.priority-b.priority||Number(a.auto)-Number(b.auto)||a.title.localeCompare(b.title,"ja"));
  const seen=new Set();return rows.filter(v=>{if(seen.has(v.id))return false;seen.add(v.id);return true;});
@@ -125,10 +143,10 @@ function videoCard(v){
 function mount(root,c,kind="castle"){
  if(!root||!c?.name)return null;const local=resolve(c,kind);if(kind==="person"&&!local.length)return null;
  const section=el("section",null,"related-youtube detail-priority-card"),heading=el("h3","関連動画"),status=el("p","","related-video-status"),list=el("div",null,"related-youtube-list"),more=el("details",null,"related-youtube-more"),summary=el("summary","ほかの動画"),extra=el("div",null,"related-youtube-list");more.append(summary,extra);section.append(heading,status,list,more);
- const search=el("details",null,"related-youtube-more");search.append(el("summary","外部サイトで動画を探す"));const links=el("div",null,"related-youtube-links"),q=[c.name,c.area||""].filter(Boolean).join(" ");links.append(link("自治体・博物館の公式動画を検索（未確認）","https://www.youtube.com/results?search_query="+encodeURIComponent(q+" 公式 歴史")),link("YouTube高校内で検索","https://www.youtube.com/@Y_Eschool/search?query="+encodeURIComponent(c.name)),link("徳永サトシ内で検索","https://www.youtube.com/@tokunaga_manga/search?query="+encodeURIComponent(c.name)));search.append(links);section.append(search);root.append(section);
+ const search=el("details",null,"related-youtube-more");search.append(el("summary","外部サイトで動画を探す"));const links=el("div",null,"related-youtube-links"),q=[c.name,c.area||""].filter(Boolean).join(" ");links.append(link("自治体・博物館の公式動画を検索（未確認）","https://www.youtube.com/results?search_query="+encodeURIComponent(q+" 公式 歴史")),link("YouTube高校内で検索","https://www.youtube.com/@Y_Eschool/search?query="+encodeURIComponent(c.name)),link("徳永サトシ内で検索","https://www.youtube.com/@tokunaga_manga/search?query="+encodeURIComponent(c.name)));for(const event of eventSearchTerms(c,kind))links.append(link("事件別検索："+event,"https://www.youtube.com/results?search_query="+encodeURIComponent(event+" "+c.name+" 歴史 解説")));search.append(links);section.append(search);root.append(section);
  let current="",pending=null;
  function paint(remote=[],checked=false){
-  const rows=displayRows(local,remote),sig=JSON.stringify(rows.map(v=>[v.id,v.auto,v.title,v.embeddable]));
+  const rows=displayRows(local,remote,c,kind),sig=JSON.stringify(rows.map(v=>[v.id,v.auto,v.title,v.embeddable]));
   if(active&&section.contains(active.frame)){pending=[remote,checked];return;}
   const primary=rows.filter(v=>!v.supplement),supplements=rows.filter(v=>v.supplement),remaining=[...primary.slice(3),...supplements];if(sig!==current){current=sig;list.replaceChildren(...primary.slice(0,3).map(videoCard));extra.replaceChildren(...remaining.map(videoCard));more.hidden=!remaining.length;summary.textContent=(primary.length>3?"ほかの動画・補足":"人物・関連施設などの補足動画")+"（"+remaining.length+"本）";}
   status.textContent=rows.length?(primary.length?Math.min(3,primary.length)+"本表示 / 全"+rows.length+"本":"城・史跡を直接扱う動画は未確認（補足"+supplements.length+"本）")+" ・ 通信時に再生"+(!checked&&kind!=="person"?" ／ 公式動画を確認中":""):checked?"照合済みの関連動画は未収録です。":"公式動画を確認中…";
@@ -148,5 +166,5 @@ if(typeof document!=="undefined"){
  window.addEventListener("pagehide",stop);
  if(typeof MutationObserver!=="undefined")new MutationObserver(()=>{if(active&&(!active.frame.isConnected||active.frame.closest("dialog:not([open]),[hidden]")))stop();}).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:["open","hidden"]});
 }
-window.CASTLE_RELATED_VIDEOS={resolve,mount,stop,watch,embed,audit,displayRows,records:()=>all.map(v=>({...v,sites:[...v.sites],people:[...v.people]}))};
+window.CASTLE_RELATED_VIDEOS={resolve,mount,stop,watch,embed,audit,displayRows,directTitleMatches,eventSearchTerms,records:()=>all.map(v=>({...v,sites:[...v.sites],people:[...v.people]}))};
 })();

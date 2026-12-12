@@ -45,3 +45,11 @@ vm=compactVisit(build({...base,site:{...base.site,visitGuide:{place:{value:'御�
 console.log('PASS: compact summary, primary public route, alternatives, restrictions, missing information and terrain distinction');
 
 const {bearStatus}=require('./visit-guide.js');assert.equal(bearStatus({name:'八王子城',area:'東京都'}).status,'reported');assert.equal(bearStatus({name:'角館城',area:'秋田県'}).status,'closure_notice');assert.equal(bearStatus({name:'秋田城',area:'秋田県'}).status,'management_notice');assert.equal(bearStatus({name:'八王子城',area:'長野県'}).siteConfirmed,false);assert.equal(bearStatus({area:'沖縄県'}).status,'outside_regular_range');assert.equal(bearStatus({area:'北海道'}).status,'regional');assert.equal(bearStatus({area:'高知県'}).status,'regional');assert.equal(bearStatus({group:3}).status,'regional');assert.equal(bearStatus({}).status,'unknown');console.log('PASS: sourced bear notices and regional distribution are distinguished');
+
+// A missing feed is not a local warning. Positive reports override distribution.
+{
+ const {setBearFeed,bearStatus}=require('./visit-guide.js'),edo={name:'江戸城',area:'東京都',lat:35.68832,lon:139.75439,address:'東京都千代田区千代田1'},chiba={name:'佐倉城',area:'千葉県',lat:35.72199,lon:140.21672};
+ assert.equal(bearStatus(edo).status,'outside_regular_range');assert.equal(bearStatus(chiba).status,'outside_regular_range');assert.equal(bearStatus({name:'小机城',area:'神奈川県',address:'横浜市港北区'}).status,'regional');assert.equal(bearStatus({name:'山城',area:'東京都',address:'東京都青梅市'}).status,'habitat_region');assert.equal(bearStatus({name:'八王子城',area:'東京都'}).siteConfirmed,true);
+ const now=new Date().toISOString().slice(0,10);assert(setBearFeed({schema:1,generated:now,areas:{'東京都':{name:'回帰検査専用',source:'https://www.kankyo.metro.tokyo.lg.jp/nature/animals_plants/bear/witness',checked:now,latest:now,points:[[35688,139754,now]]}}}));assert.equal(bearStatus(edo).status,'reported');assert.equal(bearStatus(chiba).status,'outside_regular_range');assert(setBearFeed({schema:1,generated:now,areas:{}}));
+ console.log('PASS: regional distribution, exact location and recent positive observation precedence');
+}

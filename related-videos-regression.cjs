@@ -40,3 +40,10 @@ assert(!edo.some(v=>v.id==="Hk-hORWL3F4"));assert(!a.resolve({name:"駿府城",a
 assert(!a.resolve({name:"架空の城",area:"岐阜県",history:"織田信長が攻めたと伝わる。"}).some(v=>v.id==="R61cuTNZcbM"));
 assert(!a.resolve({name:"江戸城",area:"大阪府"}).some(v=>["06nAGQeGtmE","ZxIy3tSFmBU","WOWV-l71Bk4"].includes(v.id)));
 }
+
+// Remote title relevance, compound castle names and event search.
+{
+ const edo={id:21,name:'江戸城',area:'東京都'},remote=[{id:'abcdefghijk',title:'徳川家康の生涯（前編）',officialUploader:true},{id:'bcdefghijkl',title:'江戸城の歴史',officialUploader:true}];
+ assert.equal(a.displayRows([],remote,edo).length,1);assert.equal(a.displayRows([],remote,edo)[0].id,'bcdefghijkl');assert(!a.directTitleMatches({name:'高松城',area:'香川県'},'備中高松城の戦い'));assert(a.directTitleMatches(edo,'江戸城の天下普請'));assert(a.eventSearchTerms(edo,'castle').includes('桜田門外の変'));
+ const main=a.displayRows(a.resolve(edo),remote,edo).filter(v=>!v.supplement).slice(0,3);for(const id of ['06nAGQeGtmE','ZxIy3tSFmBU','WOWV-l71Bk4'])assert(main.some(v=>v.id===id),id);
+}
