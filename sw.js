@@ -60,7 +60,7 @@ async function cleanVerifiedRelease(){
 }
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  const policy=await caches.open(UPDATE_POLICY);
- try{const r=await policy.match(APPROVAL_URL),a=r?await r.json():null;if(a?.version===VERSION&&Number.isFinite(a.until)&&a.until>Date.now()&&a.until<Date.now()+900000)await policy.put(abs('__castle_info_update__'),new Response(JSON.stringify({version:VERSION,until:Date.now()+600000})));
+ try{const r=await policy.match(APPROVAL_URL),a=r?await r.json():null;if(a?.version===VERSION&&a.mode!=='app-only'&&Number.isFinite(a.until)&&a.until>Date.now()&&a.until<Date.now()+900000)await policy.put(abs('__castle_info_update__'),new Response(JSON.stringify({version:VERSION,until:Date.now()+600000})));
  // Do not consume an approval for a newer version that is being prepared by another tab.
  if(a?.version===VERSION||!Number.isFinite(a?.until)||a.until<=Date.now())await policy.delete(APPROVAL_URL);
  }catch{}
