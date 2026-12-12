@@ -600,7 +600,7 @@ function detailSafety(root,c,facility=false,full=false){
  const a=facility?{}:A[c.id]||{},view=window.CASTLE_VISIT_GUIDE.compactVisit(model);
  const urgent=[...new Set([view.urgent?.value,a.visitStatus].filter(Boolean))];
  if(!full&&urgent.length&&!facility){const warn=el('section',null,'visit-critical detail-compact-alert');warn.append(el('strong','見学・通行上の注意'),el('p',urgent.join(' ／ ')));for(const u of [...new Set([...(view.urgent?.sources||[]),a.visitStatusSource].filter(Boolean))])link(warn,'公式情報 ↗',u);root.append(warn);}
- const card=el('div',null,'bear-mini');bearViews.set(card,c);paintBearMini(card,c);root.append(card);
+ const card=el('div',null,'bear-mini');bearViews.set(card,c);paintBearMini(card,c);root.append(card);window.CASTLE_VISIT_LIVE?.mount(root,c,facility);
 }
 
 function detailPhoto(root,c){
