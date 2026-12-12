@@ -59,29 +59,85 @@ def coord_key(pt):
     return (round(pt[0],5),round(pt[1],5))
 def candidate(name,area,pt,url,provider,city="",precision="reference_coordinate",note="",links=()):
     return dict(name=name,area=area,lat=pt[0],lon=pt[1],url=url,provider=provider,city=city,precision=precision,note=note,links=list(links))
-def poi_candidates(raw):
+def poi_candidates(raw, targets=None):
+    # GeoNLP's November format contains entry_id, body, lat/lon, source;
+    # historical prefecture codes include a separate code for Kyoto city.
+    from concurrent.futures import ThreadPoolExecutor
+    from html import unescape
+    from html.parser import HTMLParser
+    class TableReader(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.rows=[]; self.row=[]; self.cell=None
+        def handle_starttag(self,tag,attrs):
+            if tag=="tr": self.row=[]
+            if tag in ("th","td"): self.cell=[]
+        def handle_data(self,data):
+            if self.cell is not None: self.cell.append(data)
+        def handle_endtag(self,tag):
+            if tag in ("th","td") and self.cell is not None:
+                self.row.append(" ".join(self.cell).strip()); self.cell=None
+            if tag=="tr" and self.row: self.rows.append(self.row); self.row=[]
+    hist_prefs=PREFS[:26]+["京都府"]+PREFS[26:]
+    wanted=collections.defaultdict(list)
+    for r in targets or []:
+        wanted[(r[2],primary(r[1]))].append(r)
     reader=csv.DictReader(io.StringIO(raw))
-    required={"body","latitude","longitude","hypernym"}
+    required={"body","latitude","longitude"}
     if not required.issubset(reader.fieldnames or []):
         raise ValueError("Unexpected GeoNLP CSV fields: "+str(reader.fieldnames))
-    for row in reader:
+    records=list(reader)
+    counts=collections.Counter(coord_key(pt) for row in records if (pt:=point(row.get("latitude"),row.get("longitude"))))
+    pending=[]
+    for row in records:
         name=row.get("body","")
-        if not re.search(r"城|館|陣屋|砦|台場|チャシ|要塞|堡塁",name):
-            continue
         pt=point(row.get("latitude"),row.get("longitude"))
+        if not pt or not name or counts[coord_key(pt)]!=1: continue
         context=" ".join(str(row.get(k,"") or "") for k in ("hypernym","description","address","prefecture"))
-        # Both the prefecture and municipality must be explicit in the source.
-        areas=[p for p in PREFS if p in context]
-        entry=str(row.get("entry_id") or "")
-        ident=re.search(r"(?<!\d)(\d{12})(?!\d)",entry)
-        if len(areas)!=1 or not pt:
-            continue
-        area=areas[0]
-        url=CODH
+        ident=re.search(r"(?<!\d)(\d{12})(?!\d)",str(row.get("entry_id") or "")+" "+str(row.get("source") or ""))
+        area=None
         if ident:
             code=ident.group(1)
-            url=CODH+"resource/"+code[:2]+"/"+code+".html"
-        yield candidate(name,area,pt,url,"CODH",city=context,note=CODH_CREDIT,links=[POI,"https://doi.org/10.20676/00000456"])
+            n=int(code[:2])
+            if 1<=n<=len(hist_prefs): area=hist_prefs[n-1]
+        if not area:
+            areas=[p for p in PREFS if p in context]
+            if len(areas)==1: area=areas[0]
+        if not area or not ident: continue
+        key=(area,primary(name))
+        if targets is not None and key not in wanted: continue
+        url=CODH+"resource/"+code[:2]+"/"+code+".html"
+        pending.append((name,area,pt,url,context))
+    print("CODH unique-coordinate, name+prefecture candidates:",len(pending),flush=True)
+    def detail(item):
+        name,area,pt,url,context=item
+        # If the CSV does not give a municipality, resolve the original
+        # record's own address; do not rely on prefecture alone.
+        if targets is not None and not any(region_match(city,context) for r in wanted[(area,primary(name))] for city in municipalities(r)):
+            try:
+                reader=TableReader();reader.feed(get(url))
+                fields={norm(row[0]):row[1] for row in reader.rows if len(row)>=2}
+                context=fields.get("住所","")
+                published=fields.get("緯度経度","")
+                coords=re.findall(r"-?\d+\.\d+",published)
+                if len(coords)>=2:
+                    pp=point(coords[0],coords[1])
+                    if pp and coord_key(pp)!=coord_key(pt): return None
+                if area not in context: return None
+            except Exception as e:
+                print("CODH detail unavailable:",url,str(e),flush=True)
+                return None
+        return candidate(name,area,pt,url,"CODH",city=context,note=CODH_CREDIT+" 史跡の参考点であり遺構・入口の正確な位置を保証しない。",links=[POI,"https://doi.org/10.20676/00000456"])
+    if targets is None:
+        for item in pending:
+            result=detail(item)
+            if result: yield result
+    else:
+        # Restrict lookups to candidate records from the one bulk CSV.
+        # Four parallel requests, no nationwide page-by-page crawling.
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for result in pool.map(detail,pending):
+                if result: yield result
 def jh_candidates(raw):
     for row in json.loads(raw):
         name=str(row.get("name",""))
@@ -133,9 +189,10 @@ def municipal_candidates(rows,sources,errors):
                 city=str(p.get("municipality") or "")
                 # Refuse coarse municipal/locality points and shared geocodes.
                 if not pt or counts[coord_key(pt)]!=1 or p.get("geo_precision")!="address": continue
-                if not re.search(r"丁目|番地|番|[0-9０-９]+[-ー－][0-9０-９]+",loc): continue
+                if not re.search(r"丁目|番地|番|大字|字|[0-9０-９]+[-ー－][0-9０-９]+",loc): continue
+                if len(norm(loc).replace(norm(city),"").replace(norm(r[2]),""))<3: continue
                 if p.get("pref")!=r[2] or primary(p.get("name"))!=primary(r[1]) or not region_match(city,r[3]): continue
-                yield r[0], candidate(p["name"],r[2],pt,MUNI+"/blob/"+ref+"/data/"+file,"Municipal ID",city=city,precision="address_reference",note="自治体文化財台帳の詳細住所に基づく代表点（CC BY 4.0）。遺構中心・入口とは限らない。",links=[p["source_url"]] if str(p.get("source_url","")).startswith("https://") else [])
+                yield r[0], candidate(p["name"],r[2],pt,MUNI+"/blob/"+ref+"/data/"+file,"Municipal ID",city=city,precision="address_reference",note="自治体文化財台帳の住所・字名に基づく参考位置（CC BY 4.0）。遺構中心・入口とは限らない。",links=[p["source_url"]] if str(p.get("source_url","")).startswith("https://") else [])
         except Exception as e:
             errors.append(file+": "+str(e))
 def choose(r,candidates):
@@ -205,9 +262,10 @@ def main():
     rows,rm=extract(text,"c")
     errors=[]
     pool=collections.defaultdict(list)
+    rows_to_match=[r for r in rows if r[4] is None or r[5] is None]
     for provider,loader,url in [("CODH",poi_candidates,POI),("Japan Heritage",jh_candidates,JH)]:
         try:
-            for c in loader(get(url)):
+            for c in (loader(get(url),rows_to_match) if provider=="CODH" else loader(get(url))):
                 pool[(c["area"],primary(c["name"]))].append(c)
         except Exception as e: errors.append(provider+": "+str(e))
     direct=collections.defaultdict(list)
