@@ -18,7 +18,7 @@ const partial=x=>/前編|後編|前半|後半|挙兵まで|幼少期|幼い頃|�
 const json=x=>JSON.stringify(x,null,2)+"\n",key=(g,id)=>g+"|"+String(id);
 function registry(s){const p=s.match(/const PROVIDERS=(\{.*?\});/s),v=s.match(/const VIDEOS=(\[.*?\]);/s);check(p&&v,"動画台帳の形式が異なる");return{providers:JSON.parse(p[1]),videos:JSON.parse(v[1])};}
 function tighten(s){
- if(s.includes("/* CREATOR_RELEVANCE_V2 */"))return s;
+ if(s.includes("/* CREATOR_RELEVANCE_V3 */")||s.includes("/* CREATOR_RELEVANCE_V2 */"))return s;
  const rep=(a,b)=>{check(s.includes(a),"対応していない選別処理: "+a.slice(0,70));s=s.replace(a,()=>b)};
  rep('if(kind==="castle")try{for(const n of window.CASTLE_PEOPLE?.names?.(x)||[])pushPerson(n,"城主・関係勢力")}catch{}','/* CREATOR_RELEVANCE_V2 */');
  const a=s.indexOf("function personMatch("),b=s.indexOf("function eventName(",a);check(a>=0&&b>a,"人物照合処理");
