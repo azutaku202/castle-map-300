@@ -59,7 +59,7 @@ function detail(m){
  if(closed||current.length){const box=el('section',undefined,'museum-notices');box.append(el('strong',closed?'休館・公開制限の案内':'期間限定のお知らせ'));if(m.closureOngoing)box.append(el('p','長期休館の案内あり。再開日は公式案内を確認。'));for(const t of current){box.append(el('p',t.text));const src=link('公式情報',t.source);if(src)box.append(src);}root.append(box);}
  else if((m.temporary||[]).some(t=>t.kind==='closure'&&t.precision!=='day'&&t.end<today()))root.append(el('p','以前の休館予定期間は過ぎています。再開状況は公式情報をご確認ください。','detail-note'));
  if(m.verification==='directory')root.append(el('p','公的台帳・公開資料に掲載された地点。一般公開・個別展示・利用条件は未確認。','museum-notices'));
- const modes=[];if(!m.exhibits||m.verification==='directory')modes.push('overview','history','museum');if(!m.hours||!m.closed||!m.fee||!m.address)modes.push('traffic');if(modes.length)guide.visitFold(root,'追加資料・未確認情報',body=>window.CASTLE_WIKI_LIVE?.mountAutoReference?.(body,m,modes));
+ const modes=[];if(!m.exhibits||m.verification==='directory')modes.push('overview','history','museum');if(!m.hours||!m.closed||!m.fee||!m.address)modes.push('traffic');if(modes.length){const fold=el('details',null,'visit-fold'),body=el('div',null,'visit-fold-body');fold.append(el('summary','追加資料・未確認情報'),body);root.append(fold);window.CASTLE_WIKI_LIVE?.mountAutoReference?.(body,m,modes);}
  const middle=el('details',null,'museum-level-group');middle.append(el('summary','中級者向け｜展示・現地・写真'));root.append(middle);
  guide.visitFold(middle,'展示・見どころ',body=>{
  if(m.relation&&m.verification!=='directory')body.append(el('p',m.relation,'museum-detail-relation'));
