@@ -92,12 +92,28 @@ function stop(){
  if(old.bgm)window.CASTLE_BGM?.lesson?.(null);
 }
 function online(){return typeof navigator==="undefined"||navigator.onLine!==false;}
+const AUTO_URL="https://raw.githubusercontent.com/NotBluetooth/castle-map-300/main/official-videos-auto.json",AUTO_CACHE="castle-official-video-v1";
+let autoData=null,autoTask=null,autoLast=0,autoRestore=null;
+function autoSource(url){try{const u=new URL(url);return u.protocol==="https:"&&!u.username&&!u.password&&!u.port&&(u.hostname.endsWith(".lg.jp")||u.hostname.endsWith(".go.jp")||["www.matsumoto-castle.jp","www.nagoyajo.city.nagoya.jp","www.odawaracastle.com","www.ryoma-kinenkan.jp","ryoma-kinenkan.jp"].includes(u.hostname));}catch{return false}}
+function validAuto(j){return j?.schema===1&&typeof j.generatedAt==="string"&&Number.isFinite(Date.parse(j.generatedAt))&&Date.parse(j.generatedAt)<=Date.now()+300000&&Number.isSafeInteger(j.totalSites)&&j.totalSites>=300&&j.totalSites<=100000&&j.sites&&typeof j.sites==="object"&&!Array.isArray(j.sites)&&Object.keys(j.sites).length<=j.totalSites&&Object.entries(j.sites).every(([key,row])=>/^(castle|museum|historic|battle)\|.{1,120}$/.test(key)&&typeof row.name==="string"&&row.name.length<=220&&typeof row.area==="string"&&row.area.length<=100&&Array.isArray(row.videos)&&row.videos.length<=5&&row.videos.every(v=>idOK(v.id)&&typeof v.title==="string"&&v.title.length<=220&&v.title.trim()&&autoSource(v.source)&&typeof v.author==="string"&&v.author.length<=120&&typeof v.officialUploader==="boolean"&&typeof v.embeddable==="boolean"&&["youtube-api","oembed","site-link"].includes(v.basis)&&typeof v.checkedAt==="string"&&Number.isFinite(Date.parse(v.checkedAt))))}
+async function refreshAuto(){
+ if(!autoRestore)autoRestore=(async()=>{try{const r=await(await caches.open(AUTO_CACHE)).match(AUTO_URL);if(r){const j=await r.json();if(validAuto(j))autoData=j;}}catch{}})();await autoRestore;
+ if(autoTask)return autoTask;const n=navigator.connection||navigator.mozConnection||navigator.webkitConnection;if(!online()||document.hidden||n?.saveData||["slow-2g","2g"].includes(n?.effectiveType)||Date.now()-autoLast<300000)return autoData;
+ autoLast=Date.now();autoTask=(async()=>{try{const r=await fetch(AUTO_URL,{cache:"no-store",credentials:"omit",redirect:"error",signal:AbortSignal.timeout(15000)});if(!r.ok||Number(r.headers.get("content-length"))>4000000)throw Error("unavailable");let raw="";if(r.body?.getReader){const reader=r.body.getReader(),decoder=new TextDecoder();let size=0;try{for(;;){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>4000000)throw Error("size");raw+=decoder.decode(value,{stream:true});}raw+=decoder.decode();}finally{try{await reader.cancel()}catch{}}}else{raw=await r.text();if(raw.length>4000000)throw Error("size");}
+ const j=JSON.parse(raw);if(!validAuto(j)||autoData&&j.generatedAt<autoData.generatedAt)throw Error("invalid");autoData=j;try{await(await caches.open(AUTO_CACHE)).put(AUTO_URL,new Response(raw,{headers:{"Content-Type":"application/json"}}))}catch{}return autoData;}catch{return autoData;}finally{autoTask=null;}})();return autoTask;
+}
+function mountAutoVideos(root,c,kind,existing){
+ if(kind==="person")return;const box=el("section",null,"related-youtube-auto"),title=el("h4","公式サイトから自動取得"),body=el("div"),status=el("p","公式掲載動画を確認中…","detail-note");box.append(title,status,body);root.append(box);
+ const paint=async()=>{const data=await refreshAuto();if(!box.isConnected)return;body.replaceChildren();if(!data){status.textContent="公式動画の自動収集結果はまだ取得できません。既存の関連動画はそのまま使えます。";return}
+ const row=data.sites[kind+"|"+String(c.id)],valid=row&&norm(row.name)===norm(c.name)&&norm(row.area)===norm(c.area);const rows=valid?row.videos.filter(v=>!existing.has(v.id)):[];status.textContent=rows.length?"自動照合 "+rows.length+"件 ／ 配信 "+new Date(data.generatedAt).toLocaleString("ja-JP"):"新しい公式掲載動画は未確認です。掲載なしを保証するものではありません。";
+ for(const v of rows){const card=el("article",null,"related-youtube-card");card.append(el("h4",v.title),el("p",(v.officialUploader?"公式チャンネル照合済み":"公式サイト掲載・投稿元未確認")+(v.author?" ／ "+v.author:"")+" ／ "+new Date(v.checkedAt).toLocaleDateString("ja-JP"),"detail-note"));const links=el("div",null,"related-youtube-links");links.append(link("YouTubeで開く",watch(v.id)),link("掲載元・公式ページ",v.source));card.append(links);if(v.embeddable){const play=el("button","▶ アプリ内で再生","related-youtube-play"),close=el("button","動画を閉じる"),holder=el("div",null,"related-youtube-frame");play.type=close.type="button";close.hidden=holder.hidden=true;play.onclick=()=>{if(!online())return;stop();const frame=el("iframe");frame.title=v.title;frame.src=embed(v.id);frame.allow="autoplay; encrypted-media; fullscreen; picture-in-picture";frame.allowFullscreen=true;frame.referrerPolicy="strict-origin-when-cross-origin";const bgm=!!window.CASTLE_BGM?.lesson;window.CASTLE_GUIDE?.stopStorySpeech?.();if(bgm)window.CASTLE_BGM.lesson({active:true,playing:false,muted:true,track:"auto"});active={frame,holder,button:play,close,bgm};holder.replaceChildren(frame);holder.hidden=false;play.hidden=true;close.hidden=false;};close.onclick=()=>{if(active?.holder===holder)stop()};card.append(play,close,holder);}body.append(card);}
+ };queueMicrotask(paint);const life=new AbortController();root.closest("dialog")?.addEventListener("close",()=>life.abort(),{once:true,signal:life.signal});if(typeof MutationObserver!=="undefined"){const obs=new MutationObserver(()=>{if(!box.isConnected)life.abort()});obs.observe(document.documentElement,{childList:true,subtree:true});life.signal.addEventListener("abort",()=>obs.disconnect(),{once:true})}window.addEventListener("online",paint,{signal:life.signal});
+}
 function mount(root,c,kind="castle"){
  if(!root||!c?.name)return null;
  const section=el("section",null,"related-youtube");section.append(el("h3","関連動画"));
  section.append(el("p","通信時のみ再生。公的機関の公式動画と民間の解説を区別しています。","detail-note"));
  const rows=resolve(c,kind);
- if(!rows.length)return null;
  const list=el("div",null,"related-youtube-list");
  for(const v of rows){
   const provider=PROVIDERS[v.provider],card=el("article",null,"related-youtube-card"),name=el("h4",v.title),meta=el("p",provider.name+" ／ "+provider.type+" ／ "+v.relation+(v.chapter?" ／ 概要紹介 "+Math.floor(v.start/60)+":"+String(v.start%60).padStart(2,"0")+(v.end==null?"〜": "〜"+Math.floor(v.end/60)+":"+String(v.end%60).padStart(2,"0")):"")+(v.duration?" ／ "+Math.floor(v.duration/60)+":"+String(v.duration%60).padStart(2,"0"):""),"detail-note");
@@ -116,7 +132,7 @@ function mount(root,c,kind="castle"){
   if(v.historyEvidence?.source&&/^https:\/\//.test(v.historyEvidence.source))links.append(link("歴史上の関連性の出典",v.historyEvidence.source));
   card.append(name,meta,button,close,holder,status,links);if(v.historyEvidence?.evidence){const detail=el("details");detail.append(el("summary","この動画との関連性"),el("p",v.historyEvidence.evidence));card.append(detail);}list.append(card);
  }
- section.append(list);
+ mountAutoVideos(section,c,kind,new Set(rows.map(v=>v.id)));if(rows.length)section.append(list);
  const other=el("details",null,"related-youtube-more");other.append(el("summary","ほかの動画を探す（外部サイト）"));
  const links=el("div",null,"related-youtube-links");
  const q=[c.name,c.area||""].filter(Boolean).join(" ");links.append(link("自治体・博物館の公式動画を検索（未確認）","https://www.youtube.com/results?search_query="+encodeURIComponent(q+" 公式 歴史")),link("YouTube高校内で検索","https://www.youtube.com/@Y_Eschool/search?query="+encodeURIComponent(c.name)),link("徳永サトシ内で検索","https://www.youtube.com/@tokunaga_manga/search?query="+encodeURIComponent(c.name)));
