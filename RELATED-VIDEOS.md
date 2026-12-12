@@ -7,3 +7,5 @@ Run node related-videos-regression.cjs, existing UI regression tests (update int
 
 ## Visible live visit information (candidate only)
 The detail-screen safety hook mounts a live visit panel. It requests the existing official bear feed and, where network policy permits, the license-attributed Japan Wildlife Sightings dataset; checks recent reports within 5 km; and never infers safety from missing reports. The official information pack prefers a fresh manifest/shard on visible demand and OSM supplies clearly labeled, exact-name, nearby opening_hours/fee/charge candidates with source and timestamp. No secret API key; no automatic claim of holiday closures or price eligibility; no publication. Nine pure data-matching checks executed in JS, all changed JS parsed and hashes updated. Browser and network tests remain required; video completeness is still pending.
+
+Video supplement: 20 publisher-listed videos added; name/region match or individual person match only. 215 / 8810 rows, 352 assignments. 8595 unmatched. 9 targeted checks passed; actual playback unverified. --release intentionally blocks incomplete release.
