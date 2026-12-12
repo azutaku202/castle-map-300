@@ -36,7 +36,7 @@ function visualMotion(node,kind='reveal'){
 }
 function visualClearSeal(){clearTimeout(visualSealTimer);if(visualSeal)visualSeal.remove();visualSeal=null;}
 function visualStamp(name,kind='訪問済'){
- if(!visualEnabled()||!name)return;
+ if(!visualEnabled()||!name||document.querySelector('.tc-celebration[open]'))return;
  visualClearSeal();const host=[...document.querySelectorAll('dialog[open]')].reverse().find(d=>{try{return d.matches(':modal')}catch{return true}})||document.body;
  const seal=el('div',undefined,'castle-visit-seal');seal.setAttribute('aria-hidden','true');seal.append(el('span','城巡り記録','castle-seal-kicker'),el('strong',kind,'castle-seal-kanji'),el('span',String(name),'castle-seal-name'));
  host.append(seal);visualSeal=seal;visualSealTimer=setTimeout(visualClearSeal,1450);
@@ -73,7 +73,7 @@ function exportRecords(data,name){const b=new Blob([JSON.stringify({format:'shir
 const visited=c=>records[c.id]?.visited===true;
 let medalPanel=null,medalNews=[];
 function medalMetrics(){return recordsBlocked?{}:window.CastleMedals.metrics(C,records)}
-function updateMedals(quiet=false){try{if(recordsBlocked)return;const b=window.CastleMedals.get(),metrics=medalMetrics(),r=b.evaluate(metrics,{derived:true,quiet});if(r.fresh.length)medalNews.push(...r.fresh);if(medalNews.length>20)medalNews=medalNews.slice(-20);const n=$('#castle-medal-summary');if(n)n.textContent='城巡り記念章・展示室 '+b.rows(metrics).filter(d=>d.earned).length+' / '+b.defs.length;if(medalPanel&&$('#castle-medal-section').open)medalPanel.render();}catch{}}
+function updateMedals(quiet=false){try{if(recordsBlocked)return;const b=window.CastleMedals.get(),metrics=medalMetrics(),r=b.evaluate(metrics,{derived:true,quiet});if(r.fresh.length){medalNews.push(...r.fresh);const played=window.TrophyCollection.celebrate?.(r,{motion:visualEnabled(),sound:()=>window.CASTLE_BGM?.effect('medalUnlock')});if(!played)toast('記念章獲得！ '+r.fresh.map(d=>d.name).join('・'));}if(medalNews.length>20)medalNews=medalNews.slice(-20);const n=$('#castle-medal-summary');if(n)n.textContent='城巡り記念章・展示室 '+b.rows(metrics).filter(d=>d.earned).length+' / '+b.defs.length;if(medalPanel&&$('#castle-medal-section').open)medalPanel.render();}catch{}}
 function initMedals(){const section=$('#castle-medal-section');section.addEventListener('toggle',()=>{if(!section.open)return;updateMedals(true);if(!medalPanel)medalPanel=window.TrophyCollection.mount($('#castle-medal-shelf'),window.CastleMedals.get(),{title:'城巡り記念章',caption:'端末内の訪問・ゲーム記録に基づく非公式の記念章です。訪問を取り消すと該当する章は未獲得になります。認定日はこの機能で確認した日です。',metrics:medalMetrics});window.TrophyCollection.announce($('#castle-medal-notice'),{fresh:medalNews,failed:false},visualEnabled());medalNews=[];});}
 function save(next,restore=false){if(!restore&&!recordsBlocked){try{if(JSON.stringify(readRecords())!==JSON.stringify(records)){toast('別の画面で訪問記録が変わりました。アプリを開き直してください。');return false;}}catch{recordsBlocked=true;}}if(recordsBlocked&&!restore){toast('記録を保護中です。設定からバックアップを復元してください。');return false;}try{updateMedals(true);const prev=records;localStorage.setItem(KEY,JSON.stringify(next));if(!recordsBlocked&&!extraBlocked)undoPoint={records:prev,extra:extended};else undoPoint=null;records=next;recordsBlocked=false;refreshSnapshot();updateMedals(restore);return true;}catch{toast('保存できませんでした。');return false;}}
 
