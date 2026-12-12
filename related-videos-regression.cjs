@@ -5,6 +5,6 @@ const read=n=>fs.readFileSync(path.join(__dirname,n),"utf8");const w={};const ct
 for(const [name,area,id] of [["弘前城","青森県","NcetoNW60TA"],["仙台城","宮城県","xNV6yTjr4wU"],["高松城","香川県","Nk_2rDKnJck"],["高崎城","群馬県","FFXfv4NVwtk"],["元屋敷陶器窯跡","岐阜県","HgAXao1f5fk"]])assert(a.resolve({name,area}).some(v=>v.id===id),name);
 for(const [name,area,id] of [["高松城","岡山県","Nk_2rDKnJck"],["箕輪城","愛知県","FFXfv4NVwtk"],["無関係地点","東京都","xNV6yTjr4wU"]])assert(!a.resolve({name,area}).some(v=>v.id===id),name);
 assert(a.resolve({name:"伊達政宗"},"person").some(v=>v.id==="pNXmWGt0yB4"));
-if(process.argv.includes("--release")){assert.equal(report.total-report.matched,0,"Unmatched rows remain");assert.equal(report.playbackVerified,report.videoCount,"Playback verification incomplete");}
+if(process.argv.includes("--release")){assert.equal(report.total-(report.fullCandidateRows??report.matched),0,"Unmatched or overview-only rows remain");assert.equal(report.playbackVerified,report.videoCount,"Playback verification incomplete");}
 
 const chapter=a.resolve({name:"エディンバラ城",area:"イギリス",group:3})[0];assert.equal(chapter.start,140);assert.equal(chapter.end,189);assert(a.embed(chapter.id,chapter.start,chapter.end).includes("start=140&end=189"));assert(!a.resolve({name:"エディンバラ城",area:"フランス",group:3}).some(v=>v.id==="lu3YXIWZN_c"));assert(a.resolve({name:"会津若松城",area:"福島県"}).some(v=>v.id==="532-M7fFjLk"));assert(a.resolve({name:"山形城",area:"山形県"}).some(v=>v.id==="mlNSpc9_5Bk"));assert(a.resolve({name:"最上義光"},"person").some(v=>v.id==="mlNSpc9_5Bk"));assert(!a.embed(chapter.id,-1,7).includes("&start="));
