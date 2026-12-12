@@ -270,25 +270,7 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
   }
   return {level:'個別あらすじ未調査',hook:context[0],text:context[1],paragraphs:[context[1]],look:context[2],metadata:true,sources:[['掲載元・調査先',c.official||c.source||c.sources?.[0]]]};
  }
- let currentSpeech=null,currentSpeechButton=null;
- function stopStorySpeech(){
-  if(currentSpeech)try{window.speechSynthesis.cancel()}catch{}currentSpeech=null;if(currentSpeechButton)currentSpeechButton.textContent='あらすじを聞く';currentSpeechButton=null;
- }
- function speechControl(root,story){
-  if(!('speechSynthesis'in window)||!('SpeechSynthesisUtterance'in window))return;
-  const msg=el('small','','story-voice-note'),b=button('あらすじを聞く',()=>{
-   if(currentSpeechButton===b){stopStorySpeech();return}stopStorySpeech();
-   const voices=window.speechSynthesis.getVoices(),voice=voices.find(v=>v.localService&&/^ja(?:-|$)/i.test(v.lang));
-   if(!voice){msg.textContent='端末の日本語読み上げ音声が未導入、またはブラウザがローカル音声を提供していません。';return}
-   const u=new window.SpeechSynthesisUtterance((story.metadata?'この地点の個別の歴史は未調査です。一般的な見方を紹介します。':story.unconfirmed?'参考概要です。出典は未確認です。':'')+story.hook+'。'+story.text+'。見学のヒント。'+story.look);u.voice=voice;u.lang='ja-JP';u.rate=.95;currentSpeech=u;currentSpeechButton=b;b.textContent='読み上げを止める';msg.textContent='';
-   const finish=()=>{if(currentSpeech===u){currentSpeech=null;currentSpeechButton=null;b.textContent='あらすじを聞く'}};
-   u.onend=finish;u.onerror=()=>{finish();msg.textContent='読み上げを完了できませんでした。'};try{window.speechSynthesis.speak(u)}catch{finish();msg.textContent='読み上げはこの端末で利用できません。'}
-  });
-  root.append(b,msg);const d=root.closest('dialog');if(d)d.addEventListener('close',()=>{if(currentSpeechButton===b)stopStorySpeech()},{once:true});
- }
- if(typeof document!=='undefined')document.addEventListener('visibilitychange',()=>{if(document.hidden)stopStorySpeech()});
- const storySpeechObserver=typeof MutationObserver==='function'?new MutationObserver(()=>{if(currentSpeechButton&&(!currentSpeechButton.isConnected||!currentSpeechButton.closest('dialog')?.open))stopStorySpeech()}):null;
- function observeStorySpeech(){if(storySpeechObserver&&typeof document!=='undefined'&&document.body)storySpeechObserver.observe(document.body,{childList:true,subtree:true})}
+ function stopStorySpeech(){} // Old custom narration retired; the historical text remains.
  function storyCard(root,c,isFacility=false){
   const s=storyModel(c,isFacility),card=el('section',null,'story-card');card.dataset.level=s.metadata?'missing':s.unconfirmed?'reference':'sourced';
   card.append(el('div','歴史を知らなくても楽しめる','story-kicker'),el('h3','この場所のあらすじ','story-title'),el('small',s.level,'story-status'),el('h4',s.hook,'story-hook'));
@@ -300,7 +282,7 @@ function routeLinks(parent,c){const r=el('div',null,'guide-actions');link(r,'公
   const tip=el('div',null,'story-tip');tip.append(el('strong','現地ではここに注目'),el('p',s.look));card.append(tip);
   const terms=s.glossary||storyTerms.filter(([word])=>s.text.includes(word)).slice(0,4);if(terms.length){const fold=el('details',null,'story-words');fold.append(el('summary','歴史用語をやさしく説明'));const dl=el('dl');for(const [word,meaning] of terms)dl.append(el('dt',word),el('dd',meaning));fold.append(dl);card.append(fold)}
   sourceList(card,s.sources);if(s.metadata||s.unconfirmed)link(card,'公式資料を調べる ↗',officialSearch(c,'歴史 由来 文化財 公式'));
-  root.append(card);speechControl(card,s);observeStorySpeech();return card;
+  root.append(card);return card;
  }
 
 
