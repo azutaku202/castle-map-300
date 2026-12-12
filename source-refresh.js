@@ -1,6 +1,6 @@
 'use strict';
 (()=>{
- const URL_REMOTE='https://raw.githubusercontent.com/azutaku202/castle-map-300/main/source-refresh.json';
+ const URL_REMOTE='https://raw.githubusercontent.com/NotBluetooth/castle-map-300/main/source-refresh.json';
  const KEY='castle-source-observations:'+new URL('./',location.href).href;
  const limit=5000000, interval=6*60*60*1000, states=['baseline','unchanged','changed','unavailable','link_only'];
  const labels={baseline:'初回取得',unchanged:'前回から変化なし',changed:'変更を検出',unavailable:'取得できず',link_only:'公式リンク・手動確認専用'};
@@ -41,7 +41,7 @@
 /* All-catalogue research data. Immutable content-addressed shards, independent of
  * app versions. No network access is required to read the installed snapshot. */
 (()=>{
- const ROOT='https://raw.githubusercontent.com/azutaku202/castle-map-300/castle-information-packs-v1/',INDEX=ROOT+'index.json',CACHE='castle-offline-research-v1:'+new URL('./',location.href).href,N=32,LIMIT=3000000;
+ const ROOT='https://raw.githubusercontent.com/NotBluetooth/castle-map-300/castle-information-packs-v1/',INDEX=ROOT+'index.json',CACHE='castle-offline-research-v1:'+new URL('./',location.href).href,N=32,LIMIT=3000000;
  const states={baseline:'初回取得',unchanged:'変更なし',changed:'変更を検出・要確認',unavailable:'最新取得失敗',link_only:'手動確認専用',pending:'未取得'};
  const kinds={safety:'熊・安全・規制',visit:'公式訪問案内',access:'交通・登城',museum:'資料館',timetable:'時刻表',history:'歴史',history_reference:'歴史資料候補',reference:'関連資料',position:'位置の出典'};
  const norm=s=>String(s??'').normalize('NFKC').trim(),str=(s,n=300)=>typeof s==='string'&&s.length<=n,object=x=>x&&typeof x==='object'&&!Array.isArray(x),array=(x,n,fn)=>Array.isArray(x)&&x.length<=n&&x.every(fn);
@@ -110,10 +110,11 @@
    if(rows){memo.set(p.sha256,rows);if(memo.size>8)memo.delete(memo.keys().next().value);}return rows;
   })().catch(()=>null).finally(()=>shardTasks.delete(p.sha256));shardTasks.set(p.sha256,task);return task;
  }
- async function get(c,facility=false){await init();if(!c||c.id==null)return null;const id=(facility?'facility:':'castle:')+c.id,i=parseInt((await hash(new TextEncoder().encode(id))).slice(0,2),16)%N;
+ async function get(c,facility=false,{fresh=false}={}){await init();if(!c||c.id==null)return null;const id=(facility?'facility:':'castle:')+c.id,i=parseInt((await hash(new TextEncoder().encode(id))).slice(0,2),16)%N;
   const matches=rows=>{const row=rows?.[id];return row&&norm(row.name)===norm(c.name)&&norm(row.area)===norm(c.area)?row:null};
+  if(fresh&&networkOK(false)&&!document.hidden){const m=await latestManifest();if(m){const row=matches(await siteShard(m.shards[i],true));if(row)return row;}}
   if(current){const local=matches(await siteShard(current.shards[i],false));if(local)return local;}
-  if(!networkOK(true)||document.hidden)return null;
+  if(!networkOK(!fresh)||document.hidden)return null;
   const m=await latestManifest();if(!m)return null;return matches(await siteShard(m.shards[i],true));
  }
  const el=(t,v)=>{const n=document.createElement(t);if(v!=null)n.textContent=v;return n};
@@ -138,4 +139,78 @@
  }
  function start(){const auto=()=>{const now=Date.now();if(!document.hidden&&networkOK(false)&&!running&&now-lastAttempt>=900000&&now-lastSuccess>=6*3600000&&(!current||now-Date.parse(current.generatedAt)>=6*3600000))check(false).catch(()=>{});};const resume=()=>{if(!document.hidden){auto();notify();}};window.addEventListener('online',resume);document.addEventListener('visibilitychange',resume);document.getElementById('info-sync-mode')?.addEventListener('change',auto);(navigator.connection||navigator.mozConnection||navigator.webkitConnection)?.addEventListener?.('change',auto);setInterval(auto,60000);init().then(()=>setTimeout(auto,30000));}
  window.CASTLE_OFFLINE_RESEARCH={start,check,get,mount,getState:()=>current?.counts||null,manifestValid};
+})();
+
+
+/* Visible site live visit checks. Sources are observations, never verified access conditions. */
+(()=>{
+ const DAY=86400000, TTL=300000, ROOT='https://raw.githubusercontent.com/yasumorishima/japan-wildlife-sightings/main/docs/data/', CREDIT='https://github.com/yasumorishima/japan-wildlife-sightings', LICENSES=CREDIT+'/blob/main/docs/licenses.md', OSM='https://overpass-api.de/api/interpreter';
+ const norm=s=>String(s||'').normalize('NFKC').replace(/[\s・]/g,'').toLowerCase();
+ const point=c=>Number.isFinite(c?.lat)&&Number.isFinite(c?.lon)&&Math.abs(c.lat)<=90&&Math.abs(c.lon)<=180;
+ const km=(a,b)=>Math.hypot((a.lat-b.lat)*111.2,(a.lon-b.lon)*111.2*Math.cos(a.lat*Math.PI/180));
+ const date=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(Date.parse(s)).toISOString().slice(0,10)===s;
+ const clean=(s,n=180)=>typeof s==='string'?s.trim().slice(0,n):'';
+ const el=(t,v)=>{const n=document.createElement(t);if(v!=null)n.textContent=v;return n;};
+ const link=(root,t,url)=>{try{const u=new URL(url);if(u.protocol!=='https:'||u.username||u.password)return;const a=el('a',t);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';root.append(a);}catch{}};
+ const online=()=>typeof navigator!=='undefined'&&navigator.onLine!==false&&!document.hidden&&window.CASTLE_INFO_SYNC?.policy(document.getElementById('info-sync-mode')?.value||'auto',navigator.onLine,navigator.connection||navigator.mozConnection||navigator.webkitConnection)==='allow';
+ const fullNetwork=()=>{const n=navigator.connection||navigator.mozConnection||navigator.webkitConnection;return online()&&!n?.saveData&&n?.type!=='cellular'&&!['slow-2g','2g'].includes(n?.effectiveType)};
+ async function json(url,max,timeout=18000){
+  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),timeout);
+  try{const r=await fetch(url,{cache:'no-store',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer',signal:ctrl.signal});if(!r.ok||Number(r.headers.get('content-length'))>max)throw Error('HTTP '+r.status);let raw='';
+   if(r.body?.getReader){const reader=r.body.getReader(),decoder=new TextDecoder('utf-8',{fatal:true});let size=0;try{for(;;){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>max)throw Error('size');raw+=decoder.decode(value,{stream:true});}raw+=decoder.decode();}finally{try{await reader.cancel()}catch{}reader.releaseLock();}}
+   else{raw=await r.text();if(raw.length>max)throw Error('size');}return JSON.parse(raw);
+  }finally{clearTimeout(timer);}
+ }
+ function bearRows(j,now=Date.now()){if(j?.type!=='FeatureCollection'||!Array.isArray(j.features)||j.features.length>150000)throw Error('schema');
+  const list=[];for(const f of j.features){const p=f?.properties,g=f?.geometry;if(g?.type!=='Point'||!Array.isArray(g.coordinates)||g.coordinates.length!==2||!p||!['tsukinowaguma','higuma','bear'].includes(p.s)||!date(p.d)||Date.parse(p.d)>now+DAY||now-Date.parse(p.d)>366*DAY)continue;
+   const c={lon:g.coordinates[0],lat:g.coordinates[1],date:p.d,area:clean(p.p,20),credit:clean(p.a,150),category:clean(p.c,40)};
+   if(point(c)&&c.lat>=24&&c.lat<=46&&c.lon>=122&&c.lon<=150&&c.credit)list.push(c);
+  }return list;
+ }
+ function nearby(rows,c,now=Date.now()){if(!point(c))return[];const seen=new Set();return rows.filter(x=>now-Date.parse(x.date)<=90*DAY&&Date.parse(x.date)<=now+DAY&&km(x,c)<=5.1).map(x=>({...x,km:km(x,c)})).sort((a,b)=>b.date.localeCompare(a.date)||a.km-b.km).filter(x=>{const k=[x.date,x.lat,x.lon,x.credit].join('|');if(seen.has(k))return false;seen.add(k);return true;});}
+ let bear=null,bearTask=null,bearAttempt=0;
+ async function bearGet(){if(bearTask)return bearTask;if(Date.now()-bearAttempt<TTL)return {data:bear,checked:false};if(!fullNetwork())return {data:bear,checked:false};bearAttempt=Date.now();
+  bearTask=(async()=>{try{const meta=await json(ROOT+'meta.json',150000);if(typeof meta?.generated_at!=='string'||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(meta.generated_at)||!date(meta.generated_at.slice(0,10))||Date.parse(meta.generated_at+'+09:00')>Date.now()+DAY||!Array.isArray(meta.sources)||meta.sources.length>100)throw Error('schema');
+   if(bear&&meta.generated_at<bear.generated)throw Error('older feed');
+   if(!bear||bear.generated!==meta.generated_at){const j=await json(ROOT+'sightings.min.geojson',26000000,35000);bear={generated:meta.generated_at,rows:bearRows(j),sources:meta.sources};}return {data:bear,checked:true};
+  }catch{return {data:bear,checked:false};}finally{bearTask=null;}})();return bearTask;
+ }
+ function osmMatch(j,c){if(!point(c)||!Array.isArray(j?.elements)||j.elements.length>500)return null;
+  const names=new Set([c.name,...(Array.isArray(c.aliases)?c.aliases.filter(x=>typeof x==='string'):[])].filter(Boolean).map(norm));if(!names.size)return null;
+  const hits=[];for(const x of j.elements){const t=x?.tags||{},p=x.type==='node'?x:x.center;if(!point({lat:p?.lat,lon:p?.lon})||!['node','way','relation'].includes(x.type)||!Number.isSafeInteger(x.id)||!['name','name:ja','name:en','official_name','alt_name'].some(k=>String(t[k]||'').split(';').some(n=>names.has(norm(n))))||km(c,p)>0.55)continue;
+   if(!t.historic&&!t.tourism&&!t.leisure&&!t.museum&&!t.amenity)continue;
+   const v={hours:clean(t.opening_hours),fee:clean(t.fee,50),charge:clean(t.charge),access:clean(t.access,50),url:'https://www.openstreetmap.org/'+x.type+'/'+x.id};if(v.hours||v.fee||v.charge||v.access)hits.push(v);
+  }
+  if(hits.length!==1)return null;return hits[0];
+ }
+ const osmCache=new Map(),osmTasks=new Map();let osmLast=0;
+ async function osmGet(c){if(!online()||!point(c))return null;const k=[c.id,c.name,c.area,c.lat,c.lon].join('|');const old=osmCache.get(k);if(old&&Date.now()-old.at<15*60000)return {...old,stored:true};if(osmTasks.has(k))return osmTasks.get(k);if(Date.now()-osmLast<1500)return old?{...old,stored:true}:null;osmLast=Date.now();
+  const q='[out:json][timeout:12];(nwr(around:550,'+c.lat+','+c.lon+')[name][opening_hours];nwr(around:550,'+c.lat+','+c.lon+')[name][fee];nwr(around:550,'+c.lat+','+c.lon+')[name][charge];);out center tags 200;';
+  const t=(async()=>{try{const j=await json(OSM+'?data='+encodeURIComponent(q),1000000);const v=osmMatch(j,c),result={value:v,at:Date.now()};osmCache.set(k,result);if(osmCache.size>64)osmCache.delete(osmCache.keys().next().value);return result;}catch{return old?{...old,stored:true,failed:true}:null;}finally{osmTasks.delete(k);}})();osmTasks.set(k,t);return t;
+ }
+ function officialFacts(row){const result=[];for(const s of row?.sources||[]){if(!s.lastSuccess||!s.facts?.length||!s.kinds?.some(k=>['visit','museum','access'].includes(k)))continue;for(const f of s.facts){const hours=(f.hours||[]).map(x=>clean(x,100)).filter(Boolean);for(const spec of f.specs||[]){const d=[].concat(spec.dayOfWeek||[]).map(x=>clean(x,100).split('/').pop()).filter(Boolean);if(spec.opens&&spec.closes)hours.push(d.join('・')+' '+clean(spec.opens,30)+'〜'+clean(spec.closes,30)+(spec.validFrom?'（'+clean(spec.validFrom,20)+'〜'+clean(spec.validThrough,20)+'）':''));}
+  if(hours.length)result.push({hours,source:s.url,success:s.lastSuccess,state:s.state});}}return result.slice(0,4);}
+ function mount(root,c,facility=false){
+  if(!root||!c?.name||root.querySelector('.visit-live-auto'))return;
+  const section=el('section');section.className='visit-live-auto guide-source-fold';section.append(el('h4','最新の見学情報（自動照合）'));const b=el('div'),v=el('div');section.append(b,v);root.append(section);
+  b.append(el('p','クマの周辺公開情報を確認中。'));v.append(el('p','公開時間・休館日・料金を確認中。'));
+  const alive=()=>section.isConnected;const paintBear=async()=>{try{const main=await window.CASTLE_VISIT_GUIDE?.syncBearReports?.({visible:true});if(!alive())return;b.replaceChildren();
+   const current=window.CASTLE_VISIT_GUIDE?.bearStatus?.(c);b.append(el('strong','クマ出没情報（代表地点の約5km圏）'));if(current){b.append(el('p',current.label+'：'+current.text));if(current.checked)b.append(el('small','公式配信の取得日 '+current.checked+'／最新記録 '+(current.sourceLatest||'不明')));if(current.sources?.[0])link(b,'公式出典',current.sources[0]);}if(main?.status)b.append(el('small',main.status));
+   if(!/^(北海道|東京都|京都府|大阪府|.{1,4}県)$/.test(c.area||''))return;
+   const pending=el('p','追加の自治体公開情報を照合中。');b.append(pending);const x=await bearGet();if(!alive())return;pending.remove();
+   if(!x.data){b.append(el('p','追加配信を取得できません。通信設定・公開範囲によっては確認できません。'));return;}
+   const near=nearby(x.data.rows,c);b.append(el('p','追加公開データ：'+x.data.generated.replace('T',' ')+' JST'+(x.checked?'':'（前回取得分）')+'／直近90日・約5km圏の掲載 '+near.length+'件'));
+   for(const y of near.slice(0,5))b.append(el('p',y.date+' 約'+y.km.toFixed(1)+'km／'+y.credit));
+   if(!near.length)b.append(el('p','該当する掲載なし。未収録地域・未報告・更新遅れがあり、安全を保証しません。'));
+   link(b,'集約データの対象地域・更新状況',CREDIT);b.append(el('br'));link(b,'自治体ごとの利用条件・出典',LICENSES);
+  }catch{if(alive())b.replaceChildren(el('p','クマ情報の自動取得に失敗。公式情報・保存済み案内を確認してください。'));}};
+  const paintVisit=async()=>{try{const [row,osm]=await Promise.all([window.CASTLE_OFFLINE_RESEARCH?.get(c,facility,{fresh:true}).catch(()=>null),osmGet(c).catch(()=>null)]);if(!alive())return;v.replaceChildren();v.append(el('strong','公開時間・定休日・料金（取得候補）'));
+   const facts=officialFacts(row);for(const f of facts){v.append(el('p','公式案内由来の公開時間：'+f.hours.join(' ／ ')),el('small','資料取得日 '+new Date(f.success).toLocaleString('ja-JP')+'／'+(f.state==='unavailable'?'前回成功分':'機械読取・臨時変更未判定')));link(v,'掲載元',f.source);}
+   if(osm?.value){const o=osm.value;if(o.hours)v.append(el('p','公開時間・休館日ルール（原文）：'+o.hours));else v.append(el('p','公開時間・定休日：地図に登録なし'));if(o.fee||o.charge)v.append(el('p','料金：'+(o.charge||({yes:'有料（金額未登録）',no:'無料との登録',donation:'寄付制'}[o.fee]||o.fee))));else v.append(el('p','料金：未登録'));if(o.access)v.append(el('p','公開範囲・アクセス：'+o.access));v.append(el('small','取得 '+new Date(osm.at).toLocaleString('ja-JP')+(osm.stored?'（保存済み）':'')+'／地図登録の参考値、公式確認前'));link(v,'© OpenStreetMap contributors（ODbL）',o.url);v.append(el('br'));link(v,'地図データの利用条件','https://www.openstreetmap.org/copyright');}
+   if(!facts.length&&!osm?.value)v.append(el('p','利用条件の一致する自動取得データなし。保存済み情報と公式案内をご確認ください。'));
+   v.append(el('p','祝日・臨時休館・最終入場・年齢別料金は自動判定しません。'));if(c.official)link(v,'施設の公式案内',c.official);
+  }catch{if(alive())v.replaceChildren(el('p','最新の利用条件を取得できませんでした。保存済み案内を確認してください。'));}};
+  queueMicrotask(()=>{if(!alive())return;paintBear();paintVisit();});
+ }
+ window.CASTLE_VISIT_LIVE={mount,nearby,bearRows,osmMatch,officialFacts};
 })();
