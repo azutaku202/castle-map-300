@@ -25,3 +25,9 @@ assert(a.resolve({name:"姫路城大天守",area:"兵庫県"},"historic").some(v
 assert(a.resolve({name:"名古屋城",area:"愛知県"}).some(v=>v.id==="tsmJrhaWBI0"));
 assert(a.resolve({name:"坂本龍馬"},"person").some(v=>v.id==="loovYAywWD0"));
 assert(!a.resolve({name:"架空の城",area:"東京都",history:"徳川家康の時代。"}).some(v=>v.id==="Hk-hORWL3F4"));
+
+// Display selection must not drop valid alternatives or duplicate an official upload.
+{
+ const rows=a.displayRows([{id:"abcdefghijk",title:"A",provider:"school",level:"site"},{id:"bcdefghijkl",title:"B",provider:"tokunaga",level:"person"},{id:"cdefghijklm",title:"C",provider:"school",level:"event"},{id:"defghijklmn",title:"D",provider:"himeji",level:"site"}],[{id:"abcdefghijk",title:"Official A",officialUploader:true},{id:"efghijklmno",title:"Official site E",officialUploader:false}]);
+ assert.equal(rows.length,5);assert.equal(rows[0].id,"abcdefghijk");assert.equal(new Set(rows.map(x=>x.id)).size,5);assert.equal(rows.slice(0,3).length,3);assert.equal(rows.slice(3).length,2);assert.equal(a.displayRows([]).length,0);
+}

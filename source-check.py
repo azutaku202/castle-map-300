@@ -3,6 +3,7 @@ Machine observations are not a reviewed opening-hours/timetable update.
 """
 import concurrent.futures, datetime, hashlib, html.parser, ipaddress, json, pathlib, re, socket, threading, time, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from source_scheduler import collect_sources
+import official_video_auto
 ROOT=pathlib.Path(__file__).resolve().parent
 UA='CastleArchiveSourceCheck/1.1 (+https://github.com/azutaku202/castle-map-300)'
 MAX=3_000_000
@@ -168,7 +169,7 @@ def check(item,old):
         if 'html' in content:
             p=Page();p.feed(raw.decode(h.get_content_charset() or 'utf-8','replace'));visible=' '.join(' '.join(p.text).split())
             if len(visible)<60: raise ValueError('insufficient page text')
-            facts=facts_from(p.docs,names);observed=observe(p,final);digest=hashlib.sha256((visible+'\n'+json.dumps(facts,ensure_ascii=False,sort_keys=True)).encode()).hexdigest()
+            facts=facts_from(p.docs,names);observed=observe(p,final);observed['officialVideo']=official_video_auto.extract(raw.decode(h.get_content_charset() or 'utf-8','replace'),final,observed.get('title',''));digest=hashlib.sha256((visible+'\n'+json.dumps(facts,ensure_ascii=False,sort_keys=True)).encode()).hexdigest()
         elif 'pdf' in content or raw.startswith(b'%PDF'): digest=hashlib.sha256(raw).hexdigest()
         elif 'json' in content: digest=hashlib.sha256(raw).hexdigest()
         else: raise ValueError('unsupported response type')
@@ -182,7 +183,7 @@ def run():
     standalone=registry_doc.get('standaloneMuseums',{})
     old=read('source-fingerprints.json',{}).get('sources',{});urls={}
     for c in registry.values():
-        for s in c['sources']: urls.setdefault(s['url'],set()).update(s.get('facilities',[]))
+        for s in c['sources']: urls.setdefault(s['url'],set()).update([c['name'],*s.get('facilities',[])])
     for m in standalone.values():
         for u in m['sources']: urls.setdefault(u,set()).add(m['name'])
     def collect(entries):
@@ -216,7 +217,7 @@ def run():
     for id,c in registry.items():
         links=[];discoveries=[];seen=set()
         for s in c['sources']:
-            x=index[s['url']];matched=[f for f in x.get('facts',[]) if norm(f['name']) in {norm(n) for n in s['facilities']}]
+            x=index[s['url']];matched=[f for f in x.get('facts',[]) if norm(f['name']) in {norm(n) for n in [c['name'],*s['facilities']]}]
             links.append({'url':s['url'],'kinds':s['kinds'],'state':x['state'],'checkedAt':x['checkedAt'],'lastSuccess':x.get('lastSuccess'),'changedAt':x.get('changedAt'),'lastModified':x.get('lastModified',''),'facts':matched})
             if c.get('needs',{}).get('walk',True):
                 for item in x.get('observed',{}).get('walking',[]):
@@ -236,5 +237,14 @@ def run():
     museum_reviews={id:{'name':m['name'],'links':[{'url':u,'state':index[u]['state'],'checkedAt':index[u]['checkedAt'],'lastSuccess':index[u].get('lastSuccess')} for u in m['sources']]} for id,m in standalone.items()}
     stamp=now();save('source-fingerprints.json',{'schema':1,'checkedAt':stamp,'sources':index});save('source-refresh.json',{'schema':1,'version':version,'checkedAt':stamp,'castles':output,'standaloneMuseums':museum_reviews,'totals':{k:sum(x['state']==k for x in results) for k in ('baseline','unchanged','changed','unavailable','link_only')}})
     save('source-review-queue.json',{'schema':1,'checkedAt':stamp,'version':version,'castles':{id:{'name':registry[id]['name'],'review':row['review'],'candidates':row['discoveries'],'changedSources':[x['url'] for x in row['links'] if x['state']=='changed'],'unavailableSources':[x['url'] for x in row['links'] if x['state']=='unavailable'],'manualReviewSources':[x['url'] for x in row['links'] if x['state']=='link_only']} for id,row in output.items()}})
+    try:
+        previous=read('official-videos-auto.json',{}).get('sites',{})
+        auto,extra=official_video_auto.collect(registry_doc.get('videoSites',{}),index,read('official-video-source-cache.json',{}).get('sources',{}),previous,check,collect_sources)
+        save('official-videos-auto.json',auto)
+        save('official-video-source-cache.json',{'schema':1,'sources':extra})
+        print('Official video sites:',auto['matchedSites'],'/',auto['totalSites'],'Links:',auto['links'],'Sources checked:',auto['checkedSites'])
+    except Exception as e:
+        # The original source refresh is independent; never overwrite the last good video snapshot with an exception.
+        print('Official video collector failed:',type(e).__name__)
     print('Sources:',len(results),'Castles:',len(output),'Newly followed URLs:',len(pending),'Candidate-bearing castles:',sum(bool(c['discoveries']) for c in output.values()))
 if __name__=='__main__': run()
