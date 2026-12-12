@@ -21,3 +21,9 @@ jp-municipal-heritage (kazuki-netizen), CC BY 4.0: https://github.com/kazuki-net
 47都道府県の自治体指定文化財データ（jp-municipal-heritage, kazuki-netizen, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ 、取得コミット https://github.com/kazuki-netizen/jp-municipal-heritage/commit/2303e533b4bf96d6e26d0fed7d68849e12c4be7d）から城館・陣屋・砦等および古戦場を名称・分類で抽出。文化庁の既存史跡記録を城郭側に移行し、一部は既存のWikipedia/Wikidata由来の公開座標データ（上記 travel-log-data、CC BY-SA 4.0 / CC0）から追加。原資料・加工データのリンクを保持。名称分類は個別の沿革を保証しない。町中心点・複数異なる文化財に共通するジオコードは除外し、位置未確認のまま検索・訪問記録に登録。住所ジオコードは参考位置であり、遺構の中心・入口ではない。
 
 城郭追加 1459件（参考座標 440、位置未確認 1019）、古戦場追加 40件（参考座標 8、位置未確認 32）。既存の詳細調査済み城郭のデータ・訪問IDは保持。全ての現存・消滅城館を網羅したものではない。
+
+## 10.2.70 著名な古戦場・政変・事件跡の補完（2026-12-12）
+
+新規 49 件（代表座標あり 6、位置未確認 43）、既存 ID を保持した検索語・史跡情報補完 11 件。古戦場は battle、政治事件・記念碑は historic として収録し、事件名・関係人物・時代・所在地・個別出典を記録。戦場の範囲と現代の代表地点・碑は区別。位置不明の地点は町中心や推測値で補わない。各地点の公開状況・現地交通は個別確認が必要。
+
+公式文化財・自治体・公式観光案内を優先し、一部は全国風景ガイド（https://view.ash.jp/inf/siro_kosen?f=l）または史跡・古戦場データベース（https://hosp.jp/japan-historic-sites/）を参考に、独自の短い説明を作成。既存の座標補完元（https://github.com/rtcode337/travel-log-data/blob/main/tourist/README.md、CC BY-SA 4.0 / CC0）から施設固有の代表座標のみ再利用。馬防柵は愛知県公表座標（https://www.pref.aichi.jp/shinshiroshitara/nature/geo/data/1-10_landform.html）。出典は各データに保持する。
