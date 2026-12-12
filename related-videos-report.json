@@ -1,15 +1,15 @@
 {
   "base": "2b085b0031dcc41c94fc8b3a66027fe5406d2fc0",
-  "videoCount": 283,
+  "videoCount": 285,
   "counts": [
     {
       "name": "基本300城",
       "records": 300,
-      "site": 71,
+      "site": 72,
       "person": 24,
-      "event": 20,
+      "event": 19,
       "missing": 185,
-      "assignments": 182
+      "assignments": 184
     },
     {
       "name": "追加城郭",
@@ -68,15 +68,16 @@
   ],
   "total": 8965,
   "matched": 379,
-  "assignments": 547,
+  "assignments": 549,
   "scope": "raw rows, duplicates included; person index generated using guide history adapter",
   "limitations": "公開メタデータと入力根拠の機械検査であり、動画全編の内容・実再生を保証しない。旧候補は再審査対象。",
   "playbackVerified": 0,
   "chapterOnlyRows": 63,
   "fullCandidateRows": 316,
   "languagePolicy": "日本語で公開された動画を優先。日本語UI・字幕設定。音声言語・字幕の実再生未確認。概要章だけは専用教材とは別集計。",
-  "reviewedRows": 1,
-  "reviewedDirectRows": 1,
-  "reviewedAssignments": 3,
-  "selectionPolicy": "新規承認と旧候補を別集計。地点ID・地域・主題・役割・時期を照合。本文への単なる人名・事件名の登場は不採用。"
+  "reviewedRows": 3,
+  "reviewedDirectRows": 2,
+  "reviewedAssignments": 5,
+  "selectionPolicy": "新規承認と旧候補を別集計。地点ID・地域・主題・役割・時期を照合。本文への単なる人名・事件名の登場は不採用。",
+  "displayPolicy": "城攻め・攻防・開城、関連合戦、歴史事件、行政・公的機関公式、一般解説、補足の順。公式動画があれば表示3枠内に確保。外部行政動画ページはYouTube件数に含めない。"
 }
