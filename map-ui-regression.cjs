@@ -62,6 +62,7 @@ async function checkMap(){
   $('travel-prep-close').click();check(!$('primary-learn'),'learning tab is replaced; archived lessons remain in the menu');
   $('mode-hub-open').click();$('history-library-open').click();const study=$('history-library-dialog');
   check(study.open&&!$('mode-hub').open,'history classroom opens independently');
+  check(!!study.querySelector('.hl-filter')&&!!study.querySelector('.hl-row'),'saved historical records open as the default');const courseTab=[...study.querySelectorAll('.hl-nav button')].find(x=>x.textContent==='学習室');check(!!courseTab,'archived classroom remains accessible');courseTab.click();
   check(study.querySelector('.hl-study-home .hl-study-primary')?.textContent==='最初から学ぶ','first start');
   check(CASTLE_HISTORY_LIBRARY.courseInfo().personCount>=47,'person biographies count');
   study.querySelector('.hl-person-entry').click();
