@@ -61,38 +61,12 @@ async function checkMap(){
   preset('standard').click();check($('offline-photo-depth').value==='3'&&preset('standard').getAttribute('aria-pressed')==='true','standard preset state');
   $('travel-prep-close').click();check(!$('primary-learn'),'learning tab is replaced; archived lessons remain in the menu');
   $('mode-hub-open').click();$('history-library-open').click();const study=$('history-library-dialog');
-  check(study.open&&!$('mode-hub').open,'history classroom opens independently');
-  check(!!study.querySelector('.hl-filter')&&!!study.querySelector('.hl-row'),'saved historical records open as the default');const courseTab=[...study.querySelectorAll('.hl-nav button')].find(x=>x.textContent==='学習室');check(!!courseTab,'archived classroom remains accessible');courseTab.click();
-  check(study.querySelector('.hl-study-home .hl-study-primary')?.textContent==='最初から学ぶ','first start');
-  check(CASTLE_HISTORY_LIBRARY.courseInfo().personCount>=47,'person biographies count');
-  study.querySelector('.hl-person-entry').click();
-  check(study.querySelectorAll('.hl-person-result').length===CASTLE_HISTORY_LIBRARY.courseInfo().personCount,'biography shelf opens');
-  const personQuery=study.querySelector('input[aria-label="人物伝を検索"]');personQuery.value='真田幸村';personQuery.dispatchEvent(new Event('input',{bubbles:true}));
-  check(study.querySelectorAll('.hl-person-result').length===1,'alias search exact match');
-  study.querySelector('.hl-person-result').click();
-  check(study.querySelector('.hl-person-head h2').textContent==='真田信繁','canonical name used');
-  check(study.querySelectorAll('.hl-person-chapter').length===4,'life chronology');
-  check(study.querySelector('.hl-body').scrollWidth<=study.querySelector('.hl-body').clientWidth+3,'person view fits mobile');
-  await CASTLE_HISTORY_LIBRARY.openPerson('徳川家康');
-  check(study.querySelector('.hl-person-head h2').textContent==='徳川家康','person entry API');
-  check(study.querySelectorAll('.hl-person-episode').length===2,'person-specific episode linkage');
-  await CASTLE_HISTORY_LIBRARY.open('course');
-
-  study.querySelector('.hl-study-home .hl-study-primary').click();
-  check(study.querySelector('.hl-study-title h2')?.textContent==='歴史とは何を学ぶこと？','first lesson');
-  check(CASTLE_HISTORY_LIBRARY.courseInfo().stories>=54&&CASTLE_HISTORY_LIBRARY.courseInfo().storyCoverage===32,'historical story coverage');
-  check(study.querySelector('.hl-story-card h4')?.textContent.includes('史実とは限らない'),'history episode rendered');
-  check(study.querySelector('.hl-story-source a')?.href.startsWith('https://collection.shozokan.nich.go.jp/'),'specific source available');
-  check(!study.querySelector('.hl-story-source').open,'source details collapsed');
-
-  study.querySelectorAll('.hl-study-choices button')[0].click();check(study.querySelector('.hl-study-feedback').textContent.includes('もう一度'),'wrong answer feedback');
-  study.querySelectorAll('.hl-study-choices button')[1].click();check(study.querySelector('.hl-study-feedback').textContent.includes('正解'),'correct answer feedback');
-  check(CASTLE_HISTORY_LIBRARY.courseInfo().correct===1,'quiz progress');
-  study.querySelector('.hl-study-bottom .hl-study-primary').click();check(study.querySelector('.hl-study-title h2')?.textContent==='人々が日本列島に暮らし始める','next lesson');check(study.querySelector('.hl-story-card h4').textContent.includes('納豆'),'specific historical episode follows lesson');
-  check(study.querySelector('.hl-body').scrollWidth<=study.querySelector('.hl-body').clientWidth+3,'lesson fits mobile');
-  check(JSON.parse(localStorage.getItem('castle-history-classroom-v1')).last==='paleolithic','saved resume location');study.close();
-  await CASTLE_HISTORY_LIBRARY.open('course');check(study.querySelector('.hl-study-home .hl-study-primary').textContent.includes('人々が日本列島'),'resume lesson');study.close();
-
+  check(study.open&&!$('mode-hub').open,'historical records open independently');
+  check(!!study.querySelector('.hl-filter')&&!!study.querySelector('.hl-row'),'historical records remain');
+  check(![...study.querySelectorAll('.hl-nav button')].some(x=>x.textContent==='学習室'),'retired classroom absent');
+  check(!CASTLE_HISTORY_LIBRARY.openLecture&&!CASTLE_HISTORY_LIBRARY.openPlaylist,'retired lecture APIs absent');
+  study.querySelector('.hl-row').click();await settle();check(!!study.querySelector('h2'),'record detail still renders');
+  study.close();
   const project=(x,y)=>new DOMPoint(x,180/Math.PI*Math.log(Math.tan(Math.PI/4+y*Math.PI/360)));
   const visits=[['東京都',139.691648,35.689185],['埼玉県',139.647804,35.857771],['長野県',138.180972,36.651282],['滋賀県',135.868588,35.004532],['北海道',141.347449,43.064359],['香川県',134.04297,34.34014]];
   const beforePrefZoom=zoom();for(const [name] of visits){const b=[...$('pref-visit-grid').children].find(x=>x.dataset.pref===name);check(!!b,'missing prefecture toggle '+name);b.click();}await settle();
