@@ -172,11 +172,14 @@
   }return list;
  }
  function nearby(rows,c,now=Date.now()){if(!point(c))return[];const seen=new Set();return rows.filter(x=>now-Date.parse(x.date)<=90*DAY&&Date.parse(x.date)<=now+DAY&&km(x,c)<=5.1).map(x=>({...x,km:km(x,c)})).sort((a,b)=>b.date.localeCompare(a.date)||a.km-b.km).filter(x=>{const k=[x.date,x.lat,x.lon,x.credit].join('|');if(seen.has(k))return false;seen.add(k);return true;});}
- let bear=null,bearTask=null,bearAttempt=0;
- async function bearGet(){if(bearTask)return bearTask;if(Date.now()-bearAttempt<TTL)return {data:bear,checked:false};if(!fullNetwork())return {data:bear,checked:false};bearAttempt=Date.now();
+ let bear=null,bearTask=null,bearAttempt=0,bearRestore=null;
+ const bearCache='castle-live-bear-v1',bearKey=ROOT+'sightings.min.geojson';
+ function validBearSnapshot(x){return x&&typeof x.generated==='string'&&date(x.generated.slice(0,10))&&Date.parse(x.generated+'+09:00')<=Date.now()+DAY&&Array.isArray(x.sources)&&x.sources.length<=100&&Array.isArray(x.rows)&&x.rows.length<=150000&&x.rows.every(r=>point(r)&&date(r.date)&&r.lat>=24&&r.lat<=46&&r.lon>=122&&r.lon<=150&&typeof r.credit==='string'&&r.credit.length<=150);}
+ async function restoreBear(){if(bear)return;if(!bearRestore)bearRestore=(async()=>{try{const r=await (await caches.open(bearCache)).match(bearKey);if(r){const x=await r.json();if(validBearSnapshot(x)&&(!bear||x.generated>bear.generated))bear=x;}}catch{}})();await bearRestore;}
+ async function bearGet(){if(bearTask)return bearTask;await restoreBear();if(bearTask)return bearTask;if(Date.now()-bearAttempt<TTL)return {data:bear,checked:false};if(!fullNetwork())return {data:bear,checked:false};bearAttempt=Date.now();
   bearTask=(async()=>{try{const meta=await json(ROOT+'meta.json',150000);if(typeof meta?.generated_at!=='string'||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(meta.generated_at)||!date(meta.generated_at.slice(0,10))||Date.parse(meta.generated_at+'+09:00')>Date.now()+DAY||!Array.isArray(meta.sources)||meta.sources.length>100)throw Error('schema');
    if(bear&&meta.generated_at<bear.generated)throw Error('older feed');
-   if(!bear||bear.generated!==meta.generated_at){const j=await json(ROOT+'sightings.min.geojson',26000000,35000);bear={generated:meta.generated_at,rows:bearRows(j),sources:meta.sources};}return {data:bear,checked:true};
+   if(!bear||bear.generated!==meta.generated_at){const j=await json(ROOT+'sightings.min.geojson',26000000,35000);bear={generated:meta.generated_at,rows:bearRows(j),sources:meta.sources};try{await (await caches.open(bearCache)).put(bearKey,new Response(JSON.stringify(bear),{headers:{'Content-Type':'application/json'}}));}catch{}}return {data:bear,checked:true};
   }catch{return {data:bear,checked:false};}finally{bearTask=null;}})();return bearTask;
  }
  function osmMatch(j,c){if(!point(c)||!Array.isArray(j?.elements)||j.elements.length>500)return null;
