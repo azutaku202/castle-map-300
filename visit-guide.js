@@ -968,7 +968,7 @@ const BEAR_REPORTS=[
  {area:'秋田県',names:['秋田城','秋田城跡','秋田城跡歴史資料館'],status:'management_notice',label:'クマ目撃情報に伴う対応案内あり',text:'秋田市が資料館・史跡公園のクマ対応を掲載。個別の目撃日時・場所はこの案内からは確定できません。公開・ガイド・押印の最新情報を確認してください。',sources:['https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1003616/index.html','https://www.city.akita.lg.jp/bosai-kinkyu/1048862/1048887.html']}
 ];
 // Independent dated observation index, never a prediction of absence.
-const BEAR_FEED='https://raw.githubusercontent.com/azutaku202/castle-map-300/castle-bear-data-v1/bear-data.json',BEAR_DAY=86400000;
+const BEAR_FEED='https://raw.githubusercontent.com/NotBluetooth/castle-map-300/castle-bear-data-v1/bear-data.json',BEAR_DAY=86400000;
 let bearFeed=null,bearLoad=null,bearLastTry=0;
 function bearDate(s){return typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(Date.parse(s)).toISOString().slice(0,10)===s;}
 function bearSource(s){try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&(u.hostname.endsWith('.lg.jp')||u.hostname.endsWith('.go.jp')||u.hostname==='yamaguchi-opendata.jp');}catch{return false;}}
@@ -999,12 +999,12 @@ function bearStatus(c={},terrain=''){
  if(/^(北海道|東京都|大阪府|京都府|.{1,4}県)$/.test(area))return {...base,status:'regional',label:'出没情報未確認',text:'地点別の公的収録情報なし。'};
  return {...base,status:'unknown',label:'出没情報未確認',text:'個別情報不足。'};
 }
-async function syncBearReports({manual=false,signal}={}){
+async function syncBearReports({manual=false,visible=false,signal}={}){
  if(typeof window==='undefined')return {ok:false,status:'端末外'};
  if(bearLoad)return bearLoad;
  const c=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
  if(navigator.onLine===false||c?.saveData||c?.type==='cellular'||['slow-2g','2g'].includes(c?.effectiveType)||(!manual&&(document.hidden||window.CASTLE_INFO_SYNC?.policy(document.getElementById('info-sync-mode')?.value||'auto',navigator.onLine,c)!=='allow')))return {ok:false,status:'熊情報：保存済みを使用'};
- if(!manual&&Date.now()-bearLastTry<3600000)return {ok:!!bearFeed,status:'熊情報：前回の取得結果を使用'};
+ if(!manual&&Date.now()-bearLastTry<(visible?300000:3600000))return {ok:!!bearFeed,status:'熊情報：前回の取得結果を使用'};
  bearLastTry=Date.now();const ctrl=new AbortController(),abort=()=>ctrl.abort(),timer=setTimeout(abort,25000);if(signal?.aborted)abort();else signal?.addEventListener('abort',abort,{once:true});
  bearLoad=(async()=>{try{const r=await fetch(BEAR_FEED,{cache:'no-store',credentials:'omit',redirect:'error',signal:ctrl.signal});if(!r.ok||Number(r.headers.get('content-length'))>4000000)throw Error('HTTP '+r.status);const raw=await r.text();if(raw.length>4000000)throw Error('配信サイズ超過');const j=JSON.parse(raw);if(signal?.aborted||bearFeed&&j?.generated<bearFeed.generated||!setBearFeed(j))throw Error('無効または古い観測データ');
  try{const store=await caches.open('castle-bear-reports-v1');await store.put(BEAR_FEED,new Response(raw,{headers:{'Content-Type':'application/json'}}));}catch{}
