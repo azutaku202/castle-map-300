@@ -63,6 +63,7 @@ function queue(gs){
 function validate(src,gs,batch){
  const {providers,videos}=registry(src),cat=catalog(gs),byId=new Map(videos.map(v=>[v.id,v])),errors=[],pending=[],accepted=[],duplicates=[],seen=new Set();
  check(batch?.schema===2&&Array.isArray(batch.items)&&batch.items.length<=10000,"schema:2、items 配列が必要");
+ if(src.includes("const ALLOWED_PROVIDER_IDS=")&&Object.keys(batch.providers||{}).length)throw Error("未承認の公開元は追加できません。許可リストは利用者が明示承認した場合のみ更新します。");
  for(const [k,p] of Object.entries(batch.providers||{})){check(/^[a-z][a-z0-9_-]{1,40}$/.test(k)&&!Object.hasOwn(providers,k)&&str(p?.name,2,100)&&str(p?.type,2,100)&&Number.isInteger(p.rank)&&p.rank>=0&&p.rank<=5,"公開元定義不正: "+k);providers[k]={name:p.name,type:p.type,rank:p.rank};}
  for(let i=0;i<batch.items.length;i++){
   const x=batch.items[i],fail=reason=>errors.push({row:i+1,id:x?.videoId||"",reason});

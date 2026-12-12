@@ -134,7 +134,7 @@ def site_rows(sites,index,previous,fetch_meta=metadata):
     for k,site in sites.items():
         old=previous.get(k,{})
         if old.get('name')!=site['name'] or old.get('area')!=site['area']:old={}
-        prior={v['id']:v for v in old.get('videos',[]) if isinstance(v,dict) and VIDEO_ID.fullmatch(str(v.get('id','')))}
+        prior={v['id']:v for v in old.get('videos',[]) if isinstance(v,dict) and v.get('officialUploader') is True and VIDEO_ID.fullmatch(str(v.get('id','')))}
         candidates={}
         all_sources=set(site.get('sources',[]))
         for url in list(all_sources):
@@ -166,6 +166,7 @@ def site_rows(sites,index,previous,fetch_meta=metadata):
                 out.append(before);continue
             if not meta and not matches(site,v.get('label','')):continue
             verified=bool(meta and meta.get('channel') and meta['channel'] in data.get('channels',[]))
+            if not verified:continue  # Official-site links alone do not authorize unknown uploaders.
             out.append({'id':vid,'title':meta['title'] if meta else v['label'],'source':data['source'],'author':meta.get('author','') if meta else '',
                         'officialUploader':verified,'embeddable':bool(meta and meta.get('embeddable') or (not meta and v.get('embedded'))),
                         'basis':meta['basis'] if meta else 'site-link','checkedAt':row.get('lastSuccess') or stamp(),'verifiedAt':stamp() if meta else ''})
@@ -220,7 +221,9 @@ def selftest():
     bad=site_rows(sites,index,{},lambda _: {'title':'無関係の動画','channel':'@city','basis':'youtube-api'})
     assert bad['matchedSites']==0
     bare=site_rows(sites,index,{},lambda _:None)
-    assert bare['matchedSites']==1 and not bare['sites']['castle|59']['videos'][0]['officialUploader']
+    assert bare['matchedSites']==0
+    unknown=site_rows(sites,index,{},lambda _: {'title':'姫路城の歴史','author':'未知の投稿者','channel':'@unknown','embeddable':True,'basis':'youtube-api'})
+    assert unknown['matchedSites']==0
     print('PASS official video extraction, trust, identity, metadata, fallback')
 
 if __name__=='__main__':
