@@ -16,7 +16,7 @@ function create(storage,namespace,defs,clock=Date.now){
  function saveDate(id){const previous=readDate(id);if(previous!==null)return {ok:true,fresh:false,at:previous};const at=clock();if(!integer(at)||at>8640000000000000)return {ok:false};return {ok:set(key(id),JSON.stringify({at})),fresh:true,at}}
  function display(){try{const v=JSON.parse(get(showKey));return Array.isArray(v)?[...new Set(v.filter(id=>ids.has(id)))].slice(0,3):[]}catch{return []}}
  function rows(metrics={},options={}){
-  return defs.map(d=>{const raw=metrics[d.metric],value=integer(raw)?Math.min(raw,d.target):0,at=readDate(d.id),earned=d.derived?value>=d.target:at!==null;return {...d,value:d.derived?value:earned?d.target:value,earned,at:earned?at:null,featured:earned&&display().includes(d.id)}})
+  const featured=new Set(display());return defs.map(d=>{const raw=metrics[d.metric],value=integer(raw)?Math.min(raw,d.target):0,at=readDate(d.id),earned=d.derived?value>=d.target:at!==null;return {...d,value:d.derived?value:earned?d.target:value,earned,at:earned?at:null,featured:earned&&featured.has(d.id)}})
  }
  function evaluate(metrics,{derived=false,quiet=false}={}){
   const fresh=[];let failed=false;
@@ -34,6 +34,23 @@ function create(storage,namespace,defs,clock=Date.now){
 }
 function local(namespace,defs){let storage=null;try{storage=root.localStorage}catch{}return create(storage,namespace,defs)}
 const shapes={
+banner:"M24 92V10H76L66 30L76 50H24 M36 19H58 M36 32H58 M15 92H36",
+helm:"M13 70Q13 25 50 17Q87 25 87 70L72 58L62 80H38L28 58Z M50 17V49 M15 42L5 23L37 37 M85 42L95 23L63 37 M39 55H61",
+blossom:"M50 42C27 5 3 24 24 48C-1 62 23 91 44 68C51 100 86 84 72 61C104 47 87 16 62 36C70 7 35 4 50 42Z M50 43A8 8 0 1 0 50 59A8 8 0 1 0 50 43Z",
+fan:"M50 86L8 27Q50 -2 92 27L50 86Z M50 86L25 18 M50 86V12 M50 86L75 18 M31 62Q50 53 69 62",
+moon:"M73 12A40 40 0 1 0 86 76A34 34 0 1 1 73 12Z",
+diamond:"M50 8L90 50L50 92L10 50Z M50 8V92 M10 50H90 M50 29L71 50L50 71L29 50Z",
+wheel:"M50 12A38 38 0 1 0 50 88A38 38 0 1 0 50 12Z M50 28A22 22 0 1 0 50 72A22 22 0 1 0 50 28Z M50 12V28 M50 72V88 M12 50H28 M72 50H88 M23 23L34 34 M66 66L77 77 M23 77L34 66 M66 34L77 23",
+coins:"M25 24A10 10 0 1 0 25 44A10 10 0 1 0 25 24Z M50 24A10 10 0 1 0 50 44A10 10 0 1 0 50 24Z M75 24A10 10 0 1 0 75 44A10 10 0 1 0 75 24Z M25 54A10 10 0 1 0 25 74A10 10 0 1 0 25 54Z M50 54A10 10 0 1 0 50 74A10 10 0 1 0 50 54Z M75 54A10 10 0 1 0 75 74A10 10 0 1 0 75 54Z",
+triangle:"M50 10L91 82H9Z M50 10V58 M9 82L50 58L91 82 M27 50L73 50",
+sword:"M18 15L29 18L76 66L66 76L18 29Z M17 83L81 19L85 8L71 12L12 71 M56 74L79 51 M26 57L47 78",
+fort:"M50 8L63 33L91 37L71 57L76 85L50 72L24 85L29 57L9 37L37 33Z M50 31L65 51L50 70L35 51Z",
+sun:"M50 26A24 24 0 1 0 50 74A24 24 0 1 0 50 26Z M50 8V19 M50 81V92 M8 50H19 M81 50H92 M20 20L29 29 M71 71L80 80 M20 80L29 71 M71 29L80 20",
+gate:"M10 32H90L78 15H22Z M19 84V33 M81 84V33 M11 84H89 M34 84V56H66V84 M19 45H81",
+mountain:"M5 85L35 25L50 50L65 14L95 85Z M25 44L35 25L47 45 M56 36L65 14L76 37 M5 85H95",
+waves:"M10 62Q20 44 30 62T50 62T70 62T90 62 M10 80Q20 62 30 80T50 80T70 80T90 80 M29 42V27H21L50 9L79 27H71V42 M42 42V31H58V42",
+compass:"M50 7A43 43 0 1 0 50 93A43 43 0 1 0 50 7Z M50 14L60 40L86 50L60 60L50 86L40 60L14 50L40 40Z M50 14V86 M14 50H86",
+
  crown:'M18 34L31 47L50 22L69 47L82 34L75 70H25Z M25 76H75V84H25Z',
  castle:'M14 80H86V88H14Z M24 76V61H18L50 42L82 61H76V76H57V64H43V76Z M28 43V35H21L50 14L79 35H72V43L50 30Z',
  crystal:'M50 8L81 40L65 88H35L19 40Z M50 8L50 88 M19 40H81',
@@ -53,12 +70,12 @@ function mount(parent,book,options={}){
  const doc=parent.ownerDocument,make=(tag,txt,cls)=>{const e=doc.createElement(tag);if(txt!==null&&txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e},button=(txt,fn,cls)=>{const e=make('button',txt,cls);e.type='button';e.onclick=fn;return e};
  const section=make('section',null,'tc-shelf'),heading=make('h2',options.title||'トロフィー展示室'),caption=make('p',options.caption||'この端末のプレイ実績です。全国ランキング・公式大会実績ではありません。','tc-muted'),total=make('strong',null,'tc-count'),controls=make('div',null,'tc-filters'),grid=make('div',null,'tc-grid'),notice=make('p','','tc-note');notice.setAttribute('role','status');
  const display=make('div',null,'tc-feature'),detail=make('section',null,'tc-detail');detail.hidden=true;detail.setAttribute('aria-label','記念品の詳細');
- let current='all',category='all',chosen=null;
+ let current='all',category='all',chosen=null,query='',page=0;const pageSize=60;
  function data(){try{return options.metrics?.()||{}}catch{return {}}}
  const filters=[['all','すべて'],['earned','獲得済み'],['locked','未獲得']];
- for(const [id,label] of filters){const b=button(label,()=>{current=id;render()});b.dataset.filter=id;controls.append(b)}
- const cats=make('select');cats.setAttribute('aria-label','種類');for(const value of ['all',...new Set(book.defs.map(d=>d.category))]){const o=make('option',value==='all'?'全種類':value);o.value=value;cats.append(o)}cats.onchange=()=>{category=cats.value;render()};controls.append(cats);
- section.append(heading,caption,total,display,controls,notice,grid,detail);parent.append(section);
+ for(const [id,label] of filters){const b=button(label,()=>{current=id;page=0;render()});b.dataset.filter=id;controls.append(b)}
+ const cats=make('select');cats.setAttribute('aria-label','種類');for(const value of ['all',...new Set(book.defs.map(d=>d.category))]){const o=make('option',value==='all'?'全種類':value);o.value=value;cats.append(o)}cats.onchange=()=>{category=cats.value;page=0;render()};controls.append(cats);const search=make('input');search.type='search';search.placeholder='記念章を検索';search.setAttribute('aria-label','記念章を検索');search.oninput=()=>{query=search.value.trim().normalize('NFKC').toLowerCase();page=0;render()};controls.append(search);const pager=make('div',null,'tc-filters');
+ section.append(heading,caption,total,display,controls,notice,grid,pager,detail);parent.append(section);
  function show(id,focus=true){const metrics=data(),d=book.rows(metrics).find(d=>d.id===id);if(!d)return;chosen=id;detail.hidden=false;detail.replaceChildren();const title=make('h3',d.hidden&&!d.earned?'？？？':d.name);const back=button('詳細を閉じる',()=>{detail.hidden=true;chosen=null;grid.querySelector('[data-id="'+id+'"]')?.focus()});detail.append(title,back);
  if(d.earned){const preview=make('div',null,'tc-preview'),figure=art(d,doc);preview.append(figure);const label=make('label','鑑賞角度 '),range=make('input');range.type='range';range.min='0';range.max='360';range.step='5';range.value='0';range.oninput=()=>{figure.style.transform='rotateY('+Number(range.value)+'deg)'};label.append(range);detail.append(preview,label,make('p','認定日：'+(d.at===null?'未保存':dateText(d.at))+' ／ 端末内記念品'));
  }else detail.append(make('p','未獲得'));
@@ -69,7 +86,7 @@ function mount(parent,book,options={}){
  function tile(d){const tile=button('',()=>show(d.id),'tc-tile');tile.dataset.id=d.id;tile.dataset.locked=String(!d.earned);tile.append(art(d,doc),make('strong',d.hidden&&!d.earned?'？？？':d.name),make('small',d.earned?tierName[d.tier]+'・獲得済み':d.hidden?'条件非公開':d.value+' / '+d.target));return tile}
  function render(restore=true){
  const rows=book.rows(data()),earned=rows.filter(d=>d.earned);total.textContent=earned.length+' / '+rows.length+' 種類';display.replaceChildren(make('h3','展示中（最大3個）'));const featured=earned.filter(d=>d.featured);if(featured.length){const row=make('div',null,'tc-feature-row');for(const d of featured)row.append(tile(d));display.append(row)}else display.append(make('p','獲得済みの記念品を選んで飾れます。','tc-muted'));for(const b of controls.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.filter===current));
- const shown=rows.filter(d=>(category==='all'||category===d.category)&&(current==='all'||(current==='earned')===d.earned));grid.replaceChildren(...shown.map(tile));if(!shown.length)grid.append(make('p','該当する記念品はありません。','tc-muted'));if(restore&&chosen)show(chosen,false)
+ const shown=rows.filter(d=>(category==='all'||category===d.category)&&(current==='all'||(current==='earned')===d.earned)&&(!query||(d.hidden&&!d.earned?'？？？':d.name+' '+d.description+' '+d.category).normalize('NFKC').toLowerCase().includes(query)));const pages=Math.max(1,Math.ceil(shown.length/pageSize));page=Math.min(page,pages-1);grid.replaceChildren(...shown.slice(page*pageSize,(page+1)*pageSize).map(tile));pager.replaceChildren();if(pages>1){const prev=button('前へ',()=>{page--;render()});prev.disabled=page===0;const next=button('次へ',()=>{page++;render()});next.disabled=page>=pages-1;pager.append(prev,make('span',(page+1)+' / '+pages+' ページ・'+shown.length+'種類'),next);}if(!shown.length)grid.append(make('p','該当する記念品はありません。','tc-muted'));if(restore&&chosen)show(chosen,false)
  }
  render();return {render,section,notice,show};
 }
