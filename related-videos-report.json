@@ -1,15 +1,15 @@
 {
   "base": "2b085b0031dcc41c94fc8b3a66027fe5406d2fc0",
-  "videoCount": 190,
+  "videoCount": 194,
   "counts": [
     {
       "name": "基本300城",
       "records": 300,
-      "site": 33,
+      "site": 48,
       "person": 16,
       "event": 20,
-      "missing": 231,
-      "assignments": 118
+      "missing": 216,
+      "assignments": 133
     },
     {
       "name": "追加城郭",
@@ -41,11 +41,11 @@
     {
       "name": "史跡・文化財",
       "records": 5498,
-      "site": 22,
+      "site": 23,
       "person": 0,
       "event": 1,
-      "missing": 5475,
-      "assignments": 26
+      "missing": 5474,
+      "assignments": 27
     },
     {
       "name": "資料館",
@@ -60,16 +60,19 @@
       "name": "人物・家・勢力",
       "records": 697,
       "site": 0,
-      "person": 30,
+      "person": 31,
       "event": 0,
-      "missing": 667,
-      "assignments": 61
+      "missing": 666,
+      "assignments": 62
     }
   ],
   "total": 8810,
-  "matched": 215,
-  "assignments": 352,
+  "matched": 232,
+  "assignments": 369,
   "scope": "raw rows, duplicates included; person index generated using guide history adapter",
-  "limitations": "Publisher-linked candidates. Actual playback and final manual review not complete. No general fallback. European explicit regional targets supported but none added in this batch.",
-  "playbackVerified": 0
+  "limitations": "Publisher-linked candidates; playback and manual review incomplete. Chapter-level overview is tracked separately from full video candidates.",
+  "playbackVerified": 0,
+  "chapterOnlyRows": 13,
+  "fullCandidateRows": 219,
+  "languagePolicy": "日本語で公開された動画を優先。日本語UI・字幕設定。音声言語・字幕の実再生未確認。概要章だけは専用教材とは別集計。"
 }
