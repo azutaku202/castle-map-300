@@ -74,5 +74,32 @@ function mount(parent,book,options={}){
  render();return {render,section,notice,show};
 }
 function announce(target,result,motion=true){if(!target||!result)return;target.hidden=!result.fresh.length&&!result.failed;target.textContent=result.fresh.length?'新しい記念品：'+result.fresh.map(d=>d.name).join('・')+(result.failed?'（一部保存失敗）':''):result.failed?'記念品を保存できません。':'';target.classList.toggle('tc-unlock',!!motion&&result.fresh.length>0)}
-root.TrophyCollection=Object.freeze({create,local,mount,announce});
+// Acknowledgement is explicit. The original award dates remain the sole source of truth.
+let celebration=null;
+function celebrate(result,{motion=true,sound}={}){
+ const awards=(result?.fresh||[]).filter(d=>validId(d.id)&&tiers.includes(d.tier)&&typeof d.name==='string');
+ if(!awards.length||typeof root.document==='undefined')return false;
+ const doc=root.document,make=(tag,text,cls)=>{const n=doc.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;};
+ if(!celebration||!celebration.dialog.isConnected){
+  const dialog=make('dialog',null,'tc-celebration');dialog.setAttribute('aria-labelledby','tc-celebration-title');
+  const panel=make('section',null,'tc-celebration-panel'),eyebrow=make('p','城巡り記念章','tc-celebration-kicker'),heading=make('h2','記念章獲得！');heading.id='tc-celebration-title';
+  const body=make('div',null,'tc-celebration-awards'),progress=make('p','','tc-celebration-count'),done=make('button','受け取る','tc-celebration-done');
+  done.type='button';done.onclick=()=>dialog.close();
+  panel.append(eyebrow,heading,body,progress,done);dialog.append(panel);doc.body.append(dialog);
+  celebration={dialog,body,progress,done,items:new Map()};
+  dialog.addEventListener('close',()=>{celebration.items.clear();body.replaceChildren();});
+ }
+ const c=celebration;
+ for(const d of awards)c.items.set(d.id,d);
+ c.dialog.dataset.motion=String(!!motion);c.body.replaceChildren();
+ for(const d of c.items.values()){
+  const row=make('article',null,'tc-celebration-award');row.dataset.tier=d.tier;
+  const stage=make('div',null,'tc-celebration-stage'),rays=make('div',null,'tc-celebration-rays');rays.setAttribute('aria-hidden','true');
+  for(let i=0;i<12;i++){const ray=make('i');ray.style.setProperty('--angle',(i*30)+'deg');rays.append(ray);}
+  stage.append(rays,art(d,doc));row.append(stage,make('small',tierName[d.tier]+'の記念章','tc-celebration-tier'),make('h3',d.name),make('p',d.description||''));c.body.append(row);
+ }
+ c.progress.textContent=c.items.size+'個の記念章を獲得しました。展示室に保存済みです。';
+ try{if(!c.dialog.open){c.dialog.showModal();c.done.focus({preventScroll:true});}sound?.();return true;}catch{return false;}
+}
+root.TrophyCollection=Object.freeze({create,local,mount,announce,celebrate});
 })(typeof window==='undefined'?globalThis:window);
