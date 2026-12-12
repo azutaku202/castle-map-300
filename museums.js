@@ -54,7 +54,6 @@ function detail(m){
  
  guide.detailTask(errors,'概要',()=>guide.detailIntro(root,m,true));guide.detailTask(errors,'写真',()=>guide.detailPhoto(root,m));guide.detailTask(errors,'行き方',()=>guide.detailTravel(root,m,true));guide.detailTask(errors,'熊情報',()=>guide.detailBear(root,m,true));
  guide.detailTask(errors,'関連教材',()=>window.CASTLE_HISTORY_LIBRARY?.mountRelated?.(root,m,isHistoric(m)?(siteCategory(m)==='battle'?'battle':'historic'):'museum'));
- window.CASTLE_VISIT_LIVE?.mount(root,m,true,{visitOnly:true});
  const current=notices(m,today()),closed=activeClosure(m,today());
  if(closed||current.length){const box=el('section',undefined,'museum-notices');box.append(el('strong',closed?'休館・公開制限の案内':'期間限定のお知らせ'));if(m.closureOngoing)box.append(el('p','長期休館の案内あり。再開日は公式案内を確認。'));for(const t of current){box.append(el('p',t.text));const src=link('公式情報',t.source);if(src)box.append(src);}root.append(box);}
  else if((m.temporary||[]).some(t=>t.kind==='closure'&&t.precision!=='day'&&t.end<today()))root.append(el('p','以前の休館予定期間は過ぎています。再開状況は公式情報をご確認ください。','detail-note'));
