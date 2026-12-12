@@ -83,6 +83,7 @@ function scene(){if(lessonState?.active&&lessonState.track&&lessonState.track!==
 function sync(){let wanted=wantsMusic()?selectMusic(scene(),new Map([...items].filter(([id])=>!failedIds.has(id))),cfg.mode,lessonState,cfg.choice):null;if(wanted&&failedIds.has(wanted))wanted=lessonState?.active&&!failedIds.has(BUILTIN)?BUILTIN:null;if(!wanted){if(request||source||retiring.size)stop();if(!wantsMusic())audioSession(false);ui();return}if(!ctx||ctx.state!=='running'){ui();return}master.gain.setTargetAtTime(lessonGain(effectiveVolume(),lessonState),ctx.currentTime,.12);if(wanted===currentId){if(request){serial++;request=null}ui();return}if(wanted===request||wanted===failed)return;request=wanted;const generation=++serial,entry=items.get(wanted);getBuffer(wanted,entry).then(buffer=>{if(generation!==serial||request!==wanted||!active||document.hidden||!cfg.enabled||ctx.state!=='running'){if(generation===serial)request=null;return}const next=ctx.createBufferSource(),gain=ctx.createGain(),t=ctx.currentTime;next.buffer=buffer;next.loop=true;gain.gain.value=0;next.connect(gain);gain.connect(master);next.start();gain.gain.linearRampToValueAtTime(1,t+.45);if(source)fadeOut(source,sourceGain);source=next;sourceGain=gain;currentId=wanted;request=null;failed=null;ui()}).catch(error=>{if(generation===serial){request=null;failed=wanted;failedIds.add(wanted);lastError=String(error?.message||error||'デコード失敗').slice(0,180);console.warn('Castle BGM',wanted,lastError);ui();sync()}})}
 // Original synthesized UI earcons; frequency, delay, duration, gain, waveform, optional slide.
 const UI_FX=Object.freeze({
+ medalUnlock:[[523,0,.18,.12,'triangle'],[659,.13,.19,.12,'triangle'],[784,.26,.20,.12,'triangle'],[1047,.40,.55,.13,'sine'],[523,.40,.55,.08,'sine'],[659,.40,.55,.08,'sine'],[784,.40,.55,.08,'sine'],[1319,.56,.33,.07,'sine']],
  historyTurning:[[110,0,.25,.12,'triangle',55],[330,.13,.22,.09,'sine',660]],
  historyTerritory:[[220,0,.14,.09,'triangle',440],[523,.10,.18,.10,'sine',784]],
  historyImportant:[[392,0,.15,.09,'sine'],[587,.12,.24,.10,'sine']],
@@ -107,10 +108,11 @@ const UI_FX=Object.freeze({
 function effect(kind='select'){
  if(!cfg.se||!cfg.seVolume||!active||document.hidden)return;
  if(!Object.prototype.hasOwnProperty.call(UI_FX,kind))kind='tap';
- if(lessonState?.duck&&kind!=='visit'&&!kind.startsWith('history'))return;
+ if(lessonState?.duck&&kind!=='visit'&&kind!=='medalUnlock'&&!kind.startsWith('history'))return;
  const now=performance.now(),priority=['open','close','confirm','visit'].includes(kind);
- if(lastFxKind==='visit'&&kind!=='visit'&&now-lastFx<850)return;
- if(kind!=='visit'&&now-lastFx<(priority&&kind!==lastFxKind?0:85))return;
+ if(lastFxKind==='medalUnlock'&&kind!=='medalUnlock'&&now-lastFx<1050)return;
+ if(lastFxKind==='visit'&&kind!=='visit'&&kind!=='medalUnlock'&&now-lastFx<850)return;
+ if(kind!=='visit'&&kind!=='medalUnlock'&&now-lastFx<(priority&&kind!==lastFxKind?0:85))return;
  if(!ctx||ctx.state==='closed')return;
  const request=++fxSerial,captured=ctx;lastFx=now;lastFxKind=kind;
  const play=()=>{
