@@ -176,7 +176,7 @@
   }catch{return {data:bear,checked:false};}finally{bearTask=null;}})();return bearTask;
  }
  function osmMatch(j,c){if(!point(c)||!Array.isArray(j?.elements)||j.elements.length>500)return null;
-  const names=new Set([c.name,...(Array.isArray(c.aliases)?c.aliases.filter(x=>typeof x==='string'):[])].filter(Boolean).map(norm));if(!names.size)return null;
+  const names=new Set([c.name].filter(Boolean).map(norm));if(!names.size)return null;
   const hits=[];for(const x of j.elements){const t=x?.tags||{},p=x.type==='node'?x:x.center;if(!point({lat:p?.lat,lon:p?.lon})||!['node','way','relation'].includes(x.type)||!Number.isSafeInteger(x.id)||!['name','name:ja','name:en','official_name','alt_name'].some(k=>String(t[k]||'').split(';').some(n=>names.has(norm(n))))||km(c,p)>0.55)continue;
    if(!t.historic&&!t.tourism&&!t.leisure&&!t.museum&&!t.amenity)continue;
    const v={hours:clean(t.opening_hours),fee:clean(t.fee,50),charge:clean(t.charge),access:clean(t.access,50),url:'https://www.openstreetmap.org/'+x.type+'/'+x.id};if(v.hours||v.fee||v.charge||v.access)hits.push(v);
@@ -185,7 +185,7 @@
  }
  const osmCache=new Map(),osmTasks=new Map();let osmLast=0;
  async function osmGet(c){if(!online()||!point(c))return null;const k=[c.id,c.name,c.area,c.lat,c.lon].join('|');const old=osmCache.get(k);if(old&&Date.now()-old.at<15*60000)return {...old,stored:true};if(osmTasks.has(k))return osmTasks.get(k);if(Date.now()-osmLast<1500)return old?{...old,stored:true}:null;osmLast=Date.now();
-  const q='[out:json][timeout:12];(nwr(around:550,'+c.lat+','+c.lon+')[name][opening_hours];nwr(around:550,'+c.lat+','+c.lon+')[name][fee];nwr(around:550,'+c.lat+','+c.lon+')[name][charge];);out center tags 200;';
+  const q='[out:json][timeout:12];(nwr(around:550,'+c.lat+','+c.lon+')[name][opening_hours];nwr(around:550,'+c.lat+','+c.lon+')[name][fee];nwr(around:550,'+c.lat+','+c.lon+')[name][charge];);out tags center 200;';
   const t=(async()=>{try{const j=await json(OSM+'?data='+encodeURIComponent(q),1000000);const v=osmMatch(j,c),result={value:v,at:Date.now()};osmCache.set(k,result);if(osmCache.size>64)osmCache.delete(osmCache.keys().next().value);return result;}catch{return old?{...old,stored:true,failed:true}:null;}finally{osmTasks.delete(k);}})();osmTasks.set(k,t);return t;
  }
  function officialFacts(row){const result=[];for(const s of row?.sources||[]){if(!s.lastSuccess||!s.facts?.length||!s.kinds?.some(k=>['visit','museum','access'].includes(k)))continue;for(const f of s.facts){const hours=(f.hours||[]).map(x=>clean(x,100)).filter(Boolean);for(const spec of f.specs||[]){const d=[].concat(spec.dayOfWeek||[]).map(x=>clean(x,100).split('/').pop()).filter(Boolean);if(spec.opens&&spec.closes)hours.push(d.join('・')+' '+clean(spec.opens,30)+'〜'+clean(spec.closes,30)+(spec.validFrom?'（'+clean(spec.validFrom,20)+'〜'+clean(spec.validThrough,20)+'）':''));}
