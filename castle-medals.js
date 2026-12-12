@@ -13,31 +13,35 @@ function legacyMetrics(castles,records){const cs=castles.filter(c=>records?.[c.i
 // Historical themes are selected holdings/residences, not an assertion that every site in history is known.
 const CASTLE_ASSOC='https://jokaku.jp/business/castles-search/';
 const DATE_HISTORY='https://www.city.fukushima-date.lg.jp/soshiki/87/141.html';
-const DATE_BRANCH='https://kojodan.jp/badge/94/';
+const DATE_BRANCH='https://ci.nii.ac.jp/ncid/BN02678894?l=ja';
+const DATE_YOUGAI='https://tabi.jtb.or.jp/res/030037-';
+const DATE_MAP='https://jmapps.ne.jp/scm/det.html?data_id=8033';
 const DATE_TATE='https://kunishitei.bunka.go.jp/heritage/detail/401/00003928';
 const DATE_YONE='https://sengoku.oki-tama.jp/dte48/';
 const MIKAWA='https://aichinow.pref.aichi.jp/';
 const SEKIGAHARA='https://sekigahara.pref.gifu.lg.jp/';
-const NOBUNAGA='https://kojodan.jp/badge/6/';
-const dateMain=[8,109,'Q2968298','Q2655947','site-fukushima','site-koori-nishiyama','site-yanagawa-date','site-wakabayashi','dir-bunka-401-00003928'];
-const dateBranches=[83,'dir-JMH-045012-0029','dir-JMH-043222-0009','dir-JMH-382035-0044'];
-const dateVassals=[105,'dir-tourist-14','site-shiraoi-jinya'];
-const nobunaga=[39,51,149,'Q1357421'];
+const NOBUNAGA='https://www.nagoyajo.city.nagoya.jp/learn/history/zenshi/';
+const dateMain=[8,109,'Q2968298','Q2655947','site-fukushima','site-koori-nishiyama','site-yanagawa-date','site-wakabayashi','dir-bunka-401-00003928','dir-medal-date-takako','dir-medal-date-awano'];
+const dateBranches=[83,'dir-JMH-045012-0029','dir-JMH-043222-0009','dir-JMH-382035-0044','dir-medal-date-tome','dir-medal-date-watari','dir-medal-date-mizusawa','dir-medal-date-iwayado','dir-medal-date-kawasaki'];
+const dateYougai=['dir-medal-date-iwayado','dir-medal-date-hitokabe','dir-medal-date-kamikuchinai','dir-JMH-033812-0021','dir-medal-date-mizusawa','dir-medal-date-takashimizu','dir-medal-date-miyazawa','dir-medal-date-sanuma','Q2655947','dir-medal-date-tome','dir-JMH-045012-0029','dir-medal-date-fudodo','dir-medal-date-iwanuma','dir-tourist-14','dir-medal-date-kawasaki','dir-medal-date-kakuda','dir-JMH-043419-0022','dir-medal-date-hirasawa','dir-medal-date-watari','dir-medal-date-sakamoto','dir-medal-date-shinchi'];
+const dateVassals=[105,...dateYougai,'site-shiraoi-jinya'];
+const nobunaga=['dir-medal-nobunaga-nagono','Q1357421',149,39,51];
 const mikawa=[45,'dir-JMH-232122-0006','dir-JMH-232025-0250','dir-JMH-232114-0252','dir-JMH-232114-0251','dir-JMH-232114-0250','dir-JMH-232149-0081','dir-JMH-232149-0033','dir-JMH-232122-0061'];
 // 1600 affiliation: principal residences/holdings of selected commanders at the time,
 // not later castles awarded following the battle. Fushimi is a Tokugawa defensive base.
-const east1600=[21,'Q1196273',10,16,122,42,'Q1357421','Q11669745']; // 1600 bases or holdings: not all eastern commanders
+const east1600=[21,'Q1196273',10,122,42,'Q1357421','Q11669745',148,92,76,191]; // 1600 bases or holdings: not all eastern commanders
 const west1600=[54,70,73,144,39,12,109,'dir-tourist-132','dir-bunka-401-2837','Q2970111'];
 const themes=[
- ['nobunaga','信長の居城オールスター','武将・居城','mokko','legend',nobunaga,'信長が本拠を置いた収録城（那古野城・二条古城は未収録。勝幡城は出生地諸説のため別枠）',[NOBUNAGA]],
+ ['nobunaga','信長の居城オールスター','武将・居城','mokko','legend',nobunaga,'名古屋城公式の前史に記載された信長の主要な五つの居城。那古野・清須・小牧山・岐阜・安土。二条御所等の京都滞在拠点と出生地諸説の勝幡城は別扱い',[NOBUNAGA]],
  ['oda-origin','尾張織田の黎明','武将・居城','mokko','gold',[...nobunaga,43,'Q846681','dir-JMH-232203-0022','dir-municipal-JMH-232157-0005'],'織田一族の本拠・分家の城と信長ゆかりの初期城郭',[NOBUNAGA,CASTLE_ASSOC]],
  ['mikawa','三河徳川・松平一族','武将・居城','aoi','legend',mikawa,'岡崎・安祥・岩津と三河松平一族の城館。支族の居城を含む',[MIKAWA]],
  ['ieyasu','家康の天下への道','武将・居城','aoi','legend',[45,148,41,21,53,'Q1196273',44,149],'家康の主要な居城・築城・戦時本拠を巡る（時期の違いを含む）',[CASTLE_ASSOC]],
  ['tokugawa-three','徳川御三家','武将・居城','aoi','gold',[44,62,14],'尾張・紀州・水戸の御三家の居城',[CASTLE_ASSOC]],
- ['date-main','奥州伊達・歴代の本拠','武将・居城','bamboo','legend',dateMain,'本家の歴代拠点・政宗らの居城。高子岡城は伝承地で現時点の城郭台帳未収録',[DATE_HISTORY,DATE_TATE]],
- ['date-branches','伊達一門・分家巡礼','武将・居城','bamboo','gold',dateBranches,'宇和島・吉田・涌谷・村田の伊達家の城館・陣屋',[DATE_BRANCH,CASTLE_ASSOC]],
- ['date-vassals','仙台藩・要害と北辺','武将・居城','bamboo','gold',dateVassals,'片倉氏の白石城・柴田氏の船岡城・仙台藩白老陣屋',[DATE_BRANCH,'https://www.town.shiraoi.hokkaido.jp/docs/page2013012200588.html']],
- ['date-all','オール伊達・完全踏破','武将・居城','bamboo','legend',[...dateMain,...dateBranches,...dateVassals],'収録済みの伊達本家・一門・分家・確認した家臣の城館・仙台藩陣屋をすべて訪問。伊達二十一要害・置賜城館など未収録・未照合地点は今後の調査対象であり史上の全城館制覇を意味しない',[DATE_HISTORY,DATE_BRANCH,DATE_TATE,DATE_YONE]],
+ ['date-main','奥州伊達・歴代の本拠','武将・居城','bamboo','legend',dateMain,'本家の歴代拠点・政宗らの居城。高子岡城・粟野大館は初期居館の伝承地として区別',[DATE_HISTORY,DATE_TATE]],
+ ['date-branches','伊達一門・分家巡礼','武将・居城','bamboo','gold',dateBranches,'宇和島・吉田などの分家、仙台藩一門の城館・陣屋',[DATE_BRANCH,CASTLE_ASSOC]],
+ ['date-yougai','仙台藩 二十一要害完全踏破','武将・居城','bamboo','legend',dateYougai,'基本とされる21要害を全件登録（時期により数は変動）。所在地・立入可否未確認の史跡を含む',[DATE_YOUGAI,DATE_BRANCH,DATE_MAP]],
+ ['date-vassals','仙台藩・要害と北辺','武将・居城','bamboo','gold',dateVassals,'白石城・全21要害・仙台藩白老元陣屋',[DATE_YOUGAI,DATE_MAP,'https://www.town.shiraoi.hokkaido.jp/docs/page2013012200588.html']],
+ ['date-all','オール伊達・完全踏破','武将・居城','bamboo','legend',[...dateMain,...dateBranches,...dateVassals],'収録した伊達本家・一門・分家・全21要害・仙台藩陣屋の完全踏破。所・在所・置賜の城館・未発見の遺跡を含む史上の全城館制覇ではない',[DATE_HISTORY,DATE_BRANCH,DATE_TATE,DATE_YONE,DATE_YOUGAI,DATE_MAP]],
  ['takeda','甲斐武田の旗','武将・居城','diamond','legend',[24,127,128,26,30,146,147,150,'site-katsunuma','site-oyama-totomi'],'武田一族・武田方の城と支配期の城',[CASTLE_ASSOC]],
  ['uesugi','上杉・越後から米沢','武将・居城','moon','gold',[32,109,133,34,135,'Q11535106','site-yanagawa-date'],'上杉方の居城・支配拠点を巡る',[CASTLE_ASSOC]],
  ['hojo','相模北条・関東の守り','武将・居城','scales','legend',[23,22,40,18,123,125,145,17,'Q11664100'],'後北条氏の本拠・支城・初期拠点',[CASTLE_ASSOC]],
