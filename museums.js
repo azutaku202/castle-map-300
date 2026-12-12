@@ -56,10 +56,10 @@ function detail(m){
  if(closed||current.length){const box=el('section',undefined,'museum-notices');box.append(el('strong',closed?'休館・公開制限の案内':'期間限定のお知らせ'));if(m.closureOngoing)box.append(el('p','長期休館の案内あり。再開日は公式案内を確認。'));for(const t of current){box.append(el('p',t.text));const src=link('公式情報',t.source);if(src)box.append(src);}root.append(box);}
  else if((m.temporary||[]).some(t=>t.kind==='closure'&&t.precision!=='day'&&t.end<today()))root.append(el('p','以前の休館予定期間は過ぎています。再開状況は公式情報をご確認ください。','detail-note'));
  if(m.verification==='directory')root.append(el('p','公的台帳・公開資料に掲載された地点。一般公開・個別展示・利用条件は未確認。','museum-notices'));
- guide.detailTask(errors,'安全情報',()=>guide.detailSafety(root,m,true));guide.detailTask(errors,'写真',()=>guide.detailPhoto(root,m));guide.detailTask(errors,'概要',()=>guide.visitGuideCard(root,m,true,'quick'));
+ guide.detailTask(errors,'安全情報',()=>guide.detailSafety(root,m,true));guide.detailTask(errors,'訪問前の情報',()=>guide.visitEssentials(root,m,true));guide.detailTask(errors,'概要',()=>guide.visitGuideCard(root,m,true,'quick'));guide.detailTask(errors,'写真',()=>guide.detailPhoto(root,m));
  guide.detailTask(errors,'関連教材',()=>window.CASTLE_HISTORY_LIBRARY?.mountRelated?.(root,m,isHistoric(m)?(siteCategory(m)==='battle'?'battle':'historic'):'museum'));
  const modes=[];if(!m.exhibits||m.verification==='directory')modes.push('overview','history','museum');if(!m.hours||!m.closed||!m.fee||!m.address)modes.push('traffic');if(modes.length)guide.visitFold(root,'追加資料・未確認情報',body=>window.CASTLE_WIKI_LIVE?.mountAutoReference?.(body,m,modes));
- const middle=el('details',null,'museum-level-group');middle.append(el('summary','中級者向け｜展示・現地・写真'));root.append(middle);
+ const middle=el('details',null,'museum-level-group');middle.append(el('summary','中級者向け｜展示・現地・写真'));middle.open=guide.getCastleLevelProfile?.().level==='intermediate';root.append(middle);
  guide.visitFold(middle,'展示・見どころ',body=>{
  if(m.relation&&m.verification!=='directory')body.append(el('p',m.relation,'museum-detail-relation'));
  if(m.exhibits){const card=el('section',undefined,'museum-detail-card');card.append(el('h3',isHistoric(m)?'歴史・見どころ':'展示・見どころ'),el('p',m.exhibits));body.append(card);}else body.append(el('p','個別の見どころ・展示内容は未収録です。','detail-note'));});
@@ -67,7 +67,7 @@ function detail(m){
  const actions=el('div',undefined,'actions museum-detail-actions');const official=link(m.verification==='directory'?'掲載元・公式案内':'公式案内',m.official);if(official)actions.append(official);const a=link(valid(m)?'Appleマップで施設を確認':'Appleマップで施設を検索',apple(m));if(a)actions.append(a);if(valid(m))actions.append(button('地図で表示',()=>focus(m)));root.append(actions);
  guide.visitFold(middle,'写真・保存済み画像',body=>window.CASTLE_WIKI_LIVE?.mount(body,m,'photos'));
  guide.visitFold(middle,'案内図・地図',body=>guide.mapGuide(body,m,true));
- const advanced=el('details',null,'museum-level-group');advanced.append(el('summary','上級者向け｜史料・人物・出典'));root.append(advanced);
+ const advanced=el('details',null,'museum-level-group');advanced.append(el('summary','上級者向け｜史料・人物・出典'));advanced.open=guide.getCastleLevelProfile?.().level==='advanced';root.append(advanced);
  if(isHistoric(m)||m.people.length||m.castles.length)guide.visitFold(advanced,'歴史のあらすじ',body=>guide.storyCard(body,m,true));
  const more=el('details',undefined,'museum-detail-more');more.append(el('summary','関連人物・城郭・確認状況・出典'));
  const relation=el('dl',undefined,'museum-facts');for(const [k,v] of [['関連人物',m.people.join('、')],['関連城郭',m.castles.join('、')],['確認日',m.checked],['確認状況',m.status]])if(v)relation.append(el('dt',k),el('dd',v));more.append(relation);
