@@ -978,10 +978,11 @@ function validBearFeed(j,now=Date.now()){
 }
 function setBearFeed(j,now=Date.now()){if(!validBearFeed(j,now))return false;bearFeed=j;return true;}
 function localBearReport(c,now=Date.now()){
- const a=bearFeed?.areas?.[c.area];if(!a||!Number.isFinite(c.lat)||!Number.isFinite(c.lon))return null;
- let latest='',nearest=Infinity;const lonFactor=111.2*Math.cos(c.lat*Math.PI/180);
- for(const [y,x,date] of a.points){const age=(now-Date.parse(date))/BEAR_DAY;if(age>366||age< -1||Math.abs(y/1000-c.lat)>0.06)continue;const km=Math.hypot((y/1000-c.lat)*111.2,(x/1000-c.lon)*lonFactor);if(km<=5.1){if(date>latest){latest=date;nearest=km;}else if(date===latest)nearest=Math.min(nearest,km);}}
- const base={checked:a.checked,sources:[a.source,BEAR_NOTICES],sourceName:a.name,sourceLatest:a.latest,siteConfirmed:false};
+ const areas=bearFeed?.areas||{},a=areas[c.area];if(!Number.isFinite(c.lat)||!Number.isFinite(c.lon)||c.group===3||c.region==='eu')return null;
+ let latest='',nearest=Infinity,hitArea=null;const lonFactor=111.2*Math.cos(c.lat*Math.PI/180);
+ for(const area of Object.values(areas))for(const [y,x,date] of area.points){const age=(now-Date.parse(date))/BEAR_DAY;if(age>366||age< -1||Math.abs(y/1000-c.lat)>0.06)continue;const km=Math.hypot((y/1000-c.lat)*111.2,(x/1000-c.lon)*lonFactor);if(km<=5.1){if(date>latest||(date===latest&&km<nearest)){latest=date;nearest=km;hitArea=area;}}}
+ const source=hitArea||a;if(!source)return null;
+ const base={checked:source.checked,sources:[source.source,BEAR_NOTICES],sourceName:source.name,sourceLatest:source.latest,siteConfirmed:false};
  if(latest){const recent=(now-Date.parse(latest))/BEAR_DAY<=90;return {...base,status:recent?'reported':'historical_report',label:recent?'周辺で出没報告あり':'過去1年に出没報告あり',text:'代表地点から約5km圏・最終報告 '+latest+'（約'+nearest.toFixed(1)+'km）',latest};}
  if(now-Date.parse(a.checked)<=45*BEAR_DAY&&now-Date.parse(a.latest)<=45*BEAR_DAY)return {...base,status:'no_record',label:'周辺の報告なし（収録分）',text:'約5km圏・収録報告なし。出没しないことを保証しません。'};
  return {...base,status:'regional',label:'最新情報未確認',text:'収録情報の最新日 '+a.latest};
@@ -1003,7 +1004,7 @@ async function syncBearReports({manual=false,visible=false,signal}={}){
  if(typeof window==='undefined')return {ok:false,status:'端末外'};
  if(bearLoad)return bearLoad;
  const c=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
- if(navigator.onLine===false||c?.saveData||c?.type==='cellular'||['slow-2g','2g'].includes(c?.effectiveType)||(!manual&&(document.hidden||window.CASTLE_INFO_SYNC?.policy(document.getElementById('info-sync-mode')?.value||'auto',navigator.onLine,c)!=='allow')))return {ok:false,status:'熊情報：保存済みを使用'};
+ if(navigator.onLine===false||c?.saveData||(!visible&&!manual&&(c?.type==='cellular'||['slow-2g','2g'].includes(c?.effectiveType)||document.hidden||window.CASTLE_INFO_SYNC?.policy(document.getElementById('info-sync-mode')?.value||'auto',navigator.onLine,c)!=='allow'))||(visible&&document.hidden))return {ok:false,status:'熊情報：保存済みを使用'};
  if(!manual&&Date.now()-bearLastTry<(visible?300000:3600000))return {ok:!!bearFeed,status:'熊情報：前回の取得結果を使用'};
  bearLastTry=Date.now();const ctrl=new AbortController(),abort=()=>ctrl.abort(),timer=setTimeout(abort,25000);if(signal?.aborted)abort();else signal?.addEventListener('abort',abort,{once:true});
  bearLoad=(async()=>{try{const r=await fetch(BEAR_FEED,{cache:'no-store',credentials:'omit',redirect:'error',signal:ctrl.signal});if(!r.ok||Number(r.headers.get('content-length'))>4000000)throw Error('HTTP '+r.status);const raw=await r.text();if(raw.length>4000000)throw Error('配信サイズ超過');const j=JSON.parse(raw);if(signal?.aborted||bearFeed&&j?.generated<bearFeed.generated||!setBearFeed(j))throw Error('無効または古い観測データ');
