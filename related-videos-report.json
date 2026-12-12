@@ -1,24 +1,24 @@
 {
   "base": "2b085b0031dcc41c94fc8b3a66027fe5406d2fc0",
-  "videoCount": 170,
+  "videoCount": 190,
   "counts": [
     {
       "name": "基本300城",
       "records": 300,
-      "site": 29,
-      "person": 17,
+      "site": 33,
+      "person": 16,
       "event": 20,
-      "missing": 234,
-      "assignments": 109
+      "missing": 231,
+      "assignments": 118
     },
     {
       "name": "追加城郭",
       "records": 135,
-      "site": 11,
+      "site": 14,
       "person": 9,
       "event": 13,
-      "missing": 102,
-      "assignments": 53
+      "missing": 99,
+      "assignments": 56
     },
     {
       "name": "城郭台帳",
@@ -41,34 +41,35 @@
     {
       "name": "史跡・文化財",
       "records": 5498,
-      "site": 18,
+      "site": 22,
       "person": 0,
       "event": 1,
-      "missing": 5479,
-      "assignments": 19
+      "missing": 5475,
+      "assignments": 26
     },
     {
       "name": "資料館",
       "records": 681,
-      "site": 42,
+      "site": 45,
       "person": 6,
       "event": 3,
-      "missing": 630,
-      "assignments": 80
+      "missing": 627,
+      "assignments": 88
     },
     {
       "name": "人物・家・勢力",
       "records": 697,
       "site": 0,
-      "person": 27,
+      "person": 30,
       "event": 0,
-      "missing": 670,
-      "assignments": 56
+      "missing": 667,
+      "assignments": 61
     }
   ],
   "total": 8810,
-  "matched": 199,
-  "assignments": 320,
+  "matched": 215,
+  "assignments": 352,
   "scope": "raw rows, duplicates included; person index generated using guide history adapter",
-  "limitations": "URL and historical match evidence; individual playback and final manual review not completed. No general fallback."
+  "limitations": "Publisher-linked candidates. Actual playback and final manual review not complete. No general fallback. European explicit regional targets supported but none added in this batch.",
+  "playbackVerified": 0
 }
